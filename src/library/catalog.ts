@@ -1,0 +1,336 @@
+import { ethics } from './ethics'
+import { law } from './law'
+import { method } from './method'
+import { models } from '../simulators/models'
+import { institutions } from './institutions'
+import { rights } from './rights'
+import { calculation } from './calculation'
+import { cyclePaper } from './cycle-paper'
+import { type Article, type CatalogEntry, levels, formats, topics } from './types'
+import { $, esc, icon } from '../shared/ui'
+import { saveButton, saved } from './saved'
+
+export const articles: Article[] = [
+  ...institutions,
+  ...rights,
+  ...calculation,
+  ...ethics,
+  ...law,
+  ...method,
+  cyclePaper,
+]
+export const articleById = (id: string) => articles.find((a) => a.id === id)
+const simulations: CatalogEntry[] = [
+  {
+    id: 'cycle',
+    level: 'Intermediate',
+    title: 'Austrian Business Cycle Theory',
+    topic: 'Economics',
+    kind: 'Simulator',
+    tags: [
+      'ABCT',
+      'Mises',
+      'Hayek',
+      'boom',
+      'bust',
+      'interest rates',
+      'credit expansion',
+      'malinvestment',
+      'recession',
+      'banking',
+    ],
+    summary: 'See how cheap credit can set off a boom and leave projects unfinished when rates rise.',
+  },
+  ...models.map(
+    (m, i): CatalogEntry => ({
+      id: m.id,
+      level: i === 1 || i === 3 ? 'Intermediate' : 'Beginner',
+      title: m.title,
+      topic: 'Economics',
+      kind: 'Simulator',
+      tags: [m.topic, m.full, m.book, m.module, 'Lean 4 proof'],
+      summary: m.intro,
+    }),
+  ),
+]
+const order = [
+  'cycle',
+  'roads',
+  'cybersyn',
+  'ip',
+  'ancap',
+  'walmart',
+  'nap',
+  'taxation',
+  'calculation',
+  'menger',
+  'praxeology',
+  'courts',
+  'ownership',
+  'cycle-paper',
+  'pollution',
+  'public-goods',
+  'bohm-bawerk',
+  'consent',
+  'mises',
+  'restitution',
+  'argumentation',
+  'hayek',
+  'evidence',
+  'rothbard',
+]
+export const catalog = [...articles, ...simulations].sort(
+  (a, b) => order.indexOf(a.id) - order.indexOf(b.id),
+)
+export const entryUrl = (e: CatalogEntry) => `#${e.kind === 'Simulator' ? 'simulator' : 'read'}/${e.id}`
+export const minutes = (a: Article) =>
+  Math.max(
+    1,
+    Math.ceil(
+      [a.answer, ...a.sections.flatMap((s) => s.paragraphs)].join(' ').split(/\s+/).length / 210,
+    ),
+  )
+const illustrations = [
+  'cycle',
+  'roads',
+  'cybersyn',
+  'ip',
+  'courts',
+  'walmart',
+  'ancap',
+  'public-goods',
+  'calculation',
+  'argumentation',
+  'nap',
+  'ownership',
+  'taxation',
+  'consent',
+  'praxeology',
+  'evidence',
+  'restitution',
+  'pollution',
+]
+const portraits = (id: string) =>
+  id === 'cycle-paper' ? [models[2], models[3]] : models.filter((m) => m.id === id)
+export function cover(id: string) {
+  const idx = illustrations.indexOf(id)
+  const y = ['0.4%', '50%', '99.6%'][Math.floor((idx % 6) / 2)]
+  const x = idx % 2 === 0 ? '0.5%' : '99.5%'
+  return idx >= 0
+    ? `<div aria-hidden="true" class="engraving ${idx > 11 ? 'third' : idx > 5 ? 'second' : ''}" style="background-position:${x} ${y}"></div>`
+    : `<div class="historical" aria-hidden="true">${portraits(id)
+        .map((m) => `<img class="${m.id}" src="${m.portrait}" alt="">`)
+        .join('')}</div>`
+}
+const kinds = {
+  Simulator: 'ChartSpline',
+  Argument: 'MessageSquare',
+  Paper: 'ScrollText',
+  Explainer: 'BookOpen',
+  Critique: 'FileText',
+} as const
+export function card(e: CatalogEntry) {
+  const a = articleById(e.id)
+  return `<article class="card" data-id="${e.id}">
+    <a class="card-link" href="${entryUrl(e)}">
+      <div class="cover">${cover(e.id)}<span class="kind ${a ? '' : 'interactive'}">${icon(kinds[e.kind], 15)}${e.kind}</span></div>
+      <div class="card-body">
+       <div class="byline"><span>${e.topic}</span><b>·</b>${e.level}
+       ${a ? `<b>·</b>${minutes(a)} min read` : `<b>·</b>${icon('ShieldCheck', 14)} Lean 4`}</div>
+       <h2>${esc(e.title)}</h2>
+       <p>${esc(e.summary)}</p>
+      </div>
+    </a>${saveButton(e.id)}
+  </article>`
+}
+export function cards(items: CatalogEntry[]) {
+  return items.map(card).join('')
+}
+export function hero(title: string, subtitle: string, search = false) {
+  return `<div class="mast ${search ? '' : 'compact'}"><div class="skyline"></div><div class="wrap mast-copy">
+     <h1>${title}</h1><p>${subtitle}</p>
+     ${search ? searchBar('Search questions, topics, or authors') : ''}
+  </div></div>`
+}
+export function searchBar(placeholder: string) {
+  return `<div class="finder" role="search">${icon('Search', 21)}<input aria-label="${placeholder}" id="query" placeholder="${placeholder}…" autocomplete="off" type="search"/><kbd>/</kbd><button id="empty-input" aria-label="Clear search" hidden>${icon('X', 19)}</button></div>`
+}
+function picker(name: string, label: string, items: readonly string[]) {
+  return `<div class="picker">${icon(name === 'level' ? 'ChartNoAxesColumn' : 'Layers', 16)}
+    <select aria-label="${label}" id="${name}"><option value="">All ${label.toLowerCase()}s</option>${items.map((i) => `<option>${i}</option>`).join('')}</select>${icon('ChevronDown', 15)}</div>`
+}
+
+const scopeIcons = ['LayoutGrid', 'ChartNoAxesColumn', 'Scale', 'Brain', 'Landmark'] as const
+const aliases: Record<string, string> = {
+  ip: 'intellectual property IP idea patents copying copyright anti IP piracy',
+  nap: 'nonaggression principle',
+  taxation: 'tax taxes theft',
+  pollution: 'environment climate tort externalities',
+  ancap: 'anarchist AnCap libertarianism libertarian',
+  roads:
+    'private roads without the government gov street highway road privatize privatise privatization infrastructure pavement',
+  walmart: 'wallmart wal mart ecp central planning socialism project',
+  cybersyn: 'project cybersyn central planning ecp',
+  cycle:
+    'austrian business cycle theory artificial low interest credit boom or bust ABCT economic crisis',
+}
+export function normalize(q: string) {
+  return q
+    .normalize('NFKD')
+    .replace(/\p{M}/gu, '')
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, ' ')
+    .trim()
+}
+const stopwords = new Set(
+  'a and was are were would does it do the without how when what which is why solution solutions arent isnt gov government similar question subjects build at did to of who for can could in if this about with on or be by as similar you tell me explain than there'.split(
+    ' ',
+  ),
+)
+export function tokens(q: string) {
+  const raw = normalize(q).split(' ').filter(Boolean)
+  const relevant = raw.filter((t) => !stopwords.has(t))
+  return [...new Set(relevant.length ? relevant : raw)]
+}
+const index = catalog.map((e) => {
+  const a = articleById(e.id)
+  const main = normalize(
+    [e.id, e.title, e.topic, e.kind, e.level, ...e.tags, aliases[e.id] || ''].join(' '),
+  )
+  const rest = normalize(
+    [
+      e.summary,
+      a?.answer,
+      ...(a?.sources.map((s) => s.author + ' ' + s.title) ?? []),
+      ...(a?.sections.flatMap((s) => [s.heading, ...s.paragraphs]) ?? []),
+    ].join(' '),
+  )
+  return { e, main, rest }
+})
+function score(keywords: string[], main: string, rest: string, e: CatalogEntry) {
+  if (!keywords.length) return 1
+  const term = keywords.join(' ')
+  let rank = normalize(e.id) === term ? 32 : normalize(e.title).includes(term) ? 15 : 0
+  let hits = 0
+  for (const s of keywords) {
+    const t = s.length > 4 ? s.replace(/s$/, '') : s
+    const has = (field: string) =>
+      t.length <= 2 ? (' ' + field + ' ').includes(' ' + t + ' ') : field.includes(t)
+    const value = has(main) ? 7 : has(rest) ? 1 : 0
+    rank += value
+    if (value) hits++
+  }
+  return hits >= Math.ceil(keywords.length * 0.55) || rank >= 14 ? rank : 0
+}
+
+const defaults = () => ({ q: '', topic: '', level: '', kind: '' })
+const filters = defaults()
+export function resetFilters() {
+  Object.assign(filters, defaults())
+}
+export function showCatalog(section: string) {
+  const library = section === 'library',
+    folder = section === 'saved'
+  const top = library
+    ? hero(
+        'The Liberty Library',
+        'Explore Austrian economics, libertarian philosophy, and the case for a free society.',
+        true,
+      )
+    : folder
+      ? hero('Saved items', 'Your reading list and simulations, saved in this browser.')
+      : hero('Simulators', 'Run an experiment, inspect the assumptions, and follow the proof in Lean 4.')
+  $('#main').innerHTML =
+    top +
+    `<div class="wrap results">
+    ${
+      library
+        ? `<div class="tools">
+      <div class="topics" role="group" aria-label="Topics">${['All topics', ...topics].map((t, i) => `<button data-topic="${i ? t : ''}">${icon(scopeIcons[i], 17)}${t}</button>`).join('')}</div>
+      <div class="choices">${picker('level', 'Level', levels)}${picker('kind', 'Format', formats)}</div>
+    </div>`
+        : ''
+    }
+    <div id="results-label" aria-live="polite"></div><div class="catalog" id="grid"></div></div>`
+  const render = () => {
+    const active = library && !!(filters.topic || filters.q || filters.level || filters.kind)
+    const words = tokens(filters.q)
+    const rows = folder
+      ? [...saved]
+          .reverse()
+          .map((id) => catalog.find((e) => e.id === id))
+          .filter((e): e is CatalogEntry => !!e)
+      : library
+        ? index
+            .filter(
+              ({ e }) =>
+                (!filters.topic || filters.topic === e.topic) &&
+                (!filters.level || filters.level === e.level) &&
+                (!filters.kind || filters.kind === e.kind),
+            )
+            .map((row) => ({ ...row, score: score(words, row.main, row.rest, row.e) }))
+            .filter((r) => r.score > 0)
+            .sort((a, b) => b.score - a.score)
+            .map((r) => r.e)
+        : simulations
+    document
+      .querySelectorAll<HTMLElement>('[data-topic]')
+      .forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.topic === filters.topic)))
+    if (library) syncSearch(filters.q)
+    $('#grid').innerHTML = rows.length
+      ? cards(rows)
+      : `<div class="empty">${icon(folder ? 'Bookmark' : 'SearchX', 32)}
+      <h2>${folder ? 'Your reading list is empty' : 'No matching items'}</h2><p>${folder ? 'Use the bookmark button to keep an article or simulator here.' : 'Try a shorter query or clear the filters.'}</p>
+      ${folder ? '<a class="action" href="#library">Browse the library</a>' : ''}</div>`
+    $('#results-label').innerHTML = active
+      ? `<div class="count">${rows.length} ${rows.length === 1 ? 'result' : 'results'} <button id="clear-filters">Clear all ${icon('X', 14)}</button></div>`
+      : ''
+    if (active)
+      $('#clear-filters').onclick = () => {
+        resetFilters()
+        showCatalog('library')
+        $('#query').focus({ preventScroll: true })
+      }
+  }
+  if (library) {
+    initSearch(filters.q, (q) => {
+      filters.q = q
+      render()
+    })
+    document.querySelectorAll<HTMLElement>('[data-topic]').forEach(
+      (b) =>
+        (b.onclick = () => {
+          filters.topic = b.dataset.topic!
+          render()
+        }),
+    )
+    for (const k of ['kind', 'level'] as const) {
+      const sel = $('#' + k) as HTMLSelectElement
+      sel.value = filters[k]
+      sel.onchange = () => {
+        filters[k] = sel.value
+        render()
+      }
+    }
+  }
+  render()
+}
+function syncSearch(q: string) {
+  $('#empty-input').hidden = !q
+  $('.finder kbd').hidden = !!q
+}
+export function initSearch(initial: string, onChange: (q: string) => void) {
+  const input = $('#query') as HTMLInputElement
+  input.value = initial
+  syncSearch(initial)
+  input.oninput = () => {
+    syncSearch(input.value)
+    onChange(input.value)
+  }
+  $('#empty-input').onclick = () => {
+    input.value = ''
+    syncSearch('')
+    onChange('')
+    input.focus()
+  }
+}

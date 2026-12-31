@@ -32,8 +32,27 @@ def ceilingRows : List (List (Nat × Nat × Nat × Nat)) :=
     (List.range 21).map fun cap =>
       (Ceiling.demand e cap, Ceiling.supply cap, Ceiling.price e cap, Ceiling.shortage e cap)
 
+/-- Each row gives the saving-based rate, quoted rate, sustainable count,
+active count, exposed count, abandoned count, and cumulative starts.
+The initial four savings lots and the twelve yields are scenario choices. -/
+def quarter (credit saving later q : Nat) : List Nat :=
+  let real := Cycle.backed 4 saving later q
+  let supply := Cycle.funds 4 saving credit later q
+  let live := Cycle.active 12 4 saving credit later q
+  let supported := Cycle.financed 12 real
+  [Cycle.rate 12 real, Cycle.rate 12 supply, supported, live,
+   live - supported, Cycle.closed 12 4 saving credit later q,
+   Cycle.started 12 4 saving credit q]
+
+def cycleRows : List (List (List (List (List Nat)))) :=
+  (List.range 9).map fun credit =>
+    (List.range 9).map fun saving =>
+      (List.range 9).map fun later =>
+        (List.range 13).map fun q => quarter credit saving later q
+
 def main : IO Unit := do
   let data := Json.mkObj [
+    ("cycle", toJson cycleRows),
     ("goods", toJson ([Examples.water, Examples.grain, Examples.firewood].map useRows)),
     ("capital", toJson capitalRows),
     ("exchange", toJson exchangeRows),

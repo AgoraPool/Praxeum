@@ -19,6 +19,21 @@ import {
   ChartSpline,
   Copy,
   Download,
+  MessageSquare,
+  Search,
+  Bookmark,
+  FileText,
+  ScrollText,
+  LayoutGrid,
+  Layers,
+  Scale,
+  Landmark,
+  Brain,
+  ArrowLeft,
+  ArrowUpRight,
+  ChartNoAxesColumn,
+  SearchX,
+  ArrowUp,
   Table2,
   ExternalLink,
 } from 'lucide'
@@ -44,6 +59,21 @@ const icons = {
   ChartSpline,
   Copy,
   Download,
+  MessageSquare,
+  Search,
+  Bookmark,
+  FileText,
+  ScrollText,
+  LayoutGrid,
+  Layers,
+  Scale,
+  Landmark,
+  Brain,
+  ArrowLeft,
+  ArrowUpRight,
+  ChartNoAxesColumn,
+  SearchX,
+  ArrowUp,
   Table2,
   ExternalLink,
 }
@@ -72,7 +102,6 @@ export function $(selector: string) {
 
 export const seal = `<span class="seal">${icon('ShieldCheck', 16)} Lean 4 verified</span>`
 
-export const brand = `<svg class="column" width="32" height="38" viewBox="0 0 38 44" fill="currentColor" aria-hidden="true">
-  <path d="M1 9 19 1 37 9v1.7H1zM4 12h30v2H4zM5 35h28v2.2H5zM2 39h34V42H2z"/>
-  <path fill-rule="evenodd" d="M6 16h6l-.6 2v13.6l.6 1.9H6l.6-1.9V18zm10 0h6l-.6 2v13.6l.6 1.9h-6l.6-1.9V18zm10 0h6l-.6 2v13.6l.6 1.9h-6l.6-1.9V18z"/>
+export const brand = `<svg width="35" height="37" viewBox="0 0 34 36" aria-hidden="true">
+<path fill="currentColor" d="M1 2l15 5v27L1 28zM18 7l15-5v7l-15 5zM18 17l15-5v7l-15 5zM18 27l15-5v6l-15 6z"/>
 </svg><span>Praxeum</span>`

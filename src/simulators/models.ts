@@ -1,12 +1,13 @@
-import menger from '../public/portraits/menger.png'
-import bohm from '../public/portraits/bohm.png'
-import mises from '../public/portraits/mises.jpg'
-import hayek from '../public/portraits/hayek.jpg'
-import rothbard from '../public/portraits/rothbard.jpg'
-import data from './verified/tables.json'
+import menger from '../../public/portraits/menger.png'
+import bohm from '../../public/portraits/bohm.png'
+import mises from '../../public/portraits/mises.jpg'
+import hayek from '../../public/portraits/hayek.jpg'
+import rothbard from '../../public/portraits/rothbard.jpg'
+import data from '../verified/tables.json'
 
 // The JSON representation of a Lean triple (a, b, c) is [a, [b, c]].
 const tables = data as {
+  cycle: typeof data.cycle
   goods: [string, number][][]
   capital: number[][]
   exchange: [number, [number, boolean]][][][]

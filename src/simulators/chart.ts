@@ -1,6 +1,6 @@
 import type { Model, View } from './models'
 
-const colors = ['#17624e', '#c37834', '#6e82a1']
+const colors = ['#262621', '#d79b0a', '#6e82a1']
 const clamp = (n: number, lo: number, hi: number) => Math.max(lo, Math.min(n, hi))
 const pos = (n: number) => Math.round(n * 100) / 100
 type XY = [number, number]
@@ -67,7 +67,7 @@ export function chart(el: HTMLElement, model: Model, v: View, selection: number,
   const description = labels.map((t, i) => t + ' ' + (v.format || String)(points[cur][i])).join(', ')
   svg.push(`<svg width="100%" height="100%" viewBox="0 0 ${w} ${h}" role="img" aria-label="${model.xLabel} ${cur + model.min}. ${description}">
     <defs><linearGradient id="wash" x1="0" x2="0" y1="0" y2="1">
-      <stop offset="0" stop-color="#57a484" stop-opacity=".29"/><stop offset="1" stop-color="#64aa8a" stop-opacity=".045"/>
+      <stop offset="0" stop-color="#f6bb0a" stop-opacity=".29"/><stop offset="1" stop-color="#ffca23" stop-opacity=".045"/>
     </linearGradient></defs>`)
   if (!single) {
     const space = small ? 76 : 94,
@@ -88,7 +88,7 @@ export function chart(el: HTMLElement, model: Model, v: View, selection: number,
         yy,
         right,
         yy,
-        t === 0 ? 'stroke="#aab5ac"' : 'stroke="#d9e1d9" stroke-dasharray="4 4"',
+        t === 0 ? 'stroke="#aab5ac"' : 'stroke="#deddd4" stroke-dasharray="4 4"',
       ),
       text(left - 10, yy + 4, String(t), 'end'),
     )
@@ -118,7 +118,7 @@ export function chart(el: HTMLElement, model: Model, v: View, selection: number,
         selectedY,
         selectedX,
         selectedY,
-        'stroke="#22785f" stroke-dasharray="4 4" opacity=".65"',
+        'stroke="#aa7b09" stroke-dasharray="4 4" opacity=".65"',
       ),
     )
   }
@@ -128,7 +128,7 @@ export function chart(el: HTMLElement, model: Model, v: View, selection: number,
       single ? selectedY : top + 5,
       selectedX,
       bottom,
-      'stroke="#277860" stroke-width="1.25" stroke-dasharray="4 4"',
+      'stroke="#705300" stroke-width="1.25" stroke-dasharray="4 4"',
     ),
   )
   if (cur !== idx) {
@@ -165,7 +165,7 @@ export function chart(el: HTMLElement, model: Model, v: View, selection: number,
           svg.push(dot(px, py, small ? 3.1 : 4.15, `stroke="${color}" stroke-width="2.1" fill="#fff"`))
       })
     if (compare && cur !== v.reference) {
-      svg.push(dot(...ps[v.reference], 5, 'stroke="#fff" stroke-width="2" fill="#b46b23"'))
+      svg.push(dot(...ps[v.reference], 5, 'stroke="#fff" stroke-width="2" fill="#d59500"'))
     }
     const [cx, cy] = ps[cur]
     svg.push(

@@ -1,6 +1,6 @@
 {
   "version": "Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)",
-  "sourceHash": "c443ef61073e96a8bc4acc7251bcc9698f264222158f5df00c58ae730321cddc",
+  "sourceHash": "1813fd4beddb0bf75926035ceba6abaa7f231df7f1b65eff8c5f2db5b96587d6",
   "audit": {
     "Capital.den_pos": [
       "propext",
@@ -35,6 +35,43 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "Cycle.eligible_count": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cycle.market_clears": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cycle.rate_wedge": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cycle.marginal_project": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cycle.bust_size": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cycle.bust_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cycle.savings_comparison": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cycle.boom_endpoint": [
+      "propext"
+    ],
+    "Cycle.rollover_endpoint": [
+      "propext"
+    ],
     "Examples.examples_ranked": [],
     "Exchange.mutualGain_iff": [
       "propext",
@@ -50,6 +87,22 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "Institutions.toll_break_even": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Institutions.bridge_comparison": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Institutions.bridge_reversal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Institutions.contract_counterexample": [],
     "Marginal.least_served": [
       "propext",
       "Quot.sound"

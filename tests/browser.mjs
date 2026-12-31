@@ -37,6 +37,94 @@ try {
     await page.keyboard.press('Escape')
     await page.locator('dialog').waitFor({ state: 'hidden' })
   }
+  await page.waitForSelector('#grid')
+  const navigate = async (hash) => {
+    await page.evaluate((h) => (location.hash = h), hash)
+    await page.waitForTimeout(100)
+  }
+  const setRange = async (id, n) =>
+    page.locator('#' + id).evaluate((el, n) => {
+      el.value = n
+      el.dispatchEvent(new Event('input', { bubbles: true }))
+    }, n)
+  assert.equal(await page.locator('.card').count(), 24)
+  await snapshot('library')
+  for (const [query, id] of [
+    ['who would build the roads without the gov', 'roads'],
+    ['intellectual property', 'ip'],
+    ['anti IP', 'ip'],
+    ['how to privatize roads', 'roads'],
+    ['Hayek', 'hayek'],
+    ['public goods', 'public-goods'],
+    ['Wallmart', 'walmart'],
+    ['Project Cybersyn', 'cybersyn'],
+    ['ABCT', 'cycle'],
+    ['nonaggression principle', 'nap'],
+  ]) {
+    await page.fill('#query', query)
+    assert.equal(await page.locator('.card').first().getAttribute('data-id'), id, query)
+  }
+  await click('#clear-filters')
+  await click('[data-topic=Law]')
+  await page.selectOption('#level', 'Advanced')
+  await page.selectOption('#kind', 'Critique')
+  assert.ok(await page.locator('[data-id=ip]').isVisible())
+  await click('[data-save=ip]')
+  await click('.saved-link')
+  await page.waitForSelector('[data-id=ip]')
+  assert.equal(await page.locator('.card').count(), 1)
+  await click('.card-link')
+  await page.waitForSelector('#bibliography')
+  await snapshot('ip')
+  await click('.reader sup [data-anchor="cite-1"] >> nth=0')
+  assert.equal(await page.evaluate(() => document.activeElement.id), 'cite-1')
+  await click('.return-link:not([hidden])')
+  assert.equal(await page.evaluate(() => document.activeElement.dataset.anchor), 'cite-1')
+  await click('.capsule [data-theorem-id]')
+  assert.match(await text('.highlight'), /contract_counterexample/)
+  await close()
+  await click('[data-save=ip]')
+  await click('a[href="#simulators"]')
+  await click('[data-id=cycle] .card-link')
+  await page.waitForSelector('#timeline svg')
+  await snapshot('abct')
+  assert.equal(await text('#rate'), '3%')
+  assert.equal(await text('#natural'), '8%')
+  assert.equal(await page.locator('#ladder .status-1').count(), 5)
+  await setRange('quarter', 12)
+  assert.equal(await page.locator('#ladder .status-2').count(), 5)
+  await click('[data-preset="1"]')
+  assert.equal(await text('#rate'), '3%')
+  assert.equal(await text('#natural'), '3%')
+  assert.match(await text('#outcome'), /All projects survive/)
+  await click('[data-preset="2"]')
+  assert.equal(await text('#live'), '9')
+  assert.equal(await page.locator('#ladder .status-2').count(), 0)
+  await setRange('lever-2', 2)
+  assert.equal(await page.locator('#ladder .status-2').count(), 3)
+  await setRange('lever-1', 8)
+  await setRange('lever-0', 8)
+  assert.equal(await text('#live'), '12')
+  await click('#cycle-reset')
+  await click('#run-cycle')
+  await page.waitForFunction(() => document.querySelector('#quarter').value === '7')
+  await click('#run-cycle')
+  assert.equal(await page.inputValue('#quarter'), '7')
+  await click('#q-next')
+  assert.equal(await page.inputValue('#quarter'), '8')
+  await click('#cycle-data')
+  assert.equal(await page.locator('tbody tr').count(), 13)
+  await close()
+  await click('[data-theorem-id="Cycle.bust_size"]')
+  assert.match(await text('.highlight'), /theorem bust_size/)
+  await page.selectOption('#theorem', 'Cycle.market_clears')
+  assert.match(await text('.highlight'), /market_clears/)
+  await close()
+  await click('.reading-banner')
+  await page.waitForSelector('#bibliography')
+  assert.equal(await page.locator('.citation').count(), 8)
+  console.log('Library search, bookmarks, articles, cycle controls and proof links passed.')
+  await navigate('simulator/menger')
   await page.waitForSelector('#chart svg')
   await page.evaluate(() => document.fonts.ready)
   await snapshot('home')
@@ -65,6 +153,7 @@ try {
   await click('[data-act=reset]')
   for (const [i, name] of ['Marginal', 'Capital', 'Exchange', 'Prices', 'Ceiling'].entries()) {
     await click(`[data-select="${i}"]`)
+    await page.waitForSelector(`[data-select="${i}"][aria-pressed=true]`)
     await snapshot(name)
     await click('[data-open=proof]')
     assert.match(await text('.code-head'), new RegExp(name + '\\.'))
@@ -98,22 +187,52 @@ try {
     await click('[data-act=reset]')
     console.log(name, 'passed')
   }
-  await click('.help')
+  await click('#about')
   await close()
   await click('a[href="#proofs"]')
-  await page.locator('.entry').first().waitFor()
+  await page.locator('.proof-row').first().waitFor()
   await snapshot('proofs')
-  assert.equal(await page.locator('.entry').count(), 5)
+  assert.equal(await page.locator('.lemmas button').count(), 31)
   await click('a[href="#sources"]')
-  await page.locator('.books').waitFor()
-  await snapshot('sources')
-  await click('[data-select="4"]')
+  await page.locator('.sources').waitFor()
+  assert.ok((await page.locator('.source-row').count()) > 30)
+  await page.fill('#query', 'Hayek')
+  assert.ok((await page.locator('.source-row').count()) > 0)
+  await navigate('simulator/rothbard')
   await page.locator('#slider').waitFor()
   assert.match(await text('#model-title'), /Price Ceilings/)
   for (const width of [320, 390, 768, 990, 1024, 1211, 1440]) {
     await page.setViewportSize({ width, height: 844 })
+    for (const route of [
+      'library',
+      'simulator/cycle',
+      'read/roads',
+      'read/cybersyn',
+      'proofs',
+      'sources',
+    ]) {
+      await navigate(route)
+      assert.ok(
+        await page.evaluate(() => document.body.scrollWidth <= innerWidth + 1),
+        route + ' overflow at ' + width,
+      )
+      if (route === 'simulator/cycle') {
+        assert.ok(
+          await page.evaluate(() => {
+            const measure = document.querySelector('.measures.lower').getBoundingClientRect()
+            return [...document.querySelectorAll('#timeline text')].every((el) => {
+              const r = el.getBoundingClientRect()
+              return r.bottom <= measure.top || r.top >= measure.bottom
+            })
+          }),
+          'Second legend overlaps at ' + width,
+        )
+      }
+    }
+    await navigate('simulator/menger')
     for (let i = 0; i < 5; i++) {
       await page.locator(`[data-select="${i}"]`).evaluate((el) => el.click())
+      await page.waitForSelector(`[data-select="${i}"][aria-pressed=true]`)
       await page.evaluate(
         () => new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r))),
       )

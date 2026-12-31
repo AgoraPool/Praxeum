@@ -1,0 +1,114 @@
+import { $, icon, esc, seal, math } from '../shared/ui'
+import { models } from '../simulators/models'
+import { showCode, modal } from './reference'
+import { hero } from '../library/catalog'
+import meta from '../verified/audit.json'
+
+const audit: Record<string, string[]> = meta.audit
+export const capsules: Record<string, { name: string; title: string; result: string; formula: string }> =
+  {
+    roads: {
+      name: 'toll_break_even',
+      title: 'How many tolls pay the bill?',
+      result:
+        'At a fixed positive toll, annual toll revenue covers cost precisely when paid crossings reach the cost divided by the toll, rounded up. This calculation leaves demand open.',
+      formula: String.raw`q\ \geq\ \left\lceil C/t\right\rceil`,
+    },
+    ip: {
+      name: 'contract_counterexample',
+      title: 'Can one promise bind a stranger?',
+      result:
+        'A counterexample with two people satisfies the rule that all signatories are bound while leaving a non-signatory free. A general restriction needs an additional premise, for example a statute.',
+      formula: String.raw`(\forall x,\ A(x)\to R(x))\not\Rightarrow\forall x,\ R(x)`,
+    },
+    calculation: {
+      name: 'bridge_reversal',
+      title: 'When does the cheaper design change?',
+      result:
+        'Design A uses two extra beams and saves two hours. If the beam price rises from below the hourly wage to above it, the cheaper design switches from A to B.',
+      formula: String.raw`A-B=2(p_{\rm steel}-w)`,
+    },
+  }
+const names = Object.keys(audit)
+export function inspect(theorem: string) {
+  if (!Object.hasOwn(audit, theorem)) return
+  const module = theorem.split('.')[0]
+  modal(
+    'proof',
+    'Lean proof',
+    `<div class="proof-select">
+      <label for="file">Theorem</label><div class="field"><select id="theorem">${names
+        .filter((n) => n.startsWith(module + '.'))
+        .map(
+          (n) => `<option value="${n}" ${n === theorem ? 'selected' : ''}>${n.split('.')[1]}</option>`,
+        )
+        .join('')}</select>${icon('ChevronDown', 16)}</div>
+      ${seal}</div><input hidden id="file" value="${module}"/>
+      <div id="code-view" data-theorem="${theorem}"></div>
+      <details class="audit"><summary>Verification details</summary>
+      <p>${esc(meta.version)}. Trust level 0. No unfinished proofs or custom axioms.</p>
+      <p id="deps"></p><p>Source SHA-256</p><code>${meta.sourceHash}</code></details>`,
+  )
+  const select = $('#theorem') as HTMLSelectElement
+  const update = () => {
+    $('#code-view').dataset.theorem = select.value
+    $('#deps').textContent =
+      'Standard foundations used by this theorem — ' + (audit[select.value].join(', ') || 'none')
+    showCode()
+  }
+  select.onchange = update
+  update()
+}
+export function capsule(id: string) {
+  const c = capsules[id]
+  if (!c) return ''
+  return `<aside class="capsule"><div>${seal}</div><h3>${c.title}</h3>
+    <p>${c.result}</p><div class="formula">${math(c.formula)}</div>
+    <button class="action" data-theorem-id="Institutions.${c.name}">${icon('CodeXml')}Inspect the proof</button></aside>`
+}
+
+export function showProofs() {
+  const groups = [
+    {
+      title: 'Austrian Business Cycle Theory',
+      module: 'Cycle',
+      url: '#simulator/cycle',
+      summary:
+        'Rate compression, commitments beyond sustainable funding, and the conditions for abandonment at rollover.',
+    },
+    ...models.map((m) => ({
+      title: m.title,
+      module: m.module,
+      url: '#simulator/' + m.id,
+      summary: m.claim,
+    })),
+    ...Object.entries(capsules).map(([id, c]) => ({
+      title: c.title,
+      module: 'Institutions',
+      url: '#read/' + id,
+      summary: c.result,
+      proof: c.name,
+    })),
+  ]
+  $('#main').innerHTML =
+    hero(
+      'Lean proofs',
+      `${names.length} theorems checked in Lean 4. Each result depends on the assumptions in its model.`,
+    ) +
+    `<div class="wrap page proof-list">
+    <details class="methods"><summary>What does verification mean?</summary>
+       <p>Lean checks each proof against its statement. The build rejects warnings, unfinished proofs and dependencies beyond Lean’s standard foundations. The charts use values computed in Lean. Browser rendering and written interpretations are separate from this check.</p>
+       <p>The historical claims, ethical premises and economic assumptions are open to debate. Select a theorem to see the definitions, hypotheses, proof, and audit details.</p></details>
+    ${groups
+      .map((g) => {
+        const list = names.filter((n) => {
+          const [mod, id] = n.split('.')
+          if (g.module === 'Institutions' && 'proof' in g)
+            return id === g.proof || (g.proof === 'bridge_reversal' && id === 'bridge_comparison')
+          return mod === g.module || (g.module === 'Marginal' && mod === 'Examples')
+        })
+        return `<article class="panel proof-row"><div><h2>${g.title}</h2><p>${g.summary}</p><a class="read-link" href="${g.url}">${g.module === 'Institutions' ? 'Read the argument' : 'Open simulator'} ${icon('ArrowRight', 15)}</a></div>
+       <div class="lemmas">${list.map((n) => `<button data-theorem-id="${n}">${icon('CodeXml', 16)}${n.split('.')[1]}${icon('ArrowUpRight', 14)}</button>`).join('')}</div></article>`
+      })
+      .join('')}</div>`
+}
