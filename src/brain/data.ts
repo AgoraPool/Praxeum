@@ -1,11 +1,13 @@
-import { rightsNotes } from './rights'
-import { planning } from './planning'
-import { institutionNotes } from './institutions'
-import { historyNotes } from './history'
-import { empirical } from './empirical'
-import { cospaia } from './cospaia'
-import { iceland } from './iceland'
-import type { Note } from './types'
+import { provisionEvidence, provisionNotes } from './provision.ts'
+import { rightsNotes } from './rights.ts'
+import { planning } from './planning.ts'
+import { institutionNotes } from './institutions.ts'
+import { historyNotes } from './history.ts'
+import { empirical } from './empirical.ts'
+import { cospaia } from './cospaia.ts'
+import { iceland } from './iceland.ts'
+import type { Article } from '../library/types.ts'
+import type { Note } from './types.ts'
 
 const first = [
   'calculation',
@@ -21,18 +23,49 @@ const first = [
   'cospaia',
 ]
 const priority = (n: Note) => (first.includes(n.id) ? first.indexOf(n.id) : first.length)
-export const notes = [...planning, ...rightsNotes, ...institutionNotes, ...historyNotes].sort(
-  (a, b) => priority(a) - priority(b),
-)
-export const evidence = [...empirical, ...cospaia, ...iceland]
+export const builtinNotes = [
+  ...planning,
+  ...rightsNotes,
+  ...institutionNotes,
+  ...provisionNotes,
+  ...historyNotes,
+].sort((a, b) => priority(a) - priority(b))
+// Keep static nodes immutable. Signed questions live in their own namespace so a
+// new article can add links to the graph without replacing an editorial note.
+export const notes: Note[] = [...builtinNotes]
+export function syncArticleNotes(articles: Article[]) {
+  const added: Note[] = []
+  for (const a of articles) {
+    if (!a.brain) continue
+    const next: Note['next'] = []
+    for (const id of new Set(a.notes)) {
+      const target = builtinNotes.find((n) => n.id === id)
+      if (target) next.push([target.id, target.title])
+    }
+    if (!next.length) continue
+    added.push({
+      ...a.brain,
+      id: 'article-' + a.id,
+      article: a.id,
+      topic: a.topic,
+      level: a.level,
+      tags: a.tags.length ? a.tags : [a.topic],
+      readings: [a.id],
+      next,
+    })
+  }
+  notes.splice(0, notes.length, ...added, ...builtinNotes)
+}
+export const evidence = [...empirical, ...provisionEvidence, ...cospaia, ...iceland]
 export const findNote = (id: string) => notes.find((n) => n.id === id)
 export const noteFields = (n: Note) => [n.claim, n.objection, n.reply, n.limit]
 export function outgoing(n: Note) {
   const links = new Set(n.next.map(([id]) => id))
-  for (const match of noteFields(n)
-    .join(' ')
-    .matchAll(/\[\[([a-z-]+)\|/g))
-    links.add(match[1])
-  return [...links].map((id) => findNote(id)!)
+  if (!n.article)
+    for (const match of noteFields(n)
+      .join(' ')
+      .matchAll(/\[\[([a-z-]+)\|/g))
+      links.add(match[1])
+  return [...links].map(findNote).filter((n): n is Note => !!n)
 }
 export const incoming = (n: Note) => notes.filter((other) => outgoing(other).includes(n))

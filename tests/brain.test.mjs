@@ -1,21 +1,22 @@
 import assert from 'node:assert/strict'
 import test from 'node:test'
 import { articles } from './repository.mjs'
-import { rightsNotes } from '../src/brain/rights.ts'
-import { institutionNotes } from '../src/brain/institutions.ts'
-import { planning } from '../src/brain/planning.ts'
-import { historyNotes } from '../src/brain/history.ts'
-import { cospaia } from '../src/brain/cospaia.ts'
-import { iceland } from '../src/brain/iceland.ts'
-import { empirical } from '../src/brain/empirical.ts'
+import { builtinNotes as notes, evidence } from '../src/brain/data.ts'
 import { levels, topics } from '../src/library/types.ts'
 import metadata from '../src/verified/audit.json' with { type: 'json' }
 
-const notes = [...rightsNotes, ...institutionNotes, ...planning, ...historyNotes]
-const evidence = [...cospaia, ...iceland, ...empirical]
 const noteIds = new Set(notes.map((note) => note.id))
 const readings = new Set(articles.map((article) => article.id))
-const simulators = new Set(['ecp', 'cycle', 'menger', 'bohm-bawerk', 'mises', 'hayek', 'rothbard'])
+const simulators = new Set([
+  'ecp',
+  'road-funding',
+  'cycle',
+  'menger',
+  'bohm-bawerk',
+  'mises',
+  'hayek',
+  'rothbard',
+])
 
 test('article links target existing Brain questions', () => {
   for (const article of articles)

@@ -1,6 +1,7 @@
 import { $, esc, icon } from '../shared/ui'
 import { notes, evidence, noteFields } from './data'
 import { articles, catalog, entryUrl, normalize, tokens } from '../library/catalog'
+import { debates } from './debates'
 import { modal, dialog } from '../proofs/reference'
 
 function entries() {
@@ -11,6 +12,13 @@ function entries() {
       kind: 'Note',
       tags: [n.id, ...n.tags, n.topic].join(' '),
       body: noteFields(n).join(' '),
+    })),
+    ...debates.map((d) => ({
+      title: d.title,
+      url: '#debate/' + d.id,
+      kind: 'Debate',
+      tags: ['guided debates', d.id, d.level, ...d.cases.map((c) => c.label)].join(' '),
+      body: d.summary,
     })),
     ...catalog.map((c) => ({
       title: c.title,

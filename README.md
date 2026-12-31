@@ -1,14 +1,15 @@
 # Ancap Brain · Praxeum
 
-Explore a question about Austrian economics, libertarian ethics, law or political philosophy. Follow an objection to the next argument, inspect its sources, run a simulation or read the underlying Lean proof. The bundled collection includes 32 linked questions, 19 readings, 17 evidence records, seven simulations and 46 checked theorems.
+Explore a question about Austrian economics, libertarian ethics, law or political philosophy. Follow an objection to the next argument, inspect its sources, run a simulation or read the underlying Lean proof. The bundled collection includes 38 linked questions, 20 readings, 21 evidence records, eight simulations and 52 checked theorems.
 
-[Edit the articles](content/articles/) · [Authoring guide](content/README.md) · [Nostr protocol](docs/NOSTR.md) · [Lean sources](Economics/) · [Rebuild and verify](#rebuild-and-verify)
+[Guided debates](#guided-debates) · [Road funding](#voluntary-road-funding) · [Edit the articles](content/articles/) · [Authoring guide](content/README.md) · [Nostr protocol](docs/NOSTR.md) · [Lean sources](Economics/) · [Rebuild and verify](#rebuild-and-verify)
 
 ## Publish an article
 
 | Goal | How |
 | --- | --- |
 | Write or edit a live article | Open the unlisted `#studio` route in the running app. Choose an article or start a draft. Preview, then sign with a NIP-07 browser extension. |
+| Publish a question | Expand **Brain questions** in the studio, choose a linked question and add a claim, objection, reply and limit. The question and article share one signed revision. |
 | Edit from GitHub | Add or edit [a Markdown file](content/articles/) and rebuild. The [authoring guide](content/README.md) includes a ready-to-copy example. |
 | Keep a backup | Use **Download .md** in the studio and commit the file under `content/articles/`. |
 | Discuss a claim | Open a reading such as `#read/roads`. A Nostr signer can post a public kind 1088 comment under it. |
@@ -28,6 +29,31 @@ npm run dev
 
 Open [the app](http://localhost:3000/) or [the studio](http://localhost:3000/#studio). Run `npm run check:content` to validate the collection. Run `npm run build:ui` for a self-contained `dist/index.html`. Serve that file over HTTPS to use a browser signer. The downloaded source archive also contains a standalone copy called `Praxeum.html`.
 
+## Guided debates
+
+Open `#debates` for six debates with 25 short cases. Each asks what follows from a specific example. Compare several answers, open the supporting note, check a historical record or run a model. Each debate ends with a review of your choices and a question the examples leave open.
+
+| Debate | Example |
+| --- | --- |
+| [Roads](http://localhost:3000/#debate/roads/pivotal-pledge) | Does your pledge decide the outcome? |
+| [Planning](http://localhost:3000/#debate/planning/walmart) | Which outside prices does a large firm use? |
+| [Political authority](http://localhost:3000/#debate/authority/consent) | Does a vote against demolition grant a town authority? |
+| [Labor](http://localhost:3000/#debate/work/exploitation) | Does paying the full wage answer Marx? |
+| [Intellectual property](http://localhost:3000/#debate/ideas/ip) | Can a confidentiality agreement bind an independent inventor? |
+| [Historical evidence](http://localhost:3000/#debate/history/iceland) | What did a free farmer have the right to leave? |
+
+These links open the local development server. To share a case on your own site, use **Copy link**. The address identifies the case. Your choices stay in local browser storage when available. Choose **Start over** on the review page to clear the answers for that debate.
+
+## Voluntary road funding
+
+Open `#simulator/road-funding`. Ten households share an $800 repair bill. Set the other nine households’ pledges, a sponsor’s fixed commitment and the value of the repair to you. Choose between passing and pledging $100. Nobody pays if total promises fall short. Above the target, surplus goes into a reserve that has no additional value in this exercise.
+
+**Copy scenario** preserves the settings in a link. For example, `#simulator/road-funding/7-0-150-1` means seven other signers, a $0 sponsor contribution, a $150 personal value and a decision to pledge. At those settings you gain $50. Switch to eight other signers and passing gives you the repair for free.
+
+In a separate simultaneous game with no sponsor and ten identical $150 valuations, each player can reconsider while the other nine hold their actions fixed. Zero through six pledges are weak Nash equilibria. Adding one pledge still leaves the project unfunded. Eight pledges form a strict equilibrium. At seven, a passer can gain by joining. At nine or ten, a signer can gain by leaving. [Roads.lean](Economics/Roads.lean) checks these claims and the individual incentives. The tests enumerate all 650 scenarios, 1,300 individual decisions and 1,024 possible simultaneous profiles.
+
+Read [Can a contract solve the free rider problem?](content/articles/assurance-contracts.md) for a different contract with a failure bonus, laboratory results, land assembly and access rights. The model establishes no claim about how often communities can raise money or which arrangements are just.
+
 ## Start with an objection
 
 The landing page and `#brain` show the question index. Use **Ctrl K**, **⌘ K** or **/** for search across the collection. Open a note, choose a follow-up objection or follow a linked premise. **Map connections** shows questions that lead into the current note and the arguments it leads to. You can bookmark notes locally or copy a link with the chain icon. People opening a private preview need access to it. An offline link needs the same HTML file available locally.
@@ -35,7 +61,7 @@ The landing page and `#brain` show the question index. Use **Ctrl K**, **⌘ K**
 - Start with `#note/ancap` for the argument about political authority and consent.
 - Try `#map/calculation` to trace the argument about economic calculation. The map shows cross-references, including disagreements. Edges do not mean logical entailment.
 - Explore `#note/walmart`, `#note/cybersyn` and `#note/market-socialism` for three different responses to the calculation challenge.
-- Open `#archive` for empirical observations and primary materials. The three charts offer CSV downloads with units, locators, source URLs and caveats. The records on Cospaia include an 1892 history and documents reproduced in that edition. Those on the Icelandic Commonwealth distinguish early accounts and legal excerpts from modern interpretations. The source buttons open external editions or bibliographic records. Source notes and local data work offline.
+- Open `#archive` for empirical observations and primary materials. The four charts offer CSV downloads with units, locators, source URLs and caveats. The records on Cospaia include an 1892 history and documents reproduced in that edition. Those on the Icelandic Commonwealth distinguish early accounts and legal excerpts from modern interpretations. The source buttons open external editions or bibliographic records. Source notes and local data work offline.
 
 ## Explore the library
 
@@ -119,7 +145,7 @@ npm run check
 
 - `npm run check` runs the full build, model and protocol tests, then both browser suites.
 - `lake build` checks the Lean library independently of the web app.
-- `npm run proofs` checks each module at trust level 0 with warnings as errors, checks the output of `#print axioms` for all 46 theorems, and regenerates [the audit](src/verified/audit.json) and [the tables](src/verified/tables.json). Only Lean's standard foundations `propext`, `Quot.sound` and `Classical.choice` are permitted by the audit.
+- `npm run proofs` checks each module at trust level 0 with warnings as errors, checks the output of `#print axioms` for all 52 public theorems, and regenerates [the audit](src/verified/audit.json) and [the tables](src/verified/tables.json). Only Lean's standard foundations `propext`, `Quot.sound` and `Classical.choice` are permitted by the audit.
 - `npm run build` runs the proof step, type checks the interface and emits a single self-contained `dist/index.html`. This is the file distributed as `Praxeum.html`.
 - `npm test` independently checks 19,119 entries in the five original grids and 9,477 quarterly observations in 729 business cycle paths. The calculation tests enumerate 2,025 feasible allocations, 1,215 quote comparisons and 810 feedback paths across 405 scenarios. It also checks the Lean source digest, version, theorem audit, article citation mappings, and related links. Some grid rows are reserved for indexing.
 - `npm run test:ui` needs Chromium at `/usr/bin/chromium` or the path set in `CHROMIUM`. Playwright serves the built artifact offline and simulates a Nostr relay. The second suite tests publishing, editing, withdrawing and commenting with disposable signers. Set `APP_URL` for the first suite to test an existing server.
@@ -127,11 +153,11 @@ npm run check
 
 ## Project structure
 
-- `src/brain/` contains the question network and evidence archive. The `Note` type defines a claim, objection, reply, limit and follow-up questions. Use `[[id|linked phrase]]` in text. Register new notes in `data.ts`, the topic lists in `brain.ts` and the integrity tests. Backlinks are computed automatically.
+- `src/brain/` contains the question network and evidence archive. The `Note` type defines a claim, objection, reply, limit and follow-up questions. Use `[[id|linked phrase]]` in text. Register new notes in `data.ts`, the topic lists in `brain.ts` and the integrity tests. Backlinks are computed automatically. The studio can publish new questions linked to built-in notes. [debates.ts](src/brain/debates.ts) defines the cases, answer explanations and reference IDs.
 - Add papers, statistical series or historical materials as `Evidence` records in `src/brain/`. Include the source URL, author, year, page or table, interpretation, limits and question IDs. An optional series is an ordered list of pairs with a label and nonnegative value in a shared unit. Keep transcriptions and translations identified, and use links for external works without redistribution rights.
 - `content/articles/` holds the editable Markdown collection. `src/library/` provides the catalog, search, filters, saved items and reader.
 - `src/nostr/` contains the article parser, relay connection, signature checks, event handling, authoring studio and public comments.
-- `src/simulators/` contains the five single-chart presentations, the two-chart cycle view, the calculation experiment and explanatory text. All model functions and mathematical proofs are in Lean.
+- `src/simulators/` contains the five single-chart presentations, the two-chart cycle view, the calculation experiment, the neighborhood funding game and explanatory text. All model functions and mathematical proofs are in Lean.
 - `src/proofs/` renders the theorem index, source viewer and verification details. `src/verified/` contains the generated data and audit.
 - `scripts/assets.mjs` encodes the original illustrations for the browser. The production bundler includes code, fonts, charts and pictures in one HTML file.
 

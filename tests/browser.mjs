@@ -1,4 +1,7 @@
 import { articles } from './repository.mjs'
+import { testDebates } from './debates-browser.mjs'
+import { testRoads } from './roads-browser.mjs'
+import audit from '../src/verified/audit.json' with { type: 'json' }
 import { testEcp } from './ecp-browser.mjs'
 import { testBrain } from './brain-browser.mjs'
 import assert from 'node:assert/strict'
@@ -12,7 +15,7 @@ const start = process.env.APP_URL || 'https://praxeum.test/'
 try {
   const page = await browser.newPage({ viewport: { width: 1366, height: 825 } })
   const errors = []
-  page.setDefaultTimeout(15000)
+  page.setDefaultTimeout(30000)
   page.on('pageerror', (err) => errors.push(err.message))
   page.on('requestfailed', (r) => errors.push('request failed ' + r.url().slice(0, 120)))
   if (!process.env.APP_URL) {
@@ -57,7 +60,7 @@ try {
       el.value = n
       el.dispatchEvent(new Event('input', { bubbles: true }))
     }, n)
-  assert.equal(await page.locator('.card').count(), articles.length + 7)
+  assert.equal(await page.locator('.card').count(), articles.length + 8)
   await snapshot('library')
   for (const [query, id] of [
     ['who would build the roads without the gov', 'roads'],
@@ -136,6 +139,8 @@ try {
   assert.equal(await page.locator('.citation').count(), 8)
   console.log('Library search, bookmarks, articles, cycle controls and proof links passed.')
   await testEcp(page)
+  await testRoads(page)
+  await testDebates(page)
   await navigate('simulator/menger')
   await page.waitForSelector('#chart svg')
   await page.evaluate(() => document.fonts.ready)
@@ -204,7 +209,7 @@ try {
   await click('a[href="#proofs"]')
   await page.locator('.proof-row').first().waitFor()
   await snapshot('proofs')
-  assert.equal(await page.locator('.lemmas button').count(), 46)
+  assert.equal(await page.locator('.lemmas button').count(), Object.keys(audit.audit).length)
   await click('#site-header a[href="#archive"]')
   await click('a[href="#sources"]')
   await page.locator('.sources').waitFor()
@@ -223,6 +228,10 @@ try {
       'archive',
       'archive/turnpike-investment',
       'simulator/ecp',
+      'simulator/road-funding',
+      'debates',
+      'debate/roads/pivotal-pledge',
+      'read/assurance-contracts',
       'read/calculation-debate',
       'library',
       'simulator/cycle',

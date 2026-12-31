@@ -1,13 +1,22 @@
 import { compareEvents, validateEvent, verifyEvent } from 'nostr-tools/pure'
 import type { Event, EventTemplate } from 'nostr-tools/pure'
-import { articleBody, isArticleId, parseBody } from './article.ts'
+import { articleBody, brainFields, isArticleId, parseBody, parseBrain } from './article.ts'
 import type { Article } from '../library/types.ts'
 
 export const ARTICLE = 30023
 export const COMMENT = 1088
 export const DELETE = 5
 export const SITE = 'ancap-brain'
-const reserved = new Set(['ecp', 'cycle', 'menger', 'bohm-bawerk', 'mises', 'hayek', 'rothbard'])
+const reserved = new Set([
+  'ecp',
+  'cycle',
+  'road-funding',
+  'menger',
+  'bohm-bawerk',
+  'mises',
+  'hayek',
+  'rothbard',
+])
 export function validSlug(s: string) {
   return isArticleId(s) && !reserved.has(s)
 }
@@ -62,6 +71,9 @@ export function asArticle(event: Event): Article | undefined {
     .filter((t) => t[0] === 'source')
     .map(([, url, title, author, year, note]) => ({ url, title, author, year, note }))
   const notes = values(event, 'question')
+  const questions = event.tags.filter(([key]) => key === 'brain')
+  if (questions.length > 1 || (questions.length && questions[0].length !== 6)) return
+  const [, title, claim, objection, reply, limit] = questions[0] ?? []
   return parseBody(
     id,
     {
@@ -74,6 +86,7 @@ export function asArticle(event: Event): Article | undefined {
       related: values(event, 'related'),
       sources,
       ...(notes.length ? { notes } : {}),
+      ...(questions.length ? { brain: { title, claim, objection, reply, limit } } : {}),
     },
     event.content,
   )
@@ -82,6 +95,7 @@ export function asArticle(event: Event): Article | undefined {
 export function articleTemplate(a: Article, previous?: Event, now = seconds()): EventTemplate {
   if (!validSlug(a.id)) throw new Error('Choose a unique article slug, such as private-roads.')
   const published = previous && tag(previous, 'published_at')
+  const brain = a.brain === undefined ? undefined : parseBrain(a.brain, a.notes)
   return {
     kind: ARTICLE,
     created_at: Math.max(now, (previous?.created_at ?? 0) + 1),
@@ -98,6 +112,7 @@ export function articleTemplate(a: Article, previous?: Event, now = seconds()): 
       ...a.tags.filter((t) => t !== SITE).map((t) => ['t', t]),
       ...a.related.map((r) => ['related', r]),
       ...(a.notes ?? []).map((n) => ['question', n]),
+      ...(brain ? [['brain', ...brainFields.map((field) => brain[field])]] : []),
       ...a.sources.map((s) => ['source', s.url, s.title, s.author, s.year, s.note]),
     ],
   }

@@ -849,3 +849,23 @@
     padding-right: 24px;
   }
 }
+.node-origin {
+  display: inline-flex;
+  align-items: center;
+  font-size: 13px;
+  font-weight: 550;
+  color: var(--gold);
+  gap: 7px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+.cortex :is(article, .node-tag, .question strong, .map-side, .node-links a, .tag-index h1) {
+  overflow-wrap: anywhere;
+}
+.question-unavailable p {
+  margin: 20px 0;
+  color: var(--quiet);
+}
+.question-unavailable [data-nostr-status] {
+  color: var(--quiet);
+}

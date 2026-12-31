@@ -145,6 +145,12 @@ kind: Argument
 tags: [materials, bids]
 notes: [roads]
 related: [roads]
+brain:
+  title: Can tolls pay for a bridge?
+  claim: A toll can cover the cost if enough people cross.
+  objection: Drivers might take a detour.
+  reply: Rush hour commuters may pay to save time.
+  limit: Traffic forecasts can be wrong.
 sources:
   - author: A. Reader
     title: Materials
@@ -170,6 +176,8 @@ The bridge needs two lots. [1]
   })
   await page.waitForFunction(() => document.querySelector('#editor-id').value === 'bridge-bids')
   assert.equal(await page.inputValue('#editor-title'), 'Bids for a bridge')
+  assert.ok(await page.isChecked('#editor-attach'))
+  assert.equal(await page.inputValue('#editor-brain-title'), 'Can tolls pay for a bridge?')
   const [download] = await Promise.all([
     page.waitForEvent('download'),
     page.click('#editor-download'),
@@ -193,6 +201,8 @@ The bridge needs two lots. [1]
   assert.match(await page.innerText('#editor-status'), /restored/i)
   assert.equal(await page.inputValue('#editor-body'), edited)
   assert.equal(await page.inputValue('#editor-id'), 'bridge-bids')
+  assert.ok(await page.isVisible('#editor-brain-limit'))
+  assert.equal(await page.inputValue('#editor-brain-limit'), 'Traffic forecasts can be wrong.')
   assert.equal(await page.inputValue('[data-ref="year"]'), '2020')
   await discard()
   await navigate('library')
@@ -200,32 +210,88 @@ The bridge needs two lots. [1]
   for (const field of ['title', 'id', 'body'])
     assert.equal(await page.inputValue('#editor-' + field), '')
   assert.equal(await page.locator('.source-form').count(), 0)
+  assert.ok(!(await page.isChecked('#editor-attach')))
 
   const title = 'The price of steel'
   const body = 'Two buyers share a fixed supply.\n\n## Bids\n\nA railway bids for one lot.'
   await page.fill('#editor-title', title)
   await page.fill('#editor-id', slug)
   await page.fill('#editor-body', body)
+  await page.click('#editor-brain summary')
+  await page.check('#editor-attach')
+  const question = {
+    title: 'What else could we build with this steel?',
+    claim: 'A rail order can displace a bridge order.',
+    objection: 'A steel mill could just increase output.',
+    reply: 'The mill may be working at capacity this month.',
+    limit: 'Capacity can change over time.',
+  }
+  for (const [field, value] of Object.entries(question))
+    await page.fill('#editor-brain-' + field, value)
+  await page.click('#editor-preview')
+  assert.match(await page.innerText('#editor-status'), /at least one existing question/)
+  await page.selectOption('#editor-question', 'calculation')
+  await page.selectOption('#editor-question', 'roads')
+  assert.equal(await page.inputValue('#editor-notes'), 'calculation, roads')
+  await page.uncheck('#editor-attach')
+  await page.click('#editor-preview')
+  assert.equal(await page.locator('.question-preview').count(), 0)
+  await page.click('#editor-write')
+  await page.check('#editor-attach')
   await page.click('#editor-preview')
   assert.match(await page.innerText('#studio-preview'), /A railway bids for one lot/)
+  const preview = await page.innerText('.question-preview')
+  for (const line of Object.values(question)) assert.ok(preview.includes(line))
+  assert.equal(await page.locator('.question-preview a').count(), 2)
   await page.click('#editor-write')
   assert.equal(signerCalls, 0, 'Reading and drafting must not request the signer')
   const first = await submit(30023)
   assert.equal(tag(first, 'd'), slug)
   assert.equal(tag(first, 'title'), title)
+  assert.deepEqual(
+    first.tags.find(([name]) => name === 'brain'),
+    ['brain', ...Object.values(question)],
+  )
+  assert.ok(hasTag(first, 'question', 'calculation') && hasTag(first, 'question', 'roads'))
   assert.match(first.content, /A railway bids for one lot/)
 
-  await read(slug)
+  const questionId = 'article-' + slug
+  const questionLink = `a[href="#note/${questionId}"]`
+  await navigate('brain')
+  await page.locator('#question-list ' + questionLink).click()
+  await page.waitForSelector('.node-page')
+  assert.equal(await page.innerText('.node-page h1'), question.title)
+  for (const line of Object.values(question))
+    assert.ok((await page.innerText('.node-page')).includes(line))
+  await noEditor()
+  await page.locator(`a[href="#map/${questionId}"]`).click()
+  await page.waitForSelector('#map-center')
+  assert.equal(await page.innerText('#map-center h2'), question.title)
+  for (const linked of ['calculation', 'roads'])
+    await page.locator(`.map-link[href="#map/${linked}"]`).waitFor()
+  await page.locator('#map-center ' + questionLink).click()
+  await page.locator(`.node-page a[href="#read/${slug}"]`).first().click()
+  await page.waitForSelector(`#comments[data-slug="${slug}"]`)
+  await noEditor()
   assert.equal(await page.innerText('.reader h1'), title)
   assert.equal(
     await page.locator('.nostr-signature code').first().textContent(),
     npubEncode(first.pubkey),
   )
+  await page
+    .locator('.reader ' + questionLink)
+    .first()
+    .click()
+  await page.waitForSelector('.node-page')
+  assert.equal(await page.innerText('.node-page h1'), question.title)
   await navigate('studio/' + slug)
+  assert.ok(await page.isChecked('#editor-attach'))
+  assert.equal(await page.inputValue('#editor-brain-claim'), question.claim)
   assert.match(await page.inputValue('#editor-body'), /A railway bids for one lot/)
   await page.fill('#editor-body', body.replace('one lot', 'three lots'))
   const update = await submit(30023)
   assert.equal(tag(update, 'd'), slug)
+  assert.equal(tag(update, 'brain'), question.title)
   assert.ok(update.created_at > first.created_at)
   assert.match(update.content, /three lots/)
 
@@ -345,10 +411,15 @@ The bridge needs two lots. [1]
   assert.equal(await card.count(), 0)
   await navigate('read/' + slug)
   assert.equal(await page.innerText('.reader h1'), 'Article unavailable')
+  await navigate('brain')
+  await page.waitForSelector('#question-list')
+  assert.equal(await page.locator('#question-list ' + questionLink).count(), 0)
+  await navigate('note/' + questionId)
+  await page.waitForSelector('.question-unavailable')
   await noEditor()
   assert.deepEqual(errors, [])
   console.log(
-    'Isolated draft round trip, signing, revisions, rejection, comments and withdrawal passed.',
+    'Isolated drafts, Brain questions, signing, revisions, rejection, comments and withdrawal passed.',
   )
 } finally {
   await browser.close()

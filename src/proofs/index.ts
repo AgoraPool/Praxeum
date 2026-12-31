@@ -5,30 +5,32 @@ import { hero } from '../library/catalog'
 import meta from '../verified/audit.json'
 
 const audit: Record<string, string[]> = meta.audit
-export const capsules: Record<string, { name: string; title: string; result: string; formula: string }> =
-  {
-    roads: {
-      name: 'toll_break_even',
-      title: 'How many tolls pay the bill?',
-      result:
-        'At a fixed positive toll, annual toll revenue covers cost precisely when paid crossings reach the cost divided by the toll, rounded up. This calculation leaves demand open.',
-      formula: String.raw`q\ \geq\ \left\lceil C/t\right\rceil`,
-    },
-    ip: {
-      name: 'contract_counterexample',
-      title: 'Can one promise bind a stranger?',
-      result:
-        'A counterexample with two people satisfies the rule that all signatories are bound while leaving a non-signatory free. A general restriction needs an additional premise, for example a statute.',
-      formula: String.raw`(\forall x,\ A(x)\to R(x))\not\Rightarrow\forall x,\ R(x)`,
-    },
-    calculation: {
-      name: 'bridge_reversal',
-      title: 'When does the cheaper design change?',
-      result:
-        'Design A uses two extra beams and saves two hours. If the beam price rises from below the hourly wage to above it, the cheaper design switches from A to B.',
-      formula: String.raw`A-B=2(p_{\rm steel}-w)`,
-    },
-  }
+export const capsules: Record<
+  string,
+  { name: string; title: string; result: string; formula: string }
+> = {
+  roads: {
+    name: 'toll_break_even',
+    title: 'How many tolls pay the bill?',
+    result:
+      'At a fixed positive toll, annual toll revenue covers cost precisely when paid crossings reach the cost divided by the toll, rounded up. This calculation leaves demand open.',
+    formula: String.raw`q\ \geq\ \left\lceil C/t\right\rceil`,
+  },
+  ip: {
+    name: 'contract_counterexample',
+    title: 'Can one promise bind a stranger?',
+    result:
+      'A counterexample with two people satisfies the rule that all signatories are bound while leaving a non-signatory free. A general restriction needs an additional premise, for example a statute.',
+    formula: String.raw`(\forall x,\ A(x)\to R(x))\not\Rightarrow\forall x,\ R(x)`,
+  },
+  calculation: {
+    name: 'bridge_reversal',
+    title: 'When does the cheaper design change?',
+    result:
+      'Design A uses two extra beams and saves two hours. If the beam price rises from below the hourly wage to above it, the cheaper design switches from A to B.',
+    formula: String.raw`A-B=2(p_{\rm steel}-w)`,
+  },
+}
 const names = Object.keys(audit)
 export function inspect(theorem: string) {
   if (!Object.hasOwn(audit, theorem)) return
@@ -40,7 +42,8 @@ export function inspect(theorem: string) {
       <label for="file">Theorem</label><div class="field"><select id="theorem">${names
         .filter((n) => n.startsWith(module + '.'))
         .map(
-          (n) => `<option value="${n}" ${n === theorem ? 'selected' : ''}>${n.split('.')[1]}</option>`,
+          (n) =>
+            `<option value="${n}" ${n === theorem ? 'selected' : ''}>${n.split('.')[1]}</option>`,
         )
         .join('')}</select>${icon('ChevronDown', 16)}</div>
       ${seal}</div><input hidden id="file" value="${module}"/>
@@ -89,6 +92,13 @@ export function showProofs() {
       url: '#simulator/cycle',
       summary:
         'Rate compression, commitments beyond sustainable funding, and the conditions for abandonment at rollover.',
+    },
+    {
+      title: 'Who pays for the road?',
+      module: 'Roads',
+      url: '#simulator/road-funding',
+      summary:
+        'How a refund changes the risk of pledging, when one household can tip a repair into funding and when it can ride for free.',
     },
     ...models.map((m) => ({
       title: m.title,

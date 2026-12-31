@@ -1,9 +1,14 @@
+import { builtinNotes } from '../src/brain/data.ts'
+import { articles } from './repository.mjs'
 import assert from 'node:assert/strict'
 export async function testBrain(page) {
   const click = (selector) => page.locator(selector).click()
   const wait = (selector) => page.locator(selector).first().waitFor()
   await wait('#brain-find')
-  assert.equal(await page.locator('.question').count(), 32)
+  assert.equal(
+    await page.locator('.question').count(),
+    builtinNotes.length + articles.filter((a) => a.brain).length,
+  )
   await click('[data-group="5"]')
   assert.equal(await page.locator('.question').count(), 2)
   await click('[data-group="0"]')

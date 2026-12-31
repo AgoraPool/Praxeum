@@ -13,4 +13,5 @@ export interface Note {
   readings: string[]
   simulator?: string
   proof?: string
+  article?: string
 }

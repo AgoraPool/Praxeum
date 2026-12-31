@@ -74,8 +74,44 @@ def economies : List (List (List Json)) :=
     (List.range 5).map fun e =>
       (List.range 9).map fun c => economy t e c
 
+/-- In each road scenario compare passing with making the fixed pledge.
+Include both sides of the threshold and the household's signed net benefit. -/
+def roadScenario (cost ticket neighbors seed value : Nat) : Json :=
+  let others := neighbors * ticket + seed
+  let choices := [0, ticket].map fun pledge =>
+    let total := others + pledge
+    Json.mkObj [
+      ("promised", toJson total),
+      ("built", toJson (decide (cost ≤ total))),
+      ("short", toJson (cost - total)),
+      ("reserve", toJson (total - cost)),
+      ("paid", toJson (Roads.release cost total pledge)),
+      ("net", toJson (Roads.net cost others value pledge))]
+  Json.mkObj [
+    ("gain", toJson (Roads.gain cost others value ticket)),
+    ("choices", toJson choices)]
+
+def roadRows : Json :=
+  let cost := 800
+  let ticket := 100
+  let seeds := (List.range 5).map (· * 100)
+  let values := (List.range 13).map (· * 25)
+  let rows := (List.range 10).map fun neighbors =>
+    seeds.map fun seed =>
+      values.map fun value => roadScenario cost ticket neighbors seed value
+  -- The separate, simultaneous game has eleven possible counts including all ten.
+  let equilibria := (List.range 11).map fun k =>
+    letI : Decidable (Roads.nash k) := by unfold Roads.nash; infer_instance
+    letI : Decidable (Roads.strictNash k) := by unfold Roads.strictNash; infer_instance
+    (decide (Roads.nash k), decide (Roads.strictNash k))
+  Json.mkObj [
+    ("cost", toJson cost), ("ticket", toJson ticket),
+    ("seeds", toJson seeds), ("values", toJson values), ("rows", toJson rows),
+    ("equilibria", toJson equilibria)]
+
 def main : IO Unit := do
   let data := Json.mkObj [
+    ("roads", roadRows),
     ("ecp", toJson economies),
     ("cycle", toJson cycleRows),
     ("goods", toJson ([Examples.water, Examples.grain, Examples.firewood].map useRows)),

@@ -1,3 +1,4 @@
+import { startRoads, stopRoads } from './simulators/roads'
 import { startEcp, stopEcp } from './simulators/ecp'
 import { startCycle, stopCycle } from './simulators/cycle'
 import './style.css'
@@ -14,7 +15,8 @@ import { showStudio, leaveStudio, refreshStudio } from './nostr/studio'
 import { refreshComments } from './nostr/comments'
 import { changeSaved } from './library/saved'
 
-import { brainHome, showMap, stopMap, showNote, topicIndex } from './brain/brain'
+import { brainHome, showMap, stopMap, showNote, topicIndex, missingQuestion } from './brain/brain'
+import { guideIndex, showDebate } from './brain/guide'
 import { findNote } from './brain/data'
 import { showArchive } from './brain/archive'
 import { openSearch } from './brain/search'
@@ -37,6 +39,7 @@ function header() {
       'About Praxeum',
       `<article class="manual">
     <h3>Follow an objection</h3><p>Open a note, choose a follow-up question or explore the map. A backlink shows where a question came up elsewhere. Use Ctrl K or ⌘ K for search. The Evidence archive connects historical records and research to specific arguments.</p><h3>A library of arguments</h3><p>Praxeum explores Austrian economics and libertarian ideas, including anarcho-capitalism. Authors within these traditions disagree. Each reading separates its case from the evidence and objections a reader can use to test it.</p>
+    <h3>Try a guided debate</h3><p>Choose a case from the Brain homepage. Test several answers and follow the evidence behind each one. The app remembers your choices locally when storage is available. A shared link includes only the case.</p>
     <h3>Find a question</h3><p>Press / to search by topic, author, or question. Try “roads”, “intellectual property”, “Walmart”, or “Cybersyn”. Filter by level or format. Save items with the bookmark icon. Your selections stay in this browser when local storage is available.</p>
     <h3>Read the sources</h3><p>Numbered citations point to the source notes below each reading. Articles are original educational syntheses. The paper format gives a longer research discussion. None of the site's own readings has been peer reviewed.</p>
     <h3>Read and comment on Nostr</h3><p>The library checks its configured relay for signed articles and public comments. Open a signed article’s byline to inspect its author and address. A NIP-07 browser extension can sign a comment with your account. The bundled readings and models work offline.</p>
@@ -57,11 +60,12 @@ function pageTitle() {
 
 function render() {
   stopMap()
+  stopRoads()
   stopModel()
   stopCycle()
   stopEcp()
   if (dialog.open) dialog.close()
-  const [route, id] = location.hash.slice(1).split('/')
+  const [route, id, step] = location.hash.slice(1).split('/')
   leaveStudio()
   if (route !== 'read') watchThread()
   // A link may be opened before the next batch of relay updates is painted.
@@ -82,8 +86,11 @@ function render() {
   document.body.classList.toggle('in-brain', current === 'brain')
   header()
   if (route === 'studio') showStudio(id)
+  else if (route === 'debates') guideIndex()
+  else if (route === 'debate') showDebate(id, step)
   else if (node && route === 'note') showNote(node)
   else if (node) showMap(node)
+  else if (route === 'map' || route === 'note') missingQuestion()
   else if (route === 'tag' && id) {
     try {
       topicIndex(decodeURIComponent(id))
@@ -95,6 +102,7 @@ function render() {
   else if (route === 'read') showReading(id)
   else if (idx >= 0) startModel(idx)
   else if (cycle) startCycle()
+  else if (route === 'simulator' && id === 'road-funding') startRoads(step)
   else if (route === 'simulator' && id === 'ecp') startEcp()
   else if (current === 'sources') bibliography()
   else if (current === 'proofs') showProofs()
@@ -128,9 +136,19 @@ window.addEventListener('nostr-content', (event) => {
       search.dispatchEvent(new Event('input'))
     }
   } else if (route === 'library' || route === 'saved') showCatalog(route)
-  else if (route === 'note') {
+  else if (route === 'note' || route === 'map') {
     const node = findNote(id)
-    if (node) showNote(node)
+    stopMap()
+    if (!node) missingQuestion()
+    else if (route === 'note') showNote(node)
+    else showMap(node)
+  } else if (!route || route === 'brain') brainHome()
+  else if (route === 'tag' && id) {
+    try {
+      topicIndex(decodeURIComponent(id))
+    } catch {
+      return
+    }
   } else return
   if (field?.id && !field.isConnected) {
     const next = document.getElementById(field.id) as HTMLTextAreaElement | HTMLInputElement | null

@@ -3,7 +3,16 @@ import test from 'node:test'
 import { formats, levels, topics } from '../src/library/types.ts'
 
 import { articles } from './repository.mjs'
-const simulators = ['ecp', 'cycle', 'menger', 'bohm-bawerk', 'mises', 'hayek', 'rothbard']
+const simulators = [
+  'ecp',
+  'road-funding',
+  'cycle',
+  'menger',
+  'bohm-bawerk',
+  'mises',
+  'hayek',
+  'rothbard',
+]
 const catalog = new Set([...simulators, ...articles.map((article) => article.id)])
 
 function nonempty(text, label) {

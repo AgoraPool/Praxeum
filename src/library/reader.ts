@@ -55,6 +55,7 @@ export function read(a: Article) {
       <h1>${esc(a.title)}</h1>
       ${provenance}
       <p class="lead">${annotated(a.answer)}</p>
+      ${['roads', 'public-goods', 'assurance-contracts'].includes(a.id) ? '<a class="action" href="#simulator/road-funding">Try the road funding simulator →</a>' : ''}
       ${a.id === 'cycle-paper' ? '<a class="action" href="#simulator/cycle">Run the business cycle model →</a>' : ''}
       ${['calculation-debate', 'calculation', 'cybersyn', 'walmart'].includes(a.id) ? '<a class="action" href="#simulator/ecp">Run the calculation experiment →</a>' : ''}
       ${a.sections.map((s, i) => `<section id="part-${i}"><h2>${esc(s.heading)}</h2>${s.paragraphs.map((p) => `<p>${annotated(p)}</p>`).join('')}</section>`).join('')}

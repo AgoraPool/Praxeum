@@ -124,6 +124,42 @@ test('IDs cannot escape the article directory or point at object internals', () 
   assert.throws(() => parse({ related: [slug] }))
 })
 
+test('a Brain question is optional, uses plain text and links only to existing questions', () => {
+  const brain = {
+    title: 'What can a higher bid tell us?',
+    claim: 'It makes another use of the steel visible.',
+    objection: 'A bid can miss harms to neighbors.',
+    reply: 'A damages claim may change what the bidder offers.',
+    limit: 'Some harms are difficult to measure.',
+  }
+  const notes = ['calculation', 'externalities']
+  const article = parse({ brain, notes })
+  const markdown = formatArticle(article)
+  assert.match(markdown, /^brain:/m)
+  assert.deepEqual(parseArticle(slug, markdown), article)
+  assert.deepEqual(article.brain, brain)
+  assert.equal(articleBody(article), 'A price can change.')
+  for (const invalid of [undefined, [], ['missing'], ['roads', 'missing'], ['roads', 'roads']])
+    assert.throws(() => parse({ brain, notes: invalid }), /question/i)
+  for (const field of Object.keys(brain)) {
+    for (const value of [
+      undefined,
+      ' ',
+      [],
+      '<b>Unsafe</b>',
+      '[[roads|trick]]',
+      '[link](#note/roads)',
+      'x'.repeat(field === 'title' ? 161 : 601),
+    ]) {
+      assert.throws(() => parse({ brain: { ...brain, [field]: value }, notes }))
+    }
+  }
+  assert.throws(() => parse({ brain: null, notes }))
+  const linkedOnly = parse({ notes })
+  assert.equal(linkedOnly.brain, undefined)
+  assert.doesNotMatch(formatArticle(linkedOnly), /^brain:/m)
+})
+
 test('reject malformed YAML, aliases, custom tags and incomplete prose', () => {
   for (const header of [
     'title: ',

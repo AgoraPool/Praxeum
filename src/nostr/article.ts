@@ -1,4 +1,5 @@
 import { parseDocument, stringify } from 'yaml'
+import { builtinNotes } from '../brain/data.ts'
 import { formats, levels, topics, type Article, type Source } from '../library/types.ts'
 
 // The filename (or NIP-23 d tag) supplies the ID. Only a title is required
@@ -13,7 +14,11 @@ export interface ArticleMetadata {
   related?: string[]
   sources?: Source[]
   notes?: string[]
+  brain?: Article['brain']
 }
+
+export const brainFields = ['title', 'claim', 'objection', 'reply', 'limit'] as const
+const questionIds = new Set(builtinNotes.map((n) => n.id))
 
 export function isArticleId(value: unknown): value is string {
   return (
@@ -67,6 +72,28 @@ function list<T>(value: unknown, field: string, validate: (item: unknown) => T):
   if (value === undefined) return []
   if (!Array.isArray(value)) throw new Error('Expected a list for ' + field)
   return Array.from(value, validate)
+}
+
+// Authors supply text only. Links come exclusively from the built-in IDs in notes.
+export function parseBrain(value: unknown, notes?: string[]): NonNullable<Article['brain']> {
+  const raw = record(value, 'Brain question')
+  if (!notes?.length)
+    throw new Error('Link the new Brain question to at least one existing question.')
+  if (notes.some((id) => !questionIds.has(id)))
+    throw new Error('Choose a built-in Brain question for each linked ID.')
+  if (new Set(notes).size !== notes.length)
+    throw new Error('Each linked Brain question ID should appear only once.')
+  const result = {} as NonNullable<Article['brain']>
+  for (const key of brainFields) {
+    const text = plain(raw[key], 'Brain ' + key).replace(/\s+/gu, ' ')
+    const max = key === 'title' ? 160 : 600
+    if (Array.from(text).length > max)
+      throw new Error(`Keep the Brain ${key} to ${max} characters or fewer.`)
+    if (/\[\[|\]\]|\]\s*\(|`|\*\*|__|^#{1,6} |[\u202a-\u202e\u2066-\u2069]/u.test(text))
+      throw new Error(`Use plain text in the Brain ${key}. Add links with the question picker.`)
+    result[key] = text
+  }
+  return result
 }
 
 function source(value: unknown): Source {
@@ -152,6 +179,7 @@ export function parseBody(id: string, metadata: ArticleMetadata, body: string): 
   if (kind === 'Simulator') throw new Error('A simulator is not an article')
   const related = list(data.related, 'related', slug)
   if (related.includes(id)) throw new Error('An article cannot link to itself')
+  const notes = list(data.notes, 'notes', slug)
   return {
     id,
     title,
@@ -162,7 +190,8 @@ export function parseBody(id: string, metadata: ArticleMetadata, body: string): 
     tags: list(data.tags, 'tags', (tag) => plain(tag, 'tag')),
     related,
     sources,
-    ...(data.notes === undefined ? {} : { notes: list(data.notes, 'notes', slug) }),
+    ...(data.notes === undefined ? {} : { notes }),
+    ...(data.brain === undefined ? {} : { brain: parseBrain(data.brain, notes) }),
     answer,
     sections,
   }
@@ -192,8 +221,8 @@ export function articleBody(article: Article): string {
 }
 
 export function formatArticle(article: Article): string {
-  const { title, topic, level, kind, summary, tags, related, sources, notes } = article
-  const metadata = { title, topic, level, kind, summary, tags, related, sources, notes }
+  const { title, topic, level, kind, summary, tags, related, sources, notes, brain } = article
+  const metadata = { title, topic, level, kind, summary, tags, related, sources, notes, brain }
   return (
     '---\n' +
     stringify(metadata, { lineWidth: 0, aliasDuplicateObjects: false }) +

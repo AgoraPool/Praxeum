@@ -15,9 +15,15 @@ To revise, select the existing article and keep the same Nostr account and slug.
 
 **Withdraw Nostr edition** requests deletion of the signed article. Only the original key can sign that request. Clients or other relays may retain a copy. A bundled copy becomes visible again if it exists. To remove an article from both places, also remove its file, update incoming links and rebuild the site.
 
+## Add a question to the Brain
+
+Expand **Brain questions** in the editor and select at least one related question. Enable **Include a new Brain question** and fill in the short answer, strongest objection, reply and limit. Preview the question alongside the article, then sign or download them together. Ordinary readings can still link to questions without adding one.
+
+A question inherits its article’s level, topic and tags. An article called `tin-prices.md` creates `#note/article-tin-prices` and `#map/article-tin-prices`. It appears in search, the question index and the backlinks of the questions you selected. The article and question follow the same revision and withdrawal rules, including any bundled fallback.
+
 ## Edit in GitHub
 
-Open [articles](articles/) and choose an existing file or create a new `.md` file. The filename without the extension is the slug. Use lowercase letters, digits and single hyphens, with at most 80 characters. The seven simulator IDs are reserved. Keep published filenames stable so bookmarks and discussions keep working.
+Open [articles](articles/) and choose an existing file or create a new `.md` file. The filename without the extension is the slug. Use lowercase letters, digits and single hyphens, with at most 80 characters. The eight simulator IDs are reserved. Keep published filenames stable so bookmarks and discussions keep working.
 
 For a new file named `tin-prices.md`, the following sample is ready to copy.
 
@@ -29,7 +35,13 @@ level: Beginner
 kind: Explainer
 tags: [Hayek, prices, knowledge]
 related: [calculation, hayek]
-notes: [calculation]
+notes: [calculation, knowledge]
+brain:
+  title: "Do I need to know why tin got scarce?"
+  claim: "A price increase gives buyers a reason to use less even before they know its cause."
+  objection: "If the cause is temporary, switching machinery today could waste money."
+  reply: "A buyer can first economize on uses that are cheap to change, then investigate before replacing equipment."
+  limit: "The price alone cannot tell the buyer how long the shortage will last."
 sources:
   - author: F. A. Hayek
     title: The Use of Knowledge in Society
@@ -55,6 +67,7 @@ Only `title` and a lead paragraph are required. The summary defaults to the firs
 | `tags` | Search terms. Reserve `ancap-brain` for the site tag. |
 | `related` | Other file slugs or simulator IDs. See [the catalog](../src/library/catalog.ts). |
 | `notes` | Question IDs from `#note/…`. These create links in both directions. |
+| `brain` | Optional question with five plain text fields. Use up to 160 characters for `title` and 600 for each other field. Link one or more distinct built-in IDs in `notes`. |
 | `sources` | Author, title, year, absolute HTTPS URL and a note identifying the relevant passage. Cite every listed source. |
 
 The reader supports lead text, headings, paragraphs and numeric citations. Embedded HTML is rejected. Other Markdown formatting stays literal. Quote YAML strings that contain a colon followed by a space. For an academic paper, separate premises, derivations, evidence, objections and limitations, then link the relevant primary sources.

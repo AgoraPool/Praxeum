@@ -125,7 +125,10 @@ test('an authentic kind 30023 is insufficient without the site tag, a valid slug
     [...valid, ['source', 'javascript:alert(1)', 'Title', 'Author', '2000', 'Chapter']],
     [...valid, ['question', '../bad']],
     [...valid, ['topic', 'Unknown']],
-    ...['../bad', 'ecp', 'rothbard', ''].map((id) => [['d', id], ...valid.slice(1)]),
+    ...['../bad', 'ecp', 'road-funding', 'rothbard', ''].map((id) => [
+      ['d', id],
+      ...valid.slice(1),
+    ]),
   ]) {
     const other = sign(event(30023, tags, 'Edited.', time + 1))
     assert.ok(checked(other))
@@ -134,6 +137,51 @@ test('an authentic kind 30023 is insufficient without the site tag, a valid slug
   assert.deepEqual(feed.publications().get(slug).article, essay)
   assert.equal(current(feed), e.id)
   assert.equal(feed.snapshot().length, 1)
+})
+
+test('a signed article carries one complete Brain question and independent link tags', () => {
+  const brain = {
+    title: 'Can anyone know all local costs?',
+    claim: 'Participants can report changes in their own costs.',
+    objection: 'Managers can exaggerate their needs.',
+    reply: 'A binding offer makes exaggeration costly.',
+    limit: 'The bidder must bear the cost of the offer.',
+  }
+  const article = { ...essay, brain, notes: ['knowledge', 'calculation'] }
+  const edition = post(article)
+  assertSigned(edition, alice)
+  assert.deepEqual(asArticle(wire(edition)), article)
+  const encoded = ['brain', brain.title, brain.claim, brain.objection, brain.reply, brain.limit]
+  assert.deepEqual(
+    edition.tags.filter(([key]) => key === 'brain'),
+    [encoded],
+  )
+  assert.deepEqual(
+    edition.tags.filter(([key]) => key === 'question'),
+    [
+      ['question', 'knowledge'],
+      ['question', 'calculation'],
+    ],
+  )
+  assert.equal(edition.content, essay.answer)
+  const feed = replay([edition])
+  const base = edition.tags.filter(([key]) => key !== 'brain' && key !== 'question')
+  const link = ['question', 'knowledge']
+  for (const extra of [
+    [encoded],
+    [encoded, ['question', 'unknown']],
+    [encoded, link, encoded],
+    [encoded.slice(0, -1), link],
+    [[...encoded, 'extra'], link],
+    [[...encoded.slice(0, -1), '[[roads|trick]]'], link],
+  ]) {
+    const invalid = sign(event(30023, [...base, ...extra], essay.answer, time + 1))
+    assert.equal(feed.accept(invalid), undefined)
+    assert.equal(current(feed), edition.id)
+  }
+  assert.throws(() => post({ ...article, notes: [] }))
+  assert.equal(feed.accept(post(essay, time + 2)), 'articles')
+  assert.deepEqual(feed.publications().get(slug).article, essay)
 })
 
 test('NIP-01 newer versions win, with the lowest ID breaking ties in either arrival order', () => {

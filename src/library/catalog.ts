@@ -1,4 +1,4 @@
-import { notes } from '../brain/data'
+import { notes, syncArticleNotes } from '../brain/data'
 import { models } from '../simulators/models'
 import { repositoryArticles } from '../nostr/seed'
 import { publications } from '../nostr/platform'
@@ -53,6 +53,25 @@ const simulations: CatalogEntry[] = [
     summary:
       'See how cheap credit can set off a boom and leave projects unfinished when rates rise.',
   },
+  {
+    id: 'road-funding',
+    level: 'Beginner',
+    title: 'Who pays for the road?',
+    topic: 'Economics',
+    kind: 'Simulator',
+    tags: [
+      'Roads',
+      'Public goods',
+      'Pledges',
+      'Free rider',
+      'Refunds',
+      'Assurance contracts',
+      'Coordination',
+      'Lean 4 proof',
+    ],
+    summary:
+      'Nine neighbors have decided whether to chip in. Will your $100 repair the road, stay in your pocket, or pay for a repair you would get anyway?',
+  },
   ...models.map(
     (m, i): CatalogEntry => ({
       id: m.id,
@@ -67,8 +86,10 @@ const simulations: CatalogEntry[] = [
 ]
 const order = [
   'ecp',
+  'road-funding',
   'roads',
   'cycle',
+  'assurance-contracts',
   'calculation-debate',
   'cybersyn',
   'ip',
@@ -102,6 +123,7 @@ export function refreshCatalog() {
     ...[...live.values()].map((item) => item.article),
     ...repositoryArticles.filter((a) => !live.has(a.id)),
   )
+  syncArticleNotes(articles)
   catalog.splice(
     0,
     catalog.length,
@@ -143,7 +165,9 @@ const portraits = (id: string) =>
 export function cover(id: string) {
   if (id === 'ecp' || id === 'calculation-debate')
     return `<div aria-hidden="true" class="engraving steel ${id === 'ecp' ? 'train' : 'ledger'}"></div>`
-  const idx = illustrations.indexOf(id)
+  const idx = illustrations.indexOf(
+    id === 'road-funding' ? 'roads' : id === 'assurance-contracts' ? 'public-goods' : id,
+  )
   if (idx < 0 && !portraits(id).length)
     return '<div class="engraving steel ledger" aria-hidden="true"></div>'
   const y = ['0.4%', '50%', '99.6%'][Math.floor((idx % 6) / 2)]

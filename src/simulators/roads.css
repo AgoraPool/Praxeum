@@ -1,0 +1,343 @@
+.roads {
+  font-variant-numeric: tabular-nums;
+}
+.road-links,
+.road-links a,
+.road-total,
+.road-key,
+.road-key span {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+.road-links {
+  flex-wrap: wrap;
+  gap: 5px 22px;
+  margin-top: 10px;
+  font-size: 13px;
+  font-weight: 580;
+  color: var(--accent);
+}
+.road-links a:hover {
+  text-decoration: underline;
+}
+.road-scene {
+  display: flex;
+  flex-direction: column;
+}
+#road-status {
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 620;
+  padding: 5px 10px;
+  background: #eae8df;
+}
+.road-scene:has(.repaired) #road-status {
+  background: var(--gold);
+}
+#road-map {
+  width: 100%;
+  margin: 15px 0 8px;
+  border-radius: 9px;
+  background: #f5f2e9;
+}
+#road-map.repaired .road-damage {
+  display: none;
+}
+.road-roof {
+  fill: #fffefa;
+}
+.pledged .road-roof {
+  fill: var(--gold);
+}
+.road-key {
+  justify-content: center;
+  gap: 19px;
+  font-size: 12px;
+  color: var(--muted);
+  margin-bottom: auto;
+}
+.road-key span:before {
+  content: '';
+  border-radius: 3px;
+  background: var(--gold);
+  border: 1px solid var(--ink);
+  width: 12px;
+  height: 10px;
+}
+.road-key span + span:before {
+  background: var(--white);
+}
+.road-total {
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin: 16px 0 9px;
+  font-size: 14px;
+}
+.road-total span {
+  font-size: 13px;
+  color: var(--muted);
+}
+.road-meter {
+  background: #e6e4dc;
+  border-radius: 10px;
+  overflow: hidden;
+}
+.road-meter div {
+  height: 9px;
+  background: var(--gold);
+}
+.road-decision {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin: 19px 0 10px;
+}
+.road-decision button {
+  justify-content: space-between;
+  padding: 13px 15px;
+  flex-wrap: wrap;
+  font-size: 14px;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+}
+.road-decision button:hover {
+  border-color: var(--ink);
+}
+.road-decision button[aria-pressed='true'] {
+  background: var(--black);
+  border-color: var(--black);
+  color: white;
+}
+.road-decision button[aria-pressed='true'] span {
+  color: var(--gold);
+}
+.road-decision span {
+  font-size: 13px;
+  font-weight: 560;
+}
+#road-settlement {
+  color: var(--muted);
+  font-size: 13px;
+}
+.road-comparison .panel-top {
+  flex-wrap: wrap;
+}
+.road-chart {
+  display: grid;
+  grid-template-columns: repeat(10, minmax(0, 1fr));
+  margin: 22px 0 3px;
+}
+.road-chart button {
+  flex-direction: column;
+  gap: 4px;
+  padding: 6px 0;
+  border-radius: 7px;
+}
+.road-chart button:hover {
+  background: var(--paper);
+}
+.road-chart button[aria-pressed='true'] {
+  background: var(--light);
+}
+.road-chart button strong {
+  font-size: 13px;
+  line-height: 24px;
+  width: 26px;
+  border-radius: 5px;
+}
+.road-chart button[aria-pressed='true'] strong {
+  color: white;
+  background: var(--black);
+}
+.road-chart span {
+  width: 100%;
+  position: relative;
+  height: 138px;
+  margin: 17px 0 22px;
+}
+.road-chart span:before {
+  content: '';
+  position: absolute;
+  top: 66.667%;
+  left: 0;
+  width: 100%;
+  border-top: 1px solid #989589;
+}
+.road-chart i,
+.road-chart b {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+.road-chart i {
+  background: var(--gold);
+  width: min(60%, 50px);
+  height: var(--height);
+  bottom: 33.333%;
+  border-radius: 4px 4px 0 0;
+}
+.road-chart b {
+  bottom: calc(33.333% + var(--height) + 2px);
+  font-weight: 580;
+  font-size: 13px;
+  white-space: nowrap;
+}
+.road-chart [data-sign='loss'] i {
+  background: var(--black);
+  border-radius: 0 0 4px 4px;
+  top: 66.667%;
+}
+.road-chart [data-sign='loss'] b {
+  top: calc(66.667% + var(--height) + 2px);
+  bottom: auto;
+}
+.road-chart [data-sign='tie'] b {
+  color: var(--muted);
+}
+.road-axis {
+  text-align: center;
+  font-size: 13px;
+}
+.road-breakdown {
+  border-top: 1px solid var(--line);
+  padding-top: 19px;
+  margin-top: 17px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+.road-breakdown > div {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.road-breakdown h3 {
+  font-size: 16px;
+  letter-spacing: -0.3px;
+}
+.road-breakdown p {
+  margin: 5px 0 12px;
+}
+.road-breakdown button {
+  margin-top: auto;
+}
+@media (max-width: 1080px) and (min-width: 931px), (max-width: 540px) {
+  .road-decision button {
+    flex-direction: column;
+    padding: 10px 5px;
+    gap: 3px;
+  }
+}
+@media (max-width: 700px) {
+  .road-breakdown {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+  .road-total {
+    font-size: 13px;
+    gap: 3px;
+  }
+  .road-chart b {
+    font-size: 11px;
+  }
+  .road-chart span {
+    height: 99px;
+  }
+}
+@media (max-width: 520px) {
+  .road-chart b {
+    font-size: 10px;
+    letter-spacing: -0.35px;
+  }
+  .road-chart [data-sign='loss'] b {
+    transform: translateX(-50%) rotate(-58deg);
+    transform-origin: center;
+    margin-top: 10px;
+  }
+  .road-chart span {
+    margin-bottom: 36px;
+  }
+  .road-links {
+    gap: 6px 12px;
+    font-size: 12px;
+  }
+}
+.road-game {
+  margin: 20px auto;
+  padding: clamp(16px, 2.4vw, 27px);
+}
+.road-game h2 {
+  font-size: clamp(22px, 2vw, 27px);
+}
+.road-game p {
+  margin-top: 7px;
+  line-height: 1.55;
+  max-width: 90ch;
+  color: var(--muted);
+}
+.road-game h3 {
+  margin-top: 20px;
+  font: 610 15px/1.45 var(--sans);
+}
+.game-counts {
+  display: grid;
+  grid-template-columns: repeat(11, 1fr);
+  margin: 12px 0 16px;
+  gap: 6px;
+  max-width: 720px;
+}
+.game-counts button {
+  padding: 8px 0;
+  border: 1px solid var(--border);
+  border-radius: 7px;
+  font-size: 15px;
+  font-weight: 550;
+}
+.game-counts button[aria-pressed='true'] {
+  border-color: var(--gold);
+  background: var(--gold);
+  color: var(--ink);
+}
+.game-payouts {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  max-width: 720px;
+}
+.game-payouts > div {
+  border-radius: 8px;
+  background: #f4f1e7;
+  padding: 15px 18px;
+  font-size: 14px;
+  color: var(--muted);
+}
+.game-payouts strong,
+.game-payouts span {
+  margin-top: 6px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 20px;
+  color: var(--ink);
+  font-weight: 600;
+}
+.game-payouts span {
+  font-size: 15px;
+  min-height: 30px;
+}
+#road-share:hover {
+  text-decoration: underline;
+}
+@media (max-width: 570px) {
+  .game-counts {
+    grid-template-columns: repeat(6, 1fr);
+  }
+  .game-payouts {
+    grid-template-columns: 1fr;
+    gap: 7px;
+  }
+  .game-payouts > div {
+    padding: 12px 14px;
+  }
+}

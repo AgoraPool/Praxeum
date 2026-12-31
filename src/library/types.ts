@@ -24,4 +24,11 @@ export interface Article extends CatalogEntry {
   sources: Source[]
   related: string[]
   notes?: string[]
+  brain?: {
+    title: string
+    claim: string
+    objection: string
+    reply: string
+    limit: string
+  }
 }

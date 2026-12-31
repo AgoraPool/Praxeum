@@ -1,8 +1,9 @@
 import './studio.css'
 import { $, esc, icon } from '../shared/ui'
+import { builtinNotes } from '../brain/data'
 import { articles, articleById, refreshCatalog } from '../library/catalog'
 import { topics, levels, formats, type Article } from '../library/types'
-import { articleBody, parseArticle, parseBody, formatArticle } from './article'
+import { articleBody, brainFields, parseArticle, parseBody, formatArticle } from './article'
 import { validSlug } from './events'
 import { repositoryArticles } from './seed'
 import { endpoint, publication, publishArticle, withdraw, updateStatus } from './platform'
@@ -12,6 +13,8 @@ const fields = [...textFields, 'topic', 'level', 'kind'] as const
 type Field = (typeof fields)[number]
 type Draft = {
   values: Record<Field, string>
+  brain?: Article['brain']
+  attached?: boolean
   sources: Record<string, string>[]
   base?: string
   locked: boolean
@@ -19,6 +22,15 @@ type Draft = {
 const refFields = ['title', 'author', 'year', 'url', 'note'] as const
 const el = (key: string) => $('#editor-' + key) as HTMLInputElement
 const pick = () => $('#editor-pick') as HTMLSelectElement
+const questionPicker = () => $('#editor-question') as HTMLSelectElement
+const questionLabels = {
+  title: 'Question',
+  claim: 'Claim',
+  objection: 'Objection',
+  reply: 'Reply',
+  limit: 'Limit',
+}
+const questions = [...builtinNotes].sort((a, b) => a.title.localeCompare(b.title))
 const options = (items: readonly string[]) => items.map((s) => `<option>${s}</option>`).join('')
 const split = (s: string) =>
   s
@@ -42,6 +54,16 @@ function numberSources() {
 }
 function snapshot(): Draft['values'] {
   return Object.fromEntries(fields.map((key) => [key, el(key).value])) as Draft['values']
+}
+function questionValues() {
+  return Object.fromEntries(
+    brainFields.map((key) => [key, el('brain-' + key).value]),
+  ) as NonNullable<Article['brain']>
+}
+function updateQuestionFields() {
+  $('#editor-brain-fields').hidden = !el('attach').checked
+  const linked = new Set(split(el('notes').value))
+  for (const option of questionPicker().options) option.disabled = linked.has(option.value)
 }
 function sourceValues() {
   return [...document.querySelectorAll('.source-form')].map((row) =>
@@ -68,12 +90,19 @@ function fromArticle(a?: Article): Draft {
       related: a?.related.join(', ') ?? '',
     },
     sources: a?.sources.map((s) => ({ ...s })) ?? [],
+    brain: a?.brain,
+    attached: !!a?.brain,
     locked: !!a,
     base: a ? publication(a.id)?.event.id : undefined,
   }
 }
 function setDraft(draft: Draft) {
   for (const key of fields) el(key).value = draft.values[key]
+  for (const key of brainFields) el('brain-' + key).value = draft.brain?.[key] ?? ''
+  el('attach').checked = !!draft.attached
+  const details = $('#editor-brain') as HTMLDetailsElement
+  details.open = !!draft.attached
+  updateQuestionFields()
   el('id').readOnly = draft.locked
   if (draft.values.id) el('id').dataset.custom = 'yes'
   $('#source-fields').replaceChildren()
@@ -99,16 +128,33 @@ function collect() {
       level: v.level,
       related: split(v.related),
       notes: split(v.notes),
+      brain: el('attach').checked ? questionValues() : undefined,
       sources: sourceValues() as unknown as Article['sources'],
     },
     v.body,
   )
 }
+function previewQuestion(a: Article) {
+  const brain = a.brain
+  if (!brain) return ''
+  const links = (a.notes ?? []).map((id) => {
+    const target = builtinNotes.find((note) => note.id === id)!
+    return `<li><a href="#note/${target.id}">${esc(target.title)}</a></li>`
+  })
+  return `<section class="question-preview">
+    <p class="byline">Brain question</p><h2>${esc(brain.title)}</h2>
+    ${brainFields
+      .slice(1)
+      .map((key) => `<h3>${questionLabels[key]}</h3><p>${esc(brain[key])}</p>`)
+      .join('')}
+    <h3>Linked questions</h3><ul>${links.join('')}</ul></section>`
+}
 function preview(a: Article) {
   return `<article><p class="byline">${a.topic} · ${a.level} · ${a.kind}</p><h1>${esc(a.title)}</h1>
    <p class="lead">${esc(a.answer)}</p>
    ${a.sections.map((s) => `<section><h2>${esc(s.heading)}</h2>${s.paragraphs.map((p) => `<p>${esc(p)}</p>`).join('')}</section>`).join('')}
-   ${a.sources.length ? `<section><h2>Sources &amp; notes</h2><ol>${a.sources.map((s) => `<li>${esc(s.author)} · ${esc(s.title)} (${esc(s.year)}) — ${esc(s.note)}</li>`).join('')}</ol></section>` : ''}</article>`
+   ${a.sources.length ? `<section><h2>Sources &amp; notes</h2><ol>${a.sources.map((s) => `<li>${esc(s.author)} · ${esc(s.title)} (${esc(s.year)}) — ${esc(s.note)}</li>`).join('')}</ol></section>` : ''}
+   ${previewQuestion(a)}</article>`
 }
 type Session = { slug?: string; dirty: boolean; busy: boolean; base?: string }
 let view: Session | undefined
@@ -172,6 +218,24 @@ export function showStudio(slug?: string) {
           <label>Summary<textarea id="editor-summary" rows="2" placeholder="Defaults to the lead paragraph"></textarea></label>
           <label>Article body<textarea id="editor-body" rows="17" placeholder="Start with a short answer.&#10;&#10;## First argument&#10;&#10;Write a paragraph here."></textarea></label>
           <p>Separate paragraphs with blank lines. Use ## for section headings and [1] for the first source. The reader uses plain text for safety.</p>
+          <details id="editor-brain">
+            <summary>Brain questions <small>Optional</small></summary>
+            <p>Link this reading to existing questions. You can also add a new question to the argument map.</p>
+            <label>Add a link<select id="editor-question">
+              <option value="">Choose an existing question…</option>
+              ${questions.map((n) => `<option value="${n.id}">${esc(n.title)}</option>`).join('')}
+            </select></label>
+            <label>Brain question IDs<input id="editor-notes" placeholder="walmart, roads"></label>
+            <label class="attach-question"><input type="checkbox" id="editor-attach">Include a new Brain question</label>
+            <div id="editor-brain-fields" hidden>
+              <p>Link at least one existing question above. Use plain text in all five fields. Allow up to 160 characters for the question and 600 for each response.</p>
+              <label>Question<input id="editor-brain-title" placeholder="What would a skeptic ask?"></label>
+              <label>Claim<textarea id="editor-brain-claim" rows="3" placeholder="Give a short answer."></textarea></label>
+              <label>Objection<textarea id="editor-brain-objection" rows="3" placeholder="State the strongest challenge."></textarea></label>
+              <label>Reply<textarea id="editor-brain-reply" rows="3" placeholder="Respond with a concrete example."></textarea></label>
+              <label>Limit<textarea id="editor-brain-limit" rows="3" placeholder="Where does the argument stop?"></textarea></label>
+            </div>
+          </details>
           <details id="editor-refs"><summary>Sources and citations</summary><div id="source-fields"></div><button id="add-source" class="studio-btn">${icon('Plus', 15)} Add source</button></details>
         </div><div id="studio-preview" class="reader" hidden></div>
       </section>
@@ -182,7 +246,6 @@ export function showStudio(slug?: string) {
         <label>Format<select id="editor-kind">${options(formats.filter((f) => f !== 'Simulator'))}</select></label></div>
         <label>Tags<input id="editor-tags" placeholder="Prices, markets, Mises"></label>
         <label>Related article IDs<input id="editor-related" placeholder="roads, calculation"></label>
-        <label>Brain question IDs<input id="editor-notes" placeholder="walmart, roads"></label>
         <p>Separate entries with commas. Publishing sends a public NIP-23 event to the configured relay. Sign with the same account to update an article.</p>
         <button id="editor-publish" class="action">${icon('ArrowUp', 16)} Sign and publish</button>
         <div id="editor-status" role="status"></div>
@@ -247,6 +310,8 @@ export function showStudio(slug?: string) {
         cache(),
         JSON.stringify({
           values: snapshot(),
+          attached: el('attach').checked,
+          brain: questionValues(),
           sources: sourceValues(),
           base: session.base,
           locked: el('id').readOnly,
@@ -273,6 +338,14 @@ export function showStudio(slug?: string) {
   $('#editor-pick').onchange = () =>
     (location.hash = 'studio' + (pick().value ? '/' + pick().value : ''))
   $('.studio-grid').oninput = (e) => {
+    if (e.target === questionPicker()) {
+      const ids = new Set(split(el('notes').value))
+      if (questionPicker().value) ids.add(questionPicker().value)
+      el('notes').value = [...ids].join(', ')
+      questionPicker().value = ''
+    }
+    if (e.target === el('attach') || e.target === el('notes') || e.target === questionPicker())
+      updateQuestionFields()
     if (e.target === el('title') && !el('id').readOnly && !el('id').dataset.custom) {
       el('id').value = el('title')
         .value.normalize('NFKD')

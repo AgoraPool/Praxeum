@@ -93,19 +93,21 @@ export const institutionNotes: Note[] = [
     level: 'Beginner',
     tags: ['Public goods', 'Free riders', 'Conditional pledges'],
     claim:
-      'A neighborhood can make payment conditional on enough people signing up. For a project that needs every pledge, holding out can mean losing a service you value more than your share of its cost.',
+      'A neighborhood can make payment conditional on [[pivotal-pledge|enough people signing up]]. For a project that needs every pledge, holding out can mean losing a service you value more than your share of its cost.',
     objection:
       'Once a flood siren sounds, everyone hears it. Each household would prefer to keep its money and let the neighbors cover the bill.',
     reply:
       'Suppose a siren costs $40 and four households each value it at $16. They offer $10 apiece, payable only if all four sign. Once three have signed, the fourth can secure a $6 net benefit by joining. Refusal leaves everyone without an alarm.',
     limit:
-      'If enough others can pay without you, the incentive to hold out returns. Funding [[defense|regional defense]] is harder.',
+      'If enough others can pay without you, the [[free-rider|incentive to hold out]] returns. Funding [[defense|regional defense]] is harder.',
     next: [
       ['defense', 'What if I can count on my neighbors to defend the whole coast?'],
       ['commons', 'Could I help manage a shared resource without owning it?'],
       ['taxation', 'Why shouldn’t I demand that everyone pay a fair share?'],
     ],
-    readings: ['public-goods', 'taxation'],
+    readings: ['public-goods', 'assurance-contracts', 'taxation'],
+    simulator: 'road-funding',
+    proof: 'Roads.refund_if_short',
   },
   {
     id: 'pollution',
@@ -162,16 +164,18 @@ export const institutionNotes: Note[] = [
     objection:
       'Once a family buys a house, the owner of the only road out can demand almost any toll. A competing road might be physically impossible.',
     reply:
-      'A buyer could insist on a permanent right of passage attached to the lot, with a maintenance formula binding future road owners. For a bridge funded entirely by tolls, $60,000 in annual costs requires 30,000 paid crossings at $2 each.',
+      'A buyer could insist on a [[road-access|permanent right of passage]] attached to the lot, with a maintenance formula binding future road owners. For a bridge funded entirely by tolls, $60,000 in annual costs requires 30,000 paid crossings at $2 each.',
     limit:
       'Actual traffic might fall short. Families without bargaining power or an existing access right remain vulnerable to a [[monopoly|single route owner]].',
     next: [
+      ['holdout', 'What if I own the last strip of land the road needs?'],
       ['monopoly', 'How could I challenge an owner who controls the only route?'],
       ['public-goods', 'Why would I pay if others can use the road for free?'],
       ['courts', 'Who would enforce my right of passage?'],
       ['cospaia', 'Has a community ever maintained roads this way?'],
     ],
     readings: ['roads', 'public-goods', 'courts'],
+    simulator: 'road-funding',
     proof: 'Institutions.toll_break_even',
   },
   {
