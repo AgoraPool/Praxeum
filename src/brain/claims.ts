@@ -2,7 +2,16 @@ import { $, esc, icon } from '../shared/ui'
 import { cover } from '../library/catalog'
 import { repositoryArticles } from '../nostr/seed'
 import { evidence } from './data'
-import { claimById, filterClaims, groups, historyGroup, type Claim } from './claimData'
+import {
+  claimById,
+  filterClaims,
+  groups,
+  historyGroup,
+  costGroup,
+  costTopics,
+  type CostTopic,
+  type Claim,
+} from './claimData'
 import type { Evidence } from './archiveType'
 import './claims.css'
 
@@ -13,7 +22,14 @@ const narrow = matchMedia('(max-width: 760px)')
 let group = '',
   query = ''
 
-const categories = ['All claims', historyGroup, ...groups.filter((g) => g !== historyGroup)]
+let topic: CostTopic | undefined
+const categories = [
+  'All claims',
+  costGroup,
+  historyGroup,
+  ...groups.filter((g) => g !== historyGroup && g !== costGroup),
+]
+const costs = [{ id: 'costs', label: 'All' }, ...costTopics]
 
 function source(e: Evidence, paired: boolean) {
   return `<div class="claim-study">
@@ -88,8 +104,9 @@ function bindCopy(c: Claim) {
 }
 export function showClaims(id: string) {
   let selected = claimById.get(id)
-  if (!selected || !filterClaims(group, query).includes(selected)) {
-    group = id === 'history' ? historyGroup : ''
+  if (!selected || !filterClaims(group, query, topic).includes(selected)) {
+    topic = costTopics.find((t) => t.id === id)?.id
+    group = id === 'history' ? historyGroup : id === 'costs' || topic ? costGroup : ''
     query = ''
   }
   $('#main').innerHTML = `<div class="cortex wrap claim-guide">
@@ -106,6 +123,9 @@ export function showClaims(id: string) {
   </div>
   <div class="claim-columns">
    <aside>
+    <nav class="claim-topics" aria-label="Who pays?" hidden>
+      ${costs.map((t) => `<a href="#claims/${t.id}">${esc(t.label)}</a>`).join('')}
+    </nav>
     <div class="claim-search">
      ${icon('Search', 18)}
      <input id="query" type="search" aria-label="Find a claim" placeholder="Search claims or names…" autocomplete="off">
@@ -123,6 +143,7 @@ export function showClaims(id: string) {
   const toggle = $('#browse-claims')
   const buttons = document.querySelectorAll<HTMLButtonElement>('.claim-groups button')
   const select = $('.claim-groups select') as HTMLSelectElement
+  const topics = $('.claim-topics')
   const expand = (open: boolean) => {
     toggle.setAttribute('aria-expanded', String(open))
     list.classList.toggle('expanded', open)
@@ -132,14 +153,31 @@ export function showClaims(id: string) {
     buttons.forEach((b) =>
       b.setAttribute('aria-pressed', String((groups[Number(b.dataset.group)] ?? '') === group)),
     )
-    const matches = filterClaims(group, query)
+    topics.hidden = group !== costGroup
+    topics
+      .querySelectorAll('a')
+      .forEach((a, i) =>
+        a.setAttribute('aria-current', costs[i].id === (topic ?? 'costs') ? 'page' : 'false'),
+      )
+    const matches = filterClaims(group, query, topic)
     if (!selected || !matches.includes(selected)) selected = matches[0]
-    if (filtering)
+    if (filtering) {
+      const section =
+        group === costGroup
+          ? '#claims/' + (topic ?? 'costs')
+          : group === historyGroup
+            ? '#claims/history'
+            : ''
       history.replaceState(
         { ...history.state, fromLink: null },
         '',
-        selected ? href(selected) : '#claims',
+        !query && section && selected === matches[0]
+          ? section
+          : selected
+            ? href(selected)
+            : '#claims',
       )
+    }
     list.innerHTML = matches
       .map(
         (
@@ -153,6 +191,7 @@ export function showClaims(id: string) {
         '<div class="claim-empty"><p>No matching claims.</p><button>Clear filters</button></div>'
       $('.claim-empty button').onclick = () => {
         group = query = field.value = ''
+        topic = undefined
         expand(false)
         update(true)
       }
@@ -186,6 +225,7 @@ export function showClaims(id: string) {
   }
   function choose(index: number) {
     group = groups[index] ?? ''
+    topic = undefined
     query = field.value = ''
     selected = undefined
     expand(false)

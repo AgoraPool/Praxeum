@@ -1,6 +1,6 @@
 # Capitalism in history · Dějiny kapitalismu
 
-[Open the guide · Otevřít průvodce](http://localhost:3000/#claims/history) · [Cases and references · Případy a prameny](CLAIMS.md)
+[Who pays? · Kdo platí?](COSTS.md) · [Open the guide · Otevřít průvodce](http://localhost:3000/#claims/history) · [Cases and references · Případy a prameny](CLAIMS.md)
 
 ## Which gaps mattered?
 
@@ -45,8 +45,30 @@ První sloupec označuje nejbližší dřívější téma. Každý odkaz na př�
 | Inequality · Nerovnost | [Inheritance](CLAIMS.md#case-wealth-dynasties) — Do rising wealth ratios establish that the same families retain control? | [Dědictví](CLAIMS.md#case-wealth-dynasties) — Dokládá růst poměru majetku k příjmu, že si kontrolu udržují stejné rodiny? |
 | Environmental costs · Ekologické náklady | [Carbon](CLAIMS.md#case-carbon-growth) — How quickly do emissions fall after imports are included? | [Emise](CLAIMS.md#case-carbon-growth) — Jak rychle klesají emise po započtení dovozu? |
 
-## Still open · Otevřené otázky
+## Who pays? · Kdo platí?
 
-These cases do not settle the comparative performance of whole systems. Further priorities include unpaid care and the reproduction of labor power, colonial taxation and forced cropping outside the Congo, and the distribution of losses under debt restructuring and austerity. Each needs its own geography, period, mechanism and plausible alternative.
+The next review started at commit `a3de80a`. All three open questions now have dedicated readings. We split an argument when the people affected, the evidence needed or the realistic alternative changed. Four cases address care, five examine colonial taxation and forced labor, and four follow losses through austerity and debt restructuring. The [full collection](COSTS.md) includes 26 distinct peer-reviewed papers in the comparison panels. Pairs can share authors or data and should not be counted as independent replications.
 
-Tyto případy nerozhodují o výsledcích celých systémů. Dalšími tématy jsou neplacená péče a reprodukce pracovní síly, koloniální daně a vynucené pěstování plodin mimo Kongo a rozdělení ztrát při restrukturalizaci dluhů a rozpočtových škrtech. Každé vyžaduje vymezení území, období, mechanismu a věrohodné alternativy.
+Další prověření vychází z verze `a3de80a`. Všechny tři otevřené otázky mají vlastní rozbory. Argumenty jsme rozdělili tam, kde se liší dotčení lidé, potřebné doklady nebo věrohodná alternativa. Čtyři případy se týkají péče, pět koloniálních daní a nucené práce a čtyři rozložení ztrát při úsporách a restrukturalizaci dluhu. [Úplná sbírka](COSTS.md) porovnává 26 různých recenzovaných článků. Některé dvojice mají společné autory nebo data, takže je nelze počítat jako nezávislá opakování výzkumu.
+
+| Evidence question · Otázka k důkazům | English reading | Český rozbor |
+| --- | --- | --- |
+| Valuation · Ocenění | [Unpaid care](COSTS.md#unpaid-care-en) — Does a replacement cost identify an unpaid debt? | [Neplacená péče](COSTS.md#unpaid-care-cs) — Určují náklady náhrady výši nesplaceného dluhu? |
+| Bargaining · Vyjednávání | [Parenthood](COSTS.md#care-penalty-en) — Who controls the transfer and whose career is interrupted? | [Rodičovství](COSTS.md#care-penalty-cs) — Kdo rozhoduje o dávce a kdo přeruší kariéru? |
+| Substitution · Náhrada | [Child care](COSTS.md#care-services-en) — What did the new place replace in Norway and Quebec? | [Péče o děti](COSTS.md#care-services-cs) — Co nahradilo nové místo v Norsku a Québecu? |
+| Entitlement · Nárok | [Czech leave](COSTS.md#czech-leave-en) — What happens when benefits continue beyond job protection? | [Český rodičovský příspěvek](COSTS.md#czech-leave-cs) — Co se stane, když dávka trvá déle než ochrana zaměstnání? |
+| Refusal · Odmítnutí | [East Africa](COSTS.md#hut-tax-en) — Could families pay a tax without selling their labor? | [Východní Afrika](COSTS.md#hut-tax-cs) — Dokázaly rodiny zaplatit daň bez prodeje vlastní práce? |
+| Hidden costs · Skryté náklady | [French West Africa](COSTS.md#labor-tax-en) — How much compulsory work was left out of public budgets? | [Francouzská západní Afrika](COSTS.md#labor-tax-cs) — Kolik povinné práce v rozpočtech chybělo? |
+| Cohorts · Generace | [Java](COSTS.md#java-sugar-en) — Did those who supplied the crops live to enjoy the gains? | [Jáva](COSTS.md#java-sugar-cs) — Dožili se dodavatelé plodin pozdějších přínosů? |
+| Compulsion · Donucení | [Andean mines](COSTS.md#andean-mita-en) — Who paid when a worker refused the draft? | [Andské doly](COSTS.md#andean-mita-cs) — Kdo platil, když pracovník odmítl nastoupit? |
+| Class interests · Třídní zájmy | [Georgia](COSTS.md#convict-leasing-en) — Why could an industrial employer and a planter disagree over a conviction? | [Georgie](COSTS.md#convict-leasing-cs) — Proč se mohl průmyslník a plantážník rozcházet v zájmu na odsouzení? |
+| Timing · Načasování | [Fiscal contraction](COSTS.md#austerity-slump-en) — Would a different mix of cuts and taxes have cost fewer jobs? | [Rozpočtové úspory](COSTS.md#austerity-slump-cs) — Zachovala by jiná kombinace škrtů a daní víc pracovních míst? |
+| Distribution · Rozdělení | [Inequality](COSTS.md#austerity-inequality-en) — Does the ranking change with the denominator and end year? | [Nerovnost](COSTS.md#austerity-inequality-cs) — Změní se pořadí při jiném jmenovateli a koncovém roce? |
+| Displaced care · Přesun péče | [England](COSTS.md#austerity-health-en) — Can emergency visits rise without more admissions? | [Anglie](COSTS.md#austerity-health-cs) — Může přibýt návštěv pohotovosti bez růstu počtu hospitalizací? |
+| Creditor losses · Ztráty věřitelů | [Greece](COSTS.md#greek-bonds-en) — How much of a principal reduction became a loss to each creditor? | [Řecko](COSTS.md#greek-bonds-cs) — Jakou ztrátu přineslo snížení jistiny jednotlivým věřitelům? |
+
+### Where the evidence runs out · Kde končí dostupné důkazy
+
+The Czech studies concern eligibility for a particular benefit. They leave the value of an extra hour of parental care unresolved. The colonial comparisons can identify local losses without giving an account of every downstream profit. Greek bond terms tell us what claim changed hands. A distributional estimate would also need purchase prices, the timing of sales and eventual taxes paid by households. The cases explain which additional observations would help distinguish these claims.
+
+České studie zkoumají nárok na konkrétní dávku. Hodnota další hodiny rodičovské péče zůstává otevřená. Koloniální srovnání mohou odhalit místní ztráty, aniž vysvětlí všechny pozdější zisky. Podmínky výměny řeckých dluhopisů ukazují, jaká pohledávka změnila majitele. Pro odhad rozložení ztrát potřebujeme znát i nákupní ceny, načasování prodejů a daně skutečně zaplacené domácnostmi. Jednotlivé případy vysvětlují, která další pozorování by pomohla tyto otázky rozhodnout.

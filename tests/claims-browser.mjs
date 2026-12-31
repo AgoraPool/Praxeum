@@ -1,6 +1,13 @@
 import assert from 'node:assert/strict'
 import { chromium } from 'playwright-core'
-import { claims, claimCs, historyGroup, groups } from '../src/brain/claimData.ts'
+import {
+  claims,
+  claimCs,
+  historyGroup,
+  groups,
+  costGroup,
+  costTopics,
+} from '../src/brain/claimData.ts'
 import { evidence } from '../src/brain/data.ts'
 import { translateCzech } from '../src/translation/czech.ts'
 import { articles } from './repository.mjs'
@@ -78,6 +85,29 @@ try {
       await page.waitForSelector('#claim-detail [href="#read/mao-leap"]')
       assert.ok(!(await page.locator('#claim-list').isVisible()))
     }
+    const costs = claims.filter((c) => c.group === costGroup)
+    await open('#claims/costs')
+    await casePanel(costs[0])
+    assert.equal(await page.locator('.claim-row').count(), costs.length)
+    for (const { id, label } of costTopics) {
+      const subset = costs.filter((c) => c.topic === id)
+      const tab = page.locator('.claim-topics [href="#claims/' + id + '"]')
+      assert.equal(await tab.innerText(), tr(label))
+      await tab.click()
+      await page.waitForSelector('.claim-topics [href="#claims/' + id + '"][aria-current="page"]')
+      await casePanel(subset[0])
+      assert.equal(await page.locator('.claim-row').count(), subset.length)
+      await page.click('.claim-tools a:first-child')
+      await casePanel(subset.at(-1))
+      assert.equal(await tab.getAttribute('aria-current'), 'page')
+      await fits(id)
+    }
+    await page.fill('#query', 'recka dluhova krize')
+    await page.waitForSelector('#claim-detail [href="#read/greek-bonds"]')
+    await page.fill('#query', 'Federici')
+    await page.click('.claim-empty button')
+    await casePanel(claims[0])
+    assert.ok(!(await page.locator('.claim-topics').isVisible()))
     const historyCases = claims.filter((c) => c.group === historyGroup)
     await open('#claims/history')
     await casePanel(historyCases[0])

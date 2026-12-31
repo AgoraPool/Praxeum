@@ -1,6 +1,6 @@
 import { writeFileSync } from 'node:fs'
 import { pathToFileURL } from 'node:url'
-import { claims } from '../src/brain/claimData.ts'
+import { claims, costGroup, costTopics } from '../src/brain/claimData.ts'
 import { evidence } from '../src/brain/data.ts'
 import { translateCzech as cs } from '../src/translation/czech.ts'
 import { articles } from '../tests/repository.mjs'
@@ -9,13 +9,15 @@ export function claimReport(app = 'http://localhost:3000/') {
   const number = (i) => String(i + 1).padStart(2, '0')
   const lines = [
     '# Socialism & the state · Socialismus a stát',
-    'The headings paraphrase positions in debates. Each reply addresses a particular inference. The history cases pair peer-reviewed studies. Some findings rely on published abstracts. Open the full readings for methods, competing accounts and additional references.',
-    'Nadpisy shrnují postoje v debatách vlastními slovy. Každá odpověď zkoumá konkrétní úsudek. V dějinných případech porovnáváme dvojice recenzovaných studií. Některá zjištění vycházejí ze zveřejněných abstraktů. Celé rozbory nabízejí metodiku, odlišné výklady a další zdroje.',
+    'The headings paraphrase positions in debates. Each reply addresses a particular inference. The historical cases and Who pays? pair peer-reviewed studies. Some findings rely on abstracts, earlier manuscripts or the authors’ later accounts. The readings give methods and additional references.',
+    'Nadpisy shrnují postoje v debatách vlastními slovy. Každá odpověď zkoumá konkrétní úsudek. V historických případech a v oddílu Kdo platí? porovnáváme dvojice recenzovaných studií. Některá zjištění vycházejí z abstraktů, pracovních verzí nebo pozdějšího popisu autorů. Celé rozbory obsahují metodiku a další zdroje.',
     app.startsWith('http')
       ? 'App links work with Praxeum running locally on port 3000. · Odkazy do aplikace fungují při místním spuštění na portu 3000.'
       : 'Keep Praxeum.html beside this guide to open the full readings. · Pro otevření celých článků ponechte soubor Praxeum.html ve stejné složce.',
     '[Debate guide · Průvodce debatou](' + app + '#claims)',
     '[Capitalism in history · Dějiny kapitalismu](' + app + '#claims/history)',
+    `[${costGroup} · ${cs(costGroup)}](${app}#claims/costs)`,
+    costTopics.map((t) => `[${t.label} · ${cs(t.label)}](${app}#claims/${t.id})`).join(' · '),
     claims
       .map((c, i) => `- ${number(i)} · [${c.title} / ${cs(c.title)}](#case-${c.id})`)
       .join('\n'),

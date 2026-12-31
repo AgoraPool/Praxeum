@@ -12,13 +12,17 @@ Both languages are priorities for original works and translations. Readers shoul
 
 ## What’s available today
 
-Explore a question about Austrian economics, libertarian ethics, law or political philosophy. Follow an objection to the next argument, inspect its sources, run a simulation or read the underlying Lean proof. The bundled collection includes 122 linked questions in English and Czech, 493 bilingual catalog entries, 277 argument studies, 107 readings, 43 debate claims, 186 evidence records, 28 simulations, six interactive examples and 203 checked theorems.
+Explore a question about Austrian economics, libertarian ethics, law or political philosophy. Follow an objection to the next argument, inspect its sources, run a simulation or read the underlying Lean proof. The bundled collection includes 122 linked questions in English and Czech, 551 bilingual catalog entries, 277 argument studies, 120 readings, 56 debate claims, 212 evidence records, 28 simulations, six interactive examples and 203 checked theorems.
 
 [Books and sources](docs/COLLECTION.md) · [Translation · Překlad](docs/TRANSLATION.md) · [Argument studies](docs/STUDIES.md) · [Book index](docs/BOOKS.md) · [Critiques](docs/CRITIQUES.md) · [Guided debates](#guided-debates) · [Road funding](#voluntary-road-funding) · [Edit the articles](content/articles/) · [Authoring guide](content/README.md) · [Nostr protocol](docs/NOSTR.md) · [Lean sources](Economics/) · [Rebuild and verify](#rebuild-and-verify)
 
 ## Socialism & the state · Socialismus a stát
 
-Open the [debate guide](http://localhost:3000/#claims) or press `g x`. Search for a claim or a name in either language, select a subject, or use `j`, `k` and Enter to follow a case. Each link can be shared directly. The [bilingual companion](docs/CLAIMS.md) collects all 43 cases and their source notes.
+Open the [debate guide](http://localhost:3000/#claims) or press `g x`. Search for a claim or a name in either language, select a subject, or use `j`, `k` and Enter to follow a case. Each link can be shared directly. The [bilingual companion](docs/CLAIMS.md) collects all 56 cases and their source notes.
+
+[Who pays?](http://localhost:3000/#claims/costs) follows the remaining questions from the [coverage review](docs/HISTORY.md) through 13 cases on [care](http://localhost:3000/#claims/care), [colonial taxation and forced labor](http://localhost:3000/#claims/forced-labor) and [austerity and debt](http://localhost:3000/#claims/austerity). The [standalone bilingual edition](docs/COSTS.md) includes the complete readings, journal comparisons and linked references. Run `node scripts/cost-report.mjs` to refresh it after editing these cases.
+
+[Kdo platí?](http://localhost:3000/#claims/costs) navazuje na zbývající otázky z [přehledu pokrytí](docs/HISTORY.md). Třináct případů se věnuje [péči](http://localhost:3000/#claims/care), [koloniálním daním a nucené práci](http://localhost:3000/#claims/forced-labor) a [škrtům a dluhům](http://localhost:3000/#claims/austerity). [Samostatné dvojjazyčné vydání](docs/COSTS.md) obsahuje celé rozbory, srovnání studií a odkazy na prameny.
 
 The [Capitalism in history](http://localhost:3000/#claims/history) filter opens 18 debates selected through the [coverage review](docs/HISTORY.md). Choose **Compare two studies** to see how each pair of papers approaches the question. Follow either study to its source and evidence record. For example, [Irish famine relief](http://localhost:3000/#claims/irish-famine) compares the ability to buy food with the ability to leave, while [the 2008 crisis](http://localhost:3000/#claims/mortgage-crisis) shows how a second study challenges the interpretation of a credit score threshold.
 
@@ -32,7 +36,7 @@ V [průvodci debatou](http://localhost:3000/#claims) můžete hledat česky i be
 
 Open [Books & sources](http://localhost:3000/#collection) in the Library. Browse 102 books, 145 papers, 98 studies and 64 primary or historical documents. Search by author, title, argument or subject without typing Czech diacritics. Save an edition, follow its Brain questions or look up a different edition in the other language. Start with [Urza on private institutions](http://localhost:3000/#collection/cz-urza-anarchokapitalismus), [Mises on human action](http://localhost:3000/#collection/en-human-action), [Komrska on the business cycle](http://localhost:3000/#collection/cz-komrska-cyklus) or [a comparison of stateless Somalia](http://localhost:3000/#collection/research-somalia).
 
-The [bilingual catalog](docs/COLLECTION.md), also available as [CSV](docs/collection.csv), indexes 106 Czech and 387 English entries. Each entry is an edition or a source guide. 331 link to a text or PDF and 162 link to a publication record or abstract. The catalog includes critical research and primary evidence alongside libertarian authors. The source remains on the publisher’s or archive’s site. Use **Source language** to filter editions independently of the site language.
+The [bilingual catalog](docs/COLLECTION.md), also available as [CSV](docs/collection.csv), indexes 108 Czech and 443 English entries. Each entry is an edition or a source guide. 368 link to a text or PDF and 183 link to a publication record or abstract. The catalog includes critical research and primary evidence alongside libertarian authors. The source remains on the publisher’s or archive’s site. Use **Source language** to filter editions independently of the site language.
 
 ## Switch languages · Změna jazyka
 
@@ -308,7 +312,7 @@ npm run check
 - `npm run proofs` checks each module at trust level 0 with warnings as errors, checks the output of `#print axioms` for all 203 public theorems, and regenerates [the audit](src/verified/audit.json) and [the tables](src/verified/tables.json). Only Lean's standard foundations `propext`, `Quot.sound` and `Classical.choice` are permitted by the audit.
 - `npm run build` runs the proof step, type checks the interface and emits a single self-contained `dist/index.html`. This is the file distributed as `Praxeum.html`.
 - `npm test` independently checks 19,119 entries in the five original grids and 9,477 quarterly observations in 729 business cycle paths. The calculation tests enumerate 2,025 feasible allocations, 1,215 quote comparisons and 810 feedback paths across 405 scenarios. It also checks the Lean source digest, version, theorem audit, article citation mappings, and related links. Some grid rows are reserved for indexing.
-- `npm run test:claims` checks the debate guide’s search, sharing, keyboard controls, translations, 43 cases and links to the full readings and evidence in offline Chromium.
+- `npm run test:claims` checks the debate guide’s search, sharing, keyboard controls, translations, 56 cases and links to the full readings and evidence in offline Chromium.
 - `npm run test:cases` opens all 17 simulator readings in both languages and checks 51 presets in each language, including proof dialogs, responsive layout and scenario links. The separate `npm test` suite recomputes all 16,330 rows without calling the renderer.
 - `node tests/collection-routes.mjs` checks every edition, Czech answer and question link at a 320-pixel width in the standalone file.
 - `node tests/study-routes.mjs` opens all 277 studies on a 320-pixel screen in Chromium, expands all citations and checks the highlighted declaration for each proof. Run it after building the HTML file.

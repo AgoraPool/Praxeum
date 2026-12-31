@@ -6,7 +6,7 @@ import { critiqueById, notes, evidence, noteFields } from './data'
 import { articles, catalog, entryUrl, refreshCatalog } from '../library/catalog'
 import { bookRows, bookName } from './bookData'
 import { debates } from './debates'
-import { claims, claimKeywords, historyGroup } from './claimData'
+import { claims, claimKeywords, costGroup, historyGroup } from './claimData'
 
 export function entries() {
   refreshCatalog()
@@ -17,6 +17,13 @@ export function entries() {
       kind: 'Index',
       tags: 'debate guide Marxist socialist statist objections rebuttals debunk socialism socialismus marxismus etatismus námitky kritika',
       body: 'Claims are paraphrases. Follow each argument to the original sources.',
+    },
+    {
+      title: costGroup,
+      url: '#claims/costs',
+      kind: 'Index',
+      tags: 'unpaid care work social reproduction colonial taxation forced labor austerity sovereign debt neplacená péče sociální reprodukce koloniální daně nucená práce škrty státní dluh kdo platí',
+      body: 'Who bears the costs of care, forced labor and austerity?',
     },
     {
       title: historyGroup,

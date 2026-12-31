@@ -1,3 +1,7 @@
+import { careResearch } from './careResearch.ts'
+import { leviesResearch } from './leviesResearch.ts'
+import { cutsResearch } from './cutsResearch.ts'
+import { incidenceResearch } from './incidenceResearch.ts'
 import { empireResearch } from './empireResearch.ts'
 import { hungerResearch } from './hungerResearch.ts'
 import { crisesResearch } from './crisesResearch.ts'
@@ -88,6 +92,10 @@ export const collection: Work[] = [
   ...marketsResearch,
   ...laborResearch,
   ...ethicsResearch,
+  ...careResearch,
+  ...leviesResearch,
+  ...cutsResearch,
+  ...incidenceResearch,
   ...empireResearch,
   ...hungerResearch,
   ...crisesResearch,

@@ -1,14 +1,18 @@
 # Socialism & the state · Socialismus a stát
 
-The headings paraphrase positions in debates. Each reply addresses a particular inference. The history cases pair peer-reviewed studies. Some findings rely on published abstracts. Open the full readings for methods, competing accounts and additional references.
+The headings paraphrase positions in debates. Each reply addresses a particular inference. The historical cases and Who pays? pair peer-reviewed studies. Some findings rely on abstracts, earlier manuscripts or the authors’ later accounts. The readings give methods and additional references.
 
-Nadpisy shrnují postoje v debatách vlastními slovy. Každá odpověď zkoumá konkrétní úsudek. V dějinných případech porovnáváme dvojice recenzovaných studií. Některá zjištění vycházejí ze zveřejněných abstraktů. Celé rozbory nabízejí metodiku, odlišné výklady a další zdroje.
+Nadpisy shrnují postoje v debatách vlastními slovy. Každá odpověď zkoumá konkrétní úsudek. V historických případech a v oddílu Kdo platí? porovnáváme dvojice recenzovaných studií. Některá zjištění vycházejí z abstraktů, pracovních verzí nebo pozdějšího popisu autorů. Celé rozbory obsahují metodiku a další zdroje.
 
 App links work with Praxeum running locally on port 3000. · Odkazy do aplikace fungují při místním spuštění na portu 3000.
 
 [Debate guide · Průvodce debatou](http://localhost:3000/#claims)
 
 [Capitalism in history · Dějiny kapitalismu](http://localhost:3000/#claims/history)
+
+[Who pays? · Kdo platí?](http://localhost:3000/#claims/costs)
+
+[Care work · Péče](http://localhost:3000/#claims/care) · [Forced labor · Nucená práce](http://localhost:3000/#claims/forced-labor) · [Austerity · Škrty](http://localhost:3000/#claims/austerity)
 
 - 01 · [Profit is theft from workers / Zisk je krádež na pracujících](#case-marx-value)
 - 02 · [Wage labor requires dispossession / Námezdní práce se neobejde bez vyvlastnění](#case-marx-history)
@@ -53,6 +57,19 @@ App links work with Praxeum running locally on port 3000. · Odkazy do aplikace 
 - 41 · [Capitalism created the poverty it claims to have cured / Kapitalismus vytvořil chudobu, jejíž odstranění si připisuje](#case-poverty-counts)
 - 42 · [When returns beat growth, dynasties take over / Když výnosy předčí růst, převládnou majetkové dynastie](#case-wealth-dynasties)
 - 43 · [Capitalism cannot grow within the carbon budget / Kapitalismus nemůže růst v mezích uhlíkového rozpočtu](#case-carbon-growth)
+- 44 · [Employers depend on care they never pay for / Zaměstnavatelé závisejí na péči, za kterou neplatí](#case-unpaid-care)
+- 45 · [The price of raising children falls on mothers / Cenu za výchovu dětí platí matky](#case-care-penalty)
+- 46 · [Public child care can free women from dependence / Veřejná péče o děti může ženy zbavit závislosti](#case-care-services)
+- 47 · [A longer allowance can lock mothers out of paid work / Delší příspěvek může matkám uzavřít cestu k výdělku](#case-czech-leave)
+- 48 · [Colonial taxes manufactured a labor market / Koloniální daně vytvořily trh práce](#case-hut-tax)
+- 49 · [Colonial budgets hid a tax paid in labor / Koloniální rozpočty skrývaly daň placenou prací](#case-labor-tax)
+- 50 · [Dutch sugar profits rested on forced cultivation / Zisky z jávského cukru stály na nuceném pěstování](#case-java-sugar)
+- 51 · [Silver markets passed the cost of labor to villages / Trh se stříbrem přenesl cenu práce na vesnice](#case-andean-mita)
+- 52 · [Prison leasing restored control over Black labor / Pronájem vězňů obnovil kontrolu nad prací černochů](#case-convict-leasing)
+- 53 · [Austerity can deepen the slump it is supposed to cure / Úspory mohou prohloubit krizi, kterou mají řešit](#case-austerity-slump)
+- 54 · [Austerity disciplines workers by weakening their alternatives / Rozpočtové škrty oslabují vyjednávací pozici pracujících](#case-austerity-inequality)
+- 55 · [Care cuts send the bill back to families / Škrty v péči vracejí účet rodinám](#case-austerity-health)
+- 56 · [The Greek rescue shifted creditors’ losses onto the public / Záchrana Řecka přenesla ztráty věřitelů na veřejnost](#case-greek-bonds)
 
 <a id="case-marx-value"></a>
 
@@ -2247,3 +2264,757 @@ Jefim Vogel and Jason Hickel (2023). [Is green growth happening? An empirical an
 The Lancet Planetary Health 7(9), 2023, pp. e759–e769. Abstract, methods and findings for 2013–19. / The Lancet Planetary Health 7(9), 2023, s. e759–e769. Abstrakt, metody a výsledky pro období 2013 až 2019. · [Evidence · Doklady](http://localhost:3000/#archive/contrast-carbon-growth)
 
 [Debate · Debata](http://localhost:3000/#claims/carbon-growth) · [Full reading · Celý rozbor](http://localhost:3000/#read/carbon-growth)
+
+<a id="case-unpaid-care"></a>
+
+## 44 · Employers depend on care they never pay for
+
+*Who pays? · Housework · Social reproduction*
+
+**The strongest case**
+
+Workers arrive fed and rested. Children grow up with skills the next employer can use. When households absorb the cost of this work, a pay slip can hide how much labor sustains production and who can afford to refuse it.
+
+**Reply**
+
+Unpaid care sustains paid work and has real economic value. Putting a price on a household’s services tells us something about their scale. To establish a debt we also need to know who assumed an obligation, who controlled the arrangement and what the caregiver could refuse.
+
+> If the household stopped providing this care, who would pay for the substitute and whose income would change?
+
+**Evidence and limits**
+
+Household accounts estimate the price of replacing services. Time diaries reveal how care differs from other work at home.
+
+**What would household services add to the accounts?** · The authors valued nonmarket household services at the equivalent of 31% of conventional US GDP in 1965 and 19% in 2004 using time surveys and wage estimates. The estimates include cooking and cleaning as well as care. Valuing these services does not establish who should pay for them.
+
+**Do mothers with higher wages spend less time on care?** · In the authors’ joint model, higher wages go with more child caregiving time and less time for other household production and leisure. These survey relationships cannot show how a particular mother would change her schedule after a raise.
+
+### Zaměstnavatelé závisejí na péči, za kterou neplatí
+
+*Kdo platí? · Domácí práce · Sociální reprodukce*
+
+**Nejsilnější obhajoba**
+
+Pracovníci přicházejí najedení a odpočatí. Děti získávají dovednosti, které využije budoucí zaměstnavatel. Když náklady této práce nesou domácnosti, z výplatní pásky nepoznáme, kolik práce udržuje výrobu ani kdo si může dovolit ji odmítnout.
+
+**Odpověď**
+
+Neplacená péče umožňuje výdělečnou práci a má skutečnou ekonomickou hodnotu. Ocenění služeb domácnosti napoví, jak velký je jejich rozsah. Chceme-li prokázat dluh, musíme také vědět, kdo se k čemu zavázal, kdo o uspořádání rozhodoval a co mohl pečující člověk odmítnout.
+
+> Kdyby domácnost tuto péči přestala poskytovat, kdo by zaplatil náhradu a čí příjem by se změnil?
+
+**Doklady a jejich meze**
+
+Účty domácností odhadují cenu náhrady služeb. Časové deníky ukazují, čím se péče liší od ostatní práce doma.
+
+**Co by v účtech přibylo po ocenění služeb domácností?** · Autoři na základě šetření o využití času a odhadů mezd ocenili netržní služby domácností v roce 1965 na 31 % běžně měřeného amerického HDP a v roce 2004 na 19 %. Odhady zahrnují vedle péče také vaření a úklid. Z ocenění služeb nevyplývá, kdo by za ně měl platit.
+
+**Věnují matky s vyšší mzdou méně času péči?** · Ve společném modelu autorek souvisejí vyšší mzdy s delší péčí o děti a kratší dobou věnovanou ostatní domácí práci a volnému času. Z těchto souvislostí v datech nelze zjistit, jak by po zvýšení mzdy změnila svůj denní rozvrh konkrétní matka.
+
+**Sources · Prameny**
+
+J. Steven Landefeld, Barbara M. Fraumeni and Cindy M. Vojtech (2009). [Accounting for Household Production: A Prototype Satellite Account Using the American Time Use Survey](<https://www.roiw.org/2009/2009-9.pdf>)
+
+Review of Income and Wealth 55(2), 2009, pp. 205–225. Section 4.2, p. 214. / Review of Income and Wealth 55(2), 2009, s. 205–225. Oddíl 4.2, s. 214. · [Evidence · Doklady](http://localhost:3000/#archive/evidence-unpaid-care)
+
+Jean Kimmel and Rachel Connelly (2007). [Mothers’ Time Choices: Caregiving, Leisure, Home Production, and Paid Work](<https://ideas.repec.org/a/uwp/jhriss/v42y2007i3p643-681.html>)
+
+Journal of Human Resources 42(3), 2007, pp. 643–681. Abstract on US time surveys in 2003 and 2004. / Journal of Human Resources 42(3), 2007, s. 643–681. Abstrakt o amerických šetřeních využití času z let 2003 a 2004. · [Evidence · Doklady](http://localhost:3000/#archive/contrast-unpaid-care)
+
+[Debate · Debata](http://localhost:3000/#claims/unpaid-care) · [Full reading · Celý rozbor](http://localhost:3000/#read/unpaid-care)
+
+<a id="case-care-penalty"></a>
+
+## 45 · The price of raising children falls on mothers
+
+*Who pays? · Denmark & Britain · Parenthood*
+
+**The strongest case**
+
+A couple can raise joint income by having the lower earner interrupt a career. The same choice can weaken that parent’s bargaining position if the partnership ends. Small differences in starting pay can compound for years.
+
+**Reply**
+
+Having children can open a lasting earnings gap even when both parents value the arrangement. The gap alone cannot establish discrimination. The strongest challenge to a voluntary account is whether the caregiver shares control of the income and assets built up during those years.
+
+> Whose money and job options would still be available if the couple separated tomorrow?
+
+**Evidence and limits**
+
+Compare the earnings paths of Danish parents with a British change in who received the money for children.
+
+**When did Danish parents’ earnings diverge?** · Ten years after first childbirth, the estimated earnings penalty for women relative to men was 19.4%. Employment, hours and wage rates all contributed. The estimate includes subsequent children. It cannot separate discrimination in equal jobs from every change in work, family decisions and constraints.
+
+**Does it matter who receives child benefit?** · The shift of income toward wives coincided with increased spending on women’s and children’s clothing relative to men’s clothing. Relative clothing purchases test a prediction of complete income pooling. They do not measure each family member’s well-being directly.
+
+### Cenu za výchovu dětí platí matky
+
+*Kdo platí? · Dánsko a Británie · Rodičovství*
+
+**Nejsilnější obhajoba**
+
+Pár může zvýšit společný příjem, když méně vydělávající rodič přeruší kariéru. Tatáž volba může oslabit jeho vyjednávací pozici při rozpadu vztahu. Malé rozdíly v počátečních mzdách se tak mohou po léta zvětšovat.
+
+**Odpověď**
+
+Po narození dětí může mezi rodiči vzniknout trvalý rozdíl ve výdělcích, i když oběma uspořádání vyhovuje. Samotný rozdíl diskriminaci nedokazuje. Pro obhajobu založenou na dobrovolnosti je klíčové, zda pečující rodič spolurozhoduje o příjmech a majetku nashromážděných během těchto let.
+
+> Kdo by měl k dispozici jaké peníze a pracovní možnosti, kdyby se pár zítra rozešel?
+
+**Doklady a jejich meze**
+
+Porovnejte vývoj výdělků dánských rodičů s britskou změnou osoby, které stát vyplácel přídavky na děti.
+
+**Kdy se začaly rozcházet výdělky dánských rodičů?** · Deset let po narození prvního dítěte činil odhad znevýhodnění žen ve výdělcích oproti mužům 19,4 %. Podílela se na něm zaměstnanost, pracovní doba i mzdové sazby. Odhad zahrnuje i vliv dalších dětí. Nedokáže plně oddělit diskriminaci na stejných místech od změn práce, rodinných rozhodnutí a omezení.
+
+**Záleží na tom, kdo dostane přídavek na dítě?** · Když začaly větší část příjmů dostávat manželky, vzrostly výdaje na dámské a dětské oděvy v poměru k výdajům na pánské oblečení. Poměr nákupů oděvů prověřuje jeden důsledek předpokladu plně společného hospodaření. Blahobyt jednotlivých členů rodiny přímo neměří.
+
+**Sources · Prameny**
+
+Henrik Kleven, Camille Landais and Jakob Egholt Søgaard (2019). [Children and Gender Inequality: Evidence from Denmark](<https://researchonline.lse.ac.uk/id/eprint/102364/1/app.20180010.pdf>)
+
+American Economic Journal: Applied Economics 11(4), 2019, pp. 181–209. Figure 1A, p. 190. / American Economic Journal: Applied Economics 11(4), 2019, s. 181–209. Obrázek 1A, s. 190. · [Evidence · Doklady](http://localhost:3000/#archive/evidence-care-penalty)
+
+Shelly J. Lundberg, Robert A. Pollak and Terence J. Wales (1997). [Do Husbands and Wives Pool Their Resources? Evidence from the United Kingdom Child Benefit](<https://ideas.repec.org/a/uwp/jhriss/v32y1997i3p463-480.html>)
+
+Journal of Human Resources 32(3), 1997, pp. 463–480. Abstract on the UK Family Expenditure Survey. / Journal of Human Resources 32(3), 1997, s. 463–480. Abstrakt o britském šetření Family Expenditure Survey. · [Evidence · Doklady](http://localhost:3000/#archive/contrast-care-penalty)
+
+[Debate · Debata](http://localhost:3000/#claims/care-penalty) · [Full reading · Celý rozbor](http://localhost:3000/#read/care-penalty)
+
+<a id="case-care-services"></a>
+
+## 46 · Public child care can free women from dependence
+
+*Who pays? · Norway & Quebec · Child care*
+
+**The strongest case**
+
+Parents can turn down an employer or leave a partner more easily when care is available independently of either. A grandmother can regain her time even when the mother was already employed.
+
+**Reply**
+
+A subsidized place can free a relative’s time or improve a child’s prospects without adding a single paid job. It can also put a child in worse care. The crucial comparison is with the arrangement that family would otherwise have used.
+
+> Did the new place replace good care, unsafe care or a relative’s unpaid shift?
+
+**Evidence and limits**
+
+Norway and Quebec expanded provision under different conditions. Compare which outcomes were measured and what care children would otherwise have received.
+
+**Norwegian preschool and later schooling** · Comparing changes across municipalities, the authors estimated gains in education and later employment participation. Girls and children of less educated mothers appeared to benefit most. The comparison relies on similar underlying trends. Results for Norway’s expansion do not guarantee benefits for every child or program.
+
+**Quebec’s child care expansion and family well-being** · Use of child care and maternal labor supply rose. Several measures of child and family well-being deteriorated, including aggression and illness among children. Concurrent policy changes and differences in earlier employment trends complicate attribution. The reform did not replace the same type of care in every household.
+
+### Veřejná péče o děti může ženy zbavit závislosti
+
+*Kdo platí? · Norsko a Québec · Péče o děti*
+
+**Nejsilnější obhajoba**
+
+Rodiče mohou snáze odmítnout zaměstnavatele nebo odejít od partnera, pokud mají péči dostupnou nezávisle na obou. Babička může získat čas pro sebe, i když matka už pracovala.
+
+**Odpověď**
+
+Dotované místo může uvolnit čas příbuznému nebo zlepšit vyhlídky dítěte, i když nevznikne jediné placené místo. Dítě se ale také může dostat do horší péče. Rozhodující je srovnání s péčí, kterou by rodina využila jinak.
+
+> Nahradilo nové místo dobrou péči, nebezpečné hlídání, nebo neplacenou práci příbuzné?
+
+**Doklady a jejich meze**
+
+Norsko a Québec rozšířily služby za odlišných podmínek. Porovnejte měřené výsledky a péči, kterou by děti jinak dostaly.
+
+**Norská předškolní péče a pozdější vzdělání** · Ze srovnání změn mezi obcemi autoři odhadli příznivý vliv na vzdělání a pozdější zapojení do práce. Nejvíce zřejmě získaly dívky a děti matek s nižším vzděláním. Srovnání předpokládá podobný vývoj bez reformy. Výsledky norského rozšíření péče nezaručují přínos pro každé dítě a každý program.
+
+**Rozšíření péče o děti v Québecu a životní pohoda rodin** · Péči využívalo více rodin a vzrostla nabídka práce matek. Zhoršilo se několik ukazatelů životní pohody rodin a dětí včetně agresivity a nemocnosti dětí. Připsat změny reformě ztěžují souběžná opatření a rozdíly v dřívějším vývoji zaměstnanosti. Reforma nenahradila ve všech domácnostech stejný druh péče.
+
+**Sources · Prameny**
+
+Tarjei Havnes and Magne Mogstad (2011). [No Child Left Behind: Subsidized Child Care and Children's Long-Run Outcomes](<https://www.aeaweb.org/articles?id=10.1257/pol.3.2.97>)
+
+American Economic Journal: Economic Policy 3(2), 2011, pp. 97–129. Publisher abstract on children’s long-run outcomes. / American Economic Journal: Economic Policy 3(2), 2011, s. 97–129. Abstrakt vydavatele o dlouhodobých výsledcích dětí. · [Evidence · Doklady](http://localhost:3000/#archive/evidence-care-services)
+
+Michael Baker, Jonathan Gruber and Kevin Milligan (2008). [Universal Child Care, Maternal Labor Supply, and Family Well-Being](<https://ideas.repec.org/a/ucp/jpolec/v116y2008i4p709-745.html>)
+
+Journal of Political Economy 116(4), 2008, pp. 709–745. Abstract on maternal labor supply and child outcomes. / Journal of Political Economy 116(4), 2008, s. 709–745. Abstrakt o nabídce práce matek a výsledcích dětí. · [Evidence · Doklady](http://localhost:3000/#archive/contrast-care-services)
+
+[Debate · Debata](http://localhost:3000/#claims/care-services) · [Full reading · Celý rozbor](http://localhost:3000/#read/care-services)
+
+<a id="case-czech-leave"></a>
+
+## 47 · A longer allowance can lock mothers out of paid work
+
+*Who pays? · Czechia · 1995 & 2008*
+
+**The strongest case**
+
+A benefit can make staying home affordable just as protection of the job expires. Employers can then recruit a replacement while the parent carries the risk of finding new work and losing experience.
+
+**Reply**
+
+The Czech extension bought some families more time together. It also encouraged mothers to stay home beyond the period of employment protection. The children later had lower rates of university completion on average. A cash transfer, a right to return to work and access to kindergarten are three different resources.
+
+> Would the same families have stayed home if they could keep both the payment and a kindergarten place?
+
+**Evidence and limits**
+
+The same authors follow mothers back to work and eligible children into adulthood. The second outcome can outlast the first.
+
+**Did mothers stay out of paid work permanently?** · Extending the allowance encouraged mothers to stay home past the third birthday. The difference in labor market attachment faded by school entry. Most had returned to the labor force by the time the youngest child was seven. Returning to the labor force includes looking for work. It does not show that mothers recovered their previous jobs, pay or prospects for promotion.
+
+**What changed for the children as adults?** · The authors estimate a six percentage point drop in university enrollment at ages 21–22 among affected children and an eight point drop in completion by age 27. The effects were concentrated among children of less educated mothers. The two studies share authors and a policy change. Families also delayed kindergarten entry. The estimate cannot isolate the value of an additional hour of parental attention.
+
+### Delší příspěvek může matkám uzavřít cestu k výdělku
+
+*Kdo platí? · Česko · 1995 a 2008*
+
+**Nejsilnější obhajoba**
+
+Příspěvek může umožnit rodiči zůstat doma právě ve chvíli, kdy končí ochrana zaměstnání. Zaměstnavatel může přijmout náhradu, zatímco rodič nese riziko hledání nové práce a ztráty praxe.
+
+**Odpověď**
+
+Prodloužení příspěvku umožnilo některým českým rodinám strávit spolu víc času. Zároveň motivovalo matky zůstat doma i po skončení ochrany zaměstnání. Děti později v průměru méně často dokončily vysokou školu. Peněžní dávka, právo na návrat do zaměstnání a přístup do školky jsou tři různé možnosti podpory.
+
+> Zůstaly by stejné rodiny doma, kdyby si mohly ponechat příspěvek i místo ve školce?
+
+**Doklady a jejich meze**
+
+Stejné autorky sledují matky při návratu do práce a děti až do dospělosti. Druhý dopad může přetrvávat déle než první.
+
+**Zůstaly matky mimo placenou práci natrvalo?** · Prodloužení příspěvku podpořilo setrvání matek doma po třetích narozeninách dítěte. Rozdíl v zapojení na trhu práce do nástupu do školy vymizel. Většina se do sedmi let nejmladšího dítěte vrátila na trh práce. Do pracovní síly se počítají i ty, které práci hledají. Návrat tedy nedokládá, že matky získaly zpět původní místo, mzdu nebo vyhlídky na povýšení.
+
+**Co se u dětí změnilo v dospělosti?** · Autorky odhadují u dotčených dětí o šest procentních bodů nižší pravděpodobnost studia vysoké školy ve věku 21–22 let a o osm bodů nižší pravděpodobnost jejího dokončení do 27 let. Dopady se soustředily u dětí méně vzdělaných matek. Obě studie mají stejné autorky a zkoumají stejnou změnu pravidel. Rodiny také odkládaly nástup do školky. Odhad neodděluje hodnotu další hodiny rodičovské pozornosti.
+
+**Sources · Prameny**
+
+Alena Bičáková and Klára Kalíšková (2019). [(Un)intended effects of parental leave policies: Evidence from the Czech Republic](<https://ideas.repec.org/a/eee/labeco/v61y2019ics0927537119300739.html>)
+
+Labour Economics 61 (2019), 101747. Result checked in the same authors’ 2024 article, introduction and §4.4, and their 2016 working paper. / Labour Economics 61 (2019), 101747. Zjištění ověřeno v úvodu a oddílu 4.4 článku stejných autorek z roku 2024 a v jejich pracovní studii z roku 2016. · [Evidence · Doklady](http://localhost:3000/#archive/evidence-czech-leave)
+
+Alena Bičáková and Klára Kalíšková (2024). [Is longer maternal care always beneficial? The impact of a 4-year paid parental leave](<https://link.springer.com/article/10.1007/s00148-024-01010-1>)
+
+Journal of Population Economics 37 (2024), article 36, abstract and sections 4.2–4.3. The comparison is by eligibility. / Journal of Population Economics 37 (2024), článek 36, abstrakt a oddíly 4.2–4.3. Srovnání vychází z nároku na dávku. · [Evidence · Doklady](http://localhost:3000/#archive/contrast-czech-leave)
+
+[Debate · Debata](http://localhost:3000/#claims/czech-leave) · [Full reading · Celý rozbor](http://localhost:3000/#read/czech-leave)
+
+<a id="case-hut-tax"></a>
+
+## 48 · Colonial taxes manufactured a labor market
+
+*Who pays? · East Africa · Cash taxes*
+
+**The strongest case**
+
+A household that can live from its land can refuse a plantation wage. Demand cash by a deadline and punish nonpayment, and the same wage becomes harder to refuse. An employer can benefit without issuing an order.
+
+**Reply**
+
+Yes, in some places officials even pointed taxpayers toward particular employers. A compulsory cash payment could make an unwanted job the best remaining option. People with land, livestock or access to buyers often had other ways to pay. The difference matters if we want to know whose labor the tax made available and at what cost.
+
+> Who could pay by selling produce, and who had to travel to earn wages?
+
+**Evidence and limits**
+
+Compare an official’s instructions about plantation jobs with the ways households found cash in a neighboring colony.
+
+**Did colonial officials steer people toward particular jobs?** · In 1939 a provincial commissioner refused to cut a head tax from ten shillings to eight and recommended farm work in Uwemba. Earlier district records describe people moving to pay a lower rate. The correspondence shows official pressure. It gives no count of workers who accepted a job solely to pay the tax.
+
+**Could a family pay by expanding its own farm?** · Using early Kenyan administrative and labor commission evidence, Lonsdale and Berman trace both sales from household farms and wage work. Land, livestock and access to buyers shaped the response. The records distinguish several ways to raise money without identifying how many workers would have sought wages in the absence of the tax.
+
+### Koloniální daně vytvořily trh práce
+
+*Kdo platí? · Východní Afrika · Peněžní daně*
+
+**Nejsilnější obhajoba**
+
+Domácnost schopná uživit se z vlastní půdy může odmítnout mzdu na plantáži. Když ale musí do určitého dne sehnat hotovost pod hrozbou trestu, stejná mzda se odmítá hůř. Zaměstnavatel může těžit z nátlaku, aniž sám vydá příkaz.
+
+**Odpověď**
+
+Ano, někde úředníci dokonce posílali poplatníky za konkrétními zaměstnavateli. Povinná platba v penězích mohla z nechtěného zaměstnání udělat nejlepší ze zbývajících možností. Lidé s půdou, dobytkem nebo přístupem k odběratelům často dokázali daň uhradit i jinak. Na tom záleží, když zjišťujeme, koho daň přivedla na pracovní trh a co ho to stálo.
+
+> Kdo mohl zaplatit prodejem úrody a kdo musel odejít za výdělkem?
+
+**Doklady a jejich meze**
+
+Srovnejte úřední pokyny k práci na plantážích se způsoby, jak domácnosti získávaly peníze v sousední kolonii.
+
+**Směrovaly úřady poplatníky ke konkrétním zaměstnavatelům?** · V roce 1939 provinční komisař odmítl snížit daň z hlavy z deseti šilinků na osm a doporučil práci na farmách v Uwembě. Starší okresní záznamy popisují stěhování za nižší sazbou. Korespondence dokládá úřední tlak. Neuvádí počet lidí, kteří práci přijali jen proto, aby zaplatili daň.
+
+**Mohla rodina zaplatit daň rozšířením vlastního hospodářství?** · Na základě keňských úředních záznamů a podkladů pracovní komise sledují Lonsdale a Berman prodej z rodinných hospodářství i námezdní práci. Reakce závisela na půdě, dobytku a přístupu k odběratelům. Záznamy rozlišují několik způsobů, jak získat peníze. Neurčují, kolik pracovníků by hledalo placené zaměstnání i bez daně.
+
+**Sources · Prameny**
+
+Peter Chaula and Hezron Kangalawe (2024). [‘Evading the Tax Collector’: Native Responses to the Head Tax in Colonial Njombe, Tanzania, 1920–1960](<https://www.scienceopen.com/document_file/f57acf8b-5901-45d5-822f-4baa06de5f2e/ScienceOpen/RA+-+Chaula_Kangalawe+2024+I2.pdf>)
+
+Zamani 1(2), 2024, pp. 268 and 282, notes 47 and 107. / Zamani 1(2), 2024, s. 268 a 282, poznámky 47 a 107. · [Evidence · Doklady](http://localhost:3000/#archive/evidence-hut-tax)
+
+John Lonsdale and Bruce Berman (1979). [Coping with the Contradictions: The Development of the Colonial State in Kenya, 1895–1914](<https://www.cambridge.org/core/services/aop-cambridge-core/content/view/0CDD1A5175A8455539DE02093930B0B7/S0021853700017503a.pdf/div-class-title-coping-with-the-contradictions-the-development-of-the-colonial-state-in-kenya-1895-1914-div.pdf>)
+
+Journal of African History 20(4), 1979, pp. 497 and 501–502. / Journal of African History 20(4), 1979, s. 497 a 501–502. · [Evidence · Doklady](http://localhost:3000/#archive/contrast-hut-tax)
+
+[Debate · Debata](http://localhost:3000/#claims/hut-tax) · [Full reading · Celý rozbor](http://localhost:3000/#read/hut-tax)
+
+<a id="case-labor-tax"></a>
+
+## 49 · Colonial budgets hid a tax paid in labor
+
+*Who pays? · French West Africa · Roads*
+
+**The strongest case**
+
+A road built with compulsory service looks cheap in an account that records only cash. Farmers surrender time at the cost of food or wages, while officials and exporters can take credit for the new route.
+
+**Reply**
+
+Villagers paid in time, food and work left undone. French colonial budgets often missed much of that contribution. Some infrastructure brought lasting gains. To decide whether compulsory labor benefited the people who supplied it, we need to follow both the road and the costs back to particular households.
+
+> Who supplied the days of work, and did their households get the benefits counted decades later?
+
+**Evidence and limits**
+
+Reconstructing missing tax revenue and measuring lasting public investment answer different parts of the cost question.
+
+**How much revenue did forced work conceal?** · Van Waijenburg estimates a lower bound on the resources supplied in labor across French Africa. In most places these contributions were the largest component of early colonial budgets. Imputed revenue measures what the administration obtained. A household’s loss depends on the season, travel and work it had to abandon.
+
+**Did districts that received early investment keep an advantage?** · Spatial comparisons in French West Africa link early investments to lasting gains in corresponding sectors. Continued investment in already favored places explains part of that persistence. The comparison concerns the location of spending. It does not compare the same project built by paid workers and by conscripts.
+
+### Koloniální rozpočty skrývaly daň placenou prací
+
+*Kdo platí? · Francouzská západní Afrika · Silnice*
+
+**Nejsilnější obhajoba**
+
+Silnice vybudovaná povinnou prací vypadá v peněžních účtech levně. Zemědělci obětují čas na úkor jídla či výdělku, zatímco úředníci a vývozci si mohou připsat zásluhy za novou trasu.
+
+**Odpověď**
+
+Vesničané platili časem, jídlem i prací, kterou doma nestihli. Ve francouzských koloniálních rozpočtech velká část tohoto příspěvku často chyběla. Některé stavby přinesly trvalý užitek. Chceme-li zjistit, zda z nucené práce měli prospěch i ti, kdo ji odvedli, musíme sledovat, jak konkrétní domácnosti silnici využily a co je její stavba stála.
+
+> Kdo odpracoval povinné dny a připadly jeho domácnosti i přínosy naměřené o desítky let později?
+
+**Doklady a jejich meze**
+
+Dopočet chybějících daňových příjmů a měření trvalých účinků veřejných investic odpovídají na různé části otázky o nákladech.
+
+**Kolik příjmů skrývala pracovní povinnost?** · Van Waijenburgová odhaduje dolní mez hodnoty práce vynucené ve francouzských afrických koloniích. Na většině míst šlo v počátcích koloniální správy o největší rozpočtovou položku na straně příjmů. Dopočtený příjem měří, co získala správa. Ztráta domácnosti závisí na roční době, cestování a práci, které se musela vzdát.
+
+**Udržely si okresy s počátečními investicemi náskok?** · Územní srovnání ve Francouzské západní Africe spojuje rané investice s trvalým zlepšením v příslušných oborech. Část náskoku vysvětlují další investice do již zvýhodněných míst. Srovnání se týká umístění výdajů. Neporovnává tentýž projekt postavený jednou za mzdu a podruhé z donucení.
+
+**Sources · Prameny**
+
+Marlous van Waijenburg (2018). [Financing the African Colonial State: The Revenue Imperative and Forced Labor](<https://doi.org/10.1017/S0022050718000049>)
+
+Journal of Economic History 78(1), 2018, pp. 40–80, abstract on corvée estimates. / Journal of Economic History 78(1), 2018, s. 40–80, abstrakt k odhadům hodnoty roboty. · [Evidence · Doklady](http://localhost:3000/#archive/evidence-labor-tax)
+
+Elise Huillery (2009). [History Matters: The Long-Term Impact of Colonial Public Investments in French West Africa](<https://www.aeaweb.org/articles?id=10.1257/app.1.2.176>)
+
+American Economic Journal: Applied Economics 1(2), 2009, pp. 176–215, abstract. / American Economic Journal: Applied Economics 1(2), 2009, s. 176–215, abstrakt. · [Evidence · Doklady](http://localhost:3000/#archive/contrast-labor-tax)
+
+[Debate · Debata](http://localhost:3000/#claims/labor-tax) · [Full reading · Celý rozbor](http://localhost:3000/#read/labor-tax)
+
+<a id="case-java-sugar"></a>
+
+## 50 · Dutch sugar profits rested on forced cultivation
+
+*Who pays? · Java · Dutch rule*
+
+**The strongest case**
+
+The authorities could compel households to deliver crops and work when they would otherwise be growing food. A factory that made its district richer later could still have transferred wealth from villagers to colonial interests.
+
+**Reply**
+
+Parts of Java near colonial sugar factories later became more industrial and prosperous. Other evidence links heavier forced labor under the wider Dutch cultivation system to higher death rates. A school built decades later could help a worker’s grandchildren. It could hardly compensate a worker who died before seeing it.
+
+> Could a voluntary mill have delivered the same infrastructure without imposing the earlier losses?
+
+**Evidence and limits**
+
+The mortality estimates cover demands across crops. The later development comparison follows specific sugar factories and their supply areas.
+
+**How did compulsory cultivation affect death rates?** · Using Amsterdam crop prices to predict labor demands, the authors estimate that keeping 1830s and 1840s pressure would have raised crude death rates by about 10–30 percent in the late 1870s. The comparison covers several crops. For a causal reading, price shocks must affect mortality only through the demands on workers.
+
+**What remained near the old sugar factories?** · Actual factory areas later had more industry and wealth than similar potential sites. Across supply boundaries, villages obliged to grow cane had more village land, more schools and higher educational attainment. A local advantage today cannot establish a net gain for the original workers or the necessity of coerced supply.
+
+### Zisky z jávského cukru stály na nuceném pěstování
+
+*Kdo platí? · Jáva · Nizozemská nadvláda*
+
+**Nejsilnější obhajoba**
+
+Úřady mohly domácnosti nutit odevzdávat plodiny a pracovat v době, kdy by si jinak pěstovaly potraviny. Továrna, která později přispěla k bohatství okresu, mohla zároveň přesouvat bohatství od vesničanů ke kolonizátorům.
+
+**Odpověď**
+
+Některé oblasti Jávy v okolí koloniálních cukrovarů se později více industrializovaly a zbohatly. Jiné doklady spojují vyšší zatížení nucenou prací v širším nizozemském systému povinného pěstování s vyšší úmrtností. Škola postavená o desítky let později mohla prospět vnoučatům pracovníka. Pokud pracovník předčasně zemřel, jemu samotnému už nic nevynahradila.
+
+> Mohl cukrovar s dobrovolnými dodávkami přinést stejnou infrastrukturu bez dřívějších ztrát?
+
+**Doklady a jejich meze**
+
+Odhady úmrtnosti pokrývají pracovní nároky u různých plodin. Srovnání pozdějšího rozvoje sleduje konkrétní cukrovary a jejich zásobovací oblasti.
+
+**Jak povinné pěstování ovlivnilo úmrtnost?** · Autoři odhadují požadavky na práci z amsterdamských cen plodin. Kdyby zátěž zůstala na úrovni třicátých a čtyřicátých let devatenáctého století, byla by podle nich hrubá míra úmrtnosti koncem sedmdesátých let asi o 10 až 30 procent vyšší. Srovnání zahrnuje více plodin. Příčinný výklad předpokládá, že cenové šoky ovlivňují úmrtnost přes nároky na práci a nepůsobí na ni jinou nezávislou cestou.
+
+**Co zůstalo v okolí někdejších cukrovarů?** · Kolem skutečných cukrovarů se později soustředilo více průmyslu a bohatství než na podobných možných stanovištích. Vesnice s povinnými dodávkami třtiny měly oproti sousedům za hranicí více obecní půdy, více škol a vzdělanější obyvatele. Dnešní místní výhoda nedokládá čistý přínos pro původní pracovníky ani nezbytnost vynucených dodávek.
+
+**Sources · Prameny**
+
+Pim de Zwart, Daniel Gallardo-Albarrán and Auke Rijpma (2022). [The Demographic Effects of Colonialism: Forced Labor and Mortality in Java, 1834–1879](<https://doi.org/10.1017/S0022050721000577>)
+
+Journal of Economic History 82(1), 2022, pp. 211–249, Tables 5–6 and p. 245. / Journal of Economic History 82(1), 2022, s. 211–249, tabulky 5–6 a s. 245. · [Evidence · Doklady](http://localhost:3000/#archive/evidence-java-sugar)
+
+Melissa Dell and Benjamin A. Olken (2020). [The Development Effects of the Extractive Colonial Economy: The Dutch Cultivation System in Java](<https://ideas.repec.org/a/oup/restud/v87y2020i1p164-203..html>)
+
+Review of Economic Studies 87(1), 2020, pp. 164–203, abstract on factory sites and village boundaries. / Review of Economic Studies 87(1), 2020, s. 164–203, abstrakt ke stanovištím cukrovarů a hranicím zásobovacích oblastí. · [Evidence · Doklady](http://localhost:3000/#archive/contrast-java-sugar)
+
+[Debate · Debata](http://localhost:3000/#claims/java-sugar) · [Full reading · Celý rozbor](http://localhost:3000/#read/java-sugar)
+
+<a id="case-andean-mita"></a>
+
+## 51 · Silver markets passed the cost of labor to villages
+
+*Who pays? · Andes · Silver mining*
+
+**The strongest case**
+
+A mine supplied with conscripts can pay less than it would need to attract workers. Even if a merchant pays the prevailing price for silver, the forced contribution may already be reflected in that price.
+
+**Reply**
+
+Potosí had drafted miners, hired workers and people who worked ore on their own account. Access to silver let some villages pay for substitutes. The obligation remained. The strongest evidence of lasting damage comes from the places obliged to send workers.
+
+> What would a mine have offered if the villages could refuse both the draft and the bill for a substitute?
+
+**Evidence and limits**
+
+One paper follows the villages that sent workers. The other reconstructs bargaining and trade at the mines.
+
+**What happened to the communities that supplied miners?** · Near the former draft boundary in Peru, Dell estimates about 25% lower household consumption and roughly six percentage points more stunting among schoolchildren on the obligated side. The estimate concerns places near the boundary and depends on how similar their trajectories otherwise would have been. The consumption sample is small. Neither outcome measures profits in Europe.
+
+**Who controlled ore and its processing?** · Barragán describes how independent miners and small mills challenged Spanish owners’ control over production. Women refined and traded ore. Hired and coerced labor operated alongside one another. Evidence that workers won control over part of production cannot tell us whether the original draft was voluntary or how much the sending villages lost.
+
+### Trh se stříbrem přenesl cenu práce na vesnice
+
+*Kdo platí? · Andy · Těžba stříbra*
+
+**Nejsilnější obhajoba**
+
+Důl zásobovaný povolanými pracovníky může platit méně, než by musel nabídnout k jejich získání. I když obchodník zaplatí běžnou cenu stříbra, vynucený příspěvek se v ní už může odrážet.
+
+**Odpověď**
+
+V Potosí pracovali povolaní horníci, námezdní dělníci i lidé zpracovávající rudu na vlastní účet. Díky přístupu ke stříbru mohly některé obce zaplatit za náhradníky. Povinnost však trvala. Nejsilnější doklady trvalých škod pocházejí právě z míst povinných vysílat pracovníky.
+
+> Co by důl nabídl, kdyby obce mohly odmítnout odvod i účet za náhradníka?
+
+**Doklady a jejich meze**
+
+Jedna studie sleduje obce vysílající pracovníky. Druhá rekonstruuje vyjednávání a obchod u dolů.
+
+**Jak dopadly obce, které dodávaly horníky?** · V Peru na straně někdejší hranice s pracovní povinností, odhaduje Dellová asi o 25 % nižší spotřebu domácností a zhruba o šest procentních bodů vyšší výskyt růstové retardace u školáků. Odhad platí pro místa u hranice a závisí na tom, jak podobně by se bez povinnosti vyvíjela. Vzorek domácností pro měření spotřeby je malý. Ani jeden ukazatel neměří zisky v Evropě.
+
+**Kdo ovládal rudu a její zpracování?** · Barragánová popisuje, jak samostatní horníci a malé úpravny narušovali kontrolu španělských vlastníků nad výrobou. Ženy zpracovávaly rudu a obchodovaly s ní. Námezdní i nucená práce existovaly vedle sebe. Doklady o tom, že pracovníci získali kontrolu nad částí výroby, neurčují dobrovolnost původního odvodu ani velikost ztrát vysílajících obcí.
+
+**Sources · Prameny**
+
+Melissa Dell (2010). [The Persistent Effects of Peru’s Mining Mita](<https://dell.scholars.harvard.edu/sites/g/files/omnuum7696/files/dell/files/ecta8121_0.pdf>)
+
+Econometrica 78 (2010), p. 1863 and the boundary estimates. Consumption comes from the 2001 survey. / Econometrica 78 (2010), s. 1863 a odhady podél hranice. Spotřeba vychází ze šetření v roce 2001. · [Evidence · Doklady](http://localhost:3000/#archive/evidence-andean-mita)
+
+Rossana Barragán (2017). [Working Silver for the World: Mining Labor and Popular Economy in Colonial Potosí](<https://doi.org/10.1215/00182168-3824041>)
+
+Hispanic American Historical Review 97 (2017), pp. 193–222, abstract on Potosí through the eighteenth century. / Hispanic American Historical Review 97 (2017), s. 193–222, abstrakt o Potosí do 18. století. · [Evidence · Doklady](http://localhost:3000/#archive/contrast-andean-mita)
+
+[Debate · Debata](http://localhost:3000/#claims/andean-mita) · [Full reading · Celý rozbor](http://localhost:3000/#read/andean-mita)
+
+<a id="case-convict-leasing"></a>
+
+## 52 · Prison leasing restored control over Black labor
+
+*Who pays? · Georgia · After emancipation*
+
+**The strongest case**
+
+After emancipation a state could still sell the use of a prisoner’s labor. A firm might gain workers directly, while the prospect of prosecution could discourage free workers from challenging an employer.
+
+**Reply**
+
+Georgia gave companies control over the labor of overwhelmingly Black prisoners after emancipation. This was a real route back into forced work. The link to the plantation economy is subtler. A mine could gain a worker through a conviction that cost a planter a farmhand.
+
+> Why might a planter prefer a worker to avoid prison while a railroad wanted more prisoners?
+
+**Evidence and limits**
+
+The 1880 records describe leasing. A later cotton shock tests labor discipline after the state ended those contracts.
+
+**Where did Georgia imprison more Black men?** · Comparing counties at the 90th and 10th percentiles of Black land value per person, Muller estimates over 50% higher probability of imprisonment for property crime among Black men in the higher group. This is a county association. It cannot show that the particular men imprisoned owned land, how many were innocent or which stage of enforcement produced the gap.
+
+**What changed when the cotton pest arrived?** · As the boll weevil spread across Georgia, the estimated rate of prison admissions of Black people for property crimes rose 36%. The authors find no statistically significant corresponding change for homicide. Leasing had ended. The pest changed livelihoods as well as employers’ demand for labor. Counts of admissions alone cannot distinguish changes in offenses from selective enforcement.
+
+### Pronájem vězňů obnovil kontrolu nad prací černochů
+
+*Kdo platí? · Georgie · Po zrušení otroctví*
+
+**Nejsilnější obhajoba**
+
+Po zrušení otroctví mohl stát stále prodat možnost využívat práci vězně. Firma tak mohla přímo získat pracovníky a hrozba stíhání mohla svobodné pracovníky odradit od odporu vůči zaměstnavateli.
+
+**Odpověď**
+
+Po zrušení otroctví dala Georgie podnikům kontrolu nad prací vězňů, v naprosté většině černochů. Byla to skutečná cesta zpět k nucené práci. Vazba na plantážní hospodářství je složitější. Důl mohl odsouzením získat pracovníka, o kterého plantážník přišel.
+
+> Proč mohl mít plantážník zájem, aby pracovník do vězení nešel, zatímco železnice žádala víc vězňů?
+
+**Doklady a jejich meze**
+
+Záznamy z roku 1880 popisují pronájem. Pozdější otřes v pěstování bavlny prověřuje pracovní kázeň po ukončení těchto smluv.
+
+**Kde v Georgii věznili více černochů?** · Při srovnání okresů na 90. a 10. percentilu hodnoty půdy v rukou černošského obyvatelstva na osobu odhaduje Muller u černochů v horní skupině o více než 50 % vyšší pravděpodobnost uvěznění za majetkový delikt. Jde o souvislost mezi údaji za okresy. Nezjistíme z ní, zda právě uvěznění muži vlastnili půdu, kolik jich bylo nevinných ani ve které fázi řízení rozdíl vznikl.
+
+**Co se změnilo s příchodem škůdce bavlníku?** · Při šíření nosatce Anthonomus grandis po Georgii stoupla podle odhadu míra nástupů černošských obyvatel do vězení za majetkové delikty o 36 %. U usmrcení autoři statisticky významnou změnu nezjistili. Pronájem vězňů už skončil. Škůdce zasáhl obživu rodin i poptávku po práci. Z počtu nástupů do vězení nelze oddělit změny v počtu deliktů od selektivního vymáhání práva.
+
+**Sources · Prameny**
+
+Christopher Muller (2018). [Freedom and Convict Leasing in the Postbellum South](<https://escholarship.org/content/qt0w11j3sq/qt0w11j3sq.pdf>)
+
+American Journal of Sociology 124 (2018), Table 3, 1880 census and prison records. / American Journal of Sociology 124 (2018), tabulka 3, sčítání z roku 1880 a vězeňské záznamy. · [Evidence · Doklady](http://localhost:3000/#archive/evidence-convict-leasing)
+
+Christopher Muller and Daniel Schrage (2021). [The Political Economy of Incarceration in the Cotton South, 1910–1925](<https://escholarship.org/content/qt5jb7286v/qt5jb7286v.pdf?download=1>)
+
+American Journal of Sociology 127 (2021), Figure 2, Georgia, 1910–1925. / American Journal of Sociology 127 (2021), obrázek 2, Georgie, 1910–1925. · [Evidence · Doklady](http://localhost:3000/#archive/contrast-convict-leasing)
+
+[Debate · Debata](http://localhost:3000/#claims/convict-leasing) · [Full reading · Celý rozbor](http://localhost:3000/#read/convict-leasing)
+
+<a id="case-austerity-slump"></a>
+
+## 53 · Austerity can deepen the slump it is supposed to cure
+
+*Who pays? · Fiscal policy · Recessions*
+
+**The strongest case**
+
+A public spending cut is a lost order or paycheck for someone. If many households cut purchases together and businesses see fewer customers, investment may shrink even when borrowing becomes cheaper.
+
+**Reply**
+
+A credible plan to reduce borrowing can encourage private investment. Historical evidence also shows that deficit cuts can depress demand, particularly when businesses have few reasons to expand. A plan that loses less output than a tax increase may still deepen a slump.
+
+> What would replace the missing demand if interest rates could fall no further?
+
+**Evidence and limits**
+
+Compare the average response to deliberate deficit cuts with the different effects of spending cuts and tax increases in multiyear plans.
+
+**What followed deliberate deficit cuts?** · The authors use policy records to isolate deficit cuts unrelated to expected economic conditions. They estimate contractions in private demand and GDP where conventional measures can suggest expansion. Recorded motives help distinguish policy from automatic budget changes. They cannot rule out every simultaneous financial shock or identify the effect of each kind of cut.
+
+**Does the composition of a multiyear plan matter?** · Spending-based adjustments cost less output than tax-based plans in the simulations, particularly with lasting changes. The authors highlight different reactions of investment and business confidence. A smaller output cost can still be a loss. Average results for entire plans cannot rank two individual services for the next budget.
+
+### Úspory mohou prohloubit krizi, kterou mají řešit
+
+*Kdo platí? · Rozpočtová politika · Recese*
+
+**Nejsilnější obhajoba**
+
+Snížení veřejných výdajů znamená pro někoho ztrátu zakázky nebo výplaty. Omezí-li mnoho domácností nákupy naráz a firmám ubudou zákazníci, mohou investice klesnout i při levnějším úvěru.
+
+**Odpověď**
+
+Věrohodný plán na omezení půjček státu může podpořit soukromé investice. Historické zkušenosti ale také ukazují, že snižování schodku může oslabit poptávku, zvlášť když firmy nemají důvod rozšiřovat výrobu. I plán, při němž výroba klesne méně než po zvýšení daní, může prohloubit krizi.
+
+> Co by nahradilo chybějící poptávku, kdyby úrokové sazby už nemohly klesat?
+
+**Doklady a jejich meze**
+
+Srovnejte průměrnou reakci na záměrné snižování schodků s různými účinky výdajových škrtů a růstu daní ve víceletých plánech.
+
+**Co následovalo po záměrném snižování schodků?** · Autoři vybírají opatření přijatá za účelem snížení schodků, u nichž nebyl důvodem očekávaný vývoj ekonomiky. Odhadují pokles soukromé poptávky i HDP tam, kde běžná měřítka mohou naznačovat růst. Zaznamenané motivy pomáhají odlišit záměrnou politiku od automatických změn rozpočtu. Nevyloučí každý souběžný finanční otřes ani neurčí dopad každého druhu škrtu.
+
+**Záleží na skladbě víceletého plánu?** · Při převaze úspor ve výdajích byla v simulacích ztráta produkce menší než u daňových plánů, zvlášť při trvalých změnách. Autoři zdůrazňují rozdílné reakce investic a důvěry podniků. I menší ztráta výroby je pořád ztráta. Průměrné výsledky celých plánů neurčí, které ze dvou služeb dát v příštím rozpočtu přednost.
+
+**Sources · Prameny**
+
+Jaime Guajardo, Daniel Leigh and Andrea Pescatori (2014). [Expansionary Austerity? International Evidence](<https://ideas.repec.org/a/bla/jeurec/v12y2014i4p949-968.html>)
+
+Journal of the European Economic Association 12(4), 2014, pp. 949–968. Abstract on policy documents and short-run outcomes in OECD economies. / Journal of the European Economic Association 12(4), 2014, s. 949–968. Abstrakt o dobových dokumentech a krátkodobých výsledcích ekonomik OECD. · [Evidence · Doklady](http://localhost:3000/#archive/evidence-austerity-slump)
+
+Alberto Alesina, Carlo Favero and Francesco Giavazzi (2015). [The output effect of fiscal consolidation plans](<https://ideas.repec.org/a/eee/inecon/v96y2015is1ps19-s42.html>)
+
+Journal of International Economics 96, supplement 1, 2015, pp. S19–S42. Abstract on simulations of 30 years of plans across 16 OECD countries. / Journal of International Economics 96, příloha 1, 2015, s. S19–S42. Abstrakt o simulacích plánů ze 16 zemí OECD za třicet let. · [Evidence · Doklady](http://localhost:3000/#archive/contrast-austerity-slump)
+
+[Debate · Debata](http://localhost:3000/#claims/austerity-slump) · [Full reading · Celý rozbor](http://localhost:3000/#read/austerity-slump)
+
+<a id="case-austerity-inequality"></a>
+
+## 54 · Austerity disciplines workers by weakening their alternatives
+
+*Who pays? · Income distribution · Employment*
+
+**The strongest case**
+
+Cut benefits or public jobs and more people must accept an offer quickly. Employers can gain bargaining power even if national income falls. What looks like a failed recovery policy may serve a class interest.
+
+**Reply**
+
+Cuts can strengthen an employer’s hand when they leave workers with fewer ways to refuse a bad offer. Cross-country studies find increases in inequality during many deficit reductions. To establish a policy of class discipline, we need evidence about the alternatives available to workers and the decisions made by those choosing the cuts.
+
+> Would the same deficit reduction with more protection for low incomes have shifted the balance of power as much?
+
+**Evidence and limits**
+
+Separate changes in inequality observed during consolidation from the effects of unemployment, taxes and targeted protection.
+
+**When did income gaps widen during consolidation?** · The authors report rising income inequality during consolidation. Spending cuts tended to widen gaps, tax increases tended to narrow them and the estimates were larger following banking crises. Crises affect income and the choice of policy together. The national estimates cannot identify a particular employer’s leverage or a deliberate attempt to discipline workers.
+
+**Can a smaller budget still protect low incomes?** · Woo and colleagues identify unemployment as a channel for higher inequality. Their results suggest that progressive taxes and targeted transfers can offset part of the damage during wider spending reductions. The study compares policy packages. It cannot establish that every eligible household receives the intended support or that protected income restores bargaining power.
+
+### Rozpočtové škrty oslabují vyjednávací pozici pracujících
+
+*Kdo platí? · Rozdělení příjmů · Zaměstnanost*
+
+**Nejsilnější obhajoba**
+
+Po omezení dávek nebo veřejných pracovních míst musí víc lidí rychle přijmout nabídku práce. Zaměstnavatelé mohou získat vyjednávací sílu i při poklesu národního příjmu. Neúspěšná politika oživení může sloužit třídnímu zájmu.
+
+**Odpověď**
+
+Škrty mohou posílit postavení zaměstnavatele, pokud pracovníkům zbyde méně možností odmítnout špatnou nabídku. Mezinárodní studie zjišťují při mnoha pokusech o snížení schodku růst nerovnosti. Chceme-li doložit záměr udržet pracující v poslušnosti, potřebujeme znát jejich možnosti i rozhodování těch, kdo škrty vybírali.
+
+> Změnilo by stejné snížení schodku při větší ochraně nízkých příjmů poměr sil stejnou měrou?
+
+**Doklady a jejich meze**
+
+Oddělte změny nerovnosti pozorované během konsolidace od dopadů nezaměstnanosti, daní a cílené ochrany.
+
+**Kdy se při konsolidaci zvětšily příjmové rozdíly?** · Autoři uvádějí růst příjmové nerovnosti při konsolidaci. Výdajové škrty rozdíly zpravidla zvětšovaly, zvýšení daní je obvykle zmenšovalo. Po bankovních krizích byly odhadované dopady větší. Krize ovlivňují zároveň příjmy i volbu politiky. Celostátní odhady neurčí vyjednávací sílu konkrétního zaměstnavatele ani záměr přimět pracovníky k poslušnosti.
+
+**Může i menší rozpočet chránit nízké příjmy?** · Woo a spoluautoři označují nezaměstnanost za jednu z cest k větší nerovnosti. Podle výsledků mohou progresivní daně a cílené transfery při celkovém snižování výdajů část škod vyrovnat. Studie srovnává balíky opatření. Neprokazuje, že zamýšlenou pomoc dostane každá domácnost s nárokem ani že ochrana příjmu obnoví vyjednávací sílu.
+
+**Sources · Prameny**
+
+Luca Agnello and Ricardo M. Sousa (2014). [How Does Fiscal Consolidation Impact on Income Inequality?](<https://ideas.repec.org/a/bla/revinw/v60y2014i4p702-726.html>)
+
+Review of Income and Wealth 60(4), 2014, pp. 702–726. Abstract on a panel of 18 industrialized countries from 1978 to 2009. / Review of Income and Wealth 60(4), 2014, s. 702–726. Abstrakt o panelu 18 průmyslových zemí za léta 1978 až 2009. · [Evidence · Doklady](http://localhost:3000/#archive/evidence-austerity-inequality)
+
+Jaejoon Woo, Elva Bova, Tidiane Kinda and Y. Sophia Zhang (2017). [Distributional Consequences of Fiscal Adjustments: What Do the Data Say?](<https://link.springer.com/article/10.1057/s41308-016-0021-1>)
+
+IMF Economic Review 65(2), 2017, pp. 273–307. Abstract on a panel of 17 OECD countries and selected cases. / IMF Economic Review 65(2), 2017, s. 273–307. Abstrakt o panelu 17 zemí OECD a vybraných případech. · [Evidence · Doklady](http://localhost:3000/#archive/contrast-austerity-inequality)
+
+[Debate · Debata](http://localhost:3000/#claims/austerity-inequality) · [Full reading · Celý rozbor](http://localhost:3000/#read/austerity-inequality)
+
+<a id="case-austerity-health"></a>
+
+## 55 · Care cuts send the bill back to families
+
+*Who pays? · England · Social care*
+
+**The strongest case**
+
+An older person still needs help eating or washing when a council cancels a visit. A daughter may work fewer hours, a hospital may treat a preventable injury or the person may go without help.
+
+**Reply**
+
+Some work moves to relatives, some to emergency departments, and some may go undone. English evidence makes it hard to claim that cutting a council’s care bill releases an equal amount of resources. It also gives little support to the prediction that hospitals automatically swallow every pound saved.
+
+> Whose time and whose unmet needs are missing from the budget saving?
+
+**Evidence and limits**
+
+One study counts visits to emergency departments. The other counts emergency admissions to hospital. Many visits end without admission.
+
+**Emergency visits after English care cuts** · Using historical funding shares and national spending trends as an instrument, the authors attribute a quarter to half of the growth in emergency visits by people aged 65 and over to cuts in long-term care. Total hospital costs changed little. The estimate depends on historical funding patterns having no other route to changing emergency use. Hospital spending leaves out unpaid family work.
+
+**Acute admissions across 132 English councils** · A panel regression for residents aged 65 and over finds no significant association between changes in social care spending and emergency admissions. The estimated incidence rate ratio is 1.009 with a 95% confidence interval of 0.965 to 1.056. People assessed and discharged without admission do not enter this outcome. Council averages can conceal losses for particular recipients.
+
+### Škrty v péči vracejí účet rodinám
+
+*Kdo platí? · Anglie · Sociální péče*
+
+**Nejsilnější obhajoba**
+
+Když obec zruší návštěvu pečovatelky, starší člověk dál potřebuje pomoc s jídlem či mytím. Dcera může omezit práci, nemocnice ošetřit zbytečné zranění nebo člověk zůstane bez pomoci.
+
+**Odpověď**
+
+Část práce převezmou příbuzní, část personál urgentního příjmu a něco se možná neudělá vůbec. Podle anglických studií lze těžko tvrdit, že se snížením výdajů samosprávy na péči uvolní zdroje ve stejné hodnotě. Slabou oporu má i předpověď, že nemocnice automaticky spolknou každou ušetřenou libru.
+
+> Čí čas a čí nenaplněné potřeby se ve vykázané úspoře neobjeví?
+
+**Doklady a jejich meze**
+
+Jedna studie počítá návštěvy pohotovosti. Druhá sleduje akutní hospitalizace. Mnoho návštěv končí bez přijetí na lůžko.
+
+**Návštěvy urgentního příjmu po škrtech v anglické sociální péči** · Autoři využívají jako instrumentální proměnnou dřívější podíly na financování a celostátní vývoj výdajů. Škrtům v dlouhodobé péči připisují čtvrtinu až polovinu nárůstu návštěv urgentního příjmu u lidí od 65 let. Celkové náklady nemocnic se změnily málo. Odhad předpokládá, že dřívější rozdělení peněz neovlivňuje změny ve využití urgentního příjmu jinou cestou. Výdaje nemocnic nezachycují neplacenou práci rodin.
+
+**Akutní hospitalizace ve 132 anglických samosprávách** · Panelová regrese u obyvatel ve věku od 65 let neukázala statisticky významnou souvislost mezi změnami výdajů na sociální péči a akutními hospitalizacemi. Odhadovaný poměr měr incidence činí 1,009 s 95% intervalem spolehlivosti od 0,965 do 1,056. Do tohoto ukazatele se nezapočítají lidé, kteří po vyšetření odejdou domů bez hospitalizace. Průměry za celou samosprávu mohou skrýt újmu jednotlivých příjemců péče.
+
+**Sources · Prameny**
+
+Rowena Crawford, George Stoye and Ben Zaranko (2021). [Long-term care spending and hospital use among the older population in England](<https://ifs.org.uk/journals/long-term-care-spending-and-hospital-use-among-older-population-england>)
+
+Journal of Health Economics 78, 2021, article 102477. Published abstract via the Institute for Fiscal Studies, results for 2009–10 to 2017–18. / Journal of Health Economics 78, 2021, článek 102477. Abstrakt zveřejněný na webu Institute for Fiscal Studies, výsledky za rozpočtové roky 2009/10 až 2017/18. · [Evidence · Doklady](http://localhost:3000/#archive/evidence-austerity-health)
+
+Paul Seamer and colleagues (2019). [Did government spending cuts to social care for older people lead to an increase in emergency hospital admissions? An ecological study, England 2005–2016](<https://pmc.ncbi.nlm.nih.gov/articles/PMC6501965/>)
+
+BMJ Open 9, 2019, e024577. Methods and table 2, within-council estimates, April 2005 to March 2016. / BMJ Open 9, 2019, e024577. Metodika a tabulka 2, odhady změn v jednotlivých samosprávách od dubna 2005 do března 2016. · [Evidence · Doklady](http://localhost:3000/#archive/contrast-austerity-health)
+
+[Debate · Debata](http://localhost:3000/#claims/austerity-health) · [Full reading · Celý rozbor](http://localhost:3000/#read/austerity-health)
+
+<a id="case-greek-bonds"></a>
+
+## 56 · The Greek rescue shifted creditors’ losses onto the public
+
+*Who pays? · Greece · 2012*
+
+**The strongest case**
+
+Public loans can repay private claims at maturity. By the time a restructuring arrives, some investors have exited while taxpayers still guarantee fresh credit. People who depend on pensions or local jobs have fewer ways to leave.
+
+**Reply**
+
+Greece reduced what it owed participating bondholders. The rescue also let some creditors exit before the exchange, shifted risk onto public balance sheets and required action to stabilize banks. The claim that creditors escaped every loss fails. The objection that political choices shaped which creditors lost money survives.
+
+> Which creditors would have lost more under an earlier write-down, and how much would it have cost to protect depositors?
+
+**Evidence and limits**
+
+First reconstruct the Greek bond exchange. Then ask what earlier debt crises tell us about the difference between writing off debt and postponing payments.
+
+**How much debt relief did Greece obtain?** · The authors estimate debt relief exceeding half of Greek GDP in 2012. They also conclude that the timing and design limited the relief and put European taxpayers at risk. GDP scales the authors’ estimate of relief. The 53.5% principal reduction uses a different denominator. Neither number gives the eventual cost to any household.
+
+**When did debt relief precede recovery?** · Across the episodes studied, outright debt write-offs were followed by improved conditions. Maturity extensions or lower interest rates generally lacked the same pattern for growth and credit ratings. The last sample ends before the Greek exchange. The papers share a coauthor. Recovery after a write-off tells us little about the distribution of losses within a country.
+
+### Záchrana Řecka přenesla ztráty věřitelů na veřejnost
+
+*Kdo platí? · Řecko · 2012*
+
+**Nejsilnější obhajoba**
+
+Veřejné půjčky mohou splatit soukromé pohledávky. Než dojde k restrukturalizaci, část investorů už odešla a daňoví poplatníci dál ručí za nový úvěr. Lidé závislí na důchodech nebo místní práci mají méně možností odejít.
+
+**Odpověď**
+
+Řecko snížilo své závazky vůči držitelům dluhopisů zapojeným do výměny. Záchranný program také umožnil některým věřitelům odejít před výměnou, přenesl riziko na veřejné rozpočty a vyžádal si stabilizaci bank. Tvrzení, že věřitelé unikli všem ztrátám, neobstojí. Námitka, že politická rozhodnutí ovlivnila, kteří věřitelé prodělali, zůstává.
+
+> Kteří věřitelé by při dřívějším odpisu ztratili víc a kolik by stála ochrana vkladatelů?
+
+**Doklady a jejich meze**
+
+Nejprve rekonstruujte výměnu řeckých dluhopisů. Potom zkoumejte, co starší krize vypovídají o rozdílu mezi odpisem dluhu a odkladem plateb.
+
+**Jak velkou dluhovou úlevu Řecko získalo?** · Autoři odhadují úlevu přesahující polovinu řeckého HDP v roce 2012. Zároveň usuzují, že načasování a podoba výměny omezily rozsah úlevy a vystavily evropské daňové poplatníky riziku. Odhad úlevy autoři vztahují k HDP. Snížení jistiny o 53,5 % má jiný jmenovatel. Ani jedno číslo neudává konečné náklady konkrétní domácnosti.
+
+**Kdy po dluhové úlevě přišlo oživení?** · Ve zkoumaných případech se po přímém odpisu dluhu podmínky zlepšovaly. Po prodloužení splatnosti či snížení sazeb se u růstu a ratingu obdobný vzorec zpravidla neobjevil. Poslední soubor končí před řeckou výměnou. Práce mají společného spoluautora. Oživení po odpisu nám o rozdělení ztrát uvnitř země mnoho neřekne.
+
+**Sources · Prameny**
+
+Jeromin Zettelmeyer, Christoph Trebesch and Mitu Gulati (2013). [The Greek Debt Restructuring: An Autopsy](<https://ideas.repec.org/a/oup/ecpoli/v28y2013i75p513-563..html>)
+
+Economic Policy 28 (2013), pp. 513–563, published abstract. See also working paper 13-8, p. 10. / Economic Policy 28 (2013), s. 513–563, publikovaný abstrakt. Viz také pracovní studie 13-8, s. 10. · [Evidence · Doklady](http://localhost:3000/#archive/evidence-greek-bonds)
+
+Carmen M. Reinhart and Christoph Trebesch (2016). [Sovereign Debt Relief and Its Aftermath](<https://ideas.repec.org/a/bla/jeurec/v14y2016i1p215-251.html>)
+
+Journal of the European Economic Association 14 (2016), pp. 215–251, abstract. Samples cover 1920–1939 and 1978–2010. / Journal of the European Economic Association 14 (2016), s. 215–251, abstrakt. Soubory pokrývají léta 1920–1939 a 1978–2010. · [Evidence · Doklady](http://localhost:3000/#archive/contrast-greek-bonds)
+
+[Debate · Debata](http://localhost:3000/#claims/greek-bonds) · [Full reading · Celý rozbor](http://localhost:3000/#read/greek-bonds)

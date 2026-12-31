@@ -1,9 +1,18 @@
 import test from 'node:test'
 import { readFileSync } from 'node:fs'
 import { claimReport } from '../scripts/claim-report.mjs'
+import { costReport } from '../scripts/cost-report.mjs'
 import assert from 'node:assert/strict'
 import { articles } from './repository.mjs'
-import { claims, claimById, groups, filterClaims, historyGroup } from '../src/brain/claimData.ts'
+import {
+  claims,
+  claimById,
+  groups,
+  filterClaims,
+  historyGroup,
+  costGroup,
+  costTopics,
+} from '../src/brain/claimData.ts'
 import { evidence } from '../src/brain/data.ts'
 import { collection } from '../src/collection/index.ts'
 import { translateCzech } from '../src/translation/czech.ts'
@@ -35,6 +44,19 @@ test('debate positions have distinct stable destinations and bilingual search te
     ['unequal exchange', 'unequal-exchange'],
     ['CO2 nerust', 'carbon-growth'],
     ['russia shock', 'russian-privatization'],
+    ['Federici neplacena pece', 'unpaid-care'],
+    ['gender wage gap', 'care-penalty'],
+    ['kolektivni vychova', 'care-services'],
+    ['rodicovsky prispevek', 'czech-leave'],
+    ['kena kolonialni dane', 'hut-tax'],
+    ['corvee', 'labor-tax'],
+    ['Multatuli', 'java-sugar'],
+    ['Potosi Mariategui', 'andean-mita'],
+    ['Du Bois', 'convict-leasing'],
+    ['fiscal multiplier', 'austerity-slump'],
+    ['Kalecki', 'austerity-inequality'],
+    ['Fraser social care', 'austerity-health'],
+    ['recka dluhova krize', 'greek-bonds'],
   ])
     assert.ok(
       filterClaims('', q).some((c) => c.id === id),
@@ -43,11 +65,28 @@ test('debate positions have distinct stable destinations and bilingual search te
   assert.equal(filterClaims(groups[0], 'Kardelj').length, 0)
 })
 
-test('history cases pair distinct journal sources with Czech guidance and traceable evidence', () => {
+test('the three Who pays? sections cover every case once and keep searches scoped', () => {
+  const all = filterClaims(costGroup, '')
+  assert.ok(all.length >= 13)
+  const sections = costTopics.map((t) => {
+    assert.ok(translateCzech(t.label) && translateCzech(t.label) !== t.label)
+    assert.ok(!claimById.has(t.id))
+    const cases = filterClaims(costGroup, '', t.id)
+    assert.ok(cases.length >= 4)
+    assert.ok(cases.every((c) => c.topic === t.id))
+    return cases
+  })
+  assert.deepEqual(sections.flat(), all)
+  assert.equal(filterClaims(costGroup, 'Kalecki', 'care').length, 0)
+  assert.equal(filterClaims(costGroup, 'Potosi', 'forced-labor')[0].id, 'andean-mita')
+  assert.equal(filterClaims(costGroup, 'Ireland', 'austerity').length, 0)
+})
+
+test('history and Who pays? pair distinct journal sources with Czech guidance and traceable evidence', () => {
   const history = filterClaims(historyGroup, '')
   assert.ok(history.length >= 18)
   const urls = new Set()
-  for (const c of history) {
+  for (const c of [...history, ...filterClaims(costGroup, '')]) {
     const a = articles.find((a) => a.id === c.id)
     assert.ok(c.comparison && c.featured)
     assert.ok(translateCzech(c.comparison.guide))
@@ -109,5 +148,31 @@ test('the bilingual debate companion matches the published cases', () => {
   assert.ok(
     readFileSync(new URL('../docs/CLAIMS.md', import.meta.url), 'utf8') === report,
     'Run node scripts/claim-report.mjs',
+  )
+})
+
+test('the offline Who pays? edition has both texts and working local citations', () => {
+  const report = costReport()
+  assert.doesNotMatch(report, /undefined/)
+  const ids = [...report.matchAll(/<a id="([^"]+)"><\/a>/g)].map((m) => m[1])
+  assert.equal(new Set(ids).size, ids.length)
+  for (const [, target] of report.matchAll(/\]\(#([^)]+)\)/g))
+    assert.ok(ids.includes(target), target)
+  for (const c of filterClaims(costGroup, '')) {
+    const a = articles.find((a) => a.id === c.id)
+    for (const lang of ['en', 'cs']) {
+      const start = report.indexOf(`<a id="${c.id}-${lang}">`)
+      assert.ok(start >= 0)
+      const text = report.slice(start, report.indexOf('<a id=', start + 1))
+      assert.ok(text.includes(lang === 'en' ? a.answer : translateCzech(a.answer)))
+      for (const [i, s] of a.sources.entries()) {
+        assert.ok(text.includes(`(#${a.id}-ref-${i + 1})`), s.title)
+        assert.ok(report.includes('<' + s.url + '>'))
+      }
+    }
+  }
+  assert.ok(
+    report === readFileSync(new URL('../docs/COSTS.md', import.meta.url), 'utf8'),
+    'Run node scripts/cost-report.mjs',
   )
 })

@@ -25,6 +25,8 @@ export const claimCs: Record<string, string> = {
   'See the debate guide': 'Otevřít průvodce debatou',
   'Explore claims about socialism and the state': 'Prozkoumat tvrzení o socialismu a státu',
   'Compare two studies': 'Porovnat dvě studie',
+  'Who bears the costs of care, forced labor and austerity?':
+    'Kdo nese náklady péče, nucené práce a rozpočtových škrtů?',
   'What the evidence shows': 'Co ukazují důkazy',
   'Peer-reviewed studies of historical claims about capitalism':
     'Recenzované studie k historickým tvrzením o kapitalismu',
@@ -35,6 +37,13 @@ function tr(en: string, cs: string) {
   return en
 }
 export const historyGroup = tr('Capitalism in history', 'Dějiny kapitalismu')
+export const costGroup = tr('Who pays?', 'Kdo platí?')
+export const costTopics = [
+  { id: 'care', label: tr('Care work', 'Péče') },
+  { id: 'forced-labor', label: tr('Forced labor', 'Nucená práce') },
+  { id: 'austerity', label: tr('Austerity', 'Škrty') },
+] as const
+export type CostTopic = (typeof costTopics)[number]['id']
 export const groups = [
   tr('Marx’s theory', 'Marxova teorie'),
   tr('Soviet history', 'Sovětské dějiny'),
@@ -43,6 +52,7 @@ export const groups = [
   tr('State power', 'Státní moc'),
   tr('Work & income', 'Práce a příjmy'),
   historyGroup,
+  costGroup,
 ]
 const focusRecords: Record<string, string> = {
   'marx-value': 'marx-chinese-sectors',
@@ -66,10 +76,12 @@ function claim(
   record?: string,
   reply?: string,
   compare?: string,
+  topic?: CostTopic,
 ) {
   return {
     id,
     group: groups[group],
+    topic,
     cover,
     subject,
     title,
@@ -91,10 +103,11 @@ function historicalClaim(
   question: string,
   compare: string,
   aliases: string,
+  topic?: CostTopic,
 ) {
   return claim(
     id,
-    groups.indexOf(historyGroup),
+    groups.indexOf(topic ? costGroup : historyGroup),
     cover,
     subject,
     title,
@@ -104,6 +117,7 @@ function historicalClaim(
     undefined,
     undefined,
     compare,
+    topic,
   )
 }
 export const claims = [
@@ -945,11 +959,304 @@ export const claims = [
     ),
     'degrowth eco socialism Hickel green growth decoupling Paris climate change CO2 fossil fuels metabolic rift nerůst zelený růst klima emise uhlík Paříž',
   ),
+  historicalClaim(
+    'unpaid-care',
+    'ownership',
+    tr('Housework · Social reproduction', 'Domácí práce · Sociální reprodukce'),
+    tr(
+      'Employers depend on care they never pay for',
+      'Zaměstnavatelé závisejí na péči, za kterou neplatí',
+    ),
+    tr(
+      'Workers arrive fed and rested. Children grow up with skills the next employer can use. When households absorb the cost of this work, a pay slip can hide how much labor sustains production and who can afford to refuse it.',
+      'Pracovníci přicházejí najedení a odpočatí. Děti získávají dovednosti, které využije budoucí zaměstnavatel. Když náklady této práce nesou domácnosti, z výplatní pásky nepoznáme, kolik práce udržuje výrobu ani kdo si může dovolit ji odmítnout.',
+    ),
+    tr(
+      'If the household stopped providing this care, who would pay for the substitute and whose income would change?',
+      'Kdyby domácnost tuto péči přestala poskytovat, kdo by zaplatil náhradu a čí příjem by se změnil?',
+    ),
+    tr(
+      'Household accounts estimate the price of replacing services. Time diaries reveal how care differs from other work at home.',
+      'Účty domácností odhadují cenu náhrady služeb. Časové deníky ukazují, čím se péče liší od ostatní práce doma.',
+    ),
+    'wages for housework Silvia Federici Marx feminist unpaid care work reproductive labor reproduction labour power GDP domestic work patriarchy mzda za domácí práci neplacená péče reprodukce pracovní síly HDP feminismus',
+    'care',
+  ),
+  historicalClaim(
+    'care-penalty',
+    'consent',
+    tr('Denmark & Britain · Parenthood', 'Dánsko a Británie · Rodičovství'),
+    tr('The price of raising children falls on mothers', 'Cenu za výchovu dětí platí matky'),
+    tr(
+      'A couple can raise joint income by having the lower earner interrupt a career. The same choice can weaken that parent’s bargaining position if the partnership ends. Small differences in starting pay can compound for years.',
+      'Pár může zvýšit společný příjem, když méně vydělávající rodič přeruší kariéru. Tatáž volba může oslabit jeho vyjednávací pozici při rozpadu vztahu. Malé rozdíly v počátečních mzdách se tak mohou po léta zvětšovat.',
+    ),
+    tr(
+      'Whose money and job options would still be available if the couple separated tomorrow?',
+      'Kdo by měl k dispozici jaké peníze a pracovní možnosti, kdyby se pár zítra rozešel?',
+    ),
+    tr(
+      'Compare the earnings paths of Danish parents with a British change in who received the money for children.',
+      'Porovnejte vývoj výdělků dánských rodičů s britskou změnou osoby, které stát vyplácel přídavky na děti.',
+    ),
+    'motherhood child penalty gender wage gap child benefit Engels bargaining Kleven discrimination mothers women mateřství mzdová nerovnost ženy přídavky na děti domácnost neplacená péče',
+    'care',
+  ),
+  historicalClaim(
+    'care-services',
+    'public-goods',
+    tr('Norway & Quebec · Child care', 'Norsko a Québec · Péče o děti'),
+    tr(
+      'Public child care can free women from dependence',
+      'Veřejná péče o děti může ženy zbavit závislosti',
+    ),
+    tr(
+      'Parents can turn down an employer or leave a partner more easily when care is available independently of either. A grandmother can regain her time even when the mother was already employed.',
+      'Rodiče mohou snáze odmítnout zaměstnavatele nebo odejít od partnera, pokud mají péči dostupnou nezávisle na obou. Babička může získat čas pro sebe, i když matka už pracovala.',
+    ),
+    tr(
+      'Did the new place replace good care, unsafe care or a relative’s unpaid shift?',
+      'Nahradilo nové místo dobrou péči, nebezpečné hlídání, nebo neplacenou práci příbuzné?',
+    ),
+    tr(
+      'Norway and Quebec expanded provision under different conditions. Compare which outcomes were measured and what care children would otherwise have received.',
+      'Norsko a Québec rozšířily služby za odlišných podmínek. Porovnejte měřené výsledky a péči, kterou by děti jinak dostaly.',
+    ),
+    'Kollontai collective childcare kindergarten daycare subsidies mothers welfare universal Quebec Norway childcare jesle školky kolektivní výchova Kollontajová péče o děti dotace',
+    'care',
+  ),
+  historicalClaim(
+    'czech-leave',
+    'public-goods',
+    tr('Czechia · 1995 & 2008', 'Česko · 1995 a 2008'),
+    tr(
+      'A longer allowance can lock mothers out of paid work',
+      'Delší příspěvek může matkám uzavřít cestu k výdělku',
+    ),
+    tr(
+      'A benefit can make staying home affordable just as protection of the job expires. Employers can then recruit a replacement while the parent carries the risk of finding new work and losing experience.',
+      'Příspěvek může umožnit rodiči zůstat doma právě ve chvíli, kdy končí ochrana zaměstnání. Zaměstnavatel může přijmout náhradu, zatímco rodič nese riziko hledání nové práce a ztráty praxe.',
+    ),
+    tr(
+      'Would the same families have stayed home if they could keep both the payment and a kindergarten place?',
+      'Zůstaly by stejné rodiny doma, kdyby si mohly ponechat příspěvek i místo ve školce?',
+    ),
+    tr(
+      'The same authors follow mothers back to work and eligible children into adulthood. The second outcome can outlast the first.',
+      'Stejné autorky sledují matky při návratu do práce a děti až do dospělosti. Druhý dopad může přetrvávat déle než první.',
+    ),
+    'Czech Republic parental leave benefit maternity allowance Bičáková Kalíšková 4 years rodičovská dovolená mateřská rodičovský příspěvek školka ČR čtyři roky neplacená péče',
+    'care',
+  ),
+  historicalClaim(
+    'hut-tax',
+    'taxation',
+    tr('East Africa · Cash taxes', 'Východní Afrika · Peněžní daně'),
+    tr('Colonial taxes manufactured a labor market', 'Koloniální daně vytvořily trh práce'),
+    tr(
+      'A household that can live from its land can refuse a plantation wage. Demand cash by a deadline and punish nonpayment, and the same wage becomes harder to refuse. An employer can benefit without issuing an order.',
+      'Domácnost schopná uživit se z vlastní půdy může odmítnout mzdu na plantáži. Když ale musí do určitého dne sehnat hotovost pod hrozbou trestu, stejná mzda se odmítá hůř. Zaměstnavatel může těžit z nátlaku, aniž sám vydá příkaz.',
+    ),
+    tr(
+      'Who could pay by selling produce, and who had to travel to earn wages?',
+      'Kdo mohl zaplatit prodejem úrody a kdo musel odejít za výdělkem?',
+    ),
+    tr(
+      'Compare an official’s instructions about plantation jobs with the ways households found cash in a neighboring colony.',
+      'Srovnejte úřední pokyny k práci na plantážích se způsoby, jak domácnosti získávaly peníze v sousední kolonii.',
+    ),
+    'hut tax poll tax Kenya Tanganyika Tanzania Njombe wage labour colonial taxation primitive accumulation head tax Africa forced labor Keňa Tanganika koloniální daně daň z chýší z hlavy nucená práce plantáže',
+    'forced-labor',
+  ),
+  historicalClaim(
+    'labor-tax',
+    'roads',
+    tr('French West Africa · Roads', 'Francouzská západní Afrika · Silnice'),
+    tr(
+      'Colonial budgets hid a tax paid in labor',
+      'Koloniální rozpočty skrývaly daň placenou prací',
+    ),
+    tr(
+      'A road built with compulsory service looks cheap in an account that records only cash. Farmers surrender time at the cost of food or wages, while officials and exporters can take credit for the new route.',
+      'Silnice vybudovaná povinnou prací vypadá v peněžních účtech levně. Zemědělci obětují čas na úkor jídla či výdělku, zatímco úředníci a vývozci si mohou připsat zásluhy za novou trasu.',
+    ),
+    tr(
+      'Who supplied the days of work, and did their households get the benefits counted decades later?',
+      'Kdo odpracoval povinné dny a připadly jeho domácnosti i přínosy naměřené o desítky let později?',
+    ),
+    tr(
+      'Reconstructing missing tax revenue and measuring lasting public investment answer different parts of the cost question.',
+      'Dopočet chybějících daňových příjmů a měření trvalých účinků veřejných investic odpovídají na různé části otázky o nákladech.',
+    ),
+    'colonial taxation corvée labor tax unpaid labour French West Africa Côte d’Ivoire Ivory Coast Luxemburg infrastructure forced work roads robota nucená práce Pobřeží slonoviny koloniální daně silnice pracovní povinnost',
+    'forced-labor',
+  ),
+  historicalClaim(
+    'java-sugar',
+    'roads',
+    tr('Java · Dutch rule', 'Jáva · Nizozemská nadvláda'),
+    tr(
+      'Dutch sugar profits rested on forced cultivation',
+      'Zisky z jávského cukru stály na nuceném pěstování',
+    ),
+    tr(
+      'The authorities could compel households to deliver crops and work when they would otherwise be growing food. A factory that made its district richer later could still have transferred wealth from villagers to colonial interests.',
+      'Úřady mohly domácnosti nutit odevzdávat plodiny a pracovat v době, kdy by si jinak pěstovaly potraviny. Továrna, která později přispěla k bohatství okresu, mohla zároveň přesouvat bohatství od vesničanů ke kolonizátorům.',
+    ),
+    tr(
+      'Could a voluntary mill have delivered the same infrastructure without imposing the earlier losses?',
+      'Mohl cukrovar s dobrovolnými dodávkami přinést stejnou infrastrukturu bez dřívějších ztrát?',
+    ),
+    tr(
+      'The mortality estimates cover demands across crops. The later development comparison follows specific sugar factories and their supply areas.',
+      'Odhady úmrtnosti pokrývají pracovní nároky u různých plodin. Srovnání pozdějšího rozvoje sleduje konkrétní cukrovary a jejich zásobovací oblasti.',
+    ),
+    'Java Indonesia Cultivation System cultuurstelsel forced cropping Dutch East Indies Multatuli Max Havelaar Dell Olken nucené pěstování práce cukrová třtina cukr Indonésie Nizozemsko',
+    'forced-labor',
+  ),
+  historicalClaim(
+    'andean-mita',
+    'ownership',
+    tr('Andes · Silver mining', 'Andy · Těžba stříbra'),
+    tr(
+      'Silver markets passed the cost of labor to villages',
+      'Trh se stříbrem přenesl cenu práce na vesnice',
+    ),
+    tr(
+      'A mine supplied with conscripts can pay less than it would need to attract workers. Even if a merchant pays the prevailing price for silver, the forced contribution may already be reflected in that price.',
+      'Důl zásobovaný povolanými pracovníky může platit méně, než by musel nabídnout k jejich získání. I když obchodník zaplatí běžnou cenu stříbra, vynucený příspěvek se v ní už může odrážet.',
+    ),
+    tr(
+      'What would a mine have offered if the villages could refuse both the draft and the bill for a substitute?',
+      'Co by důl nabídl, kdyby obce mohly odmítnout odvod i účet za náhradníka?',
+    ),
+    tr(
+      'One paper follows the villages that sent workers. The other reconstructs bargaining and trade at the mines.',
+      'Jedna studie sleduje obce vysílající pracovníky. Druhá rekonstruuje vyjednávání a obchod u dolů.',
+    ),
+    'Mita Peru Bolivia Mariátegui Marx Potosí Dell Barragán Spain silver mining forced labor primitive accumulation Andean colonial trade hornická mita Bolívie stříbro nucená práce kolonialismus',
+    'forced-labor',
+  ),
+  historicalClaim(
+    'convict-leasing',
+    'courts',
+    tr('Georgia · After emancipation', 'Georgie · Po zrušení otroctví'),
+    tr(
+      'Prison leasing restored control over Black labor',
+      'Pronájem vězňů obnovil kontrolu nad prací černochů',
+    ),
+    tr(
+      'After emancipation a state could still sell the use of a prisoner’s labor. A firm might gain workers directly, while the prospect of prosecution could discourage free workers from challenging an employer.',
+      'Po zrušení otroctví mohl stát stále prodat možnost využívat práci vězně. Firma tak mohla přímo získat pracovníky a hrozba stíhání mohla svobodné pracovníky odradit od odporu vůči zaměstnavateli.',
+    ),
+    tr(
+      'Why might a planter prefer a worker to avoid prison while a railroad wanted more prisoners?',
+      'Proč mohl mít plantážník zájem, aby pracovník do vězení nešel, zatímco železnice žádala víc vězňů?',
+    ),
+    tr(
+      'The 1880 records describe leasing. A later cotton shock tests labor discipline after the state ended those contracts.',
+      'Záznamy z roku 1880 popisují pronájem. Pozdější otřes v pěstování bavlny prověřuje pracovní kázeň po ukončení těchto smluv.',
+    ),
+    'United States USA 13th Amendment Du Bois Marx convict leasing Jim Crow racial capitalism peonage prison forced labor incarceration cotton Georgia otroctví vězeňská práce vězni nucená práce rasismus bavlna',
+    'forced-labor',
+  ),
+  historicalClaim(
+    'austerity-slump',
+    'cycle',
+    tr('Fiscal policy · Recessions', 'Rozpočtová politika · Recese'),
+    tr(
+      'Austerity can deepen the slump it is supposed to cure',
+      'Úspory mohou prohloubit krizi, kterou mají řešit',
+    ),
+    tr(
+      'A public spending cut is a lost order or paycheck for someone. If many households cut purchases together and businesses see fewer customers, investment may shrink even when borrowing becomes cheaper.',
+      'Snížení veřejných výdajů znamená pro někoho ztrátu zakázky nebo výplaty. Omezí-li mnoho domácností nákupy naráz a firmám ubudou zákazníci, mohou investice klesnout i při levnějším úvěru.',
+    ),
+    tr(
+      'What would replace the missing demand if interest rates could fall no further?',
+      'Co by nahradilo chybějící poptávku, kdyby úrokové sazby už nemohly klesat?',
+    ),
+    tr(
+      'Compare the average response to deliberate deficit cuts with the different effects of spending cuts and tax increases in multiyear plans.',
+      'Srovnejte průměrnou reakci na záměrné snižování schodků s různými účinky výdajových škrtů a růstu daní ve víceletých plánech.',
+    ),
+    'austerity fiscal multiplier expansionary austerity Guajardo Alesina tax cuts stimulus deficit consolidation recession Mattei Keynes úsporná opatření škrty fiskální multiplikátor konsolidace recese schodek',
+    'austerity',
+  ),
+  historicalClaim(
+    'austerity-inequality',
+    'taxation',
+    tr('Income distribution · Employment', 'Rozdělení příjmů · Zaměstnanost'),
+    tr(
+      'Austerity disciplines workers by weakening their alternatives',
+      'Rozpočtové škrty oslabují vyjednávací pozici pracujících',
+    ),
+    tr(
+      'Cut benefits or public jobs and more people must accept an offer quickly. Employers can gain bargaining power even if national income falls. What looks like a failed recovery policy may serve a class interest.',
+      'Po omezení dávek nebo veřejných pracovních míst musí víc lidí rychle přijmout nabídku práce. Zaměstnavatelé mohou získat vyjednávací sílu i při poklesu národního příjmu. Neúspěšná politika oživení může sloužit třídnímu zájmu.',
+    ),
+    tr(
+      'Would the same deficit reduction with more protection for low incomes have shifted the balance of power as much?',
+      'Změnilo by stejné snížení schodku při větší ochraně nízkých příjmů poměr sil stejnou měrou?',
+    ),
+    tr(
+      'Separate changes in inequality observed during consolidation from the effects of unemployment, taxes and targeted protection.',
+      'Oddělte změny nerovnosti pozorované během konsolidace od dopadů nezaměstnanosti, daní a cílené ochrany.',
+    ),
+    'Kalecki class discipline Marx austerity UK Britain IFS inequality wage share labor unemployment social transfers fiscal consolidation úspory škrty třídní boj nerovnost příjmy mzdy zaměstnanost',
+    'austerity',
+  ),
+  historicalClaim(
+    'austerity-health',
+    'public-goods',
+    tr('England · Social care', 'Anglie · Sociální péče'),
+    tr('Care cuts send the bill back to families', 'Škrty v péči vracejí účet rodinám'),
+    tr(
+      'An older person still needs help eating or washing when a council cancels a visit. A daughter may work fewer hours, a hospital may treat a preventable injury or the person may go without help.',
+      'Když obec zruší návštěvu pečovatelky, starší člověk dál potřebuje pomoc s jídlem či mytím. Dcera může omezit práci, nemocnice ošetřit zbytečné zranění nebo člověk zůstane bez pomoci.',
+    ),
+    tr(
+      'Whose time and whose unmet needs are missing from the budget saving?',
+      'Čí čas a čí nenaplněné potřeby se ve vykázané úspoře neobjeví?',
+    ),
+    tr(
+      'One study counts visits to emergency departments. The other counts emergency admissions to hospital. Many visits end without admission.',
+      'Jedna studie počítá návštěvy pohotovosti. Druhá sleduje akutní hospitalizace. Mnoho návštěv končí bez přijetí na lůžko.',
+    ),
+    'Nancy Fraser crisis of care austerity elderly England NHS hospitals unpaid care family social care health UK England adult social spending emergency admission neplacená péče škrty nemocnice zdravotnictví senioři rodina',
+    'austerity',
+  ),
+  historicalClaim(
+    'greek-bonds',
+    'cycle',
+    tr('Greece · 2012', 'Řecko · 2012'),
+    tr(
+      'The Greek rescue shifted creditors’ losses onto the public',
+      'Záchrana Řecka přenesla ztráty věřitelů na veřejnost',
+    ),
+    tr(
+      'Public loans can repay private claims at maturity. By the time a restructuring arrives, some investors have exited while taxpayers still guarantee fresh credit. People who depend on pensions or local jobs have fewer ways to leave.',
+      'Veřejné půjčky mohou splatit soukromé pohledávky. Než dojde k restrukturalizaci, část investorů už odešla a daňoví poplatníci dál ručí za nový úvěr. Lidé závislí na důchodech nebo místní práci mají méně možností odejít.',
+    ),
+    tr(
+      'Which creditors would have lost more under an earlier write-down, and how much would it have cost to protect depositors?',
+      'Kteří věřitelé by při dřívějším odpisu ztratili víc a kolik by stála ochrana vkladatelů?',
+    ),
+    tr(
+      'First reconstruct the Greek bond exchange. Then ask what earlier debt crises tell us about the difference between writing off debt and postponing payments.',
+      'Nejprve rekonstruujte výměnu řeckých dluhopisů. Potom zkoumejte, co starší krize vypovídají o rozdílu mezi odpisem dluhu a odkladem plateb.',
+    ),
+    'Greek debt crisis sovereign restructuring Troika bank bailout private sector involvement IMF haircut austerity Luxemburg 2012 bondholders Eurozone Greece řecká dluhová krize dluhopisy záchrana bank restrukturalizace dluhu eurozóna věřitelé',
+    'austerity',
+  ),
 ]
 export type Claim = (typeof claims)[number]
 export const claimById = new Map(claims.map((c) => [c.id, c]))
 export function claimKeywords(c: Claim) {
+  const topic = costTopics.find((t) => t.id === c.topic)?.label
   return [
+    topic,
+    topic && claimCs[topic],
     c.aliases,
     c.title,
     c.group,
@@ -968,9 +1275,12 @@ const search = new Map(
     ),
   ]),
 )
-export function filterClaims(group: string, query: string) {
+export function filterClaims(group: string, query: string, topic?: CostTopic) {
   const words = tokens(query)
   return claims.filter(
-    (c) => (!group || c.group === group) && words.every((w) => search.get(c)!.includes(w)),
+    (c) =>
+      (!group || c.group === group) &&
+      (!topic || c.topic === topic) &&
+      words.every((w) => search.get(c)!.includes(w)),
   )
 }

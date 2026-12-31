@@ -44,7 +44,7 @@
 }
 .claim-groups {
   margin: 24px 0 28px;
-  gap: 5px 25px;
+  gap: 3px clamp(12px, 1.65vw, 23px);
   border-block: 1px solid var(--border);
   flex-wrap: wrap;
 }
@@ -77,6 +77,25 @@
 .claim-columns aside {
   position: sticky;
   top: 24px;
+}
+.claim-topics:not([hidden]) {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0 9px;
+  margin: -4px 0 12px;
+}
+.claim-topics a {
+  font: 550 13px var(--sans);
+  color: var(--muted);
+  padding: 8px 0;
+  border-bottom: 2px solid transparent;
+}
+.claim-topics a:hover,
+.claim-topics a[aria-current='page'] {
+  color: var(--accent);
+  border-color: #b28834;
 }
 .claim-search {
   gap: 10px;
