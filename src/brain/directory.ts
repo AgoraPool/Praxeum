@@ -6,10 +6,18 @@ import { critiqueById, notes, evidence, noteFields } from './data'
 import { articles, catalog, entryUrl, refreshCatalog } from '../library/catalog'
 import { bookRows, bookName } from './bookData'
 import { debates } from './debates'
+import { claims, claimKeywords } from './claimData'
 
 export function entries() {
   refreshCatalog()
   return [
+    {
+      title: 'Socialism & the state',
+      url: '#claims',
+      kind: 'Index',
+      tags: 'debate guide Marxist socialist statist objections rebuttals debunk socialism socialismus marxismus etatismus námitky kritika',
+      body: 'Claims are paraphrases. Follow each argument to the original sources.',
+    },
     {
       title: 'Common critiques',
       url: '#critiques',
@@ -51,6 +59,13 @@ export function entries() {
       kind: 'Debate',
       tags: ['guided debates', d.id, d.level, ...d.cases.map((c) => c.label)].join(' '),
       body: d.summary,
+    })),
+    ...claims.map((c) => ({
+      title: c.title,
+      url: '#claims/' + c.id,
+      kind: 'Debate',
+      tags: claimKeywords(c),
+      body: [c.defense, c.reply, c.question].join(' '),
     })),
     ...catalog.map((c) => ({
       title: c.title,

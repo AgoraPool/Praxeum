@@ -1,0 +1,83 @@
+---
+title: Who gets credit for China’s fall in poverty?
+topic: Economics
+level: Intermediate
+kind: Critique
+summary: Look at who kept an extra harvest, who entered a factory and who benefited from public investment.
+tags: [China, poverty reduction, industrial policy]
+notes: [poverty, market-socialism, infant-industries]
+related: [mao-leap, income-security, learning-tariffs]
+sources:
+  - author: World Bank
+    title: "Lifting 800 Million People Out of Poverty – New Report Looks at Lessons from China’s Experience"
+    year: "2022"
+    url: https://www.worldbank.org/en/news/press-release/2022/04/01/lifting-800-million-people-out-of-poverty-new-report-looks-at-lessons-from-china-s-experience
+    note: Release of 1 April summarizing the joint study with China’s Ministry of Finance and Development Research Center. See the two lines and two pillars.
+  - author: Deng Xiaoping
+    title: "On Questions of Rural Policy"
+    year: "1980"
+    url: https://www.marxists.org/reference/archive/deng-xiaoping/1980/119.htm
+    note: Talk dated 31 May, English text in the Deng archive. Opening examples from Feixi and Fengyang and discussion of the collective economy.
+  - author: Justin Yifu Lin
+    title: "Rural Reforms and Agricultural Growth in China"
+    year: "1992"
+    url: https://ideas.repec.org/a/aea/aecrev/v82y1992i1p34-51.html
+    note: American Economic Review 82(1), 34–51. Abstract on provincial panel estimates for output, productivity and procurement prices.
+  - author: Martin Ravallion and Shaohua Chen
+    title: "China's (uneven) progress against poverty"
+    year: "2007"
+    url: https://ideas.repec.org/a/eee/deveco/v82y2007i1p1-42.html
+    note: Journal of Development Economics 82(1), 1–42. RePEc displays an abstract from another version covering 1980–2001.
+  - author: Deng Xiaoping
+    title: "Make a Success of Special Economic Zones and Open More Cities To the Outside World"
+    year: "1984"
+    url: https://www.marxists.org/reference/archive/deng-xiaoping/1984/21.htm
+    note: Talk dated 24 February, English text. See Deng’s account of visiting Shenzhen and his proposals for opening coastal cities.
+  - author: World Trade Organization
+    title: "China and the WTO"
+    year: "2001"
+    url: https://www.wto.org/english/thewto_e/countries_e/china_e.htm
+    note: WTO member profile. The date given is China’s accession, which the page records under member information.
+  - author: Loren Brandt, Johannes Van Biesebroeck, Luhang Wang and Yifan Zhang
+    title: "WTO Accession and Performance of Chinese Manufacturing Firms"
+    year: "2017"
+    url: https://ideas.repec.org/a/aea/aecrev/v107y2017i9p2784-2820.html
+    note: American Economic Review 107(9), 2784–2820. Abstract distinguishes changes in tariffs on inputs and outputs, markups and productivity.
+  - author: Philippe Aghion et al.
+    title: "Industrial Policy and Competition"
+    year: "2015"
+    url: https://ideas.repec.org/a/aea/aejmac/v7y2015i4p1-32.html
+    note: "American Economic Journal: Macroeconomics 7(4), 1–32. Abstract on Chinese medium and large enterprises, 1998–2007."
+---
+
+Greater freedom for farm households was central to early gains. Later trade, industrial competition, infrastructure and targeted aid had different roles. China’s experience gives strong reasons to take incentives seriously and weak grounds for declaring any whole system the winner.
+
+## What fell by nearly 800 million?
+
+A joint study by the World Bank and Chinese institutions reported in 2022 that over four decades the number of people in China below the international extreme poverty line had fallen by close to 800 million. The threshold used then was $1.90 per person per day in purchasing power terms. Under the national line used in the report the decline was 770 million. The difference is a reminder to name the yardstick before comparing claims. [1]
+
+The headline compares counts years apart. It does not follow the same 800 million people or tell us how far above the line anyone ended up. A household just over the threshold can still be one missed paycheck away from hunger. Nor does an aggregate count identify which decisions by the Communist Party helped, which hindered and which responded to changes already taking place.
+
+## An extra hour on the family plot
+
+Imagine ten households sharing the harvest equally. An extra hour spent clearing an irrigation ditch saves twenty kilos of grain. The family doing the work receives two kilos. Under a household contract with a fixed delivery obligation already met, the same family could keep the entire extra twenty. The physical return to the hour is unchanged. The reward to the person deciding whether to work has changed tenfold. This illustration assumes the ditch serves one plot. A shared canal still needs coordination across families.
+
+On 31 May 1980 Deng Xiaoping endorsed household quotas already used in Feixi and contracting in Fengyang, both in Anhui. He also reaffirmed the collective economy as the objective. Farmers and local teams were experimenting before the national leader offered that endorsement. One can give Deng credit for defending a change without treating him as its sole inventor or assuming farmers acquired unrestricted title to the land. [2]
+
+Using provincial data over time, Justin Yifu Lin attributes about half of agricultural output growth in 1978–84 to decollectivization. Higher state procurement prices also helped, largely through changes in the inputs farmers used. The estimate concerns growth in farm output. Turning it into half the national decline in poverty over forty years would change both the outcome and the period. [3]
+
+## The factory arrived on a different timetable
+
+Ravallion and Chen find that rural growth, especially agriculture, was particularly important for poverty reduction over 1980–2001. Rising rural inequality slowed progress. External trade appears to have had little short-run impact in their analysis. That makes sense if a poor family’s first gains came from its own crops long before anyone could commute to an export factory. [4]
+
+Deng advocated opening more cities after visiting Shenzhen in 1984. China joined the World Trade Organization on 11 December 2001. Studying manufacturing firms around accession, Brandt and colleagues find that lower tariffs on competing final goods raised productivity and squeezed price markups. Cheaper imported inputs raised productivity too, while markups increased. A more productive factory can pass savings to buyers, retain them or pay workers more. Firm data alone cannot allocate those gains among poor families. [5, 6, 7]
+
+## The strongest case for a mixed economy
+
+A contract is worth less where roads wash out and the buyer cannot reach the farm. A factory offering skilled work does little for a child who never learned to read. The joint report emphasizes education, public infrastructure, competition and targeted assistance for persistent poverty. These can be complements. The ability to keep a surplus matters more when a road connects the grower to several bidders. [1]
+
+Aghion and coauthors studied medium and large Chinese enterprises over 1998–2007. They report stronger productivity growth when industrial policy reached competitive sectors or encouraged competition, for example by spreading support among firms. This challenges an automatic presumption that every intervention destroys rivalry. It also gives a minister little reason to protect one politically connected producer from entry. Productivity among recipients leaves the burden on taxpayers and excluded firms to be counted. [8]
+
+## A test that both sides could lose
+
+Compare similar villages gaining household contracts at different dates, distinguish places already served by all-weather roads and follow consumption among families initially near the bottom. Check whether early adopters were improving faster already. Strong gains only where both reforms and roads were present would favor complementarity. Equal gains without the roads would weaken that particular public investment argument. Neither pattern by itself tells us whether a cooperative could have built the road more cheaply. China’s reforms reveal the value of changing particular rights and incentives inside a state-led economy. They leave the performance of anarcho-capitalism unobserved.

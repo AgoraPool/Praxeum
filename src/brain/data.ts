@@ -1,3 +1,7 @@
+import { reformEvidence } from './reformEvidence.ts'
+import { stateEvidence } from './stateEvidence.ts'
+import { marxEvidence } from './marxEvidence.ts'
+import { sovietEvidence } from './sovietEvidence.ts'
 import { marketsEvidence as marketCaseEvidence } from './marketsEvidence.ts'
 import { laborEvidence } from './laborEvidence.ts'
 import { ethicsEvidence } from './ethicsEvidence.ts'
@@ -155,6 +159,10 @@ export const evidence = [
   ...marketCaseEvidence,
   ...laborEvidence,
   ...ethicsEvidence,
+  ...reformEvidence,
+  ...stateEvidence,
+  ...marxEvidence,
+  ...sovietEvidence,
   ...empirical,
   ...provisionEvidence,
   ...cospaia,

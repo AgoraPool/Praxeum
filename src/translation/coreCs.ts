@@ -4,6 +4,7 @@ import { questions } from './questions.ts'
 // The entrance never has to download the library or a translation model.
 export const coreCs: Record<string, string> = {
   Housing: 'Bydlení',
+  'Socialism & the state': 'Socialismus a stát',
   ...Object.fromEntries(builtinNotes.map((note) => [note.title, questions[note.id]])),
   Lean: 'Lean',
   'Skip to content': 'Přejít na obsah',

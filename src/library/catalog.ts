@@ -1,4 +1,5 @@
 import { caseIndex } from '../simulators/caseIndex'
+import { claims } from '../brain/claimData'
 import { caseText } from '../simulators/caseText'
 import { written } from '../translation/origin'
 import { collection } from '../collection'
@@ -171,6 +172,7 @@ const order = [
   'rental-access',
   'uncertain-choice',
   'exit-ledger',
+  ...claims.filter((c) => c.featured).map((c) => c.id),
   ...caseIndex.flatMap((c) => [c.article, c.id]),
   'robust-choice',
   'dividing-assets',
@@ -281,6 +283,7 @@ const illustrations = [
 const portraits = (id: string) =>
   id === 'cycle-paper' ? [models[2], models[3]] : models.filter((m) => m.id === id)
 const sharedCovers = new Map([
+  ...claims.filter((c) => c.featured).map((c): [string, string] => [c.id, c.cover]),
   ['service-contracts', 'roads'],
   ['school-choice', 'praxeology'],
   ['patronage', 'ip'],

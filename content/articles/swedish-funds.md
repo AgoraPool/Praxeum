@@ -1,0 +1,57 @@
+---
+title: "Did Sweden put workers in control of capital?"
+topic: "Economics"
+level: "Intermediate"
+kind: "Critique"
+summary: "Rudolf Meidner wanted to turn wage restraint into ownership. Follow the shares from his proposal to the funds Sweden actually ran."
+tags: ["Sweden", "Wage-earner funds", "Economic democracy", "Nordic model"]
+notes: ["inequality", "workers", "tax-capacity", "market-socialism"]
+related: ["union-bargaining", "tax-and-pay", "pension-promises"]
+sources:
+  - author: "Henrik Jacobsen Kleven"
+    title: "How Can Scandinavians Tax So Much?"
+    year: "2014"
+    url: "https://www.aeaweb.org/articles?id=10.1257/jep.28.4.77"
+    note: "The abstract names third-party reporting, broad tax bases and subsidies to complements to work. A cross-country comparison cannot isolate one policy’s effect."
+  - author: "Markus Furendal and Martin O’Neill"
+    title: "Work, Justice, and Collective Capital Institutions: Revisiting Rudolf Meidner and the Case for Wage-Earner Funds"
+    year: "2022"
+    url: "https://doi.org/10.1111/japp.12631"
+    note: "The abstract gives two distinct reasons to socialize capital. Sharing profits broadens income claims. Sharing voting power changes who shapes decisions."
+  - author: "Philip Whyman"
+    title: "An Analysis of Wage-Earner Funds in Sweden: Distinguishing Myth from Reality"
+    year: "2004"
+    url: "https://doi.org/10.1177/0143831X04044833"
+    note: "The abstract assesses financial and macroeconomic performance favorably while finding limited, uneven employee influence through shareholdings."
+  - author: "Rikard Westerberg"
+    title: "From Marxist Venture to Venture Capitalists: The Swedish Wage-Earner Funds and the Market Turn, 1983–1994"
+    year: "2022"
+    url: "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/A3EA6060B9A66F27C32D1CEDC065CC04/S1467222722000234a.pdf/div-class-title-from-marxist-venture-to-venture-capitalists-the-swedish-wage-earner-funds-and-the-market-turn-1983-1994-div.pdf"
+    note: "Pages 1019–1021 compare the union proposal and the enacted financing. Pages 1024–1026 report holdings, benchmarks and the agencies’ different performance calculations."
+---
+
+Sweden shows that high taxes, social insurance and profitable firms can coexist. It also tried collective ownership. The five wage-earner funds bought shares on a stock exchange and by the end of 1991 held 2.6% of its value. That experiment left most control elsewhere.
+
+## What the Nordic example really challenges
+
+If the claim is that a large tax burden necessarily destroys a wealthy economy, Scandinavia is a problem for the claim. Henrik Kleven identifies ways that the package can sustain its own tax base. Employers report income, broad rules leave fewer ways to reclassify it, and subsidized services can help people work. A parent comparing the take-home wage with the price of childcare cares about both sides of the budget. [1]
+
+That is a real reply to a crude tax argument. It still leaves open what Sweden would have earned under a different package, how the burdens fall, and whether imposing them is justified. The debate over who directs industrial investment has its own Swedish evidence. [1, 4]
+
+## Why the unions wanted shares
+
+Suppose two plants pay the same negotiated wage for similar work. A very productive plant could have paid more. Restraint there leaves owners extra earnings. Why should workers accept restraint year after year while the proceeds compound in somebody else’s hands? The proposal the Swedish union confederation endorsed in 1976, drawing on Rudolf Meidner’s work, would have had larger firms transfer 10–20% of profits in shares to union-controlled funds. With repeated transfers the funds could acquire control. [4]
+
+Furendal and O’Neill distinguish a claim to profits from power over a workplace. A dividend can spread income yet leave a closure decision entirely with the old board. A collective block can change the vote. That makes the proposal more ambitious than giving each employee a small, freely saleable stake. [2]
+
+## What parliament enacted
+
+The 1983 scheme financed five regional funds through a pension charge and a profit tax. They bought securities at market prices under voting limits. Buying a share from an existing owner gives that person cash in return. Issuing extra shares directly to a fund changes the earlier owners’ fraction without that sale. The two routes have different consequences for control, compensation and the pricing of capital. [4]
+
+Whyman recognizes financial and macroeconomic merits and finds employee influence modest and uneven. Westerberg finds a small shortfall against financial targets, discusses how the benchmarks differ and traces the political decision to dismantle the funds. Above all, the 2.6% figure measures listed market value. It leaves out unlisted companies and says little about a decisive vote in a particular firm. Neither abolition nor survival would be a clean investment test. [3, 4]
+
+## Who can replace the investor?
+
+An Austrian should expect a minority fund to learn from bids by outside investors. Ask what would happen if all rival funds answered to one political authority. Could an independent group buy an underperforming mill, replace management and keep the gains? A democratic socialist can preserve rival funds, outside entry and hard losses. If so, the objection must identify a specific interference with those decisions.
+
+A libertarian can still contest compulsory contributions. Give that objection teeth by comparing an employee who wants voting power with one who needs portable savings and would rather diversify away from her employer. Who can decline the arrangement, who chooses the trustees and who gets to leave with a share? These are questions a national income ranking cannot answer.

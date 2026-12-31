@@ -86,7 +86,10 @@ try {
   assert.equal(await page.locator('.question').count(), builtinNotes.length)
   await press('j', 'j', 'k')
   assert.equal(await active(), '#note/calculation')
-  await press('2', 'j')
+  await press('2')
+  // An asynchronous scroll from the last move must not clear the count prefix.
+  await page.evaluate(() => window.dispatchEvent(new Event('scroll')))
+  await press('j')
   assert.equal(await active(), '#note/roads')
   await press('Enter')
   await shown('.node-page')

@@ -20,6 +20,7 @@ import { changeSaved } from './library/saved'
 
 import { showMap, stopMap, showNote, topicIndex, missingQuestion } from './brain/brain'
 import { guideIndex, showDebate } from './brain/guide'
+import { showClaims } from './brain/claims'
 import { bookIndex } from './brain/books'
 import { critiqueIndex } from './brain/critiques'
 import { findNote } from './brain/data'
@@ -60,6 +61,7 @@ export function show(currentPage: string, route: string, id: string, step: strin
   else if (route === 'studies') showStudies(id)
   else if (route === 'books') bookIndex(id)
   else if (route === 'critiques') critiqueIndex()
+  else if (route === 'claims') showClaims(id)
   else if (route === 'debates') guideIndex()
   else if (route === 'debate') showDebate(id, step)
   else if (node && route === 'note') showNote(node)

@@ -1,4 +1,5 @@
 import { caseIndex } from '../simulators/caseIndex'
+import { claimById } from '../brain/claimData'
 import { written } from '../translation/origin'
 import { collection, editions } from '../collection'
 import { citations, reference } from '../studies/references'
@@ -82,6 +83,7 @@ export function read(a: Article) {
       <h1 ${original}>${esc(a.title)}</h1>
       ${provenance}
       <p class="lead" ${original}>${annotated(a.answer)}</p>
+      ${claimById.has(a.id) ? `<a class="action" href="#claims/${a.id}">See the debate guide ${icon('ArrowRight', 16)}</a>` : ''}
       ${experiment ? `<a class="action" href="#simulator/${experiment.id}">Test the argument in a model →</a>` : ''}
       ${['roads', 'public-goods', 'assurance-contracts'].includes(a.id) ? '<a class="action" href="#simulator/road-funding">Try the road funding simulator →</a>' : ''}
       ${['rent-control', 'housing-supply', 'czech-housing', 'private-zoning'].includes(a.id) ? '<a class="action" href="#simulator/rental-access">Test rental availability →</a>' : ''}

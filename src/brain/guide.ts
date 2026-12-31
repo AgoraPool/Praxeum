@@ -25,6 +25,7 @@ export function guideIndex() {
   $('#main').innerHTML = `<div class="cortex wrap guide-index">
     <a class="up-link" href="#brain/questions">${icon('ArrowLeft', 15)} All questions</a>
     <h1>Guided debates</h1>
+    <a class="up-link" href="#claims">${icon('Scale', 17)} Explore claims about socialism and the state</a>
     <p>Pick a case and decide what follows. Compare the reasoning behind each answer, then check it against the sources. Your choices stay in this browser.</p>
     <div class="guide-library">${debates
       .map(

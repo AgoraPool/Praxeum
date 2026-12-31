@@ -125,6 +125,7 @@ export function critiqueIndex() {
   $('#main').innerHTML = `<div class="wrap cortex critique-index">
     <a class="up-link" href="#brain/questions">${icon('ArrowLeft', 15)} All questions</a>
     <h1>Common <em>critiques</em></h1>
+    <a class="up-link" href="#claims">${icon('Scale', 17)} Explore claims about socialism and the state</a>
     <p>Choose a question for a short answer. Open the argument to examine its assumptions, strongest objection and sources.</p>
     <div class="critique-layout">
     <aside><div class="critique-topics" role="group" aria-label="Filter by subject">

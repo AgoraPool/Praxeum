@@ -118,7 +118,7 @@ function indexList() {
 function explore() {
   const continuing = debates.filter((d) => count(d) && count(d) < d.cases.length)
   return `<div class="hero-links guide-feature">
-    ${['m', 'c', 'd', 'a', 'b', 'l'].map(destinationLink).join('')}
+    ${['m', 'c', 'x', 'd', 'a', 'b', 'l'].map(destinationLink).join('')}
     </div>
     ${continuing.length ? `<h3>Continue a debate</h3>${continuing.map((d) => `<a href="${resume(d)}" class="debate-row">${esc(d.title)} ${icon('ArrowRight', 16)}</a>`).join('')}` : ''}
     <button class="home-shortcuts">${icon('Keyboard', 18)} Keyboard shortcuts ${keycaps('?')}</button>`

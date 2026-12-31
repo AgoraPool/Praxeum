@@ -9,6 +9,7 @@ export const destinations: Record<
   q: { id: 'brain/questions', label: 'Questions', symbol: 'Brain' },
   m: { id: 'map/ancap', label: 'Argument map', symbol: 'Network' },
   c: { id: 'critiques', label: 'Common critiques', symbol: 'MessageSquare' },
+  x: { id: 'claims', label: 'Socialism & the state', symbol: 'Scale' },
   d: { id: 'debates', label: 'Guided debates', symbol: 'MessagesSquare' },
   a: { id: 'studies', label: 'Argument studies', symbol: 'FileSearch' },
   b: { id: 'books', label: 'Book index', symbol: 'BookOpen' },
@@ -83,6 +84,7 @@ const rowSelectors = [
   '#folio-list a',
   '.archive-summary',
   '.quick-critique > summary',
+  '.claim-row',
   '.saved-notes a',
   '.card-link',
   '.guide-entry',
@@ -91,7 +93,11 @@ const rowSelectors = [
   '.map-link',
   '.open-node',
 ].join(',')
-const rows = () => Array.from(document.querySelectorAll<HTMLElement>(rowSelectors))
+function rows() {
+  const list = Array.from(document.querySelectorAll<HTMLElement>(rowSelectors))
+  if (list[0]?.matches('.claim-row') && !list[0].getClientRects().length) return []
+  return list
+}
 function select(el: HTMLElement) {
   el.focus({ preventScroll: true })
   el.scrollIntoView({ block: 'nearest', inline: 'nearest', behavior: 'instant' })
@@ -264,8 +270,17 @@ export function installKeys() {
       remember()
     }
   })
-  for (const event of ['pointerdown', 'blur', 'resize', 'scroll'])
+  for (const event of ['pointerdown', 'blur', 'resize'])
     window.addEventListener(event, clear, { passive: true })
+  // A scroll queued by the previous j/k can arrive between '2' and 'j'.
+  // Only screen-positioned link hints go stale on scroll.
+  window.addEventListener(
+    'scroll',
+    () => {
+      if (hints.length) clear()
+    },
+    { passive: true, capture: true },
+  )
   dialog.addEventListener('close', clear)
   document.addEventListener('keydown', (event) => {
     if (event.defaultPrevented || event.isComposing || event.altKey) return

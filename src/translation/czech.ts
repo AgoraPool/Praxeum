@@ -1,3 +1,8 @@
+import { reformResearchCs } from './reformResearchCs.ts'
+import { stateResearchCs } from './stateResearchCs.ts'
+import { marxResearchCs } from './marxResearchCs.ts'
+import { sovietResearchCs } from './sovietResearchCs.ts'
+import { claimCs } from '../brain/claimData.ts'
 import { marketsResearchCs } from './marketsResearchCs.ts'
 import { laborResearchCs } from './laborResearchCs.ts'
 import { ethicsResearchCs } from './ethicsResearchCs.ts'
@@ -44,6 +49,11 @@ const edited: Record<string, string> = Object.assign(
   marketsResearchCs,
   laborResearchCs,
   ethicsResearchCs,
+  reformResearchCs,
+  stateResearchCs,
+  marxResearchCs,
+  sovietResearchCs,
+  claimCs,
   tagsCs,
   studyTitles,
   coreCs,

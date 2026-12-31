@@ -12,15 +12,23 @@ Both languages are priorities for original works and translations. Readers shoul
 
 ## What’s available today
 
-Explore a question about Austrian economics, libertarian ethics, law or political philosophy. Follow an objection to the next argument, inspect its sources, run a simulation or read the underlying Lean proof. The bundled collection includes 122 linked questions in English and Czech, 328 bilingual catalog entries, 277 argument studies, 72 readings, 132 evidence records, 28 simulations, six interactive examples and 203 checked theorems.
+Explore a question about Austrian economics, libertarian ethics, law or political philosophy. Follow an objection to the next argument, inspect its sources, run a simulation or read the underlying Lean proof. The bundled collection includes 122 linked questions in English and Czech, 409 bilingual catalog entries, 277 argument studies, 89 readings, 25 debate claims, 150 evidence records, 28 simulations, six interactive examples and 203 checked theorems.
 
 [Books and sources](docs/COLLECTION.md) · [Translation · Překlad](docs/TRANSLATION.md) · [Argument studies](docs/STUDIES.md) · [Book index](docs/BOOKS.md) · [Critiques](docs/CRITIQUES.md) · [Guided debates](#guided-debates) · [Road funding](#voluntary-road-funding) · [Edit the articles](content/articles/) · [Authoring guide](content/README.md) · [Nostr protocol](docs/NOSTR.md) · [Lean sources](Economics/) · [Rebuild and verify](#rebuild-and-verify)
 
+## Socialism & the state · Socialismus a stát
+
+Open the [debate guide](http://localhost:3000/#claims) or press `g x`. Search for a claim or a name in either language, select a subject, or use `j`, `k` and Enter to follow a case. Each link can be shared directly. The [bilingual companion](docs/CLAIMS.md) collects all 25 cases and their source notes.
+
+The headings paraphrase common positions. A reading can accept the evidence behind a claim while questioning what follows from it. Compare [what Marx means by surplus](content/articles/marx-value.md), [what Stalin’s tank production can show](content/articles/stalin-industry.md), [what Cuba’s health data measure](content/articles/cuba-health.md) and [what changed when Chinese farmers kept more of their output](content/articles/china-poverty.md). The 17 new readings distinguish primary documents, models and observed data. Publication records may provide only an abstract. The guide identifies uncertainty about causes and competing historical interpretations.
+
+V [průvodci debatou](http://localhost:3000/#claims) můžete hledat česky i bez diakritiky. Přepínač CZ / ENG zachová vybranou otázku. Nadpisy shrnují diskutované postoje vlastními slovy. Každý rozbor představí silnou obhajobu, odpověď, doplňující otázku a meze důkazů. Zkuste [spor o skutečný socialismus](http://localhost:3000/#claims/real-socialism), [Šikovu reformu](http://localhost:3000/#claims/prague-reform) nebo [jugoslávskou samosprávu](http://localhost:3000/#claims/tito-enterprises).
+
 ## Books and sources
 
-Open [Books & sources](http://localhost:3000/#collection) in the Library. Browse 96 books, 114 papers, 74 studies and 44 primary or historical documents. Search by author, title, argument or subject without typing Czech diacritics. Save an edition, follow its Brain questions or look up a different edition in the other language. Start with [Urza on private institutions](http://localhost:3000/#collection/cz-urza-anarchokapitalismus), [Mises on human action](http://localhost:3000/#collection/en-human-action), [Komrska on the business cycle](http://localhost:3000/#collection/cz-komrska-cyklus) or [a comparison of stateless Somalia](http://localhost:3000/#collection/research-somalia).
+Open [Books & sources](http://localhost:3000/#collection) in the Library. Browse 102 books, 145 papers, 98 studies and 64 primary or historical documents. Search by author, title, argument or subject without typing Czech diacritics. Save an edition, follow its Brain questions or look up a different edition in the other language. Start with [Urza on private institutions](http://localhost:3000/#collection/cz-urza-anarchokapitalismus), [Mises on human action](http://localhost:3000/#collection/en-human-action), [Komrska on the business cycle](http://localhost:3000/#collection/cz-komrska-cyklus) or [a comparison of stateless Somalia](http://localhost:3000/#collection/research-somalia).
 
-The [bilingual catalog](docs/COLLECTION.md), also available as [CSV](docs/collection.csv), indexes 102 Czech and 226 English entries. Each entry is an edition or a source guide. 244 link to a text or PDF and 84 link to a publication record or abstract. The catalog includes critical research and primary evidence alongside libertarian authors. The source remains on the publisher’s or archive’s site. Use **Source language** to filter editions independently of the site language.
+The [bilingual catalog](docs/COLLECTION.md), also available as [CSV](docs/collection.csv), indexes 106 Czech and 303 English entries. Each entry is an edition or a source guide. 289 link to a text or PDF and 120 link to a publication record or abstract. The catalog includes critical research and primary evidence alongside libertarian authors. The source remains on the publisher’s or archive’s site. Use **Source language** to filter editions independently of the site language.
 
 ## Switch languages · Změna jazyka
 
@@ -92,6 +100,7 @@ Press **?** or open the top-right menu on the homepage and choose **Keyboard sho
 | `gg`, `G` | Jump to the start or end. On the homepage, `gg` returns focus to search. |
 | `f` | Show letters on visible internal links. Type the letters to follow a link. |
 | `/`, `Ctrl K` or `⌘ K` | Search this list or search everything. Use the arrow keys or Ctrl J and Ctrl K to select results. |
+| `g x` | Open the debate guide on socialism and the state. |
 | `g q`, `g m`, `g l` | Go to the questions, the argument map or the bilingual catalog. |
 | `s` | Toggle a bookmark. |
 | `t` | Switch between Czech and English. |
@@ -295,13 +304,16 @@ npm run check
 - `npm run proofs` checks each module at trust level 0 with warnings as errors, checks the output of `#print axioms` for all 203 public theorems, and regenerates [the audit](src/verified/audit.json) and [the tables](src/verified/tables.json). Only Lean's standard foundations `propext`, `Quot.sound` and `Classical.choice` are permitted by the audit.
 - `npm run build` runs the proof step, type checks the interface and emits a single self-contained `dist/index.html`. This is the file distributed as `Praxeum.html`.
 - `npm test` independently checks 19,119 entries in the five original grids and 9,477 quarterly observations in 729 business cycle paths. The calculation tests enumerate 2,025 feasible allocations, 1,215 quote comparisons and 810 feedback paths across 405 scenarios. It also checks the Lean source digest, version, theorem audit, article citation mappings, and related links. Some grid rows are reserved for indexing.
-- `npm run test:cases` opens all 17 new readings in both languages and checks 51 presets in each language, including proof dialogs, responsive layout and scenario links. The separate `npm test` suite recomputes all 16,330 rows without calling the renderer.
+- `npm run test:claims` checks the debate guide’s search, sharing, keyboard controls, translations, 25 cases and links to the full readings and evidence in offline Chromium.
+- `npm run test:cases` opens all 17 simulator readings in both languages and checks 51 presets in each language, including proof dialogs, responsive layout and scenario links. The separate `npm test` suite recomputes all 16,330 rows without calling the renderer.
 - `node tests/collection-routes.mjs` checks every edition, Czech answer and question link at a 320-pixel width in the standalone file.
 - `node tests/study-routes.mjs` opens all 277 studies on a 320-pixel screen in Chromium, expands all citations and checks the highlighted declaration for each proof. Run it after building the HTML file.
 - `npm run test:ui` needs Chromium at `/usr/bin/chromium` or the path set in `CHROMIUM`. Playwright serves the built artifact offline and simulates a Nostr relay. The second suite tests publishing, editing, withdrawing and commenting with disposable signers. Set `APP_URL` for the first suite to test an existing server.
 - `npm run dev` starts Vite on port 3000 with the checked-in tables. Regenerate the tables after changes to Lean sources. `npm run build:ui` rebuilds the interface from the existing tables.
 
 ## Project structure
+
+- [claimData.ts](src/brain/claimData.ts) links a debate position to its reading by slug. The selected evidence record must appear in that reading’s bibliography. Keep claim wording separate from verbatim quotations, supply Czech text and run `node scripts/claim-report.mjs` after edits.
 
 - [src/collection/](src/collection/) contains the external source editions and both language guides. Add an edition to the appropriate list, use existing Brain IDs for the links, and pair verified editions in `index.ts`. After edits run `node scripts/collection-report.mjs` to refresh [the catalog](docs/COLLECTION.md).
 - [src/translation/](src/translation/) contains the site language switch, editorial dictionaries, pretranslated passages, on-device translator and model manifest.
