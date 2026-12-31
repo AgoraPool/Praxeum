@@ -1,3 +1,4 @@
+import { studies } from '../studies/index'
 import { notes, syncArticleNotes } from '../brain/data'
 import { models } from '../simulators/models'
 import { repositoryArticles } from '../nostr/seed'
@@ -343,6 +344,7 @@ export function resetFilters() {
   Object.assign(filters, defaults())
 }
 export function showCatalog(section: string) {
+  const savedStudies = studies.filter(([id]) => saved.has('studies/' + id))
   const savedNotes = [...saved]
     .reverse()
     .map((key) => notes.find((n) => 'note/' + n.id === key))
@@ -364,7 +366,8 @@ export function showCatalog(section: string) {
   $('#main').innerHTML =
     top +
     `<div class="wrap results">
-    ${library ? '<div class="shelf-links"><a href="#sources">Browse all sources →</a><a href="#archive">Evidence archive →</a><span data-nostr-status></span></div>' : ''}
+    ${library ? '<div class="shelf-links"><a href="#studies">Argument studies →</a><a href="#sources">Browse all sources →</a><a href="#archive">Evidence archive →</a><span data-nostr-status></span></div>' : ''}
+    ${folder && savedStudies.length ? `<section class="saved-notes"><h2>Saved studies</h2>${savedStudies.map(([id, title]) => `<div><a href="#studies/${id}">${esc(title)}</a>${saveButton('studies/' + id)}</div>`).join('')}</section>` : ''}
     ${folder && savedNotes.length ? `<section class="saved-notes"><h2>Saved questions</h2>${savedNotes.map((n) => `<div><a href="#note/${n.id}">${esc(n.title)}</a>${saveButton('note/' + n.id)}</div>`).join('')}</section>` : ''}
     ${
       library
@@ -403,7 +406,7 @@ export function showCatalog(section: string) {
     if (library) syncSearch(filters.q)
     $('#grid').innerHTML = rows.length
       ? cards(rows)
-      : folder && savedNotes.length
+      : folder && (savedNotes.length || savedStudies.length)
         ? ''
         : `<div class="empty">${icon(folder ? 'Bookmark' : 'SearchX', 32)}
       <h2>${folder ? 'Your reading list is empty' : 'No matching items'}</h2><p>${folder ? 'Use the bookmark button to keep an article or simulator here.' : 'Try a shorter query or clear the filters.'}</p>

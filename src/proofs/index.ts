@@ -107,6 +107,34 @@ export function showProofs() {
       summary:
         'Compare incentives to undercut, test three funding promises and see why ordinal preferences cannot determine a sum of utilities.',
     },
+    {
+      title: 'Incentives and identification',
+      module: 'Reasoning',
+      url: '#studies/R58',
+      summary:
+        'What an observed outcome can identify, how an incentive can reward a hidden loss and when a voluntary project can cover its costs.',
+    },
+    {
+      title: 'Money and capital',
+      module: 'Money',
+      url: '#studies/R10',
+      summary:
+        'How a loan changes a balance sheet, what redemption requires and why the same technologies can change rank twice.',
+    },
+    {
+      title: 'Markets and labor',
+      module: 'Markets',
+      url: '#studies/R170',
+      summary:
+        'How market power, freight, information and bargaining change comparisons of feasible choices.',
+    },
+    {
+      title: 'Rights, authority and risk',
+      module: 'Liberties',
+      url: '#studies/R6',
+      summary:
+        'Examples about remedies, vetoes, voting and enforcement. The choice of rights and duties is a separate argument.',
+    },
     ...models.map((m) => ({
       title: m.title,
       module: m.module,
@@ -138,7 +166,7 @@ export function showProofs() {
             return id === g.proof || (g.proof === 'bridge_reversal' && id === 'bridge_comparison')
           return mod === g.module || (g.module === 'Marginal' && mod === 'Examples')
         })
-        return `<article class="panel proof-row"><div><h2>${g.title}</h2><p>${g.summary}</p><a class="read-link" href="${g.url}">${g.module === 'Institutions' ? 'Read the argument' : g.module === 'Debate' ? 'Explore critiques' : 'Open simulator'} ${icon('ArrowRight', 15)}</a></div>
+        return `<article class="panel proof-row"><div><h2>${g.title}</h2><p>${g.summary}</p><a class="read-link" href="${g.url}">${g.url.startsWith('#studies/') ? 'Open study' : g.module === 'Institutions' ? 'Read the argument' : g.module === 'Debate' ? 'Explore critiques' : 'Open simulator'} ${icon('ArrowRight', 15)}</a></div>
        <div class="lemmas">${list.map((n) => `<button data-theorem-id="${n}">${icon('CodeXml', 16)}${n.split('.')[1]}${icon('ArrowUpRight', 14)}</button>`).join('')}</div></article>`
       })
       .join('')}</div>`

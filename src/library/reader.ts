@@ -1,3 +1,5 @@
+import { citations, reference } from '../studies/references'
+import { studyById } from '../studies/index'
 import { npubEncode } from 'nostr-tools/nip19'
 import { commentsMarkup, bindComments } from '../nostr/comments'
 import { publication, naddr } from '../nostr/platform'
@@ -88,6 +90,10 @@ export function bibliography() {
 
   for (const record of evidence) add({ ...record, note: record.locator }, 'archive/' + record.id)
 
+  for (const [key, passages] of citations) {
+    const item = reference(key)
+    for (const [id] of passages) add({ ...item, note: item.locator }, 'studies/' + id)
+  }
   $('#main').innerHTML =
     hero(
       'Sources',
@@ -123,6 +129,12 @@ export function bibliography() {
         .map(
           (r) =>
             `<a class="read-link" href="#archive/${r.id}">View evidence record ${icon('ArrowRight', 15)}</a>`,
+        )
+        .join('')}${entries
+        .filter((k) => k.startsWith('studies/'))
+        .map(
+          (k) =>
+            `<a class="read-link" href="#${k}">${esc(studyById.get(k.slice(8))![1])} ${icon('ArrowRight', 15)}</a>`,
         )
         .join('')}</div></div>`,
         )

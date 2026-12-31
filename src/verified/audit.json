@@ -1,6 +1,6 @@
 {
   "version": "Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)",
-  "sourceHash": "3505b55d30c2ef3e2b3bb4bcd2556ae957b752341d37ca01176d6ff001edb9f2",
+  "sourceHash": "5e403de6ffb2c1c5005839a9e802ec73865dba09214f133f45ab5f8d56efb240",
   "audit": {
     "Calculation.marginal_change": [
       "propext",
@@ -204,6 +204,108 @@
       "Quot.sound"
     ],
     "Institutions.contract_counterexample": [],
+    "Liberties.surplus_rescue": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Liberties.contested_split": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Liberties.draft_incidence": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Liberties.sanction_ceiling": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Liberties.entry_cost": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Liberties.hidden_action": [],
+    "Liberties.route_veto": [],
+    "Liberties.tax_margin": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Liberties.waiting_threshold": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Liberties.spending_break_even": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Liberties.unpaid_balance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Liberties.nested_majorities": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Liberties.substitution_threshold": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Liberties.double_booking": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Liberties.last_gate": [],
+    "Liberties.emergency_exception": [],
+    "Liberties.rights_cycle": [],
+    "Liberties.dependent_claim": [],
+    "Liberties.cleaning_transfer": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Liberties.reporting_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Liberties.entertainment_threshold": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Liberties.school_stability": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Liberties.pumping_dilemma": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Liberties.loss_interval": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Liberties.audience_threshold": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Liberties.rival_standards": [
+      "propext",
+      "Quot.sound"
+    ],
     "Marginal.least_served": [
       "propext",
       "Quot.sound"
@@ -212,6 +314,187 @@
       "propext"
     ],
     "Marginal.strict_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Markets.repair_displacement": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Markets.derived_bids": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Markets.specialist_threshold": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Markets.destructive_transfer": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Markets.tied_packages": [
+      "propext"
+    ],
+    "Markets.learning_gap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Markets.comparative_advantage": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Markets.pooled_profit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Markets.hiring_reversal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Markets.benefit_cutoff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Markets.tariff_incidence": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Markets.search_incentive": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Markets.poaching_offer": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Markets.pension_transition": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Markets.priority_conflict": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Markets.recycling_reversal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Markets.automatic_saving": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Markets.information_value": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Markets.shared_repairs": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Markets.credit_selection": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Markets.occupation_gap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Markets.transfer_wealth": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Money.deposit_creation": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Money.export_threshold": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Money.withdrawal_gap": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Money.vault_coverage": [],
+    "Money.clearing": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Money.pooling": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Money.nominal_loss": [],
+    "Money.debtor_gain": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Money.basket": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Money.unit_change": [
+      "propext"
+    ],
+    "Money.rent_unique": [],
+    "Money.gross_return": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Money.technique_reversal": [],
+    "Money.carry_cost": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Money.storage_balance": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Money.tax_cut": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Money.replacement": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Money.spare_capacity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Money.seniority": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Money.deadline": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Money.early_options": [
       "propext",
       "Quot.sound"
     ],
@@ -227,6 +510,86 @@
       "propext",
       "Quot.sound"
     ],
+    "Reasoning.missing_outcomes": [
+      "propext"
+    ],
+    "Reasoning.unseen_regime": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Reasoning.hidden_quality": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Reasoning.compensation_gap": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Reasoning.sunk_cost": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Reasoning.majority_cycle": [],
+    "Reasoning.vote_trade": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Reasoning.missing_pledges": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Reasoning.informed_vote": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Reasoning.dispatch_coordination": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Reasoning.common_rule": [],
+    "Reasoning.resale_wedge": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Reasoning.common_quote": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Reasoning.profitable_but_unfunded": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Reasoning.proxy_reversal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Reasoning.retained_exit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Reasoning.robust_comparison": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Reasoning.capital_upkeep": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Reasoning.coordination_trap": [
+      "propext"
+    ],
+    "Reasoning.reflexive_forecast": [],
     "Roads.refund_if_short": [
       "propext",
       "Quot.sound"

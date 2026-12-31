@@ -1,3 +1,4 @@
+import { citations } from '../studies/references'
 import { $, esc, icon } from '../shared/ui'
 import { evidence, notes } from './data'
 import type { Evidence } from './archiveType'
@@ -196,6 +197,7 @@ function seriesLink(record: Evidence) {
 }
 
 function recordPage(record: Evidence) {
+  const linkedStudies = citations.get(record.id) ?? []
   const related = record.notes.map((id) => byId.get(id)).filter((note) => note !== undefined)
   $('#main').innerHTML = `<article id="${record.id}" class="archive archive-record wrap">
     <div class="archive-heading">
@@ -224,6 +226,7 @@ function recordPage(record: Evidence) {
           ${sourceLink(record, 'Open source')}
         </div>
         <nav class="archive-related" aria-label="Related arguments">
+          ${linkedStudies.length ? `<h2>Argument studies</h2>${linkedStudies.map(([id, title]) => `<a href="#studies/${id}">${esc(title)} ${icon('ArrowRight', 16)}</a>`).join('')}` : ''}
           <h2>Related questions</h2>
           ${related.map((note) => `<a href="#note/${note.id}">${esc(note.title)} ${icon('ArrowRight', 16)}</a>`).join('')}
         </nav>

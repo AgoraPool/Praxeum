@@ -128,6 +128,7 @@ export function critiqueIndex() {
       <button data-collection="-1"><span class="collection-all">${icon('LayoutGrid', 19)}</span> All subjects <small></small></button>
       ${critiqueTopics.map((g, i) => `<button data-collection="${i}"><span class="engraved-seal" aria-hidden="true"><span class="seal-print">${cover(g.art)}</span></span>${esc(g.title)} <small></small></button>`).join('')}
     </div>
+    <a class="book-browse" href="#studies">${icon('LibraryBig', 16)} Argument studies ${arrow}</a>
     <a class="book-browse" href="#books">${icon('BookOpen', 16)} Browse both books ${arrow}</a>
     <details class="critique-method"><summary>How we use sources</summary><p>We paraphrase public debates and questions raised by Urza and Rothbard. Forum posts identify objections. The linked readings distinguish those objections from evidence, moral premises and model results.</p>
     <p>Book references use the printed pages of Urza’s 2018 Czech edition and named entries in <i>Rothbard A to Z</i>, compiled by Edward W. Fuller and edited by David Gordon. The EPUB carries a 2018 copyright. The Mises Institute lists it online in 2019.</p>

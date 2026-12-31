@@ -1,8 +1,8 @@
 # Ancap Brain · Praxeum
 
-Explore a question about Austrian economics, libertarian ethics, law or political philosophy. Follow an objection to the next argument, inspect its sources, run a simulation or read the underlying Lean proof. The bundled collection includes 114 linked questions, 45 readings, 95 evidence records, eight simulations, six interactive examples and 59 checked theorems.
+Explore a question about Austrian economics, libertarian ethics, law or political philosophy. Follow an objection to the next argument, inspect its sources, run a simulation or read the underlying Lean proof. The bundled collection includes 114 linked questions, 277 argument studies, 45 readings, 95 evidence records, eight simulations, six interactive examples and 148 checked theorems.
 
-[Book index](docs/BOOKS.md) · [Critiques](docs/CRITIQUES.md) · [Guided debates](#guided-debates) · [Road funding](#voluntary-road-funding) · [Edit the articles](content/articles/) · [Authoring guide](content/README.md) · [Nostr protocol](docs/NOSTR.md) · [Lean sources](Economics/) · [Rebuild and verify](#rebuild-and-verify)
+[Argument studies](docs/STUDIES.md) · [Book index](docs/BOOKS.md) · [Critiques](docs/CRITIQUES.md) · [Guided debates](#guided-debates) · [Road funding](#voluntary-road-funding) · [Edit the articles](content/articles/) · [Authoring guide](content/README.md) · [Nostr protocol](docs/NOSTR.md) · [Lean sources](Economics/) · [Rebuild and verify](#rebuild-and-verify)
 
 ## Publish an article
 
@@ -28,6 +28,29 @@ npm run dev
 ```
 
 Open [the app](http://localhost:3000/) or [the studio](http://localhost:3000/#studio). Run `npm run check:content` to validate the collection. Run `npm run build:ui` for a self-contained `dist/index.html`. Serve that file over HTTPS to use a browser signer. The downloaded source archive also contains a standalone copy called `Praxeum.html`.
+
+## Argument studies
+
+Open **Argument studies** from the Brain or go to [the study index](http://localhost:3000/#studies). The [companion](docs/STUDIES.md) follows book order. The app groups the 137 partially covered and 140 previously missing sections by subject. Each has a separate case, objection, reply and test or limit. The earlier assessment is relative to version 6. Related studies can approach the same underlying dispute from different angles.
+
+| Subject | Studies | With a Lean proof |
+| --- | ---: | ---: |
+| Institutions and method | 95 | 41 |
+| Rights and law | 70 | 26 |
+| Markets and labor | 54 | 26 |
+| Money and capital | 58 | 27 |
+
+Search by argument, author or original Czech heading. Filter by book or select **With a Lean proof**. The previous and next links follow the filtered reading order. Bookmark a study or copy its link from the reader. Each page links to the passage in the book index and the related Brain question.
+
+- [Fire brigades](http://localhost:3000/#studies/U75) asks when two insurers can share the cost of helping an uninsured neighbor.
+- [Emergency appropriation](http://localhost:3000/#studies/R6) distinguishes what can be spared from the question of who may take it.
+- [Bank deposits](http://localhost:3000/#studies/R10) follows the two sides of a balance sheet when a bank makes a loan.
+- [Causal inference](http://localhost:3000/#studies/R58) constructs opposite effects consistent with the same observations.
+- [Minimum wages](http://localhost:3000/#studies/R170) shows why employment can rise in a particular labor market and asks how to test the mechanism.
+
+The 260 source records include peer-reviewed research, working papers, primary texts, historical sources and reviews. Expand **Sources and limits** to see how each bears on the question. Some entries draw on published abstracts. A citation can support the objection, identify an assumption or document a specific case. The collection makes no claim that the cited authors endorse the editorial replies.
+
+The 120 studies with proof links draw on 99 distinct theorems, including 89 added for these studies. Each includes a worked example. Lean checks the formal implication. The examples, interpretations, causal assumptions and moral judgments remain open to scrutiny.
 
 ## Book index
 
@@ -139,6 +162,10 @@ Choose an economist, then move the slider, drag across the plot, or press Play. 
 
 The formal statements live under [Economics](Economics). They hold for all inputs satisfying the hypotheses in their definitions and theorem statements. These are modern, simplified interpretations inspired by the cited texts. They do not prove that the assumptions describe actual markets. All numerical examples are illustrative.
 
+- [Reasoning.lean](Economics/Reasoning.lean) treats missing counterfactuals, compensation, cyclical voting, coordination, capital maintenance and the limits of prediction.
+- [Liberties.lean](Economics/Liberties.lean) separates feasibility from permission in rescue, bargaining, taxation, information and access cases.
+- [Markets.lean](Economics/Markets.lean) examines trade costs, hiring decisions, income support, tariffs and allocation under competing priorities.
+- [Money.lean](Economics/Money.lean) tracks claims, liquidity, changes in purchasing power and constraints on intertemporal exchange.
 - [Calculation.lean](Economics/Calculation.lean) proves how a one-lot transfer changes the score, unique optimality under the capacity constraint, the bid inequalities for the clearing quote, and the two-state information bound.
 - [Feedback.lean](Economics/Feedback.lean) checks the board’s local rule, four-round convergence, the precise condition for a loss from omitted benefits and the enterprise’s response to external and frozen prices.
 - [Cycle.lean](Economics/Cycle.lean) counts eligible yields, derives the clearing quote, identifies exposed projects, proves the size and exact condition for a bust, and ties the peak and rollover observations to the general result.
@@ -162,14 +189,16 @@ npm run check
 
 - `npm run check` runs the full build, model and protocol tests, then both browser suites.
 - `lake build` checks the Lean library independently of the web app.
-- `npm run proofs` checks each module at trust level 0 with warnings as errors, checks the output of `#print axioms` for all 59 public theorems, and regenerates [the audit](src/verified/audit.json) and [the tables](src/verified/tables.json). Only Lean's standard foundations `propext`, `Quot.sound` and `Classical.choice` are permitted by the audit.
+- `npm run proofs` checks each module at trust level 0 with warnings as errors, checks the output of `#print axioms` for all 148 public theorems, and regenerates [the audit](src/verified/audit.json) and [the tables](src/verified/tables.json). Only Lean's standard foundations `propext`, `Quot.sound` and `Classical.choice` are permitted by the audit.
 - `npm run build` runs the proof step, type checks the interface and emits a single self-contained `dist/index.html`. This is the file distributed as `Praxeum.html`.
 - `npm test` independently checks 19,119 entries in the five original grids and 9,477 quarterly observations in 729 business cycle paths. The calculation tests enumerate 2,025 feasible allocations, 1,215 quote comparisons and 810 feedback paths across 405 scenarios. It also checks the Lean source digest, version, theorem audit, article citation mappings, and related links. Some grid rows are reserved for indexing.
+- `node tests/study-routes.mjs` opens all 277 studies on a 320-pixel screen in Chromium, expands all citations and checks the highlighted declaration for each proof. Run it after building the HTML file.
 - `npm run test:ui` needs Chromium at `/usr/bin/chromium` or the path set in `CHROMIUM`. Playwright serves the built artifact offline and simulates a Nostr relay. The second suite tests publishing, editing, withdrawing and commenting with disposable signers. Set `APP_URL` for the first suite to test an existing server.
 - `npm run dev` starts Vite on port 3000 with the checked-in tables. Regenerate the tables after changes to Lean sources. `npm run build:ui` rebuilds the interface from the existing tables.
 
 ## Project structure
 
+- [src/studies/](src/studies/) holds one study per eligible book ID, the new bibliography and worked examples. Reference keys may also point to existing evidence records. After edits run `node scripts/study-report.mjs` to refresh [the companion](docs/STUDIES.md), then `npm run check:content`. The tests check exact coverage, distinct passages, citations, theorem and example links, and report freshness.
 - `src/brain/` contains the question network and evidence archive. The `Note` type defines a claim, objection, reply, limit and follow-up questions. Use `[[id|linked phrase]]` in text. Register new notes in `data.ts`, the topic lists in `brain.ts` and the integrity tests. Backlinks are computed automatically. The studio can publish new questions linked to built-in notes. [debates.ts](src/brain/debates.ts) defines the cases, answer explanations and reference IDs.
 - Add papers, statistical series or historical materials as `Evidence` records in `src/brain/`. Include the source URL, author, year, page or table, interpretation, limits and question IDs. An optional series is an ordered list of pairs with a label and nonnegative value in a shared unit. Keep transcriptions and translations identified, and use links for external works without redistribution rights.
 - `content/articles/` holds the editable Markdown collection. `src/library/` provides the catalog, search, filters, saved items and reader.

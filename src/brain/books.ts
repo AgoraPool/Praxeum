@@ -1,3 +1,4 @@
+import { studyById } from '../studies/index'
 import { $, esc, icon } from '../shared/ui'
 import { cover, normalize } from '../library/catalog'
 import { bookById, bookName, bookRows, type BookRow } from './bookData'
@@ -45,6 +46,7 @@ export function bookLinks(question: string) {
 
 function details(row: BookRow) {
   const n = findNote(row.question)!
+  const study = studyById.get(row.id)
   const refs = Object.entries(row.references ?? {})
   const total = refs.reduce((sum, [, pages]) => sum + pages.length, 0)
   const rothbard = row.id.startsWith('R')
@@ -59,6 +61,7 @@ function details(row: BookRow) {
     ${row.original ? `<p class="folio-original" ${rothbard ? '' : 'lang="cs"'}>${esc(row.original)}</p>` : ''}
     <h3>The argument</h3><p>${esc(row.argument)}</p>
     <h3>Critical reading</h3><p>${esc(row.examination)}</p>
+    ${study ? `<a class="folio-study" href="#studies/${row.id}">${icon('BookOpen', 16)} <span>In depth · ${esc(study[1])}</span> ${arrow}</a>` : ''}
     <a class="folio-question" href="#note/${n.id}"><span><small>Explore the objection · ${n.level}</small>${esc(n.title)}</span>${arrow}</a>
     ${
       refs.length
@@ -88,9 +91,9 @@ export function bookIndex(id?: string) {
         ${collections.map((c) => `<button data-book="${c.key}">${c.title} <small>${c.rows.length}</small></button>`).join('')}
       </div>
       <details class="folio-method"><summary>How we assessed coverage</summary>
-        <p>Compared with the previous edition of the Brain, ${previousCount('N')} sections introduced new topics, ${previousCount('P')} had partial answers and ${previousCount('E')} already had substantial answers. The labels describe the earlier coverage of a topic, not the strength of the evidence.</p>
+        <p>Compared with version 6 of the Brain, ${previousCount('N')} sections introduced new topics, ${previousCount('P')} had partial answers and ${previousCount('E')} already had substantial answers. The labels describe earlier coverage. Evidence quality is a separate question.</p>
         <p>We use the printed pages of Urza’s 2018 Czech edition, including the 23 questions in his FAQ. We index all 282 alphabetical entries in <i>Rothbard A to Z</i>, David Gordon’s preface and Edward W. Fuller’s introduction. The anthology’s copyright is 2018. The Mises Institute lists it online in 2019.</p>
-        <p>Each unit gets a brief paraphrase and our critical reading. Repeated arguments share a question. Individual quotations, endnotes and acknowledgments are outside this count.</p>
+        <p>The <a href="#studies">argument studies</a> revisit every partial and new topic in depth. Each unit gets a brief paraphrase and our critical reading. Repeated arguments share a question. Individual quotations, endnotes and acknowledgments are outside this count.</p>
       </details>
     </div>
     <div class="folio-layout"><section class="folio-nav" aria-label="Find a section">

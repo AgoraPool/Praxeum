@@ -1,3 +1,4 @@
+import { testStudies } from './studies-browser.mjs'
 import { testBooks } from './books-browser.mjs'
 import { articles } from './repository.mjs'
 import { testDebates } from './debates-browser.mjs'
@@ -51,6 +52,7 @@ try {
     await page.keyboard.press('Escape')
     await page.locator('dialog').waitFor({ state: 'hidden' })
   }
+  await testStudies(page)
   await testBooks(page)
   await testCritiques(page)
   await testBrain(page)
@@ -228,6 +230,10 @@ try {
     for (const route of [
       'brain',
       'critiques',
+      'studies',
+      'studies/U75',
+      'studies/R170',
+      'studies/R6',
       'books/U75',
       'books/R1',
       'note/school-choice',

@@ -1,3 +1,4 @@
+import { questionStudies, studyBanner } from '../studies/view'
 import { $, esc, icon } from '../shared/ui'
 import { critiqueTopics, critiqueById, evidence, findNote, incoming, notes, outgoing } from './data'
 import type { Note } from './types'
@@ -143,6 +144,7 @@ export function brainHome() {
       <a href="#map/ancap" class="brain-image" aria-label="Explore the argument map"></a>
     </div>
     ${featuredDebates()}
+    ${studyBanner()}
     <div class="brain-grid">
       <section>
         <div class="brain-heading"><h2>Explore objections <span id="question-count"></span></h2>
@@ -248,6 +250,7 @@ export function showNote(n: Note) {
     </article>
     <aside><h2>Still disagree?</h2><div class="node-links follow">${next(n)}</div>
       ${refs.length ? `<h3>Evidence</h3><div class="node-links">${refs.map((r) => `<a href="#archive/${r.id}">${esc(r.title)} ${arrow}</a>`).join('')}</div>` : ''}
+      ${questionStudies(n.id)}
       ${bookLinks(n.id)}
       ${debateLinks(n.id)}
       ${critique ? critiqueSources(critique) : ''}
