@@ -1,6 +1,32 @@
-# Praxeum · The Ancap Brain
+# Ancap Brain · Praxeum
 
-An offline-ready network of arguments about Austrian economics, libertarian ethics, law and political philosophy. It includes 32 linked questions, 17 evidence records, 19 original readings, seven simulations and 46 theorems checked in Lean 4.19.0. Open the standalone **Praxeum.html** in a browser to explore it offline. The source archive includes a copy of that build.
+Explore a question about Austrian economics, libertarian ethics, law or political philosophy. Follow an objection to the next argument, inspect its sources, run a simulation or read the underlying Lean proof. The bundled collection includes 32 linked questions, 19 readings, 17 evidence records, seven simulations and 46 checked theorems.
+
+[Edit the articles](content/articles/) · [Authoring guide](content/README.md) · [Nostr protocol](docs/NOSTR.md) · [Lean sources](Economics/) · [Rebuild and verify](#rebuild-and-verify)
+
+## Publish an article
+
+| Goal | How |
+| --- | --- |
+| Write or edit a live article | Open the unlisted `#studio` route in the running app. Choose an article or start a draft. Preview, then sign with a NIP-07 browser extension. |
+| Edit from GitHub | Add or edit [a Markdown file](content/articles/) and rebuild. The [authoring guide](content/README.md) includes a ready-to-copy example. |
+| Keep a backup | Use **Download .md** in the studio and commit the file under `content/articles/`. |
+| Discuss a claim | Open a reading such as `#read/roads`. A Nostr signer can post a public kind 1088 comment under it. |
+
+**The relay controls publishing permissions.** The app connects to `wss://mosaic-relay.eu1.netbird.services/` by default, using [nostr.json](nostr.json). The public interface has no editor link. Anyone who knows the studio address can open it. There is no client-side key allowlist. Keep signing keys in your extension.
+
+Signed NIP-23 articles update the reader, search index and linked questions without a rebuild. A signed revision takes precedence over a repository article with the same slug. Git commits and Nostr publication are separate operations. Reading, local search and simulations work offline.
+
+## Run locally
+
+Use Node.js 24 and npm. The existing checked tables let you work on articles and the interface without installing Lean.
+
+```sh
+npm ci
+npm run dev
+```
+
+Open [the app](http://localhost:3000/) or [the studio](http://localhost:3000/#studio). Run `npm run check:content` to validate the collection. Run `npm run build:ui` for a self-contained `dist/index.html`. Serve that file over HTTPS to use a browser signer. The downloaded source archive also contains a standalone copy called `Praxeum.html`.
 
 ## Start with an objection
 
@@ -13,7 +39,7 @@ The landing page and `#brain` show the question index. Use **Ctrl K**, **⌘ K**
 
 ## Explore the library
 
-Use the search field or press `/` to look for a question, subject or author. Topic, reading level and format filters work together. Use the bookmark control to save items in the current browser. No sign-in, remote search service or telemetry is used.
+Use the search field or press `/` to look for a question, subject or author. Topic, reading level and format filters work together. Use the bookmark control to save items in the current browser. Browsing requires no sign-in. Search runs locally.
 
 - Try **roads** for a beginner account of financing, traffic risk, land assembly and access.
 - Try **IP** for the difference between signing a contract, copying a work and independently inventing a device.
@@ -88,23 +114,23 @@ Use Node.js 24, npm, and Lean with Lake on your PATH. The toolchain file pins th
 
 ```sh
 npm ci
-npm run build
-npm test
-npm run test:ui
+npm run check
 ```
 
+- `npm run check` runs the full build, model and protocol tests, then both browser suites.
 - `lake build` checks the Lean library independently of the web app.
 - `npm run proofs` checks each module at trust level 0 with warnings as errors, checks the output of `#print axioms` for all 46 theorems, and regenerates [the audit](src/verified/audit.json) and [the tables](src/verified/tables.json). Only Lean's standard foundations `propext`, `Quot.sound` and `Classical.choice` are permitted by the audit.
 - `npm run build` runs the proof step, type checks the interface and emits a single self-contained `dist/index.html`. This is the file distributed as `Praxeum.html`.
 - `npm test` independently checks 19,119 entries in the five original grids and 9,477 quarterly observations in 729 business cycle paths. The calculation tests enumerate 2,025 feasible allocations, 1,215 quote comparisons and 810 feedback paths across 405 scenarios. It also checks the Lean source digest, version, theorem audit, article citation mappings, and related links. Some grid rows are reserved for indexing.
-- `npm run test:ui` needs Chromium at `/usr/bin/chromium` or the path set in `CHROMIUM`. The test serves just the HTML artifact through Playwright with networking disabled. Set `APP_URL` to test an existing server instead.
+- `npm run test:ui` needs Chromium at `/usr/bin/chromium` or the path set in `CHROMIUM`. Playwright serves the built artifact offline and simulates a Nostr relay. The second suite tests publishing, editing, withdrawing and commenting with disposable signers. Set `APP_URL` for the first suite to test an existing server.
 - `npm run dev` starts Vite on port 3000 with the checked-in tables. Regenerate the tables after changes to Lean sources. `npm run build:ui` rebuilds the interface from the existing tables.
 
 ## Project structure
 
 - `src/brain/` contains the question network and evidence archive. The `Note` type defines a claim, objection, reply, limit and follow-up questions. Use `[[id|linked phrase]]` in text. Register new notes in `data.ts`, the topic lists in `brain.ts` and the integrity tests. Backlinks are computed automatically.
 - Add papers, statistical series or historical materials as `Evidence` records in `src/brain/`. Include the source URL, author, year, page or table, interpretation, limits and question IDs. An optional series is an ordered list of pairs with a label and nonnegative value in a shared unit. Keep transcriptions and translations identified, and use links for external works without redistribution rights.
-- `src/library/` contains the typed article catalog, search, filters, saved items and article reader. To add a reading, use the Article schema from `types.ts`, cite the corresponding source array with one-based numbers such as [1], then register its ID and artwork in `catalog.ts` and its data file in the article tests.
+- `content/articles/` holds the editable Markdown collection. `src/library/` provides the catalog, search, filters, saved items and reader.
+- `src/nostr/` contains the article parser, relay connection, signature checks, event handling, authoring studio and public comments.
 - `src/simulators/` contains the five single-chart presentations, the two-chart cycle view, the calculation experiment and explanatory text. All model functions and mathematical proofs are in Lean.
 - `src/proofs/` renders the theorem index, source viewer and verification details. `src/verified/` contains the generated data and audit.
 - `scripts/assets.mjs` encodes the original illustrations for the browser. The production bundler includes code, fonts, charts and pictures in one HTML file.

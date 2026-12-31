@@ -1,0 +1,119 @@
+#comments {
+  border-top: 1px solid var(--border);
+  padding-top: 30px;
+  overflow-wrap: anywhere;
+}
+#comments-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+#comment-count {
+  color: var(--muted);
+  font: 550 16px var(--sans);
+}
+#comment-form {
+  margin: 20px 0;
+  padding: clamp(14px, 3vw, 22px);
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+#comment-form label {
+  font-weight: 600;
+}
+#comment-notice,
+#comment-length,
+#comment-empty,
+.comment-meta time,
+.copy-status {
+  color: var(--muted);
+  font: 13px/1.5 var(--sans);
+}
+#comment-notice {
+  margin-top: 5px;
+}
+#comment-body {
+  display: block;
+  width: 100%;
+  margin: 14px 0;
+  padding: 12px 14px;
+  border-radius: 7px;
+  border: 1px solid var(--border);
+  background: white;
+  color: var(--ink);
+  font: 16px/1.55 var(--sans);
+  resize: vertical;
+  min-height: 90px;
+}
+#comment-body:focus {
+  outline: 2px solid #ce9109;
+  outline-offset: 2px;
+}
+#comment-body[aria-invalid='true'] {
+  border-color: #a7341f;
+}
+.comment-actions,
+.comment-meta {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+#comment-submit {
+  margin-top: 0;
+}
+#comment-status:not(:empty) {
+  margin-top: 14px;
+  font-size: 14px;
+}
+#comment-status[data-state='error'] {
+  color: #98331c;
+}
+#comment-status[data-state='success'] {
+  color: #256548;
+}
+#comment-list {
+  padding: 0;
+  list-style: none;
+}
+#comment-list li {
+  border-bottom: 1px solid var(--line);
+  padding: 15px 0 20px;
+}
+.comment-meta details {
+  min-width: 0;
+}
+.comment-meta details[open] {
+  flex-basis: 100%;
+}
+.comment-author {
+  font: 600 14px/1.5 var(--sans);
+}
+.comment-author:hover {
+  color: var(--accent);
+}
+.author-card {
+  padding: 12px 15px;
+  border-radius: 8px;
+  border: 1px solid var(--line);
+  background: var(--white);
+}
+.author-card button {
+  font-size: 13px;
+  font-weight: 550;
+  gap: 6px;
+}
+.author-card code {
+  display: block;
+  user-select: all;
+  margin: 3px 0 9px;
+  font: 13px/1.6 monospace;
+}
+.comment-text {
+  margin-top: 8px;
+  font: 17px/1.6 var(--serif);
+  white-space: pre-wrap;
+  unicode-bidi: plaintext;
+}

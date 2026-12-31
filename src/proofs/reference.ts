@@ -7,6 +7,10 @@ import inter from '../../node_modules/@fontsource-variable/inter/LICENSE?raw'
 import serif from '../../node_modules/@fontsource-variable/source-serif-4/LICENSE?raw'
 import lucide from '../../node_modules/lucide/LICENSE?raw'
 import katex from '../../node_modules/katex/LICENSE?raw'
+import nostrTools from '../../node_modules/nostr-tools/LICENSE?raw'
+import yaml from '../../node_modules/yaml/LICENSE?raw'
+import noble from '../../node_modules/@noble/curves/LICENSE?raw'
+import base from '../../node_modules/@scure/base/LICENSE?raw'
 
 const lean = import.meta.glob<string>('../../Economics/*.lean', {
   eager: true,
@@ -28,7 +32,24 @@ export function credits() {
       <p>The editorial illustrations were generated for Praxeum.</p>
       <pre class="credits">${esc(portraits).replace(/https?:\/\/\S+/g, (s) => `<a target="_blank" rel="noopener noreferrer" href="${s}">${s}</a>`)}</pre></details>
     <details class="panel"><summary>Fonts and software licenses</summary><pre class="credits">${esc(
-      ['Inter', inter, 'Source Serif 4', serif, 'Lucide', lucide, 'KaTeX', katex].join('\n\n'),
+      [
+        'Inter',
+        inter,
+        'Source Serif 4',
+        serif,
+        'Lucide',
+        lucide,
+        'KaTeX',
+        katex,
+        'nostr-tools',
+        nostrTools,
+        'yaml',
+        yaml,
+        '@noble/curves and @noble/hashes',
+        noble,
+        '@scure/base',
+        base,
+      ].join('\n\n'),
     )}</pre></details></section>`
 }
 
@@ -89,7 +110,8 @@ export function showCode() {
       : names.find((n) => n.startsWith(module + '.'))?.split('.')[1]
   const parts = file.split(/(?=^theorem )/m)
   const rows = parts.map((p) => {
-    const highlighted = p.startsWith('theorem ' + main + ' ') || p.startsWith('theorem ' + main + '\n')
+    const highlighted =
+      p.startsWith('theorem ' + main + ' ') || p.startsWith('theorem ' + main + '\n')
     return `<span ${highlighted ? 'class="highlight"' : ''}>${codeHtml(p)}</span>`
   })
   $('#code-view').innerHTML = `<div class="code-head"><span>${module}.${main}</span>

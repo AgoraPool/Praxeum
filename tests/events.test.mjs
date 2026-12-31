@@ -1,0 +1,294 @@
+import assert from 'node:assert/strict'
+import { readdirSync, readFileSync } from 'node:fs'
+import test from 'node:test'
+import {
+  finalizeEvent,
+  generateSecretKey,
+  getEventHash,
+  getPublicKey,
+  verifyEvent,
+} from 'nostr-tools/pure'
+import { articleBody, parseArticle, parseBody } from '../src/nostr/article.ts'
+import {
+  Feed,
+  address,
+  articleTemplate,
+  asArticle,
+  checked,
+  commentTemplate,
+  permalink,
+  tag,
+} from '../src/nostr/events.ts'
+
+// Disposable local signers. No extensions, relays, published data or external keys.
+const alice = generateSecretKey()
+const bob = generateSecretKey()
+const carol = generateSecretKey()
+const time = 1700000000
+const slug = 'new-essay'
+const essay = parseBody(
+  slug,
+  { title: 'What can a price tell us?', notes: ['knowledge'] },
+  'A price can rise.',
+)
+const wire = (value) => JSON.parse(JSON.stringify(value))
+const sign = (template, key = alice) => finalizeEvent(template, key)
+const post = (article = essay, at = time, key = alice) =>
+  sign(articleTemplate(article, undefined, at), key)
+const event = (kind, tags, content = '', created_at = time) => ({ kind, tags, content, created_at })
+const remove = (key, tags, at = time + 2) => sign(event(5, tags, '', at), key)
+const messages = (feed, id = slug) => feed.comments(id).map((e) => e.id)
+const current = (feed, id = slug) => feed.publications().get(id)?.event.id
+
+function replay(events) {
+  const feed = new Feed()
+  for (const e of events) feed.accept(wire(e))
+  return feed
+}
+
+function assertSigned(e, key) {
+  assert.equal(e.pubkey, getPublicKey(key))
+  assert.equal(e.id, getEventHash(e))
+  // Check a plain wire object independently of finalizeEvent's local verification cache.
+  assert.ok(verifyEvent(wire(e)))
+  assert.deepEqual(wire(checked(wire(e))), wire(e))
+}
+
+test('every seed article survives independent signing, verification, decoding and feed replay', () => {
+  const dir = new URL('../content/articles/', import.meta.url)
+  const files = readdirSync(dir).filter((name) => name.endsWith('.md'))
+  assert.ok(files.length)
+  const feed = new Feed()
+  for (const file of files) {
+    const id = file.slice(0, -3)
+    const article = parseArticle(id, readFileSync(new URL(file, dir), 'utf8'))
+    const e = post(article)
+    assertSigned(e, alice)
+    assert.equal(e.kind, 30023)
+    assert.equal(e.content, articleBody(article))
+    assert.ok(e.tags.some(([k, v]) => k === 't' && v === 'ancap-brain'))
+    assert.equal(address(e), '30023:' + e.pubkey + ':' + id)
+    assert.deepEqual(asArticle(wire(e)), article, id)
+    assert.equal(feed.accept(wire(e)), 'articles')
+    assert.deepEqual(feed.publications().get(id).article, article, id)
+    assert.equal(current(feed, id), e.id)
+  }
+  assert.equal(feed.publications().size, files.length)
+  assert.deepEqual(replay(feed.snapshot()).publications(), feed.publications())
+})
+
+test('the wire boundary rejects malformed data, bad signatures and modified verified objects', () => {
+  const feed = new Feed()
+  const e = post()
+  const comment = sign(commentTemplate(slug, 'I disagree.', e, time), bob)
+  const deletion = remove(alice, [['e', e.id]])
+  assert.equal(feed.accept(e), 'articles')
+  for (const raw of [
+    null,
+    [],
+    {},
+    42,
+    { ...e, tags: [null] },
+    { ...e, tags: [['d', 1]] },
+    { ...e, id: '0'.repeat(64) },
+    { ...e, sig: '0'.repeat(128) },
+    { ...e, pubkey: getPublicKey(bob) },
+    { ...e, content: 'Changed.' },
+    { ...e, tags: [...e.tags, ['topic', 'Law']] },
+    { ...comment, content: 'Changed.' },
+    { ...deletion, sig: e.sig },
+    sign(event(1, [], 'Unrelated')),
+    sign(event(1088, [['e', e.id]], 'Future', 4102444800)),
+  ]) {
+    assert.equal(checked(raw), undefined)
+    assert.equal(feed.accept(raw), undefined)
+  }
+  e.tags[0][1] = 'changed-after-accept'
+  assert.equal(current(feed), e.id)
+  assert.equal(tag(feed.publications().get(slug).event, 'd'), slug)
+  assert.deepEqual(messages(feed), [])
+  assert.equal(feed.snapshot().length, 1)
+})
+
+test('an authentic kind 30023 is insufficient without the site tag, a valid slug and safe metadata', () => {
+  const e = post()
+  const feed = replay([e])
+  const base = [
+    ['d', slug],
+    ['title', 'Edited'],
+  ]
+  const valid = [...base, ['t', 'ancap-brain']]
+  for (const tags of [
+    base,
+    [...base, ['t', 'ancap-brain-extra']],
+    [...valid, ['d', 'other']],
+    [...valid, ['source', 'javascript:alert(1)', 'Title', 'Author', '2000', 'Chapter']],
+    [...valid, ['question', '../bad']],
+    [...valid, ['topic', 'Unknown']],
+    ...['../bad', 'ecp', 'rothbard', ''].map((id) => [['d', id], ...valid.slice(1)]),
+  ]) {
+    const other = sign(event(30023, tags, 'Edited.', time + 1))
+    assert.ok(checked(other))
+    assert.equal(feed.accept(other), undefined)
+  }
+  assert.deepEqual(feed.publications().get(slug).article, essay)
+  assert.equal(current(feed), e.id)
+  assert.equal(feed.snapshot().length, 1)
+})
+
+test('NIP-01 newer versions win, with the lowest ID breaking ties in either arrival order', () => {
+  const first = post()
+  const edit = sign(articleTemplate({ ...essay, answer: 'First edit.' }, first, time))
+  const other = post({ ...essay, answer: 'Another edit.' }, time + 1)
+  assert.equal(edit.created_at, time + 1)
+  assert.equal(tag(edit, 'published_at'), String(time))
+  const winner = [edit.id, other.id].sort()[0]
+  for (const order of [
+    [first, edit, other],
+    [other, edit, first],
+  ]) {
+    const feed = replay(order)
+    assert.equal(current(feed), winner)
+    for (const e of order) assert.equal(feed.accept(e), undefined)
+    assert.equal(feed.snapshot().length, 1)
+    assert.equal(current(replay(feed.snapshot())), winner)
+  }
+})
+
+test('only the author can delete a publication by address or ID, including before receipt', () => {
+  const e = post()
+  const newer = post({ ...essay, answer: 'Reissued.' }, time + 3)
+  for (const target of [
+    ['a', address(e)],
+    ['e', e.id],
+  ]) {
+    const impostor = remove(bob, [target])
+    const own = remove(alice, [target])
+    assertSigned(own, alice)
+    assert.equal(current(replay([e, impostor])), e.id)
+    assert.equal(current(replay([impostor, e])), e.id)
+    for (const order of [
+      [e, own],
+      [own, e],
+    ]) {
+      const feed = replay(order)
+      assert.equal(current(feed), undefined)
+      assert.equal(current(replay(feed.snapshot())), undefined)
+      feed.accept(newer)
+      assert.equal(current(feed), newer.id)
+    }
+  }
+})
+
+test('address requests cover earlier revisions and equal timestamps, ID requests cover one revision', () => {
+  const first = post()
+  const next = post({ ...essay, answer: 'Second edition.' }, time + 1)
+  const byAddress = remove(alice, [['a', address(first)]], time + 1)
+  const byId = remove(alice, [['e', first.id]], time + 1)
+  assert.equal(current(replay([byAddress, first, next])), undefined)
+  assert.equal(current(replay([first, next, byId])), next.id)
+  assert.equal(current(replay([first, remove(alice, [['e', next.id]]), next])), undefined)
+})
+
+test('kind 1088 comments keep separate authors, deduplicate, and respect author-only deletion', () => {
+  const root = post()
+  const a = sign(commentTemplate(slug, 'A response.', root, time + 1), bob)
+  const b = sign(commentTemplate(slug, 'A response.', root, time + 1), carol)
+  assertSigned(a, bob)
+  assertSigned(b, carol)
+  assert.equal(a.kind, 1088)
+  assert.equal(tag(a, 'a'), address(root))
+  assert.equal(tag(a, 'e'), root.id)
+  assert.equal(tag(a, 'p'), root.pubkey)
+  const feed = replay([a, b, root, remove(alice, [['e', a.id]])])
+  assert.equal(feed.accept(a), undefined)
+  assert.deepEqual(messages(feed), [a.id, b.id].sort())
+  const deletion = remove(bob, [
+    ['e', a.id],
+    ['e', b.id],
+  ])
+  feed.accept(deletion)
+  assert.deepEqual(messages(feed), [b.id])
+  assert.deepEqual(messages(replay(feed.snapshot())), [b.id])
+  assert.deepEqual(messages(replay([deletion, root, b, a])), [b.id])
+})
+
+test('address roots survive edits, event roots stay on one version, and unrelated threads stay separate', () => {
+  const root = post()
+  const other = post({ ...essay, id: 'other-essay' })
+  const next = post({ ...essay, answer: 'Revised.' }, time + 1)
+  const response = sign(commentTemplate(slug, 'About the essay.', root, time + 2), bob)
+  const exact = sign(
+    event(
+      1088,
+      [
+        ['e', root.id, '', 'root'],
+        ['r', permalink('other-essay')],
+      ],
+      'About this version.',
+    ),
+    bob,
+  )
+  const separate = sign(commentTemplate('other-essay', 'Different essay.', other, time), carol)
+  const feed = replay([response, exact, separate, other, root])
+  assert.deepEqual(messages(feed), [response.id, exact.id])
+  assert.deepEqual(messages(feed, 'other-essay'), [separate.id])
+  feed.accept(next)
+  assert.deepEqual(messages(feed), [response.id])
+  assert.deepEqual(messages(feed, 'other-essay'), [separate.id])
+  const namesake = post(essay, time + 2, carol)
+  feed.accept(namesake)
+  assert.equal(current(feed), namesake.id)
+  assert.deepEqual(messages(feed), [])
+  feed.accept(remove(carol, [['a', address(namesake)]], time + 3))
+  assert.equal(current(feed), next.id)
+  assert.deepEqual(messages(feed), [response.id])
+})
+
+test('GitHub-only threads match exact article links without a published Nostr root', () => {
+  const url = 'https://github.com/AgoraPool/AncapBrain/blob/main/content/articles/' + slug + '.md'
+  assert.equal(permalink(slug), url)
+  const bare = sign(event(1088, [['r', url]], 'About the GitHub version.'), bob)
+  const local = sign(commentTemplate(slug, '  A second thought.  ', undefined, time + 1), carol)
+  assert.equal(local.content, 'A second thought.')
+  assert.equal(tag(local, 'r'), url)
+  assert.equal(tag(local, 'a'), undefined)
+  const feed = replay([bare, local, sign(event(1088, [['r', url + '.bak']], 'Wrong link.'))])
+  assert.deepEqual(messages(feed), [local.id, bare.id])
+  assert.deepEqual(messages(feed, 'other-essay'), [])
+  feed.accept(post())
+  assert.deepEqual(messages(feed), [local.id, bare.id])
+  for (const text of [' ', 'x'.repeat(2001)]) {
+    assert.throws(() => commentTemplate(slug, text))
+    assert.equal(feed.accept(sign(event(1088, [['r', url]], text))), undefined)
+  }
+})
+
+test('an explicit article root wins over an earlier incidental mention', () => {
+  const root = post()
+  const other = post({ ...essay, id: 'other-essay' })
+  const note = sign(
+    event(
+      1088,
+      [
+        ['a', address(other), '', 'mention'],
+        ['a', address(root), '', 'root'],
+      ],
+      'About this essay.',
+    ),
+    bob,
+  )
+  const feed = replay([root, other, note])
+  assert.deepEqual(messages(feed), [note.id])
+  assert.deepEqual(messages(feed, 'other-essay'), [])
+})
+
+test('reissuing immediately after withdrawal creates a visible newer revision', () => {
+  const prior = post()
+  const deletion = remove(alice, [['a', address(prior)]], time)
+  const feed = replay([prior, deletion])
+  const newer = post(essay, feed.nextPublicationTime(slug, time))
+  assert.ok(newer.created_at > deletion.created_at)
+  feed.accept(newer)
+  assert.equal(current(feed), newer.id)
+})

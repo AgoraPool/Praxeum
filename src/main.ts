@@ -8,7 +8,10 @@ import { startModel, stopModel } from './simulators/standard'
 import { dialog, modal } from './proofs/reference'
 import { inspect, showProofs } from './proofs'
 import { read, bibliography } from './library/reader'
-import { articleById, resetFilters, showCatalog } from './library/catalog'
+import { articleById, resetFilters, showCatalog, refreshCatalog } from './library/catalog'
+import { startPlatform, watchThread, updateStatus } from './nostr/platform'
+import { showStudio, leaveStudio, refreshStudio } from './nostr/studio'
+import { refreshComments } from './nostr/comments'
 import { changeSaved } from './library/saved'
 
 import { brainHome, showMap, stopMap, showNote, topicIndex } from './brain/brain'
@@ -36,8 +39,20 @@ function header() {
     <h3>Follow an objection</h3><p>Open a note, choose a follow-up question or explore the map. A backlink shows where a question came up elsewhere. Use Ctrl K or ⌘ K for search. The Evidence archive connects historical records and research to specific arguments.</p><h3>A library of arguments</h3><p>Praxeum explores Austrian economics and libertarian ideas, including anarcho-capitalism. Authors within these traditions disagree. Each reading separates its case from the evidence and objections a reader can use to test it.</p>
     <h3>Find a question</h3><p>Press / to search by topic, author, or question. Try “roads”, “intellectual property”, “Walmart”, or “Cybersyn”. Filter by level or format. Save items with the bookmark icon. Your selections stay in this browser when local storage is available.</p>
     <h3>Read the sources</h3><p>Numbered citations point to the source notes below each reading. Articles are original educational syntheses. The paper format gives a longer research discussion. None of the site's own readings has been peer reviewed.</p>
+    <h3>Read and comment on Nostr</h3><p>The library checks its configured relay for signed articles and public comments. Open a signed article’s byline to inspect its author and address. A NIP-07 browser extension can sign a comment with your account. The bundled readings and models work offline.</p>
     <h3>Test a model</h3><p>Interactive charts use tables computed by Lean 4. Each proof establishes a mathematical implication under stated assumptions. Real-world applicability and ethical premises both need separate arguments.</p></article>`,
     )
+}
+
+function showReading(id: string) {
+  watchThread(id)
+  const article = articleById(id)
+  if (article) return read(article)
+  main.innerHTML = `<div class="page wrap reader"><div class="crumb"><a href="#library">← Library</a></div>
+    <h1>Article unavailable</h1><p class="lead">This article is missing from the local library. If it arrives from Nostr, it will open here automatically.</p><span data-nostr-status></span></div>`
+}
+function pageTitle() {
+  document.title = `${document.querySelector('main h1,#model-title')?.textContent || 'Library'} · Praxeum`
 }
 
 function render() {
@@ -47,7 +62,10 @@ function render() {
   stopEcp()
   if (dialog.open) dialog.close()
   const [route, id] = location.hash.slice(1).split('/')
-  const article = route === 'read' ? articleById(id) : null
+  leaveStudio()
+  if (route !== 'read') watchThread()
+  // A link may be opened before the next batch of relay updates is painted.
+  refreshCatalog()
   const idx = route === 'simulator' ? models.findIndex((m) => m.id === id) : -1
   const cycle = route === 'simulator' && id === 'cycle'
   const node = (route === 'note' || route === 'map') && findNote(id)
@@ -58,12 +76,13 @@ function render() {
         ? 'library'
         : route === 'sources'
           ? 'sources'
-          : route === 'saved' || nav.some((n) => n === route)
+          : route === 'studio' || route === 'saved' || nav.some((n) => n === route)
             ? route
             : 'brain'
   document.body.classList.toggle('in-brain', current === 'brain')
   header()
-  if (node && route === 'note') showNote(node)
+  if (route === 'studio') showStudio(id)
+  else if (node && route === 'note') showNote(node)
   else if (node) showMap(node)
   else if (route === 'tag' && id) {
     try {
@@ -73,7 +92,7 @@ function render() {
     }
   } else if (current === 'brain') brainHome()
   else if (current === 'archive') showArchive(id)
-  else if (article) read(article)
+  else if (route === 'read') showReading(id)
   else if (idx >= 0) startModel(idx)
   else if (cycle) startCycle()
   else if (route === 'simulator' && id === 'ecp') startEcp()
@@ -81,9 +100,48 @@ function render() {
   else if (current === 'proofs') showProofs()
   else showCatalog(current)
   main.focus({ preventScroll: true })
-  document.title = `${document.querySelector('main h1,#model-title')?.textContent || 'Library'} · Praxeum`
+  pageTitle()
+  updateStatus()
   window.scrollTo(0, 0)
 }
+
+window.addEventListener('nostr-content', (event) => {
+  const [route, id] = location.hash.slice(1).split('/')
+  const changed = (event as CustomEvent<boolean>).detail
+  const previous = articleById(id)
+  if (changed) refreshCatalog()
+  if (route === 'read' && previous === articleById(id)) return refreshComments(id)
+  if (!changed) return
+  if (route === 'studio') return refreshStudio()
+  // Keep the current reading position and input when a revision arrives.
+  const active = document.activeElement
+  const input = document.querySelector<HTMLInputElement>('#query')
+  const field =
+    active instanceof HTMLInputElement || active instanceof HTMLTextAreaElement ? active : null
+  const y = window.scrollY
+  if (route === 'read') showReading(id)
+  else if (route === 'sources') {
+    bibliography()
+    if (input?.value) {
+      const search = document.querySelector<HTMLInputElement>('#query')!
+      search.value = input.value
+      search.dispatchEvent(new Event('input'))
+    }
+  } else if (route === 'library' || route === 'saved') showCatalog(route)
+  else if (route === 'note') {
+    const node = findNote(id)
+    if (node) showNote(node)
+  } else return
+  if (field?.id && !field.isConnected) {
+    const next = document.getElementById(field.id) as HTMLTextAreaElement | HTMLInputElement | null
+    next?.focus({ preventScroll: true })
+    if (field.selectionStart !== null)
+      next?.setSelectionRange(field.selectionStart, field.selectionEnd)
+  }
+  window.scrollTo(0, y)
+  updateStatus()
+  pageTitle()
+})
 
 document.addEventListener('click', (e) => {
   const el = (e.target as Element).closest<HTMLElement>('button,a')
@@ -134,7 +192,11 @@ document.addEventListener('keydown', (e) => {
     !e.metaKey &&
     !e.ctrlKey &&
     !e.altKey &&
-    !(e.target instanceof HTMLInputElement)
+    !(
+      e.target instanceof HTMLInputElement ||
+      e.target instanceof HTMLTextAreaElement ||
+      e.target instanceof HTMLSelectElement
+    )
   if (hotkey || slash) {
     e.preventDefault()
     const local = document.querySelector<HTMLInputElement>('#query')
@@ -143,5 +205,6 @@ document.addEventListener('keydown', (e) => {
   }
 })
 document.body.insertAdjacentHTML('beforeend', '<div id="notice" role="status"></div>')
+startPlatform()
 window.addEventListener('hashchange', render)
 render()

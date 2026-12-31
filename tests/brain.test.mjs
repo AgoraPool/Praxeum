@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict'
 import test from 'node:test'
+import { articles } from './repository.mjs'
 import { rightsNotes } from '../src/brain/rights.ts'
 import { institutionNotes } from '../src/brain/institutions.ts'
 import { planning } from '../src/brain/planning.ts'
@@ -7,32 +8,21 @@ import { historyNotes } from '../src/brain/history.ts'
 import { cospaia } from '../src/brain/cospaia.ts'
 import { iceland } from '../src/brain/iceland.ts'
 import { empirical } from '../src/brain/empirical.ts'
-import { calculation } from '../src/library/calculation.ts'
-import { cyclePaper } from '../src/library/cycle-paper.ts'
-import { debate } from '../src/library/debate.ts'
-import { ethics } from '../src/library/ethics.ts'
-import { institutions } from '../src/library/institutions.ts'
-import { law } from '../src/library/law.ts'
-import { method } from '../src/library/method.ts'
-import { rights } from '../src/library/rights.ts'
 import { levels, topics } from '../src/library/types.ts'
 import metadata from '../src/verified/audit.json' with { type: 'json' }
 
 const notes = [...rightsNotes, ...institutionNotes, ...planning, ...historyNotes]
 const evidence = [...cospaia, ...iceland, ...empirical]
 const noteIds = new Set(notes.map((note) => note.id))
-const articles = [
-  ...institutions,
-  ...rights,
-  ...calculation,
-  ...debate,
-  ...method,
-  ...ethics,
-  ...law,
-  cyclePaper,
-]
 const readings = new Set(articles.map((article) => article.id))
 const simulators = new Set(['ecp', 'cycle', 'menger', 'bohm-bawerk', 'mises', 'hayek', 'rothbard'])
+
+test('article links target existing Brain questions', () => {
+  for (const article of articles)
+    for (const id of article.notes ?? []) {
+      assert.ok(noteIds.has(id), 'Unknown question ' + id + ' in ' + article.id)
+    }
+})
 
 function text(value, field) {
   assert.ok(typeof value === 'string' && value.trim(), 'Missing ' + field)

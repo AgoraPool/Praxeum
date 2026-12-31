@@ -23,4 +23,5 @@ export interface Article extends CatalogEntry {
   sections: { heading: string; paragraphs: string[] }[]
   sources: Source[]
   related: string[]
+  notes?: string[]
 }

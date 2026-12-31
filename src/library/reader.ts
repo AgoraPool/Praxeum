@@ -1,3 +1,6 @@
+import { npubEncode } from 'nostr-tools/nip19'
+import { commentsMarkup, bindComments } from '../nostr/comments'
+import { publication, naddr } from '../nostr/platform'
 import { notes, evidence } from '../brain/data'
 import { $, icon, esc } from '../shared/ui'
 import { capsule } from '../proofs'
@@ -20,7 +23,7 @@ import type { Article, Source } from './types'
 
 function citation(s: Source) {
   return `<div class="citation"><span>${esc(s.author)} · ${esc(s.year)}</span>
-    <a target="_blank" rel="noopener noreferrer" href="${s.url}">${esc(s.title)} ${icon('ExternalLink', 15)}</a><p>${esc(s.note)}</p></div>`
+    <a target="_blank" rel="noopener noreferrer" href="${esc(s.url).replaceAll('"', '&quot;')}">${esc(s.title)} ${icon('ExternalLink', 15)}</a><p>${esc(s.note)}</p></div>`
 }
 function jump(anchor: string, label: string) {
   return `<a href="#${anchor}" data-anchor="${anchor}">${label}</a>`
@@ -36,7 +39,12 @@ function annotated(s: string) {
   )
 }
 export function read(a: Article) {
-  const linked = notes.filter((n) => n.readings.includes(a.id))
+  const linked = notes.filter((n) => n.readings.includes(a.id) || a.notes?.includes(n.id))
+  const live = publication(a.id)?.event
+  const provenance = live
+    ? `<details class="nostr-signature"><summary>${icon('ShieldCheck', 15)}Signed on Nostr · ${npubEncode(live.pubkey).slice(0, 12)}…${npubEncode(live.pubkey).slice(-5)} · ${new Date(live.created_at * 1000).toLocaleDateString('en')}</summary><p>Author public key</p><code>${npubEncode(live.pubkey)}</code><p>Nostr address</p><a href="nostr:${naddr(live)}">${naddr(live)}</a><p>Event ID</p><code>${live.id}</code></details>`
+    : ''
+
   const refs = a.sources
   const related = catalog.filter((e) => a.related.includes(e.id))
   $('#main').innerHTML = `<div class="page wrap reader">
@@ -45,35 +53,40 @@ export function read(a: Article) {
     <article>
       <div class="byline"><span>${a.kind}</span><b>·</b>${a.level}<b>·</b>${minutes(a)} min read</div>
       <h1>${esc(a.title)}</h1>
+      ${provenance}
       <p class="lead">${annotated(a.answer)}</p>
       ${a.id === 'cycle-paper' ? '<a class="action" href="#simulator/cycle">Run the business cycle model →</a>' : ''}
       ${['calculation-debate', 'calculation', 'cybersyn', 'walmart'].includes(a.id) ? '<a class="action" href="#simulator/ecp">Run the calculation experiment →</a>' : ''}
       ${a.sections.map((s, i) => `<section id="part-${i}"><h2>${esc(s.heading)}</h2>${s.paragraphs.map((p) => `<p>${annotated(p)}</p>`).join('')}</section>`).join('')}
       ${capsule(a.id)}
-      <section id="bibliography"><h2>Sources &amp; notes</h2><ol class="bibliography">${refs.map((s, i) => `<li id="cite-${i + 1}">${citation(s)}<button class="return-link" hidden>${icon('ArrowLeft', 14)}Return to passage</button></li>`).join('')}</ol></section>
+      ${refs.length ? `<section id="bibliography"><h2>Sources &amp; notes</h2><ol class="bibliography">${refs.map((s, i) => `<li id="cite-${i + 1}">${citation(s)}<button class="return-link" hidden>${icon('ArrowLeft', 14)}Return to passage</button></li>`).join('')}</ol></section>` : ''}
       ${linked.length ? `<section class="next"><h2>Related questions</h2>${linked.map((n) => `<a href="#note/${n.id}">${esc(n.title)} ${icon('ArrowRight')}</a>`).join('')}</section>` : ''}
-      <section class="next"><h2>Related reading</h2>${related.map((e) => `<a href="${entryUrl(e)}">${esc(e.title)} ${icon('ArrowRight')}</a>`).join('')}</section>
+      ${related.length ? `<section class="next"><h2>Related reading</h2>${related.map((e) => `<a href="${entryUrl(e)}">${esc(e.title)} ${icon('ArrowRight')}</a>`).join('')}</section>` : ''}
+      ${commentsMarkup()}
     </article>
     <aside class="contents"><div class="cover">${cover(a.id)}</div><h3>On this page</h3>
       ${a.sections.map((s, i) => jump('part-' + i, esc(s.heading))).join('')}
-      ${jump('bibliography', 'Sources & notes')}
+      ${refs.length ? jump('bibliography', 'Sources & notes') : ''}
+      ${jump('comments', 'Public comments')}
+      <span data-nostr-status></span>
       <button data-up>${icon('ArrowUp', 15)} Back to top</button></aside>
     </div></div>`
+  bindComments(a.id)
 }
-
-const works = new Map<string, { s: Source; entries: string[] }>()
-function add(s: Source, id: string) {
-  const key = s.url.replace(/\/$/, '')
-  if (!works.has(key)) works.set(key, { s, entries: [] })
-  works.get(key)!.entries.push(id)
-}
-for (const a of articles) for (const s of a.sources) add(s, a.id)
-for (const m of models)
-  add({ title: m.book, author: m.full, note: m.chapter, year: String(m.year), url: m.url }, m.id)
-
-for (const record of evidence) add({ ...record, note: record.locator }, 'archive/' + record.id)
 
 export function bibliography() {
+  const works = new Map<string, { s: Source; entries: string[] }>()
+  function add(s: Source, id: string) {
+    const key = s.url.replace(/\/$/, '')
+    if (!works.has(key)) works.set(key, { s, entries: [] })
+    works.get(key)!.entries.push(id)
+  }
+  for (const a of articles) for (const s of a.sources) add(s, a.id)
+  for (const m of models)
+    add({ title: m.book, author: m.full, note: m.chapter, year: String(m.year), url: m.url }, m.id)
+
+  for (const record of evidence) add({ ...record, note: record.locator }, 'archive/' + record.id)
+
   $('#main').innerHTML =
     hero(
       'Sources',

@@ -1,3 +1,4 @@
+import { articles } from './repository.mjs'
 import { testEcp } from './ecp-browser.mjs'
 import { testBrain } from './brain-browser.mjs'
 import assert from 'node:assert/strict'
@@ -23,6 +24,12 @@ try {
     )
     await page.context().setOffline(true)
   }
+  await page.routeWebSocket('**/*', (ws) =>
+    ws.onMessage((frame) => {
+      const [type, id] = JSON.parse(String(frame))
+      if (type === 'REQ') ws.send(JSON.stringify(['EOSE', id]))
+    }),
+  )
   await page.goto(start)
   const click = (s) => page.locator(s).click()
   const text = async (s) => (await page.locator(s).textContent()).trim()
@@ -50,7 +57,7 @@ try {
       el.value = n
       el.dispatchEvent(new Event('input', { bubbles: true }))
     }, n)
-  assert.equal(await page.locator('.card').count(), 26)
+  assert.equal(await page.locator('.card').count(), articles.length + 7)
   await snapshot('library')
   for (const [query, id] of [
     ['who would build the roads without the gov', 'roads'],

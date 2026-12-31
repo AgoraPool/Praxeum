@@ -1,27 +1,12 @@
 import { notes } from '../brain/data'
-import { ethics } from './ethics'
-import { law } from './law'
-import { method } from './method'
 import { models } from '../simulators/models'
-import { institutions } from './institutions'
-import { rights } from './rights'
-import { debate } from './debate'
-import { calculation } from './calculation'
-import { cyclePaper } from './cycle-paper'
+import { repositoryArticles } from '../nostr/seed'
+import { publications } from '../nostr/platform'
 import { type Article, type CatalogEntry, levels, formats, topics } from './types'
 import { $, esc, icon } from '../shared/ui'
 import { saveButton, saved } from './saved'
 
-export const articles: Article[] = [
-  ...institutions,
-  ...rights,
-  ...calculation,
-  ...debate,
-  ...ethics,
-  ...law,
-  ...method,
-  cyclePaper,
-]
+export const articles: Article[] = []
 export const articleById = (id: string) => articles.find((a) => a.id === id)
 const simulations: CatalogEntry[] = [
   {
@@ -108,9 +93,22 @@ const order = [
   'evidence',
   'rothbard',
 ]
-export const catalog = [...articles, ...simulations].sort(
-  (a, b) => order.indexOf(a.id) - order.indexOf(b.id),
-)
+export const catalog: CatalogEntry[] = []
+export function refreshCatalog() {
+  const live = publications()
+  articles.splice(
+    0,
+    articles.length,
+    ...[...live.values()].map((item) => item.article),
+    ...repositoryArticles.filter((a) => !live.has(a.id)),
+  )
+  catalog.splice(
+    0,
+    catalog.length,
+    ...[...articles, ...simulations].sort((a, b) => order.indexOf(a.id) - order.indexOf(b.id)),
+  )
+}
+refreshCatalog()
 export const entryUrl = (e: CatalogEntry) =>
   `#${e.kind === 'Simulator' ? 'simulator' : 'read'}/${e.id}`
 export const minutes = (a: Article) =>
@@ -146,6 +144,8 @@ export function cover(id: string) {
   if (id === 'ecp' || id === 'calculation-debate')
     return `<div aria-hidden="true" class="engraving steel ${id === 'ecp' ? 'train' : 'ledger'}"></div>`
   const idx = illustrations.indexOf(id)
+  if (idx < 0 && !portraits(id).length)
+    return '<div class="engraving steel ledger" aria-hidden="true"></div>'
   const y = ['0.4%', '50%', '99.6%'][Math.floor((idx % 6) / 2)]
   const x = idx % 2 === 0 ? '0.5%' : '99.5%'
   return idx >= 0
@@ -224,21 +224,23 @@ export function tokens(q: string) {
   const relevant = raw.filter((t) => !stopwords.has(t))
   return [...new Set(relevant.length ? relevant : raw)]
 }
-const index = catalog.map((e) => {
-  const a = articleById(e.id)
-  const main = normalize(
-    [e.id, e.title, e.topic, e.kind, e.level, ...e.tags, aliases[e.id] || ''].join(' '),
-  )
-  const rest = normalize(
-    [
-      e.summary,
-      a?.answer,
-      ...(a?.sources.map((s) => s.author + ' ' + s.title) ?? []),
-      ...(a?.sections.flatMap((s) => [s.heading, ...s.paragraphs]) ?? []),
-    ].join(' '),
-  )
-  return { e, main, rest }
-})
+function buildIndex() {
+  return catalog.map((e) => {
+    const a = articleById(e.id)
+    const main = normalize(
+      [e.id, e.title, e.topic, e.kind, e.level, ...e.tags, aliases[e.id] || ''].join(' '),
+    )
+    const rest = normalize(
+      [
+        e.summary,
+        a?.answer,
+        ...(a?.sources.map((s) => s.author + ' ' + s.title) ?? []),
+        ...(a?.sections.flatMap((s) => [s.heading, ...s.paragraphs]) ?? []),
+      ].join(' '),
+    )
+    return { e, main, rest }
+  })
+}
 function score(keywords: string[], main: string, rest: string, e: CatalogEntry) {
   if (!keywords.length) return 1
   const term = keywords.join(' ')
@@ -283,7 +285,7 @@ export function showCatalog(section: string) {
   $('#main').innerHTML =
     top +
     `<div class="wrap results">
-    ${library ? '<div class="shelf-links"><a href="#sources">Browse all sources →</a><a href="#archive">Evidence archive →</a></div>' : ''}
+    ${library ? '<div class="shelf-links"><a href="#sources">Browse all sources →</a><a href="#archive">Evidence archive →</a><span data-nostr-status></span></div>' : ''}
     ${folder && savedNotes.length ? `<section class="saved-notes"><h2>Saved questions</h2>${savedNotes.map((n) => `<div><a href="#note/${n.id}">${esc(n.title)}</a>${saveButton('note/' + n.id)}</div>`).join('')}</section>` : ''}
     ${
       library
@@ -294,6 +296,7 @@ export function showCatalog(section: string) {
         : ''
     }
     <div id="results-label" aria-live="polite"></div><div class="catalog" id="grid"></div></div>`
+  const index = buildIndex()
   const render = () => {
     const active = library && !!(filters.topic || filters.q || filters.level || filters.kind)
     const words = tokens(filters.q)

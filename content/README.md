@@ -1,0 +1,66 @@
+# Editing an article
+
+There are two ways to edit the same material. Use the unlisted studio for live publication. Use a Markdown file for a versioned copy that ships with the app.
+
+## Publish from the studio
+
+1. Open the app on HTTPS or localhost. Append `#studio` to the URL for a new draft, or use `#studio/roads` to edit the roads article. No editor link appears in the reader.
+2. Select an article or enter a new title. Check its slug. The slug becomes its permanent link, such as `#read/roads`. Use a new slug for a separate article.
+3. Put your short answer first. Add sections with `##` and separate paragraphs with blank lines. Put the sources in the order you cite them. Use `[1]` and `[1, 2]` in the text.
+4. Choose **Preview** to check the reading and **Download .md** to save an editable copy. Drafts are local to the current tab and can survive a reload when session storage is enabled. Closing the tab can lose them.
+5. Choose **Sign and publish** and confirm the exact event in a [NIP-07](https://github.com/nostr-protocol/nips/blob/master/07.md) browser extension. The app waits for the relay to accept the event before it reports success. Only the extension handles your private key. Never paste an nsec into the editor or repository.
+6. Use **Open article** to see the result and share its URL. The reader shows the signer, event ID and Nostr address in the signed byline.
+
+To revise, select the existing article and keep the same Nostr account and slug. To undo an edit, load the earlier text and sign a new revision. If another revision arrives during editing, download your draft before discarding it. Load the latest version and apply your changes there.
+
+**Withdraw Nostr edition** requests deletion of the signed article. Only the original key can sign that request. Clients or other relays may retain a copy. A bundled copy becomes visible again if it exists. To remove an article from both places, also remove its file, update incoming links and rebuild the site.
+
+## Edit in GitHub
+
+Open [articles](articles/) and choose an existing file or create a new `.md` file. The filename without the extension is the slug. Use lowercase letters, digits and single hyphens, with at most 80 characters. The seven simulator IDs are reserved. Keep published filenames stable so bookmarks and discussions keep working.
+
+For a new file named `tin-prices.md`, the following sample is ready to copy.
+
+```markdown
+---
+title: "What does a change in the price of tin tell us?"
+topic: Economics
+level: Beginner
+kind: Explainer
+tags: [Hayek, prices, knowledge]
+related: [calculation, hayek]
+notes: [calculation]
+sources:
+  - author: F. A. Hayek
+    title: The Use of Knowledge in Society
+    year: 1945
+    url: https://doi.org/10.2307/1809376
+    note: Section VI gives the tin example and discusses substitution.
+---
+
+A higher price gives buyers a reason to economize on tin even if they have no idea which mine closed or which new use appeared. [1]
+
+## What remains unknown?
+
+A buyer seeing only the new price cannot tell which of these changes occurred. Whether the price reflects costs imposed on third parties is a separate question.
+```
+
+Only `title` and a lead paragraph are required. The summary defaults to the first 160 characters of the lead. Omitted classifications default to Economics, Beginner and Explainer.
+
+| Field | Accepted values |
+| --- | --- |
+| `topic` | Economics, Ethics, Philosophy, Law |
+| `level` | Beginner, Intermediate, Advanced, Academic |
+| `kind` | Explainer, Argument, Critique, Paper |
+| `tags` | Search terms. Reserve `ancap-brain` for the site tag. |
+| `related` | Other file slugs or simulator IDs. See [the catalog](../src/library/catalog.ts). |
+| `notes` | Question IDs from `#note/…`. These create links in both directions. |
+| `sources` | Author, title, year, absolute HTTPS URL and a note identifying the relevant passage. Cite every listed source. |
+
+The reader supports lead text, headings, paragraphs and numeric citations. Embedded HTML is rejected. Other Markdown formatting stays literal. Quote YAML strings that contain a colon followed by a space. For an academic paper, separate premises, derivations, evidence, objections and limitations, then link the relevant primary sources.
+
+Run `npm run check:content` after installing dependencies. Commit the file and rebuild with `npm run build:ui` for an updated standalone edition. The build picks up new files automatically and supplies default cover art.
+
+**Which version do readers see?** A signed edition takes precedence over a file with the same slug. A Git commit never signs or broadcasts an event. To publish a file change live, load the rebuilt app, select that article, choose **Load repository version**, review the text and sign. Alternatively, use **Import .md** directly in the current studio. Download and commit the Markdown after signing if you want the offline edition to match.
+
+See [the Nostr event format and relay policy](../docs/NOSTR.md) for details.

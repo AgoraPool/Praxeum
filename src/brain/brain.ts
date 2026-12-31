@@ -1,7 +1,7 @@
 import { $, esc, icon } from '../shared/ui'
 import { evidence, findNote, incoming, notes, outgoing } from './data'
 import type { Note } from './types'
-import { catalog, entryUrl } from '../library/catalog'
+import { catalog, articles, entryUrl } from '../library/catalog'
 import { levels } from '../library/types'
 import { saveButton } from '../library/saved'
 import { openSearch } from './search'
@@ -164,6 +164,12 @@ function next(n: Note) {
 export function showNote(n: Note) {
   const refs = evidence.filter((r) => r.notes.includes(n.id))
   const back = incoming(n)
+  const readings = [
+    ...new Set([
+      ...n.readings,
+      ...articles.filter((a) => a.notes?.includes(n.id)).map((a) => a.id),
+    ]),
+  ]
   const sim = n.simulator && paper(n.simulator)
   $('#main').innerHTML = `<div class="cortex wrap node-page">
     ${trail(n)}
@@ -183,8 +189,9 @@ export function showNote(n: Note) {
     </article>
     <aside><h2>Still disagree?</h2><div class="node-links follow">${next(n)}</div>
       ${refs.length ? `<h3>Evidence</h3><div class="node-links">${refs.map((r) => `<a href="#archive/${r.id}">${esc(r.title)} ${arrow}</a>`).join('')}</div>` : ''}
-      <h3>Go deeper</h3><div class="node-links">${n.readings
+      <h3>Go deeper</h3><div class="node-links">${readings
         .map(paper)
+        .filter(Boolean)
         .map((a) => `<a href="${entryUrl(a)}">${esc(a.title)} ${arrow}</a>`)
         .join('')}</div>
     </aside>

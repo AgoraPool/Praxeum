@@ -3,33 +3,40 @@ import { notes, evidence, noteFields } from './data'
 import { articles, catalog, entryUrl, normalize, tokens } from '../library/catalog'
 import { modal, dialog } from '../proofs/reference'
 
-const entries = [
-  ...notes.map((n) => ({
-    title: n.title,
-    url: '#note/' + n.id,
-    kind: 'Note',
-    tags: [n.id, ...n.tags, n.topic].join(' '),
-    body: noteFields(n).join(' '),
-  })),
-  ...catalog.map((c) => ({
-    title: c.title,
-    url: entryUrl(c),
-    kind: c.kind,
-    tags: c.tags.join(' '),
-    body: [
-      c.summary,
-      ...(articles.find((a) => a.id === c.id)?.sources.map((s) => s.title + ' ' + s.author) ?? []),
-    ].join(' '),
-  })),
-  ...evidence.map((r) => ({
-    title: r.title,
-    url: '#archive/' + r.id,
-    kind: r.kind,
-    tags: [r.author, r.year, r.kind, ...r.notes].join(' '),
-    body: r.finding,
-  })),
-].map((e) => ({ ...e, name: normalize(e.title), key: normalize(e.tags), copy: normalize(e.body) }))
-
+function entries() {
+  return [
+    ...notes.map((n) => ({
+      title: n.title,
+      url: '#note/' + n.id,
+      kind: 'Note',
+      tags: [n.id, ...n.tags, n.topic].join(' '),
+      body: noteFields(n).join(' '),
+    })),
+    ...catalog.map((c) => ({
+      title: c.title,
+      url: entryUrl(c),
+      kind: c.kind,
+      tags: c.tags.join(' '),
+      body: [
+        c.summary,
+        ...(articles.find((a) => a.id === c.id)?.sources.map((s) => s.title + ' ' + s.author) ??
+          []),
+      ].join(' '),
+    })),
+    ...evidence.map((r) => ({
+      title: r.title,
+      url: '#archive/' + r.id,
+      kind: r.kind,
+      tags: [r.author, r.year, r.kind, ...r.notes].join(' '),
+      body: r.finding,
+    })),
+  ].map((e) => ({
+    ...e,
+    name: normalize(e.title),
+    key: normalize(e.tags),
+    copy: normalize(e.body),
+  }))
+}
 function distanceOne(a: string, b: string) {
   if (Math.abs(a.length - b.length) > 1 || a.length < 4) return false
   let i = 0
@@ -44,7 +51,7 @@ function distanceOne(a: string, b: string) {
 function matches(s: string, map: boolean) {
   const words = tokens(s)
   const term = normalize(s)
-  return entries
+  return entries()
     .filter((e) => !map || e.kind === 'Note')
     .map((e) => {
       const points = words.map((w) => {
