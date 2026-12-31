@@ -42,6 +42,11 @@ sources:
     year: "2026"
     url: https://www.epa.gov/acidrain/acid-rain-program-results
     note: Deposition monitoring and the contributions of overlapping power sector programs and changes in energy production.
+  - author: "Kenneth Y. Chay and Michael Greenstone"
+    title: "Does Air Quality Matter? Evidence from the Housing Market"
+    year: "2005"
+    url: "https://ideas.repec.org/a/ucp/jpolec/v113y2005i2p376-424.html"
+    note: "Journal of Political Economy 113(2), 376–424. RePEc links the journal article and summarizes the study using an earlier version’s abstract."
 ---
 
 An injured neighbor could sue the polluter for damages or seek an order stopping the emissions. That approach has real force when one plant causes visible harm. Diffuse pollution makes it harder to identify the responsible parties, divide liability and prevent damage in time.
@@ -69,6 +74,12 @@ The majority weighed the cost of closing a large operation and the limited reach
 Suppose a filter costs $60,000 and would prevent $100,000 of harm. If the plant can legally emit, neighbors could together offer $70,000 for the filter and still come out ahead. If they can halt emissions, the plant might install the filter at its own expense to stay open. The legal entitlement changes who pays even when both paths produce a filter.
 
 Now give 2,000 households a share of the harm. Some will wait for others to pay. Others may dispute the measurements. If organizing and enforcing the deal costs more than the $40,000 surplus, a mutually beneficial agreement can disappear. Ronald Coase emphasized comparing institutions with these costs included. [3]
+
+## Can a price put a value on clean air?
+
+Chay and Greenstone use differences in federal regulatory treatment across US counties. Regulated counties experienced larger reductions in particulates and larger increases in housing prices. The authors use regulatory variation to separate the value of air quality from other forces affecting both property values and pollution. The argument weakens if regulation independently shifts local jobs or housing demand. [6]
+
+Even a credible price effect would answer a different question from liability. A buyer may pay more for cleaner air without knowing which chimney produced the dust. A renter may breathe better air and face a rent increase. The change in sale prices alone cannot settle who should receive damages or how a voluntary remedy compares with regulation.
 
 ## When no single chimney explains the damage
 

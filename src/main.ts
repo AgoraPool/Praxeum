@@ -17,6 +17,7 @@ import { changeSaved } from './library/saved'
 
 import { brainHome, showMap, stopMap, showNote, topicIndex, missingQuestion } from './brain/brain'
 import { guideIndex, showDebate } from './brain/guide'
+import { bookIndex } from './brain/books'
 import { critiqueIndex } from './brain/critiques'
 import { findNote } from './brain/data'
 import { showArchive } from './brain/archive'
@@ -87,6 +88,7 @@ function render() {
   document.body.classList.toggle('in-brain', current === 'brain')
   header()
   if (route === 'studio') showStudio(id)
+  else if (route === 'books') bookIndex(id)
   else if (route === 'critiques') critiqueIndex()
   else if (route === 'debates') guideIndex()
   else if (route === 'debate') showDebate(id, step)

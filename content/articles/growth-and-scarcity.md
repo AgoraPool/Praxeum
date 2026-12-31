@@ -1,0 +1,87 @@
+---
+title: When does a better machine leave anyone better off?
+topic: Economics
+level: Advanced
+kind: Critique
+summary: A power loom, a robot and an irrigation pump put three claims about productivity to the test.
+tags:
+  - industrial revolution
+  - real wages
+  - automation
+  - resource depletion
+  - water prices
+  - climate change
+notes: [factory-wages, automation, water, resource-depletion]
+related: [trade-adjustment, wage-floor, income-security]
+sources:
+  - author: Murray N. Rothbard
+    title: "Rothbard A to Z"
+    year: "2018"
+    url: https://mises.org/library/book/rothbard-z
+    note: "Edward W. Fuller, compiler, David Gordon, editor. Mises Institute. Industrial Revolution, Productivity, Water and Conservation entries. See Economic Controversies, pp. 660 and 676, Libertarian Forum, vol. 2, p. 765, and Making Economic Sense, pp. 91–92 and 99."
+  - author: Urza
+    title: "Anarchokapitalismus — Stát je špatný sluha, ale zlý pán"
+    year: "2018"
+    url: https://ankap.urza.cz/zivotni-prostredi/
+    note: "Tereza Sladkovská. Chapter 13, Životní prostředí, pp. 129–134. See property rights downstream on p. 131 and the discussion of oil reserves, forests and climate on pp. 132–133."
+  - author: Urza
+    title: "Anarchokapitalismus — Stát je špatný sluha, ale zlý pán"
+    year: "2018"
+    url: https://ankap.urza.cz/prace/
+    note: "Tereza Sladkovská. Práce, pp. 192–193. Compares technical change with foreign competition and asks what alternatives a factory worker has."
+  - author: Robert C. Allen
+    title: "Engels’ pause: Technical change, capital accumulation, and inequality in the British industrial revolution"
+    year: "2009"
+    url: https://ideas.repec.org/a/eee/exehis/v46y2009i4p418-435.html
+    note: "Explorations in Economic History 46(4), pp. 418–435. Abstract, British historical series for 1760–1913."
+  - author: Daron Acemoglu and Pascual Restrepo
+    title: "Robots and Jobs: Evidence from US Labor Markets"
+    year: "2020"
+    url: https://ideas.repec.org/a/ucp/jpolec/doi10.1086-705716.html
+    note: "Journal of Political Economy 128(6), pp. 2188–2244. Abstract, exposure to industrial robots across US commuting zones."
+  - author: Paul J. Ferraro and Michael K. Price
+    title: "Using Nonpecuniary Strategies to Influence Behavior: Evidence from a Large-Scale Field Experiment"
+    year: "2013"
+    url: https://ideas.repec.org/a/tpr/restat/v95y2013i1p64-73.html
+    note: "Review of Economics and Statistics 95(1), pp. 64–73. Abstract, randomized utility messages to over 100,000 households."
+  - author: Lisa Pfeiffer and C.-Y. Cynthia Lin
+    title: "Does efficient irrigation technology lead to reduced groundwater extraction? Empirical evidence"
+    year: "2014"
+    url: https://ideas.repec.org/a/eee/jeeman/v67y2014i2p189-208.html
+    note: "Journal of Environmental Economics and Management 67(2), pp. 189–208. Abstract, dropped-nozzle center pivots in western Kansas."
+  - author: Intergovernmental Panel on Climate Change
+    title: "Climate Change 2023: Synthesis Report, Summary for Policymakers"
+    year: "2023"
+    url: https://www.ipcc.ch/report/ar6/syr/summary-for-policymakers/
+    note: "Section A.1, Observed warming and its causes, and section B.3, likelihood and risks of irreversible changes."
+---
+
+A machine that saves labor or water per unit of output opens a possibility. Workers may earn more, consumers may pay less or farms may leave more water underground. Each claim needs a separate comparison. A loom can enrich the owner for a generation before wages rise. An efficient pump can empty an aquifer faster.
+
+## Did factory workers gain immediately?
+
+Rothbard credits the Industrial Revolution with steady and rapid improvements in living conditions for workers and consumers. Urza asks a different question about low-paid work. Why would someone accept the job if they knew of a better available option? The first is a historical claim about the pace and distribution of gains. The second asks how to interpret a choice. [1, 3]
+
+A household forced off a farm might choose the mill over hunger. The offer still improves the family’s options on the day it arrives. The move tells us little about the loss of the farm or the welfare of children who had no voice in the decision. Conversely, observing little wage growth during a period of population growth leaves open how far wages might have fallen without the mills.
+
+Robert Allen reconstructed British output and incomes over 1760–1913. In his account, output per worker grew in the first half of the nineteenth century while real wages stagnated and the profit rate doubled. After midcentury wages grew alongside productivity. The long-run improvement is compatible with a substantial delay for the first generation. A different price index or evidence on family hours, housing and survival could change the living-standards comparison. [4]
+
+## Where does the displaced operator go?
+
+Suppose a robot replaces one operator and cuts the price of every appliance by $5. Buyers can spend the savings elsewhere. The next business they patronize might hire workers in another city. The operator’s housing costs, training time and obligations to relatives limit how quickly those purchases can translate into a new paycheck. Urza’s argument about releasing labor explains an opportunity to produce more. It supplies no timetable for the transition. [3]
+
+Acemoglu and Restrepo studied differences in exposure to industrial robots across US commuting zones. Their estimates associate one more robot per thousand workers with a 0.2 percentage point drop in employment relative to population and a 0.42 percent decline in wages. A national evaluation would also count cheaper products and work created elsewhere. Applying those figures to a new software tool would require fresh evidence about the tasks it replaces or creates. [5]
+
+## What does a water price achieve?
+
+Rothbard proposes allowing the price to rise in a drought so that each customer can decide which uses to give up. A nursery can switch plants while a household can shorten showers. But an affluent household may keep watering its lawn while a poorer one cuts back on washing. A fixed credit for essential needs could preserve an incentive to save the next liter while easing the income constraint. Who pays for the credit remains a political question. [1]
+
+A utility also has options beyond prices and compulsory restrictions. In a field experiment involving more than 100,000 households, Ferraro and Price found that comparisons with neighbors reduced use more effectively than conservation appeals or technical information alone. High users responded particularly strongly, though the effect faded. A drought plan that relies on voluntary responses should measure how long those reductions last. [6]
+
+## What counts as conservation?
+
+A farmer uses ten units of water on each of ten acres. New equipment uses eight per acre, but profitable cultivation now extends to fourteen acres. Pumping rises from 100 units to 112. In western Kansas, Pfeiffer and Lin found that adoption of more efficient irrigation equipment increased average groundwater extraction, partly through changes in crops. The arithmetic illustrates one possible mechanism. To infer actual depletion one must also measure recharge and how much water flows back. [7]
+
+Urza observes that dividing known oil reserves by annual use ignores exploration and substitution. Rothbard argues that an owner considering a sale has reason to protect future harvests. Both arguments are strongest where investors can secure future gains and bear the damage they cause. A farmer who shares an aquifer may capture the crop income while other well owners pay for deeper pumps. [1, 2]
+
+Urza also writes on page 133 that the cause of global warming is unknown. That empirical claim fails against the IPCC’s assessment. Human activities, principally greenhouse gas emissions, have unequivocally caused warming. Finding more fuel can ease supply pressure while increasing climate risks. A defense of voluntary coordination here would need evidence that emitters face those costs soon enough to prevent irreversible losses. [2, 8]

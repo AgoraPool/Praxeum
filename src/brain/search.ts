@@ -1,6 +1,7 @@
 import { $, esc, icon } from '../shared/ui'
 import { critiqueById, notes, evidence, noteFields } from './data'
 import { articles, catalog, entryUrl, normalize, tokens } from '../library/catalog'
+import { bookRows, bookName } from './bookData'
 import { debates } from './debates'
 import { modal, dialog } from '../proofs/reference'
 
@@ -12,6 +13,13 @@ function entries() {
       kind: 'Index',
       tags: 'FAQ criticism critiques common objections counterarguments',
       body: 'Browse objections and replies',
+    },
+    {
+      title: 'Book index',
+      url: '#books',
+      kind: 'Index',
+      tags: 'book books index urza rothbard anthology anarchokapitalismus faq',
+      body: 'Search both books',
     },
     ...notes.map((n) => ({
       title: n.title,
@@ -44,6 +52,13 @@ function entries() {
       kind: r.kind,
       tags: [r.author, r.year, r.kind, ...r.notes].join(' '),
       body: r.finding,
+    })),
+    ...bookRows.map((r) => ({
+      title: r.title + ' · ' + (r.id.startsWith('R') ? 'Rothbard' : 'Urza'),
+      url: '#books/' + r.id,
+      kind: 'Book',
+      tags: [r.original, bookName(r.id), r.locator].join(' '),
+      body: r.argument + ' ' + r.examination,
     })),
   ].map((e) => ({
     ...e,

@@ -101,11 +101,11 @@ export function showProofs() {
         'How a refund changes the risk of pledging, when one household can tip a repair into funding and when it can ride for free.',
     },
     {
-      title: 'Four tests of market incentives',
+      title: 'Incentives, funding and welfare',
       module: 'Debate',
       url: '#critiques',
       summary:
-        'When a price war pays, when a cartel member prefers cooperation, and what it takes to replace lost aid or cover insurance claims.',
+        'Compare incentives to undercut, test three funding promises and see why ordinal preferences cannot determine a sum of utilities.',
     },
     ...models.map((m) => ({
       title: m.title,

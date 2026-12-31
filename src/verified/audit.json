@@ -1,6 +1,6 @@
 {
   "version": "Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)",
-  "sourceHash": "64b28a583edea944f914fcb85aa4531a4cf87495a420c55ebb0b56c48c418bda",
+  "sourceHash": "3505b55d30c2ef3e2b3bb4bcd2556ae957b752341d37ca01176d6ff001edb9f2",
   "audit": {
     "Calculation.marginal_change": [
       "propext",
@@ -125,6 +125,17 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "Debate.dispatch_cover": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Debate.ranking_switch": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Debate.ordinal_conflict": [],
     "Examples.examples_ranked": [],
     "Exchange.mutualGain_iff": [
       "propext",

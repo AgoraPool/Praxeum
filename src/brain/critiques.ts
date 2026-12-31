@@ -128,6 +128,7 @@ export function critiqueIndex() {
       <button data-collection="-1"><span class="collection-all">${icon('LayoutGrid', 19)}</span> All subjects <small></small></button>
       ${critiqueTopics.map((g, i) => `<button data-collection="${i}"><span class="engraved-seal" aria-hidden="true"><span class="seal-print">${cover(g.art)}</span></span>${esc(g.title)} <small></small></button>`).join('')}
     </div>
+    <a class="book-browse" href="#books">${icon('BookOpen', 16)} Browse both books ${arrow}</a>
     <details class="critique-method"><summary>How we use sources</summary><p>We paraphrase public debates and questions raised by Urza and Rothbard. Forum posts identify objections. The linked readings distinguish those objections from evidence, moral premises and model results.</p>
     <p>Book references use the printed pages of Urza’s 2018 Czech edition and named entries in <i>Rothbard A to Z</i>, compiled by Edward W. Fuller and edited by David Gordon. The EPUB carries a 2018 copyright. The Mises Institute lists it online in 2019.</p>
     <a href="#sources">Browse the bibliography ${arrow}</a></details></aside>
@@ -183,6 +184,32 @@ export function critiqueSources(n: Critique) {
 }
 
 const exampleConfig = {
+  'fire-service': {
+    title: 'What if more households cannot pay?',
+    context:
+      '900 subscribers pay $100 each. That covers $90,000 for standby crews. A donor adds $20,000. Each unpaid call costs another $1,000. Other calls pay their own running costs.',
+    label: 'Unpaid calls this year',
+    start: 17,
+    names: ['Costs', 'Available funds'],
+    results: [
+      'The crew has funds left for more calls.',
+      'The last call uses up the reserve.',
+      'The promise to dispatch has a funding gap.',
+    ],
+  },
+  'welfare-comparisons': {
+    title: 'Can the sum change its verdict?',
+    context:
+      'Anna rates A at 2 and B at 0. Ben rates A at 0 and B at 1. Multiply both of Ben’s numbers by the same positive factor. Nobody changes their preference.',
+    label: 'Scale for Ben’s ratings',
+    start: 0,
+    names: ['Sum for A', 'Sum for B'],
+    results: [
+      'Adding the ratings now favors B. Only Ben’s unit has changed.',
+      'Adding the ratings gives a tie. Both people still have a strict preference.',
+      'Adding the ratings favors A.',
+    ],
+  },
   predation: {
     title: 'How long before rivals return?',
     context:
@@ -253,7 +280,8 @@ export function critiqueTest(n: Critique) {
     <input type="range" min="0" max="${ex.rows.length - 1}" step="1" value="${ex.start}" id="example-input">
     ${ex.names.map((name) => `<div class="amount-row"><span>${name}</span><b></b><div><i></i></div></div>`).join('')}
     <div id="example-result" role="status"></div>
-    <button class="example-proof" data-theorem-id="${n.proof}">${icon('ShieldCheck', 16)} Inspect the Lean calculation ${arrow}</button></div>`
+    <button class="example-proof" data-theorem-id="${n.proof}">${icon('ShieldCheck', 16)} Inspect the Lean calculation ${arrow}</button>
+    ${n.id === 'welfare-comparisons' ? `<button class="example-proof ordinal-proof" data-theorem-id="Debate.ordinal_conflict">${icon('ShieldCheck', 16)} Why the rankings alone cannot decide ${arrow}</button>` : ''}</div>`
       : ''
   }
     <a class="critique-reading" href="#read/${n.readings[0]}">${icon('BookOpen', 17)} Read the full analysis ${arrow}</a></section>`
@@ -274,11 +302,20 @@ export function activateExample(n: Critique) {
     range.style.setProperty('--pos', (100 * x) / (ex.rows.length - 1) + '%')
     const row = ex.rows[x]
     const formatted =
-      n.id === 'cartels' ? x + '%' : n.id === 'charity' ? money.format(x) : String(x)
+      n.id === 'welfare-comparisons'
+        ? x + 1 + '×'
+        : n.id === 'cartels'
+          ? x + '%'
+          : n.id === 'charity'
+            ? money.format(x)
+            : String(x)
     $('.critique-example output').textContent = formatted
     range.setAttribute('aria-valuetext', formatted)
     document.querySelectorAll<HTMLElement>('.amount-row').forEach((el, i) => {
-      el.querySelector('b')!.textContent = money.format(n.id === 'cartels' ? row[i] / 100 : row[i])
+      el.querySelector('b')!.textContent =
+        n.id === 'welfare-comparisons'
+          ? String(row[i])
+          : money.format(n.id === 'cartels' ? row[i] / 100 : row[i])
       el.querySelector('i')!.style.width = (100 * row[i]) / maximum + '%'
     })
     $('#example-result').textContent = ex.results[1 + Math.sign(row[0] - row[1])]

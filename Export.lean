@@ -115,6 +115,8 @@ def main : IO Unit := do
       ("predation", toJson ((List.range 9).map Debate.recovery)),
       ("cartels", toJson ((List.range 100).map Debate.collusion)),
       ("charity", toJson ((List.range 151).map Debate.aid)),
+      ("fire-service", toJson ((List.range 41).map Debate.dispatch)),
+      ("welfare-comparisons", toJson ((List.range 6).map fun i => Debate.totals (i + 1))),
       ("insurance", toJson ((List.range 101).map Debate.pool))]),
     ("roads", roadRows),
     ("ecp", toJson economies),

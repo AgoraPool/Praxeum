@@ -1,3 +1,4 @@
+import { testBooks } from './books-browser.mjs'
 import { articles } from './repository.mjs'
 import { testDebates } from './debates-browser.mjs'
 import { testRoads } from './roads-browser.mjs'
@@ -50,6 +51,7 @@ try {
     await page.keyboard.press('Escape')
     await page.locator('dialog').waitFor({ state: 'hidden' })
   }
+  await testBooks(page)
   await testCritiques(page)
   await testBrain(page)
   await page.waitForSelector('#grid')
@@ -226,6 +228,11 @@ try {
     for (const route of [
       'brain',
       'critiques',
+      'books/U75',
+      'books/R1',
+      'note/school-choice',
+      'note/welfare-comparisons',
+      'note/fire-service',
       'note/cartels',
       'note/neglect',
       'read/safety-net',

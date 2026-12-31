@@ -27,3 +27,12 @@ export interface Critique extends Note {
   test: string
   sourceNumbers: number[]
 }
+
+/** One indexed topic. E, P and N record the scope of version 6, before this audit. */
+export type BookEntry = [
+  section: string,
+  previous: 'E' | 'P' | 'N',
+  question: string,
+  argument: string,
+  examination: string,
+]

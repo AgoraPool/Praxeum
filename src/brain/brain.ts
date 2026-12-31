@@ -1,5 +1,5 @@
 import { $, esc, icon } from '../shared/ui'
-import { critiqueById, evidence, findNote, incoming, notes, outgoing } from './data'
+import { critiqueTopics, critiqueById, evidence, findNote, incoming, notes, outgoing } from './data'
 import type { Note } from './types'
 import { catalog, articles, entryUrl } from '../library/catalog'
 import { levels } from '../library/types'
@@ -9,6 +9,7 @@ import { openSearch } from './search'
 import { publication } from '../nostr/platform'
 import { npubEncode } from 'nostr-tools/nip19'
 import './brain.css'
+import { bookLinks } from './books'
 import { critiqueHeader, critiqueSources, critiqueTest, activateExample } from './critiques'
 
 const paper = (id: string) => catalog.find((c) => c.id === id)!
@@ -90,6 +91,7 @@ const groups = [
     'restitution',
   ],
   ['History', 'iceland', 'cospaia'],
+  ...critiqueTopics.slice(4).map((g) => [g.title, ...g.items.map((n) => n.id)]),
 ]
 const fromArticles = () => notes.filter((n) => n.article)
 let chosen = 0,
@@ -136,7 +138,7 @@ export function brainHome() {
         <h1>The Ancap <em>Brain</em></h1>
         <p>Explore the case for anarcho-capitalism, one objection at a time.</p>
         <button id="brain-find">${icon('Search', 21)}<span>Search questions, ideas, and sources…</span><kbd>Ctrl K</kbd></button>
-        <div class="hero-links"><a href="#note/ancap"><span>Start<span class="basics-tail"> with the basics</span></span> ${arrow}</a><a href="#critiques">${icon('MessageSquare', 16)} Critiques</a><a href="#map/ancap">${icon('Network', 16)} Argument map</a></div>
+        <div class="hero-links"><a href="#note/ancap"><span>Start<span class="basics-tail"> with the basics</span></span> ${arrow}</a><a href="#critiques">${icon('MessageSquare', 16)} Critiques</a><a href="#map/ancap">${icon('Network', 16)} <span><span class="map-tail">Argument </span>Map</span></a><a href="#books">${icon('BookOpen', 16)} Books</a></div>
       </div>
       <a href="#map/ancap" class="brain-image" aria-label="Explore the argument map"></a>
     </div>
@@ -246,6 +248,7 @@ export function showNote(n: Note) {
     </article>
     <aside><h2>Still disagree?</h2><div class="node-links follow">${next(n)}</div>
       ${refs.length ? `<h3>Evidence</h3><div class="node-links">${refs.map((r) => `<a href="#archive/${r.id}">${esc(r.title)} ${arrow}</a>`).join('')}</div>` : ''}
+      ${bookLinks(n.id)}
       ${debateLinks(n.id)}
       ${critique ? critiqueSources(critique) : ''}
       <h3>Go deeper</h3><div class="node-links">${readings

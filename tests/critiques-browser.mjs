@@ -71,10 +71,17 @@ export async function testCritiques(page) {
       messages.push(await page.textContent('#example-result'))
     }
     assert.equal(new Set(messages).size, 3)
-    await page.click('.example-proof')
+    await page.click('.example-proof:not(.ordinal-proof)')
     await page.waitForSelector('dialog .highlight')
     assert.equal(await page.inputValue('#theorem'), n.proof)
     await page.keyboard.press('Escape')
+    if (n.id === 'welfare-comparisons') {
+      assert.equal(await page.textContent('.critique-example output'), '3×')
+      await page.click('.ordinal-proof')
+      await page.waitForSelector('dialog .highlight')
+      assert.equal(await page.inputValue('#theorem'), 'Debate.ordinal_conflict')
+      await page.keyboard.press('Escape')
+    }
   }
   await page.click('.critique-reading')
   await page.waitForSelector('.reader h1')

@@ -48,4 +48,42 @@ theorem enrollment (n : Nat) :
   unfold pool
   omega
 
+/-- A district pays $90,000 for standby crews and $1,000 per unpaid call.
+900 subscribers each pay $100 and a donor guarantees $20,000.
+All other calls pay for their own variable costs. -/
+def dispatch (unpaid : Nat) : Nat × Nat :=
+  (90000 + 1000 * unpaid, 900 * 100 + 20000)
+
+theorem dispatch_cover (unpaid : Nat) :
+    (dispatch unpaid).1 ≤ (dispatch unpaid).2 ↔ unpaid ≤ 20 := by
+  unfold dispatch
+  omega
+
+/-- Anna ranks A above B with scores (2, 0). Ben ranks B above A with
+scores (0, 1). Scale only Ben's scores by a positive integer k.
+The pair gives the resulting sum for A and the resulting sum for B. -/
+def totals (k : Nat) : Nat × Nat := (2 + 0 * k, 0 + 1 * k)
+
+theorem ranking_switch (k : Nat) (positive : 0 < k) :
+    ((totals k).2 < (totals k).1 ↔ k = 1) ∧
+    ((totals k).1 = (totals k).2 ↔ k = 2) ∧
+    ((totals k).1 < (totals k).2 ↔ 2 < k) := by
+  simp only [totals, Nat.one_mul, Nat.zero_mul, Nat.zero_add, Nat.add_zero]
+  exact ⟨by omega, eq_comm, trivial⟩
+
+/-- Two alternatives A and B have utility profiles (a, 0) and (0, b).
+A rule reports true exactly when it ranks A strictly above B.
+If changing Ben's unit preserves its choice, even just for positive
+integer factors, the rule cannot agree with sums on every such profile.
+No assumption about the correct ethical weights is made. -/
+theorem ordinal_conflict (rule : Nat → Nat → Bool)
+    (invariant : ∀ a b k : Nat, 0 < a → 0 < b → 0 < k →
+      rule a (b * k) = rule a b) :
+    ¬ (∀ a b : Nat, 0 < a → 0 < b → (rule a b = true ↔ b < a)) := by
+  intro agrees
+  have first : rule 2 1 = true := (agrees 2 1 (by decide) (by decide)).mpr (by decide)
+  have same : rule 2 3 = rule 2 1 := invariant 2 1 3 (by decide) (by decide) (by decide)
+  have impossible : 3 < 2 := (agrees 2 3 (by decide) (by decide)).mp (same.trans first)
+  exact (by decide : ¬ 3 < 2) impossible
+
 end Debate

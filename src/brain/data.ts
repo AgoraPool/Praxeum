@@ -1,3 +1,7 @@
+import { moneyNotes, moneyEvidence } from './money.ts'
+import { marketsNotes, marketsEvidence } from './markets.ts'
+import { libertiesNotes, libertiesEvidence } from './liberties.ts'
+import { ideasNotes, ideasEvidence } from './ideas.ts'
 import { critiqueEvidence } from './critiqueEvidence.ts'
 import { competitionNotes, competitionEvidence } from './competition.ts'
 import { boundaryNotes } from './boundaries.ts'
@@ -14,11 +18,61 @@ import { iceland } from './iceland.ts'
 import type { Article } from '../library/types.ts'
 import type { Note } from './types.ts'
 
+// Paths from the original questions to the book-led investigations.
+const connections: Record<string, string[]> = {
+  calculation: ['math-models'],
+  knowledge: ['uncertainty'],
+  recession: ['stimulus', 'deflation'],
+  expectations: ['bank-runs', 'cantillon'],
+  profits: ['time-preference', 'speculation'],
+  insurance: ['deposit-insurance', 'fire-service'],
+  'opportunity-cost': ['money-origins', 'inflation'],
+  monopoly: ['free-banking', 'monopsony'],
+  workers: ['unions', 'minimum-wage'],
+  exploitation: ['factory-wages', 'automation'],
+  'work-or-starve': ['unemployment-insurance', 'poverty'],
+  charity: ['foreign-aid', 'social-security'],
+  inequality: ['trade-shock', 'welfare-comparisons'],
+  walmart: ['tariffs'],
+  commons: ['water', 'resource-depletion'],
+  exclusion: ['immigration', 'discrimination'],
+  'self-ownership': ['voluntary-slavery', 'drug-prohibition'],
+  restitution: ['punishment', 'fraud'],
+  defense: ['conscription', 'civilian-immunity', 'guns'],
+  'road-access': ['public-square', 'privatization'],
+  argumentation: ['natural-law', 'free-speech'],
+  nap: ['animal-rights', 'utility'],
+  consent: ['secession', 'voter-incentives'],
+  'public-goods': ['art-funding', 'research-grants'],
+  roads: ['service-quality', 'public-audits'],
+  taxation: ['public-debt', 'tax-incidence'],
+  neglect: ['school-choice', 'school-freedom'],
+  iceland: ['historical-comparison'],
+  ancap: ['transition'],
+}
+const additions = [...moneyNotes, ...marketsNotes, ...libertiesNotes, ...ideasNotes]
+function extend<T extends Note>(n: T): T {
+  if (!connections[n.id]) return n
+  return {
+    ...n,
+    next: [
+      ...n.next,
+      ...connections[n.id].map((id) => {
+        const target = additions.find((q) => q.id === id)!
+        return [id, target.title] as [string, string]
+      }),
+    ],
+  }
+}
 export const critiqueTopics = [
-  { title: 'Private justice', art: 'courts', items: securityNotes },
-  { title: 'Austrian economics', art: 'cycle', items: methodNotes },
-  { title: 'Rights & duties', art: 'ownership', items: boundaryNotes },
-  { title: 'Markets & welfare', art: 'walmart', items: competitionNotes },
+  { title: 'Private justice', art: 'courts', items: securityNotes.map(extend) },
+  { title: 'Austrian economics', art: 'cycle', items: methodNotes.map(extend) },
+  { title: 'Rights & duties', art: 'ownership', items: boundaryNotes.map(extend) },
+  { title: 'Markets & welfare', art: 'walmart', items: competitionNotes.map(extend) },
+  { title: 'Money & banking', art: 'cycle', items: moneyNotes },
+  { title: 'Labor & trade', art: 'calculation', items: marketsNotes },
+  { title: 'Civil liberties', art: 'nap', items: libertiesNotes },
+  { title: 'Public institutions', art: 'public-goods', items: ideasNotes },
 ]
 export const critiques = critiqueTopics.flatMap((group) => group.items)
 export const critiqueById = new Map(critiques.map((c) => [c.id, c]))
@@ -38,11 +92,11 @@ const first = [
 ]
 const priority = (n: Note) => (first.includes(n.id) ? first.indexOf(n.id) : first.length)
 export const builtinNotes = [
-  ...planning,
-  ...rightsNotes,
-  ...institutionNotes,
-  ...provisionNotes,
-  ...historyNotes,
+  ...planning.map(extend),
+  ...rightsNotes.map(extend),
+  ...institutionNotes.map(extend),
+  ...provisionNotes.map(extend),
+  ...historyNotes.map(extend),
   ...critiques,
 ].sort((a, b) => priority(a) - priority(b))
 // Keep static nodes immutable. Signed questions live in their own namespace so a
@@ -78,6 +132,10 @@ export const evidence = [
   ...iceland,
   ...competitionEvidence,
   ...critiqueEvidence,
+  ...moneyEvidence,
+  ...marketsEvidence,
+  ...libertiesEvidence,
+  ...ideasEvidence,
 ]
 export const findNote = (id: string) => notes.find((n) => n.id === id)
 export const noteFields = (n: Note) => [n.claim, n.objection, n.reply, n.limit]

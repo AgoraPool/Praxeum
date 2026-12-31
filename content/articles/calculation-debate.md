@@ -102,6 +102,11 @@ sources:
     year: "2025"
     url: https://www.sec.gov/Archives/edgar/data/104169/000010416925000021/wmt-20250131.htm
     note: Item 1, Walmart U.S. Segment, Distribution. Facility count and uses of company trucks and common carriers.
+  - author: "Stephen Boyd and Lieven Vandenberghe"
+    title: "Convex Optimization"
+    year: "2004"
+    url: "https://web.stanford.edu/~boyd/cvxbook/bv_cvxbook.pdf"
+    note: "Cambridge University Press, corrected printing (2009), §5.6.3, equation (5.58) and the shadow price interpretation, pp. 251–253."
 ---
 
 Socialist planners can compute scarcity values and use local reports to improve an allocation. The harder question is how rival projects get discovered, financed and abandoned when the future is uncertain. That is where the Austrian criticism has the most force.
@@ -139,6 +144,8 @@ Hayek pressed the issue of speed, variation in quality and responsibility for in
 ## A shadow price without a sale
 
 Leonid Kantorovich showed how an optimization problem can yield valuations for scarce inputs alongside a production plan. A shadow price measures how much the best attainable objective changes when a constraint is relaxed at the margin. The units come from the chosen objective. A hospital can value an extra operating hour in terms of additional treatments. [8]
+
+There is a precise condition behind the marginal interpretation. In the cost problem studied by Boyd and Vandenberghe, suppose the primal and dual best values agree and the optimal value changes differentiably as limits move. The multiplier on a resource limit then measures the local saving from relaxing it. At a kink the saving from a small relaxation and the cost of a small tightening can differ. A single quote need not value both changes. [16]
 
 Take a separate example with divisible work. A unit of rail repair takes two hours of welding and one of inspection. A unit of bridge repair takes one hour of welding and two of inspection. Give each crew access to a shared pool of twelve hours of each skill. Award five points per rail unit and four per bridge unit.
 

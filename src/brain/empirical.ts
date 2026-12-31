@@ -14,7 +14,7 @@ export const empirical: Evidence[] = [
       'Researchers randomly varied letters asking 3,000 Florida households to help buy university computers. In the three groups without refunds, more people donated when the letter said a larger share of the $3,000 goal was already funded. Each group received 500 letters.',
     limit:
       'An early pledge helped recruit donors for this purchase. The experiment leaves open whether pledges can cover recurring bills for services such as flood protection.',
-    notes: ['public-goods', 'externalities', 'taxation', 'charity'],
+    notes: ['public-goods', 'externalities', 'taxation', 'charity', 'funding-gap'],
     series: {
       unit: 'Share of households donating (%)',
       values: [

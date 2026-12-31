@@ -29,6 +29,11 @@ sources:
     year: "1982"
     url: https://mises.org/articles-interest/law-property-rights-and-air-pollution
     note: Cato Journal 2(1), pp. 55–99. The closing discussion explains prior use, evidence and causation.
+  - author: "Matt Zwolinski"
+    title: "The Libertarian Nonaggression Principle"
+    year: "2016"
+    url: "https://doi.org/10.1017/S026505251600011X"
+    note: "Social Philosophy and Policy 32(2), 62–90. Abstract, two challenges and the qualified alternative."
 ---
 
 The nonaggression principle says that nobody may initiate physical force or threats against another person or their rightful property. Applying it means finding out who has permission to do what.
@@ -50,6 +55,8 @@ That helps explain why a supporter can accept self-defense. It still leaves limi
 Suppose the bike was stolen last year and sold to you in good faith. Its original owner spots it at the café and wants it back. You both have a reason to think you can take it. Repeating the instruction to respect property cannot tell either of you whose claim is stronger.
 
 Philosopher Matt Zwolinski argues that this makes the NAP depend on an earlier account of property. A supporter can accept that point. The principle can still guide conduct once people establish who owns the bike, how a valid sale works and what evidence counts. It cannot do all that work by itself. [2]
+
+There is a second problem even if everyone agrees on title. Does any intrusion, however slight, bar an action whatever it would prevent? Zwolinski separates this objection to an absolute rule from the question about ownership. A defender who allows an emergency exception must explain its threshold and whether compensation is still due. A defender who rules it out must face the hard rescue cases. [4]
 
 ## Try a harder case
 

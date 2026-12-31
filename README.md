@@ -1,8 +1,8 @@
 # Ancap Brain · Praxeum
 
-Explore a question about Austrian economics, libertarian ethics, law or political philosophy. Follow an objection to the next argument, inspect its sources, run a simulation or read the underlying Lean proof. The bundled collection includes 54 linked questions, 28 readings, 31 evidence records, eight simulations, four interactive examples and 56 checked theorems.
+Explore a question about Austrian economics, libertarian ethics, law or political philosophy. Follow an objection to the next argument, inspect its sources, run a simulation or read the underlying Lean proof. The bundled collection includes 114 linked questions, 45 readings, 95 evidence records, eight simulations, six interactive examples and 59 checked theorems.
 
-[Critiques](docs/CRITIQUES.md) · [Guided debates](#guided-debates) · [Road funding](#voluntary-road-funding) · [Edit the articles](content/articles/) · [Authoring guide](content/README.md) · [Nostr protocol](docs/NOSTR.md) · [Lean sources](Economics/) · [Rebuild and verify](#rebuild-and-verify)
+[Book index](docs/BOOKS.md) · [Critiques](docs/CRITIQUES.md) · [Guided debates](#guided-debates) · [Road funding](#voluntary-road-funding) · [Edit the articles](content/articles/) · [Authoring guide](content/README.md) · [Nostr protocol](docs/NOSTR.md) · [Lean sources](Economics/) · [Rebuild and verify](#rebuild-and-verify)
 
 ## Publish an article
 
@@ -29,9 +29,19 @@ npm run dev
 
 Open [the app](http://localhost:3000/) or [the studio](http://localhost:3000/#studio). Run `npm run check:content` to validate the collection. Run `npm run build:ui` for a self-contained `dist/index.html`. Serve that file over HTTPS to use a browser signer. The downloaded source archive also contains a standalone copy called `Praxeum.html`.
 
+## Book index
+
+Select **Books** on the homepage or open `#books`. Search 58 sections of Urza’s *Anarchokapitalismus* in English or by the Czech heading. Open `#books/faq` for the 23 named objections. Explore Gordon’s preface, Fuller’s introduction and all 282 entries in *Rothbard A to Z*. The anthology view lists 4,436 original source locators, including repeated pages and compound references. Open the question to see the argument in more depth and follow the book references back to related sections.
+
+The [coverage report](docs/BOOKS.md) compares 342 units with version 6. The earlier Brain covered 65 substantially and 137 in part. Another 140 brought in new topics. These are editorial assessments at the section level. They group repeated issues and do not claim independent verification of every quotation.
+
+Try `#books/U75` to follow an uninsured homeowner’s case into a dispatch budget. Or open `#note/welfare-comparisons` and vary one person’s utility scale. The Lean proof shows why adding the ratings can reverse a ranking that uses exactly the same individual preferences.
+
+To edit the index, see [the maintenance guide](docs/CRITIQUES.md#maintaining-the-index). Regenerate the report with `node scripts/book-report.mjs`.
+
 ## Common critiques
 
-Open `#critiques` to search 16 objections across Austrian economics, private justice, rights and duties, and markets and welfare. Each includes a short answer, a strong objection, a reply, a limit, a test and links to the source passages. The [research guide](docs/CRITIQUES.md) maps public debates and the two books to eight readings and explains the scope of the four new Lean comparisons.
+Open `#critiques` to search 76 objections across eight subjects including banking, labor, civil liberties and public institutions. Each includes a short answer, a strong objection, a reply, a limit, a test and links to the source passages. The [research guide](docs/CRITIQUES.md) connects the two books and public debates to the research literature and explains the scope of the Lean comparisons.
 
 Try `#note/cartels` to vary the value a firm places on future sales. Compare its incentives with `#archive/cartel-duration`. For a question of ethics, follow `#note/neglect` to `#note/child-rescue` and examine which duties a guardian takes on.
 
@@ -68,7 +78,7 @@ The landing page and `#brain` show the question index. Use **Ctrl K**, **⌘ K**
 - Start with `#note/ancap` for the argument about political authority and consent.
 - Try `#map/calculation` to trace the argument about economic calculation. The map shows cross-references, including disagreements. Edges do not mean logical entailment.
 - Explore `#note/walmart`, `#note/cybersyn` and `#note/market-socialism` for three different responses to the calculation challenge.
-- Open `#archive` for empirical observations and primary materials. The four charts offer CSV downloads with units, locators, source URLs and caveats. The records on Cospaia include an 1892 history and documents reproduced in that edition. Those on the Icelandic Commonwealth distinguish early accounts and legal excerpts from modern interpretations. The source buttons open external editions or bibliographic records. Source notes and local data work offline.
+- Open `#archive` for empirical observations and primary materials. The five charts offer CSV downloads with units, locators, source URLs and caveats. The records on Cospaia include an 1892 history and documents reproduced in that edition. Those on the Icelandic Commonwealth distinguish early accounts and legal excerpts from modern interpretations. The source buttons open external editions or bibliographic records. Source notes and local data work offline.
 
 ## Explore the library
 
@@ -152,7 +162,7 @@ npm run check
 
 - `npm run check` runs the full build, model and protocol tests, then both browser suites.
 - `lake build` checks the Lean library independently of the web app.
-- `npm run proofs` checks each module at trust level 0 with warnings as errors, checks the output of `#print axioms` for all 56 public theorems, and regenerates [the audit](src/verified/audit.json) and [the tables](src/verified/tables.json). Only Lean's standard foundations `propext`, `Quot.sound` and `Classical.choice` are permitted by the audit.
+- `npm run proofs` checks each module at trust level 0 with warnings as errors, checks the output of `#print axioms` for all 59 public theorems, and regenerates [the audit](src/verified/audit.json) and [the tables](src/verified/tables.json). Only Lean's standard foundations `propext`, `Quot.sound` and `Classical.choice` are permitted by the audit.
 - `npm run build` runs the proof step, type checks the interface and emits a single self-contained `dist/index.html`. This is the file distributed as `Praxeum.html`.
 - `npm test` independently checks 19,119 entries in the five original grids and 9,477 quarterly observations in 729 business cycle paths. The calculation tests enumerate 2,025 feasible allocations, 1,215 quote comparisons and 810 feedback paths across 405 scenarios. It also checks the Lean source digest, version, theorem audit, article citation mappings, and related links. Some grid rows are reserved for indexing.
 - `npm run test:ui` needs Chromium at `/usr/bin/chromium` or the path set in `CHROMIUM`. Playwright serves the built artifact offline and simulates a Nostr relay. The second suite tests publishing, editing, withdrawing and commenting with disposable signers. Set `APP_URL` for the first suite to test an existing server.

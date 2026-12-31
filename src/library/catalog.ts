@@ -121,6 +121,23 @@ const order = [
   'hayek',
   'evidence',
   'rothbard',
+  'service-contracts',
+  'school-choice',
+  'patronage',
+  'state-origins',
+  'economic-knowledge',
+  'monetary-choice',
+  'banking',
+  'price-level',
+  'saving-and-spending',
+  'wage-floor',
+  'trade-adjustment',
+  'growth-and-scarcity',
+  'income-security',
+  'speech-and-access',
+  'risk-and-punishment',
+  'war-and-exit',
+  'moral-boundaries',
 ]
 export const catalog: CatalogEntry[] = []
 export function refreshCatalog() {
@@ -171,6 +188,24 @@ const illustrations = [
 const portraits = (id: string) =>
   id === 'cycle-paper' ? [models[2], models[3]] : models.filter((m) => m.id === id)
 const sharedCovers = new Map([
+  ['service-contracts', 'roads'],
+  ['school-choice', 'praxeology'],
+  ['patronage', 'ip'],
+  ['state-origins', 'courts'],
+  ['economic-knowledge', 'argumentation'],
+  ['monetary-choice', 'cycle'],
+  ['banking', 'calculation'],
+  ['price-level', 'walmart'],
+  ['saving-and-spending', 'cycle'],
+  ['wage-floor', 'ownership'],
+  ['trade-adjustment', 'walmart'],
+  ['growth-and-scarcity', 'pollution'],
+  ['income-security', 'public-goods'],
+  ['speech-and-access', 'consent'],
+  ['risk-and-punishment', 'restitution'],
+  ['war-and-exit', 'taxation'],
+  ['moral-boundaries', 'nap'],
+
   ['road-funding', 'roads'],
   ['assurance-contracts', 'public-goods'],
   ['warlords', 'courts'],

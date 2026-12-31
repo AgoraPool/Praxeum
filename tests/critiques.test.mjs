@@ -30,13 +30,16 @@ test('each critique names a test, a linked reading and traceable local reference
   }
 })
 
-test('the four worked examples cover every exported input and the exact switching points', () => {
+test('the six worked examples cover every exported input and the exact switching points', () => {
   const models = {
+    'fire-service': ['dispatch_cover', 41, 20, (x) => [90000 + 1000 * x, 110000]],
+    'welfare-comparisons': ['ranking_switch', 6, 1, (x) => [2, x + 1]],
     predation: ['recoupment', 9, 4, (q) => [30 * q, 120]],
     cartels: ['patience', 100, 50, (p) => [600, 1000 - 8 * p]],
     charity: ['replacement', 151, 100, (x) => [x, 100]],
     insurance: ['enrollment', 101, 60, (n) => [60000 + 600 * n, 90000 + 100 * n]],
   }
+  assert.ok(Object.hasOwn(metadata.audit, 'Debate.ordinal_conflict'))
   assert.deepEqual(Object.keys(tables.examples).sort(), Object.keys(models).sort())
   for (const [id, [theorem, count, cutoff, expected]] of Object.entries(models)) {
     const name = 'Debate.' + theorem
@@ -46,7 +49,10 @@ test('the four worked examples cover every exported input and the exact switchin
     for (let i = 0; i < count; i++) {
       const row = tables.examples[id][i]
       assert.deepEqual(row, expected(i), id + ' at ' + i)
-      assert.equal(Math.sign(row[0] - row[1]), Math.sign(i - cutoff))
+      assert.equal(
+        Math.sign(row[0] - row[1]),
+        Math.sign(id === 'welfare-comparisons' ? cutoff - i : i - cutoff),
+      )
     }
   }
 })
