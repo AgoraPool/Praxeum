@@ -880,6 +880,8 @@ export const libertiesNotes: Critique[] = [
   },
   {
     id: 'secession',
+    simulator: 'exit-ledger',
+    proof: 'Division.unique_payment',
     title: 'Who can leave a newly independent territory?',
     prompt: 'Our town voted to leave. Can my neighborhood vote to stay?',
     kind: 'Institutional',

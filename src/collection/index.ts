@@ -1,3 +1,7 @@
+import { uncertaintyCs } from './uncertaintyCs.ts'
+import { discoveryResearch } from './discoveryResearch.ts'
+import { exitResearch } from './exitResearch.ts'
+import { rightsResearch } from './rightsResearch.ts'
 import { rentControl } from './rentControl.ts'
 import { housingSupply } from './housingSupply.ts'
 import { privateZoning } from './privateZoning.ts'
@@ -66,6 +70,10 @@ export const collection: Work[] = [
   ...housingSupply,
   ...privateZoning,
   ...czechHousing,
+  ...discoveryResearch,
+  ...uncertaintyCs,
+  ...exitResearch,
+  ...rightsResearch,
   ...empiricalFurther,
   ...czechFurther,
 ].sort(

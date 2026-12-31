@@ -1,7 +1,37 @@
 {
   "version": "Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)",
-  "sourceHash": "e1757518ae6bef81b2f8719ab5ead1e2abfe9b3bce2aa00cd5216a220f9f2f5a",
+  "sourceHash": "8220c8b1fbeed14ed927c92f117d6afc617743af11077f2974aaaa7cff3dd69e",
   "audit": {
+    "Ambiguity.weighted_tradeoff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Ambiguity.floor_comparison": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Ambiguity.regrets": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Ambiguity.minimax_choice": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Ambiguity.information_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Ambiguity.fee_limit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Ambiguity.disagreement": [],
     "Calculation.marginal_change": [
       "propext",
       "Quot.sound"
@@ -136,6 +166,32 @@
       "Quot.sound"
     ],
     "Debate.ordinal_conflict": [],
+    "Division.conservation": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Division.unique_payment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Division.paired_shift": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Division.swap_sides": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Division.cash_constraint": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Division.debt_shift": [
+      "propext",
+      "Quot.sound"
+    ],
     "Examples.examples_ranked": [],
     "Exchange.mutualGain_iff": [
       "propext",

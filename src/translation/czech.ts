@@ -1,3 +1,7 @@
+import { discoveryResearchCs } from './discoveryResearchCs.ts'
+import { exitResearchCs } from './exitResearchCs.ts'
+import { rightsResearchCs } from './rightsResearchCs.ts'
+import { decisionCs } from './decisionCs.ts'
 import { brainCs } from './brainCs.ts'
 export { linkedSegments } from './brainCs.ts'
 import { libraryCs } from './libraryCs.ts'
@@ -28,6 +32,10 @@ const edited: Record<string, string> = Object.assign(
   czechHousingCs,
   housingEvidenceCs,
   rentalAccessCs,
+  discoveryResearchCs,
+  exitResearchCs,
+  rightsResearchCs,
+  decisionCs,
   tagsCs,
   studyTitles,
   coreCs,

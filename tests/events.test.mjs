@@ -125,10 +125,16 @@ test('an authentic kind 30023 is insufficient without the site tag, a valid slug
     [...valid, ['source', 'javascript:alert(1)', 'Title', 'Author', '2000', 'Chapter']],
     [...valid, ['question', '../bad']],
     [...valid, ['topic', 'Unknown']],
-    ...['../bad', 'ecp', 'road-funding', 'rental-access', 'rothbard', ''].map((id) => [
-      ['d', id],
-      ...valid.slice(1),
-    ]),
+    ...[
+      '../bad',
+      'ecp',
+      'road-funding',
+      'rental-access',
+      'uncertain-choice',
+      'exit-ledger',
+      'rothbard',
+      '',
+    ].map((id) => [['d', id], ...valid.slice(1)]),
   ]) {
     const other = sign(event(30023, tags, 'Edited.', time + 1))
     assert.ok(checked(other))

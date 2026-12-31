@@ -10,6 +10,8 @@ const tables = data as {
   examples: typeof data.examples
   roads: typeof data.roads
   housing: typeof data.housing
+  ambiguity: typeof data.ambiguity
+  division: typeof data.division
   ecp: typeof data.ecp
   cycle: typeof data.cycle
   goods: [string, number][][]

@@ -12,15 +12,15 @@ Both languages are priorities for original works and translations. Readers shoul
 
 ## What’s available today
 
-Explore a question about Austrian economics, libertarian ethics, law or political philosophy. Follow an objection to the next argument, inspect its sources, run a simulation or read the underlying Lean proof. The bundled collection includes 122 linked questions in English and Czech, 250 bilingual catalog entries, 277 argument studies, 49 readings, 106 evidence records, nine simulations, six interactive examples and 153 checked theorems.
+Explore a question about Austrian economics, libertarian ethics, law or political philosophy. Follow an objection to the next argument, inspect its sources, run a simulation or read the underlying Lean proof. The bundled collection includes 122 linked questions in English and Czech, 275 bilingual catalog entries, 277 argument studies, 55 readings, 114 evidence records, eleven simulations, six interactive examples and 166 checked theorems.
 
 [Books and sources](docs/COLLECTION.md) · [Translation · Překlad](docs/TRANSLATION.md) · [Argument studies](docs/STUDIES.md) · [Book index](docs/BOOKS.md) · [Critiques](docs/CRITIQUES.md) · [Guided debates](#guided-debates) · [Road funding](#voluntary-road-funding) · [Edit the articles](content/articles/) · [Authoring guide](content/README.md) · [Nostr protocol](docs/NOSTR.md) · [Lean sources](Economics/) · [Rebuild and verify](#rebuild-and-verify)
 
 ## Books and sources
 
-Open [Books & sources](http://localhost:3000/#collection) in the Library. Browse 94 books, 77 papers, 52 studies and 27 primary or historical documents. Search by author, title, argument or subject without typing Czech diacritics. Save an edition, follow its Brain questions or look up a different edition in the other language. Start with [Urza on private institutions](http://localhost:3000/#collection/cz-urza-anarchokapitalismus), [Mises on human action](http://localhost:3000/#collection/en-human-action), [Komrska on the business cycle](http://localhost:3000/#collection/cz-komrska-cyklus) or [a comparison of stateless Somalia](http://localhost:3000/#collection/research-somalia).
+Open [Books & sources](http://localhost:3000/#collection) in the Library. Browse 95 books, 85 papers, 62 studies and 33 primary or historical documents. Search by author, title, argument or subject without typing Czech diacritics. Save an edition, follow its Brain questions or look up a different edition in the other language. Start with [Urza on private institutions](http://localhost:3000/#collection/cz-urza-anarchokapitalismus), [Mises on human action](http://localhost:3000/#collection/en-human-action), [Komrska on the business cycle](http://localhost:3000/#collection/cz-komrska-cyklus) or [a comparison of stateless Somalia](http://localhost:3000/#collection/research-somalia).
 
-The [bilingual catalog](docs/COLLECTION.md), also available as [CSV](docs/collection.csv), indexes 83 Czech and 167 English entries. Each entry is an edition or a source guide. 211 link to a text or PDF and 39 link to a publication record or abstract. The catalog includes critical research and primary evidence alongside libertarian authors. The source remains on the publisher’s or archive’s site. Use **Source language** to filter editions independently of the site language.
+The [bilingual catalog](docs/COLLECTION.md), also available as [CSV](docs/collection.csv), indexes 90 Czech and 185 English entries. Each entry is an edition or a source guide. 224 link to a text or PDF and 51 link to a publication record or abstract. The catalog includes critical research and primary evidence alongside libertarian authors. The source remains on the publisher’s or archive’s site. Use **Source language** to filter editions independently of the site language.
 
 ## Switch languages · Změna jazyka
 
@@ -29,6 +29,23 @@ Choose **CZ / ENG** in the header or press `t` to switch the whole site without 
 Přepínačem **CZ / ENG** v záhlaví nebo klávesou `t` změníte jazyk celého webu a zůstanete na stejné stránce. Pokud prohlížeč umožňuje místní ukládání dat, zapamatuje si vaši volbu. Jazyk jednotlivých vydání si v knihovně vyberete zvlášť.
 
 The Czech edition combines editorial translations with longer passages translated locally in advance. New or revised article text and comments can be translated on your device. See the [bilingual guide](docs/TRANSLATION.md) for privacy, model downloads and offline use.
+
+## Six questions with limited evidence · Šest otázek s malým počtem podkladů
+
+The [bilingual audit](docs/COVERAGE.md) maps 122 questions to 342 indexed sections, the reading list, evidence, original-language sources, models and proofs. Run `node scripts/coverage.mjs` to update the report. The comparison uses a fixed [baseline](docs/coverage-baseline.json) from commit `c8eb498`.
+
+| Question · Otázka | Reading · Článek | Objection to examine · Námitka k posouzení |
+|---|---|---|
+| [Transition · Přechod](http://localhost:3000/#note/transition) | [Records and restitution · Evidence vlastnictví a restituce](http://localhost:3000/#read/orderly-exit) | Enforcement can fail as a network. · Může selhat celá síť vymáhání práva. |
+| [Secession · Odtržení](http://localhost:3000/#note/secession) | [Czechoslovak assets · Dělení československého majetku](http://localhost:3000/#read/dividing-assets) | A new majority can still coerce dissenters. · I nová většina může donutit menšinu k poslušnosti. |
+| [Uncertainty · Nejistota](http://localhost:3000/#note/uncertainty) | [One-off forecasts · Jedinečné události](http://localhost:3000/#read/robust-choice) | A coherent bet may rest on a poor forecast. · I vnitřně konzistentní sázka může vycházet z chybné předpovědi. |
+| [Research · Výzkum](http://localhost:3000/#note/research-grants) | [Funding discovery · Financování objevů](http://localhost:3000/#read/science-funding) | Other firms can use a discovery for free. · Další firmy mohou objev využít zdarma. |
+| [Curriculum · Osnovy](http://localhost:3000/#note/curriculum) | [The common exam · Společná zkouška](http://localhost:3000/#read/education-standards) | A child's interests can differ from a parent's. · Zájmy dítěte a rodičů se mohou lišit. |
+| [Civilian immunity · Ochrana civilistů](http://localhost:3000/#note/civilian-immunity) | [Risk in defense · Riziko při obraně](http://localhost:3000/#read/civilian-protection) | Inaction can put other people in danger. · I nečinnost může ohrozit jiné lidi. |
+
+Try the [workshop](http://localhost:3000/#simulator/uncertain-choice/1-10-20). At a 20% chance of strong demand, a perfect forecast is worth up to 1,200 Kč to a risk-neutral owner. Compare that two-choice example with the three contracts and imperfect pilot in the reading. In the [settlement model](http://localhost:3000/#simulator/exit-ledger/4-60-24), four districts need to pay 20 million Kč but have only 12 million available. Both models use hypothetical amounts.
+
+Vyzkoušejte [dílnu](http://localhost:3000/#simulator/uncertain-choice/1-10-20). Při pravděpodobnosti silné poptávky 20 % má dokonalá předpověď pro majitele neutrálního vůči riziku cenu až 1 200 Kč. Porovnejte tyto dvě možnosti se třemi zakázkami a nedokonalým signálem v článku. V [modelu vypořádání](http://localhost:3000/#simulator/exit-ledger/4-60-24) musí čtyři okresy zaplatit 20 milionů Kč, ale mají k dispozici jen 12 milionů. Oba modely používají smyšlené částky.
 
 ## Housing
 
@@ -240,6 +257,8 @@ The formal statements live under [Economics](Economics). They hold for all input
 - [Capital.lean](Economics/Capital.lean) compares fractions by cross multiplication and separately treats rounding and zero premium.
 - [Exchange.lean](Economics/Exchange.lean) proves when both parties have positive monetary margins and when such an integer price exists.
 - [Prices.lean](Economics/Prices.lean) combines two local demand responses into a result about total demand.
+- [Ambiguity.lean](Economics/Ambiguity.lean) proves when the expected upside covers the downside, derives maximin and minimax regret comparisons and bounds the fee for perfect information. The tests cover all 1,050 choices of payoffs and prior.
+- [Division.lean](Economics/Division.lean) proves the unique transfer under equal net shares, conservation, symmetry and the precise liquidity condition. The tests cover all 1,859 partitions and enumerate affordable cash transfers independently.
 - [Housing.lean](Economics/Housing.lean) partitions the rental stock into renewals and openings, derives the construction threshold and proves when growth can coincide with fewer openings. All 7,161 slider combinations are evaluated in Lean.
 - [Ceiling.lean](Economics/Ceiling.lean) proves the clearing price is unique and covers both binding and nonbinding caps.
 
@@ -256,7 +275,7 @@ npm run check
 
 - `npm run check` runs the full build, model and protocol tests, then both browser suites.
 - `lake build` checks the Lean library independently of the web app.
-- `npm run proofs` checks each module at trust level 0 with warnings as errors, checks the output of `#print axioms` for all 153 public theorems, and regenerates [the audit](src/verified/audit.json) and [the tables](src/verified/tables.json). Only Lean's standard foundations `propext`, `Quot.sound` and `Classical.choice` are permitted by the audit.
+- `npm run proofs` checks each module at trust level 0 with warnings as errors, checks the output of `#print axioms` for all 166 public theorems, and regenerates [the audit](src/verified/audit.json) and [the tables](src/verified/tables.json). Only Lean's standard foundations `propext`, `Quot.sound` and `Classical.choice` are permitted by the audit.
 - `npm run build` runs the proof step, type checks the interface and emits a single self-contained `dist/index.html`. This is the file distributed as `Praxeum.html`.
 - `npm test` independently checks 19,119 entries in the five original grids and 9,477 quarterly observations in 729 business cycle paths. The calculation tests enumerate 2,025 feasible allocations, 1,215 quote comparisons and 810 feedback paths across 405 scenarios. It also checks the Lean source digest, version, theorem audit, article citation mappings, and related links. Some grid rows are reserved for indexing.
 - `node tests/collection-routes.mjs` checks every edition, Czech answer and question link at a 320-pixel width in the standalone file.

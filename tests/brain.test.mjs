@@ -11,6 +11,8 @@ const simulators = new Set([
   'ecp',
   'road-funding',
   'rental-access',
+  'uncertain-choice',
+  'exit-ledger',
   'cycle',
   'menger',
   'bohm-bawerk',

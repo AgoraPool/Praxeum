@@ -213,16 +213,34 @@ try {
       ['note/crime-displacement', '.node-page'],
       ['collection', '.collection-grid'],
       ['library', '.library-portal'],
+      ['simulator/uncertain-choice/0-14-100', '#exp-profit'],
+      ['simulator/exit-ledger/11-0-72', '#pay-direction'],
     ]) {
       await page.goto(base + '#' + hash)
       await shown(selector)
       if (hash === 'brain') await checkEntrance()
+      if (hash.startsWith('simulator/')) {
+        await page.locator('.lab-foot summary').click()
+        assert.ok(await page.locator('#dec-second').isVisible())
+      }
       assert.ok(
         await page.evaluate(() => document.body.scrollWidth <= innerWidth + 1),
         hash + ' overflow at ' + w,
       )
     }
   }
+  // Keep the project prefix when the reader copies a scenario.
+  await page
+    .context()
+    .grantPermissions(['clipboard-write', 'clipboard-read'], { origin: new URL(base).origin })
+  await page.click('[data-decision-case="2"]')
+  await page.click('#decision-copy')
+  const shared = base + '#simulator/exit-ledger/4-20-36'
+  await page.waitForFunction(async (url) => (await navigator.clipboard.readText()) === url, shared)
+  await page.goto(shared)
+  await page.reload()
+  await shown('#pay-short')
+  assert.equal(await page.textContent('#pay-short'), '20')
   assert.deepEqual(errors, [])
   console.log(
     'Pages prefix, deep links, keyboard controls, form isolation, new evidence and responsive layouts passed.',

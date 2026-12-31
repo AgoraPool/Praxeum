@@ -12,6 +12,8 @@ const reserved = new Set([
   'cycle',
   'road-funding',
   'rental-access',
+  'uncertain-choice',
+  'exit-ledger',
   'menger',
   'bohm-bawerk',
   'mises',

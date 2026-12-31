@@ -376,9 +376,9 @@ export const brainCs: Record<string, string> = {
   'If I shelter behind other people’s courage, why shouldn’t I be made to take a turn?':
     'Když mě chrání odvaha ostatních, proč by mě nemohli přinutit, abych je vystřídal?',
   'What if the only way to save my town puts the next village at risk?':
-    'Co když jediný způsob záchrany mého města ohrozí sousední vesnici?',
+    'Co když se naše město dá zachránit jedině za cenu ohrožení sousední vesnice?',
   'Our town voted to leave. Can my neighborhood vote to stay?':
-    'Město odhlasovalo odtržení. Může si moje čtvrť odhlasovat, že zůstane?',
+    'Naše město odhlasovalo odtržení. Může si naše čtvrť odhlasovat, že zůstane?',
   'People need freedom to plan. How does that prove the first person at a spring owns all the water?':
     'Lidé potřebují svobodu, aby mohli plánovat. Jak to dokazuje, že první příchozí k prameni vlastní všechnu vodu?',
   'Why should a wolf have to respect my rights before I owe it anything?':
@@ -400,27 +400,67 @@ export const brainCs: Record<string, string> = {
   'Removing compulsory schooling leaves a child at the mercy of adults.':
     'Zrušení povinné školní docházky vydá dítě napospas dospělým.',
   'A common curriculum teaches citizens to approve of whoever writes it.':
-    'Společné osnovy vedou občany k tomu, aby schvalovali jednání těch, kdo je píší.',
+    'Jednotné osnovy učí občany schvalovat počínání těch, kdo je sestavují.',
   'A masterpiece can disappear because nobody can charge its future admirers.':
     'Mistrovské dílo může zaniknout, protože od budoucích obdivovatelů dnes nikdo nevybere peníze.',
   'A firm cannot collect royalties on every later use of a discovery.':
-    'Firma nemůže vybírat licenční poplatky za každé budoucí využití objevu.',
+    'Firma nemůže vybírat licenční poplatky za každé další využití svého objevu.',
   'A forest that matures in eighty years will never interest today’s investors.':
     'Les, který doroste za osmdesát let, dnešní investory nikdy nezaujme.',
   'If anarchy worked, someone would already have tried it.':
     'Kdyby anarchie fungovala, už by ji někdo vyzkoušel.',
   'The first group with weapons would inherit the tax office.':
-    'Finančního úřadu by se zmocnila první ozbrojená skupina.',
+    'Výběru daní by se ujala první ozbrojená skupina.',
   'Rational voters stay ignorant, so democracy cannot correct mistakes.':
     'Racionální voliči zůstávají neinformovaní, takže demokracie nemůže napravovat chyby.',
   'Taxing a corporation only costs its shareholders.':
     'Daň z příjmů firem platí jen jejich akcionáři.',
   'There is no frequency for a one-off election, so a forecast of 70% is meaningless.':
-    'U jedinečných voleb neznáme četnost opakování, takže předpověď 70 % nedává smysl.',
+    'Tyto volby se konají jen jednou. Když nelze změřit četnost výsledku, co má znamenat předpověď 70 %?',
   'A dollar means more to someone poor, so a transfer necessarily raises welfare.':
     'Dolar má pro chudého člověka větší význam, takže přerozdělení musí zvýšit blahobyt.',
   'Human choices change. A mathematical model can never teach us economics.':
     'Lidská rozhodnutí se mění. Matematický model nás o ekonomii nikdy nic nenaučí.',
+
+  // Tests and follow-up questions
+  'Compare two feasible responses offering equal protection. If one exposes fewer bystanders, what could justify choosing the other?':
+    'Porovnejte dva proveditelné zásahy, které poskytují stejnou ochranu. Pokud jeden z nich ohrozí méně nezúčastněných lidí, čím by se dala ospravedlnit volba druhého?',
+  'Can the town force me to take part?':
+    'Může mě město přinutit, abych se zapojil do obrany?',
+  'Can an outside force impose a new border to stop violence?':
+    'Smí někdo zvenčí vnutit lidem novou hranici, aby zastavil násilí?',
+  'What if carrying a weapon protects me but endangers others?':
+    'Co když mě nošení zbraně chrání, ale ostatní ohrožuje?',
+  'Ask whether the new majority will let its losing district withdraw under the precise conditions it demanded from the old government.':
+    'Dovolí nová většina přehlasovanému obvodu, aby se odtrhl za přesně stejných podmínek, jaké sama požadovala od původní vlády?',
+  'Can the breakaway district bar my invited visitors?':
+    'Může odtržený obvod zakázat vstup lidem, které pozvu na návštěvu?',
+  'Must I serve in an army I voted to leave?':
+    'Musím sloužit v armádě, i když jsem hlasoval pro vystoupení z ní?',
+  'Compare exposure to dissent, ability to restate a rival argument and lasting attitudes across cohorts. Track common gatekeepers in both systems.':
+    'Porovnejte mezi ročníky, jak často žáci slyší odlišné názory, zda umějí vlastními slovy vystihnout argument protistrany a které postoje jim vydrží. V obou systémech sledujte, kdo může rozhodovat o přístupu k výuce ve více školách najednou.',
+  'Who can appeal a parent’s decision?':
+    'Kdo se může proti rozhodnutí rodiče odvolat?',
+  'Who controls a forum?':
+    'Kdo rozhoduje o pravidlech diskusního fóra?',
+  'Track open results, independent replication and eventual health outcomes alongside private spending and forgone alternatives.':
+    'Vedle soukromých výdajů a obětovaných příležitostí sledujte, které výsledky jsou veřejně dostupné, zda je nezávislé týmy dokázaly zopakovat a jak se výzkum časem projevil na zdraví lidí.',
+  'Can grants attract more donors?':
+    'Mohou granty přilákat další dárce?',
+  'Is a patent necessary?':
+    'Je patent nezbytný?',
+  'Can a dissenter keep title, move a claim and obtain review without buying the incumbent’s protection? Try the case before authority is transferred.':
+    'Může si člověk, který se systémem nesouhlasí, zachovat vlastnické právo, předat svůj nárok k vyřízení jinam a domoci se přezkumu, aniž si koupí ochranu dosavadního poskytovatele? Vyzkoušejte to ještě před předáním pravomocí.',
+  'Who inherits public assets?':
+    'Komu připadne veřejný majetek?',
+  'What restrains a new ruler?':
+    'Co zabrání novému vládci ve svévoli?',
+  'Do forecasts near 70% resolve positively about seven times in ten? Can they also separate high-risk from low-risk cases out of sample?':
+    'Nastanou události s odhadovanou pravděpodobností kolem 70 % přibližně v sedmi případech z deseti? Dokáže postup rozlišit vysoké a nízké riziko i u nových případů mimo původní vzorek?',
+  'Does formal precision imply empirical accuracy?':
+    'Zaručuje formální přesnost i shodu se skutečností?',
+  'How do firms learn from errors?':
+    'Jak se firmy učí z chyb?',
 
   // Debate titles, summaries and cases
   'Who builds the roads?': 'Kdo postaví silnice?',
@@ -605,6 +645,36 @@ export const brainCs: Record<string, string> = {
 // A pair of bars marks the translated span of an inline note link. The
 // dictionary supports both the complete rendered paragraph and its text nodes.
 const replies: Record<string, [string, string, string]> = {
+  'civilian-immunity': [
+    'Kdyby obránci nesměli nevinné lidi vystavit žádnému předvídatelnému riziku, mohli by jiní nevinní lidé zůstat bez ochrany. I rozhodnutí nezasáhnout má následky.',
+    'Je rozdíl mezi útokem přímo na civilisty a tím, že je ohrozí útok na vojenský cíl. Mezinárodní humanitární právo první postup zakazuje. U druhého vyžaduje preventivní opatření a dodržení zásady přiměřenosti. V afrických konfliktech se větší nasazení vojáků a policistů OSN pojilo s menším počtem civilistů, kteří se stali terčem násilí.',
+    'Touto souvislostí nelze ospravedlnit každý zásah. Ani právní zásada přiměřenosti sama neříká, jak velkému riziku smí obránce, třeba i |voják povolaný k povinné službě|, vystavit cizího člověka.',
+  ],
+  secession: [
+    'Při každém dalším odtržení si může nová menšina dělat nárok na tentýž přístav, přehradu nebo jedinou silnici. Zajišťovat stejné služby pro každou skupinu zvlášť může stát víc než hledat kompromis.',
+    'Rozlišujme právo jednotlivce vystoupit ze státního svazku a vlastnické právo k území. Hlasování může dát mandát k jednání, aniž zaniknou dosavadní práva průchodu, smlouvy či dluhy. Ekonomický model může porovnat úspory ze společných služeb s náklady, které vznikají, když nabídka neodpovídá místním potřebám.',
+    'Když někdo |odmítne přistoupit k novému uspořádání|, zůstává sporné, komu co patří a kdo smí rozhodovat v nouzi. Model hledající hospodářsky výhodný průběh hranic nemůže nikomu přisoudit přístav.',
+  ],
+  curriculum: [
+    'I majitelé soukromých škol a rodiče mohou rozhodovat, s jakými názory se děti setkají. Společné osnovy mohou žákům představit i názory, k nimž by je rodina nepustila.',
+    'Po postupném zavádění nových učebnic v Číně se některé politické postoje žáků posunuly zamýšleným směrem. Vliv jednoho redaktora se v rozmanitém školství zmenšuje, pokud žáci mají |skutečný přístup| k jiným učitelům, učebnicím i způsobům zkoušení.',
+    'Žáky lze přesvědčit o pravdivém i mylném tvrzení. Ze samotných odpovědí v dotazníku nezjistíme, jak dobře žáci dokážou uvažovat ani jak se později zachovají.',
+  ],
+  'research-grants': [
+    'Z objevu mohou desítky let těžit další firmy. Právě obecný poznatek s nejširším využitím se může nejhůře prodávat.',
+    'Vyčíslete, |kolik peněz chybí|, a porovnejte různé způsoby financování. Studie využívající pravidla amerických Národních ústavů zdraví (NIH) ukazuje, že díky dodatečným grantům získaly soukromé firmy více patentů z navazujícího výzkumu. To vážně zpochybňuje představu, že by soukromé peníze plně nahradily veřejné granty.',
+    'Z počtu patentů nezjistíme hodnotu nových léčebných postupů, cenu slepých uliček, hodnotu výzkumu, na který už nezbyly prostředky, ani náklady na výběr peněz. Odhad navíc vychází z prostředí, kde platila konkrétní pravidla patentové ochrany.',
+  ],
+  transition: [
+    'Dosavadní držitel moci může předání pravomocí ovládnout. Silná sdružení mohou zablokovat přístup konkurenci. Lidem pak zbude možnost odejít jen na papíře a území získá |nového vládce|.',
+    'Začněte u služeb, o jejichž poskytování se uchází více zájemců a kde si uživatelé mohou ponechat i jiné možnosti. Umožněte předání spisu jinému poskytovateli a svěřte zajištění dosud nevypořádaných nároků nezávislé straně. Ještě než se stát stáhne, měly by se agentury dohodnout, jak budou řešit odvolání. Ověřte, zda lze odejít i od nejsilnějšího poskytovatele.',
+    'Taková opatření předpokládají, že spolupráce stačí k tomu, aby pravidla zavazovala i mocné. Ani pečlivá volba pořadí kroků nezaručí, že dobrovolná sdružení dokážou pravidla vymoci i proti ozbrojené koalici, která dohodu poruší.',
+  ],
+  uncertainty: [
+    'Prognostik si může přesné číslo vymyslet. Když se jeho tip nenaplní, může namítnout, že i málo pravděpodobný výsledek byl od začátku možný.',
+    'Předem zaznamenejte, co přesně má nastat, s jakou pravděpodobností a do kdy. Vyhodnoťte větší soubor předpovědí. Porovnejte výsledky s odhadem založeným na dosavadní četnosti a ověřte, |jak si vedou ostatní prognostici|. V prognostické soutěži pomohly systematické postupy zpřesnit předpovědi geopolitických událostí.',
+    'Ani dlouhá řada úspěšných předpovědí nedokazuje, že výsledek konkrétních voleb má pevně danou objektivní pravděpodobnost. Předpovědi mohou být dobře kalibrované a přitom sotva rozlišovat případy s vysokým a nízkým rizikem.',
+  ],
   'rent-control': [
     'Jde mi právě o to zůstat blízko práce a školy mého dítěte. Proč by se odvrácené stěhování mělo počítat jako společenská ztráta?',
     'Pro vaši domácnost je to přínos. Zvlášť měřte, jak dlouho hledají bydlení noví zájemci a jaké možnosti si mohou dovolit. Srovnejte strop s dlouhými smlouvami, předem sjednanou valorizací a cíleným pojištěním. Která možnost ochrání rodinu při náhlé změně, aniž by ztížila |výstavbu nových bytů|?',

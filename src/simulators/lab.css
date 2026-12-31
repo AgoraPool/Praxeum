@@ -1,18 +1,18 @@
-.rental {
+.lab {
   max-width: 1120px;
   padding-bottom: 64px;
 }
-.rental h1 {
+.lab h1 {
   font: 500 clamp(36px, 4.7vw, 62px) / 1.07 var(--serif);
   letter-spacing: -0.05em;
 }
-.rental .rental-intro {
+.lab .lab-intro {
   font-size: clamp(15px, 1.3vw, 17px);
   max-width: 715px;
   margin: 12px 0 29px;
   color: var(--muted);
 }
-.rental-grid {
+.lab-grid {
   display: grid;
   grid-template-columns: minmax(0, 1.84fr) minmax(300px, 1fr);
   background: var(--white);
@@ -20,29 +20,29 @@
   border-radius: 12px;
   overflow: hidden;
 }
-.rental-figure,
-.rental-inputs {
+.lab-figure,
+.lab-inputs {
   padding: clamp(20px, 2.4vw, 36px);
   min-width: 0;
 }
-.rental-figure {
+.lab-figure {
   display: flex;
   flex-direction: column;
   justify-content: center;
   background: linear-gradient(180deg, var(--white), #fbf8ee);
 }
-.rental-inputs {
+.lab-inputs {
   border-left: 1px solid var(--line);
 }
-.rental h2 {
+.lab h2 {
   font: 520 25px/1.2 var(--serif);
   letter-spacing: -0.035em;
 }
 .rental-result,
 .rental-tally,
-.rental-inputs label,
-.rental-foot,
-.rental-reading {
+.lab-inputs label,
+.lab-foot,
+.lab-reading {
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -133,43 +133,43 @@
   font: 460 18px/1.4 var(--serif);
   min-height: 2.8em;
 }
-.rental-cases {
+.lab-cases {
   display: flex;
   flex-wrap: wrap;
   gap: 5px;
   margin: 17px 0 26px;
 }
-.rental-cases button {
+.lab-cases button {
   border-radius: 5px;
   background: #f2efe7;
   padding: 7px 9px;
   font-size: 12px;
 }
-.rental-cases button[aria-pressed='true'] {
+.lab-cases button[aria-pressed='true'] {
   color: var(--gold);
   background: var(--ink);
 }
-.rental-inputs label {
+.lab-inputs label {
   font-size: 14px;
   font-weight: 510;
 }
-.rental-inputs output {
+.lab-inputs output {
   font-weight: 620;
   font-variant-numeric: tabular-nums;
 }
-.rental-inputs input {
+.lab-inputs input {
   display: block;
   width: 100%;
   margin: 0 0 14px;
 }
-.rental-inputs .action {
+.lab-inputs .action {
   justify-content: center;
   width: 100%;
   margin-top: 5px;
 }
 #rent-reset,
-.rental-foot button,
-.rental-reading a {
+.lab-foot button,
+.lab-reading a {
   display: inline-flex;
   align-items: center;
   gap: 7px;
@@ -182,45 +182,45 @@
   margin: 15px auto 0;
   color: var(--muted);
 }
-.rental-foot,
-.rental-reading {
+.lab-foot,
+.lab-reading {
   flex-wrap: wrap;
   align-items: baseline;
   gap: 14px 20px;
   font-size: 14px;
   padding: 20px 0;
 }
-.rental-foot details {
+.lab-foot details {
   flex: 1 1 270px;
   min-width: 0;
 }
-.rental-foot summary {
+.lab-foot summary {
   cursor: pointer;
   font-weight: 550;
 }
-.rental-foot p {
+.lab-foot p {
   max-width: 68ch;
   color: var(--muted);
   line-height: 1.55;
   margin: 12px 0;
 }
-.rental-reading {
+.lab-reading {
   border-top: 1px solid var(--line);
 }
-.rental-foot button:hover,
-.rental-reading a:hover,
+.lab-foot button:hover,
+.lab-reading a:hover,
 #rent-reset:hover {
   text-decoration: underline;
 }
 @media (max-width: 820px) {
-  .rental-grid {
+  .lab-grid {
     grid-template-columns: minmax(0, 1fr);
   }
-  .rental-inputs {
+  .lab-inputs {
     border-left: 0;
     border-top: 1px solid var(--line);
   }
-  .rental-cases {
+  .lab-cases {
     margin: 12px 0 18px;
   }
   .rental-tally {
@@ -229,16 +229,16 @@
   .rental-street {
     max-height: 142px;
   }
-  .rental-inputs input {
+  .lab-inputs input {
     margin-bottom: 8px;
   }
 }
 @media (max-width: 540px) {
-  .rental-figure,
-  .rental-inputs {
+  .lab-figure,
+  .lab-inputs {
     padding: 16px;
   }
-  .rental .rental-intro {
+  .lab .lab-intro {
     margin: 8px 0 18px;
   }
   .rental-result h2,
@@ -273,7 +273,7 @@
     font-size: 16px;
     min-height: 0;
   }
-  .rental-foot details {
+  .lab-foot details {
     flex-basis: 100%;
   }
 }

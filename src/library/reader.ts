@@ -82,6 +82,8 @@ export function read(a: Article) {
       <p class="lead" ${original}>${annotated(a.answer)}</p>
       ${['roads', 'public-goods', 'assurance-contracts'].includes(a.id) ? '<a class="action" href="#simulator/road-funding">Try the road funding simulator →</a>' : ''}
       ${['rent-control', 'housing-supply', 'czech-housing', 'private-zoning'].includes(a.id) ? '<a class="action" href="#simulator/rental-access">Test rental availability →</a>' : ''}
+      ${['robust-choice', 'science-funding'].includes(a.id) ? '<a class="action" href="#simulator/uncertain-choice">Compare decision rules →</a>' : ''}
+      ${['orderly-exit', 'dividing-assets'].includes(a.id) ? '<a class="action" href="#simulator/exit-ledger">Divide assets and debt →</a>' : ''}
       ${a.id === 'cycle-paper' ? '<a class="action" href="#simulator/cycle">Run the business cycle model →</a>' : ''}
       ${['calculation-debate', 'calculation', 'cybersyn', 'walmart'].includes(a.id) ? '<a class="action" href="#simulator/ecp">Run the calculation experiment →</a>' : ''}
       ${a.sections.map((s, i) => `<section id="part-${i}"><h2 ${original}>${esc(s.heading)}</h2>${s.paragraphs.map((p) => `<p ${original}>${annotated(p)}</p>`).join('')}</section>`).join('')}

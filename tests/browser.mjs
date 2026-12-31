@@ -1,3 +1,4 @@
+import { testDecisions } from './decision-browser.mjs'
 import { testRentalAccess } from './rental-browser.mjs'
 import { testCollection } from './collection-browser.mjs'
 import { testStudies } from './studies-browser.mjs'
@@ -69,7 +70,7 @@ try {
       el.value = n
       el.dispatchEvent(new Event('input', { bubbles: true }))
     }, n)
-  assert.equal(await page.locator('.card').count(), articles.length + 9)
+  assert.equal(await page.locator('.card').count(), articles.length + 11)
   await snapshot('library')
   for (const [query, id] of [
     ['who would build the roads without the gov', 'roads'],
@@ -150,6 +151,7 @@ try {
   await testEcp(page)
   await testRoads(page)
   await testRentalAccess(page)
+  await testDecisions(page)
   await testDebates(page)
   await navigate('simulator/menger')
   await page.waitForSelector('#chart svg')
@@ -257,6 +259,8 @@ try {
       'simulator/ecp',
       'simulator/road-funding',
       'simulator/rental-access',
+      'simulator/uncertain-choice',
+      'simulator/exit-ledger',
       'debates',
       'debate/roads/pivotal-pledge',
       'read/assurance-contracts',

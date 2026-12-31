@@ -117,6 +117,30 @@ def housingRows : Json :=
         [Housing.stock 100 added removed, 70 + extra,
           Housing.openings 100 70 extra added removed, removed + extra])
 
+/-- Low payoff, high payoff minus five, probability in five-point steps.
+The final two fields are in whole thousands. The first two use hundredths. -/
+def choiceRows : Json :=
+  toJson ((List.range 5).map fun lo =>
+    (List.range 10).map fun j =>
+      let hi := j + 5
+      (List.range 21).map fun k =>
+        let p := 5 * k
+        [Ambiguity.expected lo hi p, Ambiguity.information lo hi p,
+         Ambiguity.regret lo hi 4 4, Ambiguity.regret lo hi lo hi])
+
+/-- Districts minus one, asset lots of ten and debt lots of six.
+The implied transfer is signed. Post-transfer positions are exact. -/
+def divisionRows : Json :=
+  toJson ((List.range 11).map fun i =>
+    (List.range 13).map fun j =>
+      (List.range 13).map fun k =>
+        let a := Int.ofNat (10 * j)
+        let d := Int.ofNat (6 * k)
+        let t := Division.payment (Int.ofNat (i + 1)) a d
+        let x := Division.sideA a d
+        let y := Division.sideB a d
+        [x, y, t, x - t, y + t])
+
 def main : IO Unit := do
   let data := Json.mkObj [
     ("examples", Json.mkObj [
@@ -128,6 +152,8 @@ def main : IO Unit := do
       ("insurance", toJson ((List.range 101).map Debate.pool))]),
     ("roads", roadRows),
     ("housing", housingRows),
+    ("ambiguity", choiceRows),
+    ("division", divisionRows),
     ("ecp", toJson economies),
     ("cycle", toJson cycleRows),
     ("goods", toJson ([Examples.water, Examples.grain, Examples.firewood].map useRows)),

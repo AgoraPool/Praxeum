@@ -108,6 +108,18 @@ export function showProofs() {
       summary: 'When can rental stock grow while fewer homes become available to new tenants?',
     },
     {
+      title: 'Choice under uncertainty',
+      module: 'Ambiguity',
+      url: '#simulator/uncertain-choice',
+      summary: 'When do decision rules disagree, and how much is perfect information worth?',
+    },
+    {
+      title: 'Dividing a balance sheet',
+      module: 'Division',
+      url: '#simulator/exit-ledger',
+      summary: 'Which payment achieves equal net wealth per person, and when is it affordable?',
+    },
+    {
       title: 'Incentives, funding and welfare',
       module: 'Debate',
       url: '#critiques',

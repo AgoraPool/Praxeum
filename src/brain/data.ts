@@ -1,3 +1,6 @@
+import { discoveryEvidence } from './discoveryEvidence.ts'
+import { exitEvidence } from './exitEvidence.ts'
+import { rightsEvidence } from './rightsEvidence.ts'
 import { housingNotes } from './housing.ts'
 import { housingEvidence } from './housingEvidence.ts'
 import { fieldworkNotes, fieldworkEvidence } from './fieldwork.ts'
@@ -143,6 +146,9 @@ export function syncArticleNotes(articles: Article[]) {
 export const evidence = [
   ...fieldworkEvidence,
   ...housingEvidence,
+  ...discoveryEvidence,
+  ...exitEvidence,
+  ...rightsEvidence,
   ...empirical,
   ...provisionEvidence,
   ...cospaia,

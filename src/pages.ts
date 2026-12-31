@@ -1,5 +1,6 @@
 import { showCollection } from './collection/view'
 import { showStudies } from './studies/view'
+import { startDecision } from './simulators/decisions'
 import { startRentalAccess } from './simulators/rentalAccess'
 import { startRoads, stopRoads } from './simulators/roads'
 import { startEcp, stopEcp } from './simulators/ecp'
@@ -71,6 +72,8 @@ export function show(currentPage: string, route: string, id: string, step: strin
   else if (current === 'archive') showArchive(id)
   else if (route === 'read') showReading(id)
   else if (idx >= 0) startModel(idx)
+  else if (route === 'simulator' && (id === 'exit-ledger' || id === 'uncertain-choice'))
+    startDecision(id, step)
   else if (route === 'simulator' && id === 'rental-access') startRentalAccess(step)
   else if (cycle) startCycle()
   else if (route === 'simulator' && id === 'road-funding') startRoads(step)

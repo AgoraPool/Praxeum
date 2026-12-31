@@ -1140,6 +1140,8 @@ export const ideasNotes: Critique[] = [
   },
   {
     id: 'transition',
+    simulator: 'exit-ledger',
+    proof: 'Division.cash_constraint',
     title: 'How could a state disappear without a power vacuum?',
     topic: 'Law',
     level: 'Advanced',
@@ -1212,6 +1214,8 @@ export const ideasNotes: Critique[] = [
   },
   {
     id: 'uncertainty',
+    simulator: 'uncertain-choice',
+    proof: 'Ambiguity.weighted_tradeoff',
     title: 'Can a unique political event have a probability?',
     topic: 'Philosophy',
     level: 'Advanced',

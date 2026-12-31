@@ -195,9 +195,9 @@ export const answers: Record<string, string> = {
   conscription:
     'Podle Rothbarda mám při napadení právo se bránit, ale nezískávám tím právo poroučet sousedovi. I když se nás k obraně spojí víc, soused smí účast odmítnout.',
   'civilian-immunity':
-    'Rothbard připouští použití síly na obranu proti útočníkům. Rodiny žijící poblíž neudělaly nic, čím by přišly o svá práva. Napadené město nemůže automaticky pokládat každého, kdo k němu nepatří, za postradatelného.',
+    'Podle Rothbarda se lze útočníkům bránit silou. Rodiny v sousedství však neudělaly nic, čím by přišly o svá práva. Obránci napadeného města nemohou předem počítat s tím, že smějí obětovat kohokoli za jeho hranicemi.',
   secession:
-    'Právo odtrhnout se od státu přiznává Rothbard i jednotlivým čtvrtím a nakonec každému člověku. Urza vidí obdobné nebezpečí při revoluci. Kdo lidem zakáže obnovit vládu, sám se tím ujímá vládní moci.',
+    'Právo odtrhnout se od státu přiznává Rothbard i jednotlivým čtvrtím a nakonec každému člověku. Na podobný problém upozorňuje Urza v souvislosti s revolucí. Kdo lidem zakáže znovu si ustavit vládu, sám se tím ujímá vládní moci.',
   'natural-law':
     'Rothbard odvozuje právo rozhodovat o sobě z lidské potřeby přemýšlet, volit a jednat. Pravidlo, které podřizuje jednu skupinu lidí libovůli druhé, jim brání tyto schopnosti uplatnit. Podle měřítka nezávislého na platném právu můžeme odsoudit i zavedenou nespravedlnost.',
   'animal-rights':
@@ -219,23 +219,23 @@ export const answers: Record<string, string> = {
   'school-freedom':
     'Právo rodiny odejít ze školy se může dostat do střetu s právem dítěte vzdělávat se nebo vyjádřit nesouhlas.',
   curriculum:
-    'Změní-li se společné výukové materiály, mohou se změnit i postoje, které žáci uvádějí. Směr a velikost případné změny je třeba doložit.',
+    'Změna společných učebních materiálů může ovlivnit postoje, k nimž se žáci hlásí. Jakým směrem a v jaké míře se postoje změnily, je třeba doložit.',
   'art-funding':
     'Umění mohou financovat příjmy ze vstupného, zakázky, dary a podmíněné přísliby příspěvků, i když se kopie děl volně šíří.',
   'research-grants':
-    'Sdílené laboratoře, mecenášství a výhody plynoucí z náskoku před ostatními mohou umožnit financování části výzkumu s veřejně dostupnými výsledky. Některé cenné projekty přesto mohou zůstat bez peněz.',
+    'Část výzkumu lze financovat i při volném přístupu k výsledkům. Pomoci mohou společné laboratoře, mecenáši i náskok, který získá firma, když objev využije jako první. Některé cenné projekty přesto mohou zůstat bez peněz.',
   'long-horizons':
     'Pokud kupující přikládá hodnotu zbývajícím budoucím výnosům, může investor prodejem nároku na ně získat odměnu dlouho před poslední sklizní.',
   'historical-comparison':
     'Lidé už dokázali řešit spory i bez ústřední autority, která by určovala všechna pravidla. Záleží na tom, zda zkoumáme řešení konkrétního sporu, nebo fungování celé společnosti.',
   transition:
-    'Dobrovolnou alternativu lze vyzkoušet ještě před zánikem výlučné pravomoci dosavadní instituce. Selhání přijde zvlášť draho tam, kde bezpečnost nebo doložení vlastnických práv závisí na jediném správci záznamů.',
+    'Službu založenou na dobrovolné dohodě lze vyzkoušet ještě předtím, než se stát vzdá své výlučné pravomoci. Selhání přijde zvlášť draho tam, kde bezpečnost lidí nebo prokázání vlastnictví závisí na jediném správci evidence.',
   'voter-incentives':
     'Získání informací může voliče stát víc, než kolik sám získá tím, že svým hlasem ovlivní výsledek, i když má lepší rozhodnutí pro společnost značnou hodnotu.',
   'tax-incidence':
     'Ten, kdo daň odvádí, může v reakci na ni změnit investice, mzdy nebo ceny. Jak se daňové břemeno rozdělí, závisí na vyjednávání, možnosti přesunu a časovém horizontu.',
   uncertainty:
-    'Mírou přesvědčení může autor předpovědi vyjádřit svou nejistotu ohledně jediného tvrzení. Abychom mohli určit četnost, musíme vymezit skupinu srovnatelných případů.',
+    'I u jediné události může prognostik pravděpodobností vyjádřit, nakolik věří, že nastane. Chceme-li ale určit četnost, musíme vymezit skupinu srovnatelných případů.',
   'welfare-comparisons':
     'Z toho, jak jednotliví lidé řadí možnosti podle svých preferencí, nezískáme společnou jednotku, v níž by zisk jednoho člověka vyrovnal ztrátu druhého.',
   'math-models':

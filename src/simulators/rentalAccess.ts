@@ -1,4 +1,4 @@
-import './rentalAccess.css'
+import './lab.css'
 import { $, icon } from '../shared/ui'
 import { saveButton } from '../library/saved'
 import data from '../verified/tables.json'
@@ -48,12 +48,12 @@ function initialValues(step: string) {
 }
 
 export function startRentalAccess(step = '') {
-  $('#main').innerHTML = `<div class="page wrap rental">
+  $('#main').innerHTML = `<div class="page wrap rental lab">
     <div class="crumb"><a href="#simulators">Simulators</a> / Housing ${saveButton('rental-access')}</div>
     <h1>Who can move in?</h1>
-    <p class="rental-intro">Start with 100 rental homes. Normally 70 households renew their leases and 30 homes open up. What happens if more tenants stay?</p>
-    <div class="rental-grid">
-      <section class="rental-figure">
+    <p class="lab-intro">Start with 100 rental homes. Normally 70 households renew their leases and 30 homes open up. What happens if more tenants stay?</p>
+    <div class="lab-grid">
+      <section class="lab-figure">
         <div class="rental-result" aria-live="polite" aria-atomic="true">
           <div><h2>Openings for newcomers</h2><strong id="rent-open"></strong><span>30 at baseline</span></div>
           <div><b id="rent-change"></b><span>Change from baseline</span></div>
@@ -70,9 +70,9 @@ export function startRentalAccess(step = '') {
         </div>
         <p id="rent-interpret"></p>
       </section>
-      <section class="rental-inputs" aria-label="Rental assumptions">
+      <section class="lab-inputs" aria-label="Rental assumptions">
         <h2>Change the block</h2>
-        <div class="rental-cases">${cases.map(([text], i) => `<button data-rent-case="${i}">${text}</button>`).join('')}</div>
+        <div class="lab-cases">${cases.map(([text], i) => `<button data-rent-case="${i}">${text}</button>`).join('')}</div>
         ${controls
           .map(
             ([
@@ -87,7 +87,7 @@ export function startRentalAccess(step = '') {
         <button id="rent-reset">${icon('RotateCcw', 14)} Reset to baseline</button>
       </section>
     </div>
-    <div class="rental-foot">
+    <div class="lab-foot">
       <details>
         <summary>How the model works</summary>
         <p>Each window represents one potential rental home. Read from left to right, starting at the bottom of each building. Empty outlines are outside the rental pool. The picture counts units, without tracking individual addresses.</p>
@@ -99,7 +99,7 @@ export function startRentalAccess(step = '') {
       <button data-theorem-id="Housing.more_stock_fewer_openings">${icon('ShieldCheck', 16)} View Lean proof</button>
       <button id="rent-copy">${icon('Link', 15)} <span>Copy scenario</span></button>
     </div>
-    <nav class="rental-reading" aria-label="Housing research">
+    <nav class="rental-reading lab-reading" aria-label="Housing research">
       <a href="#read/rent-control">Who gains from rent control? ${icon('ArrowRight', 15)}</a>
       <a href="#read/housing-supply">Follow a moving chain ${icon('ArrowRight', 15)}</a>
       <a href="#read/czech-housing">Czech housing data ${icon('ArrowRight', 15)}</a>
