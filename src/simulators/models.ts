@@ -7,6 +7,7 @@ import data from '../verified/tables.json'
 
 // The JSON representation of a Lean triple (a, b, c) is [a, [b, c]].
 const tables = data as {
+  ecp: typeof data.ecp
   cycle: typeof data.cycle
   goods: [string, number][][]
   capital: number[][]

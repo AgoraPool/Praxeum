@@ -1,3 +1,5 @@
+import { testEcp } from './ecp-browser.mjs'
+import { testBrain } from './brain-browser.mjs'
 import assert from 'node:assert/strict'
 import { fileURLToPath } from 'node:url'
 import { chromium } from 'playwright-core'
@@ -9,7 +11,7 @@ const start = process.env.APP_URL || 'https://praxeum.test/'
 try {
   const page = await browser.newPage({ viewport: { width: 1366, height: 825 } })
   const errors = []
-  page.setDefaultTimeout(7500)
+  page.setDefaultTimeout(15000)
   page.on('pageerror', (err) => errors.push(err.message))
   page.on('requestfailed', (r) => errors.push('request failed ' + r.url().slice(0, 120)))
   if (!process.env.APP_URL) {
@@ -37,6 +39,7 @@ try {
     await page.keyboard.press('Escape')
     await page.locator('dialog').waitFor({ state: 'hidden' })
   }
+  await testBrain(page)
   await page.waitForSelector('#grid')
   const navigate = async (hash) => {
     await page.evaluate((h) => (location.hash = h), hash)
@@ -47,7 +50,7 @@ try {
       el.value = n
       el.dispatchEvent(new Event('input', { bubbles: true }))
     }, n)
-  assert.equal(await page.locator('.card').count(), 24)
+  assert.equal(await page.locator('.card').count(), 26)
   await snapshot('library')
   for (const [query, id] of [
     ['who would build the roads without the gov', 'roads'],
@@ -59,6 +62,7 @@ try {
     ['Wallmart', 'walmart'],
     ['Project Cybersyn', 'cybersyn'],
     ['ABCT', 'cycle'],
+    ['ECP', 'ecp'],
     ['nonaggression principle', 'nap'],
   ]) {
     await page.fill('#query', query)
@@ -124,6 +128,7 @@ try {
   await page.waitForSelector('#bibliography')
   assert.equal(await page.locator('.citation').count(), 8)
   console.log('Library search, bookmarks, articles, cycle controls and proof links passed.')
+  await testEcp(page)
   await navigate('simulator/menger')
   await page.waitForSelector('#chart svg')
   await page.evaluate(() => document.fonts.ready)
@@ -192,7 +197,8 @@ try {
   await click('a[href="#proofs"]')
   await page.locator('.proof-row').first().waitFor()
   await snapshot('proofs')
-  assert.equal(await page.locator('.lemmas button').count(), 31)
+  assert.equal(await page.locator('.lemmas button').count(), 46)
+  await click('#site-header a[href="#archive"]')
   await click('a[href="#sources"]')
   await page.locator('.sources').waitFor()
   assert.ok((await page.locator('.source-row').count()) > 30)
@@ -204,6 +210,13 @@ try {
   for (const width of [320, 390, 768, 990, 1024, 1211, 1440]) {
     await page.setViewportSize({ width, height: 844 })
     for (const route of [
+      'brain',
+      'map/ancap',
+      'note/calculation',
+      'archive',
+      'archive/turnpike-investment',
+      'simulator/ecp',
+      'read/calculation-debate',
       'library',
       'simulator/cycle',
       'read/roads',

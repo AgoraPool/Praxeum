@@ -70,6 +70,20 @@ export function capsule(id: string) {
 export function showProofs() {
   const groups = [
     {
+      title: 'The Economic Calculation Problem',
+      module: 'Calculation',
+      url: '#simulator/ecp',
+      summary:
+        'How marginal bids support an allocation, and why identical physical reports can hide different opportunity costs.',
+    },
+    {
+      title: 'Prices and local feedback',
+      module: 'Feedback',
+      url: '#simulator/ecp',
+      summary:
+        'When a board converges on the best split, what a firm can infer from a quote, and when private bids omit a benefit.',
+    },
+    {
       title: 'Austrian Business Cycle Theory',
       module: 'Cycle',
       url: '#simulator/cycle',

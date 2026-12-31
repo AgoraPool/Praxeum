@@ -1,0 +1,418 @@
+.ecp {
+  font-variant-numeric: tabular-nums;
+}
+.steel-title {
+  position: relative;
+  isolation: isolate;
+  padding: 12px 0 29px;
+}
+.steel-title:after {
+  content: '';
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: min(36%, 395px);
+  height: 103%;
+  background: var(--steel-art) center 4%/100% 220% no-repeat;
+  mask-image: linear-gradient(to right, transparent, #000 40%);
+  border-radius: 0 12px 0 0;
+  mix-blend-mode: multiply;
+  z-index: -1;
+}
+.steel-title h1 {
+  font-size: clamp(34px, 3.35vw, 48px);
+  max-width: 74%;
+}
+.steel-title p {
+  margin: 8px 0 12px;
+  max-width: 65%;
+}
+.steel-title div,
+.steel-title a,
+.signal-grid a,
+.signal-grid [id^='more-'],
+.puzzle-control {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  flex-wrap: wrap;
+  font-size: 13px;
+  font-weight: 590;
+}
+.steel-title div {
+  gap: 8px 22px;
+}
+.steel-title a,
+.signal-grid a {
+  color: var(--accent);
+}
+.steel-title a:hover,
+.signal-grid a:hover {
+  text-decoration: underline;
+}
+.ecp .levers-body {
+  margin: 9px 0 19px;
+}
+.board {
+  display: flex;
+  flex-direction: column;
+}
+.board p,
+.signals p,
+.puzzle p,
+.steel-title p {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.55;
+  text-wrap: pretty;
+}
+.ecp h2 + p,
+.ecp .panel-top + p {
+  margin-top: 7px;
+}
+.allocation {
+  display: grid;
+  grid-template-columns: 158px minmax(100px, 1fr) 60px 48px;
+  gap: 18px;
+  align-items: center;
+  padding: 13px 0;
+  border-bottom: 1px solid #e6e3db;
+  flex: 1;
+}
+.allocation > :nth-child(n + 3) {
+  text-align: right;
+}
+.allocation label {
+  display: block;
+  font-size: 15px;
+  letter-spacing: -0.3px;
+  font-weight: 650;
+}
+.allocation strong {
+  font-size: 16px;
+}
+.split-loss {
+  font-weight: 550;
+  font-size: 14px;
+  color: #a3411c;
+}
+.split-loss.met {
+  color: #356246;
+}
+.choose-rule {
+  display: flex;
+  align-items: center;
+  width: fit-content;
+  position: relative;
+}
+.choose-rule select {
+  appearance: none;
+  background: transparent;
+  border: 0;
+  border-bottom: 1px dashed #b49b60;
+  padding: 3px 20px 2px 0;
+  height: 27px;
+  border-radius: 0;
+  font-size: 13px;
+  color: #755000;
+  field-sizing: content;
+}
+.choose-rule select:hover {
+  background: #fff2c9;
+}
+.choose-rule svg {
+  position: absolute;
+  right: 0;
+  pointer-events: none;
+  color: var(--accent);
+}
+.steel-strip {
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  gap: 4px;
+}
+.steel-strip i,
+.steel-key span:before {
+  background: #292926;
+  border-radius: 4px;
+  height: 26px;
+  transition: background 0.15s;
+}
+.steel-strip .rail,
+.steel-key span:first-child:before {
+  background: var(--gold);
+}
+.allocation.headings,
+.split-count,
+#adjustment {
+  font-size: 12px;
+  color: var(--muted);
+  font-weight: 480;
+}
+.allocation.headings {
+  margin-top: 9px;
+  flex: none;
+  padding: 11px 0;
+}
+.steel-key,
+.steel-key span {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+}
+.steel-key span {
+  gap: 6px;
+}
+.steel-key span:before {
+  content: '';
+  width: 11px;
+  height: 11px;
+  border-radius: 2px;
+}
+.split-count {
+  display: block;
+  margin-top: 4px;
+}
+.ecp .timebar {
+  border: 0;
+  margin: 0;
+  padding: 16px 0 7px;
+}
+.ecp .timebar label {
+  width: auto;
+  white-space: nowrap;
+}
+.signals,
+.puzzle {
+  padding: 24px 26px;
+  margin: 20px 0;
+}
+.signal-grid,
+.worlds {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px 36px;
+  margin-top: 22px;
+}
+.signal-grid > div {
+  border-top: 1px solid var(--line);
+  padding-top: 16px;
+}
+.signal-grid h3,
+.worlds h3 {
+  font-size: 16px;
+  font-weight: 650;
+  letter-spacing: -0.2px;
+}
+.signal-grid p {
+  margin: 6px 0 10px;
+}
+.signal-grid [id^='more-'] {
+  gap: 15px;
+}
+.puzzle > p {
+  max-width: 96ch;
+  margin-bottom: 12px;
+}
+.worlds > div {
+  background: #f8f6ef;
+  border-radius: 10px;
+  padding: 20px;
+}
+.loss-plot {
+  display: grid;
+  grid-template-columns: repeat(9, 1fr);
+  gap: 5px;
+  margin: 16px 0 10px;
+}
+.loss-plot button {
+  height: 118px;
+  flex-direction: column;
+  justify-content: end;
+  font-size: 12px;
+}
+.loss-plot button i {
+  height: var(--height);
+  min-height: 3px;
+  width: 90%;
+  background: #343430;
+  border-radius: 3px;
+}
+.loss-plot button:hover i {
+  background: #927010;
+}
+.loss-plot [aria-pressed='true'] i {
+  background: var(--gold);
+  box-shadow: 0 0 0 1px #da9a00;
+}
+.loss-plot [aria-pressed='true'] {
+  font-weight: 800;
+}
+.worlds strong {
+  color: var(--ink);
+}
+.puzzle-control {
+  margin: 15px 0 10px;
+  gap: 24px;
+}
+.puzzle-control label {
+  min-width: 120px;
+}
+.puzzle p.puzzle-answer {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--ink);
+}
+@media (max-width: 1110px) {
+  .allocation {
+    gap: 10px;
+    grid-template-columns: 144px minmax(95px, 1fr) 47px 37px;
+  }
+  .steel-title:after {
+    width: 34%;
+    height: 100%;
+    background-position: center 4%;
+  }
+  .steel-title p {
+    max-width: 60%;
+  }
+  .steel-strip {
+    gap: 3px;
+  }
+}
+@media (max-width: 930px) {
+  .ecp .experiment {
+    gap: 16px;
+  }
+  .steel-title:after {
+    display: none;
+  }
+  .steel-title h1,
+  .steel-title p {
+    max-width: none;
+  }
+  .ecp .levers-body {
+    margin-top: 4px;
+  }
+  .ecp .levers .presets {
+    max-width: 455px;
+  }
+}
+@media (max-width: 650px) {
+  .signals,
+  .puzzle {
+    padding: 16px;
+  }
+  .allocation {
+    gap: 7px;
+    grid-template-columns: 124px minmax(50px, 1fr) 43px 31px;
+  }
+  .steel-strip i {
+    height: 19px;
+    border-radius: 2px;
+  }
+  .steel-strip {
+    gap: 2px;
+  }
+  .allocation label,
+  .split-loss,
+  .allocation strong {
+    font-size: 13px;
+  }
+  .allocation.headings,
+  .choose-rule select,
+  .split-count {
+    font-size: 11px;
+  }
+  .steel-key {
+    gap: 6px;
+  }
+  .steel-key span {
+    gap: 3px;
+  }
+  .steel-key span:before {
+    width: 8px;
+    height: 8px;
+  }
+  .signal-grid,
+  .worlds {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+  .worlds > div {
+    padding: 14px;
+  }
+  .ecp .timebar label {
+    max-width: unset;
+  }
+  .ecp .panel-top {
+    flex-wrap: wrap;
+  }
+  .board p,
+  .puzzle p,
+  .signals p,
+  .steel-title p {
+    font-size: 13px;
+  }
+  .puzzle-control {
+    gap: 5px;
+  }
+  .steel-title {
+    padding-top: 0;
+  }
+}
+@media (max-width: 495px) {
+  .allocation {
+    grid-template-columns: 1fr 50px 40px;
+    gap: 4px 8px;
+    padding: 10px 0;
+  }
+  .allocation > :nth-child(2) {
+    grid-column: 1/-1;
+    grid-row: 2;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+  }
+  .steel-strip {
+    flex: 1;
+  }
+  .split-count {
+    margin: 0;
+    min-width: 93px;
+    text-align: right;
+  }
+  .allocation.headings {
+    margin-top: 5px;
+  }
+  .allocation.headings > :nth-child(2) {
+    margin-top: 4px;
+  }
+  .allocation label {
+    font-size: 14px;
+  }
+  .allocation strong {
+    font-size: 15px;
+  }
+  .choose-rule select {
+    font-size: 12px;
+    height: 23px;
+  }
+  .ecp .timebar label {
+    font-size: 11px;
+  }
+  .ecp .timebar {
+    gap: 7px;
+  }
+  .board .panel-top {
+    gap: 4px;
+  }
+  .ecp .levers .presets button {
+    white-space: normal;
+  }
+}
+@media (max-width: 650px) {
+  .split-count span {
+    display: none;
+  }
+}

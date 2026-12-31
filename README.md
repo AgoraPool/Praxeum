@@ -1,8 +1,17 @@
-# Praxeum · The Liberty Library
+# Praxeum · The Ancap Brain
 
-An offline-ready library of Austrian economics, libertarian ethics, law and political philosophy. It includes 18 original readings, six simulations and 31 theorems checked in Lean 4.19.0. Open the standalone **Praxeum.html** in a browser to explore it offline. The source archive includes a copy of that build.
+An offline-ready network of arguments about Austrian economics, libertarian ethics, law and political philosophy. It includes 32 linked questions, 17 evidence records, 19 original readings, seven simulations and 46 theorems checked in Lean 4.19.0. Open the standalone **Praxeum.html** in a browser to explore it offline. The source archive includes a copy of that build.
 
-## Explore the collection
+## Start with an objection
+
+The landing page and `#brain` show the question index. Use **Ctrl K**, **⌘ K** or **/** for search across the collection. Open a note, choose a follow-up objection or follow a linked premise. **Map connections** shows questions that lead into the current note and the arguments it leads to. You can bookmark notes locally or copy a link with the chain icon. People opening a private preview need access to it. An offline link needs the same HTML file available locally.
+
+- Start with `#note/ancap` for the argument about political authority and consent.
+- Try `#map/calculation` to trace the argument about economic calculation. The map shows cross-references, including disagreements. Edges do not mean logical entailment.
+- Explore `#note/walmart`, `#note/cybersyn` and `#note/market-socialism` for three different responses to the calculation challenge.
+- Open `#archive` for empirical observations and primary materials. The three charts offer CSV downloads with units, locators, source URLs and caveats. The records on Cospaia include an 1892 history and documents reproduced in that edition. Those on the Icelandic Commonwealth distinguish early accounts and legal excerpts from modern interpretations. The source buttons open external editions or bibliographic records. Source notes and local data work offline.
+
+## Explore the library
 
 Use the search field or press `/` to look for a question, subject or author. Topic, reading level and format filters work together. Use the bookmark control to save items in the current browser. No sign-in, remote search service or telemetry is used.
 
@@ -11,6 +20,23 @@ Use the search field or press `/` to look for a question, subject or author. Top
 - Compare **Cybersyn** with **Walmart**. The first reading distinguishes emergency coordination from capital allocation. The second examines the boundary between the firm and the market.
 - The **Sources** page indexes works cited in the collection. Citation numbers in each reading lead to notes and a return link. Some publications require access through a library.
 - Readings are educational syntheses. The paper format gives a longer research discussion. None of the site's own articles has been peer reviewed.
+
+## Economic calculation experiment
+
+Open `#simulator/ecp`. The two crews can use eight interchangeable steel lots between them. The rail crew can use at most c. With zero-based indices, marginal bids are 16 + 4t − 2i for rail and 32 − 2j for bridges. An optional benefit to third parties adds 4e per rail lot to the evaluator’s score. All values use a common dollar yardstick. Price transfers are excluded from the total.
+
+| Rule | Information | Alternative to try |
+| --- | --- | --- |
+| Market prices | Current private bids | Quote using old bids or add the public benefit to bids |
+| Central planning | Sign of the gain from one reassignment | Freeze the quota or supply full information |
+| Project Cybersyn analogy | Capacity reports and local rerouting | Also send comparisons of private bids or full value |
+| Walmart analogy | Outside market quote plus bridge bids | Freeze the internal transfer price at $24 |
+
+Each signal menu changes the associated rule. Play or step the feedback process to watch one-lot revisions. The market quote supports an allocation under the given schedules. Time spent discovering the quote is outside the experiment. Historical comparisons are stylized. The model makes no claim to reproduce Walmart or Chilean operations.
+
+**Rail boom** starts at a first rail bid of $44. Seven rail lots and one bridge lot yield $298. The board moves from four to seven rail lots in three rounds. In **Public benefit**, the initial rail bid is $24 and the external benefit is $16 per rail lot. A board using that weight reaches six rail lots for $272. Private bids alone support two rail lots for $240 on the same measure. Pricing the benefit closes that gap. The **Capacity cut** shows where a physical report alone can suffice.
+
+The two-world puzzle fixes the physical report. Try a single plan for a $24 and a $40 first bid. At least one world loses $8 or more. This result applies to any deterministic decision maker with the same limited information. Accurate comparative reports change that premise. The linked academic critique at `#read/calculation-debate` considers trial pricing, shadow prices, sparse production networks, participatory planning, missing markets and the discovery of new projects.
 
 ## Business cycle experiment
 
@@ -44,6 +70,8 @@ Choose an economist, then move the slider, drag across the plot, or press Play. 
 
 The formal statements live under [Economics](Economics). They hold for all inputs satisfying the hypotheses in their definitions and theorem statements. These are modern, simplified interpretations inspired by the cited texts. They do not prove that the assumptions describe actual markets. All numerical examples are illustrative.
 
+- [Calculation.lean](Economics/Calculation.lean) proves how a one-lot transfer changes the score, unique optimality under the capacity constraint, the bid inequalities for the clearing quote, and the two-state information bound.
+- [Feedback.lean](Economics/Feedback.lean) checks the board’s local rule, four-round convergence, the precise condition for a loss from omitted benefits and the enterprise’s response to external and frozen prices.
 - [Cycle.lean](Economics/Cycle.lean) counts eligible yields, derives the clearing quote, identifies exposed projects, proves the size and exact condition for a bust, and ties the peak and rollover observations to the general result.
 - [Institutions.lean](Economics/Institutions.lean) proves break-even and bridge cost comparisons and gives a logical counterexample for the contractual limits of intellectual property. The empirical and moral claims remain separate.
 - [Marginal.lean](Economics/Marginal.lean) characterizes the least priority among served uses and proves weak decline and a criterion for strict decline. [Examples.lean](Economics/Examples.lean) checks the three rankings. Scores are ordinal. The Lean index 0 corresponds to quantity 1.
@@ -66,16 +94,18 @@ npm run test:ui
 ```
 
 - `lake build` checks the Lean library independently of the web app.
-- `npm run proofs` checks each module at trust level 0 with warnings as errors, checks the output of `#print axioms` for all 31 theorems, and regenerates [the audit](src/verified/audit.json) and [the tables](src/verified/tables.json). Only Lean's standard foundations `propext`, `Quot.sound` and `Classical.choice` are permitted by the audit.
+- `npm run proofs` checks each module at trust level 0 with warnings as errors, checks the output of `#print axioms` for all 46 theorems, and regenerates [the audit](src/verified/audit.json) and [the tables](src/verified/tables.json). Only Lean's standard foundations `propext`, `Quot.sound` and `Classical.choice` are permitted by the audit.
 - `npm run build` runs the proof step, type checks the interface and emits a single self-contained `dist/index.html`. This is the file distributed as `Praxeum.html`.
-- `npm test` independently checks 19,119 entries in the five original grids and 9,477 quarterly observations in 729 business cycle paths. It also checks the Lean source digest, version, theorem audit, article citation mappings, and related links. Some grid rows are reserved for indexing.
+- `npm test` independently checks 19,119 entries in the five original grids and 9,477 quarterly observations in 729 business cycle paths. The calculation tests enumerate 2,025 feasible allocations, 1,215 quote comparisons and 810 feedback paths across 405 scenarios. It also checks the Lean source digest, version, theorem audit, article citation mappings, and related links. Some grid rows are reserved for indexing.
 - `npm run test:ui` needs Chromium at `/usr/bin/chromium` or the path set in `CHROMIUM`. The test serves just the HTML artifact through Playwright with networking disabled. Set `APP_URL` to test an existing server instead.
 - `npm run dev` starts Vite on port 3000 with the checked-in tables. Regenerate the tables after changes to Lean sources. `npm run build:ui` rebuilds the interface from the existing tables.
 
 ## Project structure
 
+- `src/brain/` contains the question network and evidence archive. The `Note` type defines a claim, objection, reply, limit and follow-up questions. Use `[[id|linked phrase]]` in text. Register new notes in `data.ts`, the topic lists in `brain.ts` and the integrity tests. Backlinks are computed automatically.
+- Add papers, statistical series or historical materials as `Evidence` records in `src/brain/`. Include the source URL, author, year, page or table, interpretation, limits and question IDs. An optional series is an ordered list of pairs with a label and nonnegative value in a shared unit. Keep transcriptions and translations identified, and use links for external works without redistribution rights.
 - `src/library/` contains the typed article catalog, search, filters, saved items and article reader. To add a reading, use the Article schema from `types.ts`, cite the corresponding source array with one-based numbers such as [1], then register its ID and artwork in `catalog.ts` and its data file in the article tests.
-- `src/simulators/` contains the five single-chart presentations, the two-chart cycle view, and explanatory text. All model functions and mathematical proofs are in Lean.
+- `src/simulators/` contains the five single-chart presentations, the two-chart cycle view, the calculation experiment and explanatory text. All model functions and mathematical proofs are in Lean.
 - `src/proofs/` renders the theorem index, source viewer and verification details. `src/verified/` contains the generated data and audit.
 - `scripts/assets.mjs` encodes the original illustrations for the browser. The production bundler includes code, fonts, charts and pictures in one HTML file.
 

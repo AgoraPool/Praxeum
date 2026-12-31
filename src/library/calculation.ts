@@ -75,7 +75,7 @@ export const calculation: Article[] = [
         note: 'Section 2 of the same essay discusses the limits of monetary comparison.',
       },
     ],
-    related: ['cybersyn', 'walmart'],
+    related: ['ecp', 'calculation-debate', 'cybersyn', 'walmart'],
   },
   {
     id: 'cybersyn',
@@ -178,7 +178,7 @@ export const calculation: Article[] = [
         note: 'Sections 4.2.1–4.2.2 develop a computational alternative using labor time and consumer feedback. PDF.',
       },
     ],
-    related: ['calculation', 'walmart'],
+    related: ['ecp', 'calculation-debate', 'calculation', 'walmart'],
   },
   {
     id: 'walmart',
@@ -272,6 +272,6 @@ export const calculation: Article[] = [
         note: 'Pages 707–709 discuss corporate managers and decisions about the allocation of capital.',
       },
     ],
-    related: ['calculation', 'cybersyn'],
+    related: ['ecp', 'calculation-debate', 'calculation', 'cybersyn'],
   },
 ]

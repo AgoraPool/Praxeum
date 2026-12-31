@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict'
 import test from 'node:test'
+import { debate } from '../src/library/debate.ts'
 import { calculation } from '../src/library/calculation.ts'
 import { cyclePaper } from '../src/library/cycle-paper.ts'
 import { institutions } from '../src/library/institutions.ts'
@@ -9,8 +10,17 @@ import { formats, levels, topics } from '../src/library/types.ts'
 import { method } from '../src/library/method.ts'
 import { ethics } from '../src/library/ethics.ts'
 import { law } from '../src/library/law.ts'
-const articles = [...institutions, ...calculation, ...rights, ...method, ...ethics, ...law, cyclePaper]
-const simulators = ['cycle', 'menger', 'bohm-bawerk', 'mises', 'hayek', 'rothbard']
+const articles = [
+  ...institutions,
+  ...calculation,
+  ...debate,
+  ...rights,
+  ...method,
+  ...ethics,
+  ...law,
+  cyclePaper,
+]
+const simulators = ['ecp', 'cycle', 'menger', 'bohm-bawerk', 'mises', 'hayek', 'rothbard']
 const catalog = new Set([...simulators, ...articles.map((article) => article.id)])
 
 function nonempty(text, label) {

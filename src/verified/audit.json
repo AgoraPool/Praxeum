@@ -1,7 +1,40 @@
 {
   "version": "Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)",
-  "sourceHash": "1813fd4beddb0bf75926035ceba6abaa7f231df7f1b65eff8c5f2db5b96587d6",
+  "sourceHash": "e4bd6065f5ef3e113261ea7163f7e73f64d185d43d51659f5101335481a306b2",
   "audit": {
+    "Calculation.marginal_change": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Calculation.score_order": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Calculation.best_feasible": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Calculation.unique_best": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Calculation.optimal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Calculation.indistinguishable_reports": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Calculation.market_clears": [
+      "propext",
+      "Quot.sound"
+    ],
     "Capital.den_pos": [
       "propext",
       "Quot.sound"
@@ -85,6 +118,43 @@
     "Exchange.exists_mutualGain_iff": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "Feedback.local_direction": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Feedback.improving": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Feedback.distance_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Feedback.convergence": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Feedback.omitted_benefit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Feedback.transfer_cutoff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Feedback.external_quote": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Feedback.frozen_quote": [
+      "propext",
       "Quot.sound"
     ],
     "Institutions.toll_break_even": [

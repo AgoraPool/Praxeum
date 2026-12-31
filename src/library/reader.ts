@@ -1,3 +1,4 @@
+import { notes, evidence } from '../brain/data'
 import { $, icon, esc } from '../shared/ui'
 import { capsule } from '../proofs'
 import { credits } from '../proofs/reference'
@@ -35,6 +36,7 @@ function annotated(s: string) {
   )
 }
 export function read(a: Article) {
+  const linked = notes.filter((n) => n.readings.includes(a.id))
   const refs = a.sources
   const related = catalog.filter((e) => a.related.includes(e.id))
   $('#main').innerHTML = `<div class="page wrap reader">
@@ -45,9 +47,11 @@ export function read(a: Article) {
       <h1>${esc(a.title)}</h1>
       <p class="lead">${annotated(a.answer)}</p>
       ${a.id === 'cycle-paper' ? '<a class="action" href="#simulator/cycle">Run the business cycle model →</a>' : ''}
+      ${['calculation-debate', 'calculation', 'cybersyn', 'walmart'].includes(a.id) ? '<a class="action" href="#simulator/ecp">Run the calculation experiment →</a>' : ''}
       ${a.sections.map((s, i) => `<section id="part-${i}"><h2>${esc(s.heading)}</h2>${s.paragraphs.map((p) => `<p>${annotated(p)}</p>`).join('')}</section>`).join('')}
       ${capsule(a.id)}
       <section id="bibliography"><h2>Sources &amp; notes</h2><ol class="bibliography">${refs.map((s, i) => `<li id="cite-${i + 1}">${citation(s)}<button class="return-link" hidden>${icon('ArrowLeft', 14)}Return to passage</button></li>`).join('')}</ol></section>
+      ${linked.length ? `<section class="next"><h2>Related questions</h2>${linked.map((n) => `<a href="#note/${n.id}">${esc(n.title)} ${icon('ArrowRight')}</a>`).join('')}</section>` : ''}
       <section class="next"><h2>Related reading</h2>${related.map((e) => `<a href="${entryUrl(e)}">${esc(e.title)} ${icon('ArrowRight')}</a>`).join('')}</section>
     </article>
     <aside class="contents"><div class="cover">${cover(a.id)}</div><h3>On this page</h3>
@@ -66,6 +70,8 @@ function add(s: Source, id: string) {
 for (const a of articles) for (const s of a.sources) add(s, a.id)
 for (const m of models)
   add({ title: m.book, author: m.full, note: m.chapter, year: String(m.year), url: m.url }, m.id)
+
+for (const record of evidence) add({ ...record, note: record.locator }, 'archive/' + record.id)
 
 export function bibliography() {
   $('#main').innerHTML =
@@ -97,6 +103,12 @@ export function bibliography() {
         .map(
           (e) =>
             `<a class="read-link" href="${entryUrl(e)}">${esc(e.title)} ${icon('ArrowRight', 15)}</a>`,
+        )
+        .join('')}${evidence
+        .filter((r) => entries.includes('archive/' + r.id))
+        .map(
+          (r) =>
+            `<a class="read-link" href="#archive/${r.id}">View evidence record ${icon('ArrowRight', 15)}</a>`,
         )
         .join('')}</div></div>`,
         )

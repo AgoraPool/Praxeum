@@ -1,9 +1,11 @@
+import { notes } from '../brain/data'
 import { ethics } from './ethics'
 import { law } from './law'
 import { method } from './method'
 import { models } from '../simulators/models'
 import { institutions } from './institutions'
 import { rights } from './rights'
+import { debate } from './debate'
 import { calculation } from './calculation'
 import { cyclePaper } from './cycle-paper'
 import { type Article, type CatalogEntry, levels, formats, topics } from './types'
@@ -14,6 +16,7 @@ export const articles: Article[] = [
   ...institutions,
   ...rights,
   ...calculation,
+  ...debate,
   ...ethics,
   ...law,
   ...method,
@@ -21,6 +24,29 @@ export const articles: Article[] = [
 ]
 export const articleById = (id: string) => articles.find((a) => a.id === id)
 const simulations: CatalogEntry[] = [
+  {
+    id: 'ecp',
+    level: 'Intermediate',
+    title: 'The Economic Calculation Problem',
+    topic: 'Economics',
+    kind: 'Simulator',
+    tags: [
+      'ECP',
+      'Market prices',
+      'Steel',
+      'Mises',
+      'Hayek',
+      'Socialism',
+      'Central planning',
+      'Project Cybersyn',
+      'Walmart',
+      'Feedback',
+      'Opportunity cost',
+      'Lean 4 proof',
+    ],
+    summary:
+      'Divide eight lots of steel between railways and bridges. What can each system learn from prices and local reports?',
+  },
   {
     id: 'cycle',
     level: 'Intermediate',
@@ -39,7 +65,8 @@ const simulations: CatalogEntry[] = [
       'recession',
       'banking',
     ],
-    summary: 'See how cheap credit can set off a boom and leave projects unfinished when rates rise.',
+    summary:
+      'See how cheap credit can set off a boom and leave projects unfinished when rates rise.',
   },
   ...models.map(
     (m, i): CatalogEntry => ({
@@ -54,8 +81,10 @@ const simulations: CatalogEntry[] = [
   ),
 ]
 const order = [
-  'cycle',
+  'ecp',
   'roads',
+  'cycle',
+  'calculation-debate',
   'cybersyn',
   'ip',
   'ancap',
@@ -82,7 +111,8 @@ const order = [
 export const catalog = [...articles, ...simulations].sort(
   (a, b) => order.indexOf(a.id) - order.indexOf(b.id),
 )
-export const entryUrl = (e: CatalogEntry) => `#${e.kind === 'Simulator' ? 'simulator' : 'read'}/${e.id}`
+export const entryUrl = (e: CatalogEntry) =>
+  `#${e.kind === 'Simulator' ? 'simulator' : 'read'}/${e.id}`
 export const minutes = (a: Article) =>
   Math.max(
     1,
@@ -113,6 +143,8 @@ const illustrations = [
 const portraits = (id: string) =>
   id === 'cycle-paper' ? [models[2], models[3]] : models.filter((m) => m.id === id)
 export function cover(id: string) {
+  if (id === 'ecp' || id === 'calculation-debate')
+    return `<div aria-hidden="true" class="engraving steel ${id === 'ecp' ? 'train' : 'ledger'}"></div>`
   const idx = illustrations.indexOf(id)
   const y = ['0.4%', '50%', '99.6%'][Math.floor((idx % 6) / 2)]
   const x = idx % 2 === 0 ? '0.5%' : '99.5%'
@@ -211,6 +243,7 @@ function score(keywords: string[], main: string, rest: string, e: CatalogEntry) 
   if (!keywords.length) return 1
   const term = keywords.join(' ')
   let rank = normalize(e.id) === term ? 32 : normalize(e.title).includes(term) ? 15 : 0
+  if (keywords.includes(e.id)) rank += 6
   let hits = 0
   for (const s of keywords) {
     const t = s.length > 4 ? s.replace(/s$/, '') : s
@@ -229,6 +262,10 @@ export function resetFilters() {
   Object.assign(filters, defaults())
 }
 export function showCatalog(section: string) {
+  const savedNotes = [...saved]
+    .reverse()
+    .map((key) => notes.find((n) => 'note/' + n.id === key))
+    .filter((n) => !!n)
   const library = section === 'library',
     folder = section === 'saved'
   const top = library
@@ -239,10 +276,15 @@ export function showCatalog(section: string) {
       )
     : folder
       ? hero('Saved items', 'Your reading list and simulations, saved in this browser.')
-      : hero('Simulators', 'Run an experiment, inspect the assumptions, and follow the proof in Lean 4.')
+      : hero(
+          'Simulators',
+          'Run an experiment, inspect the assumptions, and follow the proof in Lean 4.',
+        )
   $('#main').innerHTML =
     top +
     `<div class="wrap results">
+    ${library ? '<div class="shelf-links"><a href="#sources">Browse all sources →</a><a href="#archive">Evidence archive →</a></div>' : ''}
+    ${folder && savedNotes.length ? `<section class="saved-notes"><h2>Saved questions</h2>${savedNotes.map((n) => `<div><a href="#note/${n.id}">${esc(n.title)}</a>${saveButton('note/' + n.id)}</div>`).join('')}</section>` : ''}
     ${
       library
         ? `<div class="tools">
@@ -279,7 +321,9 @@ export function showCatalog(section: string) {
     if (library) syncSearch(filters.q)
     $('#grid').innerHTML = rows.length
       ? cards(rows)
-      : `<div class="empty">${icon(folder ? 'Bookmark' : 'SearchX', 32)}
+      : folder && savedNotes.length
+        ? ''
+        : `<div class="empty">${icon(folder ? 'Bookmark' : 'SearchX', 32)}
       <h2>${folder ? 'Your reading list is empty' : 'No matching items'}</h2><p>${folder ? 'Use the bookmark button to keep an article or simulator here.' : 'Try a shorter query or clear the filters.'}</p>
       ${folder ? '<a class="action" href="#library">Browse the library</a>' : ''}</div>`
     $('#results-label').innerHTML = active
