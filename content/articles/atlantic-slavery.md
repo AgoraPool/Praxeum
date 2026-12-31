@@ -1,0 +1,69 @@
+---
+title: "Did slavery finance Britain’s Industrial Revolution?"
+topic: Economics
+level: Intermediate
+kind: Explainer
+summary: "A Bristol cotton mill shows why the profits of slave voyages tell only part of the story."
+tags: [Slavery, Industrial Revolution, Britain, Eric Williams]
+notes: [historical-comparison, restitution, exploitation]
+related: [restitution, congo-concessions, india-industry, unequal-exchange]
+sources:
+  - author: "Eric Williams"
+    title: "Capitalism and Slavery"
+    year: "1944"
+    url: https://uncpress.org/book/9781469663685/capitalism-and-slavery/
+    note: "University of North Carolina Press, third edition (2021). The publisher’s account separates industrial finance from the later politics of abolition."
+  - author: "Olaudah Equiano"
+    title: "The Interesting Narrative of the Life of Olaudah Equiano, or Gustavus Vassa, the African"
+    year: "1789"
+    url: https://www.gutenberg.org/cache/epub/15399/pg15399-images.html
+    note: "Chapter II, the sale in Barbados. A first-person account of the separation of relatives."
+  - author: "Stanley L. Engerman"
+    title: "The Slave Trade and British Capital Formation in the Eighteenth Century: A Comment on the Williams Thesis"
+    year: "1972"
+    url: https://www.cambridge.org/core/services/aop-cambridge-core/content/view/D1227290775CAA84BB4C468412BB2B92/S0007680500028919a.pdf/the-slave-trade-and-british-capital-formation-in-the-eighteenth-century-a-comment-on-the-williams-thesis.pdf
+    note: "Business History Review 46(4), pp. 439–441, especially Table III and the assumptions about saving."
+  - author: "David Eltis and Stanley L. Engerman"
+    title: "The Importance of Slavery and the Slave Trade to Industrializing Britain"
+    year: "2000"
+    url: https://doi.org/10.1017/S0022050700024670
+    note: "Journal of Economic History 60(1), pp. 123–144. Abstract on Caribbean sugar and comparable domestic industries."
+  - author: "Tâmis Parron"
+    title: "Bringing Capital Back In: The Industrial Revolution and the Crisis of Slavery in the British Empire"
+    year: "2025"
+    url: https://doi.org/10.1017/S0165115325100053
+    note: "Itinerario 49(2), pp. 316–335. See the discussion of Caribbean trade and Cuban sugar exports around note 41."
+  - author: "Stephan Heblich, Stephen J. Redding and Hans-Joachim Voth"
+    title: "Slavery and the British Industrial Revolution"
+    year: "2022"
+    url: https://www.nber.org/system/files/working_papers/w30451/w30451.pdf
+    note: "NBER Working Paper 30451, August 2023 revision, pp. 3–5 and section on compensation records. The national income result is a model estimate."
+---
+
+Britain drew industrial capital, raw materials and customers from economies built on slavery. There is good reason to think this accelerated growth in some places. The harder claim is that Britain could never have industrialized without slavery. To establish it we would have to know what investors, workers and suppliers would otherwise have done.
+
+## Start with the partners in Bristol
+
+Of the fifteen founders of the firm that built Bristol’s Great Western Cotton Works, eight appear in records of compensation for slaveholders. Another was a slaveholder’s son. Suppose we could examine every subscription to the mill. We could learn who signed the cheques. We would still have to ask how much of each fortune came from slavery, and whether someone else would have put up the money. [6]
+
+Eric Williams argued in 1944 that fortunes from the Atlantic system helped finance banks and industry. His argument reaches beyond the earnings of shipowners. It includes planters who sold sugar, merchants who supplied them and the business that their purchases generated. His further claim about why Britain abolished slavery requires its own evidence. [1]
+
+## Which profits belong in the numerator?
+
+Stanley Engerman gave a deliberately generous estimate of profits from the traffic in enslaved people. For the period centered on 1770 his high figure came to about 0.54 percent of British national income. If annual investment were five percent of income and traders invested every penny of profit, that could finance almost eleven percent of investment. If traders saved at the national rate, the share would be about half of one percent. The saving assumption does a great deal of work. [3]
+
+David Eltis and Engerman widened the comparison. They treated the British Caribbean as part of the domestic economy and compared sugar’s value added and connections to other industries. They found little to distinguish sugar cultivation and the slave trade as unusually powerful engines of growth. A large bill for sugar imports can count the same value several times if we also count the sales of refiners and retailers. [4]
+
+## A mill needs cotton every week
+
+Even a mill financed entirely by local savings could depend on cheap cotton grown by enslaved workers. Tâmis Parron follows British industry across imperial borders. As Britain’s own Caribbean position weakened, slave production elsewhere expanded. Cuban sugar exports rose from 16,000 tons in 1790 to 500,000 in 1850. A study that stops at British plantations can miss a change of supplier. Those Cuban totals alone tell us little about the cost of switching to free labor. [5]
+
+Stephan Heblich and colleagues approach wealth through a grim accident of sailing. Adverse weather prolonged voyages and more captives died. Places linked to less successful traders accumulated less slaveholding wealth. The authors use that variation to study later manufacturing and find more cotton mills where slavery wealth was greater. Their working paper’s model estimates a 3.5 percent gain in national income, roughly a decade of growth at the time. [6]
+
+That comparison needs the voyage shocks to affect later industry through slaveholding wealth. If surviving a bad voyage also determined which families kept valuable shipping connections, the estimate could capture those networks too. And the model compares two paths to an income level. A delay of ten years would be economically substantial even if industrialization eventually proceeded. [6]
+
+## Whose prosperity counts?
+
+Olaudah Equiano describes relatives separated at a sale in Barbados. A British income account has no entry for the family’s loss. An anarcho-capitalist who rejects ownership of persons must also explain what a private court should do when a respectable firm’s assets can be traced to a theft. Would it hear descendants without a subscription, preserve plantation records and enforce a judgment against its largest client? [2]
+
+A family connection alone cannot establish a particular debt. But a theory that demands proof from the injured while letting beneficiaries control every record would protect the proceeds of coercion. How the mill got its capital matters even if another mill could have opened across the street.

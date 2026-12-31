@@ -24,12 +24,17 @@ export const claimCs: Record<string, string> = {
     'Tvrzení jsou parafráze. U každého rozboru najdete původní prameny.',
   'See the debate guide': 'Otevřít průvodce debatou',
   'Explore claims about socialism and the state': 'Prozkoumat tvrzení o socialismu a státu',
+  'Compare two studies': 'Porovnat dvě studie',
+  'What the evidence shows': 'Co ukazují důkazy',
+  'Peer-reviewed studies of historical claims about capitalism':
+    'Recenzované studie k historickým tvrzením o kapitalismu',
   'Source and limitations': 'Zdroj a meze důkazu',
 }
 function tr(en: string, cs: string) {
   claimCs[en] = cs
   return en
 }
+export const historyGroup = tr('Capitalism in history', 'Dějiny kapitalismu')
 export const groups = [
   tr('Marx’s theory', 'Marxova teorie'),
   tr('Soviet history', 'Sovětské dějiny'),
@@ -37,6 +42,7 @@ export const groups = [
   tr('Planning', 'Plánování'),
   tr('State power', 'Státní moc'),
   tr('Work & income', 'Práce a příjmy'),
+  historyGroup,
 ]
 const focusRecords: Record<string, string> = {
   'marx-value': 'marx-chinese-sectors',
@@ -59,6 +65,7 @@ function claim(
   aliases: string,
   record?: string,
   reply?: string,
+  compare?: string,
 ) {
   return {
     id,
@@ -70,9 +77,34 @@ function claim(
     question,
     aliases,
     record: record ?? focusRecords[id] ?? 'evidence-' + id,
+    comparison: compare ? { record: 'contrast-' + id, guide: compare } : undefined,
     featured: !record,
     reply,
   }
+}
+function historicalClaim(
+  id: string,
+  cover: string,
+  subject: string,
+  title: string,
+  defense: string,
+  question: string,
+  compare: string,
+  aliases: string,
+) {
+  return claim(
+    id,
+    groups.indexOf(historyGroup),
+    cover,
+    subject,
+    title,
+    defense,
+    question,
+    aliases,
+    undefined,
+    undefined,
+    compare,
+  )
 }
 export const claims = [
   claim(
@@ -522,6 +554,396 @@ export const claims = [
       'A transfer that covers bus fare can make a job feasible. A benefit withdrawn in full when earnings cross a threshold can make a shift cost money. A program average cannot settle the incentive facing a particular household at that threshold.',
       'Dávka na jízdné může umožnit nástup do práce. Pokud ale při překročení hranice výdělku zmizí celá dávka, může domácnost na směně prodělat. Průměr programu neurčuje motivaci konkrétní domácnosti na této hranici.',
     ),
+  ),
+  historicalClaim(
+    'atlantic-slavery',
+    'ownership',
+    tr('Britain · Atlantic slavery', 'Británie · Atlantické otroctví'),
+    tr(
+      'Britain’s industrial revolution depended on slavery',
+      'Britská průmyslová revoluce závisela na otroctví',
+    ),
+    tr(
+      'Slave labor supplied cotton at scale. Plantation markets bought manufactures, merchants invested profits at home and ports developed finance. Counting the slave traders’ profits alone misses those connections.',
+      'Otrocká práce dodávala bavlnu ve velkém. Plantáže nakupovaly průmyslové zboží, obchodníci investovali zisky doma a v přístavech se rozvíjely finanční služby. Pouhý součet zisků obchodníků s otroky tyto vazby přehlíží.',
+    ),
+    tr(
+      'Which input had no affordable substitute, and how long would replacing it have delayed industrialization?',
+      'Kterou surovinu nešlo za přijatelnou cenu nahradit a o kolik by hledání náhrady zpozdilo industrializaci?',
+    ),
+    tr(
+      'Trace how slave-grown inputs crossed empires, then compare the scale of these links with other industries.',
+      'Sledujte pohyb surovin z otrocké práce mezi říšemi a pak porovnejte rozsah těchto vazeb s jinými odvětvími.',
+    ),
+    'Williams thesis Eric Williams Marx primitive accumulation triangular trade sugar cotton industrial revolution původní akumulace otroci cukr bavlna plantáže',
+  ),
+  historicalClaim(
+    'congo-concessions',
+    'defense',
+    tr('Congo Free State · Rubber', 'Svobodný stát Kongo · Kaučuk'),
+    tr(
+      'The Congo shows what happens when firms control force',
+      'Kongo ukazuje následky soukromé kontroly nad ozbrojenou mocí',
+    ),
+    tr(
+      'A company paid for rubber could increase its take by coercing villagers. If its own guards imposed the quota, the people bearing the cost had no effective choice of protector.',
+      'Firma placená podle množství kaučuku mohla výnos zvýšit donucením vesničanů. Jestliže kvóty vymáhaly její vlastní stráže, lidé nesoucí náklady si nemohli účinně zvolit ochránce.',
+    ),
+    tr(
+      'Who could hear a complaint against the concession holder and enforce a ruling against its guards?',
+      'Kdo mohl projednat stížnost na držitele koncese a vymoci rozhodnutí proti jeho strážím?',
+    ),
+    tr(
+      'A border comparison tracks harm across generations. One concession’s production records help explain why extraction stopped.',
+      'Srovnání podél hranice sleduje újmu napříč generacemi. Záznamy o produkci jedné koncese pomáhají vysvětlit, proč se těžba zastavila.',
+    ),
+    'Leopold II Belgium colonialism ABIR private army corporate violence imperialism Belgie kolonialismus koncese soukromá armáda nucená práce',
+  ),
+  historicalClaim(
+    'india-industry',
+    'ip',
+    tr('India · Cotton textiles', 'Indie · Bavlněné tkaniny'),
+    tr(
+      'Britain destroyed Indian industry to sell its own cloth',
+      'Británie zničila indický průmysl, aby prodala vlastní látky',
+    ),
+    tr(
+      'Britain protected domestic producers and constrained Indian tariff policy. When Lancashire mills gained access to India, many artisans lost their livelihoods. Calling that outcome free trade assumes away empire.',
+      'Británie chránila domácí výrobce a omezovala indickou celní politiku. Když továrny v Lancashiru získaly přístup do Indie, mnozí řemeslníci přišli o živobytí. Označení výsledku za volný obchod pomíjí koloniální moc.',
+    ),
+    tr(
+      'Which decline began before British mills could undercut Indian producers on price?',
+      'Který úpadek začal dřív, než britské továrny dokázaly cenou porazit indické výrobce?',
+    ),
+    tr(
+      'Compare the timing of Indian supply shocks with the changing costs of labor and cotton in British mills.',
+      'Porovnejte načasování výpadků indické nabídky s vývojem nákladů britských továren na práci a bavlnu.',
+    ),
+    'deindustrialization hand spinning Raj colonialism Bengal textiles Lancashire tariffs East India Company kolonialismus cla deindustrializace britská nadvláda textil',
+  ),
+  historicalClaim(
+    'industrial-wages',
+    'ownership',
+    tr('Britain · Engels’s pause', 'Británie · Engelsova pauza'),
+    tr(
+      'Industrial growth left workers behind for decades',
+      'Průmyslový růst po desetiletí míjel dělníky',
+    ),
+    tr(
+      'Output per worker can rise while bread and rent absorb most of the pay increase. A family that works longer hours for a slightly better diet has a weak reason to celebrate aggregate growth.',
+      'Výroba na pracovníka může růst, i když zdražení chleba a nájmu pohltí většinu přírůstku mzdy. Rodina, která déle pracuje za trochu lepší stravu, má malý důvod oslavovat celkový růst.',
+    ),
+    tr(
+      'Did pay buy more for a family, and did labor receive a larger share of what factories produced?',
+      'Mohla si rodina za mzdu více koupit a dostala práce větší díl hodnoty tovární výroby?',
+    ),
+    tr(
+      'A household budget uses consumer prices. Labor’s share depends on what producers receive for output.',
+      'Rozpočet domácnosti vychází ze spotřebitelských cen. Podíl práce závisí na cenách, které za svou produkci dostanou výrobci.',
+    ),
+    'industrial revolution living standards Friedrich Engels wage stagnation immiseration Feinstein Crafts průmyslová revoluce mzdy zbídačování životní úroveň',
+  ),
+  historicalClaim(
+    'factory-childhood',
+    'public-goods',
+    tr('Britain & the US · Child labor', 'Británie a USA · Dětská práce'),
+    tr('Only regulation got children out of factories', 'Teprve regulace dostala děti z továren'),
+    tr(
+      'A family may need a child’s earnings when every other family sends children to work. A common rule can change hiring practices across an entire market and open time for schooling.',
+      'Rodina může potřebovat výdělek dítěte, když i všechny ostatní rodiny posílají děti pracovat. Společné pravidlo může změnit najímání v celém odvětví a uvolnit čas na školu.',
+    ),
+    tr(
+      'Where did displaced children go, and what happened to family income after a ban?',
+      'Kam odešly děti, které přišly o práci, a co se po zákazu stalo s příjmem rodiny?',
+    ),
+    tr(
+      'One study checks who disappeared from the census. The other asks why employers stopped hiring children in a different industry.',
+      'Jedna studie ověřuje, kdo vypadl ze sčítání lidu. Druhá zkoumá, proč zaměstnavatelé v jiném odvětví přestali najímat děti.',
+    ),
+    'child labour industrial revolution Factory Acts England canneries ban Dickens dětská práce zákaz továrny děti konzervárny',
+  ),
+  historicalClaim(
+    'irish-famine',
+    'roads',
+    tr('Ireland · 1840s', 'Irsko · 40. léta 19. století'),
+    tr(
+      'Laissez-faire let Ireland starve while food left its ports',
+      'Laissez-faire nechalo Irsko hladovět při vývozu potravin',
+    ),
+    tr(
+      'Potato blight destroyed the poor’s staple food. Other food could go to paying customers abroad while relief wages lagged behind its price. The people with the greatest need could make the weakest bids.',
+      'Plíseň zničila základní potravinu chudých. Jiné potraviny mohly jít za platícími zákazníky do ciziny, zatímco mzdy z podpůrných prací zaostávaly za cenami. Nejpotřebnější mohli nabídnout nejméně.',
+    ),
+    tr(
+      'How quickly would extra food have reached households unable to pay for either a meal or a passage out?',
+      'Jak rychle by se další potraviny dostaly k rodinám, které neměly ani na jídlo, ani na cestu pryč?',
+    ),
+    tr(
+      'Compare purchasing power during relief works with the ability of families in different counties to emigrate.',
+      'Porovnejte kupní sílu při podpůrných pracích s možností rodin v různých hrabstvích vystěhovat se.',
+    ),
+    'Irish famine potato blight Great Hunger 1847 exports British rule Trevelyan Corn Laws irský hladomor brambory vývoz hlad',
+  ),
+  historicalClaim(
+    'bengal-famine',
+    'public-goods',
+    tr('Bengal · 1943', 'Bengálsko · 1943'),
+    tr(
+      'Market prices rationed food away from starving Bengalis',
+      'Tržní ceny připravily hladovějící Bengálce o jídlo',
+    ),
+    tr(
+      'War spending boosted some incomes while rice prices outran the earnings of vulnerable workers. If purchases determine access to food, a shift in purchasing power can kill even without a nationwide crop collapse.',
+      'Válečné výdaje někomu zvýšily příjem, ale ceny rýže rostly rychleji než výdělky zranitelných pracovníků. Rozhoduje-li o přístupu k jídlu možnost nákupu, přesun kupní síly může zabíjet i bez celostátní neúrody.',
+    ),
+    tr(
+      'How much rice could a laborer buy, and how much could actually reach that district?',
+      'Kolik rýže si mohl koupit nádeník a kolik se jí do daného okresu skutečně mohlo dostat?',
+    ),
+    tr(
+      'Soil moisture tests the drought hypothesis. Reconstructing rice availability also requires stocks, crop losses and trade.',
+      'Půdní vlhkost umožňuje ověřit hypotézu o suchu. Odhad dostupnosti rýže vyžaduje také údaje o zásobách, ztrátách úrody a obchodu.',
+    ),
+    'Bengal famine India Churchill Amartya Sen Bowbrick entitlements imperialism British empire bengálský hladomor Indie Churchill kolonie rýže',
+  ),
+  historicalClaim(
+    'business-hitler',
+    'courts',
+    tr('Germany · 1933', 'Německo · 1933'),
+    tr('Big business put Hitler in power', 'Velký kapitál dostal Hitlera k moci'),
+    tr(
+      'Industrialists could finance the destruction of independent labor organizations and gain from access to the regime. Preserving private industrial ownership gave them something worth defending even under political direction.',
+      'Průmyslníci mohli financovat likvidaci nezávislých dělnických organizací a těžit z přístupu k režimu. Zachování soukromého vlastnictví v průmyslu jim dávalo důvod režim podporovat i při politickém řízení.',
+    ),
+    tr(
+      'What evidence predates the appointment, and what explains the consolidation of power afterward?',
+      'Které doklady předcházejí jmenování a které vysvětlují následné upevnění moci?',
+    ),
+    tr(
+      'Share prices measure expected gains from political ties. Radio coverage offers a different way to study how popular support changed.',
+      'Ceny akcií měří očekávané přínosy politických vazeb. Dosah rozhlasu umožňuje jinak zkoumat změny podpory mezi voliči.',
+    ),
+    'Nazi Nazism fascism finance capital Dimitrov Reichstag industrialists Krupp Hitler capitalism fašismus nacismus nacisté Německo Hitler průmyslníci',
+  ),
+  historicalClaim(
+    'capital-coups',
+    'defense',
+    tr('Guatemala & Chile · CIA', 'Guatemala a Chile · CIA'),
+    tr(
+      'US corporations drove Cold War coups',
+      'Americké korporace stály za převraty studené války',
+    ),
+    tr(
+      'A plantation owner cannot move the land when reform threatens profits. Firms with political access can shift the cost of protecting their investments onto taxpayers and people living abroad.',
+      'Majitel plantáže nemůže přemístit půdu, když reforma ohrozí zisky. Firmy s politickými kontakty mohou přenést náklady ochrany investic na daňové poplatníky a lidi v zahraničí.',
+    ),
+    tr(
+      'Where did Washington decline to intervene despite large investments at risk?',
+      'Kde Washington odmítl zasáhnout i přes ohrožení rozsáhlých investic?',
+    ),
+    tr(
+      'Compare what investors expected at secret decisions with which suppliers actually gained orders later.',
+      'Porovnejte očekávání investorů v době tajných rozhodnutí se skutečnými zakázkami, které dodavatelé získali později.',
+    ),
+    'United Fruit Árbenz Allende Nixon PBSUCCESS coup imperialism Lenin banana republic 1954 1973 Guatemala Chile převrat imperialismus banánová republika',
+  ),
+  historicalClaim(
+    'redlining',
+    'restitution',
+    tr('United States · Redlining', 'USA · Úvěrová diskriminace'),
+    tr(
+      'Housing markets reproduced racial inequality',
+      'Trhy s bydlením reprodukovaly rasovou nerovnost',
+    ),
+    tr(
+      'Lenders value homes partly by what future buyers can borrow. When exclusion depresses resale values, even lenders without racial prejudice can have a financial incentive to reproduce it.',
+      'Věřitelé oceňují domy i podle toho, kolik si budou moci půjčit budoucí kupci. Pokud vylučování zájemců sráží prodejní ceny, mohou mít i věřitelé bez rasových předsudků finanční důvod v něm pokračovat.',
+    ),
+    tr(
+      'Would another lender enter if most potential buyers still could not finance a purchase on that street?',
+      'Vstoupil by další věřitel, kdyby většina možných kupců v té ulici dál nemohla nákup financovat?',
+    ),
+    tr(
+      'Distinguish why an area received a poor grade from what that grade did to the neighborhood afterward.',
+      'Rozlište důvody špatného hodnocení oblasti od jeho pozdějších dopadů na čtvrť.',
+    ),
+    'HOLC FHA Black racial capitalism wealth gap segregation redlining lending covenants mortgages Shelley USA rasismus rasová diskriminace segregace bydlení hypotéky',
+  ),
+  historicalClaim(
+    'depression-slump',
+    'cycle',
+    tr('United States · 1929–33', 'USA · 1929–1933'),
+    tr(
+      'The Great Depression exposed a crisis of overproduction',
+      'Velká hospodářská krize odhalila krizi z nadvýroby',
+    ),
+    tr(
+      'Firms cut jobs when sales fall. A single firm saves wages, but widespread cuts destroy customers’ purchasing power and leave usable factories idle alongside unmet human needs.',
+      'Při poklesu tržeb firmy propouštějí. Jedna firma ušetří na mzdách, ale plošné škrty ničí kupní sílu zákazníků. Vedle nenaplněných potřeb lidí stojí nevyužité továrny.',
+    ),
+    tr(
+      'Why did otherwise similar banking districts experience different depths of collapse?',
+      'Proč se jinak podobné bankovní oblasti lišily hloubkou propadu?',
+    ),
+    tr(
+      'The first paper examines why durable purchases collapsed. The second asks how emergency lending affected the subsequent banking panic.',
+      'První práce zkoumá propad nákupů zboží dlouhodobé spotřeby. Druhá sleduje vliv nouzových úvěrů na následnou bankovní paniku.',
+    ),
+    'Great Depression Wall Street crash Marx Keynes 1929 underconsumption demand bank runs Mississippi New Deal krach burzy hospodářská krize nadvýroba podspotřeba',
+  ),
+  historicalClaim(
+    'mortgage-crisis',
+    'cycle',
+    tr('US mortgages · 2008', 'Americké hypotéky · 2008'),
+    tr(
+      'Selling mortgages rewarded reckless lending',
+      'Prodej hypoték odměňoval nezodpovědné úvěrování',
+    ),
+    tr(
+      'An originator earns a fee today while distant investors bear tomorrow’s defaults. If investors cannot see screening effort, volume can pay better than a careful check of a borrower’s income.',
+      'Poskytovatel úvěru získá poplatek hned, zatímco vzdálení investoři ponesou budoucí ztráty z nesplácení. Nevidí-li investoři důkladnost prověřování, může objem vynášet víc než pečlivá kontrola příjmu žadatele.',
+    ),
+    tr(
+      'Did the probability of selling a loan change at the very score where defaults jumped?',
+      'Změnila se pravděpodobnost prodeje úvěru právě při skóre, kde skokově vzrostlo nesplácení?',
+    ),
+    tr(
+      'Both papers examine credit score thresholds. The dispute is whether crossing one changes loan sales independently of screening rules.',
+      'Obě práce zkoumají prahy úvěrového skóre. Spor se vede o to, zda překročení prahu mění prodej úvěrů nezávisle na pravidlech prověřování.',
+    ),
+    '2008 GFC housing crash subprime FICO 620 financial crisis securitization Lehman financialization velká recese finanční krize hypotéky sekuritizace',
+  ),
+  historicalClaim(
+    'chile-reforms',
+    'courts',
+    tr('Chile · Pinochet', 'Chile · Pinochetův režim'),
+    tr(
+      'Chile’s market reforms relied on dictatorship',
+      'Chilské tržní reformy závisely na diktatuře',
+    ),
+    tr(
+      'Repression weakens the ability of workers to resist concentrated losses. If defenders credit the reforms with later gains, they must also count the transition, the banking crisis and who bore the costs.',
+      'Represe oslabují schopnost pracujících bránit se ztrátám soustředěným na ně samotné. Připisují-li obhájci reformám pozdější zisky, musí započíst i přechod, bankovní krizi a rozložení nákladů.',
+    ),
+    tr(
+      'Which reform required repression, and which gains persisted under elected governments?',
+      'Která reforma vyžadovala represe a které přínosy přetrvaly za zvolených vlád?',
+    ),
+    tr(
+      'Productivity in manufacturing plants and national income relative to a comparison economy can move in opposite directions.',
+      'Produktivita průmyslových závodů a národní příjem vůči srovnávací ekonomice se mohou pohybovat opačným směrem.',
+    ),
+    'Pinochet Chile miracle Milton Friedman Chicago Boys Allende 1973 neoliberalism shock doctrine dictatorship chilský zázrak diktatura neoliberalismus represe',
+  ),
+  historicalClaim(
+    'russian-privatization',
+    'ownership',
+    tr('Russia · 1990s', 'Rusko · 90. léta'),
+    tr(
+      'Shock privatization cost lives in Russia',
+      'Šoková privatizace v Rusku stála lidské životy',
+    ),
+    tr(
+      'A town’s largest employer often organized much of its social support. Abrupt ownership changes could destroy income, services and status simultaneously. A national average can conceal severe local harm.',
+      'Největší zaměstnavatel ve městě často zajišťoval velkou část sociálních služeb. Náhlá změna vlastníka mohla lidi připravit najednou o příjem, služby i postavení. Celostátní průměr může místní škody skrýt.',
+    ),
+    tr(
+      'How would mortality have changed under slower sales with the same end to alcohol controls?',
+      'Jak by se vyvíjela úmrtnost při pomalejším prodeji podniků a stejném ukončení omezení alkoholu?',
+    ),
+    tr(
+      'The town comparison varies the speed of privatization. The regional comparison varies exposure to an earlier anti-alcohol campaign.',
+      'Srovnání měst pracuje s rychlostí privatizace. Srovnání regionů s mírou působení dřívější protialkoholní kampaně.',
+    ),
+    'shock therapy Yeltsin Gorbachev Russia transition deaths mortality oligarchs post Soviet šoková terapie privatizace Jelcin Gorbačov oligarchové úmrtnost',
+  ),
+  historicalClaim(
+    'unequal-exchange',
+    'walmart',
+    tr('Global trade · Labor flows', 'Světový obchod · Toky práce'),
+    tr(
+      'Rich countries live off the South’s underpaid labor',
+      'Bohaté země žijí z nedostatečně placené práce Jihu',
+    ),
+    tr(
+      'A product can pass through several countries while the people making it receive a small share of the sale price. Exclusive access to customers and weak bargaining power can sustain unequal terms even when workers choose to export.',
+      'Výrobek může projít několika zeměmi, zatímco jeho výrobci dostanou malý díl prodejní ceny. Výhradní přístup k zákazníkům a slabá vyjednávací pozice mohou udržet nerovné podmínky, i když se pracovníci pro vývoz rozhodnou sami.',
+    ),
+    tr(
+      'What would producers earn with several competing buyers, and what would they earn without export access?',
+      'Kolik by výrobci vydělali při soutěži několika odběratelů a kolik bez možnosti vyvážet?',
+    ),
+    tr(
+      'Pricing international labor flows at Northern wages and giving Egyptian rug producers export orders answer different questions about the gains from trade.',
+      'Ocenění mezinárodních toků práce mzdami Severu a přidělení vývozních zakázek egyptským výrobcům koberců odpovídají na různé otázky o výhodách obchodu.',
+    ),
+    'Jason Hickel unequal exchange Emmanuel dependency Prebisch imperialism Global South exploitation 826 billion nerovná směna globální jih vykořisťování závislost',
+  ),
+  historicalClaim(
+    'poverty-counts',
+    'evidence',
+    tr('Global poverty · Long run', 'Světová chudoba · Dlouhé období'),
+    tr(
+      'Capitalism created the poverty it claims to have cured',
+      'Kapitalismus vytvořil chudobu, jejíž odstranění si připisuje',
+    ),
+    tr(
+      'A household that loses common land may earn more cash yet eat less. Applying modern money thresholds to subsistence economies can make the shift to paid work look like progress by construction.',
+      'Domácnost, která ztratí přístup k obecní půdě, může získat víc peněz a přitom méně jíst. Použití dnešních peněžních hranic na samozásobitelské hospodářství může vykázat přechod k námezdní práci jako pokrok už ze samotné definice.',
+    ),
+    tr(
+      'Do wages, nutrition and survival tell the same story for the same people over the same period?',
+      'Ukazují mzdy, výživa a přežití stejný vývoj pro stejné lidi ve stejném období?',
+    ),
+    tr(
+      'Compare historical wages and health with later household surveys. They cover different populations and centuries.',
+      'Porovnejte historické mzdy a zdraví s pozdějšími průzkumy domácností. Zahrnují různé populace a různá staletí.',
+    ),
+    'Marx Jason Hickel Sullivan extreme poverty 1820 World Bank Ravallion enclosure capitalism global poverty chudoba extrémní chudoba ohrazování světová banka',
+  ),
+  historicalClaim(
+    'wealth-dynasties',
+    'taxation',
+    tr('Piketty · Inheritance', 'Piketty · Dědictví'),
+    tr(
+      'When returns beat growth, dynasties take over',
+      'Když výnosy předčí růst, převládnou majetkové dynastie',
+    ),
+    tr(
+      'Large fortunes let families reinvest much of their income, ride out losses and finance their children’s ventures. When existing wealth grows faster than wages, years of saving may never close the gap.',
+      'Velká jmění umožňují rodinám reinvestovat značnou část příjmu, překonat ztráty a financovat podnikání dětí. Pokud stávající majetek roste rychleji než mzdy, nemusí rozdíl smazat ani dlouholeté spoření.',
+    ),
+    tr(
+      'How much of the return is reinvested, and do the same families remain at the top after inheritance?',
+      'Jaká část výnosu se reinvestuje a zůstávají po předání dědictví na vrcholu stejné rodiny?',
+    ),
+    tr(
+      'National balance sheets measure total wealth relative to income. Tax records help estimate who owns that wealth.',
+      'Národní rozvahy měří celkové bohatství vůči příjmu. Daňové záznamy pomáhají odhadnout, komu toto bohatství patří.',
+    ),
+    'Thomas Piketty r > g r>g Capital twenty first century Zucman inequality top 1 percent wealth concentration dědictví majetková nerovnost koncentrace bohatství',
+  ),
+  historicalClaim(
+    'carbon-growth',
+    'pollution',
+    tr('Climate · Growth', 'Klima · Růst'),
+    tr(
+      'Capitalism cannot grow within the carbon budget',
+      'Kapitalismus nemůže růst v mezích uhlíkového rozpočtu',
+    ),
+    tr(
+      'Firms face pressure to expand and reinvest. Efficiency can lower prices and stimulate new demand, while rich countries can shift emissions abroad. Even genuine cuts may arrive too slowly for a finite budget.',
+      'Firmy čelí tlaku na růst a nové investice. Vyšší účinnost může snížit ceny a podnítit další poptávku, zatímco bohaté země mohou emise přesunout za hranice. I skutečné snížení může být pro omezený rozpočet příliš pomalé.',
+    ),
+    tr(
+      'Do emissions fall fast enough after including imports, and whose share of the global budget is assumed?',
+      'Klesají emise po započtení dovozu dost rychle a jaký podíl světového rozpočtu komu připisujeme?',
+    ),
+    tr(
+      'One paper explains observed declines. The other compares their pace in a different sample with a proposed distribution of the remaining budget.',
+      'Jedna práce vysvětluje pozorované poklesy. Druhá u jiného vzorku porovnává tempo poklesu s navrženým rozdělením zbývajícího rozpočtu.',
+    ),
+    'degrowth eco socialism Hickel green growth decoupling Paris climate change CO2 fossil fuels metabolic rift nerůst zelený růst klima emise uhlík Paříž',
   ),
 ]
 export type Claim = (typeof claims)[number]

@@ -1,0 +1,62 @@
+---
+title: "Does the global North take more work than it gives back?"
+topic: Economics
+level: Advanced
+kind: Explainer
+summary: "What 826 billion hours in trade tell us about bargaining power and the price of an Egyptian rug."
+tags: [Unequal exchange, Dependency theory, Global South, Labor hours]
+notes: [exploitation, trade-shock, inequality, factory-wages]
+related: [india-industry, trade-adjustment, marx-value, scarcity-rents]
+sources:
+  - author: "Raúl Prebisch"
+    title: "The Economic Development of Latin America and Its Principal Problems"
+    year: "1950"
+    url: https://repositorio.cepal.org/bitstreams/08ac817a-864c-4df6-961c-7745a3b2fae9/download
+    note: "United Nations, E/CN.12/89/Rev.1, pp. 8–9, Table 1 and the warning about quality changes in manufactured goods."
+  - author: "Jason Hickel, Morena Hanbury Lemos and Felix Barbour"
+    title: "Unequal exchange of labour in the world economy"
+    year: "2024"
+    url: https://www.nature.com/articles/s41467-024-49687-y
+    note: "Nature Communications 15, article 6298. Figures 3–4 and 6, discussion of productivity, and methods on EXIOBASE and regional groupings."
+  - author: "Christian Dorninger, Alf Hornborg, David J. Abson, Henrik von Wehrden, Anke Schaffartzik, Stefan Giljum, John-Oliver Engler, Robert L. Feller, Klaus Hubacek and Hanspeter Wieland"
+    title: "Global patterns of ecologically unequal exchange: Implications for sustainability in the 21st century"
+    year: "2021"
+    url: https://ideas.repec.org/a/eee/ecolec/v179y2021ics0921800920300938.html
+    note: "Ecological Economics 179, article 106824, abstract on materials, energy, land and labor from 1990 to 2015."
+  - author: "David Atkin, Amit K. Khandelwal and Adam Osman"
+    title: "Exporting and Firm Performance: Evidence from a Randomized Experiment"
+    year: "2017"
+    url: https://ideas.repec.org/a/oup/qjecon/v132y2017i2p551-615..html
+    note: "Quarterly Journal of Economics 132(2), pp. 551–615, abstract on reported profits and the test using identical rug specifications."
+  - author: "David Atkin, Amit K. Khandelwal and Adam Osman"
+    title: "Exporting and Firm Performance: Evidence from a Randomized Trial"
+    year: "2014"
+    url: https://www.nber.org/system/files/working_papers/w20690/w20690.pdf
+    note: "NBER Working Paper 20690, pp. 1–2. Earlier account of the order offers and recruitment in Fowa, Egypt."
+---
+
+Yes, by an important measure. Goods and services consumed in wealthy countries embody far more Southern labor than flows in reverse. Valuing those hours at Northern wages gives a striking replacement cost. To estimate what a worker has lost, we also need a realistic alternative to the terms that worker faced.
+
+## What can an exporter buy?
+
+In 1950 Raúl Prebisch asked whether producers of primary commodities shared in the gains from industrial progress. His price series put the manufactures obtainable for a fixed quantity of primary goods at 100 in 1876–80 and 62 in 1931–35. He also noted that the index missed improvements in the quality of manufactures. A better tractor might plow twice the land even as the price of tractors rises relative to coffee. [1]
+
+The strongest dependency argument is about power over the alternatives. A brand that can shift orders across borders can demand concessions from suppliers tied to one building and one loan. Each supplier may prefer the contract to an idle workshop. All might nevertheless earn more if they could negotiate together or reach customers directly. Observing a signature settles neither possibility. [2]
+
+## Count the work behind the sale
+
+A Czech household buys a rug woven in Egypt. The final price conceals spinning, transport and the work of supplying fuel. Jason Hickel, Morena Hanbury Lemos and Felix Barbour use international input and output tables to follow those requirements back through suppliers. Their North includes Czechia. They subtract Northern hours serving Southern demand from Southern hours serving Northern demand. The estimated balance in 2021 was 826 billion hours. [2]
+
+The imbalance extends across skill levels and sectors. Simply assuming Southern workers do less skilled jobs misses this result. The authors also warn that their EXIOBASE data use projections from 2011 onward. Estimated hours depend on how industries and countries are grouped. A separate study by Christian Dorninger and colleagues traces materials, energy, land and labor over 1990–2015. High-income countries generated eleven times as much value added per ton of raw material embodied in exports as the lowest-income group. [2, 3]
+
+## Who owes €16.9 trillion?
+
+Hickel and colleagues price the net hours at Northern wages for each skill level. Their €16.9 trillion answers what it would cost to pay Northern workers for that many hours in 2021. Imagine ten hours paid at €3 each in one place and €20 in another. Domestic replacement at the second wage costs €200. The wage gap is €170. If the best feasible alternative locally pays €5 per hour for the same work, the gap to that alternative is €20. These are three different amounts. [2]
+
+Even the €5 option might reflect exclusion from better markets. A convincing estimate of abuse would ask what happens when another buyer enters, a migration restriction ends or workers can organize safely. Valuing productivity by sales per hour risks assuming away the question if a powerful buyer already dictates the sales price. [2]
+
+## Try changing the orders
+
+In Fowa, Egypt, researchers randomly offered some small rug producers access to export orders. The firms offered access reported 16–26 percent higher profits than controls. Their output per hour fell as quality improved. When producers were asked to make the same domestic rug with the same equipment and inputs, those offered export opportunities achieved better quality in similar time. The researchers also traced feedback from buyers. [4, 5]
+
+A rug can add Southern hours to the measured imbalance while improving its maker’s prospects. The experiment leaves open how profits were shared with employees and how much more producers might have earned with competing buyers. An anarcho-capitalist proposal should specify whether workers can leave without losing housing, challenge an exclusive contract and recover damages for polluted water. A cheaper rug is a poor defense if the savings come from silencing those claims.

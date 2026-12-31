@@ -48,6 +48,9 @@
   border-block: 1px solid var(--border);
   flex-wrap: wrap;
 }
+.claim-groups select {
+  display: none;
+}
 .claim-groups button {
   position: relative;
   font-size: 14px;
@@ -246,6 +249,14 @@
 .claim-source div {
   padding: 2px 0 18px;
 }
+.claim-study + .claim-study {
+  padding-top: 20px;
+  border-top: 1px solid var(--line);
+}
+#claim-detail .claim-source .claim-compare {
+  font: 480 20px/1.35 var(--serif);
+  margin-bottom: 20px;
+}
 .claim-source a,
 .claim-empty button {
   font-size: 15px;
@@ -254,6 +265,18 @@
 }
 .claim-source svg {
   vertical-align: middle;
+}
+.claim-study a {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  max-width: 100%;
+}
+.claim-study a svg {
+  flex: none;
+}
+.claim-study p + p {
+  color: var(--muted);
 }
 .claim-source a:hover,
 .claim-empty button:hover {
@@ -304,7 +327,16 @@
     padding: 4px 0;
   }
   .claim-groups button {
-    min-height: 34px;
+    display: none;
+  }
+  .claim-groups select {
+    display: block;
+    width: 100%;
+    min-height: 40px;
+    background: transparent;
+    border: 0;
+    color: var(--accent);
+    font: 550 16px var(--sans);
   }
   .claim-columns aside {
     position: static;

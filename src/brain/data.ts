@@ -1,3 +1,7 @@
+import { empireEvidence } from './empireEvidence.ts'
+import { hungerEvidence } from './hungerEvidence.ts'
+import { crisesEvidence } from './crisesEvidence.ts'
+import { historyEvidence } from './historyEvidence.ts'
 import { reformEvidence } from './reformEvidence.ts'
 import { stateEvidence } from './stateEvidence.ts'
 import { marxEvidence } from './marxEvidence.ts'
@@ -159,6 +163,10 @@ export const evidence = [
   ...marketCaseEvidence,
   ...laborEvidence,
   ...ethicsEvidence,
+  ...empireEvidence,
+  ...hungerEvidence,
+  ...crisesEvidence,
+  ...historyEvidence,
   ...reformEvidence,
   ...stateEvidence,
   ...marxEvidence,

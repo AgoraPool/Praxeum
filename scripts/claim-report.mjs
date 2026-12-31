@@ -9,12 +9,13 @@ export function claimReport(app = 'http://localhost:3000/') {
   const number = (i) => String(i + 1).padStart(2, '0')
   const lines = [
     '# Socialism & the state · Socialismus a stát',
-    'The headings paraphrase positions in debates. Each reply addresses a particular inference. The source underneath tests one part of the argument. Open the full reading for competing accounts, methods and additional references.',
-    'Nadpisy shrnují postoje v debatách vlastními slovy. Každá odpověď zkoumá konkrétní úsudek. Uvedený pramen se týká jedné části argumentu. Celý rozbor nabízí i odlišné výklady, metodiku a další zdroje.',
+    'The headings paraphrase positions in debates. Each reply addresses a particular inference. The history cases pair peer-reviewed studies. Some findings rely on published abstracts. Open the full readings for methods, competing accounts and additional references.',
+    'Nadpisy shrnují postoje v debatách vlastními slovy. Každá odpověď zkoumá konkrétní úsudek. V dějinných případech porovnáváme dvojice recenzovaných studií. Některá zjištění vycházejí ze zveřejněných abstraktů. Celé rozbory nabízejí metodiku, odlišné výklady a další zdroje.',
     app.startsWith('http')
       ? 'App links work with Praxeum running locally on port 3000. · Odkazy do aplikace fungují při místním spuštění na portu 3000.'
       : 'Keep Praxeum.html beside this guide to open the full readings. · Pro otevření celých článků ponechte soubor Praxeum.html ve stejné složce.',
     '[Debate guide · Průvodce debatou](' + app + '#claims)',
+    '[Capitalism in history · Dějiny kapitalismu](' + app + '#claims/history)',
     claims
       .map((c, i) => `- ${number(i)} · [${c.title} / ${cs(c.title)}](#case-${c.id})`)
       .join('\n'),
@@ -22,7 +23,14 @@ export function claimReport(app = 'http://localhost:3000/') {
   claims.forEach((c, i) => {
     const a = articles.find((a) => a.id === c.id)
     const e = evidence.find((e) => e.id === c.record)
-    const s = a.sources.find((s) => s.url === e.url)
+    const studies = [e]
+    if (c.comparison) studies.push(evidence.find((e) => e.id === c.comparison.record))
+    function findings(tr) {
+      return [
+        ...(c.comparison ? [tr(c.comparison.guide)] : []),
+        ...studies.map((r) => `**${tr(r.title)}** · ${tr(r.finding)} ${tr(r.limit)}`),
+      ].join('\n\n')
+    }
     const reply = c.reply ?? a.answer
     lines.push(
       `<a id="case-${c.id}"></a>`,
@@ -31,16 +39,22 @@ export function claimReport(app = 'http://localhost:3000/') {
       `**The strongest case**\n\n${c.defense}`,
       `**Reply**\n\n${reply}`,
       `> ${c.question}`,
-      `**Evidence and limits**\n\n${e.finding} ${e.limit}`,
+      `**Evidence and limits**\n\n${findings((s) => s)}`,
       `### ${cs(c.title)}`,
       `*${cs(c.group)} · ${cs(c.subject) ?? c.subject}*`,
       `**Nejsilnější obhajoba**\n\n${cs(c.defense)}`,
       `**Odpověď**\n\n${cs(reply)}`,
       `> ${cs(c.question)}`,
-      `**Doklady a jejich meze**\n\n${cs(e.finding)} ${cs(e.limit)}`,
-      `**Source · Pramen**\n\n${e.author} (${e.year}). [${s.title}](<${e.url}>)`,
-      `${e.locator} / ${cs(e.locator)}`,
-      `[Debate · Debata](${app}#claims/${c.id}) · [Full reading · Celý rozbor](${app}#read/${c.id}) · [Evidence · Doklady](${app}#archive/${e.id})`,
+      `**Doklady a jejich meze**\n\n${findings(cs)}`,
+      '**Sources · Prameny**',
+      ...studies.flatMap((r) => {
+        const s = a.sources.find((s) => s.url === r.url)
+        return [
+          `${r.author} (${r.year}). [${s.title}](<${r.url}>)`,
+          `${r.locator} / ${cs(r.locator)} · [Evidence · Doklady](${app}#archive/${r.id})`,
+        ]
+      }),
+      `[Debate · Debata](${app}#claims/${c.id}) · [Full reading · Celý rozbor](${app}#read/${c.id})`,
     )
   })
   return lines.join('\n\n') + '\n'

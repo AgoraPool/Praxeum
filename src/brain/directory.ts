@@ -6,7 +6,7 @@ import { critiqueById, notes, evidence, noteFields } from './data'
 import { articles, catalog, entryUrl, refreshCatalog } from '../library/catalog'
 import { bookRows, bookName } from './bookData'
 import { debates } from './debates'
-import { claims, claimKeywords } from './claimData'
+import { claims, claimKeywords, historyGroup } from './claimData'
 
 export function entries() {
   refreshCatalog()
@@ -17,6 +17,13 @@ export function entries() {
       kind: 'Index',
       tags: 'debate guide Marxist socialist statist objections rebuttals debunk socialism socialismus marxismus etatismus námitky kritika',
       body: 'Claims are paraphrases. Follow each argument to the original sources.',
+    },
+    {
+      title: historyGroup,
+      url: '#claims/history',
+      kind: 'Index',
+      tags: 'historical critiques of capitalism socialism Marxist debate evidence dějiny kapitalismu historická kritika kapitalismu marxismus',
+      body: 'Peer-reviewed studies of historical claims about capitalism',
     },
     {
       title: 'Common critiques',

@@ -1,12 +1,14 @@
 # Socialism & the state · Socialismus a stát
 
-The headings paraphrase positions in debates. Each reply addresses a particular inference. The source underneath tests one part of the argument. Open the full reading for competing accounts, methods and additional references.
+The headings paraphrase positions in debates. Each reply addresses a particular inference. The history cases pair peer-reviewed studies. Some findings rely on published abstracts. Open the full readings for methods, competing accounts and additional references.
 
-Nadpisy shrnují postoje v debatách vlastními slovy. Každá odpověď zkoumá konkrétní úsudek. Uvedený pramen se týká jedné části argumentu. Celý rozbor nabízí i odlišné výklady, metodiku a další zdroje.
+Nadpisy shrnují postoje v debatách vlastními slovy. Každá odpověď zkoumá konkrétní úsudek. V dějinných případech porovnáváme dvojice recenzovaných studií. Některá zjištění vycházejí ze zveřejněných abstraktů. Celé rozbory nabízejí metodiku, odlišné výklady a další zdroje.
 
 App links work with Praxeum running locally on port 3000. · Odkazy do aplikace fungují při místním spuštění na portu 3000.
 
 [Debate guide · Průvodce debatou](http://localhost:3000/#claims)
+
+[Capitalism in history · Dějiny kapitalismu](http://localhost:3000/#claims/history)
 
 - 01 · [Profit is theft from workers / Zisk je krádež na pracujících](#case-marx-value)
 - 02 · [Wage labor requires dispossession / Námezdní práce se neobejde bez vyvlastnění](#case-marx-history)
@@ -33,6 +35,24 @@ App links work with Praxeum running locally on port 3000. · Odkazy do aplikace 
 - 23 · [Competition inevitably ends in monopoly / Konkurence nevyhnutelně končí monopolem](#case-market-power)
 - 24 · [Raising the wage floor costs no jobs / Zvýšení minimální mzdy nestojí žádná místa](#case-wage-floor)
 - 25 · [Cash benefits never discourage work / Peněžní dávky nikdy nesnižují motivaci pracovat](#case-income-security)
+- 26 · [Britain’s industrial revolution depended on slavery / Britská průmyslová revoluce závisela na otroctví](#case-atlantic-slavery)
+- 27 · [The Congo shows what happens when firms control force / Kongo ukazuje následky soukromé kontroly nad ozbrojenou mocí](#case-congo-concessions)
+- 28 · [Britain destroyed Indian industry to sell its own cloth / Británie zničila indický průmysl, aby prodala vlastní látky](#case-india-industry)
+- 29 · [Industrial growth left workers behind for decades / Průmyslový růst po desetiletí míjel dělníky](#case-industrial-wages)
+- 30 · [Only regulation got children out of factories / Teprve regulace dostala děti z továren](#case-factory-childhood)
+- 31 · [Laissez-faire let Ireland starve while food left its ports / Laissez-faire nechalo Irsko hladovět při vývozu potravin](#case-irish-famine)
+- 32 · [Market prices rationed food away from starving Bengalis / Tržní ceny připravily hladovějící Bengálce o jídlo](#case-bengal-famine)
+- 33 · [Big business put Hitler in power / Velký kapitál dostal Hitlera k moci](#case-business-hitler)
+- 34 · [US corporations drove Cold War coups / Americké korporace stály za převraty studené války](#case-capital-coups)
+- 35 · [Housing markets reproduced racial inequality / Trhy s bydlením reprodukovaly rasovou nerovnost](#case-redlining)
+- 36 · [The Great Depression exposed a crisis of overproduction / Velká hospodářská krize odhalila krizi z nadvýroby](#case-depression-slump)
+- 37 · [Selling mortgages rewarded reckless lending / Prodej hypoték odměňoval nezodpovědné úvěrování](#case-mortgage-crisis)
+- 38 · [Chile’s market reforms relied on dictatorship / Chilské tržní reformy závisely na diktatuře](#case-chile-reforms)
+- 39 · [Shock privatization cost lives in Russia / Šoková privatizace v Rusku stála lidské životy](#case-russian-privatization)
+- 40 · [Rich countries live off the South’s underpaid labor / Bohaté země žijí z nedostatečně placené práce Jihu](#case-unequal-exchange)
+- 41 · [Capitalism created the poverty it claims to have cured / Kapitalismus vytvořil chudobu, jejíž odstranění si připisuje](#case-poverty-counts)
+- 42 · [When returns beat growth, dynasties take over / Když výnosy předčí růst, převládnou majetkové dynastie](#case-wealth-dynasties)
+- 43 · [Capitalism cannot grow within the carbon budget / Kapitalismus nemůže růst v mezích uhlíkového rozpočtu](#case-carbon-growth)
 
 <a id="case-marx-value"></a>
 
@@ -52,7 +72,7 @@ A buyer can pay the full value of labor power and still obtain a surplus in Marx
 
 **Evidence and limits**
 
-The authors report average cross-sectional deviations of 17–18% between direct and market prices. In a separate comparison over time they find that relative direct prices explain about 70% of variation in relative market prices. Production prices computed using Marxian or Sraffian methods show smaller deviations. A statistical fit is compatible with several cost mechanisms. The percentages describe different comparisons and cannot be added or interpreted as labor’s rightful share of sales. The link gives the published abstract.
+**How close were Chinese prices to labor values?** · The authors report average cross-sectional deviations of 17–18% between direct and market prices. In a separate comparison over time they find that relative direct prices explain about 70% of variation in relative market prices. Production prices computed using Marxian or Sraffian methods show smaller deviations. A statistical fit is compatible with several cost mechanisms. The percentages describe different comparisons and cannot be added or interpreted as labor’s rightful share of sales. The link gives the published abstract.
 
 ### Zisk je krádež na pracujících
 
@@ -70,15 +90,15 @@ Podle Marxe může kupující zaplatit za pracovní sílu její plnou hodnotu, a
 
 **Doklady a jejich meze**
 
-Autoři uvádějí, že napříč odvětvími se přímé ceny od tržních lišily v průměru o 17 až 18 %. V samostatném časovém srovnání vysvětlují relativní přímé ceny zhruba 70 % variability relativních tržních cen. Výrobní ceny vypočtené podle Marxe či Sraffy vykazují menší odchylky. Statistická shoda připouští různá vysvětlení založená na nákladech. Procenta popisují dvě různá srovnání. Nelze je sčítat ani vykládat jako spravedlivý podíl pracovníků na tržbách. Odkaz vede k abstraktu článku.
+**Jak blízko měly čínské ceny k pracovním hodnotám?** · Autoři uvádějí, že napříč odvětvími se přímé ceny od tržních lišily v průměru o 17 až 18 %. V samostatném časovém srovnání vysvětlují relativní přímé ceny zhruba 70 % variability relativních tržních cen. Výrobní ceny vypočtené podle Marxe či Sraffy vykazují menší odchylky. Statistická shoda připouští různá vysvětlení založená na nákladech. Procenta popisují dvě různá srovnání. Nelze je sčítat ani vykládat jako spravedlivý podíl pracovníků na tržbách. Odkaz vede k abstraktu článku.
 
-**Source · Pramen**
+**Sources · Prameny**
 
 Han Cheng and Minqi Li (2020). [Do Labor Values Explain Chinese Prices? Evidence from China’s Input-Output Tables, 1990–2012](<https://ideas.repec.org/a/sae/reorpe/v52y2020i1p115-136.html>)
 
-Cheng and Li, Review of Radical Political Economics 52(1), pp. 115–136. Abstract on Chinese input-output tables covering 1990–2012. / Cheng a Li, Review of Radical Political Economics 52(1), s. 115–136. Abstrakt o čínských tabulkách vstupů a výstupů za období 1990 až 2012.
+Cheng and Li, Review of Radical Political Economics 52(1), pp. 115–136. Abstract on Chinese input-output tables covering 1990–2012. / Cheng a Li, Review of Radical Political Economics 52(1), s. 115–136. Abstrakt o čínských tabulkách vstupů a výstupů za období 1990 až 2012. · [Evidence · Doklady](http://localhost:3000/#archive/marx-chinese-sectors)
 
-[Debate · Debata](http://localhost:3000/#claims/marx-value) · [Full reading · Celý rozbor](http://localhost:3000/#read/marx-value) · [Evidence · Doklady](http://localhost:3000/#archive/marx-chinese-sectors)
+[Debate · Debata](http://localhost:3000/#claims/marx-value) · [Full reading · Celý rozbor](http://localhost:3000/#read/marx-value)
 
 <a id="case-marx-history"></a>
 
@@ -98,7 +118,7 @@ States helped create important concentrations of private wealth by force. That h
 
 **Evidence and limits**
 
-Congress described the cession of crown, government and public lands without Native Hawaiian consent or compensation. It apologized for American involvement in the overthrow and expressly disclaimed a settlement of claims against the United States. The recital records what Congress acknowledged a century after the overthrow. It neither identifies the rightful holder of each parcel nor sets compensation. The later Supreme Court ruling addresses the legal reach of the resolution.
+**What did the Hawaii apology leave open?** · Congress described the cession of crown, government and public lands without Native Hawaiian consent or compensation. It apologized for American involvement in the overthrow and expressly disclaimed a settlement of claims against the United States. The recital records what Congress acknowledged a century after the overthrow. It neither identifies the rightful holder of each parcel nor sets compensation. The later Supreme Court ruling addresses the legal reach of the resolution.
 
 ### Námezdní práce se neobejde bez vyvlastnění
 
@@ -116,15 +136,15 @@ Státy silou přispěly k soustředění značného soukromého bohatství. Po t
 
 **Doklady a jejich meze**
 
-Kongres popsal postoupení korunní, vládní a veřejné půdy bez souhlasu původních Havajců a bez náhrady. Omluvil se za účast Američanů na svržení království a výslovně vyloučil, že by rezoluce vypořádávala nároky vůči Spojeným státům. Preambule zachycuje, co Kongres uznal sto let po svržení království. Neurčuje oprávněného držitele každé parcely ani výši náhrady. Pozdější rozsudek Nejvyššího soudu se týká právního dosahu rezoluce.
+**Co havajská omluva ponechala otevřené?** · Kongres popsal postoupení korunní, vládní a veřejné půdy bez souhlasu původních Havajců a bez náhrady. Omluvil se za účast Američanů na svržení království a výslovně vyloučil, že by rezoluce vypořádávala nároky vůči Spojeným státům. Preambule zachycuje, co Kongres uznal sto let po svržení království. Neurčuje oprávněného držitele každé parcely ani výši náhrady. Pozdější rozsudek Nejvyššího soudu se týká právního dosahu rezoluce.
 
-**Source · Pramen**
+**Sources · Prameny**
 
 United States Congress (1993). [Public Law 103-150. Joint Resolution to acknowledge the 100th anniversary of the January 17, 1893 overthrow of the Kingdom of Hawaii, and to offer an apology to Native Hawaiians on behalf of the United States for the overthrow of the Kingdom of Hawaii](<https://www.govinfo.gov/content/pkg/STATUTE-107/pdf/STATUTE-107-Pg1510.pdf>)
 
-Public Law 103-150, 107 Stat. 1512–1514. Recital concerning 1,800,000 acres, section 1(3) on the overthrow and section 3 on claims. / Public Law 103-150, 107 Stat. 1512–1514. Preambule o 1 800 000 akrech, § 1 odst. 3 o svržení království a § 3 o nárocích.
+Public Law 103-150, 107 Stat. 1512–1514. Recital concerning 1,800,000 acres, section 1(3) on the overthrow and section 3 on claims. / Public Law 103-150, 107 Stat. 1512–1514. Preambule o 1 800 000 akrech, § 1 odst. 3 o svržení království a § 3 o nárocích. · [Evidence · Doklady](http://localhost:3000/#archive/marx-hawaii-cession)
 
-[Debate · Debata](http://localhost:3000/#claims/marx-history) · [Full reading · Celý rozbor](http://localhost:3000/#read/marx-history) · [Evidence · Doklady](http://localhost:3000/#archive/marx-hawaii-cession)
+[Debate · Debata](http://localhost:3000/#claims/marx-history) · [Full reading · Celý rozbor](http://localhost:3000/#read/marx-history)
 
 <a id="case-marx-crisis"></a>
 
@@ -144,7 +164,7 @@ A fall in profitability is possible, including after an innovation that cuts cos
 
 **Evidence and limits**
 
-The authors examine the time-series properties of the profit rate and explicitly model countertendencies. They report evidence suggesting nonstationarity and weak evidence for a long-run decline. Weak trend evidence is compatible with substantial uncertainty over the direction of long-run change. The abstract reports no date of collapse or universal result across countries, technologies and wage arrangements.
+**Did the US profit rate trend downward?** · The authors examine the time-series properties of the profit rate and explicitly model countertendencies. They report evidence suggesting nonstationarity and weak evidence for a long-run decline. Weak trend evidence is compatible with substantial uncertainty over the direction of long-run change. The abstract reports no date of collapse or universal result across countries, technologies and wage arrangements.
 
 ### Automatizace musí vést ke zhroucení zisků
 
@@ -162,15 +182,15 @@ Výnosnost může klesnout i po inovaci, která sníží náklady. K závěru o 
 
 **Doklady a jejich meze**
 
-Autoři zkoumají vlastnosti časové řady míry zisku a výslovně modelují opačně působící vlivy. Nacházejí známky nestacionarity a slabé doklady dlouhodobého poklesu. Slabé doklady trendu ponechávají značnou nejistotu ohledně směru dlouhodobé změny. Abstrakt neuvádí datum kolapsu ani výsledek platný pro všechny země, technologie a způsoby sjednávání mezd.
+**Měla míra zisku v USA klesající trend?** · Autoři zkoumají vlastnosti časové řady míry zisku a výslovně modelují opačně působící vlivy. Nacházejí známky nestacionarity a slabé doklady dlouhodobého poklesu. Slabé doklady trendu ponechávají značnou nejistotu ohledně směru dlouhodobé změny. Abstrakt neuvádí datum kolapsu ani výsledek platný pro všechny země, technologie a způsoby sjednávání mezd.
 
-**Source · Pramen**
+**Sources · Prameny**
 
 Deepankar Basu and Panayiotis T. Manolakos (2013). [Is There a Tendency for the Rate of Profit to Fall? Econometric Evidence for the U.S. Economy, 1948-2007](<https://ideas.repec.org/a/sae/reorpe/v45y2013i1p76-95.html>)
 
-Basu and Manolakos, Review of Radical Political Economics 45(1), pp. 76–95. Published abstract, US general profit rate from 1948 through 2007. / Basu a Manolakos, Review of Radical Political Economics 45(1), s. 76–95. Abstrakt článku o všeobecné míře zisku v USA v letech 1948 až 2007.
+Basu and Manolakos, Review of Radical Political Economics 45(1), pp. 76–95. Published abstract, US general profit rate from 1948 through 2007. / Basu a Manolakos, Review of Radical Political Economics 45(1), s. 76–95. Abstrakt článku o všeobecné míře zisku v USA v letech 1948 až 2007. · [Evidence · Doklady](http://localhost:3000/#archive/marx-profit-trend)
 
-[Debate · Debata](http://localhost:3000/#claims/marx-crisis) · [Full reading · Celý rozbor](http://localhost:3000/#read/marx-crisis) · [Evidence · Doklady](http://localhost:3000/#archive/marx-profit-trend)
+[Debate · Debata](http://localhost:3000/#claims/marx-crisis) · [Full reading · Celý rozbor](http://localhost:3000/#read/marx-crisis)
 
 <a id="case-lenin-retreat"></a>
 
@@ -190,7 +210,7 @@ The war explains why the Bolsheviks urgently needed grain and had so little to o
 
 **Evidence and limits**
 
-Markevich and Harrison reconstruct net national income per person at 1913 market prices including military services. The low point in 1921 was followed by rapid recovery, still short of the prewar benchmark in 1927/28. Selected calendar and economic years from the same reconstruction. War damage, disarmament, harvests and reform all changed, so the rebound cannot be assigned to one measure.
+**How far did incomes recover under the New Economic Policy?** · Markevich and Harrison reconstruct net national income per person at 1913 market prices including military services. The low point in 1921 was followed by rapid recovery, still short of the prewar benchmark in 1927/28. Selected calendar and economic years from the same reconstruction. War damage, disarmament, harvests and reform all changed, so the rebound cannot be assigned to one measure.
 
 ### Občanská válka nedala Leninovi na výběr
 
@@ -208,15 +228,15 @@ Válka vysvětluje, proč bolševici naléhavě potřebovali obilí a měli tak 
 
 **Doklady a jejich meze**
 
-Markevich a Harrison rekonstruují čistý národní důchod na obyvatele v tržních cenách roku 1913 včetně vojenských služeb. Po propadu na dno v roce 1921 přišlo rychlé oživení, které ještě v roce 1927/28 nedosáhlo předválečné úrovně. Vybrané kalendářní a hospodářské roky z téže rekonstrukce. Souběžně se měnily následky války, rozsah demobilizace, úroda i hospodářská pravidla. Oživení nelze připsat jedinému opatření.
+**Nakolik se za nové ekonomické politiky obnovily příjmy?** · Markevich a Harrison rekonstruují čistý národní důchod na obyvatele v tržních cenách roku 1913 včetně vojenských služeb. Po propadu na dno v roce 1921 přišlo rychlé oživení, které ještě v roce 1927/28 nedosáhlo předválečné úrovně. Vybrané kalendářní a hospodářské roky z téže rekonstrukce. Souběžně se měnily následky války, rozsah demobilizace, úroda i hospodářská pravidla. Oživení nelze připsat jedinému opatření.
 
-**Source · Pramen**
+**Sources · Prameny**
 
 Andrei Markevich and Mark Harrison (2011). [Great War, Civil War, and Recovery: Russia’s National Income, 1913 to 1928](<https://warwick.ac.uk/fac/soc/economics/staff/mharrison/public/jeh2011_postprint.pdf>)
 
-Journal of Economic History 71(3), authors’ manuscript, Table 6, Soviet interwar territory, percent column A. / Journal of Economic History 71(3), rukopis autorů, tabulka 6, území meziválečného SSSR, procentní sloupec A.
+Journal of Economic History 71(3), authors’ manuscript, Table 6, Soviet interwar territory, percent column A. / Journal of Economic History 71(3), rukopis autorů, tabulka 6, území meziválečného SSSR, procentní sloupec A. · [Evidence · Doklady](http://localhost:3000/#archive/war-income-path)
 
-[Debate · Debata](http://localhost:3000/#claims/lenin-retreat) · [Full reading · Celý rozbor](http://localhost:3000/#read/lenin-retreat) · [Evidence · Doklady](http://localhost:3000/#archive/war-income-path)
+[Debate · Debata](http://localhost:3000/#claims/lenin-retreat) · [Full reading · Celý rozbor](http://localhost:3000/#read/lenin-retreat)
 
 <a id="case-stalin-industry"></a>
 
@@ -236,7 +256,7 @@ Soviet heavy industry gave the Red Army enormous material strength. Historians d
 
 **Evidence and limits**
 
-Harrison compiles national estimates of wartime manufacturing. Soviet plants produced almost four times as many tanks as German plants in 1942, despite the shock of invasion. Factory output includes all fronts. It measures neither operational strength nor the number a different prewar policy would have produced.
+**How many tanks did Soviet factories build in 1942?** · Harrison compiles national estimates of wartime manufacturing. Soviet plants produced almost four times as many tanks as German plants in 1942, despite the shock of invasion. Factory output includes all fronts. It measures neither operational strength nor the number a different prewar policy would have produced.
 
 ### Hitlera mohl porazit jen Stalinův plán
 
@@ -254,15 +274,15 @@ Sovětský těžký průmysl dal Rudé armádě ohromnou materiální sílu. His
 
 **Doklady a jejich meze**
 
-Harrison shromáždil odhady válečné výroby jednotlivých zemí. Sovětské závody v roce 1942 navzdory následkům invaze vyrobily téměř čtyřikrát více tanků než německé. Celostátní výroba zahrnuje dodávky pro všechny fronty. Neměří bojovou sílu ani počet tanků, které by se vyrobily při jiné předválečné politice.
+**Kolik tanků vyrobily sovětské továrny v roce 1942?** · Harrison shromáždil odhady válečné výroby jednotlivých zemí. Sovětské závody v roce 1942 navzdory následkům invaze vyrobily téměř čtyřikrát více tanků než německé. Celostátní výroba zahrnuje dodávky pro všechny fronty. Neměří bojovou sílu ani počet tanků, které by se vyrobily při jiné předválečné politice.
 
-**Source · Pramen**
+**Sources · Prameny**
 
 Mark Harrison (2005). [The USSR and Total War: Why Didn’t the Soviet Economy Collapse in 1942?](<https://warwick.ac.uk/fac/soc/economics/staff/mharrison/public/totalwar2005.pdf>)
 
-A World at Total War, author’s manuscript, Table 4, tank column, national production rows. / A World at Total War, autorská verze, tabulka 4, sloupec tanků a řádky celostátní výroby.
+A World at Total War, author’s manuscript, Table 4, tank column, national production rows. / A World at Total War, autorská verze, tabulka 4, sloupec tanků a řádky celostátní výroby. · [Evidence · Doklady](http://localhost:3000/#archive/tank-production)
 
-[Debate · Debata](http://localhost:3000/#claims/stalin-industry) · [Full reading · Celý rozbor](http://localhost:3000/#read/stalin-industry) · [Evidence · Doklady](http://localhost:3000/#archive/tank-production)
+[Debate · Debata](http://localhost:3000/#claims/stalin-industry) · [Full reading · Celý rozbor](http://localhost:3000/#read/stalin-industry)
 
 <a id="case-grain-famine"></a>
 
@@ -282,7 +302,7 @@ No. Even a very poor harvest cannot explain orders to remove goods from village 
 
 **Evidence and limits**
 
-The 22 January 1933 order targeted mass departures from Ukraine and the North Caucasus. On 2 February Yagoda reported 24,961 detentions and 16,046 people returned to their places of residence for 22–30 January. These are reported administrative counts. The disposition subtotals in the English text do not add exactly to the stated total. The report does not trace later survival.
+**What happened to villagers who left to find bread?** · The 22 January 1933 order targeted mass departures from Ukraine and the North Caucasus. On 2 February Yagoda reported 24,961 detentions and 16,046 people returned to their places of residence for 22–30 January. These are reported administrative counts. The disposition subtotals in the English text do not add exactly to the stated total. The report does not trace later survival.
 
 ### Sovětský hladomor vysvětluje neúroda
 
@@ -300,15 +320,15 @@ Ne. Ani mimořádně špatná úroda nevysvětluje příkazy odvézt zboží z v
 
 **Doklady a jejich meze**
 
-Nařízení z 22. ledna 1933 mířilo na hromadné odchody z Ukrajiny a severního Kavkazu. Jagoda 2. února za období od 22. do 30. ledna hlásil 24 961 zadržených a 16 046 osob vrácených do místa bydliště. Jde o čísla z úředního hlášení. Součet počtů podle dalšího osudu zadržených v anglickém znění přesně neodpovídá uvedenému celku. Zpráva nesleduje, kdo později přežil.
+**Co se stalo s vesničany, kteří odešli hledat chléb?** · Nařízení z 22. ledna 1933 mířilo na hromadné odchody z Ukrajiny a severního Kavkazu. Jagoda 2. února za období od 22. do 30. ledna hlásil 24 961 zadržených a 16 046 osob vrácených do místa bydliště. Jde o čísla z úředního hlášení. Součet počtů podle dalšího osudu zadržených v anglickém znění přesně neodpovídá uvedenému celku. Zpráva nesleduje, kdo později přežil.
 
-**Source · Pramen**
+**Sources · Prameny**
 
 Ruslan Pyrih (ed.) (2008). [Holodomor of 1932–33 in Ukraine: Documents and Materials](<https://education.holodomor.ca/wp-content/uploads/2017/09/Pyrih-Holodomor-Book_ENG_June2011.pdf>)
 
-Pyrih, Documents and Materials, HREC translation, nos. 50 and 54, pp. 40–41 and 44–45. / Pyrih, Documents and Materials, překlad HREC, č. 50 a 54, s. 40–41 a 44–45.
+Pyrih, Documents and Materials, HREC translation, nos. 50 and 54, pp. 40–41 and 44–45. / Pyrih, Documents and Materials, překlad HREC, č. 50 a 54, s. 40–41 a 44–45. · [Evidence · Doklady](http://localhost:3000/#archive/flight-order)
 
-[Debate · Debata](http://localhost:3000/#claims/grain-famine) · [Full reading · Celý rozbor](http://localhost:3000/#read/grain-famine) · [Evidence · Doklady](http://localhost:3000/#archive/flight-order)
+[Debate · Debata](http://localhost:3000/#claims/grain-famine) · [Full reading · Celý rozbor](http://localhost:3000/#read/grain-famine)
 
 <a id="case-real-socialism"></a>
 
@@ -328,7 +348,7 @@ The Soviet economy is a case of state ownership and administrative planning. If 
 
 **Evidence and limits**
 
-After the decrees of 4 June 1947 the average sentence for theft of socialist property rose from 3.2 to 8.7 years. For personal property it rose from 1.3 to 6.2 years. These are average sentences imposed. Changes in prosecutions can change which cases enter the average. The figures do not measure time served or worker control.
+**Two classes of property under Stalin** · After the decrees of 4 June 1947 the average sentence for theft of socialist property rose from 3.2 to 8.7 years. For personal property it rose from 1.3 to 6.2 years. These are average sentences imposed. Changes in prosecutions can change which cases enter the average. The figures do not measure time served or worker control.
 
 ### Sovětské dějiny o skutečném socialismu nic neříkají
 
@@ -346,15 +366,15 @@ Sovětské hospodářství je příkladem státního vlastnictví a správního 
 
 **Doklady a jejich meze**
 
-Po výnosech ze 4. června 1947 vzrostl průměrný trest za krádež socialistického majetku ze 3,2 na 8,7 roku. U osobního majetku vzrostl z 1,3 na 6,2 roku. Jde o průměrné uložené tresty. Změny ve stíhání mohou ovlivnit skladbu případů. Čísla neměří skutečnou dobu ve vězení ani míru dělnické kontroly.
+**Dvě kategorie majetku za Stalina** · Po výnosech ze 4. června 1947 vzrostl průměrný trest za krádež socialistického majetku ze 3,2 na 8,7 roku. U osobního majetku vzrostl z 1,3 na 6,2 roku. Jde o průměrné uložené tresty. Změny ve stíhání mohou ovlivnit skladbu případů. Čísla neměří skutečnou dobu ve vězení ani míru dělnické kontroly.
 
-**Source · Pramen**
+**Sources · Prameny**
 
 Yoram Gorlizki (2016). [Theft under Stalin: a property rights analysis](<https://pure.manchester.ac.uk/ws/files/25976103/POST-PEER-REVIEW-NON-PUBLISHERS.PDF>)
 
-Accepted manuscript, p. 21, note 75. January 1946–June 1947 versus July 1947–December 1952. / Přijatý rukopis, s. 21, poznámka 75. Leden 1946 až červen 1947 oproti červenci 1947 až prosinci 1952.
+Accepted manuscript, p. 21, note 75. January 1946–June 1947 versus July 1947–December 1952. / Přijatý rukopis, s. 21, poznámka 75. Leden 1946 až červen 1947 oproti červenci 1947 až prosinci 1952. · [Evidence · Doklady](http://localhost:3000/#archive/evidence-real-socialism)
 
-[Debate · Debata](http://localhost:3000/#claims/real-socialism) · [Full reading · Celý rozbor](http://localhost:3000/#read/real-socialism) · [Evidence · Doklady](http://localhost:3000/#archive/evidence-real-socialism)
+[Debate · Debata](http://localhost:3000/#claims/real-socialism) · [Full reading · Celý rozbor](http://localhost:3000/#read/real-socialism)
 
 <a id="case-cuba-health"></a>
 
@@ -374,7 +394,7 @@ Cuba reached people whom earlier provision had missed. That achievement deserves
 
 **Evidence and limits**
 
-In repeated patient surveys, blood pressure control improved in the group whose providers received workshops alone. The usual care group showed little change. The intervention went to areas with worse initial control. All participants were treated within one health system, so the comparison cannot identify the effect of public ownership.
+**Blood pressure control in Cuban family practices** · In repeated patient surveys, blood pressure control improved in the group whose providers received workshops alone. The usual care group showed little change. The intervention went to areas with worse initial control. All participants were treated within one health system, so the comparison cannot identify the effect of public ownership.
 
 ### Zdravotní výsledky Kuby potvrzují úspěch socialismu
 
@@ -392,15 +412,15 @@ Kubánské školy a ordinace začaly sloužit i lidem, kteří k nim dříve nem
 
 **Doklady a jejich meze**
 
-V opakovaných šetřeních se zlepšily výsledky ve skupině, kde školením prošli pouze zdravotníci. Při běžné péči se výsledky téměř nezměnily. Do programu byly vybrány oblasti s horšími výchozími výsledky. Všichni účastníci patřili do téže zdravotní soustavy, takže z porovnání nezjistíme vliv veřejného vlastnictví.
+**Úspěšnost léčby vysokého tlaku v kubánských ordinacích** · V opakovaných šetřeních se zlepšily výsledky ve skupině, kde školením prošli pouze zdravotníci. Při běžné péči se výsledky téměř nezměnily. Do programu byly vybrány oblasti s horšími výchozími výsledky. Všichni účastníci patřili do téže zdravotní soustavy, takže z porovnání nezjistíme vliv veřejného vlastnictví.
 
-**Source · Pramen**
+**Sources · Prameny**
 
 Esteban Londoño Agudelo et al. (2023). [Effectiveness of a provider and patient-focused intervention to improve hypertension management and control in the primary health care setting in Cuba: a controlled before-after study](<https://pmc.ncbi.nlm.nih.gov/articles/PMC9840256/>)
 
-BMC Primary Care 24, 10. Figure 1 and Table 2, Cárdenas and Santiago, 2012–14. / BMC Primary Care 24, článek 10. Obrázek 1 a tabulka 2, Cárdenas a Santiago v letech 2012 až 2014.
+BMC Primary Care 24, 10. Figure 1 and Table 2, Cárdenas and Santiago, 2012–14. / BMC Primary Care 24, článek 10. Obrázek 1 a tabulka 2, Cárdenas a Santiago v letech 2012 až 2014. · [Evidence · Doklady](http://localhost:3000/#archive/evidence-cuba-health)
 
-[Debate · Debata](http://localhost:3000/#claims/cuba-health) · [Full reading · Celý rozbor](http://localhost:3000/#read/cuba-health) · [Evidence · Doklady](http://localhost:3000/#archive/evidence-cuba-health)
+[Debate · Debata](http://localhost:3000/#claims/cuba-health) · [Full reading · Celý rozbor](http://localhost:3000/#read/cuba-health)
 
 <a id="case-cuba-embargo"></a>
 
@@ -420,7 +440,7 @@ US restrictions made trade harder and more expensive. Cuban rules also limited w
 
 **Evidence and limits**
 
-Average US exports to Cuba in the selected sectors were $312.8 million. The model projects $797.1 million after US restrictions are removed and $886.2 million with lower Cuban import barriers too. These are simulated trade flows including tourism effects. Substitution for other suppliers and spending by visitors complicate inference about Cuban household incomes.
+**Two trade barriers in one Cuban import model** · Average US exports to Cuba in the selected sectors were $312.8 million. The model projects $797.1 million after US restrictions are removed and $886.2 million with lower Cuban import barriers too. These are simulated trade flows including tourism effects. Substitution for other suppliers and spending by visitors complicate inference about Cuban household incomes.
 
 ### Za všechny potíže Kuby může embargo
 
@@ -438,15 +458,15 @@ Americká omezení obchod ztížila a prodražila. Také kubánské předpisy ur
 
 **Doklady a jejich meze**
 
-Průměrný americký vývoz na Kubu ve vybraných odvětvích činil 312,8 milionu dolarů. Model odhaduje po odstranění amerických omezení 797,1 milionu a po snížení kubánských dovozních překážek navíc 886,2 milionu. Jde o simulované obchodní toky včetně dopadů turistiky. Vytlačení jiných dodavatelů a útraty návštěvníků ztěžují úsudek o příjmech kubánských domácností.
+**Dvě obchodní překážky v jednom modelu kubánského dovozu** · Průměrný americký vývoz na Kubu ve vybraných odvětvích činil 312,8 milionu dolarů. Model odhaduje po odstranění amerických omezení 797,1 milionu a po snížení kubánských dovozních překážek navíc 886,2 milionu. Jde o simulované obchodní toky včetně dopadů turistiky. Vytlačení jiných dodavatelů a útraty návštěvníků ztěžují úsudek o příjmech kubánských domácností.
 
-**Source · Pramen**
+**Sources · Prameny**
 
 United States International Trade Commission (2016). [Overview of Cuban Imports of Goods and Services and Effects of U.S. Restrictions](<https://www.usitc.gov/publications/332/pub4597.pdf>)
 
-USITC publication 4597, chapter 8, tables 8.3 and 8.5. Nine agricultural sectors, 2010–13 baseline. / Publikace USITC 4597, kapitola 8, tabulky 8.3 a 8.5. Devět zemědělských odvětví, výchozí období 2010 až 2013.
+USITC publication 4597, chapter 8, tables 8.3 and 8.5. Nine agricultural sectors, 2010–13 baseline. / Publikace USITC 4597, kapitola 8, tabulky 8.3 a 8.5. Devět zemědělských odvětví, výchozí období 2010 až 2013. · [Evidence · Doklady](http://localhost:3000/#archive/evidence-cuba-embargo)
 
-[Debate · Debata](http://localhost:3000/#claims/cuba-embargo) · [Full reading · Celý rozbor](http://localhost:3000/#read/cuba-embargo) · [Evidence · Doklady](http://localhost:3000/#archive/evidence-cuba-embargo)
+[Debate · Debata](http://localhost:3000/#claims/cuba-embargo) · [Full reading · Celý rozbor](http://localhost:3000/#read/cuba-embargo)
 
 <a id="case-mao-leap"></a>
 
@@ -466,7 +486,7 @@ Bad harvests mattered. They cannot by themselves explain why some of the more pr
 
 **Evidence and limits**
 
-During the famine, rural areas with higher output per person tended to have higher mortality. The authors connect this reversal to inflexible deliveries based on expected productivity. The comparison does not assign individual deaths to particular decisions. Differences in local enforcement and access to stocks still matter.
+**How grain deliveries could reverse a harvest advantage** · During the famine, rural areas with higher output per person tended to have higher mortality. The authors connect this reversal to inflexible deliveries based on expected productivity. The comparison does not assign individual deaths to particular decisions. Differences in local enforcement and access to stocks still matter.
 
 ### Čínský hladomor způsobily přírodní katastrofy
 
@@ -484,15 +504,15 @@ Místní neúroda může být vážná. Změnila se i zahraniční technická po
 
 **Doklady a jejich meze**
 
-V letech hladomoru vykazovaly venkovské oblasti s vyšší produkcí na obyvatele zpravidla vyšší úmrtnost. Autoři tento obrat spojují s nepružnými dodávkami podle očekávané produktivity. Srovnání nedovoluje připsat jednotlivá úmrtí konkrétním rozhodnutím. Záleží také na místním vymáhání dodávek a přístupu k zásobám.
+**Jak mohly povinné dodávky obrátit výhodu větší sklizně v nevýhodu** · V letech hladomoru vykazovaly venkovské oblasti s vyšší produkcí na obyvatele zpravidla vyšší úmrtnost. Autoři tento obrat spojují s nepružnými dodávkami podle očekávané produktivity. Srovnání nedovoluje připsat jednotlivá úmrtí konkrétním rozhodnutím. Záleží také na místním vymáhání dodávek a přístupu k zásobám.
 
-**Source · Pramen**
+**Sources · Prameny**
 
 Xin Meng, Nancy Qian and Pierre Yared (2015). [The Institutional Causes of China's Great Famine, 1959–1961](<https://ideas.repec.org/a/oup/restud/v82y2015i4p1568-1611..html>)
 
-Review of Economic Studies 82(4), 1568–1611. Abstract on rural mortality and output per person, 1959–61. / Review of Economic Studies 82(4), 1568–1611. Abstrakt o venkovské úmrtnosti a produkci na obyvatele v letech 1959 až 1961.
+Review of Economic Studies 82(4), 1568–1611. Abstract on rural mortality and output per person, 1959–61. / Review of Economic Studies 82(4), 1568–1611. Abstrakt o venkovské úmrtnosti a produkci na obyvatele v letech 1959 až 1961. · [Evidence · Doklady](http://localhost:3000/#archive/evidence-mao-leap)
 
-[Debate · Debata](http://localhost:3000/#claims/mao-leap) · [Full reading · Celý rozbor](http://localhost:3000/#read/mao-leap) · [Evidence · Doklady](http://localhost:3000/#archive/evidence-mao-leap)
+[Debate · Debata](http://localhost:3000/#claims/mao-leap) · [Full reading · Celý rozbor](http://localhost:3000/#read/mao-leap)
 
 <a id="case-china-poverty"></a>
 
@@ -512,7 +532,7 @@ Greater freedom for farm households was central to early gains. Later trade, ind
 
 **Evidence and limits**
 
-Lin attributes about half of agricultural output growth in this period to decollectivization. Changes in procurement prices also stimulated output through the use of inputs. This is an estimate for one sector in an early reform period. It cannot divide the subsequent national decline in poverty between markets and government.
+**Farm contracts and early agricultural growth in China** · Lin attributes about half of agricultural output growth in this period to decollectivization. Changes in procurement prices also stimulated output through the use of inputs. This is an estimate for one sector in an early reform period. It cannot divide the subsequent national decline in poverty between markets and government.
 
 ### Čínu vyvedlo z chudoby plánování
 
@@ -530,15 +550,15 @@ Zpočátku měla zásadní význam větší volnost rolnických rodin. Později 
 
 **Doklady a jejich meze**
 
-Lin připisuje asi polovinu růstu zemědělské produkce v tomto období dekolektivizaci. Změny výkupních cen podpořily produkci také tím, že ovlivnily využití vstupů. Jde o odhad pro jediné odvětví v počátcích reforem. Nelze jím rozdělit zásluhy na pozdějším celostátním poklesu chudoby mezi trh a vládu.
+**Smlouvy s rolníky a růst čínského zemědělství na počátku reforem** · Lin připisuje asi polovinu růstu zemědělské produkce v tomto období dekolektivizaci. Změny výkupních cen podpořily produkci také tím, že ovlivnily využití vstupů. Jde o odhad pro jediné odvětví v počátcích reforem. Nelze jím rozdělit zásluhy na pozdějším celostátním poklesu chudoby mezi trh a vládu.
 
-**Source · Pramen**
+**Sources · Prameny**
 
 Justin Yifu Lin (1992). [Rural Reforms and Agricultural Growth in China](<https://ideas.repec.org/a/aea/aecrev/v82y1992i1p34-51.html>)
 
-American Economic Review 82(1), 34–51. Abstract on provincial panel data and agricultural output growth in 1978–84. / American Economic Review 82(1), 34–51. Abstrakt o panelových datech za provincie a růstu zemědělské produkce v letech 1978 až 1984.
+American Economic Review 82(1), 34–51. Abstract on provincial panel data and agricultural output growth in 1978–84. / American Economic Review 82(1), 34–51. Abstrakt o panelových datech za provincie a růstu zemědělské produkce v letech 1978 až 1984. · [Evidence · Doklady](http://localhost:3000/#archive/evidence-china-poverty)
 
-[Debate · Debata](http://localhost:3000/#claims/china-poverty) · [Full reading · Celý rozbor](http://localhost:3000/#read/china-poverty) · [Evidence · Doklady](http://localhost:3000/#archive/evidence-china-poverty)
+[Debate · Debata](http://localhost:3000/#claims/china-poverty) · [Full reading · Celý rozbor](http://localhost:3000/#read/china-poverty)
 
 <a id="case-lange-prices"></a>
 
@@ -558,7 +578,7 @@ Yes, for some well-defined allocation problems. Oskar Lange showed why a board m
 
 **Evidence and limits**
 
-The experimenters report prices spiraling outward from interior equilibrium and links between excess demand in one market and price changes in another. A decentralized trading rule can leave a well-defined equilibrium unstable. The laboratory setting was chosen to challenge convergence. It gives no frequency of instability in ordinary markets and does not directly test Lange’s planning board or the two workshops in our example.
+**Can decentralized prices move away from equilibrium?** · The experimenters report prices spiraling outward from interior equilibrium and links between excess demand in one market and price changes in another. A decentralized trading rule can leave a well-defined equilibrium unstable. The laboratory setting was chosen to challenge convergence. It gives no frequency of instability in ordinary markets and does not directly test Lange’s planning board or the two workshops in our example.
 
 ### Plánovací úřad může napodobit tržní ceny
 
@@ -576,15 +596,15 @@ U některých přesně vymezených úloh ano. Oskar Lange ukázal, proč by úř
 
 **Doklady a jejich meze**
 
-Výzkumníci zaznamenali ceny, které se po spirále vzdalovaly od vnitřní rovnováhy, i vazby mezi převisem poptávky na jednom trhu a změnami cen na druhém. Při decentralizovaném obchodování může i přesně určená rovnováha zůstat nestabilní. Laboratorní prostředí bylo zvoleno tak, aby přibližování k rovnováze ztížilo. Výsledky neudávají četnost nestability na běžných trzích a přímo netestují Langeho plánovací úřad ani dvě opravny v našem příkladu.
+**Mohou se ceny na decentralizovaném trhu vzdalovat rovnováze?** · Výzkumníci zaznamenali ceny, které se po spirále vzdalovaly od vnitřní rovnováhy, i vazby mezi převisem poptávky na jednom trhu a změnami cen na druhém. Při decentralizovaném obchodování může i přesně určená rovnováha zůstat nestabilní. Laboratorní prostředí bylo zvoleno tak, aby přibližování k rovnováze ztížilo. Výsledky neudávají četnost nestability na běžných trzích a přímo netestují Langeho plánovací úřad ani dvě opravny v našem příkladu.
 
-**Source · Pramen**
+**Sources · Prameny**
 
 Benjamin J. Gillen, Masayoshi Hirota, Ming Hsu, Charles R. Plott and Brian W. Rogers (2021). [Divergence and convergence in Scarf cycle environments: experiments and predictability in the dynamics of general equilibrium systems](<https://link.springer.com/article/10.1007/s00199-020-01265-1>)
 
-Gillen and colleagues, Economic Theory 71, pp. 1033–1084. Abstract on continuous double auctions in environments based on Scarf and Hirota. / Gillen a kolektiv, Economic Theory 71, s. 1033–1084. Abstrakt o průběžných oboustranných aukcích v prostředích podle Scarfa a Hiroty.
+Gillen and colleagues, Economic Theory 71, pp. 1033–1084. Abstract on continuous double auctions in environments based on Scarf and Hirota. / Gillen a kolektiv, Economic Theory 71, s. 1033–1084. Abstrakt o průběžných oboustranných aukcích v prostředích podle Scarfa a Hiroty. · [Evidence · Doklady](http://localhost:3000/#archive/lange-price-spirals)
 
-[Debate · Debata](http://localhost:3000/#claims/lange-prices) · [Full reading · Celý rozbor](http://localhost:3000/#read/lange-prices) · [Evidence · Doklady](http://localhost:3000/#archive/lange-price-spirals)
+[Debate · Debata](http://localhost:3000/#claims/lange-prices) · [Full reading · Celý rozbor](http://localhost:3000/#read/lange-prices)
 
 <a id="case-tito-enterprises"></a>
 
@@ -604,7 +624,7 @@ Yugoslav firms could use market prices and workers could influence real decision
 
 **Evidence and limits**
 
-A model with management, workers and public authorities suggests firms cared about both wages and jobs. A direct test found no statistically significant employment response to output price changes, challenging the prediction of falling employment as prices rose. A noisy estimate is compatible with several responses. The firms operated under social ownership and political constraints that a voluntary cooperative need not share.
+**Did Yugoslav firms cut jobs when their products fetched more?** · A model with management, workers and public authorities suggests firms cared about both wages and jobs. A direct test found no statistically significant employment response to output price changes, challenging the prediction of falling employment as prices rose. A noisy estimate is compatible with several responses. The firms operated under social ownership and political constraints that a voluntary cooperative need not share.
 
 ### Dělnické rady vyřešily problém vlastnictví
 
@@ -622,15 +642,15 @@ Jugoslávské podniky mohly využívat tržní ceny a pracovníci mohli ovlivňo
 
 **Doklady a jejich meze**
 
-Model zahrnující vedení, pracovníky a úřady naznačuje, že podnikům záleželo na mzdách i pracovních místech. Přímý test nezjistil statisticky významnou reakci zaměstnanosti na změny cen výrobků. Tím zpochybnil předpověď, že při růstu cen bude zaměstnanost klesat. Nepřesný odhad připouští několik různých reakcí. Podniky fungovaly ve společenském vlastnictví a pod politickými omezeními, která se na dobrovolné družstvo nemusejí vztahovat.
+**Rušily jugoslávské podniky místa, když jejich výrobky zdražily?** · Model zahrnující vedení, pracovníky a úřady naznačuje, že podnikům záleželo na mzdách i pracovních místech. Přímý test nezjistil statisticky významnou reakci zaměstnanosti na změny cen výrobků. Tím zpochybnil předpověď, že při růstu cen bude zaměstnanost klesat. Nepřesný odhad připouští několik různých reakcí. Podniky fungovaly ve společenském vlastnictví a pod politickými omezeními, která se na dobrovolné družstvo nemusejí vztahovat.
 
-**Source · Pramen**
+**Sources · Prameny**
 
 Janez Prašnikar, Jan Svejnar, Dubravko Mihaljek and Vesna Prašnikar (1994). [Behavior of Participatory Firms in Yugoslavia: Lessons for Transforming Economies](<https://ideas.repec.org/a/tpr/restat/v76y1994i4p728-41.html>)
 
-Review of Economics and Statistics 76(4), pp. 728–741, abstract on enterprise data from the 1970s and 1980s. / Review of Economics and Statistics 76(4), s. 728–741, abstrakt k podnikovým údajům ze sedmdesátých a osmdesátých let.
+Review of Economics and Statistics 76(4), pp. 728–741, abstract on enterprise data from the 1970s and 1980s. / Review of Economics and Statistics 76(4), s. 728–741, abstrakt k podnikovým údajům ze sedmdesátých a osmdesátých let. · [Evidence · Doklady](http://localhost:3000/#archive/yugoslav-firm-behavior)
 
-[Debate · Debata](http://localhost:3000/#claims/tito-enterprises) · [Full reading · Celý rozbor](http://localhost:3000/#read/tito-enterprises) · [Evidence · Doklady](http://localhost:3000/#archive/yugoslav-firm-behavior)
+[Debate · Debata](http://localhost:3000/#claims/tito-enterprises) · [Full reading · Celý rozbor](http://localhost:3000/#read/tito-enterprises)
 
 <a id="case-prague-reform"></a>
 
@@ -650,7 +670,7 @@ The Prague Spring offered a serious answer to the problem of local knowledge. It
 
 **Evidence and limits**
 
-Nikodym reports that 87% of retail prices and over 94% of wholesale prices remained fixed. Enterprises could choose among several pricing regimes. The shares describe the reach of a rule. They measure neither the value of goods sold at these prices nor the performance of a fully implemented reform.
+**Fixed prices during Šik’s reform** · Nikodym reports that 87% of retail prices and over 94% of wholesale prices remained fixed. Enterprises could choose among several pricing regimes. The shares describe the reach of a rule. They measure neither the value of goods sold at these prices nor the performance of a fully implemented reform.
 
 ### Pražské jaro vyřešilo kalkulaci
 
@@ -668,15 +688,15 @@ Pražské jaro nabídlo vážnou odpověď na problém místních znalostí. Tě
 
 **Doklady a jejich meze**
 
-Podle Nikodyma zůstalo pevných 87 % maloobchodních a přes 94 % velkoobchodních cen. Podniky přitom mohly volit z více cenových režimů. Podíly udávají rozsah cenového režimu. Neměří hodnotu zboží prodaného za tyto ceny ani výkon hospodářství po případném dokončení reformy.
+**Pevné ceny během Šikovy reformy** · Podle Nikodyma zůstalo pevných 87 % maloobchodních a přes 94 % velkoobchodních cen. Podniky přitom mohly volit z více cenových režimů. Podíly udávají rozsah cenového režimu. Neměří hodnotu zboží prodaného za tyto ceny ani výkon hospodářství po případném dokončení reformy.
 
-**Source · Pramen**
+**Sources · Prameny**
 
 Tomáš Nikodym (2013). [The failure of the Šik’s reform in Czechoslovakia in the 1960s](<https://cep.slu.cz/pdfs/cep/2013/01/05.pdf>)
 
-Page 47, paragraph ending at footnote 36 / Strana 47, odstavec s odkazem na poznámku 36
+Page 47, paragraph ending at footnote 36 / Strana 47, odstavec s odkazem na poznámku 36 · [Evidence · Doklady](http://localhost:3000/#archive/evidence-prague-reform)
 
-[Debate · Debata](http://localhost:3000/#claims/prague-reform) · [Full reading · Celý rozbor](http://localhost:3000/#read/prague-reform) · [Evidence · Doklady](http://localhost:3000/#archive/evidence-prague-reform)
+[Debate · Debata](http://localhost:3000/#claims/prague-reform) · [Full reading · Celý rozbor](http://localhost:3000/#read/prague-reform)
 
 <a id="case-cybersyn"></a>
 
@@ -696,7 +716,7 @@ Cybersyn showed how a public network could mobilize dispersed knowledge. Its use
 
 **Evidence and limits**
 
-The government used telex reports to help direct scarce materials during a strike. Medina describes the network’s practical use and the political changes surrounding it. Emergency logistics demonstrate coordination under pressure. The episode offers no controlled comparison of long-run capital allocation, and the network was one component of the larger proposal.
+**Project Cybersyn: Chile’s Radical Experiment in Cybernetic Socialism** · The government used telex reports to help direct scarce materials during a strike. Medina describes the network’s practical use and the political changes surrounding it. Emergency logistics demonstrate coordination under pressure. The episode offers no controlled comparison of long-run capital allocation, and the network was one component of the larger proposal.
 
 ### Cybersyn vyřešil problém kalkulace
 
@@ -714,15 +734,15 @@ Cybersyn ukázal, jak může veřejná síť mobilizovat rozptýlené znalosti. 
 
 **Doklady a jejich meze**
 
-Vláda použila telexové zprávy, aby pomohla nasměrovat vzácné materiály během stávky. Medina popisuje praktické využití sítě a politické změny, které ji obklopují. Nouzová logistika prokazuje koordinaci pod tlakem. Epizoda nenabízí žádné kontrolované srovnání dlouhodobé alokace kapitálu a síť byla jednou složkou většího návrhu.
+**Projekt Cybersyn: Chilský radikální experiment v kybernetickém socialismu** · Vláda použila telexové zprávy, aby pomohla nasměrovat vzácné materiály během stávky. Medina popisuje praktické využití sítě a politické změny, které ji obklopují. Nouzová logistika prokazuje koordinaci pod tlakem. Epizoda nenabízí žádné kontrolované srovnání dlouhodobé alokace kapitálu a síť byla jednou složkou většího návrhu.
 
-**Source · Pramen**
+**Sources · Prameny**
 
 Eden Medina (2023). [Project Cybersyn: Chile’s Radical Experiment in Cybernetic Socialism](<https://thereader.mitpress.mit.edu/project-cybersyn-chiles-radical-experiment-in-cybernetic-socialism/>)
 
-MIT Press Reader, “Allende’s Last Year,” on the October 1972 strike and the telex network. / MIT Press Reader, „Allendův poslední rok“, o stávce v říjnu 1972 a telexové síti.
+MIT Press Reader, “Allende’s Last Year,” on the October 1972 strike and the telex network. / MIT Press Reader, „Allendův poslední rok“, o stávce v říjnu 1972 a telexové síti. · [Evidence · Doklady](http://localhost:3000/#archive/chilean-telex)
 
-[Debate · Debata](http://localhost:3000/#claims/cybersyn) · [Full reading · Celý rozbor](http://localhost:3000/#read/cybersyn) · [Evidence · Doklady](http://localhost:3000/#archive/chilean-telex)
+[Debate · Debata](http://localhost:3000/#claims/cybersyn) · [Full reading · Celý rozbor](http://localhost:3000/#read/cybersyn)
 
 <a id="case-walmart"></a>
 
@@ -742,7 +762,7 @@ Walmart demonstrates that large organizations can coordinate many activities int
 
 **Evidence and limits**
 
-Walmart reports using 164 US distribution facilities. Its own trucks transport much of its merchandise while contracted common carriers move most of its perishable groceries. This filing documents a mix of internal direction and contracting. It does not show that any given corporate boundary is optimal or that a national plan would succeed or fail.
+**Who moves the merchandise at Walmart?** · Walmart reports using 164 US distribution facilities. Its own trucks transport much of its merchandise while contracted common carriers move most of its perishable groceries. This filing documents a mix of internal direction and contracting. It does not show that any given corporate boundary is optimal or that a national plan would succeed or fail.
 
 ### Walmart dokazuje funkčnost plánované ekonomiky
 
@@ -760,15 +780,15 @@ Walmart prokazuje, že velké organizace mohou interně koordinovat mnoho aktivi
 
 **Doklady a jejich meze**
 
-Walmart hlásí, že využívá 164 amerických distribučních zařízení. Vlastní nákladní vozidla přepravují velkou část zboží, zatímco nasmlouvaní běžní dopravci přepravují většinu potravin podléhajících zkáze. Toto podání dokumentuje kombinaci vnitřního směru a uzavírání smluv. Neprokazuje, že jakákoli daná firemní hranice je optimální nebo že by národní plán uspěl nebo selhal.
+**Kdo přemisťuje zboží ve Walmartu?** · Walmart hlásí, že využívá 164 amerických distribučních zařízení. Vlastní nákladní vozidla přepravují velkou část zboží, zatímco nasmlouvaní běžní dopravci přepravují většinu potravin podléhajících zkáze. Toto podání dokumentuje kombinaci vnitřního směru a uzavírání smluv. Neprokazuje, že jakákoli daná firemní hranice je optimální nebo že by národní plán uspěl nebo selhal.
 
-**Source · Pramen**
+**Sources · Prameny**
 
 Walmart Inc. (2025). [Form 10-K for the fiscal year ended January 31, 2025](<https://www.sec.gov/Archives/edgar/data/104169/000010416925000021/wmt-20250131.htm>)
 
-Form 10-K for the fiscal year ended January 31, 2025, Item 1, Walmart U.S. Segment, Distribution. / Formulář 10-K pro fiskální rok skončil 31. ledna 2025, bod 1, Walmart USA. Segment, Distribuce.
+Form 10-K for the fiscal year ended January 31, 2025, Item 1, Walmart U.S. Segment, Distribution. / Formulář 10-K pro fiskální rok skončil 31. ledna 2025, bod 1, Walmart USA. Segment, Distribuce. · [Evidence · Doklady](http://localhost:3000/#archive/walmart-distribution)
 
-[Debate · Debata](http://localhost:3000/#claims/walmart) · [Full reading · Celý rozbor](http://localhost:3000/#read/walmart) · [Evidence · Doklady](http://localhost:3000/#archive/walmart-distribution)
+[Debate · Debata](http://localhost:3000/#claims/walmart) · [Full reading · Celý rozbor](http://localhost:3000/#read/walmart)
 
 <a id="case-merchant-law"></a>
 
@@ -788,7 +808,7 @@ A seller can keep a promise because default would cost more in future business t
 
 **Evidence and limits**
 
-By the 1260s fair wardens could fine and imprison. In 1297 French royal officials seized Flemish goods. Some merchants then faced exclusion for debts they could no longer pay. These were different authorities at different dates. The documents rule out a purely private history of the fairs. They cannot establish that a monopoly was indispensable.
+**Two uses of public force at the Champagne fairs** · By the 1260s fair wardens could fine and imprison. In 1297 French royal officials seized Flemish goods. Some merchants then faced exclusion for debts they could no longer pay. These were different authorities at different dates. The documents rule out a purely private history of the fairs. They cannot establish that a monopoly was indispensable.
 
 ### Každá smlouva potřebuje svrchovaného vládce
 
@@ -806,15 +826,15 @@ Prodávající může dodržet slib, protože by porušením přišel o víc na 
 
 **Doklady a jejich meze**
 
-V šedesátých letech 13. století mohli správci trhů pokutovat a věznit. Roku 1297 zabavili francouzští královští úředníci vlámské zboží. Některým kupcům pak kvůli nesplatitelným dluhům zakázali účast na trzích. Šlo o různé úřady v různých obdobích. Dokumenty vylučují výklad trhů jako čistě soukromého řádu. Neprokazují nezbytnost monopolu.
+**Dvojí užití veřejné moci na trzích v Champagne** · V šedesátých letech 13. století mohli správci trhů pokutovat a věznit. Roku 1297 zabavili francouzští královští úředníci vlámské zboží. Některým kupcům pak kvůli nesplatitelným dluhům zakázali účast na trzích. Šlo o různé úřady v různých obdobích. Dokumenty vylučují výklad trhů jako čistě soukromého řádu. Neprokazují nezbytnost monopolu.
 
-**Source · Pramen**
+**Sources · Prameny**
 
 Jeremy Edwards and Sheilagh Ogilvie (2012). [What lessons for economic development can we draw from the Champagne fairs?](<https://sheilaghogilvie.com/wp-content/uploads/publications/Edwards-Ogilvie-2012-Champagne-Fairs.pdf>)
 
-Pages 133–134 on wardens and p. 139 on Lagny, 2 January 1297 / Strany 133–134 o správcích a strana 139 o Lagny dne 2. ledna 1297
+Pages 133–134 on wardens and p. 139 on Lagny, 2 January 1297 / Strany 133–134 o správcích a strana 139 o Lagny dne 2. ledna 1297 · [Evidence · Doklady](http://localhost:3000/#archive/evidence-merchant-law)
 
-[Debate · Debata](http://localhost:3000/#claims/merchant-law) · [Full reading · Celý rozbor](http://localhost:3000/#read/merchant-law) · [Evidence · Doklady](http://localhost:3000/#archive/evidence-merchant-law)
+[Debate · Debata](http://localhost:3000/#claims/merchant-law) · [Full reading · Celý rozbor](http://localhost:3000/#read/merchant-law)
 
 <a id="case-ujamaa-villages"></a>
 
@@ -834,7 +854,7 @@ Tanzanian villagers could and did organize common projects. The state also force
 
 **Evidence and limits**
 
-Greco dates the forced phase to 1973–75. By the 1980s village assemblies in Tanga were pursuing claims on plantation land. Her Tanga research included 123 interviews and 50 archival documents. The fieldwork traces institutions over time. It cannot establish the national income effect of relocation or validate every claim made by a village.
+**From resettlement to land claims in Tanzania** · Greco dates the forced phase to 1973–75. By the 1980s village assemblies in Tanga were pursuing claims on plantation land. Her Tanga research included 123 interviews and 50 archival documents. The fieldwork traces institutions over time. It cannot establish the national income effect of relocation or validate every claim made by a village.
 
 ### Udžamá byla dobrovolná spolupráce
 
@@ -852,15 +872,15 @@ Tanzanští vesničané dokázali organizovat společné projekty a také to dě
 
 **Doklady a jejich meze**
 
-Greco datuje fázi nuceného přesídlování do let 1973–1975. V osmdesátých letech vznášela vesnická shromáždění v regionu Tanga nároky na půdu plantáží. Zdejší výzkum zahrnoval 123 rozhovorů a 50 archivních dokumentů. Terénní výzkum sleduje vývoj institucí. Neurčuje dopad přesídlení na národní důchod ani nepotvrzuje oprávněnost každého nároku obce.
+**Od přesídlení k pozemkovým nárokům v Tanzanii** · Greco datuje fázi nuceného přesídlování do let 1973–1975. V osmdesátých letech vznášela vesnická shromáždění v regionu Tanga nároky na půdu plantáží. Zdejší výzkum zahrnoval 123 rozhovorů a 50 archivních dokumentů. Terénní výzkum sleduje vývoj institucí. Neurčuje dopad přesídlení na národní důchod ani nepotvrzuje oprávněnost každého nároku obce.
 
-**Source · Pramen**
+**Sources · Prameny**
 
 Elisa Greco (2016). [Village land politics and the legacy of ujamaa](<https://eprints.whiterose.ac.uk/id/eprint/108064/3/AAM%20Greco%20Village%20Politics.pdf>)
 
-Accepted manuscript, opening chronology and section on collective land claims in Tanga / Přijatý rukopis, úvodní chronologie a část o společných pozemkových nárocích v regionu Tanga
+Accepted manuscript, opening chronology and section on collective land claims in Tanga / Přijatý rukopis, úvodní chronologie a část o společných pozemkových nárocích v regionu Tanga · [Evidence · Doklady](http://localhost:3000/#archive/evidence-ujamaa-villages)
 
-[Debate · Debata](http://localhost:3000/#claims/ujamaa-villages) · [Full reading · Celý rozbor](http://localhost:3000/#read/ujamaa-villages) · [Evidence · Doklady](http://localhost:3000/#archive/evidence-ujamaa-villages)
+[Debate · Debata](http://localhost:3000/#claims/ujamaa-villages) · [Full reading · Celý rozbor](http://localhost:3000/#read/ujamaa-villages)
 
 <a id="case-science-funding"></a>
 
@@ -880,7 +900,7 @@ US research grants appear to generate additional private patents. That is eviden
 
 **Evidence and limits**
 
-A $10 million increase in NIH funding is estimated to generate a net 2.7 additional private patents in biotechnology and pharmaceuticals. An estimate of downstream inventions as measured by patents in a particular system. Patent value, alternative uses of funds and health effects are separate outcomes.
+**Public R&D Investments and Private-sector Patenting: Evidence from NIH Funding Rules** · A $10 million increase in NIH funding is estimated to generate a net 2.7 additional private patents in biotechnology and pharmaceuticals. An estimate of downstream inventions as measured by patents in a particular system. Patent value, alternative uses of funds and health effects are separate outcomes.
 
 ### Inovace závisejí na státu
 
@@ -898,15 +918,15 @@ Americké výzkumné granty zřejmě vedou k dalším soukromým patentům. To s
 
 **Doklady a jejich meze**
 
-Odhaduje se, že zvýšení financování NIH o 10 milionů dolarů vytvoří čistých 2,7 dalších soukromých patentů v biotechnologiích a léčivech. Odhad navazujících vynálezů měřených patenty v určitém systému. Patentová hodnota, alternativní využití finančních prostředků a účinky na zdraví jsou samostatné výsledky.
+**Investice do veřejného výzkumu a vývoje a patentování soukromého sektoru: Důkazy z pravidel financování NIH** · Odhaduje se, že zvýšení financování NIH o 10 milionů dolarů vytvoří čistých 2,7 dalších soukromých patentů v biotechnologiích a léčivech. Odhad navazujících vynálezů měřených patenty v určitém systému. Patentová hodnota, alternativní využití finančních prostředků a účinky na zdraví jsou samostatné výsledky.
 
-**Source · Pramen**
+**Sources · Prameny**
 
 Pierre Azoulay, Joshua S. Graff Zivin, Danielle Li and Bhaven N. Sampat (2019). [Public R&D Investments and Private-sector Patenting: Evidence from NIH Funding Rules](<https://ideas.repec.org/a/oup/restud/v86y2019i1p117-152..html>)
 
-Review of Economic Studies 86(1), 117–152. Abstract, research-area variation from grant review rules. / Přehled ekonomických studií 86(1), 117–152. Abstrakt, výzkum-oblast variace z pravidel pro přezkum grantů.
+Review of Economic Studies 86(1), 117–152. Abstract, research-area variation from grant review rules. / Přehled ekonomických studií 86(1), 117–152. Abstrakt, výzkum-oblast variace z pravidel pro přezkum grantů. · [Evidence · Doklady](http://localhost:3000/#archive/nih-patenting)
 
-[Debate · Debata](http://localhost:3000/#claims/science-funding) · [Full reading · Celý rozbor](http://localhost:3000/#read/science-funding) · [Evidence · Doklady](http://localhost:3000/#archive/nih-patenting)
+[Debate · Debata](http://localhost:3000/#claims/science-funding) · [Full reading · Celý rozbor](http://localhost:3000/#read/science-funding)
 
 <a id="case-warlords"></a>
 
@@ -926,7 +946,7 @@ Predation is a genuine danger for stateless security. Yet in parts of Medellín,
 
 **Evidence and limits**
 
-A border change moved some blocks closer to state security services. Over time, gangs governed more in those blocks, especially where drug revenues were at stake. Interviewed leaders described maintaining order as a way to protect those revenues. A service can benefit residents and help an armed group protect its rents. The comparison concerns gangs operating alongside a state and leaves the behavior of competing contractual patrols open.
+**Why do gangs settle local disputes?** · A border change moved some blocks closer to state security services. Over time, gangs governed more in those blocks, especially where drug revenues were at stake. Interviewed leaders described maintaining order as a way to protect those revenues. A service can benefit residents and help an armed group protect its rents. The comparison concerns gangs operating alongside a state and leaves the behavior of competing contractual patrols open.
 
 ### Bez státu vždy vládnou gangy
 
@@ -944,15 +964,15 @@ Bezstátnímu zajištění bezpečnosti skutečně hrozí vydírání. V částe
 
 **Doklady a jejich meze**
 
-Hraniční změna posunula některé bloky blíže ke státním bezpečnostním službám. Postupem času gangy vládly více v těchto blocích, zejména tam, kde byly v sázce příjmy z drog. Dotazovaní lídři popsali udržování pořádku jako způsob, jak tyto příjmy chránit. Služba může být přínosem pro obyvatele a pomoci ozbrojené skupině chránit její nájemné. Srovnání se týká gangů působících po boku státu a ponechává otevřené chování konkurenčních smluvních hlídek.
+**Proč gangy řeší místní spory?** · Hraniční změna posunula některé bloky blíže ke státním bezpečnostním službám. Postupem času gangy vládly více v těchto blocích, zejména tam, kde byly v sázce příjmy z drog. Dotazovaní lídři popsali udržování pořádku jako způsob, jak tyto příjmy chránit. Služba může být přínosem pro obyvatele a pomoci ozbrojené skupině chránit její nájemné. Srovnání se týká gangů působících po boku státu a ponechává otevřené chování konkurenčních smluvních hlídek.
 
-**Source · Pramen**
+**Sources · Prameny**
 
 Christopher Blattman, Gustavo Duncan, Benjamin Lessing and Santiago Tobón (2025). [Gang Rule: Understanding and Countering Criminal Governance](<https://ideas.repec.org/a/oup/restud/v92y2025i3p1497-1531..html>)
 
-Gang Rule, Review of Economic Studies 92(3), pp. 1497–1531. Abstract on the change in administrative borders in Medellín. / Gang Rule, Review of Economic Studies 92(3), s. (přezkum ekonomických studií 92(3), s.) 1497–1531. Abstrakt ke změně administrativních hranic v Medellínu.
+Gang Rule, Review of Economic Studies 92(3), pp. 1497–1531. Abstract on the change in administrative borders in Medellín. / Gang Rule, Review of Economic Studies 92(3), s. (přezkum ekonomických studií 92(3), s.) 1497–1531. Abstrakt ke změně administrativních hranic v Medellínu. · [Evidence · Doklady](http://localhost:3000/#archive/medellin-governance)
 
-[Debate · Debata](http://localhost:3000/#claims/warlords) · [Full reading · Celý rozbor](http://localhost:3000/#read/warlords) · [Evidence · Doklady](http://localhost:3000/#archive/medellin-governance)
+[Debate · Debata](http://localhost:3000/#claims/warlords) · [Full reading · Celý rozbor](http://localhost:3000/#read/warlords)
 
 <a id="case-safety-net"></a>
 
@@ -972,7 +992,7 @@ Private relief reached real households. Evidence from six Christian denomination
 
 **Evidence and limits**
 
-Using six Christian denominations and variation in local relief spending, the authors estimated crowding out equivalent to about 30% of church spending and 3% of New Deal spending. The same change looks different with each denominator. The causal reading needs the instruments to shift church charity only through public relief. The estimates leave the response of other donors and the long-run effect of withdrawing aid unresolved.
+**Church charity and New Deal relief** · Using six Christian denominations and variation in local relief spending, the authors estimated crowding out equivalent to about 30% of church spending and 3% of New Deal spending. The same change looks different with each denominator. The causal reading needs the instruments to shift church charity only through public relief. The estimates leave the response of other donors and the long-run effect of withdrawing aid unresolved.
 
 ### Soukromá dobročinnost nedokáže ochránit chudé
 
@@ -990,15 +1010,15 @@ Soukromá pomoc se k domácnostem skutečně dostala. Údaje ze šesti křesťan
 
 **Doklady a jejich meze**
 
-S využitím šesti křesťanských denominací a variací v místních výdajích na pomoc autoři odhadují, že se vyrovná přibližně 30% výdajů na církev a 3% výdajů na New Deal. Stejná změna vypadá s každým jmenovatelem jinak. Příčinné čtení potřebuje nástroje k posunu církevní charity pouze prostřednictvím veřejné úlevy. Odhady ponechávají reakci ostatních dárců a dlouhodobý účinek stažení pomoci nevyřešen.
+**Církevní charita a New Deal úleva** · S využitím šesti křesťanských denominací a variací v místních výdajích na pomoc autoři odhadují, že se vyrovná přibližně 30% výdajů na církev a 3% výdajů na New Deal. Stejná změna vypadá s každým jmenovatelem jinak. Příčinné čtení potřebuje nástroje k posunu církevní charity pouze prostřednictvím veřejné úlevy. Odhady ponechávají reakci ostatních dárců a dlouhodobý účinek stažení pomoci nevyřešen.
 
-**Source · Pramen**
+**Sources · Prameny**
 
 Jonathan Gruber and Daniel M. Hungerman (2007). [Faith-based charity and crowd-out during the Great Depression](<https://ideas.repec.org/a/eee/pubeco/v91y2007i5-6p1043-1069.html>)
 
-Faith-based charity and crowd-out during the Great Depression. Journal of Public Economics 91, pp. 1043–1069, abstract. / Charita založená na víře a dav během Velké hospodářské krize. Časopis veřejné ekonomie 91, s. 1043–1069, abstraktní.
+Faith-based charity and crowd-out during the Great Depression. Journal of Public Economics 91, pp. 1043–1069, abstract. / Charita založená na víře a dav během Velké hospodářské krize. Časopis veřejné ekonomie 91, s. 1043–1069, abstraktní. · [Evidence · Doklady](http://localhost:3000/#archive/church-relief)
 
-[Debate · Debata](http://localhost:3000/#claims/safety-net) · [Full reading · Celý rozbor](http://localhost:3000/#read/safety-net) · [Evidence · Doklady](http://localhost:3000/#archive/church-relief)
+[Debate · Debata](http://localhost:3000/#claims/safety-net) · [Full reading · Celý rozbor](http://localhost:3000/#read/safety-net)
 
 <a id="case-swedish-funds"></a>
 
@@ -1018,7 +1038,7 @@ Sweden shows that high taxes, social insurance and profitable firms can coexist.
 
 **Evidence and limits**
 
-Together the funds held 2.6% of Stockholm’s stock exchange value. Engineering accounted for 35% of their listed portfolio against 28% for the exchange. The chart compares portfolio weights. A 35% weight in engineering tells us nothing directly about the funds’ voting share at an engineering firm.
+**What Sweden’s five funds owned** · Together the funds held 2.6% of Stockholm’s stock exchange value. Engineering accounted for 35% of their listed portfolio against 28% for the exchange. The chart compares portfolio weights. A 35% weight in engineering tells us nothing directly about the funds’ voting share at an engineering firm.
 
 ### Švédsko prokázalo úspěch zaměstnanecké kontroly ve velkém
 
@@ -1036,15 +1056,15 @@ Když odbory mírní mzdové požadavky, vlastníkům výkonných firem zbývá 
 
 **Doklady a jejich meze**
 
-Fondy dohromady vlastnily 2,6 % hodnoty stockholmské burzy. Strojírenství tvořilo 35 % jejich portfolia kótovaných akcií a 28 % celé burzy. Graf porovnává váhy v portfoliích. Z podílu strojírenství ve výši 35 % přímo nevyčteme, kolik hlasů měly fondy v konkrétní strojírně.
+**Co vlastnilo pět švédských fondů** · Fondy dohromady vlastnily 2,6 % hodnoty stockholmské burzy. Strojírenství tvořilo 35 % jejich portfolia kótovaných akcií a 28 % celé burzy. Graf porovnává váhy v portfoliích. Z podílu strojírenství ve výši 35 % přímo nevyčteme, kolik hlasů měly fondy v konkrétní strojírně.
 
-**Source · Pramen**
+**Sources · Prameny**
 
 Rikard Westerberg (2022). [From Marxist Venture to Venture Capitalists: The Swedish Wage-Earner Funds and the Market Turn, 1983–1994](<https://www.cambridge.org/core/services/aop-cambridge-core/content/view/A3EA6060B9A66F27C32D1CEDC065CC04/S1467222722000234a.pdf/div-class-title-from-marxist-venture-to-venture-capitalists-the-swedish-wage-earner-funds-and-the-market-turn-1983-1994-div.pdf>)
 
-Page 1024 and table 2, 31 December 1991 / Strana 1024 a tabulka 2, 31. prosince 1991
+Page 1024 and table 2, 31 December 1991 / Strana 1024 a tabulka 2, 31. prosince 1991 · [Evidence · Doklady](http://localhost:3000/#archive/evidence-swedish-funds)
 
-[Debate · Debata](http://localhost:3000/#claims/swedish-funds) · [Full reading · Celý rozbor](http://localhost:3000/#read/swedish-funds) · [Evidence · Doklady](http://localhost:3000/#archive/evidence-swedish-funds)
+[Debate · Debata](http://localhost:3000/#claims/swedish-funds) · [Full reading · Celý rozbor](http://localhost:3000/#read/swedish-funds)
 
 <a id="case-market-power"></a>
 
@@ -1064,7 +1084,7 @@ A price war is costly. Recouping that cost takes durable barriers to entry. Cart
 
 **Evidence and limits**
 
-Across studies the average duration was about five years. Many agreements failed in under a year. Others survived five to ten years, and some for decades. Survival among studied cartels leaves undetected agreements out. Neither the size of an overcharge nor the effect of removing legal barriers follows from duration alone.
+**What Determines Cartel Success?** · Across studies the average duration was about five years. Many agreements failed in under a year. Others survived five to ten years, and some for decades. Survival among studied cartels leaves undetected agreements out. Neither the size of an overcharge nor the effect of removing legal barriers follows from duration alone.
 
 ### Konkurence nevyhnutelně končí monopolem
 
@@ -1082,15 +1102,15 @@ Cenová válka je drahá. Získat náklady zpět vyžaduje trvalejší překáž
 
 **Doklady a jejich meze**
 
-Napříč studiemi byla průměrná doba trvání asi pět let. Mnoho dohod selhalo za méně než rok. Další přežily pět až deset let, a některé desítky let. Přežití mezi studovanými kartely zanechává nezjištěné dohody. Ani velikost přeplatku, ani účinek odstranění právních překážek nezbývá pouze trvání.
+**Co Určuje Úspěch Kartelu?** · Napříč studiemi byla průměrná doba trvání asi pět let. Mnoho dohod selhalo za méně než rok. Další přežily pět až deset let, a některé desítky let. Přežití mezi studovanými kartely zanechává nezjištěné dohody. Ani velikost přeplatku, ani účinek odstranění právních překážek nezbývá pouze trvání.
 
-**Source · Pramen**
+**Sources · Prameny**
 
 Margaret C. Levenstein and Valerie Y. Suslow (2006). [What Determines Cartel Success?](<https://www.aeaweb.org/articles?id=10.1257/002205106776162681>)
 
-Journal of Economic Literature 44(1), pp. 43–95. Abstract on duration and breakup. / Časopis ekonomické literatury 44(1), s. 43–95. Abstrakt o délce trvání a rozchodu.
+Journal of Economic Literature 44(1), pp. 43–95. Abstract on duration and breakup. / Časopis ekonomické literatury 44(1), s. 43–95. Abstrakt o délce trvání a rozchodu. · [Evidence · Doklady](http://localhost:3000/#archive/cartel-duration)
 
-[Debate · Debata](http://localhost:3000/#claims/market-power) · [Full reading · Celý rozbor](http://localhost:3000/#read/market-power) · [Evidence · Doklady](http://localhost:3000/#archive/cartel-duration)
+[Debate · Debata](http://localhost:3000/#claims/market-power) · [Full reading · Celý rozbor](http://localhost:3000/#read/market-power)
 
 <a id="case-wage-floor"></a>
 
@@ -1110,7 +1130,7 @@ The small average change after 138 increases challenges a prediction of large, u
 
 **Evidence and limits**
 
-For 138 US state minimum wage increases over 1979–2016, jobs near or above the new floor roughly offset the shortfall below it. Total low-wage employment changed little on average over the following five years. Some tradable sectors showed losses. A count of jobs cannot track every worker who lost a position, changed hours or missed a chance to enter.
+**The Effect of Minimum Wages on Low-Wage Jobs** · For 138 US state minimum wage increases over 1979–2016, jobs near or above the new floor roughly offset the shortfall below it. Total low-wage employment changed little on average over the following five years. Some tradable sectors showed losses. A count of jobs cannot track every worker who lost a position, changed hours or missed a chance to enter.
 
 ### Zvýšení minimální mzdy nestojí žádná místa
 
@@ -1128,15 +1148,15 @@ Malá průměrná změna po 138 zvýšeních zpochybňuje předpověď velkých 
 
 **Doklady a jejich meze**
 
-U 138 zvýšení minimální mzdy v USA v letech 1979–2016 pracovní místa poblíž nebo nad novým podlažím zhruba kompenzovala výpadek pod ním. Celková zaměstnanost s nízkými mzdami se v následujících pěti letech v průměru změnila jen málo. Některé obchodovatelné sektory vykazovaly ztráty. Počet pracovních míst nemůže sledovat každého pracovníka, který ztratil pozici, změnil hodiny nebo propásl šanci vstoupit.
+**Vliv minimální mzdy na pracovní místa s nízkými mzdami** · U 138 zvýšení minimální mzdy v USA v letech 1979–2016 pracovní místa poblíž nebo nad novým podlažím zhruba kompenzovala výpadek pod ním. Celková zaměstnanost s nízkými mzdami se v následujících pěti letech v průměru změnila jen málo. Některé obchodovatelné sektory vykazovaly ztráty. Počet pracovních míst nemůže sledovat každého pracovníka, který ztratil pozici, změnil hodiny nebo propásl šanci vstoupit.
 
-**Source · Pramen**
+**Sources · Prameny**
 
 Doruk Cengiz, Arindrajit Dube, Attila Lindner and Ben Zipperer (2019). [The Effect of Minimum Wages on Low-Wage Jobs](<https://ideas.repec.org/a/oup/qjecon/v134y2019i3p1405-1454..html>)
 
-Quarterly Journal of Economics 134(3), pp. 1405–1454. Abstract and estimates by wage interval. / Čtvrtletník Journal of Economics 134(3), s. 1405–1454. Abstrakt a odhady podle mzdového intervalu.
+Quarterly Journal of Economics 134(3), pp. 1405–1454. Abstract and estimates by wage interval. / Čtvrtletník Journal of Economics 134(3), s. 1405–1454. Abstrakt a odhady podle mzdového intervalu. · [Evidence · Doklady](http://localhost:3000/#archive/wage-bins)
 
-[Debate · Debata](http://localhost:3000/#claims/wage-floor) · [Full reading · Celý rozbor](http://localhost:3000/#read/wage-floor) · [Evidence · Doklady](http://localhost:3000/#archive/wage-bins)
+[Debate · Debata](http://localhost:3000/#claims/wage-floor) · [Full reading · Celý rozbor](http://localhost:3000/#read/wage-floor)
 
 <a id="case-income-security"></a>
 
@@ -1156,7 +1176,7 @@ A transfer that covers bus fare can make a job feasible. A benefit withdrawn in 
 
 **Evidence and limits**
 
-The authors found no systematic evidence that cash transfers discouraged work across the programs studied. Specific eligibility thresholds can still deter extra hours. The results need not extend to other benefit schedules, public budgets or permanent programs.
+**Debunking the Stereotype of the Lazy Welfare Recipient: Evidence from Cash Transfer Programs** · The authors found no systematic evidence that cash transfers discouraged work across the programs studied. Specific eligibility thresholds can still deter extra hours. The results need not extend to other benefit schedules, public budgets or permanent programs.
 
 ### Peněžní dávky nikdy nesnižují motivaci pracovat
 
@@ -1174,12 +1194,1056 @@ Dávka na jízdné může umožnit nástup do práce. Pokud ale při překročen
 
 **Doklady a jejich meze**
 
-Autoři nenašli žádný systematický důkaz, že by hotovostní převody odrazovaly od práce napříč studovanými programy. Specifické prahové hodnoty způsobilosti mohou ještě odradit o hodiny navíc. Výsledky se nemusí vztahovat na další plány dávek, veřejné rozpočty nebo trvalé programy.
+**Vyvrácení stereotypu příjemce líného blahobytu: Důkazy z programů převodu hotovosti** · Autoři nenašli žádný systematický důkaz, že by hotovostní převody odrazovaly od práce napříč studovanými programy. Specifické prahové hodnoty způsobilosti mohou ještě odradit o hodiny navíc. Výsledky se nemusí vztahovat na další plány dávek, veřejné rozpočty nebo trvalé programy.
 
-**Source · Pramen**
+**Sources · Prameny**
 
 Abhijit V. Banerjee, Rema Hanna, Gabriel E. Kreindler and Benjamin A. Olken (2017). [Debunking the Stereotype of the Lazy Welfare Recipient: Evidence from Cash Transfer Programs](<https://ideas.repec.org/a/oup/wbrobs/v32y2017i2p155-184..html>)
 
-World Bank Research Observer 32(2), pp. 155–184. Abstract, reanalysis of seven randomized government transfer programs in six developing countries. / Světová banka Research Observer 32(2), s. 155–184. Abstrakt, reanalýza sedmi randomizovaných vládních transferových programů v šesti rozvojových zemích.
+World Bank Research Observer 32(2), pp. 155–184. Abstract, reanalysis of seven randomized government transfer programs in six developing countries. / Světová banka Research Observer 32(2), s. 155–184. Abstrakt, reanalýza sedmi randomizovaných vládních transferových programů v šesti rozvojových zemích. · [Evidence · Doklady](http://localhost:3000/#archive/transfer-work)
 
-[Debate · Debata](http://localhost:3000/#claims/income-security) · [Full reading · Celý rozbor](http://localhost:3000/#read/income-security) · [Evidence · Doklady](http://localhost:3000/#archive/transfer-work)
+[Debate · Debata](http://localhost:3000/#claims/income-security) · [Full reading · Celý rozbor](http://localhost:3000/#read/income-security)
+
+<a id="case-atlantic-slavery"></a>
+
+## 26 · Britain’s industrial revolution depended on slavery
+
+*Capitalism in history · Britain · Atlantic slavery*
+
+**The strongest case**
+
+Slave labor supplied cotton at scale. Plantation markets bought manufactures, merchants invested profits at home and ports developed finance. Counting the slave traders’ profits alone misses those connections.
+
+**Reply**
+
+Britain drew industrial capital, raw materials and customers from economies built on slavery. There is good reason to think this accelerated growth in some places. The harder claim is that Britain could never have industrialized without slavery. To establish it we would have to know what investors, workers and suppliers would otherwise have done.
+
+> Which input had no affordable substitute, and how long would replacing it have delayed industrialization?
+
+**Evidence and limits**
+
+Trace how slave-grown inputs crossed empires, then compare the scale of these links with other industries.
+
+**Where did British industry turn as Caribbean trade shifted?** · Parron traces changing trade routes as British industrial demand expanded. Cuban sugar exports rose from 16,000 tons in 1790 to 500,000 in 1850 as slavery expanded beyond the British West Indies. These are Cuban exports to all destinations. They cannot establish how much British growth required slave labor.
+
+**Was sugar unusually important to other British industries?** · Including the British Caribbean in the domestic economy, Eltis and Engerman find no exceptionally large contribution from sugar cultivation or slave trading by value added or links to other industries. Industry shares cannot reveal what would happen to a town whose only source of new finance disappeared.
+
+### Britská průmyslová revoluce závisela na otroctví
+
+*Dějiny kapitalismu · Británie · Atlantické otroctví*
+
+**Nejsilnější obhajoba**
+
+Otrocká práce dodávala bavlnu ve velkém. Plantáže nakupovaly průmyslové zboží, obchodníci investovali zisky doma a v přístavech se rozvíjely finanční služby. Pouhý součet zisků obchodníků s otroky tyto vazby přehlíží.
+
+**Odpověď**
+
+Z ekonomik založených na otroctví získávala Británie kapitál pro průmysl, suroviny i zákazníky. Máme dobré důvody se domnívat, že to místy urychlilo růst. Obtížnější je prokázat, že bez otroctví by se Británie nikdy neindustrializovala. Museli bychom vědět, co by za jiných okolností udělali investoři, pracovníci a dodavatelé.
+
+> Kterou surovinu nešlo za přijatelnou cenu nahradit a o kolik by hledání náhrady zpozdilo industrializaci?
+
+**Doklady a jejich meze**
+
+Sledujte pohyb surovin z otrocké práce mezi říšemi a pak porovnejte rozsah těchto vazeb s jinými odvětvími.
+
+**Kam se britský průmysl obracel, když se měnil obchod v Karibiku?** · Parron sleduje proměny obchodních tras při růstu britské průmyslové poptávky. S rozšiřováním otroctví mimo britský Karibik vzrostl vývoz kubánského cukru z 16 tisíc tun v roce 1790 na 500 tisíc tun v roce 1850. Jde o vývoz Kuby do všech zemí. Nelze z něj určit, nakolik britský růst závisel na otrocké práci.
+
+**Měl cukr pro ostatní britská odvětví mimořádný význam?** · Eltis a Engerman počítají britský Karibik do domácí ekonomiky. Podle přidané hodnoty ani vazeb na další odvětví nezjistili mimořádně velký přínos pěstování cukrové třtiny či obchodu s otroky. Z podílů odvětví nevyčteme, co by se stalo s městem, které by přišlo o jediný zdroj nového kapitálu.
+
+**Sources · Prameny**
+
+Tâmis Parron (2025). [Bringing Capital Back In: The Industrial Revolution and the Crisis of Slavery in the British Empire](<https://doi.org/10.1017/S0165115325100053>)
+
+Itinerario 49(2), 2025, pp. 316–335, discussion around note 41. / Itinerario 49(2), 2025, s. 316–335, výklad u poznámky 41. · [Evidence · Doklady](http://localhost:3000/#archive/evidence-atlantic-slavery)
+
+David Eltis and Stanley L. Engerman (2000). [The Importance of Slavery and the Slave Trade to Industrializing Britain](<https://doi.org/10.1017/S0022050700024670>)
+
+Journal of Economic History 60(1), 2000, pp. 123–144, abstract. / Journal of Economic History 60(1), 2000, s. 123–144, abstrakt. · [Evidence · Doklady](http://localhost:3000/#archive/contrast-atlantic-slavery)
+
+[Debate · Debata](http://localhost:3000/#claims/atlantic-slavery) · [Full reading · Celý rozbor](http://localhost:3000/#read/atlantic-slavery)
+
+<a id="case-congo-concessions"></a>
+
+## 27 · The Congo shows what happens when firms control force
+
+*Capitalism in history · Congo Free State · Rubber*
+
+**The strongest case**
+
+A company paid for rubber could increase its take by coercing villagers. If its own guards imposed the quota, the people bearing the cost had no effective choice of protector.
+
+**Reply**
+
+Concession companies profited from forced labor under authority granted by Leopold II’s Congo Free State. The state supplied claims over territory and resources. Companies organized armed enforcement and had a commercial interest in higher deliveries. Any defense of private security has to explain how villagers could resist that combination.
+
+> Who could hear a complaint against the concession holder and enforce a ruling against its guards?
+
+**Evidence and limits**
+
+A border comparison tracks harm across generations. One concession’s production records help explain why extraction stopped.
+
+**Did old rubber boundaries leave lasting differences?** · A boundary study finds worse schooling, health and wealth inside former concessions. Separate survey and experimental evidence points to less accountable chiefs alongside greater trust and support for sharing. The comparison requires similar underlying conditions near the boundary. It cannot separate commercial ownership from the power to enforce quotas.
+
+**Why did compulsory rubber collection break down at Abir?** · Harms traces how depleted areas merged and production fell. He places the breakdown by 1906, before European pressure for reform could fully account for it. Timing at one concession does not establish how much reform campaigns changed enforcement elsewhere.
+
+### Kongo ukazuje následky soukromé kontroly nad ozbrojenou mocí
+
+*Dějiny kapitalismu · Svobodný stát Kongo · Kaučuk*
+
+**Nejsilnější obhajoba**
+
+Firma placená podle množství kaučuku mohla výnos zvýšit donucením vesničanů. Jestliže kvóty vymáhaly její vlastní stráže, lidé nesoucí náklady si nemohli účinně zvolit ochránce.
+
+**Odpověď**
+
+Společnosti s koncesí vydělávaly na nucené práci z moci, kterou jim propůjčil Svobodný stát Kongo pod vládou Leopolda II. Stát jim přiznal nároky na území a přírodní zdroje. Firmy zajišťovaly ozbrojený dohled a měly obchodní zájem na vyšších dodávkách. Každý, kdo hájí soukromé zajišťování bezpečnosti, musí vysvětlit, jak by se takovému spojení mohli vesničané bránit.
+
+> Kdo mohl projednat stížnost na držitele koncese a vymoci rozhodnutí proti jeho strážím?
+
+**Doklady a jejich meze**
+
+Srovnání podél hranice sleduje újmu napříč generacemi. Záznamy o produkci jedné koncese pomáhají vysvětlit, proč se těžba zastavila.
+
+**Přetrvaly rozdíly podél hranic kaučukových koncesí?** · Srovnání podél hranic ukazuje, že na území bývalých koncesí dosahují lidé nižšího vzdělání, mají horší zdraví a méně majetku. Další šetření a pokusy ukazují slabší kontrolu náčelníků, ale i větší důvěru a ochotu dělit se. Srovnání předpokládá obdobné výchozí podmínky v okolí hranice. Neumožňuje oddělit vliv soukromého vlastnictví podniku od pravomoci vymáhat kvóty.
+
+**Proč se u společnosti Abir zhroutil povinný sběr kaučuku?** · Harms popisuje, jak se vyčerpané oblasti spojily a produkce klesla. Systém se podle něj rozpadl nejpozději roku 1906, příliš brzy na to, aby k vysvětlení stačil evropský tlak na reformu. Z časového průběhu v jedné koncesi nelze určit, nakolik reformní kampaně ovlivnily vymáhání povinností jinde.
+
+**Sources · Prameny**
+
+Sara Lowes and Eduardo Montero (2021). [Concessions, Violence, and Indirect Rule: Evidence from the Congo Free State](<https://ideas.repec.org/a/oup/qjecon/v136y2021i4p2047-2091..html>)
+
+Quarterly Journal of Economics 136(4), 2021, pp. 2047–2091, abstract. / Quarterly Journal of Economics 136(4), 2021, s. 2047–2091, abstrakt. · [Evidence · Doklady](http://localhost:3000/#archive/evidence-congo-concessions)
+
+Robert Harms (1975). [The end of red rubber: a reassessment](<https://doi.org/10.1017/S0021853700014110>)
+
+Journal of African History 16(1), 1975, pp. 73–88, published extract. / Journal of African History 16(1), 1975, s. 73–88, zveřejněný výňatek. · [Evidence · Doklady](http://localhost:3000/#archive/contrast-congo-concessions)
+
+[Debate · Debata](http://localhost:3000/#claims/congo-concessions) · [Full reading · Celý rozbor](http://localhost:3000/#read/congo-concessions)
+
+<a id="case-india-industry"></a>
+
+## 28 · Britain destroyed Indian industry to sell its own cloth
+
+*Capitalism in history · India · Cotton textiles*
+
+**The strongest case**
+
+Britain protected domestic producers and constrained Indian tariff policy. When Lancashire mills gained access to India, many artisans lost their livelihoods. Calling that outcome free trade assumes away empire.
+
+**Reply**
+
+Britain displaced Indian cotton textiles in export markets and at home. Many Indian households lost work, especially in hand spinning. Britain also restricted market access and constrained Indian tariff policy. Yet some competitive losses began before Lancashire’s mechanized mills could explain them. And Indian mill production could rise while work at home disappeared.
+
+> Which decline began before British mills could undercut Indian producers on price?
+
+**Evidence and limits**
+
+Compare the timing of Indian supply shocks with the changing costs of labor and cotton in British mills.
+
+**When did Indian manufacturing start losing ground?** · A three-sector model and reconstructed relative prices point to local supply pressures as early as 1700. The authors place the sharpest deindustrialization around 1750–1860. A shift in grain prices relative to cloth can reflect several shocks. The timing cannot establish what an independent Indian government would have done.
+
+**How did expensive British labor become competitive?** · Early eighteenth-century British wages exceeded four times those in India. Broadberry and Gupta argue this encouraged mechanization, while rising cotton costs delayed the full competitive shift until after the Napoleonic Wars. The cost comparison cannot tell us whether displaced spinners found equally attractive work or who captured the savings on cloth.
+
+### Británie zničila indický průmysl, aby prodala vlastní látky
+
+*Dějiny kapitalismu · Indie · Bavlněné tkaniny*
+
+**Nejsilnější obhajoba**
+
+Británie chránila domácí výrobce a omezovala indickou celní politiku. Když továrny v Lancashiru získaly přístup do Indie, mnozí řemeslníci přišli o živobytí. Označení výsledku za volný obchod pomíjí koloniální moc.
+
+**Odpověď**
+
+Britské bavlněné látky vytlačily indické z mnoha zahraničních trhů i z části indického trhu. Mnohé indické domácnosti přišly o práci, zejména o ruční předení. Británie také omezovala přístup na trh a svazovala indickou celní politiku. Část konkurenční výhody však Indie ztratila dříve, než to lze vysvětlit nástupem mechanizovaných továren v Lancashiru. A zatímco domácí práce mizela, výroba v indických továrnách mohla růst.
+
+> Který úpadek začal dřív, než britské továrny dokázaly cenou porazit indické výrobce?
+
+**Doklady a jejich meze**
+
+Porovnejte načasování výpadků indické nabídky s vývojem nákladů britských továren na práci a bavlnu.
+
+**Kdy začala indická výroba ztrácet náskok?** · Model tří odvětví a rekonstruované poměry cen ukazují na místní potíže s nabídkou už kolem roku 1700. Nejprudší deindustrializaci kladou autoři zhruba do let 1750–1860. Poměr cen obilí a látek se může měnit z různých příčin. Z časového průběhu nevyplývá, jak by jednala nezávislá indická vláda.
+
+**Jak mohla drahá britská práce obstát v konkurenci?** · Na počátku osmnáctého století dosahovaly britské mzdy více než čtyřnásobku indických. Podle autorů to podnítilo mechanizaci, ale dražší bavlna oddálila plný nástup britské převahy až na dobu po napoleonských válkách. Ze srovnání nákladů nezjistíme, zda přadleny, které přišly o výdělek, našly stejně výhodnou práci ani komu připadla úspora na látce.
+
+**Sources · Prameny**
+
+David Clingingsmith and Jeffrey G. Williamson (2008). [Deindustrialization in 18th and 19th century India: Mughal decline, climate shocks and British industrial ascent](<https://ideas.repec.org/a/eee/exehis/v45y2008i3p209-234.html>)
+
+Explorations in Economic History 45(3), 2008, pp. 209–234, abstract. / Explorations in Economic History 45(3), 2008, s. 209–234, abstrakt. · [Evidence · Doklady](http://localhost:3000/#archive/evidence-india-industry)
+
+Stephen Broadberry and Bishnupriya Gupta (2009). [Lancashire, India, and shifting competitive advantage in cotton textiles, 1700–1850: the neglected role of factor prices](<https://ideas.repec.org/a/bla/ehsrev/v62y2009i2p279-305.html>)
+
+Economic History Review 62(2), 2009, pp. 279–305, abstract. / Economic History Review 62(2), 2009, s. 279–305, abstrakt. · [Evidence · Doklady](http://localhost:3000/#archive/contrast-india-industry)
+
+[Debate · Debata](http://localhost:3000/#claims/india-industry) · [Full reading · Celý rozbor](http://localhost:3000/#read/india-industry)
+
+<a id="case-industrial-wages"></a>
+
+## 29 · Industrial growth left workers behind for decades
+
+*Capitalism in history · Britain · Engels’s pause*
+
+**The strongest case**
+
+Output per worker can rise while bread and rent absorb most of the pay increase. A family that works longer hours for a slightly better diet has a weak reason to celebrate aggregate growth.
+
+**Reply**
+
+Real wages broadly kept pace with productivity after the mid-nineteenth century in an influential reconstruction. Earlier gains in family purchasing power were slow and uneven. Scholars disagree on how much of that delay reflected a shift of income toward capital.
+
+> Did pay buy more for a family, and did labor receive a larger share of what factories produced?
+
+**Evidence and limits**
+
+A household budget uses consumer prices. Labor’s share depends on what producers receive for output.
+
+**How much more could working families buy?** · Feinstein estimates less than a 15% improvement for the average working-class family from the 1780s to the 1850s after adjusting for unemployment, dependants and urban costs. Family purchasing power cannot establish how national income was divided between labor and capital or what happened to any one occupation.
+
+**Did workers lose a share of national income?** · Crafts finds that the purchasing power of earnings rose more slowly than productivity. At output prices, wages broadly kept pace and labor’s share changed little. A stable aggregate share can coexist with longer working hours, costly housing and very different gains across households.
+
+### Průmyslový růst po desetiletí míjel dělníky
+
+*Dějiny kapitalismu · Británie · Engelsova pauza*
+
+**Nejsilnější obhajoba**
+
+Výroba na pracovníka může růst, i když zdražení chleba a nájmu pohltí většinu přírůstku mzdy. Rodina, která déle pracuje za trochu lepší stravu, má malý důvod oslavovat celkový růst.
+
+**Odpověď**
+
+Podle vlivné historické rekonstrukce držely reálné mzdy od poloviny 19. století zhruba krok s produktivitou. Předtím rostla kupní síla rodin pomalu a nerovnoměrně. Odborníci se přou o to, do jaké míry se na tomto zpoždění podílel přesun důchodů ve prospěch kapitálu.
+
+> Mohla si rodina za mzdu více koupit a dostala práce větší díl hodnoty tovární výroby?
+
+**Doklady a jejich meze**
+
+Rozpočet domácnosti vychází ze spotřebitelských cen. Podíl práce závisí na cenách, které za svou produkci dostanou výrobci.
+
+**O kolik víc si dělnické rodiny mohly koupit?** · Po zohlednění nezaměstnanosti, vyživovaných osob a městských nákladů odhaduje Feinstein zlepšení životní úrovně průměrné dělnické rodiny od osmdesátých let 18. století do padesátých let 19. století na méně než 15 %. Z kupní síly rodin nevyčteme, jak se národní důchod rozdělil mezi práci a kapitál ani jak se vedlo jedné konkrétní profesi.
+
+**Přišli pracovníci o část svého podílu na národním důchodu?** · Podle Craftse rostla kupní síla výdělků pomaleji než produktivita. Při přepočtu cenami produkce s ní mzdy zhruba držely krok a podíl práce na důchodu se změnil jen málo. Stálý celkový podíl práce se nevylučuje s delší pracovní dobou, drahým bydlením ani velmi rozdílným vývojem u jednotlivých domácností.
+
+**Sources · Prameny**
+
+Charles H. Feinstein (1998). [Pessimism Perpetuated: Real Wages and the Standard of Living in Britain during and after the Industrial Revolution](<https://doi.org/10.1017/S0022050700021100>)
+
+The Journal of Economic History 58(3), 1998, pp. 625–658. Abstract on adjusted real earnings. / The Journal of Economic History 58(3), 1998, s. 625–658. Abstrakt o upravených reálných výdělcích. · [Evidence · Doklady](http://localhost:3000/#archive/evidence-industrial-wages)
+
+Nicholas Crafts (2022). [Slow real wage growth during the Industrial Revolution: productivity paradox or pro-rich growth?](<https://ideas.repec.org/a/oup/oxecpp/v74y2022i1p1-13..html>)
+
+Oxford Economic Papers 74(1), 2022, pp. 1–13. Abstract on consumption earnings and product wages. / Oxford Economic Papers 74(1), 2022, s. 1–13. Abstrakt o kupní síle výdělků a mzdách přepočtených cenami produkce. · [Evidence · Doklady](http://localhost:3000/#archive/contrast-industrial-wages)
+
+[Debate · Debata](http://localhost:3000/#claims/industrial-wages) · [Full reading · Celý rozbor](http://localhost:3000/#read/industrial-wages)
+
+<a id="case-factory-childhood"></a>
+
+## 30 · Only regulation got children out of factories
+
+*Capitalism in history · Britain & the US · Child labor*
+
+**The strongest case**
+
+A family may need a child’s earnings when every other family sends children to work. A common rule can change hiring practices across an entire market and open time for schooling.
+
+**Reply**
+
+Rising adult productivity made it easier to replace children in some industries. Legal restrictions still mattered where firms wanted to keep hiring them. A fair assessment follows the children who left, including those whose earnings had kept a sibling in school.
+
+> Where did displaced children go, and what happened to family income after a ban?
+
+**Evidence and limits**
+
+One study checks who disappeared from the census. The other asks why employers stopped hiring children in a different industry.
+
+**Children missing from British factory employment counts** · Linking cotton mill records to the 1851 census, You and Tertzakian estimate that the census undercounted children’s factory employment by about one third. A child remains in the employment count after a cut in hours. The study cannot by itself rule out gains from shorter shifts.
+
+**When canneries switched to adult labor** · Across states and over time, demand for adult workers rose with technological change. Employment and school laws still restricted child labor in plants using older methods. The relative importance of law and technology in one industry cannot establish which mattered more for every child or sector.
+
+### Teprve regulace dostala děti z továren
+
+*Dějiny kapitalismu · Británie a USA · Dětská práce*
+
+**Nejsilnější obhajoba**
+
+Rodina může potřebovat výdělek dítěte, když i všechny ostatní rodiny posílají děti pracovat. Společné pravidlo může změnit najímání v celém odvětví a uvolnit čas na školu.
+
+**Odpověď**
+
+Růst produktivity dospělých usnadnil v některých odvětvích nahrazování dětské práce. Zákonná omezení stále hrála roli tam, kde podniky chtěly děti dál zaměstnávat. Poctivé hodnocení sleduje i další osudy dětí, které z továren odešly, včetně těch, díky jejichž výdělku mohl sourozenec chodit do školy.
+
+> Kam odešly děti, které přišly o práci, a co se po zákazu stalo s příjmem rodiny?
+
+**Doklady a jejich meze**
+
+Jedna studie ověřuje, kdo vypadl ze sčítání lidu. Druhá zkoumá, proč zaměstnavatelé v jiném odvětví přestali najímat děti.
+
+**Děti, které chybějí ve statistikách zaměstnanosti v britských továrnách** · You a Tertzakian propojili evidenci bavlnářských závodů se sčítáním z roku 1851. Podle jejich odhadu sčítání nezachytilo přibližně třetinu zaměstnaných dětí v továrnách. I po zkrácení směny zůstává dítě mezi zaměstnanými. Studie sama nevylučuje, že dětem kratší pracovní doba prospěla.
+
+**Kdy konzervárny přešly na práci dospělých** · V průběhu času rostla s technologickými změnami v jednotlivých státech poptávka po dospělých pracovnících. Pracovní a školské předpisy přesto omezovaly dětskou práci v závodech se staršími postupy. Poměr vlivu zákonů a technologií v jednom odvětví neurčí, co bylo důležitější pro každé dítě nebo pro jiné obory.
+
+**Sources · Prameny**
+
+Xuesheng You and Alexander Tertzakian (2026). [Child labour and industrialization: Evidence from factory records and the 1851 British census](<https://ideas.repec.org/a/bla/ehsrev/v79y2026i1p163-188.html>)
+
+Economic History Review 79(1), 2026, pp. 163–188. Abstract on linked factory and census records. / Economic History Review 79(1), 2026, s. 163–188. Abstrakt o propojení údajů z továren a ze sčítání. · [Evidence · Doklady](http://localhost:3000/#archive/evidence-factory-childhood)
+
+Martin Brown, Jens Christiansen and Peter Philips (1992). [The Decline of Child Labor in the U.S. Fruit and Vegetable Canning Industry: Law or Economics?](<https://ideas.repec.org/a/cup/buhirw/v66y1992i04p723-770_06.html>)
+
+Business History Review 66(4), 1992, pp. 723–770. Abstract on US fruit and vegetable canning. / Business History Review 66(4), 1992, s. 723–770. Abstrakt o amerických konzervárnách ovoce a zeleniny. · [Evidence · Doklady](http://localhost:3000/#archive/contrast-factory-childhood)
+
+[Debate · Debata](http://localhost:3000/#claims/factory-childhood) · [Full reading · Celý rozbor](http://localhost:3000/#read/factory-childhood)
+
+<a id="case-irish-famine"></a>
+
+## 31 · Laissez-faire let Ireland starve while food left its ports
+
+*Capitalism in history · Ireland · 1840s*
+
+**The strongest case**
+
+Potato blight destroyed the poor’s staple food. Other food could go to paying customers abroad while relief wages lagged behind its price. The people with the greatest need could make the weakest bids.
+
+**Reply**
+
+British reliance on trade and inadequate relief left people exposed to a lethal gap between harvests. Food exports were real. Counting ships alone misses both the imports that eventually arrived and the rules that kept families from getting food in time.
+
+> How quickly would extra food have reached households unable to pay for either a meal or a passage out?
+
+**Evidence and limits**
+
+Compare purchasing power during relief works with the ability of families in different counties to emigrate.
+
+**When Irish relief wages fell behind food prices** · McGregor’s model estimates a four-week lag in public works pay adjustments and an incomplete response to price changes. The estimated wage rule cannot establish how many deaths faster payment or direct food relief would have prevented.
+
+**Could the poorest Irish families afford to leave?** · Richer Irish counties had more emigrants per death than poorer ones. The authors interpret this as evidence that poverty restricted access to emigration as relief. County comparisons cannot isolate the survival effect of a ticket from differences in local deprivation and migrant networks.
+
+### Laissez-faire nechalo Irsko hladovět při vývozu potravin
+
+*Dějiny kapitalismu · Irsko · 40. léta 19. století*
+
+**Nejsilnější obhajoba**
+
+Plíseň zničila základní potravinu chudých. Jiné potraviny mohly jít za platícími zákazníky do ciziny, zatímco mzdy z podpůrných prací zaostávaly za cenami. Nejpotřebnější mohli nabídnout nejméně.
+
+**Odpověď**
+
+Britská vláda spoléhala na obchod a poskytovala nedostatečnou pomoc. Pro lidi, kterým mezi dvěma sklizněmi došly zásoby, to mělo smrtelné následky. Potraviny se skutečně vyvážely. Pouhý počet odplouvajících lodí však nevypovídá o pozdějším dovozu ani o pravidlech, která rodinám bránila dostat se včas k jídlu.
+
+> Jak rychle by se další potraviny dostaly k rodinám, které neměly ani na jídlo, ani na cestu pryč?
+
+**Doklady a jejich meze**
+
+Porovnejte kupní sílu při podpůrných pracích s možností rodin v různých hrabstvích vystěhovat se.
+
+**Když irské mzdy z veřejných prací zaostávaly za cenami potravin** · Podle McGregorova modelu se mzdy na veřejných pracích upravovaly se čtyřtýdenním zpožděním a změny cen zohledňovaly jen částečně. Odhad pravidla pro výpočet mezd neukazuje, kolika úmrtím by zabránila rychlejší výplata nebo přímá potravinová pomoc.
+
+**Mohly si nejchudší irské rodiny dovolit odjet?** · V bohatších irských hrabstvích připadalo na jedno úmrtí více vystěhovalců než v chudších. Podle autorů bránila chudoba využít vystěhování jako cestu k záchraně. Porovnání hrabství neoddělí vliv zakoupení lodního lístku na přežití od rozdílů v místní nouzi a kontaktech s dřívějšími vystěhovalci.
+
+**Sources · Prameny**
+
+Pat McGregor (2004). [“Insufficient for the Support of a Family” - Wages on the Public Works During the Great Irish Famine](<https://ideas.repec.org/a/eso/journl/v35y2004i2p219-239.html>)
+
+The Economic and Social Review 35(2), 2004, pp. 219–239. Abstract on wage adjustment. / The Economic and Social Review 35(2), 2004, s. 219–239. Abstrakt o úpravách mezd. · [Evidence · Doklady](http://localhost:3000/#archive/evidence-irish-famine)
+
+Cormac Ó Gráda and Kevin H. O’Rourke (1997). [Migration as disaster relief: Lessons from the Great Irish Famine](<https://ideas.repec.org/a/cup/ereveh/v1y1997i01p3-25_00.html>)
+
+European Review of Economic History 1(1), 1997, pp. 3–25. Abstract on cross-county migration and mortality. / European Review of Economic History 1(1), 1997, s. 3–25. Abstrakt o srovnání migrace a úmrtnosti mezi hrabstvími. · [Evidence · Doklady](http://localhost:3000/#archive/contrast-irish-famine)
+
+[Debate · Debata](http://localhost:3000/#claims/irish-famine) · [Full reading · Celý rozbor](http://localhost:3000/#read/irish-famine)
+
+<a id="case-bengal-famine"></a>
+
+## 32 · Market prices rationed food away from starving Bengalis
+
+*Capitalism in history · Bengal · 1943*
+
+**The strongest case**
+
+War spending boosted some incomes while rice prices outran the earnings of vulnerable workers. If purchases determine access to food, a shift in purchasing power can kill even without a nationwide crop collapse.
+
+**Reply**
+
+People could lose the power to buy rice even in places where it was still for sale. A damaged harvest and wartime restrictions could make that loss worse. The evidence supports taking both dangers seriously. It does not settle how much grain a different trading system would have delivered.
+
+> How much rice could a laborer buy, and how much could actually reach that district?
+
+**Evidence and limits**
+
+Soil moisture tests the drought hypothesis. Reconstructing rice availability also requires stocks, crop losses and trade.
+
+**What was in Bengal’s rice stores?** · Bowbrick reexamines the supply comparison between 1941 and 1943. Uncertain opening stocks and errors in crop estimates could change which year had more food available. The critique cannot reconstruct all missing stocks or rule out a collapse in purchasing power among vulnerable occupations.
+
+**Was 1943 an agricultural drought?** · Using station data and simulated soil moisture, Mishra and colleagues link five of six major Indian famines to drought. The 1943 famine is the exception. A soil moisture test cannot measure cyclone damage, plant disease, rice inventories or a household’s ability to buy food.
+
+### Tržní ceny připravily hladovějící Bengálce o jídlo
+
+*Dějiny kapitalismu · Bengálsko · 1943*
+
+**Nejsilnější obhajoba**
+
+Válečné výdaje někomu zvýšily příjem, ale ceny rýže rostly rychleji než výdělky zranitelných pracovníků. Rozhoduje-li o přístupu k jídlu možnost nákupu, přesun kupní síly může zabíjet i bez celostátní neúrody.
+
+**Odpověď**
+
+Lidé mohli přijít o možnost koupit si rýži i tam, kde byla stále na prodej. Poškozená úroda a válečná omezení mohly jejich situaci ještě zhoršit. Doklady svědčí o závažnosti obou rizik. Kolik obilí by dokázalo dodat jiné uspořádání obchodu, zůstává otevřené.
+
+> Kolik rýže si mohl koupit nádeník a kolik se jí do daného okresu skutečně mohlo dostat?
+
+**Doklady a jejich meze**
+
+Půdní vlhkost umožňuje ověřit hypotézu o suchu. Odhad dostupnosti rýže vyžaduje také údaje o zásobách, ztrátách úrody a obchodu.
+
+**Kolik rýže leželo v bengálských sýpkách?** · Bowbrick znovu zkoumá srovnání let 1941 a 1943. Nejistota o počátečních zásobách a chyby v odhadech sklizně mohou změnit závěr o tom, ve kterém roce bylo více jídla. Kritika nedokáže zpětně zjistit všechny chybějící údaje o zásobách ani vyloučit propad kupní síly u ohrožených profesí.
+
+**Byl rok 1943 rokem zemědělského sucha?** · Mishra a kolegové podle dat ze stanic a modelované půdní vlhkosti spojují pět ze šesti velkých indických hladomorů se suchem. Výjimkou je hladomor z roku 1943. Rozbor půdní vlhkosti nezměří škody po cyklonu, choroby rostlin, zásoby rýže ani to, kolik jídla si rodina může koupit.
+
+**Sources · Prameny**
+
+Peter Bowbrick (1986). [The causes of famine: A refutation of Professor Sen’s theory](<https://www.bowbrick.org.uk/publications/Bowbrick%201986%20The%20Causes%20of%20Famine%20FP.pdf>)
+
+Food Policy 11(2), 1986, pp. 105–124. See pp. 111–114 on crop forecasts and stock carryover. / Food Policy 11(2), 1986, s. 105–124. Viz s. 111–114 o odhadech sklizně a převodu zásob do dalšího roku. · [Evidence · Doklady](http://localhost:3000/#archive/evidence-bengal-famine)
+
+Vimal Mishra et al. (2019). [Drought and Famine in India, 1870–2016](<https://doaj.org/api/articles/8f2d9a984ed14519b6991363533b5f42>)
+
+Geophysical Research Letters 46(4), 2019, pp. 2075–2083. Abstract in the DOAJ record. / Geophysical Research Letters 46(4), 2019, s. 2075–2083. Abstrakt v záznamu DOAJ. · [Evidence · Doklady](http://localhost:3000/#archive/contrast-bengal-famine)
+
+[Debate · Debata](http://localhost:3000/#claims/bengal-famine) · [Full reading · Celý rozbor](http://localhost:3000/#read/bengal-famine)
+
+<a id="case-business-hitler"></a>
+
+## 33 · Big business put Hitler in power
+
+*Capitalism in history · Germany · 1933*
+
+**The strongest case**
+
+Industrialists could finance the destruction of independent labor organizations and gain from access to the regime. Preserving private industrial ownership gave them something worth defending even under political direction.
+
+**Reply**
+
+Nazi leaders sought campaign funds from prominent industrialists and investors expected connected companies to benefit. The best-known fundraising meeting took place after Hitler became chancellor. To explain the appointment itself, a class theory needs evidence about earlier decisions and the alternatives they displaced.
+
+> What evidence predates the appointment, and what explains the consolidation of power afterward?
+
+**Evidence and limits**
+
+Share prices measure expected gains from political ties. Radio coverage offers a different way to study how popular support changed.
+
+**The value of connections in Berlin** · About one firm in seven in the sample had substantive Nazi links. Connected shares outperformed unconnected ones by 5–8% between January and March 1933. Adjusting for industry mix did not erase the difference. Investors could anticipate favors after an appointment they did nothing to secure. The premium cannot identify the political effect of a donation.
+
+**What changed when the broadcasts changed?** · Where listeners could receive pro-government news under Weimar, Nazi popularity rose more slowly. When broadcasts switched sides after Hitler’s appointment, the electoral effect reversed. This tests persuasion through a particular medium. It cannot apportion responsibility for the appointment among donors, voters and political elites.
+
+### Velký kapitál dostal Hitlera k moci
+
+*Dějiny kapitalismu · Německo · 1933*
+
+**Nejsilnější obhajoba**
+
+Průmyslníci mohli financovat likvidaci nezávislých dělnických organizací a těžit z přístupu k režimu. Zachování soukromého vlastnictví v průmyslu jim dávalo důvod režim podporovat i při politickém řízení.
+
+**Odpověď**
+
+Nacističtí vůdci žádali přední průmyslníky o peníze na kampaň a investoři očekávali výhody pro spřízněné podniky. Nejznámější schůzka kvůli financování se konala až po Hitlerově jmenování kancléřem. Třídní výklad samotného jmenování potřebuje důkazy o dřívějších rozhodnutích a možnostech, které vyloučila.
+
+> Které doklady předcházejí jmenování a které vysvětlují následné upevnění moci?
+
+**Doklady a jejich meze**
+
+Ceny akcií měří očekávané přínosy politických vazeb. Dosah rozhlasu umožňuje jinak zkoumat změny podpory mezi voliči.
+
+**Hodnota politických vazeb v Berlíně** · Přibližně každá sedmá zkoumaná firma měla významné vazby na nacisty. Akcie propojených firem vynesly mezi lednem a březnem 1933 o 5 až 8 % více než ostatní. Rozdíl přetrval i po zohlednění složení odvětví. Investoři mohli po jmenování očekávat výhody, i když se o ně nijak nezasloužili. Z rozdílu ve výnosech nepoznáme politický účinek daru.
+
+**Co se změnilo po obratu ve vysílání?** · Kde mohli lidé za Výmarské republiky přijímat provládní zprávy, rostla obliba nacistů pomaleji. Když po Hitlerově jmenování rozhlas změnil stranu, obrátil se i volební účinek. Jde o vliv přesvědčování prostřednictvím jednoho média. Výsledek nerozděluje odpovědnost za jmenování mezi dárce, voliče a politické elity.
+
+**Sources · Prameny**
+
+Thomas Ferguson and Hans-Joachim Voth (2008). [Betting on Hitler: The Value of Political Connections in Nazi Germany](<https://ideas.repec.org/a/oup/qjecon/v123y2008i1p101-137..html>)
+
+Quarterly Journal of Economics 123 (2008), pp. 101–137, abstract. January–March 1933. / Quarterly Journal of Economics 123 (2008), s. 101–137, abstrakt. Leden až březen 1933. · [Evidence · Doklady](http://localhost:3000/#archive/evidence-business-hitler)
+
+Maja Adena, Ruben Enikolopov, Maria Petrova, Veronica Santarosa and Ekaterina Zhuravskaya (2015). [Radio and the Rise of the Nazis in Prewar Germany](<https://ideas.repec.org/a/oup/qjecon/v130y2015i4p1885-1939.html>)
+
+Quarterly Journal of Economics 130 (2015), pp. 1885–1939, abstract on radio access and elections. / Quarterly Journal of Economics 130 (2015), s. 1885–1939, abstrakt o přístupu k rozhlasu a volbách. · [Evidence · Doklady](http://localhost:3000/#archive/contrast-business-hitler)
+
+[Debate · Debata](http://localhost:3000/#claims/business-hitler) · [Full reading · Celý rozbor](http://localhost:3000/#read/business-hitler)
+
+<a id="case-capital-coups"></a>
+
+## 34 · US corporations drove Cold War coups
+
+*Capitalism in history · Guatemala & Chile · CIA*
+
+**The strongest case**
+
+A plantation owner cannot move the land when reform threatens profits. Firms with political access can shift the cost of protecting their investments onto taxpayers and people living abroad.
+
+**Reply**
+
+Washington used covert force against elected governments and US suppliers gained from political influence. That supports a serious charge against the way American business and foreign policy interacted. The harder claim is that the need to earn returns abroad explains which governments Washington chose to overthrow.
+
+> Where did Washington decline to intervene despite large investments at risk?
+
+**Evidence and limits**
+
+Compare what investors expected at secret decisions with which suppliers actually gained orders later.
+
+**Share prices at secret decisions** · Around secret coup authorizations the authors estimate a 9% abnormal return over four days for a fully nationalized firm, rising above 13% over sixteen days. These overlapping windows measure investor expectations across cases. Gains can reveal advance information without showing that firms ordered an operation.
+
+**Who won the orders after intervention?** · After CIA interventions affected countries imported more US goods, particularly where US producers had a comparative disadvantage. Exports to America showed no similar increase. Government purchasing helps explain the pattern. Evidence of preferential trade after intervention leaves open why a specific government was targeted.
+
+### Americké korporace stály za převraty studené války
+
+*Dějiny kapitalismu · Guatemala a Chile · CIA*
+
+**Nejsilnější obhajoba**
+
+Majitel plantáže nemůže přemístit půdu, když reforma ohrozí zisky. Firmy s politickými kontakty mohou přenést náklady ochrany investic na daňové poplatníky a lidi v zahraničí.
+
+**Odpověď**
+
+Washington použil tajné operace proti zvoleným vládám a američtí dodavatelé těžili z politického vlivu. Je to vážná výtka vůči propojení amerického podnikání a zahraniční politiky. Obtížnější je doložit, že nutnost zhodnotit kapitál v zahraničí vysvětluje výběr vlád, které se Washington rozhodl svrhnout.
+
+> Kde Washington odmítl zasáhnout i přes ohrožení rozsáhlých investic?
+
+**Doklady a jejich meze**
+
+Porovnejte očekávání investorů v době tajných rozhodnutí se skutečnými zakázkami, které dodavatelé získali později.
+
+**Ceny akcií při tajných rozhodnutích** · V době, kdy americké úřady tajně schválily převrat, odhadují autoři pro plně znárodněnou firmu mimořádný výnos 9 % za čtyři dny a přes 13 % za šestnáct dní. Překrývající se období měří očekávání investorů napříč případy. Zisky mohou prozradit předběžnou informovanost, aniž by dokládaly, že si podniky akci objednaly.
+
+**Kdo získal zakázky po intervenci?** · Po zásazích CIA dovážely dotčené země víc amerického zboží, zejména tam, kde měli američtí výrobci komparativní nevýhodu. Vývoz do USA podobně nevzrostl. Vzorec pomáhají vysvětlit vládní nákupy. Doklady o zvýhodnění v obchodu po zásahu ponechávají otevřenou otázku výběru konkrétní vlády.
+
+**Sources · Prameny**
+
+Arindrajit Dube, Ethan Kaplan and Suresh Naidu (2011). [Coups, Corporations, and Classified Information](<https://ideas.repec.org/a/oup/qjecon/v126y2011i3p1375-1409.html>)
+
+Quarterly Journal of Economics 126 (2011), pp. 1375–1409, abstract on authorizations. / Quarterly Journal of Economics 126 (2011), s. 1375–1409, abstrakt k povolování zásahů. · [Evidence · Doklady](http://localhost:3000/#archive/evidence-capital-coups)
+
+Daniel Berger, William Easterly, Nathan Nunn and Shanker Satyanath (2013). [Commercial Imperialism? Political Influence and Trade During the Cold War](<https://www.aeaweb.org/articles?id=10.1257/aer.103.2.863>)
+
+American Economic Review 103 (2013), pp. 863–896, abstract on bilateral trade and procurement. / American Economic Review 103 (2013), s. 863–896, abstrakt o bilaterálním obchodu a zakázkách. · [Evidence · Doklady](http://localhost:3000/#archive/contrast-capital-coups)
+
+[Debate · Debata](http://localhost:3000/#claims/capital-coups) · [Full reading · Celý rozbor](http://localhost:3000/#read/capital-coups)
+
+<a id="case-redlining"></a>
+
+## 35 · Housing markets reproduced racial inequality
+
+*Capitalism in history · United States · Redlining*
+
+**The strongest case**
+
+Lenders value homes partly by what future buyers can borrow. When exclusion depresses resale values, even lenders without racial prejudice can have a financial incentive to reproduce it.
+
+**Reply**
+
+Private exclusion and federal underwriting reinforced each other. A neighborhood grade could record earlier segregation and deepen it later. Evidence for that feedback is a serious problem for the claim that competition quickly erases discrimination. It does not tell us how much of today’s national wealth gap came from a particular map.
+
+> Would another lender enter if most potential buyers still could not finance a purchase on that street?
+
+**Evidence and limits**
+
+Distinguish why an area received a poor grade from what that grade did to the neighborhood afterward.
+
+**How appraisers assigned the worst grade** · Across specifications the authors attribute at most 4–20% of the observed concentration of Black residents in D zones to direct racial bias in HOLC grading. Earlier exclusion could shape income, housing quality and location before appraisers arrived. The estimate puts no ceiling on discrimination in housing as a whole.
+
+**What happened across a grade boundary?** · Comparisons near HOLC boundaries point to lower subsequent homeownership, house values and rents and greater segregation on the lower-graded side. Other differences can coincide with a line. Even a causal neighborhood effect would leave the national wealth gap and the identity of each lender to be explained.
+
+### Trhy s bydlením reprodukovaly rasovou nerovnost
+
+*Dějiny kapitalismu · USA · Úvěrová diskriminace*
+
+**Nejsilnější obhajoba**
+
+Věřitelé oceňují domy i podle toho, kolik si budou moci půjčit budoucí kupci. Pokud vylučování zájemců sráží prodejní ceny, mohou mít i věřitelé bez rasových předsudků finanční důvod v něm pokračovat.
+
+**Odpověď**
+
+Soukromé vylučování zájemců a federální posuzování úvěrů se vzájemně posilovaly. Známka čtvrti mohla zachytit dřívější segregaci a později ji prohloubit. Doklady o této zpětné vazbě vážně zpochybňují tvrzení, že konkurence rychle odstraní diskriminaci. Neříkají nám, jak velkou část dnešní celostátní majetkové propasti způsobila konkrétní mapa.
+
+> Vstoupil by další věřitel, kdyby většina možných kupců v té ulici dál nemohla nákup financovat?
+
+**Doklady a jejich meze**
+
+Rozlište důvody špatného hodnocení oblasti od jeho pozdějších dopadů na čtvrť.
+
+**Jak odhadci přidělovali nejhorší známku** · Podle zvolené specifikace připisují autoři přímé rasové předpojatosti při hodnocení HOLC nejvýše 4 až 20 % zjištěného soustředění černošských obyvatel v oblastech D. Dřívější vylučování mohlo ovlivnit příjmy, kvalitu bydlení a polohu už před příchodem odhadců. Odhad neudává horní mez celkové diskriminace v bydlení.
+
+**Co následovalo na opačných stranách hranice?** · Srovnání poblíž hranic HOLC ukazuje na pozdější nižší podíl vlastnického bydlení, ceny domů i nájemné a na vyšší segregaci na straně s horší známkou. S hranicí se mohou krýt další rozdíly. I prokázaný místní účinek ponechává otevřené vysvětlení celostátní majetkové propasti a roli jednotlivých věřitelů.
+
+**Sources · Prameny**
+
+Price V. Fishback, Jessica LaVoice, Allison Shertzer and Randall P. Walsh (2023). [The HOLC Maps: How Race and Poverty Influenced Real Estate Professionals’ Evaluation of Lending Risk in the 1930s](<https://doi.org/10.1017/S0022050723000475>)
+
+Journal of Economic History 83 (2023), pp. 1019–1056, abstract and counterfactual grades. / Journal of Economic History 83 (2023), s. 1019–1056, abstrakt a alternativní výpočet známek. · [Evidence · Doklady](http://localhost:3000/#archive/evidence-redlining)
+
+Daniel Aaronson, Daniel Hartley and Bhashkar Mazumder (2021). [The Effects of the 1930s HOLC “Redlining” Maps](<https://www.aeaweb.org/articles?id=10.1257/pol.20190414>)
+
+AEJ: Economic Policy 13 (2021), pp. 355–392, abstract on boundaries and city size. / AEJ: Economic Policy 13 (2021), s. 355–392, abstrakt o hranicích a velikosti měst. · [Evidence · Doklady](http://localhost:3000/#archive/contrast-redlining)
+
+[Debate · Debata](http://localhost:3000/#claims/redlining) · [Full reading · Celý rozbor](http://localhost:3000/#read/redlining)
+
+<a id="case-depression-slump"></a>
+
+## 36 · The Great Depression exposed a crisis of overproduction
+
+*Capitalism in history · United States · 1929–33*
+
+**The strongest case**
+
+Firms cut jobs when sales fall. A single firm saves wages, but widespread cuts destroy customers’ purchasing power and leave usable factories idle alongside unmet human needs.
+
+**Reply**
+
+Unsold goods and desperate need could coexist because orders depend on purchasing power and expectations. A fall in spending helps explain the onset. To explain why the slump deepened, follow the banks that financed orders and the rules that constrained their response.
+
+> Why did otherwise similar banking districts experience different depths of collapse?
+
+**Evidence and limits**
+
+The first paper examines why durable purchases collapsed. The second asks how emergency lending affected the subsequent banking panic.
+
+**Which purchases stopped after the crash?** · Spending on consumer durables fell sharply while spending on perishables rose slightly. Romer also finds an inverse prewar relationship between stock market volatility and durable goods production. The evidence supports postponement under uncertainty. It cannot explain the entire contraction through 1933 or establish that a general glut is inevitable.
+
+**Did faster emergency loans matter in Mississippi?** · Atlanta expedited emergency lending while St. Louis held back. On the Atlanta side more banks survived, credit held up better and commerce contracted less. The boundary helps compare responses within one state. It cannot isolate every local difference or measure the long-run incentives of a standing rescue commitment.
+
+### Velká hospodářská krize odhalila krizi z nadvýroby
+
+*Dějiny kapitalismu · USA · 1929–1933*
+
+**Nejsilnější obhajoba**
+
+Při poklesu tržeb firmy propouštějí. Jedna firma ušetří na mzdách, ale plošné škrty ničí kupní sílu zákazníků. Vedle nenaplněných potřeb lidí stojí nevyužité továrny.
+
+**Odpověď**
+
+Neprodané zboží mohlo ležet ladem i za krajní nouze, protože objednávky závisejí na kupní síle a očekáváních. Pokles výdajů pomáhá vysvětlit nástup krize. Její prohloubení pochopíme lépe, když se podíváme na banky financující zakázky a na pravidla, která omezovala jejich možnosti.
+
+> Proč se jinak podobné bankovní oblasti lišily hloubkou propadu?
+
+**Doklady a jejich meze**
+
+První práce zkoumá propad nákupů zboží dlouhodobé spotřeby. Druhá sleduje vliv nouzových úvěrů na následnou bankovní paniku.
+
+**Které nákupy po krachu ustaly?** · Útrata za zboží dlouhodobé spotřeby prudce klesla, zatímco výdaje na rychle se kazící zboží mírně vzrostly. Romerová nachází také záporný vztah mezi předválečným kolísáním akciového trhu a výrobou zboží dlouhodobé spotřeby. Výsledky podporují výklad o odkládání nákupů za nejistoty. Nevysvětlí celý propad do roku 1933 ani nedokládají nevyhnutelnost všeobecné nadvýroby.
+
+**Pomohly v Mississippi rychlejší nouzové úvěry?** · Atlanta urychlila nouzové úvěrování, zatímco St. Louis postupovalo zdrženlivě. Na straně Atlanty přežil vyšší podíl bank, úvěry se udržely na vyšší úrovni a obchod poklesl méně. Hranice umožňuje srovnat reakce uvnitř jednoho státu. Neodstraní všechny místní rozdíly ani nezměří dlouhodobé pobídky vytvořené trvalým příslibem záchrany.
+
+**Sources · Prameny**
+
+Christina D. Romer (1990). [The Great Crash and the Onset of the Great Depression](<https://ideas.repec.org/a/oup/qjecon/v105y1990i3p597-624..html>)
+
+The Quarterly Journal of Economics 105(3), 1990, pp. 597–624. Abstract on late 1929 spending and prewar volatility. / The Quarterly Journal of Economics 105(3), 1990, s. 597–624. Abstrakt o výdajích koncem roku 1929 a předválečných výkyvech. · [Evidence · Doklady](http://localhost:3000/#archive/evidence-depression-slump)
+
+Gary Richardson and William Troost (2009). [Monetary Intervention Mitigated Banking Panics during the Great Depression: Quasi-Experimental Evidence from a Federal Reserve District Border, 1929–1933](<https://ideas.repec.org/a/ucp/jpolec/v117y2009i6p1031-1073.html>)
+
+Journal of Political Economy 117(6), 2009, pp. 1031–1073. Abstract comparing the two Federal Reserve districts in Mississippi during the 1930 panic. / Journal of Political Economy 117(6), 2009, s. 1031–1073. Abstrakt srovnávající dva obvody Fedu v Mississippi během paniky v roce 1930. · [Evidence · Doklady](http://localhost:3000/#archive/contrast-depression-slump)
+
+[Debate · Debata](http://localhost:3000/#claims/depression-slump) · [Full reading · Celý rozbor](http://localhost:3000/#read/depression-slump)
+
+<a id="case-mortgage-crisis"></a>
+
+## 37 · Selling mortgages rewarded reckless lending
+
+*Capitalism in history · US mortgages · 2008*
+
+**The strongest case**
+
+An originator earns a fee today while distant investors bear tomorrow’s defaults. If investors cannot see screening effort, volume can pay better than a careful check of a borrower’s income.
+
+**Reply**
+
+Selling loans can weaken incentives to check borrowers. The evidence from a famous credit score comparison is disputed. Explaining the scale of the crisis also requires a reason why losses spread through highly indebted households and financial firms.
+
+> Did the probability of selling a loan change at the very score where defaults jumped?
+
+**Evidence and limits**
+
+Both papers examine credit score thresholds. The dispute is whether crossing one changes loan sales independently of screening rules.
+
+**Did easier mortgage sales predict more defaults?** · Near the threshold, the authors report about 10–25% more defaults in the group easier to securitize at similar risk. The difference appears where screening can uncover information hard to quantify. This is a relative comparison conditional on securitization. A cutoff also used by lenders to change their own screening can undermine the causal inference.
+
+**What else changed at the credit score cutoff?** · Bubb and Kaufman trace cutoffs to lenders’ own underwriting guidelines. Screening changed at some cutoffs without a change in the probability of securitization. This weakens the case for using score cutoffs to identify the effect of loan sales. It leaves open whether a seller with less money at stake neglects checks elsewhere.
+
+### Prodej hypoték odměňoval nezodpovědné úvěrování
+
+*Dějiny kapitalismu · Americké hypotéky · 2008*
+
+**Nejsilnější obhajoba**
+
+Poskytovatel úvěru získá poplatek hned, zatímco vzdálení investoři ponesou budoucí ztráty z nesplácení. Nevidí-li investoři důkladnost prověřování, může objem vynášet víc než pečlivá kontrola příjmu žadatele.
+
+**Odpověď**
+
+Prodej úvěrů může oslabit motivaci k prověřování dlužníků. O výkladu známého srovnání podle úvěrového skóre se ale vede spor. K vysvětlení rozsahu krize potřebujeme také pochopit, proč se ztráty šířily mezi silně zadluženými domácnostmi a finančními podniky.
+
+> Změnila se pravděpodobnost prodeje úvěru právě při skóre, kde skokově vzrostlo nesplácení?
+
+**Doklady a jejich meze**
+
+Obě práce zkoumají prahy úvěrového skóre. Spor se vede o to, zda překročení prahu mění prodej úvěrů nezávisle na pravidlech prověřování.
+
+**Daly se u snáze prodejných hypoték čekat častější potíže se splácením?** · Okolo hranice uvádějí autoři při podobném riziku zhruba o 10 až 25 % více případů nesplácení ve skupině snáze sekuritizovatelných úvěrů. Rozdíl se objevuje tam, kde prověřování může odhalit obtížně měřitelné informace. Jde o relativní srovnání mezi již sekuritizovanými úvěry. Jestliže podle stejné hranice mění vlastní postup i poskytovatelé, závěr o příčině je nejistý.
+
+**Co dalšího se měnilo na hranici úvěrového skóre?** · Bubb a Kaufman vystopovali hranice v pokynech samotných poskytovatelů úvěru. Na některých hranicích se prověřování žadatelů měnilo beze změny pravděpodobnosti sekuritizace. Výsledek zpochybňuje využití bodových hranic k určení vlivu prodeje úvěrů. Zůstává otevřené, zda prodejce s menším podílem na ztrátě nezanedbává prověrky jinde.
+
+**Sources · Prameny**
+
+Benjamin J. Keys, Tanmoy Mukherjee, Amit Seru and Vikrant Vig (2010). [Did Securitization Lead to Lax Screening? Evidence from Subprime Loans](<https://ideas.repec.org/a/oup/qjecon/v125y2010i1p307-362..html>)
+
+The Quarterly Journal of Economics 125(1), 2010, pp. 307–362. Abstract on a lending threshold within securitized US subprime mortgages. / The Quarterly Journal of Economics 125(1), 2010, s. 307–362. Abstrakt o hranici pro posuzování žadatelů u sekuritizovaných amerických rizikových hypoték. · [Evidence · Doklady](http://localhost:3000/#archive/evidence-mortgage-crisis)
+
+Ryan Bubb and Alex Kaufman (2014). [Securitization and moral hazard: Evidence from credit score cutoff rules](<https://ideas.repec.org/a/eee/moneco/v63y2014icp1-18.html>)
+
+Journal of Monetary Economics 63, 2014, pp. 1–18. Abstract on the origins of credit score rules and loan-level evidence. / Journal of Monetary Economics 63, 2014, s. 1–18. Abstrakt o původu pravidel úvěrového skórování a údajích o jednotlivých půjčkách. · [Evidence · Doklady](http://localhost:3000/#archive/contrast-mortgage-crisis)
+
+[Debate · Debata](http://localhost:3000/#claims/mortgage-crisis) · [Full reading · Celý rozbor](http://localhost:3000/#read/mortgage-crisis)
+
+<a id="case-chile-reforms"></a>
+
+## 38 · Chile’s market reforms relied on dictatorship
+
+*Capitalism in history · Chile · Pinochet*
+
+**The strongest case**
+
+Repression weakens the ability of workers to resist concentrated losses. If defenders credit the reforms with later gains, they must also count the transition, the banking crisis and who bore the costs.
+
+**Reply**
+
+Chile offers evidence that import competition improved productivity in some factories. It offers much weaker grounds for claiming that dictatorship was necessary for growth. The history also raises a question for defenders of private property. When officials sell public assets cheaply to political allies, who acquires a legitimate title?
+
+> Which reform required repression, and which gains persisted under elected governments?
+
+**Evidence and limits**
+
+Productivity in manufacturing plants and national income relative to a comparison economy can move in opposite directions.
+
+**Did Chilean plants improve as imports rose?** · Pavcnik accounts for plant exit in estimating productivity. She finds improvements within plants facing import competition as well as shifts of output and resources toward more efficient producers. A manufacturing productivity measure leaves out much of household welfare. It cannot establish that dictatorship was necessary for trade reform.
+
+**How did Chile fare against a weighted comparison?** · Escalante combines other economies to approximate Chile’s earlier path. Income per capita lagged the synthetic comparison for at least the first fifteen years of military rule. The broad result survives alternative comparison sets. The comparison combines many simultaneous changes. Inherited instability and the banking crisis complicate attribution to particular policies.
+
+### Chilské tržní reformy závisely na diktatuře
+
+*Dějiny kapitalismu · Chile · Pinochetův režim*
+
+**Nejsilnější obhajoba**
+
+Represe oslabují schopnost pracujících bránit se ztrátám soustředěným na ně samotné. Připisují-li obhájci reformám pozdější zisky, musí započíst i přechod, bankovní krizi a rozložení nákladů.
+
+**Odpověď**
+
+Zkušenost Chile nasvědčuje tomu, že konkurence dovozu zvýšila produktivitu některých továren. Mnohem méně podporuje tvrzení, že k růstu byla nutná diktatura. Zastáncům soukromého vlastnictví navíc klade otázku. Kdo nabývá oprávněný vlastnický titul, když úředníci levně prodají veřejný majetek politickým spojencům?
+
+> Která reforma vyžadovala represe a které přínosy přetrvaly za zvolených vlád?
+
+**Doklady a jejich meze**
+
+Produktivita průmyslových závodů a národní příjem vůči srovnávací ekonomice se mohou pohybovat opačným směrem.
+
+**Zlepšily se chilské provozy s otevřením dovozu?** · Pavcniková při odhadu produktivity zohledňuje zánik provozů. Zjišťuje zlepšení uvnitř závodů vystavených dovozní konkurenci i přesun produkce a zdrojů k výkonnějším výrobcům. Produktivita průmyslu zachycuje jen malou část toho, co ovlivňuje životní úroveň rodin. Nedokládá, že reforma obchodu vyžadovala diktaturu.
+
+**Jak dopadlo Chile ve váženém srovnání?** · Escalante kombinuje jiné ekonomiky tak, aby vystihl dřívější vývoj Chile. Příjem na obyvatele za tímto protějškem zaostával nejméně prvních patnáct let vojenské vlády. Základní závěr obstál i při změně srovnávacího souboru. Do srovnání vstupuje mnoho současných změn. Zděděná nestabilita a bankovní krize ztěžují určení dopadů jednotlivých opatření.
+
+**Sources · Prameny**
+
+Nina Pavcnik (2002). [Trade Liberalization, Exit, and Productivity Improvements: Evidence from Chilean Plants](<https://ideas.repec.org/a/oup/restud/v69y2002i1p245-276.html>)
+
+The Review of Economic Studies 69(1), 2002, pp. 245–276. Abstract on Chilean manufacturing, plant exit and comparisons between sectors. / The Review of Economic Studies 69(1), 2002, s. 245–276. Abstrakt o chilském průmyslu, zániku provozů a srovnání odvětví. · [Evidence · Doklady](http://localhost:3000/#archive/evidence-chile-reforms)
+
+Edwar E. Escalante (2022). [The Influence of Pinochet on the Chilean Miracle](<https://doi.org/10.1017/lar.2022.54>)
+
+Latin American Research Review 57(4), 2022, pp. 831–847. “Results analysis” and the expansion of the donor pool and pretreatment period. / Latin American Research Review 57(4), 2022, s. 831–847. Oddíl „Results analysis“ a rozšíření souboru srovnávacích zemí i výchozího období. · [Evidence · Doklady](http://localhost:3000/#archive/contrast-chile-reforms)
+
+[Debate · Debata](http://localhost:3000/#claims/chile-reforms) · [Full reading · Celý rozbor](http://localhost:3000/#read/chile-reforms)
+
+<a id="case-russian-privatization"></a>
+
+## 39 · Shock privatization cost lives in Russia
+
+*Capitalism in history · Russia · 1990s*
+
+**The strongest case**
+
+A town’s largest employer often organized much of its social support. Abrupt ownership changes could destroy income, services and status simultaneously. A national average can conceal severe local harm.
+
+**Reply**
+
+Men died at higher rates in some Russian towns where privatization proceeded quickly. The evidence deserves weight in any defense of rapid reform. It cannot turn the entire national mortality surge into a death toll attributable to one policy. The legitimacy of disputed asset transfers poses a separate challenge.
+
+> How would mortality have changed under slower sales with the same end to alcohol controls?
+
+**Evidence and limits**
+
+The town comparison varies the speed of privatization. The regional comparison varies exposure to an earlier anti-alcohol campaign.
+
+**Did men face higher mortality in fast-privatizing towns?** · Family interviews in ten pairs of towns suggest 13% higher male mortality with rapid privatization after adjustment for measured differences including drinking and deprivation. The 95% confidence interval runs from 1% to 26% higher. Migration and retrospective reporting can affect the comparison. The study estimates a local association and cannot assign all excess Russian deaths to privatization.
+
+**Why did mortality rebound unevenly across Russia?** · Regions with higher prior alcohol consumption experienced larger mortality declines during the Soviet anti-alcohol campaign and larger increases in 1990–1994. The authors argue that the campaign’s end helps explain the reversal. Prior consumption is a proxy for exposure. Regional evidence cannot rule out harm from specific local sales, job losses or interruptions to services.
+
+### Šoková privatizace v Rusku stála lidské životy
+
+*Dějiny kapitalismu · Rusko · 90. léta*
+
+**Nejsilnější obhajoba**
+
+Největší zaměstnavatel ve městě často zajišťoval velkou část sociálních služeb. Náhlá změna vlastníka mohla lidi připravit najednou o příjem, služby i postavení. Celostátní průměr může místní škody skrýt.
+
+**Odpověď**
+
+V některých ruských městech s rychlou privatizací byla úmrtnost mužů vyšší. Každá obhajoba rychlé reformy by měla toto zjištění brát vážně. Nelze z něj však odvodit, že veškerý nárůst úmrtnosti v zemi připadá na jediné opatření. Samostatnou otázkou je oprávněnost sporných převodů majetku.
+
+> Jak by se vyvíjela úmrtnost při pomalejším prodeji podniků a stejném ukončení omezení alkoholu?
+
+**Doklady a jejich meze**
+
+Srovnání měst pracuje s rychlostí privatizace. Srovnání regionů s mírou působení dřívější protialkoholní kampaně.
+
+**Byla při rychlejší privatizaci ve městech vyšší úmrtnost mužů?** · Z rodinných rozhovorů v deseti dvojicích měst vychází při rychlé privatizaci o 13 % vyšší úmrtnost mužů po zohlednění měřených rozdílů včetně pití alkoholu a hmotné nouze. Podle 95% intervalu spolehlivosti je úmrtnost vyšší o 1 až 26 %. Srovnání může ovlivnit stěhování i zpětné výpovědi příbuzných. Studie odhaduje místní souvislost a nemůže přičíst všechna nadúmrtí v Rusku privatizaci.
+
+**Proč se úmrtnost v různých částech Ruska zvýšila různě?** · V regionech s dřívější vyšší spotřebou alkoholu úmrtnost za sovětské protialkoholní kampaně více klesla a v letech 1990 až 1994 více vzrostla. Obrat podle autorů pomáhá vysvětlit konec kampaně. Dřívější spotřeba slouží jako nepřímá míra dopadu kampaně. Regionální údaje nevylučují újmu z konkrétních prodejů podniků, ztráty zaměstnání či přerušení služeb.
+
+**Sources · Prameny**
+
+Aytalina Azarova and colleagues (2017). [The effect of rapid privatisation on mortality in mono-industrial towns in post-Soviet Russia: a retrospective cohort study](<https://pmc.ncbi.nlm.nih.gov/articles/PMC5459934/>)
+
+The Lancet Public Health 2(5), 2017, pp. e231–e238. Table 2, model 3, men aged 20–69 in 1992–1998. / The Lancet Public Health 2(5), 2017, s. e231–e238. Tabulka 2, model 3, muži ve věku 20 až 69 let v letech 1992 až 1998. · [Evidence · Doklady](http://localhost:3000/#archive/evidence-russian-privatization)
+
+Jay Bhattacharya, Christina Gathmann and Grant Miller (2013). [The Gorbachev Anti-Alcohol Campaign and Russia’s Mortality Crisis](<https://pmc.ncbi.nlm.nih.gov/articles/PMC3818525/>)
+
+American Economic Journal: Applied Economics 5(2), 2013, pp. 232–260. Figure 2 and table 3 compare regions by drinking before the campaign. / American Economic Journal: Applied Economics 5(2), 2013, s. 232–260. Obrázek 2 a tabulka 3 srovnávají regiony podle spotřeby alkoholu před kampaní. · [Evidence · Doklady](http://localhost:3000/#archive/contrast-russian-privatization)
+
+[Debate · Debata](http://localhost:3000/#claims/russian-privatization) · [Full reading · Celý rozbor](http://localhost:3000/#read/russian-privatization)
+
+<a id="case-unequal-exchange"></a>
+
+## 40 · Rich countries live off the South’s underpaid labor
+
+*Capitalism in history · Global trade · Labor flows*
+
+**The strongest case**
+
+A product can pass through several countries while the people making it receive a small share of the sale price. Exclusive access to customers and weak bargaining power can sustain unequal terms even when workers choose to export.
+
+**Reply**
+
+Yes, by an important measure. Goods and services consumed in wealthy countries embody far more Southern labor than flows in reverse. Valuing those hours at Northern wages gives a striking replacement cost. To estimate what a worker has lost, we also need a realistic alternative to the terms that worker faced.
+
+> What would producers earn with several competing buyers, and what would they earn without export access?
+
+**Evidence and limits**
+
+Pricing international labor flows at Northern wages and giving Egyptian rug producers export orders answer different questions about the gains from trade.
+
+**How much Southern work serves Northern demand?** · The authors estimate that in 2021 the North imported a net 826 billion hours of Southern labor through goods and services. Paying Northern wages by skill for those hours would cost €16.9 trillion. Later years use projections. The value at Northern wages cannot tell us what workers would earn with more bargaining power.
+
+**Did Egyptian rug makers benefit from export orders?** · Randomly offered access to foreign orders raised reported profits by 16–26 percent relative to controls. Producers made fewer units per hour overall but achieved higher quality on an identical task in similar time. Firm profits need not pass through to employees. The experiment compares access with no offer, leaving a bargain with more rival buyers untested.
+
+### Bohaté země žijí z nedostatečně placené práce Jihu
+
+*Dějiny kapitalismu · Světový obchod · Toky práce*
+
+**Nejsilnější obhajoba**
+
+Výrobek může projít několika zeměmi, zatímco jeho výrobci dostanou malý díl prodejní ceny. Výhradní přístup k zákazníkům a slabá vyjednávací pozice mohou udržet nerovné podmínky, i když se pracovníci pro vývoz rozhodnou sami.
+
+**Odpověď**
+
+Podle jednoho důležitého měřítka ano. Ve zboží a službách spotřebovaných v bohatých zemích je obsaženo mnohem více práce lidí z Jihu, než kolik jí proudí opačným směrem. Oceníme-li tyto hodiny mzdami na Severu, ukáže se, jak drahé by bylo tuto práci nahradit. K odhadu ztráty konkrétního pracovníka ale potřebujeme znát i reálnou alternativu k podmínkám, které měl na výběr.
+
+> Kolik by výrobci vydělali při soutěži několika odběratelů a kolik bez možnosti vyvážet?
+
+**Doklady a jejich meze**
+
+Ocenění mezinárodních toků práce mzdami Severu a přidělení vývozních zakázek egyptským výrobcům koberců odpovídají na různé otázky o výhodách obchodu.
+
+**Kolik práce na Jihu slouží poptávce Severu?** · Autoři odhadují, že v roce 2021 dovezl Sever prostřednictvím zboží a služeb po odečtení opačného toku 826 miliard hodin práce z Jihu. Zaplatit za ně mzdy běžné na Severu podle kvalifikace by stálo 16,9 bilionu eur. Novější údaje se opírají o dopočty. Z ocenění mzdami na Severu nelze určit, kolik by si lidé vydělali, kdyby měli silnější vyjednávací pozici.
+
+**Pomohly vývozní zakázky egyptským výrobcům koberců?** · Výrobci, kterým náhodně připadla nabídka zahraničních zakázek, uváděli o 16 až 26 procent vyšší zisky než kontrolní skupina. Celkově vyráběli za hodinu méně, ale při stejném zadání dosáhli za podobnou dobu vyšší kvality. Vyšší zisk firmy se nemusí projevit v odměnách zaměstnanců. Pokus srovnává skupiny s nabídkou a bez ní. Neověřuje, co by výrobci vyjednali při širší konkurenci odběratelů.
+
+**Sources · Prameny**
+
+Jason Hickel, Morena Hanbury Lemos and Felix Barbour (2024). [Unequal exchange of labour in the world economy](<https://www.nature.com/articles/s41467-024-49687-y>)
+
+Nature Communications 15, 2024, article 6298, figures 3–4 and 6, methods on EXIOBASE. / Nature Communications 15, 2024, článek 6298, grafy 3–4 a 6, metodika práce s databází EXIOBASE. · [Evidence · Doklady](http://localhost:3000/#archive/evidence-unequal-exchange)
+
+David Atkin, Amit K. Khandelwal and Adam Osman (2017). [Exporting and Firm Performance: Evidence from a Randomized Experiment](<https://ideas.repec.org/a/oup/qjecon/v132y2017i2p551-615..html>)
+
+Quarterly Journal of Economics 132(2), 2017, pp. 551–615, abstract and standardized rug test. / Quarterly Journal of Economics 132(2), 2017, s. 551–615, abstrakt a zkouška s jednotným zadáním pro výrobu koberce. · [Evidence · Doklady](http://localhost:3000/#archive/contrast-unequal-exchange)
+
+[Debate · Debata](http://localhost:3000/#claims/unequal-exchange) · [Full reading · Celý rozbor](http://localhost:3000/#read/unequal-exchange)
+
+<a id="case-poverty-counts"></a>
+
+## 41 · Capitalism created the poverty it claims to have cured
+
+*Capitalism in history · Global poverty · Long run*
+
+**The strongest case**
+
+A household that loses common land may earn more cash yet eat less. Applying modern money thresholds to subsistence economies can make the shift to paid work look like progress by construction.
+
+**Reply**
+
+Extreme poverty fell sharply in much of the developing world over recent decades. Earlier integration into commercial empires often coincided with terrible losses of health and livelihood. Both findings can stand. The question is whether a particular change gave poor families better options or took options away.
+
+> Do wages, nutrition and survival tell the same story for the same people over the same period?
+
+**Evidence and limits**
+
+Compare historical wages and health with later household surveys. They cover different populations and centuries.
+
+**Could a historical daily wage support a family?** · Reviewing five regions, Sullivan and Hickel question the claim that 90 percent lived in extreme poverty before the nineteenth century. They report lower wages, shorter stature and higher premature mortality around integration into the capitalist world economy. The urban wage comparison assumes work for 250 days a year to support four people. It cannot recover every household’s actual income or separate market access from colonial seizure.
+
+**How much did survey-based poverty fall from 1981 to 2005?** · Combining nearly 700 household surveys with new prices and national poverty lines, Chen and Ravallion estimate a fall from 52 to 25 percent in the developing world. Regional progress varied widely. Both endpoints use the study’s own poverty standard. The estimates cannot identify which changes in markets, public services or technology caused the decline.
+
+### Kapitalismus vytvořil chudobu, jejíž odstranění si připisuje
+
+*Dějiny kapitalismu · Světová chudoba · Dlouhé období*
+
+**Nejsilnější obhajoba**
+
+Domácnost, která ztratí přístup k obecní půdě, může získat víc peněz a přitom méně jíst. Použití dnešních peněžních hranic na samozásobitelské hospodářství může vykázat přechod k námezdní práci jako pokrok už ze samotné definice.
+
+**Odpověď**
+
+V posledních desetiletích extrémní chudoba ve velké části rozvojového světa prudce poklesla. Dřívější začlenění do obchodních říší často provázelo těžké poškození zdraví a ztráta obživy. Obě zjištění mohou platit současně. Otázkou je, zda určitá změna chudým rodinám otevřela lepší možnosti, nebo je o možnosti připravila.
+
+> Ukazují mzdy, výživa a přežití stejný vývoj pro stejné lidi ve stejném období?
+
+**Doklady a jejich meze**
+
+Porovnejte historické mzdy a zdraví s pozdějšími průzkumy domácností. Zahrnují různé populace a různá staletí.
+
+**Uživila kdysi denní mzda celou rodinu?** · Sullivan a Hickel na základě údajů z pěti regionů zpochybňují tvrzení, že před devatenáctým stoletím žilo 90 procent lidí v extrémní chudobě. V období zapojování do světové kapitalistické ekonomiky uvádějí nižší mzdy, menší tělesnou výšku a vyšší předčasnou úmrtnost. Srovnání městských mezd počítá s tím, že pracovník živí čtyři osoby a má práci 250 dní v roce. Nezjistíme tak skutečný příjem každé domácnosti ani neoddělíme dopad přístupu na trh od koloniálního vyvlastňování.
+
+**O kolik klesla chudoba podle průzkumů mezi lety 1981 a 2005?** · Chenová a Ravallion spojili téměř 700 šetření v domácnostech s novými cenovými údaji a národními hranicemi chudoby. V rozvojovém světě odhadují pokles z 52 na 25 procent. Výsledky se mezi regiony značně lišily. Obě hodnoty vycházejí z definice chudoby použité ve studii. Z odhadů nelze určit, které změny trhů, veřejných služeb nebo technologií pokles vyvolaly.
+
+**Sources · Prameny**
+
+Dylan Sullivan and Jason Hickel (2023). [Capitalism and extreme poverty: A global analysis of real wages, human height, and mortality since the long 16th century](<https://ideas.repec.org/a/eee/wdevel/v161y2023ics0305750x22002169.html>)
+
+World Development 161, 2023, article 106026, abstract, conclusions 1–3. / World Development 161, 2023, článek 106026, abstrakt, závěry 1–3. · [Evidence · Doklady](http://localhost:3000/#archive/evidence-poverty-counts)
+
+Shaohua Chen and Martin Ravallion (2010). [The Developing World is Poorer than We Thought, But No Less Successful in the Fight Against Poverty](<https://ideas.repec.org/a/oup/qjecon/v125y2010i4p1577-1625..html>)
+
+Quarterly Journal of Economics 125(4), 2010, pp. 1577–1625, abstract. / Quarterly Journal of Economics 125(4), 2010, s. 1577–1625, abstrakt. · [Evidence · Doklady](http://localhost:3000/#archive/contrast-poverty-counts)
+
+[Debate · Debata](http://localhost:3000/#claims/poverty-counts) · [Full reading · Celý rozbor](http://localhost:3000/#read/poverty-counts)
+
+<a id="case-wealth-dynasties"></a>
+
+## 42 · When returns beat growth, dynasties take over
+
+*Capitalism in history · Piketty · Inheritance*
+
+**The strongest case**
+
+Large fortunes let families reinvest much of their income, ride out losses and finance their children’s ventures. When existing wealth grows faster than wages, years of saving may never close the gap.
+
+**Reply**
+
+Concentration in the United States rose even after researchers allowed for wealthy investors earning different returns. That is a real challenge to the claim that competition readily disperses fortunes. To infer a permanent hereditary class we also need to know how much income owners reinvest and whether their descendants keep their rank.
+
+> How much of the return is reinvested, and do the same families remain at the top after inheritance?
+
+**Evidence and limits**
+
+National balance sheets measure total wealth relative to income. Tax records help estimate who owns that wealth.
+
+**Wealth relative to yearly income** · Across the eight economies, wealth rose from roughly two to three years of income around 1970 to four to six around 2010. The authors highlight asset prices and slower growth. The ratio can rise even if each household keeps exactly the same percentage of total wealth. It cannot identify who inherited what.
+
+**Who owned US wealth in 2016?** · Allowing for different investment yields, the authors estimate that the US top 1% share rose 6.6 percentage points to 33.7%. The share of the top 0.1% reached 15.7%. The groups overlap. Turning taxable flows into property values requires estimates of yields. The shares do not track which heirs retained their rank.
+
+### Když výnosy předčí růst, převládnou majetkové dynastie
+
+*Dějiny kapitalismu · Piketty · Dědictví*
+
+**Nejsilnější obhajoba**
+
+Velká jmění umožňují rodinám reinvestovat značnou část příjmu, překonat ztráty a financovat podnikání dětí. Pokud stávající majetek roste rychleji než mzdy, nemusí rozdíl smazat ani dlouholeté spoření.
+
+**Odpověď**
+
+Koncentrace majetku v USA rostla i poté, co výzkumníci zohlednili odlišné výnosy bohatých investorů. Je to vážná námitka proti tvrzení, že konkurence snadno rozptýlí velká jmění. K závěru o trvalé dědičné třídě potřebujeme vědět také to, kolik příjmu vlastníci reinvestují a zda si jejich potomci udrží své postavení.
+
+> Jaká část výnosu se reinvestuje a zůstávají po předání dědictví na vrcholu stejné rodiny?
+
+**Doklady a jejich meze**
+
+Národní rozvahy měří celkové bohatství vůči příjmu. Daňové záznamy pomáhají odhadnout, komu toto bohatství patří.
+
+**Majetek v poměru k ročnímu příjmu** · V osmi ekonomikách stouplo bohatství z přibližně dvou až tří ročních příjmů kolem roku 1970 na čtyři až šest kolem roku 2010. Autoři zdůrazňují ceny aktiv a pomalejší růst. Poměr může růst i tehdy, když každé domácnosti zůstává stejný podíl na celkovém majetku. Nelze z něj zjistit, kdo co zdědil.
+
+**Kdo vlastnil americký majetek v roce 2016?** · Po zohlednění různých investičních výnosů autoři odhadují, že podíl nejbohatšího procenta v USA vzrostl o 6,6 procentního bodu na 33,7 %. Podíl nejbohatšího promile dosáhl 15,7 %. Skupiny se překrývají. Přepočet zdanitelných toků na hodnotu majetku vyžaduje odhady výnosů. Podíly nesledují, kteří dědici si udrželi postavení.
+
+**Sources · Prameny**
+
+Thomas Piketty and Gabriel Zucman (2014). [Capital Is Back: Wealth-Income Ratios in Rich Countries 1700–2010](<https://gabriel-zucman.eu/files/PikettyZucman2014QJE.pdf>)
+
+Quarterly Journal of Economics 129 (2014), p. 1255, eight developed economies. / Quarterly Journal of Economics 129 (2014), s. 1255, osm vyspělých ekonomik. · [Evidence · Doklady](http://localhost:3000/#archive/evidence-wealth-dynasties)
+
+Matthew Smith, Owen Zidar and Eric Zwick (2023). [Top Wealth in America: New Estimates Under Heterogeneous Returns](<https://ideas.repec.org/a/oup/qjecon/v138y2023i1p515-573..html>)
+
+Quarterly Journal of Economics 138 (2023), pp. 515–573, abstract on estimates for 1989–2016. / Quarterly Journal of Economics 138 (2023), s. 515–573, abstrakt k odhadům pro roky 1989–2016. · [Evidence · Doklady](http://localhost:3000/#archive/contrast-wealth-dynasties)
+
+[Debate · Debata](http://localhost:3000/#claims/wealth-dynasties) · [Full reading · Celý rozbor](http://localhost:3000/#read/wealth-dynasties)
+
+<a id="case-carbon-growth"></a>
+
+## 43 · Capitalism cannot grow within the carbon budget
+
+*Capitalism in history · Climate · Growth*
+
+**The strongest case**
+
+Firms face pressure to expand and reinvest. Efficiency can lower prices and stimulate new demand, while rich countries can shift emissions abroad. Even genuine cuts may arrive too slowly for a finite budget.
+
+**Reply**
+
+Some rich countries have grown while reducing emissions, even counting imports. Their observed pace fell far short of one influential estimate of what equitable climate targets require. The gap challenges both automatic optimism about growth and claims that cleaner growth is impossible.
+
+> Do emissions fall fast enough after including imports, and whose share of the global budget is assumed?
+
+**Evidence and limits**
+
+One paper explains observed declines. The other compares their pace in a different sample with a proposed distribution of the remaining budget.
+
+**Why did emissions fall in 18 developed economies?** · Renewables displaced fossil fuels and energy use declined, partly because GDP growth slowed. Global fossil and industrial carbon dioxide emissions rose by an average of 2.2% per year. The authors selected economies with falling emissions. The sample cannot show how commonly growth and falling emissions coincide or isolate policy effects from correlations.
+
+**How far did green growth fall short of a carbon budget?** · Eleven high-income countries combined growth with lower consumption-based carbon dioxide emissions. Extending those rates implies more than 220 years on average for a 95% cut. Actual rates may change. The authors’ division of the remaining global budget reflects equity assumptions beyond the Paris Agreement’s numerical temperature goals.
+
+### Kapitalismus nemůže růst v mezích uhlíkového rozpočtu
+
+*Dějiny kapitalismu · Klima · Růst*
+
+**Nejsilnější obhajoba**
+
+Firmy čelí tlaku na růst a nové investice. Vyšší účinnost může snížit ceny a podnítit další poptávku, zatímco bohaté země mohou emise přesunout za hranice. I skutečné snížení může být pro omezený rozpočet příliš pomalé.
+
+**Odpověď**
+
+Některým bohatým zemím rostla ekonomika a zároveň klesaly emise i po započtení dovozu. Skutečné tempo poklesu však výrazně zaostalo za jedním z vlivných odhadů toho, co by vyžadovalo spravedlivé plnění klimatických cílů. Výsledky zpochybňují jak bezvýhradnou víru v růst, tak tvrzení, že čistší růst není možný.
+
+> Klesají emise po započtení dovozu dost rychle a jaký podíl světového rozpočtu komu připisujeme?
+
+**Doklady a jejich meze**
+
+Jedna práce vysvětluje pozorované poklesy. Druhá u jiného vzorku porovnává tempo poklesu s navrženým rozdělením zbývajícího rozpočtu.
+
+**Proč klesly emise v 18 vyspělých ekonomikách?** · Obnovitelné zdroje vytlačovaly fosilní paliva a spotřeba energie klesala, zčásti kvůli pomalejšímu růstu HDP. Celosvětové emise oxidu uhličitého z fosilních paliv a průmyslu rostly průměrně o 2,2 % za rok. Autoři zvolili ekonomiky s klesajícími emisemi. Ze vzorku neurčíme četnost souběhu růstu a poklesu emisí ani z pouhých korelací neodvodíme účinky politik.
+
+**O kolik by zelený růst překročil uhlíkový rozpočet?** · Jedenáct vysokopříjmových zemí při růstu ekonomiky snížilo emise oxidu uhličitého spojené se spotřebou. Při stejném tempu by pokles o 95 % trval v průměru přes 220 let. Skutečné tempo se může změnit. Rozdělení zbývajícího světového rozpočtu mezi země vychází z představ autorů o spravedlnosti, které jdou nad rámec číselných teplotních cílů Pařížské dohody.
+
+**Sources · Prameny**
+
+Corinne Le Quéré et al. (2019). [Drivers of declining CO2 emissions in 18 developed economies](<https://www.nature.com/articles/s41558-019-0419-7>)
+
+Nature Climate Change 9, 2019, pp. 213–217. Abstract on emissions trends in 2005–15. / Nature Climate Change 9, 2019, s. 213–217. Abstrakt o vývoji emisí v letech 2005 až 2015. · [Evidence · Doklady](http://localhost:3000/#archive/evidence-carbon-growth)
+
+Jefim Vogel and Jason Hickel (2023). [Is green growth happening? An empirical analysis of achieved versus Paris-compliant CO2–GDP decoupling in high-income countries](<https://europepmc.org/article/MED/37673546>)
+
+The Lancet Planetary Health 7(9), 2023, pp. e759–e769. Abstract, methods and findings for 2013–19. / The Lancet Planetary Health 7(9), 2023, s. e759–e769. Abstrakt, metody a výsledky pro období 2013 až 2019. · [Evidence · Doklady](http://localhost:3000/#archive/contrast-carbon-growth)
+
+[Debate · Debata](http://localhost:3000/#claims/carbon-growth) · [Full reading · Celý rozbor](http://localhost:3000/#read/carbon-growth)

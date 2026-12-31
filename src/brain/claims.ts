@@ -2,7 +2,8 @@ import { $, esc, icon } from '../shared/ui'
 import { cover } from '../library/catalog'
 import { repositoryArticles } from '../nostr/seed'
 import { evidence } from './data'
-import { claimById, filterClaims, groups, type Claim } from './claimData'
+import { claimById, filterClaims, groups, historyGroup, type Claim } from './claimData'
+import type { Evidence } from './archiveType'
 import './claims.css'
 
 const arrow = icon('ArrowRight', 16)
@@ -12,11 +13,29 @@ const narrow = matchMedia('(max-width: 760px)')
 let group = '',
   query = ''
 
+const categories = ['All claims', historyGroup, ...groups.filter((g) => g !== historyGroup)]
+
+function source(e: Evidence, paired: boolean) {
+  return `<div class="claim-study">
+      <strong>${esc(e.title)}</strong>
+      <a target="_blank" rel="noopener noreferrer" href="${esc(e.url).replaceAll('"', '&quot;')}" translate="no">${esc(e.author)} · ${esc(e.year)} ${icon('ExternalLink', 14)}</a>
+      <small>${esc(e.locator)}</small>
+      <p>${esc(e.finding)}</p><p>${esc(e.limit)}</p>
+      ${
+        paired
+          ? `<a href="#archive/${e.id}">${icon('Landmark', 16)} Check the evidence ${arrow}</a>`
+          : `<a href="#note/${e.notes[0]}">${icon('Brain', 15)} Related question ${arrow}</a>`
+      }
+    </div>`
+}
+
 function details(c: Claim, matches: Claim[]) {
   // Published updates can have a different bibliography. The guide always
   // quotes its bundled reading and points at the cited edition of the study.
   const a = repositoryArticles.find((a) => a.id === c.id)!
   const e = evidence.find((e) => e.id === c.record)!
+  const { comparison } = c
+  const second = comparison && evidence.find((e) => e.id === comparison.record)
   const index = matches.indexOf(c)
   const pager = (dir: number) => {
     const next = matches[(index + dir + matches.length) % matches.length]
@@ -30,22 +49,22 @@ function details(c: Claim, matches: Claim[]) {
   <h2 tabindex="-1">${esc(c.title)}</h2>
   <h3>The strongest case</h3>
   <p>${esc(c.defense)}</p>
-  <h3>Where it falls short</h3>
+  <h3>${second ? 'What the evidence shows' : 'Where it falls short'}</h3>
   <p>${esc(c.reply ?? a.answer)}</p>
   <div class="claim-question"><h3>A question to press</h3><p>${esc(c.question)}</p></div>
   <nav class="claim-links">
     <a class="claim-primary" href="#read/${c.id}">Read the full argument ${arrow}</a>
-    <a href="#archive/${e.id}">${icon('Landmark', 16)} Check the evidence</a>
+    ${
+      second
+        ? `<a href="#note/${e.notes[0]}">${icon('Brain', 15)} Related question</a>`
+        : `<a href="#archive/${e.id}">${icon('Landmark', 16)} Check the evidence</a>`
+    }
   </nav>
   <details class="claim-source">
-    <summary>${icon('BookOpen', 17)}<span>Source and limitations</span>${icon('ChevronDown', 16)}</summary>
-    <div>
-      <strong>${esc(e.title)}</strong>
-      <a target="_blank" rel="noopener noreferrer" href="${esc(e.url).replaceAll('"', '&quot;')}" translate="no">${esc(e.author)} · ${esc(e.year)} ${icon('ExternalLink', 14)}</a>
-      <small>${esc(e.locator)}</small>
-      <p>${esc(e.finding)}</p><p>${esc(e.limit)}</p>
-      <a href="#note/${e.notes[0]}">${icon('Brain', 15)} Related question ${arrow}</a>
-    </div>
+    <summary>${icon('BookOpen', 17)}<span>${second ? 'Compare two studies' : 'Source and limitations'}</span>${icon('ChevronDown', 16)}</summary>
+    ${c.comparison ? `<p class="claim-compare">${esc(c.comparison.guide)}</p>` : ''}
+    ${source(e, !!second)}
+    ${second ? source(second, true) : ''}
   </details>`
 }
 
@@ -70,7 +89,7 @@ function bindCopy(c: Claim) {
 export function showClaims(id: string) {
   let selected = claimById.get(id)
   if (!selected || !filterClaims(group, query).includes(selected)) {
-    group = ''
+    group = id === 'history' ? historyGroup : ''
     query = ''
   }
   $('#main').innerHTML = `<div class="cortex wrap claim-guide">
@@ -82,7 +101,8 @@ export function showClaims(id: string) {
     <div class="claim-art" aria-hidden="true">${cover('courts')}</div>
   </div>
   <div class="claim-groups" role="group" aria-label="Debate claims">
-    ${['All claims', ...groups].map((name, i) => `<button data-group="${i - 1}">${esc(name)}</button>`).join('')}
+    ${categories.map((name) => `<button data-group="${groups.indexOf(name)}">${esc(name)}</button>`).join('')}
+    <select aria-label="Debate claims">${categories.map((name) => `<option value="${groups.indexOf(name)}">${esc(name)}</option>`).join('')}</select>
   </div>
   <div class="claim-columns">
    <aside>
@@ -102,11 +122,13 @@ export function showClaims(id: string) {
   const panel = $('#claim-detail')
   const toggle = $('#browse-claims')
   const buttons = document.querySelectorAll<HTMLButtonElement>('.claim-groups button')
+  const select = $('.claim-groups select') as HTMLSelectElement
   const expand = (open: boolean) => {
     toggle.setAttribute('aria-expanded', String(open))
     list.classList.toggle('expanded', open)
   }
   function update(filtering = false) {
+    select.value = String(groups.indexOf(group))
     buttons.forEach((b) =>
       b.setAttribute('aria-pressed', String((groups[Number(b.dataset.group)] ?? '') === group)),
     )
@@ -162,15 +184,14 @@ export function showClaims(id: string) {
       $('#claim-detail h2').focus()
     }
   }
-  buttons.forEach(
-    (b) =>
-      (b.onclick = () => {
-        group = groups[Number(b.dataset.group)] ?? ''
-        query = field.value = ''
-        selected = undefined
-        expand(false)
-        update(true)
-      }),
-  )
+  function choose(index: number) {
+    group = groups[index] ?? ''
+    query = field.value = ''
+    selected = undefined
+    expand(false)
+    update(true)
+  }
+  buttons.forEach((b) => (b.onclick = () => choose(Number(b.dataset.group))))
+  select.onchange = () => choose(Number(select.value))
   update()
 }
