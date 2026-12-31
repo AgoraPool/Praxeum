@@ -14,7 +14,7 @@ export const empirical: Evidence[] = [
       'Researchers randomly varied letters asking 3,000 Florida households to help buy university computers. In the three groups without refunds, more people donated when the letter said a larger share of the $3,000 goal was already funded. Each group received 500 letters.',
     limit:
       'An early pledge helped recruit donors for this purchase. The experiment leaves open whether pledges can cover recurring bills for services such as flood protection.',
-    notes: ['public-goods', 'externalities', 'taxation'],
+    notes: ['public-goods', 'externalities', 'taxation', 'charity'],
     series: {
       unit: 'Share of households donating (%)',
       values: [
@@ -142,7 +142,7 @@ export const empirical: Evidence[] = [
       'Across six consumer finance markets the bureau identified 1,847 disputes. In more than 90% of filings involving disputed debts, the company appeared in multiple cases in the sample. That raises a question about whose future business matters most to a private tribunal.',
     limit:
       'Repeated appearances alone cannot establish bias. Comparing awards would require accounting for the strength of the claims, representation and which cases reached a decision. Public courts also remained available to enforce awards.',
-    notes: ['courts', 'consent', 'monopoly'],
+    notes: ['courts', 'consent', 'monopoly', 'rich-clients'],
   },
   {
     id: 'marx-surplus-value',

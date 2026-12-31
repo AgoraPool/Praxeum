@@ -111,6 +111,11 @@ def roadRows : Json :=
 
 def main : IO Unit := do
   let data := Json.mkObj [
+    ("examples", Json.mkObj [
+      ("predation", toJson ((List.range 9).map Debate.recovery)),
+      ("cartels", toJson ((List.range 100).map Debate.collusion)),
+      ("charity", toJson ((List.range 151).map Debate.aid)),
+      ("insurance", toJson ((List.range 101).map Debate.pool))]),
     ("roads", roadRows),
     ("ecp", toJson economies),
     ("cycle", toJson cycleRows),

@@ -1,3 +1,8 @@
+import { critiqueEvidence } from './critiqueEvidence.ts'
+import { competitionNotes, competitionEvidence } from './competition.ts'
+import { boundaryNotes } from './boundaries.ts'
+import { methodNotes } from './method.ts'
+import { securityNotes } from './security.ts'
 import { provisionEvidence, provisionNotes } from './provision.ts'
 import { rightsNotes } from './rights.ts'
 import { planning } from './planning.ts'
@@ -8,6 +13,15 @@ import { cospaia } from './cospaia.ts'
 import { iceland } from './iceland.ts'
 import type { Article } from '../library/types.ts'
 import type { Note } from './types.ts'
+
+export const critiqueTopics = [
+  { title: 'Private justice', art: 'courts', items: securityNotes },
+  { title: 'Austrian economics', art: 'cycle', items: methodNotes },
+  { title: 'Rights & duties', art: 'ownership', items: boundaryNotes },
+  { title: 'Markets & welfare', art: 'walmart', items: competitionNotes },
+]
+export const critiques = critiqueTopics.flatMap((group) => group.items)
+export const critiqueById = new Map(critiques.map((c) => [c.id, c]))
 
 const first = [
   'calculation',
@@ -29,6 +43,7 @@ export const builtinNotes = [
   ...institutionNotes,
   ...provisionNotes,
   ...historyNotes,
+  ...critiques,
 ].sort((a, b) => priority(a) - priority(b))
 // Keep static nodes immutable. Signed questions live in their own namespace so a
 // new article can add links to the graph without replacing an editorial note.
@@ -56,7 +71,14 @@ export function syncArticleNotes(articles: Article[]) {
   }
   notes.splice(0, notes.length, ...added, ...builtinNotes)
 }
-export const evidence = [...empirical, ...provisionEvidence, ...cospaia, ...iceland]
+export const evidence = [
+  ...empirical,
+  ...provisionEvidence,
+  ...cospaia,
+  ...iceland,
+  ...competitionEvidence,
+  ...critiqueEvidence,
+]
 export const findNote = (id: string) => notes.find((n) => n.id === id)
 export const noteFields = (n: Note) => [n.claim, n.objection, n.reply, n.limit]
 export function outgoing(n: Note) {

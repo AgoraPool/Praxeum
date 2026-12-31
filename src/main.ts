@@ -17,6 +17,7 @@ import { changeSaved } from './library/saved'
 
 import { brainHome, showMap, stopMap, showNote, topicIndex, missingQuestion } from './brain/brain'
 import { guideIndex, showDebate } from './brain/guide'
+import { critiqueIndex } from './brain/critiques'
 import { findNote } from './brain/data'
 import { showArchive } from './brain/archive'
 import { openSearch } from './brain/search'
@@ -39,7 +40,7 @@ function header() {
       'About Praxeum',
       `<article class="manual">
     <h3>Follow an objection</h3><p>Open a note, choose a follow-up question or explore the map. A backlink shows where a question came up elsewhere. Use Ctrl K or ⌘ K for search. The Evidence archive connects historical records and research to specific arguments.</p><h3>A library of arguments</h3><p>Praxeum explores Austrian economics and libertarian ideas, including anarcho-capitalism. Authors within these traditions disagree. Each reading separates its case from the evidence and objections a reader can use to test it.</p>
-    <h3>Try a guided debate</h3><p>Choose a case from the Brain homepage. Test several answers and follow the evidence behind each one. The app remembers your choices locally when storage is available. A shared link includes only the case.</p>
+    <h3>Examine a critique</h3><p>Choose Critiques on the Brain homepage to look up objections in everyday language. Each question offers a short answer, a stronger formulation, a way to test it and a reading with sources.</p><h3>Try a guided debate</h3><p>Choose a case from the Brain homepage. Test several answers and follow the evidence behind each one. The app remembers your choices locally when storage is available. A shared link includes only the case.</p>
     <h3>Find a question</h3><p>Press / to search by topic, author, or question. Try “roads”, “intellectual property”, “Walmart”, or “Cybersyn”. Filter by level or format. Save items with the bookmark icon. Your selections stay in this browser when local storage is available.</p>
     <h3>Read the sources</h3><p>Numbered citations point to the source notes below each reading. Articles are original educational syntheses. The paper format gives a longer research discussion. None of the site's own readings has been peer reviewed.</p>
     <h3>Read and comment on Nostr</h3><p>The library checks its configured relay for signed articles and public comments. Open a signed article’s byline to inspect its author and address. A NIP-07 browser extension can sign a comment with your account. The bundled readings and models work offline.</p>
@@ -86,6 +87,7 @@ function render() {
   document.body.classList.toggle('in-brain', current === 'brain')
   header()
   if (route === 'studio') showStudio(id)
+  else if (route === 'critiques') critiqueIndex()
   else if (route === 'debates') guideIndex()
   else if (route === 'debate') showDebate(id, step)
   else if (node && route === 'note') showNote(node)

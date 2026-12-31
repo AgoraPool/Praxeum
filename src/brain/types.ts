@@ -15,3 +15,15 @@ export interface Note {
   proof?: string
   article?: string
 }
+
+export const critiqueKinds = ['Logical', 'Empirical', 'Ethical', 'Institutional'] as const
+
+/** Original debate paraphrase, type of dispute and an explicit test.
+ * Source numbers always refer to the first bundled reading, even if a
+ * signed update later rearranges that article's bibliography. */
+export interface Critique extends Note {
+  prompt: string
+  kind: (typeof critiqueKinds)[number]
+  test: string
+  sourceNumbers: number[]
+}

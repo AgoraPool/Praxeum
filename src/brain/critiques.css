@@ -1,0 +1,435 @@
+.hero-links {
+  flex-wrap: wrap;
+}
+.critique-index.wrap {
+  max-width: 1100px;
+  padding-top: clamp(24px, 3.8vw, 52px);
+  overflow-wrap: anywhere;
+}
+.critique-index h1 {
+  margin: 24px 0 12px;
+  font-size: clamp(40px, 5vw, 68px);
+  line-height: 1.04;
+  letter-spacing: -0.052em;
+}
+.critique-index h1 em {
+  color: var(--gold);
+  font-style: normal;
+}
+.critique-index > p {
+  max-width: 720px;
+  font-size: clamp(15px, 1.3vw, 18px);
+  color: #c8c7bf;
+  text-wrap: pretty;
+}
+.critique-layout {
+  margin-top: 34px;
+  padding-top: 30px;
+  border-top: 1px solid var(--rule);
+  display: grid;
+  grid-template-columns: minmax(254px, 1fr) minmax(0, 2.55fr);
+  gap: 5%;
+  align-items: start;
+}
+.critique-topics {
+  display: grid;
+  gap: 6px;
+}
+.critique-topics button {
+  justify-content: flex-start;
+  border-radius: 8px;
+  padding: 10px 12px;
+  gap: 12px;
+  color: var(--chalk);
+  font-size: 15px;
+  text-align: left;
+  font-weight: 520;
+}
+.critique-topics button[aria-pressed='true'] {
+  background: #302a19;
+  color: var(--gold);
+}
+.critique-topics button:hover {
+  background: #242421;
+}
+.critique-topics small {
+  margin-left: auto;
+  color: var(--quiet);
+  font-variant-numeric: tabular-nums;
+}
+.critique-topics .engraved-seal,
+.collection-all {
+  width: 39px;
+}
+.collection-all {
+  display: grid;
+  place-items: center;
+}
+.critique-topics .seal-print {
+  inset: 2px;
+}
+.critique-method {
+  margin: 18px 9px;
+  padding-top: 17px;
+  border-top: 1px solid var(--rule);
+  color: var(--quiet);
+  font-size: 13px;
+  line-height: 1.6;
+}
+.critique-method p {
+  margin: 12px 0;
+}
+.critique-method a,
+.critique-controls,
+.critique-controls label,
+.critique-results,
+.quick-critique summary,
+.critique-links,
+.critique-links a,
+.critique-origin,
+.critique-reading,
+.critique-sources summary,
+.critique-sources a,
+.model-eyebrow,
+.critique-example label {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+.critique-controls {
+  gap: 12px;
+}
+.critique-controls label {
+  min-width: 0;
+  flex: 1;
+  background: #232321;
+  border: 1px solid #494942;
+  color: var(--quiet);
+  padding: 0 12px;
+  border-radius: 8px;
+}
+.critique-controls label:focus-within {
+  border-color: var(--gold);
+}
+.critique-controls input {
+  flex: 1;
+  min-width: 0;
+  height: 44px;
+  padding: 0;
+  background: none;
+  font-size: 15px;
+  color: var(--chalk);
+  outline: none;
+  border: none;
+}
+.critique-controls input::placeholder {
+  color: #b4b3ad;
+}
+.critique-controls select {
+  height: 46px;
+  min-width: 138px;
+  font-size: 14px;
+}
+.critique-controls .brain-picker svg {
+  top: 15px;
+}
+.critique-results {
+  padding: 15px 0;
+  justify-content: space-between;
+  color: var(--quiet);
+  font-size: 13px;
+}
+#critique-count {
+  flex: none;
+}
+#kind-hint {
+  text-align: right;
+}
+.quick-critique {
+  border-top: 1px solid var(--rule);
+}
+.quick-critique:last-child {
+  border-bottom: 1px solid var(--rule);
+}
+.quick-critique summary {
+  justify-content: space-between;
+  font: 530 clamp(20px, 1.85vw, 25px) / 1.23 var(--serif);
+  letter-spacing: -0.026em;
+  padding: 18px 0 20px;
+  list-style: none;
+  gap: 18px;
+}
+.quick-critique summary::-webkit-details-marker,
+.critique-sources summary::-webkit-details-marker {
+  display: none;
+}
+.quick-critique summary small {
+  display: block;
+  font: 480 12.5px/1.5 var(--sans);
+  color: var(--quiet);
+  margin-bottom: 5px;
+  letter-spacing: 0;
+}
+.quick-critique[open] summary {
+  padding-bottom: 10px;
+}
+.quick-critique[open] summary small,
+.quick-critique summary:hover,
+.quick-critique[open] summary svg,
+.critique-method a,
+.critique-links a:first-child,
+.critique-origin,
+.critique-reading,
+.critique-sources a,
+.critique-sources summary:hover,
+.critique-empty button {
+  color: var(--gold);
+}
+.quick-critique summary svg {
+  flex: none;
+  color: var(--quiet);
+}
+.quick-critique[open] summary svg:first-of-type,
+.quick-critique:not([open]) summary svg:last-of-type {
+  display: none;
+}
+.quick-critique p {
+  max-width: 665px;
+  padding-right: 15px;
+  font: 420 16px/1.62 var(--sans);
+  color: #d5d4cb;
+}
+.critique-empty {
+  padding: 24px 0;
+}
+.critique-links {
+  margin: 18px 0 26px;
+  gap: 13px 25px;
+  flex-wrap: wrap;
+}
+.critique-links a,
+.critique-reading {
+  font: 560 14px/1.4 var(--sans);
+}
+.critique-links a:hover,
+.critique-reading:hover,
+.critique-sources a:hover,
+.critique-origin:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.critique-origin,
+.critique-reading {
+  width: fit-content;
+}
+.critique-origin {
+  font: 550 14px/1.5 var(--sans);
+  margin-bottom: 13px;
+}
+.critique-reading {
+  margin: 21px 0;
+}
+.critique-sources details {
+  border-bottom: 1px solid var(--rule);
+  padding: 13px 0;
+}
+.critique-sources summary {
+  list-style: none;
+  justify-content: space-between;
+  line-height: 1.46;
+}
+.critique-sources summary svg {
+  flex: none;
+  color: var(--quiet);
+}
+.critique-sources details[open] summary svg {
+  transform: rotate(180deg);
+}
+.critique-sources details div,
+.critique-sources p,
+.critique-sources a {
+  margin-top: 8px;
+  font-size: 13px;
+  line-height: 1.55;
+}
+.critique-sources details div {
+  color: var(--quiet);
+}
+.critique-sources p {
+  color: #d5d4cb;
+}
+.critique-example {
+  border-radius: 10px;
+  background: #22221f;
+  border: 1px solid #43433d;
+  margin-top: 23px;
+  padding: clamp(15px, 2vw, 26px);
+  font-size: 15px;
+}
+.model-eyebrow {
+  color: var(--gold);
+  font-size: 13px;
+  font-weight: 550;
+  margin-bottom: 10px;
+}
+.node-page article .critique-example p {
+  font: 420 15px/1.6 var(--sans);
+}
+.critique-example label,
+.amount-row {
+  margin-top: 18px;
+  font-size: 14px;
+  justify-content: space-between;
+  font-variant-numeric: tabular-nums;
+}
+.critique-example output {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--gold);
+}
+#example-input {
+  width: 100%;
+  --black: var(--gold);
+}
+#example-input::-webkit-slider-runnable-track {
+  background: linear-gradient(90deg, var(--gold) var(--pos), #51514b var(--pos));
+}
+#example-input::-moz-range-track {
+  background: linear-gradient(90deg, var(--gold) var(--pos), #51514b var(--pos));
+}
+.amount-row {
+  margin-top: 11px;
+}
+.amount-row b {
+  float: right;
+  font-weight: 560;
+}
+.amount-row div {
+  background: #393936;
+  margin-top: 5px;
+  border-radius: 4px;
+  overflow: hidden;
+}
+.amount-row i {
+  display: block;
+  height: 10px;
+  background: var(--gold);
+}
+.amount-row + .amount-row i {
+  background: #e5decd;
+}
+#example-result {
+  font-weight: 550;
+  margin: 18px 0 12px;
+}
+.example-proof {
+  font-size: 13px;
+  color: var(--gold);
+}
+@media (max-width: 1050px) and (min-width: 741px), (max-width: 510px) {
+  .hero-links .basics-tail {
+    display: none;
+  }
+}
+@media (max-width: 850px) {
+  .critique-layout {
+    display: block;
+    margin-top: 22px;
+    padding-top: 18px;
+  }
+  .critique-topics {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .critique-topics button {
+    padding: 7px 10px;
+    font-size: 13px;
+    gap: 6px;
+    background: #222220;
+  }
+  .critique-topics button[aria-pressed='true'] {
+    box-shadow: inset 0 0 0 1px #8c712c;
+  }
+  .critique-topics .engraved-seal,
+  .collection-all,
+  .critique-topics small {
+    display: none;
+  }
+  .critique-method {
+    margin: 14px 0 20px;
+    border: 0;
+    padding: 0;
+  }
+}
+@media (max-width: 560px) {
+  .critique-controls {
+    gap: 7px;
+  }
+  .critique-controls label {
+    gap: 6px;
+    padding: 0 8px;
+  }
+  .critique-controls input {
+    font-size: 14px;
+  }
+  .critique-controls select {
+    min-width: 0;
+    max-width: 117px;
+    padding-left: 9px;
+    font-size: 12px;
+  }
+  .critique-index h1 {
+    font-size: clamp(32px, 9vw, 44px);
+  }
+  .quick-critique p {
+    font-size: 15px;
+    padding-right: 4px;
+  }
+  .critique-links {
+    gap: 12px 18px;
+  }
+  .critique-controls .brain-picker {
+    flex: none;
+  }
+  .critique-example label,
+  .amount-row {
+    font-size: 13px;
+  }
+}
+@media (max-width: 390px) {
+  .hero-links {
+    font-size: 12px;
+    gap: 8px 13px;
+  }
+}
+@media (max-width: 350px) {
+  .hero-links a svg {
+    display: none;
+  }
+}
+.critique-index summary,
+.critique-sources summary {
+  color: var(--chalk);
+  margin-bottom: 0;
+}
+.critique-index .up-link {
+  margin-top: 0;
+}
+.critique-method summary {
+  color: var(--quiet);
+  font-size: 13px;
+  font-weight: 510;
+}
+.critique-sources summary {
+  font-weight: 460;
+}
+.critique-method summary:hover {
+  color: var(--gold);
+}
+.critique-links a:hover {
+  color: var(--gold);
+}
+.critique-sources details {
+  overflow-wrap: anywhere;
+}

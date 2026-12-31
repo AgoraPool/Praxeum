@@ -100,6 +100,13 @@ export function showProofs() {
       summary:
         'How a refund changes the risk of pledging, when one household can tip a repair into funding and when it can ride for free.',
     },
+    {
+      title: 'Four tests of market incentives',
+      module: 'Debate',
+      url: '#critiques',
+      summary:
+        'When a price war pays, when a cartel member prefers cooperation, and what it takes to replace lost aid or cover insurance claims.',
+    },
     ...models.map((m) => ({
       title: m.title,
       module: m.module,
@@ -131,7 +138,7 @@ export function showProofs() {
             return id === g.proof || (g.proof === 'bridge_reversal' && id === 'bridge_comparison')
           return mod === g.module || (g.module === 'Marginal' && mod === 'Examples')
         })
-        return `<article class="panel proof-row"><div><h2>${g.title}</h2><p>${g.summary}</p><a class="read-link" href="${g.url}">${g.module === 'Institutions' ? 'Read the argument' : 'Open simulator'} ${icon('ArrowRight', 15)}</a></div>
+        return `<article class="panel proof-row"><div><h2>${g.title}</h2><p>${g.summary}</p><a class="read-link" href="${g.url}">${g.module === 'Institutions' ? 'Read the argument' : g.module === 'Debate' ? 'Explore critiques' : 'Open simulator'} ${icon('ArrowRight', 15)}</a></div>
        <div class="lemmas">${list.map((n) => `<button data-theorem-id="${n}">${icon('CodeXml', 16)}${n.split('.')[1]}${icon('ArrowUpRight', 14)}</button>`).join('')}</div></article>`
       })
       .join('')}</div>`

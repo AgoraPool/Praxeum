@@ -16,6 +16,7 @@ export const institutionNotes: Note[] = [
     limit:
       'If a second route costs more than the overcharges it could prevent, the incumbent may retain considerable power.',
     next: [
+      ['predation', 'Can below-cost pricing drive rivals out?'],
       ['workers', 'What if I also work for the only employer in town?'],
       ['roads', 'How could I secure access to a privately owned road?'],
       ['ownership', 'Why should I accept the railway’s claim to the pass?'],
@@ -37,6 +38,7 @@ export const institutionNotes: Note[] = [
     limit:
       'A strike fund takes time to build. Replacement hiring, retaliation and poverty can still make collective action costly.',
     next: [
+      ['work-or-starve', 'What if my only choice is to work or starve?'],
       ['exploitation', 'Why should I have to sell my labor at all?'],
       ['profits', 'Why does the owner get what is left after I get paid?'],
       ['market-socialism', 'Could I run a firm with my coworkers instead?'],
@@ -58,6 +60,7 @@ export const institutionNotes: Note[] = [
     limit:
       'Bearing a loss explains one function of ownership. It cannot establish that the initial title was just or every division of proceeds fair.',
     next: [
+      ['recession', 'Why would many firms fail at once?'],
       ['exploitation', 'Am I still exploited if the firm takes a risk?'],
       ['opportunity-cost', 'How do I tell whether a profit covers what I gave up?'],
       ['inequality', 'What if I inherited the bakery?'],
@@ -80,6 +83,7 @@ export const institutionNotes: Note[] = [
     limit:
       'Correcting identifiable theft leaves large differences in opportunity, including those created by entirely legitimate gifts.',
     next: [
+      ['insurance', 'How would a sick person pay for care?'],
       ['ownership', 'How do I know the land was ever rightfully owned?'],
       ['restitution', 'How could I recover what my family lost?'],
       ['taxation', 'Why can’t I vote for an inheritance tax?'],
@@ -101,6 +105,7 @@ export const institutionNotes: Note[] = [
     limit:
       'If enough others can pay without you, the [[free-rider|incentive to hold out]] returns. Funding [[defense|regional defense]] is harder.',
     next: [
+      ['nonmembers', 'What if I never bought protection?'],
       ['defense', 'What if I can count on my neighbors to defend the whole coast?'],
       ['commons', 'Could I help manage a shared resource without owning it?'],
       ['taxation', 'Why shouldn’t I demand that everyone pay a fair share?'],
@@ -193,6 +198,7 @@ export const institutionNotes: Note[] = [
     limit:
       'A lease binds people who agreed to it. An assault victim may never have accepted the attacker’s forum. Compulsory enforcement against outsiders needs a [[nap|separate justification]].',
     next: [
+      ['rich-clients', 'Would a judge favor a wealthy repeat client?'],
       ['restitution', 'What can I recover if the offender is broke?'],
       ['defense', 'Who protects me if a powerful agency ignores the judgment?'],
       ['consent', 'What if I never agreed to this court?'],
@@ -215,6 +221,7 @@ export const institutionNotes: Note[] = [
     limit:
       'That explains a possible warning network. It offers little assurance that enough resources will be mobilized against an army or that an armed provider will accept dismissal.',
     next: [
+      ['warlords', 'Who could dismiss an armed patrol?'],
       ['ancap', 'How would I tell a dominant protection agency from a state?'],
       ['public-goods', 'Why should I help pay if the coast is already protected?'],
       ['taxation', 'Would I be justified in forcing others to fund an emergency?'],

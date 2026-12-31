@@ -1,16 +1,23 @@
 import { $, esc, icon } from '../shared/ui'
-import { notes, evidence, noteFields } from './data'
+import { critiqueById, notes, evidence, noteFields } from './data'
 import { articles, catalog, entryUrl, normalize, tokens } from '../library/catalog'
 import { debates } from './debates'
 import { modal, dialog } from '../proofs/reference'
 
 function entries() {
   return [
+    {
+      title: 'Common critiques',
+      url: '#critiques',
+      kind: 'Index',
+      tags: 'FAQ criticism critiques common objections counterarguments',
+      body: 'Browse objections and replies',
+    },
     ...notes.map((n) => ({
       title: n.title,
       url: '#note/' + n.id,
       kind: 'Note',
-      tags: [n.id, ...n.tags, n.topic].join(' '),
+      tags: [n.id, ...n.tags, n.topic, critiqueById.get(n.id)?.prompt].join(' '),
       body: noteFields(n).join(' '),
     })),
     ...debates.map((d) => ({

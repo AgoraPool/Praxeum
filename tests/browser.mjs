@@ -3,6 +3,7 @@ import { testDebates } from './debates-browser.mjs'
 import { testRoads } from './roads-browser.mjs'
 import audit from '../src/verified/audit.json' with { type: 'json' }
 import { testEcp } from './ecp-browser.mjs'
+import { testCritiques } from './critiques-browser.mjs'
 import { testBrain } from './brain-browser.mjs'
 import assert from 'node:assert/strict'
 import { fileURLToPath } from 'node:url'
@@ -49,6 +50,7 @@ try {
     await page.keyboard.press('Escape')
     await page.locator('dialog').waitFor({ state: 'hidden' })
   }
+  await testCritiques(page)
   await testBrain(page)
   await page.waitForSelector('#grid')
   const navigate = async (hash) => {
@@ -223,6 +225,10 @@ try {
     await page.setViewportSize({ width, height: 844 })
     for (const route of [
       'brain',
+      'critiques',
+      'note/cartels',
+      'note/neglect',
+      'read/safety-net',
       'map/ancap',
       'note/calculation',
       'archive',

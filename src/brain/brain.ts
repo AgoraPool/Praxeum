@@ -1,5 +1,5 @@
 import { $, esc, icon } from '../shared/ui'
-import { evidence, findNote, incoming, notes, outgoing } from './data'
+import { critiqueById, evidence, findNote, incoming, notes, outgoing } from './data'
 import type { Note } from './types'
 import { catalog, articles, entryUrl } from '../library/catalog'
 import { levels } from '../library/types'
@@ -9,6 +9,7 @@ import { openSearch } from './search'
 import { publication } from '../nostr/platform'
 import { npubEncode } from 'nostr-tools/nip19'
 import './brain.css'
+import { critiqueHeader, critiqueSources, critiqueTest, activateExample } from './critiques'
 
 const paper = (id: string) => catalog.find((c) => c.id === id)!
 const arrow = icon('ArrowRight', 17)
@@ -35,6 +36,10 @@ const groups = [
     'computation',
     'participation',
     'externalities',
+    'falsifiability',
+    'rationality',
+    'recession',
+    'expectations',
   ],
   [
     'Work & wealth',
@@ -45,6 +50,10 @@ const groups = [
     'monopoly',
     'ownership',
     'commons',
+    'predation',
+    'cartels',
+    'charity',
+    'insurance',
   ],
   [
     'Rights & consent',
@@ -55,6 +64,10 @@ const groups = [
     'argumentation',
     'ip',
     'self-ownership',
+    'exclusion',
+    'work-or-starve',
+    'neglect',
+    'child-rescue',
     'restitution',
   ],
   [
@@ -62,6 +75,10 @@ const groups = [
     'courts',
     'roads',
     'defense',
+    'warlords',
+    'protection-cartel',
+    'rich-clients',
+    'nonmembers',
     'public-goods',
     'pivotal-pledge',
     'free-rider',
@@ -119,7 +136,7 @@ export function brainHome() {
         <h1>The Ancap <em>Brain</em></h1>
         <p>Explore the case for anarcho-capitalism, one objection at a time.</p>
         <button id="brain-find">${icon('Search', 21)}<span>Search questions, ideas, and sources…</span><kbd>Ctrl K</kbd></button>
-        <div class="hero-links"><a href="#note/ancap">Start with the basics ${arrow}</a><a href="#map/ancap">${icon('Network', 16)} Argument map</a></div>
+        <div class="hero-links"><a href="#note/ancap"><span>Start<span class="basics-tail"> with the basics</span></span> ${arrow}</a><a href="#critiques">${icon('MessageSquare', 16)} Critiques</a><a href="#map/ancap">${icon('Network', 16)} Argument map</a></div>
       </div>
       <a href="#map/ancap" class="brain-image" aria-label="Explore the argument map"></a>
     </div>
@@ -194,6 +211,7 @@ export function missingQuestion() {
     `<div class="wrap cortex tag-index question-unavailable"><a class="up-link" href="#brain">${icon('ArrowLeft', 15)} All questions</a><h1>Question unavailable</h1><p>The linked article may have been withdrawn or may still be loading. If the question arrives from Nostr, it will appear here.</p><span data-nostr-status></span></div>`
 }
 export function showNote(n: Note) {
+  const critique = critiqueById.get(n.id)
   const refs = evidence.filter((r) => r.notes.includes(n.id))
   const back = incoming(n)
   const readings = [
@@ -212,21 +230,24 @@ export function showNote(n: Note) {
     <div class="node-columns">
     <article>
       ${n.article ? `<a class="node-origin" href="#read/${n.article}">${icon(signer ? 'ShieldCheck' : 'BookOpen', 15)} ${byline} · Read article ${arrow}</a>` : ''}
+      ${critique ? critiqueHeader(critique) : ''}
       <h1>${esc(n.title)}</h1>
       <div class="node-tags">${n.tags.map(tag).join('')}</div>
       <p class="first-claim">${showLinks(n.claim, n)}</p>
       <section class="node-objection"><h2>Objection</h2><p>${showLinks(n.objection, n)}</p></section>
       <section><h2>The reply</h2><p>${showLinks(n.reply, n)}</p></section>
       <section><h2>Where it stops</h2><p>${showLinks(n.limit, n)}</p></section>
+      ${critique ? critiqueTest(critique) : ''}
       <div class="node-actions">
         ${sim ? `<a class="run" href="${entryUrl(sim)}">${icon('ChartSpline', 17)} Run the simulator</a>` : ''}
-        ${n.proof ? `<button data-theorem-id="${n.proof}">${icon('ShieldCheck', 17)} View Lean proof</button>` : ''}
+        ${n.proof && !n.proof.startsWith('Debate.') ? `<button data-theorem-id="${n.proof}">${icon('ShieldCheck', 17)} View Lean proof</button>` : ''}
         <a href="#map/${n.id}">${icon('Network', 16)} Map connections</a>
       </div>
     </article>
     <aside><h2>Still disagree?</h2><div class="node-links follow">${next(n)}</div>
       ${refs.length ? `<h3>Evidence</h3><div class="node-links">${refs.map((r) => `<a href="#archive/${r.id}">${esc(r.title)} ${arrow}</a>`).join('')}</div>` : ''}
       ${debateLinks(n.id)}
+      ${critique ? critiqueSources(critique) : ''}
       <h3>Go deeper</h3><div class="node-links">${readings
         .map(paper)
         .filter(Boolean)
@@ -237,6 +258,7 @@ export function showNote(n: Note) {
     ${back.length ? `<section class="backlinks"><h2>Backlinks <span>${back.length}</span></h2><div class="node-links">${back.map(link).join('')}</div></section>` : ''}
   </div>`
   share()
+  if (critique) activateExample(critique)
 }
 
 // Show the local graph at reading scale. Each new focus exposes another neighborhood.

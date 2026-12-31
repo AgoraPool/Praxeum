@@ -1,8 +1,8 @@
 # Ancap Brain · Praxeum
 
-Explore a question about Austrian economics, libertarian ethics, law or political philosophy. Follow an objection to the next argument, inspect its sources, run a simulation or read the underlying Lean proof. The bundled collection includes 38 linked questions, 20 readings, 21 evidence records, eight simulations and 52 checked theorems.
+Explore a question about Austrian economics, libertarian ethics, law or political philosophy. Follow an objection to the next argument, inspect its sources, run a simulation or read the underlying Lean proof. The bundled collection includes 54 linked questions, 28 readings, 31 evidence records, eight simulations, four interactive examples and 56 checked theorems.
 
-[Guided debates](#guided-debates) · [Road funding](#voluntary-road-funding) · [Edit the articles](content/articles/) · [Authoring guide](content/README.md) · [Nostr protocol](docs/NOSTR.md) · [Lean sources](Economics/) · [Rebuild and verify](#rebuild-and-verify)
+[Critiques](docs/CRITIQUES.md) · [Guided debates](#guided-debates) · [Road funding](#voluntary-road-funding) · [Edit the articles](content/articles/) · [Authoring guide](content/README.md) · [Nostr protocol](docs/NOSTR.md) · [Lean sources](Economics/) · [Rebuild and verify](#rebuild-and-verify)
 
 ## Publish an article
 
@@ -29,9 +29,15 @@ npm run dev
 
 Open [the app](http://localhost:3000/) or [the studio](http://localhost:3000/#studio). Run `npm run check:content` to validate the collection. Run `npm run build:ui` for a self-contained `dist/index.html`. Serve that file over HTTPS to use a browser signer. The downloaded source archive also contains a standalone copy called `Praxeum.html`.
 
+## Common critiques
+
+Open `#critiques` to search 16 objections across Austrian economics, private justice, rights and duties, and markets and welfare. Each includes a short answer, a strong objection, a reply, a limit, a test and links to the source passages. The [research guide](docs/CRITIQUES.md) maps public debates and the two books to eight readings and explains the scope of the four new Lean comparisons.
+
+Try `#note/cartels` to vary the value a firm places on future sales. Compare its incentives with `#archive/cartel-duration`. For a question of ethics, follow `#note/neglect` to `#note/child-rescue` and examine which duties a guardian takes on.
+
 ## Guided debates
 
-Open `#debates` for six debates with 25 short cases. Each asks what follows from a specific example. Compare several answers, open the supporting note, check a historical record or run a model. Each debate ends with a review of your choices and a question the examples leave open.
+Open `#debates` for seven debates with 29 short cases. Each asks what follows from a specific example. Compare several answers, open the supporting note, check a historical record or run a model. Each debate ends with a review of your choices and a question the examples leave open.
 
 | Debate | Example |
 | --- | --- |
@@ -40,6 +46,7 @@ Open `#debates` for six debates with 25 short cases. Each asks what follows from
 | [Political authority](http://localhost:3000/#debate/authority/consent) | Does a vote against demolition grant a town authority? |
 | [Labor](http://localhost:3000/#debate/work/exploitation) | Does paying the full wage answer Marx? |
 | [Intellectual property](http://localhost:3000/#debate/ideas/ip) | Can a confidentiality agreement bind an independent inventor? |
+| [Private law](http://localhost:3000/#debate/private-law/warlords) | What happens when a merchant tries to dismiss an armed patrol? |
 | [Historical evidence](http://localhost:3000/#debate/history/iceland) | What did a free farmer have the right to leave? |
 
 These links open the local development server. To share a case on your own site, use **Copy link**. The address identifies the case. Your choices stay in local browser storage when available. Choose **Start over** on the review page to clear the answers for that debate.
@@ -145,7 +152,7 @@ npm run check
 
 - `npm run check` runs the full build, model and protocol tests, then both browser suites.
 - `lake build` checks the Lean library independently of the web app.
-- `npm run proofs` checks each module at trust level 0 with warnings as errors, checks the output of `#print axioms` for all 52 public theorems, and regenerates [the audit](src/verified/audit.json) and [the tables](src/verified/tables.json). Only Lean's standard foundations `propext`, `Quot.sound` and `Classical.choice` are permitted by the audit.
+- `npm run proofs` checks each module at trust level 0 with warnings as errors, checks the output of `#print axioms` for all 56 public theorems, and regenerates [the audit](src/verified/audit.json) and [the tables](src/verified/tables.json). Only Lean's standard foundations `propext`, `Quot.sound` and `Classical.choice` are permitted by the audit.
 - `npm run build` runs the proof step, type checks the interface and emits a single self-contained `dist/index.html`. This is the file distributed as `Praxeum.html`.
 - `npm test` independently checks 19,119 entries in the five original grids and 9,477 quarterly observations in 729 business cycle paths. The calculation tests enumerate 2,025 feasible allocations, 1,215 quote comparisons and 810 feedback paths across 405 scenarios. It also checks the Lean source digest, version, theorem audit, article citation mappings, and related links. Some grid rows are reserved for indexing.
 - `npm run test:ui` needs Chromium at `/usr/bin/chromium` or the path set in `CHROMIUM`. Playwright serves the built artifact offline and simulates a Nostr relay. The second suite tests publishing, editing, withdrawing and commenting with disposable signers. Set `APP_URL` for the first suite to test an existing server.

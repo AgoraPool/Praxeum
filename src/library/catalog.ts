@@ -91,6 +91,14 @@ const order = [
   'cycle',
   'assurance-contracts',
   'calculation-debate',
+  'warlords',
+  'method',
+  'exclusion',
+  'market-power',
+  'equal-justice',
+  'cycle-critique',
+  'guardianship',
+  'safety-net',
   'cybersyn',
   'ip',
   'ancap',
@@ -162,12 +170,22 @@ const illustrations = [
 ]
 const portraits = (id: string) =>
   id === 'cycle-paper' ? [models[2], models[3]] : models.filter((m) => m.id === id)
+const sharedCovers = new Map([
+  ['road-funding', 'roads'],
+  ['assurance-contracts', 'public-goods'],
+  ['warlords', 'courts'],
+  ['equal-justice', 'restitution'],
+  ['exclusion', 'ownership'],
+  ['guardianship', 'nap'],
+  ['method', 'praxeology'],
+  ['cycle-critique', 'cycle'],
+  ['market-power', 'walmart'],
+  ['safety-net', 'public-goods'],
+])
 export function cover(id: string) {
   if (id === 'ecp' || id === 'calculation-debate')
     return `<div aria-hidden="true" class="engraving steel ${id === 'ecp' ? 'train' : 'ledger'}"></div>`
-  const idx = illustrations.indexOf(
-    id === 'road-funding' ? 'roads' : id === 'assurance-contracts' ? 'public-goods' : id,
-  )
+  const idx = illustrations.indexOf(sharedCovers.get(id) ?? id)
   if (idx < 0 && !portraits(id).length)
     return '<div class="engraving steel ledger" aria-hidden="true"></div>'
   const y = ['0.4%', '50%', '99.6%'][Math.floor((idx % 6) / 2)]
@@ -269,6 +287,8 @@ function score(keywords: string[], main: string, rest: string, e: CatalogEntry) 
   if (!keywords.length) return 1
   const term = keywords.join(' ')
   let rank = normalize(e.id) === term ? 32 : normalize(e.title).includes(term) ? 15 : 0
+  // Prefer an exact editorial alias to an incidental tag on a narrower reading.
+  if (normalize(aliases[e.id] || '') === term) rank += 16
   if (keywords.includes(e.id)) rank += 6
   let hits = 0
   for (const s of keywords) {

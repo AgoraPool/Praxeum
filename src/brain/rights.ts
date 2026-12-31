@@ -38,6 +38,7 @@ export const rightsNotes: Note[] = [
     limit:
       'Priority helps settle disputes about existing use. A permanent right to sell the land or collect rent from later generations takes further argument.',
     next: [
+      ['exclusion', 'What if all the land has already been claimed?'],
       ['commons', 'Could my village own the pasture together?'],
       ['self-ownership', 'I own my labor. Why would that give me the soil?'],
       ['inequality', 'What land is left for me if I arrive a generation later?'],
@@ -59,6 +60,7 @@ export const rightsNotes: Note[] = [
     limit:
       'When the lease expires, the harder dispute returns. The principle alone cannot decide whether need creates a right to stay or whether the original title was just.',
     next: [
+      ['neglect', 'Can refusing to feed a child violate a right?'],
       ['ownership', 'Why should I recognize the landlord’s title?'],
       ['restitution', 'How would I recover what a wrongful eviction cost me?'],
       ['pollution', 'Can I defend my home against invisible pollution?'],
@@ -101,6 +103,7 @@ export const rightsNotes: Note[] = [
     limit:
       'That challenge leaves a hard case for opponents of all taxes. Fair contributions toward indispensable [[public-goods|shared protection]] might be owed even without individual consent.',
     next: [
+      ['charity', 'Could donations replace welfare?'],
       ['public-goods', 'Why would I pay if my neighbors cover the bill?'],
       ['roads', 'How would I get a road built without taxes?'],
       ['ownership', 'What makes my pretax income rightfully mine?'],
@@ -186,6 +189,7 @@ export const rightsNotes: Note[] = [
     limit:
       'A right to quit can be hard to exercise when losing a job also means losing housing. Bodily autonomy leaves the distribution of bargaining power unsettled.',
     next: [
+      ['child-rescue', 'Can a stranger take a child out of danger?'],
       ['workers', 'How free am I to quit when my family needs the wage?'],
       ['ownership', 'Why should my control of my body justify owning a factory?'],
       ['argumentation', 'Am I already assuming this right whenever I disagree?'],

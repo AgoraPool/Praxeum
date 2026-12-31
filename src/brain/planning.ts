@@ -16,6 +16,7 @@ export const planning: Note[] = [
     limit:
       'The proof covers that information gap. A board that learns which repairs matter most can escape it.',
     next: [
+      ['falsifiability', 'Could anyone disprove this argument?'],
       ['opportunity-cost', 'Why should I measure what we give up in money?'],
       ['market-socialism', 'What if I let public firms use prices?'],
       ['computation', 'Could I give a computer enough information?'],
@@ -39,6 +40,7 @@ export const planning: Note[] = [
     limit:
       'Both designs must deliver equal service. The quote can miss needs that people cannot afford to express.',
     next: [
+      ['rationality', 'Does choice reveal a consistent preference?'],
       ['knowledge', 'Can’t I just ask the railway what it needs?'],
       ['inequality', 'Why should I count a rich buyer’s bid more heavily?'],
       ['shadow-prices', 'Could I calculate the value of a beam myself?'],
@@ -61,6 +63,7 @@ export const planning: Note[] = [
     limit:
       'A [[participation|worker council]] with discretion over its vehicles could act just as quickly. The relevant comparison is how much authority people actually have.',
     next: [
+      ['expectations', 'Why would investors fall for an artificial boom?'],
       ['cybersyn', 'Didn’t Chile show how I could coordinate this publicly?'],
       ['participation', 'Why can’t I give workers that discretion?'],
       ['walmart', 'How do I explain the scale of Walmart’s planning?'],
