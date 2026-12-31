@@ -1,5 +1,6 @@
 import { $, esc, icon } from '../shared/ui'
 import { cover, normalize } from '../library/catalog'
+import { searchCzech } from '../translation/language'
 import { saveButton } from '../library/saved'
 import { bookById, bookName } from '../brain/bookData'
 import { findNote } from '../brain/data'
@@ -71,17 +72,19 @@ export function questionStudies(note: string) {
 function matching() {
   const words = normalize(query).split(' ').filter(Boolean)
   return ordered.filter(
-    ([id, , , , , , , proof]) =>
+    ([id, title, , , , , , proof]) =>
       (group < 0 || fieldById.get(id) === fields[group]) &&
       (!book || id.startsWith(book)) &&
       (!proofs || proof) &&
-      words.every((w) => textById.get(id)!.includes(w)),
+      words.every(
+        (w) => textById.get(id)!.includes(w) || normalize(searchCzech(title)).includes(w),
+      ),
   )
 }
 function index() {
   $('#main').innerHTML = `<div class="wrap cortex study-index">
   <a href="#brain/questions" class="up-link">${back} All questions</a>
-  <div class="folio-heading"><h1>Argument <em>studies</em></h1>
+  <div class="folio-heading"><h1 data-cs="Rozbory">Argument <em>studies</em></h1>
    <p>Start with a claim from either book. Examine the strongest challenge, check the evidence and see which conclusions follow.</p></div>
   <div class="study-grid">
   <aside>

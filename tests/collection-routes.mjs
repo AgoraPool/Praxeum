@@ -38,7 +38,10 @@ try {
   for (let i = 0; i < rows.length; i += 75) {
     await page.goto(base + '?group=' + i + '#collection')
     await page.waitForSelector('.collection-grid')
-    await page.click('[data-guide="cs"]')
+    await page.click('[data-lang="cs"]')
+    await page.waitForFunction(() =>
+      document.querySelector('#work-count')?.textContent.includes('Počet vydání'),
+    )
     await page.evaluate(() => document.fonts.ready)
     const failures = await page.evaluate(
       async (rows) => {
@@ -59,8 +62,8 @@ try {
               bad.push([row.hash, 'metadata'])
           } else {
             if (
-              $('.quick-czech h3')?.textContent !== row.title ||
-              $('.quick-czech p')?.textContent !== row.cs ||
+              $('.node-page h1')?.textContent !== row.title ||
+              $('.first-claim')?.textContent.trim() !== row.cs ||
               !row.ids.every((id) => $('.source-links a[href="#collection/' + id + '"]'))
             )
               bad.push([row.hash, 'link or translation'])

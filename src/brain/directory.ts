@@ -1,6 +1,6 @@
 import { workEntries } from '../collection/search'
 import { questions } from '../translation/questions'
-import { shortAnswers } from '../translation/short'
+import { answers } from '../translation/answers'
 import { studySearch } from '../studies/view'
 import { critiqueById, notes, evidence, noteFields } from './data'
 import { articles, catalog, entryUrl, refreshCatalog } from '../library/catalog'
@@ -43,7 +43,7 @@ export function entries() {
       url: '#note/' + n.id,
       kind: 'Note',
       tags: [n.id, questions[n.id], ...n.tags, n.topic, critiqueById.get(n.id)?.prompt].join(' '),
-      body: [...noteFields(n), shortAnswers[n.id]].join(' '),
+      body: [...noteFields(n), answers[n.id]].join(' '),
     })),
     ...debates.map((d) => ({
       title: d.title,

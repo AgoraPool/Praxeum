@@ -1,7 +1,9 @@
+import { written } from '../translation/origin'
 import { collection } from '../collection'
 import { workLink } from '../collection/search'
 import { libraryPanel } from '../collection/view'
 import { normalize, tokens } from '../shared/normalize'
+import { searchCzech } from '../translation/language'
 export { normalize, tokens }
 import { studies } from '../studies/index'
 import { notes, syncArticleNotes } from '../brain/data'
@@ -246,10 +248,11 @@ const kinds = {
 } as const
 export function card(e: CatalogEntry, compact = false) {
   const a = articleById(e.id)
+  const original = a ? written(a.title + ' ' + a.answer) : ''
   if (compact)
     return `<article class="card catalog-row" data-id="${e.id}"><a class="card-link" href="${entryUrl(e)}">
       <span class="row-type">${icon(kinds[e.kind], 17)} ${e.kind}</span>
-      <div><h2>${esc(e.title)}</h2><p>${esc(e.summary)}</p></div>
+      <div><h2 ${original}>${esc(e.title)}</h2><p ${original}>${esc(e.summary)}</p></div>
       <small>${e.level}${a ? ` · ${minutes(a)} min` : ''}</small>
     </a>${saveButton(e.id)}</article>`
   return `<article class="card" data-id="${e.id}">
@@ -258,8 +261,8 @@ export function card(e: CatalogEntry, compact = false) {
       <div class="card-body">
        <div class="byline"><span>${e.topic}</span><b>·</b>${e.level}
        ${a ? `<b>·</b>${minutes(a)} min read` : `<b>·</b>${icon('ShieldCheck', 14)} Lean 4`}</div>
-       <h2>${esc(e.title)}</h2>
-       <p>${esc(e.summary)}</p>
+       <h2 ${original}>${esc(e.title)}</h2>
+       <p ${original}>${esc(e.summary)}</p>
       </div>
     </a>${saveButton(e.id)}
   </article>`
@@ -314,6 +317,8 @@ function buildIndex() {
 }
 function score(keywords: string[], main: string, rest: string, e: CatalogEntry) {
   if (!keywords.length) return 1
+  main += ' ' + normalize(searchCzech(e.title))
+  rest += ' ' + normalize(searchCzech(e.summary))
   const term = keywords.join(' ')
   let rank = normalize(e.id) === term ? 32 : normalize(e.title).includes(term) ? 15 : 0
   // Prefer an exact editorial alias to an incidental tag on a narrower reading.

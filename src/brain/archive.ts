@@ -1,3 +1,4 @@
+import { searchCzech } from '../translation/language'
 import { citations } from '../studies/references'
 import { $, esc, icon } from '../shared/ui'
 import { evidence, notes } from './data'
@@ -116,7 +117,10 @@ function archiveIndex() {
     const terms = searchable(query).split(' ').filter(Boolean)
     const matches = records.filter(
       ({ record, text }) =>
-        (!category || category === record.kind) && terms.every((term) => text.includes(term)),
+        (!category || category === record.kind) &&
+        terms.every(
+          (term) => text.includes(term) || searchable(searchCzech(record.title)).includes(term),
+        ),
     )
     filters.forEach((button) =>
       button.setAttribute('aria-pressed', String(button.dataset.category === category)),

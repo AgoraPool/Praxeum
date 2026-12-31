@@ -12,7 +12,7 @@ Both languages are priorities for original works and translations. Readers shoul
 
 ## What’s available today
 
-Explore a question about Austrian economics, libertarian ethics, law or political philosophy. Follow an objection to the next argument, inspect its sources, run a simulation or read the underlying Lean proof. The bundled collection includes 118 linked questions with Czech short answers, 233 bilingual catalog entries, 277 argument studies, 45 readings, 100 evidence records, eight simulations, six interactive examples and 148 checked theorems.
+Explore a question about Austrian economics, libertarian ethics, law or political philosophy. Follow an objection to the next argument, inspect its sources, run a simulation or read the underlying Lean proof. The bundled collection includes 118 linked questions in English and Czech, 233 bilingual catalog entries, 277 argument studies, 45 readings, 100 evidence records, eight simulations, six interactive examples and 148 checked theorems.
 
 [Books and sources](docs/COLLECTION.md) · [Translation · Překlad](docs/TRANSLATION.md) · [Argument studies](docs/STUDIES.md) · [Book index](docs/BOOKS.md) · [Critiques](docs/CRITIQUES.md) · [Guided debates](#guided-debates) · [Road funding](#voluntary-road-funding) · [Edit the articles](content/articles/) · [Authoring guide](content/README.md) · [Nostr protocol](docs/NOSTR.md) · [Lean sources](Economics/) · [Rebuild and verify](#rebuild-and-verify)
 
@@ -20,9 +20,15 @@ Explore a question about Austrian economics, libertarian ethics, law or politica
 
 Open [Books & sources](http://localhost:3000/#collection) in the Library. Browse 94 books, 75 papers, 44 studies and 20 primary or historical documents. Search by author, title, argument or subject without typing Czech diacritics. Save an edition, follow its Brain questions or look up a different edition in the other language. Start with [Urza on private institutions](http://localhost:3000/#collection/cz-urza-anarchokapitalismus), [Mises on human action](http://localhost:3000/#collection/en-human-action), [Komrska on the business cycle](http://localhost:3000/#collection/cz-komrska-cyklus) or [a comparison of stateless Somalia](http://localhost:3000/#collection/research-somalia).
 
-The [bilingual catalog](docs/COLLECTION.md), also available as [CSV](docs/collection.csv), indexes 79 Czech and 154 English entries. Each entry is an edition or a source guide. 198 link to a text or PDF and 35 link to a publication record or abstract. The catalog includes critical research and primary evidence alongside libertarian authors. The source remains on the publisher’s or archive’s site. Guides in both languages and Czech short answers for all 118 built-in questions work offline.
+The [bilingual catalog](docs/COLLECTION.md), also available as [CSV](docs/collection.csv), indexes 79 Czech and 154 English entries. Each entry is an edition or a source guide. 198 link to a text or PDF and 35 link to a publication record or abstract. The catalog includes critical research and primary evidence alongside libertarian authors. The source remains on the publisher’s or archive’s site. Use **Source language** to filter editions independently of the site language.
 
-Select the **Translate** icon to translate a reading or paste a passage from an external work. Translation runs locally. The standard file downloads a model on demand if needed. The [English and Czech guide](docs/TRANSLATION.md) covers the fully offline build, browser support, privacy, licensing and translation tests.
+## Switch languages · Změna jazyka
+
+Choose **CZ / ENG** in the header or press `t` to switch the whole site without leaving the page. The browser remembers your choice when storage is available. Source titles, external documents, code, formulas and your drafts stay in their original form.
+
+Přepínačem **CZ / ENG** v záhlaví nebo klávesou `t` změníte jazyk celého webu a zůstanete na stejné stránce. Pokud prohlížeč umožňuje místní ukládání dat, zapamatuje si vaši volbu. Jazyk jednotlivých vydání si v knihovně vyberete zvlášť.
+
+The Czech edition combines editorial translations with longer passages translated locally in advance. New or revised article text and comments can be translated on your device. See the [bilingual guide](docs/TRANSLATION.md) for privacy, model downloads and offline use.
 
 ## From the field
 
@@ -35,7 +41,7 @@ Choose **Fieldwork** in the topic selector. Each of the four questions links a p
 
 ## Keyboard navigation
 
-Press **?** or open the top-right menu on the homepage and choose **Keyboard shortcuts** to see every shortcut or turn off single-key navigation. Shortcuts stay inactive while editing articles, comments and translations.
+Press **?** or open the top-right menu on the homepage and choose **Keyboard shortcuts** to see every shortcut or turn off single-key navigation. Single-key shortcuts stay inactive while you type in a field.
 
 | Keys | Action |
 | --- | --- |
@@ -45,7 +51,8 @@ Press **?** or open the top-right menu on the homepage and choose **Keyboard sho
 | `f` | Show letters on visible internal links. Type the letters to follow a link. |
 | `/`, `Ctrl K` or `⌘ K` | Search this list or search everything. Use the arrow keys or Ctrl J and Ctrl K to select results. |
 | `g q`, `g m`, `g l` | Go to the questions, the argument map or the bilingual catalog. |
-| `s`, `t` | Toggle a bookmark or open translation. |
+| `s` | Toggle a bookmark. |
+| `t` | Switch between Czech and English. |
 | `Esc` | Leave a filter, dismiss hints or close a dialog. |
 
 ## Static hosting
@@ -247,7 +254,8 @@ npm run check
 
 ## Project structure
 
-- [src/collection/](src/collection/) contains the external source editions and both language guides. Add an edition to the appropriate list, use existing Brain IDs for the links, and pair verified editions in `index.ts`. After edits run `node scripts/collection-report.mjs` to refresh [the catalog](docs/COLLECTION.md). [src/translation/](src/translation/) contains the Czech short answers, local translator, worker client and model manifest.
+- [src/collection/](src/collection/) contains the external source editions and both language guides. Add an edition to the appropriate list, use existing Brain IDs for the links, and pair verified editions in `index.ts`. After edits run `node scripts/collection-report.mjs` to refresh [the catalog](docs/COLLECTION.md).
+- [src/translation/](src/translation/) contains the site language switch, editorial dictionaries, pretranslated passages, on-device translator and model manifest.
 - [src/studies/](src/studies/) holds one study per eligible book ID, the new bibliography and worked examples. Reference keys may also point to existing evidence records. After edits run `node scripts/study-report.mjs` to refresh [the companion](docs/STUDIES.md), then `npm run check:content`. The tests check exact coverage, distinct passages, citations, theorem and example links, and report freshness.
 - `src/brain/` contains the question network and evidence archive. The `Note` type defines a claim, objection, reply, limit and follow-up questions. Use `[[id|linked phrase]]` in text. Register new notes in `data.ts`, the topic lists in `brain.ts` and the integrity tests. Backlinks are computed automatically. The studio can publish new questions linked to built-in notes. [debates.ts](src/brain/debates.ts) defines the cases, answer explanations and reference IDs.
 - Add papers, statistical series or historical materials as `Evidence` records in `src/brain/`. Include the source URL, author, year, page or table, interpretation, limits and question IDs. An optional series is an ordered list of pairs with a label and nonnegative value in a shared unit. Keep transcriptions and translations identified, and use links for external works without redistribution rights.

@@ -2,9 +2,12 @@ import { $, esc, icon } from '../shared/ui'
 import { modal, dialog } from '../shared/modal'
 import { normalize, tokens } from '../shared/normalize'
 import type { entries } from './directory'
+import { loadCzech, searchCzech } from '../translation/language'
 
 function prepare(e: ReturnType<typeof entries>[number]) {
-  const name = normalize(e.title)
+  const name = normalize(
+    e.title + ' ' + (e.url.startsWith('#collection/') ? '' : searchCzech(e.title)),
+  )
   const key = normalize(e.tags)
   return {
     title: e.title,
@@ -12,7 +15,7 @@ function prepare(e: ReturnType<typeof entries>[number]) {
     kind: e.kind,
     name,
     key,
-    copy: normalize(e.body),
+    copy: normalize(e.body + ' ' + searchCzech(e.body)),
     terms: [...new Set((name + ' ' + key).split(' '))],
     tags: key.split(' '),
   }
@@ -20,14 +23,17 @@ function prepare(e: ReturnType<typeof entries>[number]) {
 type Row = ReturnType<typeof prepare>
 let cached: Row[] | undefined
 let building: Promise<void> | undefined
+window.addEventListener('praxeum-language', () => {
+  cached = undefined
+})
 // Cache across openings. A replacement article changes both note titles and links.
 window.addEventListener('nostr-content', (ev) => {
   if ((ev as CustomEvent<boolean>).detail) cached = undefined
 })
 export function loadIndex() {
   if (cached) return Promise.resolve()
-  return (building ??= import('./directory')
-    .then((module) => {
+  return (building ??= Promise.all([import('./directory'), loadCzech()])
+    .then(([module]) => {
       cached = module.entries().map(prepare)
     })
     .finally(() => {
@@ -115,7 +121,7 @@ export function openSearch(map = false, initial = '') {
       matches(input.value, map, results ?? [])
         .map(
           ({ e }) =>
-            `<a href="${map ? e.url.replace('#note/', '#map/') : e.url}"><small>${e.kind}</small>${esc(e.title)}${icon('ArrowUpRight', 15)}</a>`,
+            `<a href="${map ? e.url.replace('#note/', '#map/') : e.url}"><small>${e.kind}</small>${e.url.startsWith('#collection/') ? '<span translate="no">' + esc(e.title) + '</span>' : esc(e.title)}${icon('ArrowUpRight', 15)}</a>`,
         )
         .join('') || '<p>No matches. Try a topic like “markets” or “courts”.</p>'
     index = 0

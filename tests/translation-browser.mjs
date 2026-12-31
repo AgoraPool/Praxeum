@@ -47,34 +47,87 @@ try {
       })
     })
     await page.goto(base, { timeout: 180000 })
-    await page.click('#translate')
-    assert.deepEqual(calls, [])
-    for (const [text, match] of [
-      ['Who will build the roads?', /silnic/i],
-      ['Proč jsou tržní ceny důležité?', /price/i],
-      ['Property rights and market prices.', /cen|práv/i],
-    ]) {
-      await page.fill('#tr-input', text)
-      await page.click('#tr-start')
-      await page.waitForFunction(
-        () =>
-          document.querySelector('#tr-output p') ||
-          /unavailable|nezdařil/.test(document.querySelector('#tr-status').textContent),
+    const switchTo = async (lang) => {
+      await page.click('[data-lang=' + lang + ']')
+      await page.waitForSelector(
+        'html[lang=' + lang + '] [data-lang=' + lang + '][aria-pressed=true]',
       )
-      assert.match(await page.textContent('#tr-output'), match)
-      await page.click('#tr-swap')
+      assert.equal(await page.locator('dialog[open]').count(), 0)
     }
+    const visit = async (hash, selector) => {
+      await page.evaluate((hash) => (location.hash = hash), hash)
+      await page.waitForSelector(selector)
+    }
+    await switchTo('cs')
+    assert.equal(await page.textContent('main h1'), 'Mozek ankapu')
+    assert.equal(await page.evaluate(() => localStorage.getItem('praxeum.language')), 'cs')
+    await page.reload()
+    await page.waitForSelector('html[lang=cs] main h1')
+    assert.equal(await page.textContent('main h1'), 'Mozek ankapu')
+    await visit('note/roads', '.node-page')
+    await page.waitForFunction(
+      () => document.querySelector('.node-objection h2')?.textContent === 'Námitka',
+    )
+    assert.match(await page.textContent('.first-claim'), /náklady na ulice/i)
+    await visit('studies', '.study-result')
+    await page.fill('#query', 'vybirani vypalneho')
+    await page.waitForSelector('.study-result')
+    assert.match(await page.textContent('.study-result strong'), /výpalného/)
+    await switchTo('en')
+    assert.equal(await page.inputValue('#query'), 'vybirani vypalneho')
+    assert.match(await page.textContent('.study-result strong'), /protection racket/)
+    await switchTo('cs')
+    await visit('read/roads', '.reader .lead')
+    const lead = await page.locator('.reader .lead').elementHandle()
+    const content = await lead.textContent()
+    assert.match(content, /silnic/i)
+    const draft = 'Příspěvek ke článku · original draft'
+    await page.fill('#comment-body', draft)
+    await switchTo('en')
+    assert.match(await lead.textContent(), /road/i)
+    await switchTo('cs')
+    assert.equal(await lead.textContent(), content)
+    assert.equal(await page.inputValue('#comment-body'), draft)
+    await visit('simulator/cycle', '#timeline svg')
+    const slider = await page.locator('#quarter').elementHandle()
+    await slider.evaluate((el) => {
+      el.value = '12'
+      el.dispatchEvent(new Event('input', { bubbles: true }))
+    })
+    await switchTo('en')
+    assert.ok(await slider.evaluate((el) => el.isConnected && el.value === '12'))
+    await switchTo('cs')
+    assert.equal(await slider.inputValue(), '12')
+    assert.deepEqual(calls, [])
+    // As with new relay text there is no static translation for these strings.
+    const add = async (language, text) =>
+      page.evaluateHandle(
+        ({ language, text }) => {
+          const node = document.createElement('p')
+          node.dataset.written = language
+          node.textContent = text
+          document.querySelector('main').append(node)
+          return node
+        },
+        { language, text },
+      )
+    const english = 'The price of bread on the market has increased.'
+    const czech = 'Proč jsou tržní ceny důležité?'
+    const a = await add('en', english)
+    await page.waitForFunction((el) => /cen|chleb/i.test(el.textContent), a)
+    await switchTo('en')
+    assert.equal(await a.textContent(), english)
+    const b = await add('cs', czech)
+    await page.waitForFunction((el) => /price/i.test(el.textContent), b)
+    await switchTo('cs')
+    assert.equal(await b.textContent(), czech)
+    await page.waitForFunction((el) => /cen|chleb/i.test(el.textContent), a)
     assert.equal(calls.length, embedded ? 0 : 6)
     assert.equal(new Set(calls).size, calls.length)
-    await page.keyboard.press('Escape')
-    await page.evaluate(() => (location.hash = 'note/roads'))
-    await page.waitForSelector('.node-page')
-    await page.click('#translate')
-    await page.click('#tr-start')
-    await page.waitForSelector('#tr-output h3')
-    assert.match(await page.textContent('#tr-output h3'), /silnic/i)
-    await page.click('#tr-start')
-    await page.click('#close')
+    await add('en', 'This article was just published.')
+    await switchTo('en')
+    await visit('note/roads', '.node-page')
+    assert.match(await page.textContent('.node-page h1'), /roads/i)
     assert.deepEqual(errors, [])
     console.log(
       embedded

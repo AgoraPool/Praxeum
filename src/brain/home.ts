@@ -1,3 +1,4 @@
+import { written } from '../translation/origin'
 import { $, icon, esc } from '../shared/ui'
 import { levels } from '../library/types'
 import { critiqueTopics, findNote, notes } from './data'
@@ -100,7 +101,7 @@ function indexList() {
     ? rows
         .map(
           (n, i) =>
-            `<a href="#note/${n.id}" class="question"><span aria-hidden="true">${String(i + 1).padStart(2, '0')}</span><strong>${esc(n.title)}</strong><small>${n.level}</small>${icon('ArrowRight', 16)}</a>`,
+            `<a href="#note/${n.id}" class="question"><span aria-hidden="true">${String(i + 1).padStart(2, '0')}</span><strong ${n.article ? written(n.title + ' ' + n.claim) : ''}>${esc(n.title)}</strong><small>${n.level}</small>${icon('ArrowRight', 16)}</a>`,
         )
         .join('')
     : '<div class="no-matches">No questions at this level. <button id="all-levels">Show all levels</button></div>'
@@ -126,7 +127,7 @@ export function brainHome() {
   $('#main').innerHTML = `<div class="home wrap">
     <section class="frontispiece" aria-labelledby="brain-title">
       <div class="front-art" aria-hidden="true"></div>
-      <h1 id="brain-title">The Ancap <em>Brain</em></h1>
+      <h1 id="brain-title">The Ancap <em data-cs="ankapu">Brain</em></h1>
       <button id="brain-find" aria-label="Search the Brain" aria-haspopup="dialog">${icon('Search', 21)}<span>Search the Brain…</span>${keycaps('/')}</button>
       <nav class="entry-links" aria-label="Explore">
         <a href="#${destinations.q.id}">Questions</a>

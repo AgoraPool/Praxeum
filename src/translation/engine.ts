@@ -20,23 +20,6 @@ const config = (pair: Pair): Config =>
     ? { sourceLanguage: 'en', targetLanguage: 'cs' }
     : { sourceLanguage: 'cs', targetLanguage: 'en' }
 
-export function languageOf(text: string): Language {
-  const words = text.toLowerCase().match(/[\p{L}]+/gu) ?? []
-  const en = words.filter((w) =>
-    /^(the|is|it|a|an|in|to|be|for|and|or|would|who|of|that|from|what|how|are|market|without|with|on|by|if|why|do|does|this|as)$/.test(
-      w,
-    ),
-  ).length
-  const cs = words.filter(
-    (w) =>
-      /[ěščřžýáíéóúůďťň]/.test(w) ||
-      /^(co|se|si|je|jsou|ve|na|jak|kdo|podle|bez|nebo|pro|neni|trh|ceny|by|tohle|stat|vlada|penize|kdy|proc|v|do|stavet|dobry|den|ahoj|svoboda)$/.test(
-        w,
-      ),
-  ).length
-  return cs > en ? 'cs' : 'en'
-}
-
 const offline = (key: string) => document.getElementById('pack-' + key)
 const cached = async (item: Asset) => {
   try {
@@ -52,16 +35,6 @@ async function nativeReady(pair: Pair) {
     return false
   }
 }
-export async function downloadSize(pair: Pair) {
-  if (pair === active?.pair || (await nativeReady(pair))) return 0
-  const sizes = await Promise.all(
-    Object.values(models[pair]).map(async (item) =>
-      offline(item.hash) || (await cached(item)) ? 0 : item.bytes,
-    ),
-  )
-  return sizes.reduce((n, x) => n + x, 0)
-}
-
 function ungzip(base64: string) {
   const raw = atob(base64.trim())
   const bytes = new Uint8Array(raw.length)
@@ -232,8 +205,8 @@ async function start(pair: Pair, signal: AbortSignal, progress: Progress): Promi
   return createWorker(pair, signal, progress)
 }
 
-// Cache only a bounded set of public reading passages in memory. Pasted
-// text never goes to the persistent model cache.
+// Keep a bounded, in-memory cache of public translations. Only model files
+// enter persistent storage.
 const memory = new Map<string, string>()
 export async function translate(
   pair: Pair,

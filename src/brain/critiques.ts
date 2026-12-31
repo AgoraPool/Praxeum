@@ -1,5 +1,6 @@
 import { $, esc, icon } from '../shared/ui'
 import { normalize, tokens, cover } from '../library/catalog'
+import { searchCzech } from '../translation/language'
 import { repositoryArticles } from '../nostr/seed'
 import { critiqueTopics } from './data'
 import { critiqueKinds, type Critique } from './types'
@@ -45,6 +46,8 @@ function matches(n: Critique) {
   const fields = normalize(
     [
       n.prompt,
+      searchCzech(n.prompt),
+      searchCzech(n.title),
       n.id,
       searchHints[n.id],
       n.title,

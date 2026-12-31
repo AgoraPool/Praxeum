@@ -14,7 +14,6 @@
 .work-row b,
 .work-count,
 .work-count button,
-.guide-switch,
 .format-list button,
 .text-only,
 .work-meta,
@@ -22,7 +21,6 @@
 .source-action,
 .other-edition a,
 .sections-link,
-.passage-tool,
 .other-works a,
 .edition-questions a,
 .portal-hits a {
@@ -87,26 +85,9 @@
 }
 .work-navigation > a,
 .work-count button,
-.sections-link,
-.passage-tool {
+.sections-link {
   font: 550 14px/1.45 var(--sans);
   color: var(--accent);
-}
-.guide-switch {
-  gap: 0;
-  border: 1px solid var(--border);
-  border-radius: 8px;
-  padding: 3px;
-}
-.guide-switch button {
-  font: 550 13px/1.4 var(--sans);
-  padding: 6px 12px;
-  border-radius: 5px;
-  color: var(--muted);
-}
-.collection .guide-switch button[aria-pressed='true'] {
-  color: var(--white);
-  background: var(--ink);
 }
 .collection-heading {
   padding: 34px 0 32px;
@@ -357,7 +338,6 @@
   padding: 0;
 }
 .source-note,
-.passage-tool,
 .sections-link {
   margin-top: 16px;
 }
@@ -441,10 +421,6 @@
   .work-navigation > a {
     font-size: 12px;
     gap: 5px;
-  }
-  .guide-switch button {
-    font-size: 12px;
-    padding: 6px 8px;
   }
   .collection-heading p {
     font-size: 15px;

@@ -44,7 +44,7 @@ const commands = [
   ['/', 'Search here'],
   ['Ctrl+K', 'Search everything (⌘ K on Mac)'],
   ['s', 'Save or unsave the selection'],
-  ['t', 'Translate · Přeložit'],
+  ['t', 'Switch language'],
   ['Esc', 'Cancel or leave a filter'],
   ['?', 'Keyboard shortcuts'],
 ]
@@ -345,7 +345,7 @@ export function installKeys() {
       if (el.matches(rowSelectors)) el.click()
     } else if (k === 'f' && !event.repeat) links()
     else if (k === 's' && !event.repeat) save()
-    else if (k === 't' && !event.repeat) $('#translate').click()
+    else if (k === 't' && !event.repeat) $('#translate [aria-pressed="false"]').click()
     else if (k === '?') showKeys()
     else if (k === '/') {
       const local = document.querySelector<HTMLInputElement>('#query,#archive-query')

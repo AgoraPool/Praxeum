@@ -1,10 +1,13 @@
+import { languageOf } from '../translation/origin'
 import './comments.css'
 import { npubEncode } from 'nostr-tools/nip19'
 import { icon } from '../shared/ui'
 import { listComments, postComment } from './platform'
 
 const limit = 2000
-const date = new Intl.DateTimeFormat('en', { dateStyle: 'medium', timeStyle: 'short' })
+const dateFormat = { dateStyle: 'medium', timeStyle: 'short' } as const
+const date = new Intl.DateTimeFormat('en', dateFormat)
+const czechDate = new Intl.DateTimeFormat('cs', dateFormat)
 // Unpublished text stays in memory, separate for each article.
 const drafts = new Map<string, string>()
 const sending = new Set<string>()
@@ -53,11 +56,14 @@ function commentNode(event: ReturnType<typeof listComments>[number]) {
   // Only the fixed template above is HTML. Relay content is always plain text.
   const npub = npubEncode(event.pubkey)
   item.querySelector('.comment-author')!.textContent = npub.slice(0, 12) + '…' + npub.slice(-7)
-  item.querySelector('.comment-text')!.textContent = event.content
+  const text = item.querySelector<HTMLElement>('.comment-text')!
+  text.dataset.written = languageOf(event.content)
+  text.textContent = event.content
   const time = item.querySelector('time')!
   const instant = new Date(event.created_at * 1000)
   if (Number.isFinite(instant.getTime())) {
     time.dateTime = instant.toISOString()
+    time.dataset.cs = czechDate.format(instant)
     time.textContent = date.format(instant)
   } else {
     time.textContent = 'Date unavailable'

@@ -1,6 +1,7 @@
 import { studyById } from '../studies/index'
 import { $, esc, icon } from '../shared/ui'
 import { cover, normalize } from '../library/catalog'
+import { searchCzech } from '../translation/language'
 import { bookById, bookName, bookRows, type BookRow } from './bookData'
 import { findNote, evidence } from './data'
 import { isFaq } from './sections'
@@ -147,7 +148,9 @@ export function bookIndex(id?: string) {
     const result = collection.rows.filter(
       (r) =>
         (!filter.value || r.previous === filter.value) &&
-        words.every((w) => searchIndex.get(r.id)!.includes(w)),
+        words.every(
+          (w) => searchIndex.get(r.id)!.includes(w) || normalize(searchCzech(r.title)).includes(w),
+        ),
     )
     for (const t of tabs) t.setAttribute('aria-pressed', String(t.dataset.book === collection.key))
     $('#folio-count').textContent =

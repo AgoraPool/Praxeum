@@ -518,7 +518,7 @@ body #site-header button:hover {
 body #site-header .actions a[aria-current] svg {
   fill: currentColor;
 }
-#site-header .actions #translate:focus-visible,
+#site-header .actions [data-lang]:focus-visible,
 #site-header .actions #shortcuts:focus-visible {
   outline-offset: 0;
 }

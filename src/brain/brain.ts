@@ -1,5 +1,5 @@
+import { written } from '../translation/origin'
 import { linksFromNote } from '../collection/view'
-import { czechAnswer } from '../translation/short'
 import { questionStudies } from '../studies/view'
 import { $, esc, icon } from '../shared/ui'
 import { critiqueById, evidence, findNote, incoming, notes, outgoing } from './data'
@@ -70,6 +70,7 @@ export function missingQuestion() {
     `<div class="wrap cortex tag-index question-unavailable"><a class="up-link" href="#brain/questions">${icon('ArrowLeft', 15)} All questions</a><h1>Question unavailable</h1><p>The linked article may have been withdrawn or may still be loading. If the question arrives from Nostr, it will appear here.</p><span data-nostr-status></span></div>`
 }
 export function showNote(n: Note) {
+  const original = n.article ? written(n.title + ' ' + n.claim) : ''
   const critique = critiqueById.get(n.id)
   const refs = evidence.filter((r) => r.notes.includes(n.id))
   const back = incoming(n)
@@ -90,13 +91,12 @@ export function showNote(n: Note) {
     <article>
       ${n.article ? `<a class="node-origin" href="#read/${n.article}">${icon(signer ? 'ShieldCheck' : 'BookOpen', 15)} ${byline} · Read article ${arrow}</a>` : ''}
       ${critique ? critiqueHeader(critique) : ''}
-      <h1>${esc(n.title)}</h1>
+      <h1 ${original}>${esc(n.title)}</h1>
       <div class="node-tags">${n.tags.map(tag).join('')}</div>
-      <p class="first-claim">${showLinks(n.claim, n)}</p>
-      ${n.article ? '' : czechAnswer(n.id)}
-      <section class="node-objection"><h2>Objection</h2><p>${showLinks(n.objection, n)}</p></section>
-      <section><h2>The reply</h2><p>${showLinks(n.reply, n)}</p></section>
-      <section><h2>Where it stops</h2><p>${showLinks(n.limit, n)}</p></section>
+      <p class="first-claim" ${original}>${showLinks(n.claim, n)}</p>
+      <section class="node-objection"><h2>Objection</h2><p ${original}>${showLinks(n.objection, n)}</p></section>
+      <section><h2>The reply</h2><p ${original}>${showLinks(n.reply, n)}</p></section>
+      <section><h2>Where it stops</h2><p ${original}>${showLinks(n.limit, n)}</p></section>
       ${critique ? critiqueTest(critique) : ''}
       <div class="node-actions">
         ${sim ? `<a class="run" href="${entryUrl(sim)}">${icon('ChartSpline', 17)} Run the simulator</a>` : ''}
@@ -121,13 +121,12 @@ export function showNote(n: Note) {
     ${back.length ? `<section class="backlinks"><h2>Backlinks <span>${back.length}</span></h2><div class="node-links">${back.map(link).join('')}</div></section>` : ''}
   </div>`
   share()
-  const full = document.querySelector<HTMLButtonElement>('#tr-question')
-  if (full) full.onclick = () => $('#translate').click()
   if (critique) activateExample(critique)
 }
 
 // Show the local graph at reading scale. Each new focus exposes another neighborhood.
 export function showMap(n: Note) {
+  const original = n.article ? written(n.title + ' ' + n.claim) : ''
   const prev = incoming(n),
     related = outgoing(n)
   const branch = (rows: Note[], name: string) => `<div class="map-side"><h3>${name}</h3>
@@ -138,7 +137,7 @@ export function showMap(n: Note) {
     <div class="brain-heading"><h1>Argument map</h1><button id="map-find">${icon('Search', 16)} Find a question</button></div>
     <p>Select any connected question to trace its links. Open the center note to examine the objection and reply.</p>
     <section class="map-view"><svg aria-hidden="true" id="wires"></svg>${branch(prev, 'Backlinks')}
-      <article id="map-center"><span>${n.topic} · ${n.level}</span><h2>${esc(n.title)}</h2><p>${showLinks(n.claim, n)}</p>
+      <article id="map-center"><span>${n.topic} · ${n.level}</span><h2 ${original}>${esc(n.title)}</h2><p ${original}>${showLinks(n.claim, n)}</p>
       <a class="open-node" href="#note/${n.id}">Open note ${arrow}</a></article>
       ${branch(related, 'Leads to')}</section>
   </div>`
