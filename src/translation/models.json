@@ -1,0 +1,36 @@
+{
+  "encs": {
+    "lex": {
+      "url": "https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/translations-models/153fe7cc-4068-4ceb-8f50-e4283bf178bd.bin",
+      "bytes": 3547520,
+      "hash": "f34042e1446f1b892b2846eff4e96ef2554067d9f8af495036254a1f64a7c058"
+    },
+    "vocab": {
+      "url": "https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/translations-models/fbdce1e6-1431-4a23-bde9-c1f59a020669.spm",
+      "bytes": 800256,
+      "hash": "3c894bbd9e75de0966ab9fe5a427178817216d1d07aa7fe27b9cb7dbb666d5ef"
+    },
+    "model": {
+      "url": "https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/translations-models/c8e32704-84e6-4fc5-9870-34b55e557f58.bin",
+      "bytes": 17141051,
+      "hash": "12ad256d589abf3ec351957c1749d7915c06a28debab0370b7a47a6b4bb19633"
+    }
+  },
+  "csen": {
+    "model": {
+      "url": "https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/translations-models/a8898155-dae0-443b-9066-1b77c0ad6656.bin",
+      "bytes": 17141051,
+      "hash": "4ee5b7906f90ad2407232c077581a247b41ac3886d785be82c5d3657433106ae"
+    },
+    "vocab": {
+      "url": "https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/translations-models/52a0f5ad-c3ae-4ab7-b615-3785e71c4805.spm",
+      "bytes": 799978,
+      "hash": "89c4f6f5cadbc72b25b30079fabf655b897a1bbeaf3eb8adf95d469e10ece265"
+    },
+    "lex": {
+      "url": "https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/translations-models/c5a74df9-e6df-421e-8241-f9106239dbdd.bin",
+      "bytes": 4839160,
+      "hash": "4c302fa188e65ddc55d8191a632e08f66dde7a060cc93df55ef83f0629548385"
+    }
+  }
+}

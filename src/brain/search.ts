@@ -1,3 +1,6 @@
+import { workEntries } from '../collection/search'
+import { questions } from '../translation/questions'
+import { shortAnswers } from '../translation/short'
 import { studySearch } from '../studies/view'
 import { $, esc, icon } from '../shared/ui'
 import { critiqueById, notes, evidence, noteFields } from './data'
@@ -29,12 +32,19 @@ function entries() {
       tags: 'research advanced studies proofs academic',
       body: 'Read the detailed case and the critique',
     },
+    {
+      title: 'Books & sources',
+      url: '#collection',
+      kind: 'Index',
+      tags: 'Czech English bilingual library knihovna česky knihy prameny',
+      body: 'Browse the collection',
+    },
     ...notes.map((n) => ({
       title: n.title,
       url: '#note/' + n.id,
       kind: 'Note',
-      tags: [n.id, ...n.tags, n.topic, critiqueById.get(n.id)?.prompt].join(' '),
-      body: noteFields(n).join(' '),
+      tags: [n.id, questions[n.id], ...n.tags, n.topic, critiqueById.get(n.id)?.prompt].join(' '),
+      body: [...noteFields(n), shortAnswers[n.id]].join(' '),
     })),
     ...debates.map((d) => ({
       title: d.title,
@@ -61,6 +71,7 @@ function entries() {
       tags: [r.author, r.year, r.kind, ...r.notes].join(' '),
       body: r.finding,
     })),
+    ...workEntries,
     ...studySearch,
     ...bookRows.map((r) => ({
       title: r.title + ' · ' + (r.id.startsWith('R') ? 'Rothbard' : 'Urza'),
@@ -87,10 +98,10 @@ function distanceOne(a: string, b: string) {
     )
   return a.length > b.length ? a.slice(i + 1) === b.slice(i) : b.slice(i + 1) === a.slice(i)
 }
-function matches(s: string, map: boolean) {
+function matches(s: string, map: boolean, index: ReturnType<typeof entries>) {
   const words = tokens(s)
   const term = normalize(s)
-  return entries()
+  return index
     .filter((e) => !map || e.kind === 'Note')
     .map((e) => {
       const points = words.map((w) => {
@@ -122,6 +133,7 @@ export function openSearch(map = false, initial = '') {
   )
   const input = $('#lookup') as HTMLInputElement
   const items = $('.lookup-items')
+  const searchIndex = entries()
   let index = 0
   function select(indexNew: number) {
     const choices = items.querySelectorAll('a')
@@ -132,7 +144,7 @@ export function openSearch(map = false, initial = '') {
   }
   function draw() {
     items.innerHTML =
-      matches(input.value, map)
+      matches(input.value, map, searchIndex)
         .map(
           ({ e }) =>
             `<a href="${map ? e.url.replace('#note/', '#map/') : e.url}"><small>${e.kind}</small>${esc(e.title)}${icon('ArrowUpRight', 15)}</a>`,

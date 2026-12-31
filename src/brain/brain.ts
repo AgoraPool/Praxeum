@@ -1,3 +1,5 @@
+import { linksFromNote } from '../collection/view'
+import { czechAnswer } from '../translation/short'
 import { questionStudies, studyBanner } from '../studies/view'
 import { $, esc, icon } from '../shared/ui'
 import { critiqueTopics, critiqueById, evidence, findNote, incoming, notes, outgoing } from './data'
@@ -159,6 +161,7 @@ export function brainHome() {
         <div class="node-links other-labs"><a href="#simulator/road-funding">Who pays for the road? ${arrow}</a><a href="#simulator/cycle">What causes a credit boom? ${arrow}</a></div>
         <h3>Historical cases</h3>
         <div class="node-links"><a href="#note/cospaia">Republic of Cospaia ${arrow}</a><a href="#note/iceland">Icelandic Commonwealth ${arrow}</a></div>
+        <a class="more" href="#collection">Books &amp; sources · EN / CS ${icon('BookOpen', 16)}</a>
         <a class="more" href="#archive">Browse the evidence ${icon('ArrowUpRight', 16)}</a>
       </aside>
     </div>
@@ -238,6 +241,7 @@ export function showNote(n: Note) {
       <h1>${esc(n.title)}</h1>
       <div class="node-tags">${n.tags.map(tag).join('')}</div>
       <p class="first-claim">${showLinks(n.claim, n)}</p>
+      ${n.article ? '' : czechAnswer(n.id)}
       <section class="node-objection"><h2>Objection</h2><p>${showLinks(n.objection, n)}</p></section>
       <section><h2>The reply</h2><p>${showLinks(n.reply, n)}</p></section>
       <section><h2>Where it stops</h2><p>${showLinks(n.limit, n)}</p></section>
@@ -250,6 +254,7 @@ export function showNote(n: Note) {
     </article>
     <aside><h2>Still disagree?</h2><div class="node-links follow">${next(n)}</div>
       ${refs.length ? `<h3>Evidence</h3><div class="node-links">${refs.map((r) => `<a href="#archive/${r.id}">${esc(r.title)} ${arrow}</a>`).join('')}</div>` : ''}
+      ${linksFromNote(n.id)}
       ${questionStudies(n.id)}
       ${bookLinks(n.id)}
       ${debateLinks(n.id)}
@@ -264,6 +269,8 @@ export function showNote(n: Note) {
     ${back.length ? `<section class="backlinks"><h2>Backlinks <span>${back.length}</span></h2><div class="node-links">${back.map(link).join('')}</div></section>` : ''}
   </div>`
   share()
+  const full = document.querySelector<HTMLButtonElement>('#tr-question')
+  if (full) full.onclick = () => $('#translate').click()
   if (critique) activateExample(critique)
 }
 

@@ -1,3 +1,8 @@
+import { collection } from '../collection'
+import { workLink } from '../collection/search'
+import { libraryPanel } from '../collection/view'
+import { normalize } from '../shared/normalize'
+export { normalize }
 import { studies } from '../studies/index'
 import { notes, syncArticleNotes } from '../brain/data'
 import { models } from '../simulators/models'
@@ -284,14 +289,6 @@ const aliases: Record<string, string> = {
   cycle:
     'austrian business cycle theory artificial low interest credit boom or bust ABCT economic crisis',
 }
-export function normalize(q: string) {
-  return q
-    .normalize('NFKD')
-    .replace(/\p{M}/gu, '')
-    .toLowerCase()
-    .replace(/[^a-z0-9]+/g, ' ')
-    .trim()
-}
 const stopwords = new Set(
   'a and was are were would does it do the without how when what which is why solution solutions arent isnt gov government similar question subjects build at did to of who for can could in if this about with on or be by as similar you tell me explain than there'.split(
     ' ',
@@ -344,6 +341,7 @@ export function resetFilters() {
   Object.assign(filters, defaults())
 }
 export function showCatalog(section: string) {
+  const savedWorks = collection.filter((w) => saved.has('collection/' + w.id))
   const savedStudies = studies.filter(([id]) => saved.has('studies/' + id))
   const savedNotes = [...saved]
     .reverse()
@@ -366,7 +364,8 @@ export function showCatalog(section: string) {
   $('#main').innerHTML =
     top +
     `<div class="wrap results">
-    ${library ? '<div class="shelf-links"><a href="#studies">Argument studies →</a><a href="#sources">Browse all sources →</a><a href="#archive">Evidence archive →</a><span data-nostr-status></span></div>' : ''}
+    ${library ? '<div id="library-panel"></div><div class="shelf-links"><a href="#studies">Argument studies →</a><a href="#sources">Browse all sources →</a><a href="#archive">Evidence archive →</a><span data-nostr-status></span></div>' : ''}
+    ${folder && savedWorks.length ? `<section class="saved-notes"><h2>Saved sources</h2>${savedWorks.map((w) => `<div><a href="${workLink(w)}" lang="${w.lang}">${esc(w.title)}</a>${saveButton('collection/' + w.id)}</div>`).join('')}</section>` : ''}
     ${folder && savedStudies.length ? `<section class="saved-notes"><h2>Saved studies</h2>${savedStudies.map(([id, title]) => `<div><a href="#studies/${id}">${esc(title)}</a>${saveButton('studies/' + id)}</div>`).join('')}</section>` : ''}
     ${folder && savedNotes.length ? `<section class="saved-notes"><h2>Saved questions</h2>${savedNotes.map((n) => `<div><a href="#note/${n.id}">${esc(n.title)}</a>${saveButton('note/' + n.id)}</div>`).join('')}</section>` : ''}
     ${
@@ -403,16 +402,21 @@ export function showCatalog(section: string) {
     document
       .querySelectorAll<HTMLElement>('[data-topic]')
       .forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.topic === filters.topic)))
-    if (library) syncSearch(filters.q)
+    const showSources = library && !filters.topic && !filters.kind && !filters.level
+    const sources = showSources ? libraryPanel(filters.q) : ''
+    if (library) {
+      syncSearch(filters.q)
+      $('#library-panel').innerHTML = sources
+    }
     $('#grid').innerHTML = rows.length
       ? cards(rows)
-      : folder && (savedNotes.length || savedStudies.length)
+      : (folder && (savedNotes.length || savedStudies.length || savedWorks.length)) || sources
         ? ''
         : `<div class="empty">${icon(folder ? 'Bookmark' : 'SearchX', 32)}
       <h2>${folder ? 'Your reading list is empty' : 'No matching items'}</h2><p>${folder ? 'Use the bookmark button to keep an article or simulator here.' : 'Try a shorter query or clear the filters.'}</p>
       ${folder ? '<a class="action" href="#library">Browse the library</a>' : ''}</div>`
     $('#results-label').innerHTML = active
-      ? `<div class="count">${rows.length} ${rows.length === 1 ? 'result' : 'results'} <button id="clear-filters">Clear all ${icon('X', 14)}</button></div>`
+      ? `<div class="count">${rows.length} ${rows.length === 1 ? 'result' : 'results'}${sources ? ' in articles and simulators' : ''} <button id="clear-filters">Clear all ${icon('X', 14)}</button></div>`
       : ''
     if (active)
       $('#clear-filters').onclick = () => {

@@ -1,3 +1,4 @@
+import './translation-assets.mjs'
 import sharp from 'sharp'
 import { mkdir } from 'node:fs/promises'
 

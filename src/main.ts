@@ -1,3 +1,5 @@
+import { showCollection } from './collection/view'
+import { openTranslate } from './translation/panel'
 import { showStudies } from './studies/view'
 import { startRoads, stopRoads } from './simulators/roads'
 import { startEcp, stopEcp } from './simulators/ecp'
@@ -33,9 +35,10 @@ function header() {
   $('#site-header').innerHTML = `<div class="wrap bar">
     <a class="wordmark" href="#brain" aria-label="Praxeum home">${brand}</a>
     <nav aria-label="Main">${nav.map((s, i) => `<a ${current === s ? 'aria-current="page"' : ''} href="#${s}">${icon(symbols[i], 18)}${labels[i]}</a>`).join('')}</nav>
-    <div class="actions"><button id="quick-find" aria-label="Search Praxeum" title="Search (Ctrl K)">${icon('Search', 19)}</button><a class="saved-link" href="#saved" ${current === 'saved' ? 'aria-current="page"' : ''}>${icon('Bookmark', 18)} Saved</a>
+    <div class="actions"><button id="quick-find" aria-label="Search Praxeum" title="Search (Ctrl K)">${icon('Search', 19)}</button><button id="translate" title="Translate · Přeložit" aria-label="Translate · Přeložit">${icon('Languages', 20)}<span>EN ↔ CS</span></button><a class="saved-link" href="#saved" ${current === 'saved' ? 'aria-current="page"' : ''}>${icon('Bookmark', 18)} Saved</a>
     <button id="about" aria-label="About Praxeum" title="About Praxeum">${icon('CircleHelp', 20)}</button></div></div>`
   $('#quick-find').onclick = () => openSearch()
+  $('#translate').onclick = openTranslate
   $('#about').onclick = () =>
     modal(
       'help',
@@ -45,6 +48,8 @@ function header() {
     <p>We want anyone with a question about anarcho-capitalism to find a clear, well-sourced answer in one place. Our second goal is to build the largest publicly accessible collection of libertarian and anarcho-capitalist books, original texts, historical sources and research studies in Czech and English.</p>
     <h3 lang="cs">Naše poslání</h3>
     <p lang="cs">Chceme, aby každý našel na jednom místě srozumitelnou a podloženou odpověď na jakoukoli otázku o anarchokapitalismu. Naším druhým cílem je vybudovat největší veřejně přístupnou sbírku libertariánských a anarchokapitalistických knih, původních textů, historických pramenů a odborných studií v češtině a angličtině.</p>
+    <h3>Browse the bilingual collection</h3><p>Open Library, then Books &amp; sources. Choose Česky or English for the reading guides. Use the source filter to find works in either language, or in both. The Brain links each question to relevant works and offers a Czech short answer.</p>
+    <h3>Translate a passage</h3><p>Choose the language icon to translate a reading or paste text. Translation runs locally. The first use may fetch the selected language pack from Mozilla. The catalog has bilingual guides built in.</p>
     <h3>Follow an objection</h3><p>Open a note, choose a follow-up question or explore the map. A backlink shows where a question came up elsewhere. Use Ctrl K or ⌘ K for search. The Evidence archive connects historical records and research to specific arguments.</p><h3>A library of arguments</h3><p>Praxeum explores Austrian economics and libertarian ideas, including anarcho-capitalism. Authors within these traditions disagree. Each reading separates its case from the evidence and objections a reader can use to test it.</p>
     <h3>Read an argument study</h3><p>Choose Argument studies to find a passage in Urza or Rothbard and follow its challenge, reply and sources. Filter by subject or show only cases with a checked Lean theorem.</p>
     <h3>Examine a critique</h3><p>Choose Critiques on the Brain homepage to look up objections in everyday language. Each question offers a short answer, a stronger formulation, a way to test it and a reading with sources.</p><h3>Try a guided debate</h3><p>Choose a case from the Brain homepage. Test several answers and follow the evidence behind each one. The app remembers your choices locally when storage is available. A shared link includes only the case.</p>
@@ -84,7 +89,7 @@ function render() {
   current =
     route === 'simulator'
       ? 'simulators'
-      : route === 'read'
+      : route === 'read' || route === 'collection'
         ? 'library'
         : route === 'sources'
           ? 'sources'
@@ -94,6 +99,7 @@ function render() {
   document.body.classList.toggle('in-brain', current === 'brain')
   header()
   if (route === 'studio') showStudio(id)
+  else if (route === 'collection') showCollection(id, step)
   else if (route === 'studies') showStudies(id)
   else if (route === 'books') bookIndex(id)
   else if (route === 'critiques') critiqueIndex()

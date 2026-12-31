@@ -1,3 +1,4 @@
+import mpl from '../../docs/TRANSLATION-LICENSE.txt?raw'
 import './reference.css'
 import { $, icon, esc, math, seal } from '../shared/ui'
 import type { Model } from '../simulators/models'
@@ -31,6 +32,9 @@ export function credits() {
   return `<section class="entries books"><details class="panel"><summary>Portraits and credits</summary>
       <p>The editorial illustrations were generated for Praxeum.</p>
       <pre class="credits">${esc(portraits).replace(/https?:\/\/\S+/g, (s) => `<a target="_blank" rel="noopener noreferrer" href="${s}">${s}</a>`)}</pre></details>
+    <details class="panel"><summary>Local translation and model licenses</summary>
+      <p>Translation runs in the browser with <a target="_blank" rel="noopener noreferrer" href="https://github.com/browsermt/bergamot-translator">Bergamot</a> and <a target="_blank" rel="noopener noreferrer" href="https://github.com/mozilla/firefox-translations-models">Mozilla’s Czech and English models</a> when a local native translator is unavailable. The bundled worker adapts loading for standalone files. <a target="_blank" rel="noopener noreferrer" href="https://github.com/AgoraPool/AncapBrain/blob/main/scripts/translation-assets.mjs">Source and build changes</a></p>
+      <pre class="credits">${esc(mpl)}</pre></details>
     <details class="panel"><summary>Fonts and software licenses</summary><pre class="credits">${esc(
       [
         'Inter',

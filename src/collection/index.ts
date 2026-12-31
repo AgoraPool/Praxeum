@@ -1,0 +1,72 @@
+import { economy } from './economy.ts'
+import { institutions } from './institutions.ts'
+import { czech } from './czech.ts'
+import { classics } from './classics.ts'
+import { history } from './history.ts'
+import { research } from './research.ts'
+import type { Work } from './types.ts'
+
+// Separate edition records preserve translators, dates, locators and independent
+// annotations. A matching edition can include supplementary material.
+export const pairs = [
+  ['cz-menger-zasady', 'en-principles'],
+  ['cz-mises-jednani', 'en-human-action'],
+  ['cz-mises-byrokracie', 'en-bureaucracy'],
+  ['cz-hayek-penize', 'en-denationalisation'],
+  ['cz-soto-krize', 'en-bank-credit'],
+  ['cz-rothbard-penize', 'en-government-money'],
+  ['cz-rothbard-manifest', 'en-new-liberty'],
+  ['cz-rothbard-anatomie', 'en-anatomy'],
+  ['cz-rothbard-ovzdusi', 'en-air-pollution'],
+  ['cz-kinsella-vlastnictvi', 'en-kinsella-ip'],
+  ['cz-bastiat-petice', 'en-economic-sophisms'],
+  ['cz-leoni-svoboda', 'en-freedom-law'],
+  ['cz-rothbard-etika', 'en-ethics-liberty'],
+  ['cz-mises-politika', 'en-economic-policy'],
+  ['cz-mises-historie', 'en-historical-setting'],
+  ['cz-kirzner-trhy', 'en-how-markets-work'],
+  ['cz-huemer-dialogy', 'en-ethical-vegetarianism'],
+  ['cz-rothbard-zasahy', 'en-power-market'],
+]
+const featured = [
+  'cz-urza-anarchokapitalismus',
+  'en-human-action',
+  'cz-komrska-cyklus',
+  'en-use-knowledge',
+  'cz-havlicek-censura',
+  'research-somalia',
+  'en-calculation',
+  'cz-sima-pravo',
+  'en-new-liberty',
+  'cz-tetek-komunity',
+  'research-mafia',
+  'en-roads',
+]
+const rank = (id: string) => (featured.includes(id) ? featured.indexOf(id) : featured.length)
+export const collection: Work[] = [
+  ...czech,
+  ...classics,
+  ...history,
+  ...research,
+  ...institutions,
+  ...economy,
+].sort(
+  (a, b) =>
+    rank(a.id) - rank(b.id) ||
+    a.author.localeCompare(b.author, 'cs') ||
+    a.title.localeCompare(b.title, 'cs'),
+)
+export const editions = new Map(collection.map((w) => [w.id, w]))
+const parallel = new Map<string, Work>()
+for (const [cs, en] of pairs) {
+  parallel.set(cs, editions.get(en)!)
+  parallel.set(en, editions.get(cs)!)
+}
+export const counterpart = (w: Work) => parallel.get(w.id)
+export const byNote = new Map<string, Work[]>()
+for (const work of collection) {
+  for (const id of work.notes) {
+    if (!byNote.has(id)) byNote.set(id, [])
+    byNote.get(id)!.push(work)
+  }
+}

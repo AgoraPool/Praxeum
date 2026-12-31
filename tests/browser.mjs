@@ -1,3 +1,4 @@
+import { testCollection } from './collection-browser.mjs'
 import { testStudies } from './studies-browser.mjs'
 import { testBooks } from './books-browser.mjs'
 import { articles } from './repository.mjs'
@@ -52,6 +53,7 @@ try {
     await page.keyboard.press('Escape')
     await page.locator('dialog').waitFor({ state: 'hidden' })
   }
+  await testCollection(page)
   await testStudies(page)
   await testBooks(page)
   await testCritiques(page)
@@ -230,6 +232,9 @@ try {
     for (const route of [
       'brain',
       'critiques',
+      'collection',
+      'collection/en-human-action',
+      'collection/cz-komrska-cyklus',
       'studies',
       'studies/U75',
       'studies/R170',
