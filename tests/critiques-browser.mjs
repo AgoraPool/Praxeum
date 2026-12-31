@@ -8,8 +8,26 @@ export async function testCritiques(page) {
   await page.waitForSelector('.quick-critique')
   assert.equal(await page.locator('.quick-critique').count(), critiques.length)
   assert.equal(await page.locator('.quick-critique[open]').count(), 1)
-  const isLight = (element) => parseInt(getComputedStyle(element).color.match(/\d+/)[0]) > 155
-  assert.ok(await page.locator('.quick-critique summary').first().evaluate(isLight))
+  const hasContrast = (element) => {
+    const luminance = (css) =>
+      css
+        .match(/\d+/g)
+        .slice(0, 3)
+        .reduce((sum, channel, i) => {
+          const c = Number(channel) / 255
+          return (
+            sum +
+            [0.2126, 0.7152, 0.0722][i] * (c <= 0.04045 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4)
+          )
+        }, 0)
+    let parent = element
+    while (parent.parentElement && getComputedStyle(parent).backgroundColor === 'rgba(0, 0, 0, 0)')
+      parent = parent.parentElement
+    const a = luminance(getComputedStyle(element).color)
+    const b = luminance(getComputedStyle(parent).backgroundColor)
+    return (Math.max(a, b) + 0.05) / (Math.min(a, b) + 0.05) >= 4.5
+  }
+  assert.ok(await page.locator('.quick-critique summary').first().evaluate(hasContrast))
   await page.click('[data-collection="1"]')
   assert.equal(await page.locator('.quick-critique').count(), critiqueTopics[1].items.length)
   await page.selectOption('#critique-kind', 'Empirical')
@@ -48,7 +66,7 @@ export async function testCritiques(page) {
       await refs.locator('a').evaluateAll((nodes) => nodes.map((el) => el.getAttribute('href'))),
       n.sourceNumbers.map((i) => reading.sources[i - 1].url),
     )
-    assert.ok(await refs.first().locator('summary').evaluate(isLight))
+    assert.ok(await refs.first().locator('summary').evaluate(hasContrast))
     assert.equal(
       await page.locator('.critique-reading').getAttribute('href'),
       '#read/' + reading.id,

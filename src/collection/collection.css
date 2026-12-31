@@ -74,7 +74,7 @@
   margin: 14px 0;
 }
 .source-links summary:hover {
-  color: var(--gold);
+  color: var(--accent);
 }
 .collection.wrap {
   max-width: 1090px;

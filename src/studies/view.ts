@@ -62,11 +62,6 @@ let group = -1,
   proofs = false
 const rowLink = ([id, title]: Study) =>
   `<a href="${url(id)}"><span>${esc(title)}</span>${arrow}</a>`
-export function studyBanner() {
-  return `<a class="study-banner" href="#studies">
-  ${medallion('praxeology')}<span><strong>Argument studies</strong><small>Explore ${studies.length} arguments from Urza and Rothbard, with academic objections and replies.</small></span>
-  <span>Browse studies ${arrow}</span></a>`
-}
 export function questionStudies(note: string) {
   const list = byQuestion.get(note)
   if (!list) return ''

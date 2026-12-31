@@ -1,8 +1,8 @@
 import { collection } from '../collection'
 import { workLink } from '../collection/search'
 import { libraryPanel } from '../collection/view'
-import { normalize } from '../shared/normalize'
-export { normalize }
+import { normalize, tokens } from '../shared/normalize'
+export { normalize, tokens }
 import { studies } from '../studies/index'
 import { notes, syncArticleNotes } from '../brain/data'
 import { models } from '../simulators/models'
@@ -244,8 +244,14 @@ const kinds = {
   Explainer: 'BookOpen',
   Critique: 'FileText',
 } as const
-export function card(e: CatalogEntry) {
+export function card(e: CatalogEntry, compact = false) {
   const a = articleById(e.id)
+  if (compact)
+    return `<article class="card catalog-row" data-id="${e.id}"><a class="card-link" href="${entryUrl(e)}">
+      <span class="row-type">${icon(kinds[e.kind], 17)} ${e.kind}</span>
+      <div><h2>${esc(e.title)}</h2><p>${esc(e.summary)}</p></div>
+      <small>${e.level}${a ? ` · ${minutes(a)} min` : ''}</small>
+    </a>${saveButton(e.id)}</article>`
   return `<article class="card" data-id="${e.id}">
     <a class="card-link" href="${entryUrl(e)}">
       <div class="cover">${cover(e.id)}<span class="kind ${a ? '' : 'interactive'}">${icon(kinds[e.kind], 15)}${e.kind}</span></div>
@@ -258,8 +264,8 @@ export function card(e: CatalogEntry) {
     </a>${saveButton(e.id)}
   </article>`
 }
-export function cards(items: CatalogEntry[]) {
-  return items.map(card).join('')
+export function cards(items: CatalogEntry[], compact = false) {
+  return items.map((item) => card(item, compact)).join('')
 }
 export function hero(title: string, subtitle: string, search = false) {
   return `<div class="mast ${search ? '' : 'compact'}"><div class="skyline"></div><div class="wrap mast-copy">
@@ -288,16 +294,6 @@ const aliases: Record<string, string> = {
   cybersyn: 'project cybersyn central planning ecp',
   cycle:
     'austrian business cycle theory artificial low interest credit boom or bust ABCT economic crisis',
-}
-const stopwords = new Set(
-  'a and was are were would does it do the without how when what which is why solution solutions arent isnt gov government similar question subjects build at did to of who for can could in if this about with on or be by as similar you tell me explain than there'.split(
-    ' ',
-  ),
-)
-export function tokens(q: string) {
-  const raw = normalize(q).split(' ').filter(Boolean)
-  const relevant = raw.filter((t) => !stopwords.has(t))
-  return [...new Set(relevant.length ? relevant : raw)]
 }
 function buildIndex() {
   return catalog.map((e) => {
@@ -376,7 +372,7 @@ export function showCatalog(section: string) {
     </div>`
         : ''
     }
-    <div id="results-label" aria-live="polite"></div><div class="catalog" id="grid"></div></div>`
+    <div id="results-label" aria-live="polite"></div><div class="catalog ${library || folder ? 'reading-rows' : ''}" id="grid"></div></div>`
   const index = buildIndex()
   const render = () => {
     const active = library && !!(filters.topic || filters.q || filters.level || filters.kind)
@@ -409,7 +405,7 @@ export function showCatalog(section: string) {
       $('#library-panel').innerHTML = sources
     }
     $('#grid').innerHTML = rows.length
-      ? cards(rows)
+      ? cards(rows, library || folder)
       : (folder && (savedNotes.length || savedStudies.length || savedWorks.length)) || sources
         ? ''
         : `<div class="empty">${icon(folder ? 'Bookmark' : 'SearchX', 32)}

@@ -1,42 +1,29 @@
-import { showCollection } from './collection/view'
-import { openTranslate } from './translation/panel'
-import { showStudies } from './studies/view'
-import { startRoads, stopRoads } from './simulators/roads'
-import { startEcp, stopEcp } from './simulators/ecp'
-import { startCycle, stopCycle } from './simulators/cycle'
 import './style.css'
 import './library/library.css'
+import './brain/brain.css'
+import './shell.css'
 import { $, brand, icon } from './shared/ui'
-import { models } from './simulators/models'
-import { startModel, stopModel } from './simulators/standard'
-import { dialog, modal } from './proofs/reference'
-import { inspect, showProofs } from './proofs'
-import { read, bibliography } from './library/reader'
-import { articleById, resetFilters, showCatalog, refreshCatalog } from './library/catalog'
-import { startPlatform, watchThread, updateStatus } from './nostr/platform'
-import { showStudio, leaveStudio, refreshStudio } from './nostr/studio'
-import { refreshComments } from './nostr/comments'
-import { changeSaved } from './library/saved'
-
-import { brainHome, showMap, stopMap, showNote, topicIndex, missingQuestion } from './brain/brain'
-import { guideIndex, showDebate } from './brain/guide'
-import { bookIndex } from './brain/books'
-import { critiqueIndex } from './brain/critiques'
-import { findNote } from './brain/data'
-import { showArchive } from './brain/archive'
-import { openSearch } from './brain/search'
+import { dialog, modal } from './shared/modal'
+import { installKeys, restorePosition, showKeys } from './shared/keys'
+import { openSearch, loadIndex } from './brain/search'
+import { brainHome } from './brain/home'
+import { syncArticleNotes } from './brain/data'
+import { openTranslate } from './translation/panel'
+import { startPlatform, publications, watchThread, updateStatus } from './nostr/platform'
+import questions from './art/web/questions.json'
+import type { Article } from './library/types'
 
 const main = $('#main')
 const nav = ['brain', 'simulators', 'proofs', 'archive', 'library'] as const
 const labels = ['Brain', 'Simulators', 'Lean proofs', 'Evidence', 'Library']
-const symbols = ['Brain', 'ChartSpline', 'CodeXml', 'Landmark', 'LibraryBig'] as const
 let current = ''
 function header() {
   $('#site-header').innerHTML = `<div class="wrap bar">
     <a class="wordmark" href="#brain" aria-label="Praxeum home">${brand}</a>
-    <nav aria-label="Main">${nav.map((s, i) => `<a ${current === s ? 'aria-current="page"' : ''} href="#${s}">${icon(symbols[i], 18)}${labels[i]}</a>`).join('')}</nav>
-    <div class="actions"><button id="quick-find" aria-label="Search Praxeum" title="Search (Ctrl K)">${icon('Search', 19)}</button><button id="translate" title="Translate · Přeložit" aria-label="Translate · Přeložit">${icon('Languages', 20)}<span>EN ↔ CS</span></button><a class="saved-link" href="#saved" ${current === 'saved' ? 'aria-current="page"' : ''}>${icon('Bookmark', 18)} Saved</a>
-    <button id="about" aria-label="About Praxeum" title="About Praxeum">${icon('CircleHelp', 20)}</button></div></div>`
+    <nav aria-label="Main">${nav.map((s, i) => `<a ${current === s ? 'aria-current="page"' : ''} href="#${s}">${labels[i]}</a>`).join('')}</nav>
+    <div class="actions"><button id="quick-find" aria-label="Search Praxeum" title="Search (Ctrl K)">${icon('Search', 19)}</button><button id="translate" title="Translate · Přeložit" aria-label="Translate · Přeložit">${icon('Languages', 20)}<span>EN ↔ CS</span></button><a class="saved-link" aria-label="Saved" title="Saved · g v" href="#saved" ${current === 'saved' ? 'aria-current="page"' : ''}>${icon('Bookmark', 18)}</a>
+    <button id="shortcuts" aria-label="Keyboard shortcuts" title="Keyboard shortcuts · ?">${icon('Keyboard', 19)}</button><button id="about" aria-label="About Praxeum" title="About Praxeum">${icon('CircleHelp', 20)}</button></div></div>`
+  $('#shortcuts').onclick = showKeys
   $('#quick-find').onclick = () => openSearch()
   $('#translate').onclick = openTranslate
   $('#about').onclick = () =>
@@ -60,32 +47,22 @@ function header() {
     )
 }
 
-function showReading(id: string) {
-  watchThread(id)
-  const article = articleById(id)
-  if (article) return read(article)
-  main.innerHTML = `<div class="page wrap reader"><div class="crumb"><a href="#library">← Library</a></div>
-    <h1>Article unavailable</h1><p class="lead">This article is missing from the local library. If it arrives from Nostr, it will open here automatically.</p><span data-nostr-status></span></div>`
+let pages: typeof import('./pages') | undefined
+let generation = 0
+function home() {
+  const live = publications()
+  syncArticleNotes([
+    ...Array.from(live.values(), (p) => p.article),
+    ...(questions as Article[]).filter((q) => !live.has(q.id)),
+  ])
+  brainHome()
 }
-function pageTitle() {
-  document.title = `${document.querySelector('main h1,#model-title')?.textContent || 'Library'} · Praxeum`
-}
-
 function render() {
-  stopMap()
-  stopRoads()
-  stopModel()
-  stopCycle()
-  stopEcp()
+  const version = ++generation
+  pages?.leave()
   if (dialog.open) dialog.close()
   const [route, id, step] = location.hash.slice(1).split('/')
-  leaveStudio()
   if (route !== 'read') watchThread()
-  // A link may be opened before the next batch of relay updates is painted.
-  refreshCatalog()
-  const idx = route === 'simulator' ? models.findIndex((m) => m.id === id) : -1
-  const cycle = route === 'simulator' && id === 'cycle'
-  const node = (route === 'note' || route === 'map') && findNote(id)
   current =
     route === 'simulator'
       ? 'simulators'
@@ -98,146 +75,42 @@ function render() {
             : 'brain'
   document.body.classList.toggle('in-brain', current === 'brain')
   header()
-  if (route === 'studio') showStudio(id)
-  else if (route === 'collection') showCollection(id, step)
-  else if (route === 'studies') showStudies(id)
-  else if (route === 'books') bookIndex(id)
-  else if (route === 'critiques') critiqueIndex()
-  else if (route === 'debates') guideIndex()
-  else if (route === 'debate') showDebate(id, step)
-  else if (node && route === 'note') showNote(node)
-  else if (node) showMap(node)
-  else if (route === 'map' || route === 'note') missingQuestion()
-  else if (route === 'tag' && id) {
-    try {
-      topicIndex(decodeURIComponent(id))
-    } catch {
-      brainHome()
-    }
-  } else if (current === 'brain') brainHome()
-  else if (current === 'archive') showArchive(id)
-  else if (route === 'read') showReading(id)
-  else if (idx >= 0) startModel(idx)
-  else if (cycle) startCycle()
-  else if (route === 'simulator' && id === 'road-funding') startRoads(step)
-  else if (route === 'simulator' && id === 'ecp') startEcp()
-  else if (current === 'sources') bibliography()
-  else if (current === 'proofs') showProofs()
-  else showCatalog(current)
-  main.focus({ preventScroll: true })
-  pageTitle()
-  updateStatus()
-  window.scrollTo(0, 0)
+
+  const index = !route || route === 'brain'
+  document.body.classList.toggle('at-home', index)
+  const show = () => {
+    if (version !== generation) return
+    main.removeAttribute('aria-busy')
+    if (index) home()
+    else pages!.show(current, route, id, step)
+    main.focus({ preventScroll: true })
+    document.title =
+      (document.querySelector('main h1,#model-title')?.textContent || 'Library') + ' · Praxeum'
+    updateStatus()
+    restorePosition()
+  }
+  if (index || pages) return show()
+  main.setAttribute('aria-busy', 'true')
+  void import('./pages').then(
+    (module) => {
+      pages = module
+      show()
+    },
+    () => {
+      if (version !== generation) return
+      main.removeAttribute('aria-busy')
+      main.innerHTML =
+        '<div class="wrap load-failed"><h1>This page could not load</h1><a href="#brain">Back to questions</a> <button id="retry">Reload</button></div>'
+      $('#retry').onclick = () => location.reload()
+    },
+  )
 }
-
 window.addEventListener('nostr-content', (event) => {
-  const [route, id] = location.hash.slice(1).split('/')
-  const changed = (event as CustomEvent<boolean>).detail
-  const previous = articleById(id)
-  if (changed) refreshCatalog()
-  if (route === 'read' && previous === articleById(id)) return refreshComments(id)
-  if (!changed) return
-  if (route === 'studio') return refreshStudio()
-  // Keep the current reading position and input when a revision arrives.
-  const active = document.activeElement
-  const input = document.querySelector<HTMLInputElement>('#query')
-  const field =
-    active instanceof HTMLInputElement || active instanceof HTMLTextAreaElement ? active : null
-  const y = window.scrollY
-  if (route === 'read') showReading(id)
-  else if (route === 'sources') {
-    bibliography()
-    if (input?.value) {
-      const search = document.querySelector<HTMLInputElement>('#query')!
-      search.value = input.value
-      search.dispatchEvent(new Event('input'))
-    }
-  } else if (route === 'library' || route === 'saved') showCatalog(route)
-  else if (route === 'note' || route === 'map') {
-    const node = findNote(id)
-    stopMap()
-    if (!node) missingQuestion()
-    else if (route === 'note') showNote(node)
-    else showMap(node)
-  } else if (!route || route === 'brain') brainHome()
-  else if (route === 'tag' && id) {
-    try {
-      topicIndex(decodeURIComponent(id))
-    } catch {
-      return
-    }
-  } else return
-  if (field?.id && !field.isConnected) {
-    const next = document.getElementById(field.id) as HTMLTextAreaElement | HTMLInputElement | null
-    next?.focus({ preventScroll: true })
-    if (field.selectionStart !== null)
-      next?.setSelectionRange(field.selectionStart, field.selectionEnd)
-  }
-  window.scrollTo(0, y)
-  updateStatus()
-  pageTitle()
+  if ((event as CustomEvent<boolean>).detail && document.body.classList.contains('at-home')) home()
 })
-
-document.addEventListener('click', (e) => {
-  const el = (e.target as Element).closest<HTMLElement>('button,a')
-  if (!el) return
-  const { save, anchor, theoremId, up } = el.dataset
-  if (save) {
-    changeSaved(save)
-    if (current === 'saved') showCatalog('saved')
-  }
-  if (theoremId) inspect(theoremId)
-  if (up !== undefined) window.scrollTo(0, 0)
-  if (anchor) {
-    e.preventDefault()
-    const to = document.getElementById(anchor)
-    if (to) {
-      document
-        .querySelectorAll<HTMLElement>('.return-link')
-        .forEach((button) => (button.hidden = true))
-      const back = to.querySelector<HTMLButtonElement>('.return-link')
-      if (back) {
-        back.hidden = false
-        back.onclick = () => {
-          back.hidden = true
-          el.focus({ preventScroll: true })
-          el.scrollIntoView({ block: 'center' })
-        }
-      }
-      to.tabIndex = -1
-      to.focus({ preventScroll: true })
-      to.scrollIntoView({ block: 'start' })
-    }
-  }
-  if (
-    el.getAttribute('href') === '#library' &&
-    (document.querySelector('#grid') || el.classList.contains('wordmark'))
-  ) {
-    resetFilters()
-    if (location.hash === '#library') {
-      render()
-    }
-  }
-})
-document.addEventListener('keydown', (e) => {
-  if (dialog.open) return
-  const hotkey = (e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k'
-  const slash =
-    e.key === '/' &&
-    !e.metaKey &&
-    !e.ctrlKey &&
-    !e.altKey &&
-    !(
-      e.target instanceof HTMLInputElement ||
-      e.target instanceof HTMLTextAreaElement ||
-      e.target instanceof HTMLSelectElement
-    )
-  if (hotkey || slash) {
-    e.preventDefault()
-    const local = document.querySelector<HTMLInputElement>('#query')
-    if (slash && local) local.focus()
-    else openSearch()
-  }
+installKeys()
+document.addEventListener('pointerover', (event) => {
+  if ((event.target as Element).closest('#brain-find,#quick-find')) void loadIndex().catch(() => {})
 })
 document.body.insertAdjacentHTML('beforeend', '<div id="notice" role="status"></div>')
 startPlatform()

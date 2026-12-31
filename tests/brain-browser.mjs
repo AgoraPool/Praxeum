@@ -9,9 +9,9 @@ export async function testBrain(page) {
     await page.locator('.question').count(),
     builtinNotes.length + articles.filter((a) => a.brain).length,
   )
-  await click('[data-group="5"]')
+  await page.selectOption('#brain-group', '5')
   assert.equal(await page.locator('.question').count(), 2)
-  await click('[data-group="0"]')
+  await page.selectOption('#brain-group', '0')
   await page.selectOption('#brain-level', 'Academic')
   assert.ok((await page.locator('.question').count()) > 0)
   assert.ok(

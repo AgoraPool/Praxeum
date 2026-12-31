@@ -1,4 +1,9 @@
 export const questions: Record<string, string> = {
+  'arbitration-blacklist':
+    'Může jediná prohraná arbitráž obchodníkovi zavřít dveře do celého odvětví?',
+  'informal-settlement': 'Znamená méně násilí při sporech o půdu spravedlivější dohody?',
+  'crime-displacement': 'Nevytlačí ostraha zloděje jen do vedlejší ulice?',
+  'tax-capacity': 'Může město po snížení daně vybrat víc?',
   calculation: 'Dá se plánovat bez tržních cen?',
   exploitation: 'Je námezdní práce vykořisťováním?',
   roads: 'Kdo by stavěl silnice?',

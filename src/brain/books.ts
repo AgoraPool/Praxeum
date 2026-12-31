@@ -171,7 +171,7 @@ export function bookIndex(id?: string) {
       return
     }
     show(result.includes(active) ? active : result[0])
-    if (update) history.replaceState(null, '', route(active))
+    if (update) history.replaceState(history.state, '', route(active))
   }
   query.oninput = filter.onchange = () => draw()
   tabs.forEach((tab, i) => {

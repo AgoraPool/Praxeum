@@ -1,3 +1,4 @@
+import { choice, choices, count, save, resume, route } from './progress'
 import { $, esc, icon } from '../shared/ui'
 import { cover } from '../library/catalog'
 import { evidence } from './data'
@@ -5,37 +6,6 @@ import { debates, type Debate, type DebateCase } from './debates'
 import './guide.css'
 
 const arrow = icon('ArrowRight', 16)
-const key = 'praxeum.debates.v1'
-type RecordOfChoices = Record<string, number>
-function load(): RecordOfChoices {
-  const clean: RecordOfChoices = {}
-  try {
-    const data = JSON.parse(localStorage.getItem(key) || '{}')
-    for (const d of debates)
-      for (const c of d.cases) {
-        const selection = data[d.id + '/' + c.note]
-        if (Number.isInteger(selection) && c.options[selection])
-          clean[d.id + '/' + c.note] = selection
-      }
-  } catch {
-    /* Readers can still finish a debate without browser storage. */
-  }
-  return clean
-}
-const choices = load()
-function save() {
-  try {
-    localStorage.setItem(key, JSON.stringify(choices))
-  } catch {
-    /* Keep this session in memory. */
-  }
-}
-const choice = (d: Debate, c: DebateCase) => choices[d.id + '/' + c.note]
-const count = (d: Debate) => d.cases.filter((c) => choice(d, c) !== undefined).length
-const route = (d: Debate, step: string) => '#debate/' + d.id + '/' + step
-function resume(d: Debate) {
-  return route(d, d.cases.find((c) => choice(d, c) === undefined)?.note ?? 'recap')
-}
 const medallion = (d: Debate) =>
   `<span aria-hidden="true" class="engraved-seal"><span class="seal-print">${cover(d.art)}</span></span>`
 function progress(d: Debate) {
@@ -44,18 +14,6 @@ function progress(d: Debate) {
   if (n) return 'Resume · ' + n + ' of ' + d.cases.length + ' explored'
   return d.level + ' · ' + d.cases.length + ' cases'
 }
-function shelfItem(d: Debate) {
-  return `<a href="${resume(d)}" class="debate-row">${medallion(d)}
-    <div><strong>${esc(d.title)}</strong><small>${progress(d)}</small></div>${arrow}</a>`
-}
-export function featuredDebates() {
-  const active = debates.filter((d) => count(d) > 0 && count(d) < d.cases.length)
-  const featured = [...active, ...debates.filter((d) => !active.includes(d))].slice(0, 3)
-  return `<section class="guide-feature">
-    <div class="guide-head"><h2>Guided debates</h2><a href="#debates">View all ${debates.length} ${arrow}</a></div>
-    <div class="guide-shelf">${featured.map(shelfItem).join('')}</div></section>`
-}
-
 export function debateLinks(note: string) {
   const paths = debates.filter((d) => d.cases.some((c) => c.note === note))
   return paths.length
@@ -127,7 +85,7 @@ export function showDebate(id: string, step?: string) {
   const c = d.cases.find((s) => s.note === step)
   if (!summary && !c) {
     const target = resume(d)
-    if (location.hash !== target) history.replaceState(null, '', target)
+    if (location.hash !== target) history.replaceState(history.state, '', target)
     return showDebate(d.id, target.split('/')[2])
   }
   const current = c?.note ?? 'recap'

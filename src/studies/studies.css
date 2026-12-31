@@ -1,5 +1,3 @@
-.study-banner,
-.study-banner > span:last-child,
 .study-toggle,
 .study-count,
 .study-count button,
@@ -22,31 +20,6 @@
   align-items: center;
   gap: 9px;
 }
-.study-banner {
-  padding: 20px 0;
-  gap: 17px;
-  border-bottom: 1px solid var(--rule);
-}
-.study-banner .engraved-seal {
-  width: 52px;
-}
-.study-banner strong {
-  font: 550 25px/1.2 var(--serif);
-  letter-spacing: -0.03em;
-}
-.study-banner small {
-  display: block;
-  font: 400 14px/1.55 var(--sans);
-  color: var(--quiet);
-  margin-top: 4px;
-}
-.study-banner > span:last-child {
-  color: var(--gold);
-  margin-left: auto;
-  font-size: 14px;
-  font-weight: 550;
-  white-space: nowrap;
-}
 .study-follow details summary,
 .study-method summary {
   color: var(--quiet);
@@ -56,10 +29,10 @@
 }
 .study-follow details summary:hover,
 .study-method summary:hover {
-  color: var(--gold);
+  color: var(--accent);
 }
 .folio-study {
-  color: var(--gold);
+  color: var(--accent);
   font: 550 15px/1.5 var(--sans);
   margin-top: 20px;
 }
@@ -114,7 +87,7 @@
 .study-toggle input {
   width: 16px;
   height: 16px;
-  accent-color: var(--gold);
+  accent-color: var(--accent);
   margin: 0 6px 0 0;
 }
 .study-method {
@@ -126,7 +99,7 @@
   margin: 11px 0;
 }
 .study-method a {
-  color: var(--gold);
+  color: var(--accent);
 }
 .study-count {
   justify-content: space-between;
@@ -136,7 +109,7 @@
   min-height: 24px;
 }
 .study-count button {
-  color: var(--gold);
+  color: var(--accent);
   font-size: 13px;
 }
 .study-count [hidden] {
@@ -157,7 +130,7 @@
 }
 .study-result small b {
   display: inline-flex;
-  color: var(--gold);
+  color: var(--accent);
   font-weight: 550;
   gap: 4px;
   margin-left: 12px;
@@ -176,7 +149,7 @@
 .study-proof svg,
 .folio-study svg {
   flex: none;
-  color: var(--gold);
+  color: var(--accent);
 }
 .study-nav,
 .study-step {
@@ -190,7 +163,7 @@
 .study-origin,
 .study-source a,
 .study-proof button {
-  color: var(--gold);
+  color: var(--accent);
   font: 550 14px/1.4 var(--sans);
 }
 .study-nav button {
@@ -203,8 +176,8 @@
   border: 1px solid var(--rule);
 }
 .study-nav .save[aria-pressed='true'] {
-  color: var(--gold);
-  background: #302a19;
+  color: var(--accent);
+  background: #f4ecd6;
 }
 .study-step {
   margin-top: 42px;
@@ -226,7 +199,7 @@
 .study-page article p,
 .study-passage p {
   font: 410 clamp(18px, 1.52vw, 21px) / 1.54 var(--serif);
-  color: #e4e2da;
+  color: var(--ink);
   text-wrap: pretty;
 }
 .study-page .study-intro {
@@ -242,18 +215,18 @@
 }
 .study-challenge {
   padding: 20px 25px;
-  border-left: 3px solid var(--gold);
-  background: #22221f;
+  border-left: 2px solid #b88a30;
+  background: var(--paper);
 }
 .study-challenge h2,
 .study-passage span {
-  color: var(--gold);
+  color: var(--accent);
 }
 .study-passage {
-  border: 1px solid #494434;
+  border: 1px solid var(--border);
   border-radius: 10px;
   padding: 22px;
-  background: #1f1e19;
+  background: #f2eee3;
 }
 .study-passage .engraved-seal {
   width: 56px;
@@ -278,8 +251,8 @@
 .study-proof {
   padding: 18px 22px;
   margin-top: 24px;
-  background: #262316;
-  border: 1px solid #494434;
+  background: #f4ecd6;
+  border: 1px solid var(--border);
   border-radius: 8px;
 }
 .study-proof button {
@@ -321,7 +294,7 @@
   display: none;
 }
 .study-source summary:hover {
-  color: var(--gold);
+  color: var(--accent);
 }
 .study-source[open] summary svg {
   transform: rotate(180deg);
@@ -354,13 +327,13 @@
     flex-wrap: wrap;
   }
   .study-grid .critique-topics button {
-    background: #242421;
+    background: #f2eee3;
     padding: 7px 9px;
     font-size: 13px;
     gap: 6px;
   }
   .study-grid .critique-topics button[aria-pressed='true'] {
-    background: #302a19;
+    background: #f4ecd6;
   }
   .study-grid .critique-topics .engraved-seal,
   .study-grid .critique-topics .collection-all {
@@ -379,29 +352,8 @@
   .study-index .folio-heading {
     margin-bottom: 18px;
   }
-  .study-banner > span:last-child {
-    font-size: 0;
-    gap: 0;
-  }
 }
 @media (max-width: 570px) {
-  .study-banner {
-    padding: 15px 0;
-    gap: 12px;
-  }
-  .study-banner strong {
-    font-size: 21px;
-  }
-  .study-banner small {
-    font-size: 13px;
-    line-height: 1.38;
-  }
-  .study-banner .engraved-seal {
-    width: 43px;
-  }
-  .study-banner > span:last-child svg {
-    flex: none;
-  }
   .study-grid {
     padding-top: 16px;
   }
@@ -417,9 +369,6 @@
   .study-grid .critique-controls select {
     height: 36px;
     font-size: 13px;
-  }
-  .study-grid .critique-controls .brain-picker svg {
-    top: 10px;
   }
   .study-count {
     margin-top: 10px;

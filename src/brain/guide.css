@@ -1,7 +1,6 @@
 .guide-head,
 .guide-head a,
 .guide-head button,
-.debate-row,
 .guide-entry,
 .case-source,
 .case-tools,
@@ -23,7 +22,7 @@
 .guide-head a,
 .guide-head button {
   font: 550 14px/1.5 var(--sans);
-  color: var(--gold);
+  color: var(--accent);
 }
 .guide-head button {
   color: var(--quiet);
@@ -33,36 +32,12 @@
   text-decoration: underline;
   text-underline-offset: 4px;
 }
-.guide-feature {
-  padding: 24px 0 25px;
-  border-bottom: 1px solid var(--rule);
-}
-.guide-feature h2 {
-  font-size: clamp(23px, 2.1vw, 30px);
-}
-.guide-shelf {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  margin-top: 19px;
-}
-.debate-row {
-  gap: 16px;
-  padding: 3px clamp(14px, 2vw, 32px);
-  border-left: 1px solid var(--rule);
-}
-.debate-row:first-child {
-  padding-left: 0;
-  border-left: none;
-}
-.debate-row:last-child {
-  padding-right: 0;
-}
 .engraved-seal {
   display: grid;
   place-items: center;
   position: relative;
   border-radius: 50%;
-  border: 1px solid #78643a;
+  border: 1px solid #b19b6b;
   flex: none;
   width: clamp(58px, 5vw, 73px);
   aspect-ratio: 1;
@@ -80,35 +55,22 @@
   width: 229%;
   left: -64.5%;
 }
-.debate-row:hover .engraved-seal,
 .guide-entry:hover .engraved-seal {
-  border-color: var(--gold);
+  border-color: var(--accent);
 }
-.debate-row > svg,
 .guide-entry > svg {
   margin-left: auto;
   color: #929288;
 }
-.debate-row:hover > svg,
 .guide-entry:hover > svg {
-  color: var(--gold);
+  color: var(--accent);
 }
-.debate-row strong {
-  display: block;
-  font: 550 clamp(19px, 1.63vw, 23px) / 1.17 var(--serif);
-  letter-spacing: -0.03em;
-  text-wrap: pretty;
-}
-.debate-row small,
 .guide-entry small,
 .outline-top small,
 .choice-review small {
   display: block;
   color: var(--quiet);
   font: 500 12px/1.4 var(--sans);
-}
-.debate-row small {
-  margin-top: 6px;
 }
 .guide-index,
 .guide {
@@ -121,7 +83,7 @@
   margin: 25px 0 16px;
 }
 .guide-index > p {
-  color: #cfcec4;
+  color: var(--muted);
   font-size: 17px;
   max-width: 710px;
   line-height: 1.55;
@@ -142,12 +104,12 @@
   margin: 7px 0 10px;
 }
 .guide-entry:hover h2 {
-  color: var(--gold);
+  color: var(--accent);
 }
 .guide-entry p {
   font-size: 14px;
   line-height: 1.55;
-  color: #c2c1b6;
+  color: var(--muted);
   max-width: 420px;
 }
 .guide-entry .engraved-seal {
@@ -156,7 +118,7 @@
 .guide-entry small,
 .outline-top small,
 .choice-review small {
-  color: #d8b962;
+  color: var(--accent);
 }
 .guide {
   max-width: 1110px;
@@ -196,7 +158,7 @@
   font-size: 14px;
   font-weight: 475;
   border-radius: 8px;
-  color: #c5c3b9;
+  color: var(--muted);
   padding: 10px 11px;
 }
 .guide-outline nav span,
@@ -206,21 +168,21 @@
   flex: none;
   width: 24px;
   aspect-ratio: 1;
-  border: 1px solid #606054;
+  border: 1px solid var(--border);
   border-radius: 50%;
   font: 550 12px/1 var(--sans);
 }
 .guide-outline nav a[aria-current] {
-  background: #292822;
+  background: #f2eee3;
   color: var(--chalk);
 }
 .guide-outline nav a.seen span {
-  color: var(--gold);
+  color: var(--accent);
   border-color: #957b39;
 }
 .guide-outline nav a[aria-current] span {
   color: var(--ink);
-  border-color: var(--gold);
+  border-color: var(--accent);
   background: var(--gold);
 }
 .guide-progress {
@@ -234,7 +196,7 @@
   border: 0;
   display: block;
   margin: 0 0 12px;
-  accent-color: var(--gold);
+  accent-color: var(--accent);
   background: var(--rule);
 }
 .guide-progress progress::-webkit-progress-bar {
@@ -249,7 +211,7 @@
 .case-number {
   font-size: 14px;
   font-weight: 560;
-  color: var(--gold);
+  color: var(--accent);
 }
 .case-number b {
   margin: 0 4px;
@@ -262,7 +224,7 @@
 }
 .case-body > p {
   font: 420 22px/1.52 var(--serif);
-  color: #e2e0d7;
+  color: var(--ink);
 }
 .case-options {
   margin: 25px 0 20px;
@@ -272,41 +234,41 @@
 .case-options button {
   font: 470 16px/1.45 var(--sans);
   text-align: left;
-  background: #1f1f1c;
+  background: var(--white);
   color: var(--chalk);
-  border: 1px solid #44443e;
+  border: 1px solid var(--border);
   gap: 15px;
   justify-content: flex-start;
   padding: 15px 19px;
   border-radius: 9px;
 }
 .case-options span {
-  color: #c6c5bd;
+  color: var(--muted);
   width: 27px;
 }
 .case-options button[aria-pressed='true'],
 .case-options button:hover {
   border-color: #c39b32;
-  background: #28251b;
+  background: #f4ecd6;
   color: var(--chalk);
 }
 .case-options button[aria-pressed='true'] span {
   color: var(--ink);
   background: var(--gold);
-  border-color: var(--gold);
+  border-color: var(--accent);
 }
 .case-feedback > div {
-  border-left: 3px solid var(--gold);
+  border-left: 2px solid #b88a30;
   margin: 25px 0;
-  background: #201f1b;
+  background: #f2eee3;
   padding: 17px 22px 19px;
 }
 .case-feedback h2 {
   font-size: 24px;
-  color: var(--gold);
+  color: var(--accent);
 }
 .case-feedback p {
-  color: #d8d6cf;
+  color: #443f36;
   font-size: 16px;
   line-height: 1.62;
   margin: 7px 0 0;
@@ -318,12 +280,12 @@
 }
 .case-references summary {
   font-size: 14px;
-  color: #d8d6cf;
+  color: #443f36;
   font-weight: 520;
   width: fit-content;
 }
 .case-references summary:hover {
-  color: var(--gold);
+  color: var(--accent);
 }
 .case-tools {
   flex-wrap: wrap;
@@ -331,7 +293,7 @@
   gap: 10px 20px;
 }
 .case-tools > * {
-  color: var(--gold);
+  color: var(--accent);
   font: 550 13px/1.5 var(--sans);
   gap: 6px;
 }
@@ -375,7 +337,7 @@
 .guide-primary.quiet {
   background: transparent;
   color: var(--chalk);
-  border: 1px solid #595850;
+  border: 1px solid var(--border);
 }
 .recap h2 {
   margin-top: 26px;
@@ -391,19 +353,6 @@
   margin-bottom: 6px;
 }
 @media (min-width: 741px) and (max-width: 1080px) {
-  .debate-row {
-    padding-inline: 13px;
-    gap: 12px;
-  }
-  .debate-row > svg {
-    display: none;
-  }
-  .debate-row strong {
-    font-size: 18px;
-  }
-  .debate-row small {
-    font-size: 11px;
-  }
   .guide-entry {
     align-items: start;
     gap: 14px;
@@ -459,36 +408,10 @@
   }
 }
 @media (max-width: 740px) {
-  .guide-feature {
-    padding: 19px 0 11px;
-  }
   .guide-head a,
   .guide-head button {
     font-size: 13px;
     gap: 6px;
-  }
-  .guide-shelf {
-    grid-template-columns: 1fr;
-    gap: 0;
-    margin-top: 10px;
-  }
-  .debate-row {
-    border-left: 0;
-    padding: 9px 0;
-    gap: 14px;
-  }
-  .debate-row strong {
-    font-size: 19px;
-  }
-  .debate-row small {
-    font-size: 11px;
-    margin-top: 4px;
-  }
-  .debate-row .engraved-seal {
-    width: 48px;
-  }
-  .brain-grid .brain-side {
-    order: 1;
   }
   .guide,
   .guide-index {

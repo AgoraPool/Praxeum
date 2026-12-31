@@ -212,7 +212,8 @@ try {
     await click('[data-act=reset]')
     console.log(name, 'passed')
   }
-  await click('#about')
+  await click('#shortcuts')
+  await click('#about-site')
   await close()
   await click('a[href="#proofs"]')
   await page.locator('.proof-row').first().waitFor()

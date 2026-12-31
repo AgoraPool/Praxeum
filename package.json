@@ -1,7 +1,7 @@
 {
   "name": "ancap-brain",
   "private": true,
-  "version": "9.0.0",
+  "version": "10.0.0",
   "type": "module",
   "scripts": {
     "proofs": "node scripts/prove.mjs",
@@ -17,7 +17,10 @@
     "prebuild:ui": "npm run check:content && npm run assets",
     "check": "npm run build && npm test && npm run test:ui",
     "check:content": "node --test --test-reporter=dot tests/library.test.mjs tests/brain.test.mjs tests/markdown.test.mjs tests/debates.test.mjs tests/critiques.test.mjs tests/books.test.mjs tests/studies.test.mjs tests/collection.test.mjs",
-    "offline": "node scripts/offline.mjs"
+    "offline": "node scripts/offline.mjs",
+    "prebuild:pages": "npm run check:content && npm run assets",
+    "build:pages": "npm run typecheck && vite build --mode pages",
+    "test:pages": "node tests/pages-browser.mjs"
   },
   "dependencies": {
     "@browsermt/bergamot-translator": "0.4.9",

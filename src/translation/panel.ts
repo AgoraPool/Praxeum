@@ -1,5 +1,5 @@
 import { $, icon } from '../shared/ui'
-import { modal, dialog } from '../proofs/reference'
+import { modal, dialog } from '../shared/modal'
 import { downloadSize, languageOf, stopTranslation, translate, type Pair } from './engine'
 import './panel.css'
 

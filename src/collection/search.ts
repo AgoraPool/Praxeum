@@ -18,7 +18,7 @@ export const workEntries = collection.map((w) => {
     w.publisher,
     w.year,
     w.lang,
-    w.lang === 'cs' ? 'česky česky české Czech čeština' : 'anglicky English angličtina',
+    w.lang === 'cs' ? 'česky české Czech čeština' : 'anglicky English angličtina',
     ...labels[w.kind],
     counterpart(w)?.title,
     w.alternate?.title,

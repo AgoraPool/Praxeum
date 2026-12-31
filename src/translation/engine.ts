@@ -1,6 +1,4 @@
 import models from './models.json'
-import runtime from '../art/web/bergamot.txt?raw'
-import compressed from '../art/web/translator.b64?raw'
 import type { Language } from '../collection/types'
 
 export type Pair = keyof typeof models
@@ -137,8 +135,9 @@ async function createWorker(pair: Pair, signal: AbortSignal, progress: Progress)
   const total = Object.values(assets).reduce((a, b) => a + b.bytes, 0)
   let received = 0
   const get = (item: Asset) => loadAsset(item, signal, (n) => progress((received += n), total))
-  const [binary, model, shortlist, vocab] = await Promise.all([
-    ungzip(compressed),
+  const [binary, { default: runtime }, model, shortlist, vocab] = await Promise.all([
+    import('../art/web/translator.b64?raw').then((m) => ungzip(m.default)),
+    import('../art/web/bergamot.txt?raw'),
     get(assets.model),
     get(assets.lex),
     get(assets.vocab),

@@ -1,3 +1,4 @@
+import { fieldworkNotes, fieldworkEvidence } from './fieldwork.ts'
 import { moneyNotes, moneyEvidence } from './money.ts'
 import { marketsNotes, marketsEvidence } from './markets.ts'
 import { libertiesNotes, libertiesEvidence } from './liberties.ts'
@@ -37,20 +38,27 @@ const connections: Record<string, string[]> = {
   commons: ['water', 'resource-depletion'],
   exclusion: ['immigration', 'discrimination'],
   'self-ownership': ['voluntary-slavery', 'drug-prohibition'],
-  restitution: ['punishment', 'fraud'],
-  defense: ['conscription', 'civilian-immunity', 'guns'],
+  courts: ['arbitration-blacklist'],
+  restitution: ['punishment', 'fraud', 'informal-settlement'],
+  defense: ['crime-displacement', 'conscription', 'civilian-immunity', 'guns'],
   'road-access': ['public-square', 'privatization'],
   argumentation: ['natural-law', 'free-speech'],
   nap: ['animal-rights', 'utility'],
   consent: ['secession', 'voter-incentives'],
   'public-goods': ['art-funding', 'research-grants'],
   roads: ['service-quality', 'public-audits'],
-  taxation: ['public-debt', 'tax-incidence'],
+  taxation: ['tax-capacity', 'public-debt', 'tax-incidence'],
   neglect: ['school-choice', 'school-freedom'],
   iceland: ['historical-comparison'],
   ancap: ['transition'],
 }
-const additions = [...moneyNotes, ...marketsNotes, ...libertiesNotes, ...ideasNotes]
+const additions = [
+  ...fieldworkNotes,
+  ...moneyNotes,
+  ...marketsNotes,
+  ...libertiesNotes,
+  ...ideasNotes,
+]
 function extend<T extends Note>(n: T): T {
   if (!connections[n.id]) return n
   return {
@@ -98,6 +106,7 @@ export const builtinNotes = [
   ...provisionNotes.map(extend),
   ...historyNotes.map(extend),
   ...critiques,
+  ...fieldworkNotes,
 ].sort((a, b) => priority(a) - priority(b))
 // Keep static nodes immutable. Signed questions live in their own namespace so a
 // new article can add links to the graph without replacing an editorial note.
@@ -126,6 +135,7 @@ export function syncArticleNotes(articles: Article[]) {
   notes.splice(0, notes.length, ...added, ...builtinNotes)
 }
 export const evidence = [
+  ...fieldworkEvidence,
   ...empirical,
   ...provisionEvidence,
   ...cospaia,

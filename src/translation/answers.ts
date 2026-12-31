@@ -1,4 +1,12 @@
 export const answers: Record<string, string> = {
+  'arbitration-blacklist':
+    'Prohrát spor a odmítnout splnit rozhodčí nález jsou dvě různé věci. Obchodní sdružení může druhé jednání prodražit tím, že na ně upozorní další obchodníky. Stejnou cestou se ale může šířit i omyl.',
+  'informal-settlement':
+    'Mediátor může sousedům pomoci dohodnout se na hranici pozemků bez střetu. Pokojně však může skončit i spor, v němž se zemědělec ze strachu z odvety vzdá pruhu půdy. Vedle četnosti násilí proto sledujme i to, jak jistá jsou práva obou stran.',
+  'crime-displacement':
+    'Hlídka může zloděje odradit nebo je zahnat jinam. Pojišťovně, která pojišťuje majetek v obou ulicích, se vyplatí pokles počtu škod v celé oblasti. Má tedy menší důvod odměňovat ostrahu, která ztráty jen přesune jinam.',
+  'tax-capacity':
+    'Ano, pokud začne platit dost lidí. Když pevná částka klesne z 30 dolarů na 20, výnos vzroste jen tehdy, když počet plátců stoupne o více než polovinu. Předpokládáme přitom úhradu celé částky a nezměněné náklady na výběr daně.',
   calculation:
     'U některých úkolů ano. Představte si, že všechny výrobní prostředky mají jediného vlastníka a nezávislí kupci už o ně nemohou soutěžit svými nabídkami. Mises se ptá, jak by vlastník zjistil, čeho se vzdává, když dá jedné investici přednost před jinou.',
   exploitation:

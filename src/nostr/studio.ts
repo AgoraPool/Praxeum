@@ -452,7 +452,7 @@ export function showStudio(slug?: string) {
       session.base = event.id
       session.dirty = false
       el('id').readOnly = true
-      history.replaceState(null, '', '#studio/' + article.id)
+      history.replaceState(history.state, '', '#studio/' + article.id)
       $('#editor-read').hidden = false
       $('#editor-read').setAttribute('href', '#read/' + article.id)
       $('#editor-delete').hidden = false

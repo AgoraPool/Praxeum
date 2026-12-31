@@ -1,5 +1,6 @@
+import { math } from '../shared/math'
 import { derivations } from './derivations'
-import { $, icon, math, seal } from '../shared/ui'
+import { $, icon, seal } from '../shared/ui'
 import { models } from './models'
 import { chart, nearest } from './chart'
 import { openDialog } from '../proofs/reference'

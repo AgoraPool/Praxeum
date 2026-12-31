@@ -1,6 +1,7 @@
+import { math } from '../shared/math'
 import './cycle.css'
 import data from '../verified/tables.json'
-import { $, icon, seal, math } from '../shared/ui'
+import { $, icon, seal } from '../shared/ui'
 import { saveButton } from '../library/saved'
 import { modal } from '../proofs/reference'
 import { models } from './models'

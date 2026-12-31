@@ -12,17 +12,45 @@ Both languages are priorities for original works and translations. Readers shoul
 
 ## What’s available today
 
-Explore a question about Austrian economics, libertarian ethics, law or political philosophy. Follow an objection to the next argument, inspect its sources, run a simulation or read the underlying Lean proof. The bundled collection includes 114 linked questions with Czech short answers, 159 bilingual catalog entries, 277 argument studies, 45 readings, 95 evidence records, eight simulations, six interactive examples and 148 checked theorems.
+Explore a question about Austrian economics, libertarian ethics, law or political philosophy. Follow an objection to the next argument, inspect its sources, run a simulation or read the underlying Lean proof. The bundled collection includes 118 linked questions with Czech short answers, 233 bilingual catalog entries, 277 argument studies, 45 readings, 100 evidence records, eight simulations, six interactive examples and 148 checked theorems.
 
 [Books and sources](docs/COLLECTION.md) · [Translation · Překlad](docs/TRANSLATION.md) · [Argument studies](docs/STUDIES.md) · [Book index](docs/BOOKS.md) · [Critiques](docs/CRITIQUES.md) · [Guided debates](#guided-debates) · [Road funding](#voluntary-road-funding) · [Edit the articles](content/articles/) · [Authoring guide](content/README.md) · [Nostr protocol](docs/NOSTR.md) · [Lean sources](Economics/) · [Rebuild and verify](#rebuild-and-verify)
 
 ## Books and sources
 
-Open [Books & sources](http://localhost:3000/#collection) in the Library. Browse 68 books, 38 papers, 35 studies and 18 primary or historical documents. Search by author, title, argument or subject without typing Czech diacritics. Save an edition, follow its Brain questions or look up a different edition in the other language. Start with [Urza on private institutions](http://localhost:3000/#collection/cz-urza-anarchokapitalismus), [Mises on human action](http://localhost:3000/#collection/en-human-action), [Komrska on the business cycle](http://localhost:3000/#collection/cz-komrska-cyklus) or [a comparison of stateless Somalia](http://localhost:3000/#collection/research-somalia).
+Open [Books & sources](http://localhost:3000/#collection) in the Library. Browse 94 books, 75 papers, 44 studies and 20 primary or historical documents. Search by author, title, argument or subject without typing Czech diacritics. Save an edition, follow its Brain questions or look up a different edition in the other language. Start with [Urza on private institutions](http://localhost:3000/#collection/cz-urza-anarchokapitalismus), [Mises on human action](http://localhost:3000/#collection/en-human-action), [Komrska on the business cycle](http://localhost:3000/#collection/cz-komrska-cyklus) or [a comparison of stateless Somalia](http://localhost:3000/#collection/research-somalia).
 
-The [bilingual catalog](docs/COLLECTION.md), also available as [CSV](docs/collection.csv), indexes 55 Czech and 104 English entries. Each entry is an edition or a source guide. 128 link to a text or PDF and 31 link to a publication record or abstract. The catalog includes critical research and primary evidence alongside libertarian authors. The source remains on the publisher’s or archive’s site. Guides in both languages and Czech short answers for all 114 built-in questions work offline.
+The [bilingual catalog](docs/COLLECTION.md), also available as [CSV](docs/collection.csv), indexes 79 Czech and 154 English entries. Each entry is an edition or a source guide. 198 link to a text or PDF and 35 link to a publication record or abstract. The catalog includes critical research and primary evidence alongside libertarian authors. The source remains on the publisher’s or archive’s site. Guides in both languages and Czech short answers for all 118 built-in questions work offline.
 
-Select **EN ↔ CS** to translate a reading or paste a passage from an external work. Translation runs locally. The standard file downloads a model on demand if needed. The [English and Czech guide](docs/TRANSLATION.md) covers the fully offline build, browser support, privacy, licensing and translation tests.
+Select the **Translate** icon to translate a reading or paste a passage from an external work. Translation runs locally. The standard file downloads a model on demand if needed. The [English and Czech guide](docs/TRANSLATION.md) covers the fully offline build, browser support, privacy, licensing and translation tests.
+
+## From the field
+
+Choose **Fieldwork** in the topic selector. Each of the four questions links a proposed mechanism to a study and its limitations. The [empirical sources](src/collection/empiricalFurther.ts) include critical results as well as examples of voluntary coordination.
+
+- [Trade arbitration](http://localhost:3000/#note/arbitration-blacklist) asks how an inaccurate default notice could harm a trader across exchanges. A small survey measures stated willingness to trade.
+- [Land disputes](http://localhost:3000/#note/informal-settlement) compares a reduction in violence with the separate question of who kept the disputed land.
+- [Crime displacement](http://localhost:3000/#note/crime-displacement) compares business districts in Los Angeles with a public patrol experiment in Bogotá. Neither design isolates private guards.
+- [Tax capacity](http://localhost:3000/#note/tax-capacity) links to a field experiment in Kananga. The chart measures the fraction paying each tax bill. The paper separately estimates revenue.
+
+## Keyboard navigation
+
+Press **?** or use the keyboard button to see every shortcut or turn off single-key navigation. Shortcuts stay inactive while editing articles, comments and translations.
+
+| Keys | Action |
+| --- | --- |
+| `j`, `k` | Select the next or previous entry, or scroll a reading. A count such as `3j` moves three steps. |
+| `Enter` or `l`, then `h` | Open the highlighted entry and return to it. |
+| `gg`, `G` | Jump to the start or end. |
+| `f` | Show letters on visible internal links. Type the letters to follow a link. |
+| `/`, `Ctrl K` or `⌘ K` | Search this list or search everything. Use the arrow keys or Ctrl J and Ctrl K to select results. |
+| `g q`, `g m`, `g l` | Go to the questions, the argument map or the bilingual catalog. |
+| `s`, `t` | Toggle a bookmark or open translation. |
+| `Esc` | Leave a filter, dismiss hints or close a dialog. |
+
+## Static hosting
+
+Use `npm run build:pages` to generate the lightweight hosted app in `dist/site`. The [GitHub Pages guide](docs/PAGES.md) covers relative paths, the optional manual workflow and browser checks. The site can also run on another static host.
 
 ## Publish an article
 
@@ -121,7 +149,7 @@ The landing page and `#brain` show the question index. Use **Ctrl K**, **⌘ K**
 - Start with `#note/ancap` for the argument about political authority and consent.
 - Try `#map/calculation` to trace the argument about economic calculation. The map shows cross-references, including disagreements. Edges do not mean logical entailment.
 - Explore `#note/walmart`, `#note/cybersyn` and `#note/market-socialism` for three different responses to the calculation challenge.
-- Open `#archive` for empirical observations and primary materials. The five charts offer CSV downloads with units, locators, source URLs and caveats. The records on Cospaia include an 1892 history and documents reproduced in that edition. Those on the Icelandic Commonwealth distinguish early accounts and legal excerpts from modern interpretations. The source buttons open external editions or bibliographic records. Source notes and local data work offline.
+- Open `#archive` for empirical observations and primary materials. The seven charts offer CSV downloads with units, locators, source URLs and caveats. The records on Cospaia include an 1892 history and documents reproduced in that edition. Those on the Icelandic Commonwealth distinguish early accounts and legal excerpts from modern interpretations. The source buttons open external editions or bibliographic records. Source notes and local data work offline.
 
 ## Explore the library
 
@@ -212,6 +240,7 @@ npm run check
 - `npm run proofs` checks each module at trust level 0 with warnings as errors, checks the output of `#print axioms` for all 148 public theorems, and regenerates [the audit](src/verified/audit.json) and [the tables](src/verified/tables.json). Only Lean's standard foundations `propext`, `Quot.sound` and `Classical.choice` are permitted by the audit.
 - `npm run build` runs the proof step, type checks the interface and emits a single self-contained `dist/index.html`. This is the file distributed as `Praxeum.html`.
 - `npm test` independently checks 19,119 entries in the five original grids and 9,477 quarterly observations in 729 business cycle paths. The calculation tests enumerate 2,025 feasible allocations, 1,215 quote comparisons and 810 feedback paths across 405 scenarios. It also checks the Lean source digest, version, theorem audit, article citation mappings, and related links. Some grid rows are reserved for indexing.
+- `node tests/collection-routes.mjs` checks every edition, Czech answer and question link at a 320-pixel width in the standalone file.
 - `node tests/study-routes.mjs` opens all 277 studies on a 320-pixel screen in Chromium, expands all citations and checks the highlighted declaration for each proof. Run it after building the HTML file.
 - `npm run test:ui` needs Chromium at `/usr/bin/chromium` or the path set in `CHROMIUM`. Playwright serves the built artifact offline and simulates a Nostr relay. The second suite tests publishing, editing, withdrawing and commenting with disposable signers. Set `APP_URL` for the first suite to test an existing server.
 - `npm run dev` starts Vite on port 3000 with the checked-in tables. Regenerate the tables after changes to Lean sources. `npm run build:ui` rebuilds the interface from the existing tables.
@@ -226,7 +255,7 @@ npm run check
 - `src/nostr/` contains the article parser, relay connection, signature checks, event handling, authoring studio and public comments.
 - `src/simulators/` contains the five single-chart presentations, the two-chart cycle view, the calculation experiment, the neighborhood funding game and explanatory text. All model functions and mathematical proofs are in Lean.
 - `src/proofs/` renders the theorem index, source viewer and verification details. `src/verified/` contains the generated data and audit.
-- `scripts/assets.mjs` encodes the original illustrations for the browser. The production bundler includes code, fonts, charts and pictures in one HTML file.
+- `scripts/assets.mjs` encodes the original illustrations for the browser. It also parses bundled articles and prepares the question index. The Pages build splits the assets into cacheable files, while the single-file build includes them in the HTML.
 
 ## Sources and credits
 

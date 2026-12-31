@@ -184,7 +184,7 @@ export function showCollection(id?: string, query?: string) {
     } catch {
       filters = blank()
     }
-    history.replaceState(null, '', '#collection')
+    history.replaceState(history.state, '', '#collection')
   }
   const work = id && editions.get(id)
   function show() {

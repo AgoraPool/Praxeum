@@ -1,3 +1,6 @@
+import { textsFurther } from './textsFurther.ts'
+import { empiricalFurther } from './empiricalFurther.ts'
+import { czechFurther } from './czechFurther.ts'
 import { economy } from './economy.ts'
 import { institutions } from './institutions.ts'
 import { czech } from './czech.ts'
@@ -9,6 +12,10 @@ import type { Work } from './types.ts'
 // Separate edition records preserve translators, dates, locators and independent
 // annotations. A matching edition can include supplementary material.
 export const pairs = [
+  ['cz-long-namitky', 'en-long-objections'],
+  ['cz-hoppe-monarchie', 'en-hoppe-monarchy'],
+  ['cz-hazlitt-selhani', 'en-failure-new-economics'],
+  ['cz-mises-liberalismus', 'en-liberalism'],
   ['cz-menger-zasady', 'en-principles'],
   ['cz-mises-jednani', 'en-human-action'],
   ['cz-mises-byrokracie', 'en-bureaucracy'],
@@ -50,6 +57,9 @@ export const collection: Work[] = [
   ...research,
   ...institutions,
   ...economy,
+  ...textsFurther,
+  ...empiricalFurther,
+  ...czechFurther,
 ].sort(
   (a, b) =>
     rank(a.id) - rank(b.id) ||

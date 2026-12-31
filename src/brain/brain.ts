@@ -1,13 +1,12 @@
 import { linksFromNote } from '../collection/view'
 import { czechAnswer } from '../translation/short'
-import { questionStudies, studyBanner } from '../studies/view'
+import { questionStudies } from '../studies/view'
 import { $, esc, icon } from '../shared/ui'
-import { critiqueTopics, critiqueById, evidence, findNote, incoming, notes, outgoing } from './data'
+import { critiqueById, evidence, findNote, incoming, notes, outgoing } from './data'
 import type { Note } from './types'
 import { catalog, articles, entryUrl } from '../library/catalog'
-import { levels } from '../library/types'
 import { saveButton } from '../library/saved'
-import { featuredDebates, debateLinks } from './guide'
+import { debateLinks } from './guide'
 import { openSearch } from './search'
 import { publication } from '../nostr/platform'
 import { npubEncode } from 'nostr-tools/nip19'
@@ -27,78 +26,6 @@ const subjects = {
   Philosophy: 'Brain',
   Ethics: 'Scale',
 } as const
-const groups = [
-  [
-    'Markets & planning',
-    'calculation',
-    'walmart',
-    'cybersyn',
-    'market-socialism',
-    'knowledge',
-    'opportunity-cost',
-    'shadow-prices',
-    'computation',
-    'participation',
-    'externalities',
-    'falsifiability',
-    'rationality',
-    'recession',
-    'expectations',
-  ],
-  [
-    'Work & wealth',
-    'exploitation',
-    'workers',
-    'profits',
-    'inequality',
-    'monopoly',
-    'ownership',
-    'commons',
-    'predation',
-    'cartels',
-    'charity',
-    'insurance',
-  ],
-  [
-    'Rights & consent',
-    'ancap',
-    'nap',
-    'taxation',
-    'consent',
-    'argumentation',
-    'ip',
-    'self-ownership',
-    'exclusion',
-    'work-or-starve',
-    'neglect',
-    'child-rescue',
-    'restitution',
-  ],
-  [
-    'Law & public goods',
-    'courts',
-    'roads',
-    'defense',
-    'warlords',
-    'protection-cartel',
-    'rich-clients',
-    'nonmembers',
-    'public-goods',
-    'pivotal-pledge',
-    'free-rider',
-    'funding-gap',
-    'refund-bonus',
-    'holdout',
-    'road-access',
-    'pollution',
-    'restitution',
-  ],
-  ['History', 'iceland', 'cospaia'],
-  ...critiqueTopics.slice(4).map((g) => [g.title, ...g.items.map((n) => n.id)]),
-]
-const fromArticles = () => notes.filter((n) => n.article)
-let chosen = 0,
-  level = ''
 function list(rows: Note[]) {
   return rows
     .map(
@@ -106,81 +33,6 @@ function list(rows: Note[]) {
         `<a href="#note/${n.id}" class="question"><span class="subject" title="${n.topic}">${icon(subjects[n.topic], 19)}</span><strong>${esc(n.title)}</strong><small>${n.level}</small>${arrow}</a>`,
     )
     .join('')
-}
-function indexList() {
-  const members = groups[chosen - 1]
-  const candidates = !chosen
-    ? notes
-    : !members
-      ? fromArticles()
-      : [
-          ...members.slice(1).map((id) => findNote(id)!),
-          ...fromArticles().filter((n) => n.next.some(([id]) => members.includes(id))),
-        ]
-  const rows = candidates.filter((n) => !level || level === n.level)
-  $('#question-list').innerHTML = rows.length
-    ? list(rows)
-    : '<div class="no-matches">No questions at this level in this topic. <button id="all-levels">Show all levels</button></div>'
-  $('#question-count').textContent = String(rows.length)
-  document
-    .querySelectorAll<HTMLElement>('[data-group]')
-    .forEach((el, i) => el.setAttribute('aria-pressed', String(i === chosen)))
-  const all = document.getElementById('all-levels')
-  if (all)
-    all.onclick = () => {
-      level = ''
-      ;($('#brain-level') as HTMLSelectElement).value = ''
-      indexList()
-    }
-}
-export function brainHome() {
-  if (chosen > groups.length && !fromArticles().length) chosen = 0
-  $('#main').innerHTML = `<div class="cortex wrap">
-    <div class="brain-hero">
-      <div class="brain-copy">
-        <h1>The Ancap <em>Brain</em></h1>
-        <p>Explore the case for anarcho-capitalism, one objection at a time.</p>
-        <button id="brain-find">${icon('Search', 21)}<span>Search questions, ideas, and sources…</span><kbd>Ctrl K</kbd></button>
-        <div class="hero-links"><a href="#note/ancap"><span>Start<span class="basics-tail"> with the basics</span></span> ${arrow}</a><a href="#critiques">${icon('MessageSquare', 16)} Critiques</a><a href="#map/ancap">${icon('Network', 16)} <span><span class="map-tail">Argument </span>Map</span></a><a href="#books">${icon('BookOpen', 16)} Books</a></div>
-      </div>
-      <a href="#map/ancap" class="brain-image" aria-label="Explore the argument map"></a>
-    </div>
-    ${featuredDebates()}
-    ${studyBanner()}
-    <div class="brain-grid">
-      <section>
-        <div class="brain-heading"><h2>Explore objections <span id="question-count"></span></h2>
-          <div class="brain-picker"><select id="brain-level" aria-label="Question level"><option value="">All levels</option>${levels.map((l) => `<option>${l}</option>`).join('')}</select>${icon('ChevronDown', 15)}</div>
-        </div>
-        <div class="question-topics">${['All', ...groups.map((g) => g[0]), ...(fromArticles().length ? ['From articles'] : [])].map((s, i) => `<button data-group="${i}">${s}</button>`).join('')}</div>
-        <div id="question-list"></div>
-      </section>
-      <aside class="brain-side">
-        <h2>Test an argument</h2>
-        <a class="lab" href="#simulator/ecp"><div class="steel-sketch"></div><div><span>${icon('ChartSpline', 16)} Interactive simulator</span><strong>The Economic Calculation Problem</strong><p>Give markets and planners the same eight lots of steel. Who puts them to better use?</p></div></a>
-        <div class="node-links other-labs"><a href="#simulator/road-funding">Who pays for the road? ${arrow}</a><a href="#simulator/cycle">What causes a credit boom? ${arrow}</a></div>
-        <h3>Historical cases</h3>
-        <div class="node-links"><a href="#note/cospaia">Republic of Cospaia ${arrow}</a><a href="#note/iceland">Icelandic Commonwealth ${arrow}</a></div>
-        <a class="more" href="#collection">Books &amp; sources · EN / CS ${icon('BookOpen', 16)}</a>
-        <a class="more" href="#archive">Browse the evidence ${icon('ArrowUpRight', 16)}</a>
-      </aside>
-    </div>
-  </div>`
-  $('#brain-find').onclick = () => openSearch()
-  const select = $('#brain-level') as HTMLSelectElement
-  select.value = level
-  select.onchange = () => {
-    level = select.value
-    indexList()
-  }
-  document.querySelectorAll<HTMLElement>('[data-group]').forEach(
-    (el, i) =>
-      (el.onclick = () => {
-        chosen = i
-        indexList()
-      }),
-  )
-  indexList()
 }
 export function topicIndex(topic: string) {
   const rows = notes.filter(

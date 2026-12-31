@@ -6,7 +6,7 @@ Choose **Library → Books & sources**. The language switch changes the reading 
 
 Select **Stručně česky** on any built-in Brain question to see the Czech title and short answer. Choosing Czech in the catalog opens these answers by default. Search accepts queries with or without Czech diacritics. Try `Kdo by stavel silnice` or `Havlicek`.
 
-The **EN ↔ CS** icon opens the translator. On a question, article, argument study, book section or evidence record, choose the current reading or paste a passage. Elsewhere, paste the text directly. Adjust the direction using the arrows, then press **Translate · Přeložit** or Ctrl/⌘ Enter. The original reading stays available behind the panel. Translation runs in batches and can be stopped. Check names, terms, quotations and numbers against the original before relying on them.
+The **Translate · Přeložit** icon opens the translator. On a question, article, argument study, book section or evidence record, choose the current reading or paste a passage. Elsewhere, paste the text directly. Adjust the direction using the arrows, then press **Translate · Přeložit** or Ctrl/⌘ Enter. The original reading stays available behind the panel. Translation runs in batches and can be stopped. Check names, terms, quotations and numbers against the original before relying on them.
 
 External documents open on the publisher’s site. To translate a passage, copy it into the translator. The app does not fetch whole third-party pages, extract PDF text, translate scans or replace an edition with generated prose. The wider interface, simulations and Lean source remain in English.
 
@@ -16,7 +16,7 @@ V knihovně otevřete **Books & sources** a zvolte **Česky**. Tím změníte ja
 
 U každé původní otázky v sekci Brain otevřete **Stručně česky**. Po volbě češtiny v katalogu se české odpovědi zobrazují automaticky. Funguje i hledání bez diakritiky.
 
-Přes ikonu **EN ↔ CS** otevřete překladač. Můžete přeložit právě čtený článek nebo vložit vlastní úryvek, třeba z knihy v PDF. Šipkami zvolte směr a stiskněte **Translate · Přeložit** nebo Ctrl/⌘ Enter. Text zůstává ve vašem zařízení. Při prvním použití může prohlížeč stáhnout od Mozilly jazykový model o velikosti přibližně 22 až 23 MB. Offline verze obsahuje oba modely. Před citováním ověřte jména, odborné výrazy a čísla v originále.
+Přes ikonu **Translate · Přeložit** otevřete překladač. Můžete přeložit právě čtený článek nebo vložit vlastní úryvek, třeba z knihy v PDF. Šipkami zvolte směr a stiskněte **Translate · Přeložit** nebo Ctrl/⌘ Enter. Text zůstává ve vašem zařízení. Při prvním použití může prohlížeč stáhnout od Mozilly jazykový model o velikosti přibližně 22 až 23 MB. Offline verze obsahuje oba modely. Před citováním ověřte jména, odborné výrazy a čísla v originále.
 
 ## Operation and privacy
 
@@ -30,7 +30,7 @@ Přes ikonu **EN ↔ CS** otevřete překladač. Můžete přeložit právě čt
 
 After `npm ci`, run `npm run build:ui` for the regular edition, then `npm run offline` to create `dist/Praxeum-offline.html`. The latter downloads six pinned assets listed in [models.json](../src/translation/models.json) into the ignored `.languages` directory. To reuse verified local files, set `MODEL_CACHE` to a directory of assets named by the SHA-256 hashes in the manifest.
 
-Run `node tests/translation-browser.mjs` after the offline build. The test uses the real worker and models from that cache, checks both directions, exercises switching, cancellation and repeated use, and loads the large standalone file with all model requests blocked. No external API or mock translation output is required.
+Run `node tests/translation-browser.mjs` after the offline build. The test uses the real worker and models from that cache, checks both directions, exercises switching, cancellation and repeated use, and loads the large standalone file with all model requests blocked. No external API or mock translation output is required. With both the model cache and a Pages build in place, run `TEST_PAGES=1 node tests/translation-browser.mjs` to exercise lazy loading of the translator from a project subdirectory.
 
 ## Attribution and redistribution
 

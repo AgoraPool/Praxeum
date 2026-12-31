@@ -1,4 +1,5 @@
-import { $, icon, esc, seal, math } from '../shared/ui'
+import { math } from '../shared/math'
+import { $, icon, esc, seal } from '../shared/ui'
 import { models } from '../simulators/models'
 import { showCode, modal } from './reference'
 import { hero } from '../library/catalog'

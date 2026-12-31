@@ -1,6 +1,7 @@
+import { math } from '../shared/math'
 import mpl from '../../docs/TRANSLATION-LICENSE.txt?raw'
-import './reference.css'
-import { $, icon, esc, math, seal } from '../shared/ui'
+import { modal, dialog } from '../shared/modal'
+import { $, icon, esc, seal } from '../shared/ui'
 import type { Model } from '../simulators/models'
 import meta from '../verified/audit.json'
 import portraits from '../../public/portraits/credits.txt?raw'
@@ -18,7 +19,7 @@ const lean = import.meta.glob<string>('../../Economics/*.lean', {
   query: '?raw',
   import: 'default',
 })
-export const dialog = $('#dialog') as HTMLDialogElement
+export { dialog, modal } from '../shared/modal'
 const audit: Record<string, string[]> = meta.audit
 const names = Object.keys(audit)
 
@@ -146,12 +147,6 @@ export function showCode() {
   }
 }
 
-export function modal(mode: string, title: string, content: string) {
-  dialog.className = mode + '-modal'
-  dialog.innerHTML = `<div class="dialog-top"><h2 id="modal-heading">${title}</h2><button autofocus aria-label="Close dialog" id="close">${icon('X', 20)}</button></div><div class="dialog-content">${content}</div>`
-  dialog.showModal()
-  $('#close').onclick = () => dialog.close()
-}
 export function openDialog(mode: string, m: Model, state: number[]) {
   let title = '',
     content = ''

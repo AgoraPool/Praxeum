@@ -13,13 +13,13 @@
   letter-spacing: -0.052em;
 }
 .critique-index h1 em {
-  color: var(--gold);
+  color: var(--accent);
   font-style: normal;
 }
 .critique-index > p {
   max-width: 720px;
   font-size: clamp(15px, 1.3vw, 18px);
-  color: #c8c7bf;
+  color: var(--muted);
   text-wrap: pretty;
 }
 .critique-layout {
@@ -46,11 +46,11 @@
   font-weight: 520;
 }
 .critique-topics button[aria-pressed='true'] {
-  background: #302a19;
-  color: var(--gold);
+  background: #f4ecd6;
+  color: var(--accent);
 }
 .critique-topics button:hover {
-  background: #242421;
+  background: #f2eee3;
 }
 .critique-topics small {
   margin-left: auto;
@@ -102,14 +102,14 @@
 .critique-controls label {
   min-width: 0;
   flex: 1;
-  background: #232321;
-  border: 1px solid #494942;
+  background: var(--white);
+  border: 1px solid var(--border);
   color: var(--quiet);
   padding: 0 12px;
   border-radius: 8px;
 }
 .critique-controls label:focus-within {
-  border-color: var(--gold);
+  border-color: var(--accent);
 }
 .critique-controls input {
   flex: 1;
@@ -123,7 +123,7 @@
   border: none;
 }
 .critique-controls input::placeholder {
-  color: #b4b3ad;
+  color: var(--muted);
 }
 .critique-controls select {
   height: 46px;
@@ -183,7 +183,7 @@
 .critique-sources a,
 .critique-sources summary:hover,
 .critique-empty button {
-  color: var(--gold);
+  color: var(--accent);
 }
 .quick-critique summary svg {
   flex: none;
@@ -197,7 +197,7 @@
   max-width: 665px;
   padding-right: 15px;
   font: 420 16px/1.62 var(--sans);
-  color: #d5d4cb;
+  color: #443f36;
 }
 .critique-empty {
   padding: 24px 0;
@@ -256,18 +256,18 @@
   color: var(--quiet);
 }
 .critique-sources p {
-  color: #d5d4cb;
+  color: #443f36;
 }
 .critique-example {
   border-radius: 10px;
-  background: #22221f;
-  border: 1px solid #43433d;
+  background: var(--paper);
+  border: 1px solid var(--border);
   margin-top: 23px;
   padding: clamp(15px, 2vw, 26px);
   font-size: 15px;
 }
 .model-eyebrow {
-  color: var(--gold);
+  color: var(--accent);
   font-size: 13px;
   font-weight: 550;
   margin-bottom: 10px;
@@ -285,17 +285,17 @@
 .critique-example output {
   font-size: 16px;
   font-weight: 600;
-  color: var(--gold);
+  color: var(--accent);
 }
 #example-input {
   width: 100%;
   --black: var(--gold);
 }
 #example-input::-webkit-slider-runnable-track {
-  background: linear-gradient(90deg, var(--gold) var(--pos), #51514b var(--pos));
+  background: linear-gradient(90deg, var(--gold) var(--pos), var(--line) var(--pos));
 }
 #example-input::-moz-range-track {
-  background: linear-gradient(90deg, var(--gold) var(--pos), #51514b var(--pos));
+  background: linear-gradient(90deg, var(--gold) var(--pos), var(--line) var(--pos));
 }
 .amount-row {
   margin-top: 11px;
@@ -305,7 +305,7 @@
   font-weight: 560;
 }
 .amount-row div {
-  background: #393936;
+  background: var(--line);
   margin-top: 5px;
   border-radius: 4px;
   overflow: hidden;
@@ -324,7 +324,7 @@
 }
 .example-proof {
   font-size: 13px;
-  color: var(--gold);
+  color: var(--accent);
 }
 @media (max-width: 1050px) and (min-width: 741px), (max-width: 510px) {
   .hero-links .basics-tail {
@@ -346,7 +346,7 @@
     padding: 7px 10px;
     font-size: 13px;
     gap: 6px;
-    background: #222220;
+    background: var(--paper);
   }
   .critique-topics button[aria-pressed='true'] {
     box-shadow: inset 0 0 0 1px #8c712c;
@@ -425,10 +425,10 @@
   font-weight: 460;
 }
 .critique-method summary:hover {
-  color: var(--gold);
+  color: var(--accent);
 }
 .critique-links a:hover {
-  color: var(--gold);
+  color: var(--accent);
 }
 .critique-sources details {
   overflow-wrap: anywhere;

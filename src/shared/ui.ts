@@ -40,9 +40,11 @@ import {
   ArrowUp,
   Table2,
   ExternalLink,
+  Keyboard,
+  Compass,
+  MessagesSquare,
+  FileSearch,
 } from 'lucide'
-import katex from 'katex'
-import 'katex/dist/katex.min.css'
 
 const icons = {
   Play,
@@ -84,20 +86,27 @@ const icons = {
   ArrowUp,
   Table2,
   ExternalLink,
+  Keyboard,
+  Compass,
+  MessagesSquare,
+  FileSearch,
 }
 
+const rendered = new Map<string, string>()
 export function icon(name: keyof typeof icons, size = 18) {
-  return createElement(icons[name] as IconNode, {
+  const key = name + size
+  const previous = rendered.get(key)
+  if (previous) return previous
+  const svg = createElement(icons[name] as IconNode, {
     width: size,
     height: size,
     'stroke-width': 1.8,
     'aria-hidden': 'true',
   }).outerHTML
+  rendered.set(key, svg)
+  return svg
 }
 
-export function math(formula: string) {
-  return katex.renderToString(formula, { output: 'htmlAndMathml', throwOnError: true })
-}
 export function esc(s: string) {
   return s.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;')
 }

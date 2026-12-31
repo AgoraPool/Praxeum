@@ -36,12 +36,12 @@
   line-height: 1.04;
 }
 .folio-heading em {
-  color: var(--gold);
+  color: var(--accent);
   font-style: normal;
 }
 .folio-heading p {
   max-width: 450px;
-  color: #c8c7bf;
+  color: var(--muted);
   font-size: 16px;
   line-height: 1.55;
   text-wrap: pretty;
@@ -69,8 +69,8 @@
   opacity: 0.86;
 }
 .folio-tabs button[aria-pressed='true'] {
-  color: var(--gold);
-  border-color: var(--gold);
+  color: var(--accent);
+  border-color: var(--accent);
 }
 .folio-method {
   color: var(--quiet);
@@ -83,10 +83,10 @@
   top: 3px;
   z-index: 2;
   width: min(440px, 100%);
-  background: #262622;
+  background: #f2eee3;
   padding: 14px 20px 8px;
-  box-shadow: 0 12px 48px #0007;
-  border: 1px solid #494942;
+  box-shadow: 0 12px 48px #21190315;
+  border: 1px solid var(--border);
   border-radius: 8px;
 }
 .folio-method p {
@@ -106,7 +106,7 @@
 }
 .book-index summary:hover,
 .book-backlinks summary:hover {
-  color: var(--gold);
+  color: var(--accent);
 }
 .folio-layout {
   display: grid;
@@ -123,12 +123,12 @@
 .folio-search {
   padding: 0 12px;
   color: var(--quiet);
-  border: 1px solid #494942;
-  background: #222220;
+  border: 1px solid var(--border);
+  background: var(--paper);
   border-radius: 8px;
 }
 .folio-search:focus-within {
-  border-color: var(--gold);
+  border-color: var(--accent);
 }
 .folio-search input {
   width: 100%;
@@ -142,7 +142,7 @@
   font-size: 14px;
 }
 .folio-search input::placeholder {
-  color: #b4b3ad;
+  color: var(--muted);
 }
 .folio-sort {
   font-size: 13px;
@@ -158,7 +158,7 @@
   scrollbar-width: thin;
 }
 #folio-list a {
-  color: #e3e1d8;
+  color: var(--ink);
   padding: 12px 14px;
   font: 510 18px/1.26 var(--serif);
   border-radius: 8px;
@@ -180,11 +180,11 @@
   opacity: 1;
 }
 #folio-list a:hover {
-  background: #242421;
+  background: #f2eee3;
 }
 #folio-list a[aria-current] {
-  background: #302a19;
-  color: var(--gold);
+  background: #f4ecd6;
+  color: var(--accent);
 }
 #folio-body {
   scroll-margin: 20px;
@@ -200,7 +200,7 @@
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  color: var(--gold);
+  color: var(--accent);
   font-weight: 550;
   font-size: 14px;
 }
@@ -221,11 +221,11 @@
   font: 600 12px/1.4 var(--sans);
   text-transform: uppercase;
   letter-spacing: 0.1em;
-  color: var(--gold);
+  color: var(--accent);
   margin: 24px 0 7px;
 }
 #folio-body p {
-  color: #e4e2da;
+  color: var(--ink);
   font: 410 clamp(18px, 1.56vw, 21px) / 1.48 var(--serif);
   margin: 0;
   text-wrap: pretty;
@@ -239,8 +239,8 @@
 .folio-question {
   margin: 26px 0 7px;
   padding: 17px 20px;
-  border: 1px solid #534a31;
-  background: #242219;
+  border: 1px solid var(--border);
+  background: #f4ecd6;
   border-radius: 9px;
   font: 530 21px/1.32 var(--serif);
   color: var(--chalk);
@@ -253,7 +253,7 @@
 .folio-question svg,
 .book-backlinks svg {
   flex: none;
-  color: var(--gold);
+  color: var(--accent);
 }
 .folio-references,
 .book-backlinks {
@@ -294,7 +294,7 @@
   align-items: center;
   gap: 8px;
   font-size: 14px;
-  color: var(--gold);
+  color: var(--accent);
   margin-left: 10px;
 }
 @media (max-width: 960px) {

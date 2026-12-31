@@ -11,7 +11,12 @@ const browser = await chromium.launch({
 const files = Object.values(models).flatMap(Object.values)
 const errors = []
 try {
-  for (const embedded of [false, true]) {
+  for (const [embedded, pages] of process.env.TEST_PAGES
+    ? [[false, true]]
+    : [
+        [false, false],
+        [true, false],
+      ]) {
     const page = await browser.newPage({ offline: true, viewport: { width: 375, height: 780 } })
     await page.addInitScript(() =>
       Object.defineProperty(window, 'Translator', { value: undefined }),
@@ -24,10 +29,12 @@ try {
         if (k === 'REQ') ws.send(JSON.stringify(['EOSE', id]))
       }),
     )
-    const base = 'https://praxeum.test/'
+    const base = pages ? 'https://praxeum.test/AncapBrain/' : 'https://praxeum.test/'
     const calls = []
     await page.route('https://**/*', (route) => {
       const url = route.request().url()
+      if (pages && url.startsWith(base))
+        return route.fulfill({ path: 'dist/site/' + (url.slice(base.length) || 'index.html') })
       if (url === base)
         return route.fulfill({ path: embedded ? 'dist/Praxeum-offline.html' : 'dist/index.html' })
       calls.push(url)

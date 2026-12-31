@@ -1,0 +1,315 @@
+import { $, icon } from './ui'
+import { dialog, modal } from './modal'
+import { openSearch } from '../brain/search'
+
+export const destinations: Record<
+  string,
+  { id: string; label: string; symbol: Parameters<typeof icon>[0] }
+> = {
+  q: { id: 'brain', label: 'Questions', symbol: 'Brain' },
+  m: { id: 'map/ancap', label: 'Argument map', symbol: 'Network' },
+  c: { id: 'critiques', label: 'Common critiques', symbol: 'MessageSquare' },
+  d: { id: 'debates', label: 'Guided debates', symbol: 'MessagesSquare' },
+  a: { id: 'studies', label: 'Argument studies', symbol: 'FileSearch' },
+  b: { id: 'books', label: 'Book index', symbol: 'BookOpen' },
+  l: { id: 'collection', label: 'Books & sources', symbol: 'LibraryBig' },
+  r: { id: 'library', label: 'Reading library', symbol: 'ScrollText' },
+  s: { id: 'simulators', label: 'Simulators', symbol: 'ChartSpline' },
+  p: { id: 'proofs', label: 'Lean proofs', symbol: 'CodeXml' },
+  e: { id: 'archive', label: 'Evidence', symbol: 'Landmark' },
+  v: { id: 'saved', label: 'Saved', symbol: 'Bookmark' },
+}
+export const keycaps = (keys: string) =>
+  keys
+    .split(' ')
+    .map((k) => '<kbd>' + k + '</kbd>')
+    .join('')
+const storageKey = 'praxeum.keyboard'
+let enabled = true
+try {
+  enabled = localStorage.getItem(storageKey) !== 'off'
+} catch {}
+const commands = [
+  ['j k', 'Next or previous item, or scroll'],
+  ['Enter l', 'Open the selected item'],
+  ['h', 'Return to the previous view'],
+  ['g g', 'Go to the top'],
+  ['G', 'Go to the end'],
+  ['Ctrl+D Ctrl+U', 'Half a page down or up'],
+  ['f', 'Follow a visible link by its letters'],
+  ['/', 'Search here'],
+  ['Ctrl+K', 'Search everything (⌘ K on Mac)'],
+  ['s', 'Save or unsave the selection'],
+  ['t', 'Translate · Přeložit'],
+  ['Esc', 'Cancel or leave a filter'],
+  ['?', 'Keyboard shortcuts'],
+]
+export function showKeys() {
+  const row = ([keys, label]: string[]) => `<div><dt>${keycaps(keys)}</dt><dd>${label}</dd></div>`
+  modal(
+    'keys',
+    'Keyboard shortcuts',
+    `<div class="key-guide">
+    <section><h3>Navigation</h3><dl>${commands.map(row).join('')}</dl></section>
+    <section><h3>Jump to</h3><dl>${Object.entries(destinations)
+      .map(([k, d]) => row(['g ' + k, d.label]))
+      .join('')}</dl></section>
+    </div><div class="key-settings"><label><input id="key-toggle" type="checkbox" ${enabled ? 'checked' : ''}> Vim shortcuts</label>
+    <button id="about-site">About Praxeum ${icon('ArrowRight', 15)}</button></div>`,
+  )
+  const check = $('#key-toggle') as HTMLInputElement
+  check.onchange = () => {
+    enabled = check.checked
+    document.body.classList.toggle('no-vim', !enabled)
+    try {
+      localStorage.setItem(storageKey, enabled ? 'on' : 'off')
+    } catch {}
+  }
+  $('#about-site').onclick = () => {
+    dialog.close()
+    $('#about').click()
+  }
+}
+
+const rowSelectors = [
+  '#question-list .question',
+  '.tag-index .question',
+  '#work-list .work-row > a',
+  '.study-result',
+  '#folio-list a',
+  '.archive-summary',
+  '.quick-critique > summary',
+  '.saved-notes a',
+  '.card-link',
+  '.guide-entry',
+  '.proof-row .read-link',
+  '.source-row .read-link',
+  '.map-link',
+  '.open-node',
+].join(',')
+const rows = () => Array.from(document.querySelectorAll<HTMLElement>(rowSelectors))
+function select(el: HTMLElement) {
+  el.focus({ preventScroll: true })
+  el.scrollIntoView({ block: 'nearest', inline: 'nearest', behavior: 'instant' })
+}
+function move(step: number) {
+  const list = rows()
+  if (!list.length) {
+    window.scrollBy(0, step * 70)
+    return
+  }
+  const index = list.indexOf(document.activeElement as HTMLElement)
+  let next = index + step
+  if (index < 0) {
+    const first = list.findIndex((el) => el.getBoundingClientRect().bottom > 0)
+    next = Math.max(first, 0) + Math.max(0, step - 1)
+  }
+  select(list[Math.max(0, Math.min(list.length - 1, next))])
+}
+
+let sequence = '',
+  timeout = 0
+let hints: { target: HTMLElement; tag: HTMLElement; code: string }[] = []
+let prefix = ''
+function clear() {
+  window.clearTimeout(timeout)
+  sequence = prefix = ''
+  for (const hint of hints) hint.tag.remove()
+  hints = []
+  document.getElementById('key-sequence')?.remove()
+}
+function pending(s: string) {
+  clear()
+  sequence = s
+  const badge = document.createElement('span')
+  badge.id = 'key-sequence'
+  badge.textContent = s
+  document.body.append(badge)
+  timeout = window.setTimeout(clear, 1400)
+}
+function links() {
+  clear()
+  const letters = 'asdfghjklqwertyuiopzxcvbnm'
+  const targets = Array.from(
+    document.querySelectorAll<HTMLElement>('header a[href^="#"], main a[href^="#"], main summary'),
+  )
+    .map((target) => ({ target, rect: target.getBoundingClientRect() }))
+    .filter(
+      ({ target, rect: r }) =>
+        r.width > 0 &&
+        r.height > 0 &&
+        r.top >= 0 &&
+        r.top < innerHeight - 12 &&
+        r.left >= 0 &&
+        r.left < innerWidth &&
+        target.checkVisibility?.() !== false,
+    )
+  for (const [i, { target, rect }] of targets.entries()) {
+    const code =
+      (targets.length > letters.length ? letters[Math.floor(i / letters.length)] : '') +
+      letters[i % letters.length]
+    const tag = document.createElement('span')
+    tag.className = 'link-hint'
+    tag.textContent = code
+    tag.style.left = Math.max(2, Math.min(innerWidth - 32, rect.left - 8)) + 'px'
+    tag.style.top = Math.max(2, rect.top - 4) + 'px'
+    tag.setAttribute('aria-hidden', 'true')
+    document.body.append(tag)
+    hints.push({ target, tag, code })
+  }
+}
+function follow(k: string) {
+  prefix += k
+  const hit = hints.find((x) => x.code === prefix)
+  if (hit) {
+    clear()
+    hit.target.focus({ preventScroll: true })
+    hit.target.click()
+    return
+  }
+  const next = hints.filter((x) => x.code.startsWith(prefix))
+  if (!next.length) return clear()
+  for (const h of hints) h.tag.hidden = !h.code.startsWith(prefix)
+}
+function save() {
+  const active = document.activeElement
+  const row = active?.closest('.card,.work-row,.study-result,.saved-notes > div')
+  const control =
+    row?.querySelector<HTMLElement>('[data-save]') ??
+    document.querySelector<HTMLElement>(
+      '.brain-crumb .save,.crumb .save,.edition-grid .save,.study-page .save',
+    )
+  if (control) control.click()
+  else if (active?.matches('.question,.study-result')) {
+    const id = active.getAttribute('href')?.slice(1)
+    if (id) void import('../library/saved').then(({ changeSaved }) => changeSaved(id))
+  }
+}
+
+// Only revisit history created inside this instance. Never send a reader to
+// a previous site when they press h on a direct link.
+let depth = 0
+const session = String(performance.timeOrigin)
+const remember = () => history.replaceState({ ...history.state, praxeum: session, depth }, '')
+export function restorePosition() {
+  const state = history.state
+  if (state?.praxeum !== session || !state.fromLink) {
+    window.scrollTo(0, 0)
+    return
+  }
+  const link = document.querySelector<HTMLElement>(
+    'main a[href="' + CSS.escape(state.fromLink) + '"]',
+  )
+  window.scrollTo(0, state.top)
+  if (link?.checkVisibility?.() !== false) link?.focus({ preventScroll: true })
+}
+export function installKeys() {
+  remember()
+  // Keep the source row and offset in the current history entry. Coming back
+  // from a long reading should resume browsing where the reader left off.
+  document.addEventListener('click', (event) => {
+    const a = (event.target as Element).closest<HTMLAnchorElement>('main a[href^="#"]')
+    if (
+      a &&
+      !event.defaultPrevented &&
+      !event.metaKey &&
+      !event.ctrlKey &&
+      !event.shiftKey &&
+      a.hash !== location.hash
+    )
+      history.replaceState({ ...history.state, fromLink: a.getAttribute('href'), top: scrollY }, '')
+  })
+  document.body.classList.toggle('no-vim', !enabled)
+  window.addEventListener('hashchange', () => {
+    clear()
+    if (history.state?.praxeum === session) depth = history.state.depth
+    else {
+      depth++
+      remember()
+    }
+  })
+  for (const event of ['pointerdown', 'blur', 'resize', 'scroll'])
+    window.addEventListener(event, clear, { passive: true })
+  document.addEventListener('keydown', (event) => {
+    if (event.defaultPrevented || event.isComposing || event.altKey || dialog.open) return
+    const el = event.target as HTMLElement
+    const k = event.key
+    const ctrl = event.ctrlKey || event.metaKey
+    if (location.hash.startsWith('#studio')) return
+    const filter = el instanceof HTMLInputElement && el.type === 'search'
+    if (
+      !filter &&
+      el.closest('textarea,input,select,[contenteditable],[role=textbox],[role=slider]')
+    ) {
+      clear()
+      return
+    }
+    if (ctrl && k.toLowerCase() === 'k') {
+      event.preventDefault()
+      clear()
+      openSearch()
+      return
+    }
+    if (filter) {
+      clear()
+      if (k === 'Escape' && enabled) {
+        event.preventDefault()
+        el.blur()
+      }
+      return
+    }
+    if (!enabled) return
+    if (ctrl) {
+      if (event.ctrlKey && !event.metaKey && !event.shiftKey && (k === 'd' || k === 'u')) {
+        event.preventDefault()
+        clear()
+        window.scrollBy(0, innerHeight * (k === 'd' ? 0.5 : -0.5))
+      }
+      return
+    }
+    if (['Shift', 'Alt', 'Control', 'Meta'].includes(k)) return
+    if (k === 'Escape') {
+      clear()
+      return
+    }
+    if (hints.length) {
+      event.preventDefault()
+      follow(k)
+      return
+    }
+    const previous = sequence
+    clear()
+    if (previous === 'g' && destinations[k]) {
+      event.preventDefault()
+      const current = location.hash.match(/^#note\/([a-z0-9-]+)$/)
+      location.hash = k === 'm' && current ? 'map/' + current[1] : destinations[k].id
+      return
+    }
+    if (previous === 'g' && k !== 'g') return
+    const times = Number(previous) || 1
+    if (/^[1-9]$/.test(k) || (previous && k === '0')) pending((previous + k).slice(-3))
+    else if (k === 'g' && previous !== 'g') pending('g')
+    else if (k === 'G' || k === 'g') {
+      const list = rows()
+      if (list.length) select(k === 'G' ? list[list.length - 1] : list[0])
+      window.scrollTo(0, k === 'G' ? document.body.scrollHeight : 0)
+    } else if (k === 'j' || k === 'k') move(times * (k === 'j' ? 1 : -1))
+    else if (k === 'h' && !event.repeat) {
+      if (depth > 0) history.back()
+      else location.hash = 'brain'
+    } else if (k === 'l' && !event.repeat) {
+      if (el.matches(rowSelectors)) el.click()
+    } else if (k === 'f' && !event.repeat) links()
+    else if (k === 's' && !event.repeat) save()
+    else if (k === 't' && !event.repeat) $('#translate').click()
+    else if (k === '?') showKeys()
+    else if (k === '/') {
+      const local = document.querySelector<HTMLInputElement>('#query,#archive-query')
+      if (local) {
+        local.focus()
+        local.select()
+      } else openSearch()
+    } else return
+    event.preventDefault()
+  })
+}

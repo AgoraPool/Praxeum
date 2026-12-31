@@ -1,0 +1,83 @@
+import { workEntries } from '../collection/search'
+import { questions } from '../translation/questions'
+import { shortAnswers } from '../translation/short'
+import { studySearch } from '../studies/view'
+import { critiqueById, notes, evidence, noteFields } from './data'
+import { articles, catalog, entryUrl, refreshCatalog } from '../library/catalog'
+import { bookRows, bookName } from './bookData'
+import { debates } from './debates'
+
+export function entries() {
+  refreshCatalog()
+  return [
+    {
+      title: 'Common critiques',
+      url: '#critiques',
+      kind: 'Index',
+      tags: 'FAQ criticism critiques common objections counterarguments',
+      body: 'Browse objections and replies',
+    },
+    {
+      title: 'Book index',
+      url: '#books',
+      kind: 'Index',
+      tags: 'book books index urza rothbard anthology anarchokapitalismus faq',
+      body: 'Search both books',
+    },
+    {
+      title: 'Argument studies',
+      url: '#studies',
+      kind: 'Index',
+      tags: 'research advanced studies proofs academic',
+      body: 'Read the detailed case and the critique',
+    },
+    {
+      title: 'Books & sources',
+      url: '#collection',
+      kind: 'Index',
+      tags: 'Czech English bilingual library knihovna česky knihy prameny',
+      body: 'Browse the collection',
+    },
+    ...notes.map((n) => ({
+      title: n.title,
+      url: '#note/' + n.id,
+      kind: 'Note',
+      tags: [n.id, questions[n.id], ...n.tags, n.topic, critiqueById.get(n.id)?.prompt].join(' '),
+      body: [...noteFields(n), shortAnswers[n.id]].join(' '),
+    })),
+    ...debates.map((d) => ({
+      title: d.title,
+      url: '#debate/' + d.id,
+      kind: 'Debate',
+      tags: ['guided debates', d.id, d.level, ...d.cases.map((c) => c.label)].join(' '),
+      body: d.summary,
+    })),
+    ...catalog.map((c) => ({
+      title: c.title,
+      url: entryUrl(c),
+      kind: c.kind,
+      tags: c.tags.join(' '),
+      body: [
+        c.summary,
+        ...(articles.find((a) => a.id === c.id)?.sources.map((s) => s.title + ' ' + s.author) ??
+          []),
+      ].join(' '),
+    })),
+    ...evidence.map((r) => ({
+      title: r.title,
+      url: '#archive/' + r.id,
+      kind: r.kind,
+      tags: [r.author, r.year, r.kind, ...r.notes].join(' '),
+      body: r.finding,
+    })),
+    ...workEntries,
+    ...studySearch,
+    ...bookRows.map((r) => ({
+      title: r.title + ' · ' + (r.id.startsWith('R') ? 'Rothbard' : 'Urza'),
+      url: '#books/' + r.id,
+      kind: 'Book',
+      tags: [r.original, bookName(r.id), r.locator].join(' '),
+      body: r.argument + ' ' + r.examination,
+    })),
+  ]
+}
