@@ -39,7 +39,7 @@ export function topicIndex(topic: string) {
     (n) => n.topic === topic || n.tags.some((t) => t.toLowerCase() === topic.toLowerCase()),
   )
   $('#main').innerHTML = `<div class="wrap cortex tag-index">
-    <a class="up-link" href="#brain">${icon('ArrowLeft', 15)} All questions</a><h1>#${esc(topic)}</h1>
+    <a class="up-link" href="#brain/questions">${icon('ArrowLeft', 15)} All questions</a><h1>#${esc(topic)}</h1>
     <div>${rows.length ? list(rows) : 'No matching tag.'}</div>
     <h2>Related tags</h2><div class="node-tags">${[
       ...new Set(rows.flatMap((n) => [n.topic, ...n.tags])),
@@ -67,7 +67,7 @@ function next(n: Note) {
 }
 export function missingQuestion() {
   $('#main').innerHTML =
-    `<div class="wrap cortex tag-index question-unavailable"><a class="up-link" href="#brain">${icon('ArrowLeft', 15)} All questions</a><h1>Question unavailable</h1><p>The linked article may have been withdrawn or may still be loading. If the question arrives from Nostr, it will appear here.</p><span data-nostr-status></span></div>`
+    `<div class="wrap cortex tag-index question-unavailable"><a class="up-link" href="#brain/questions">${icon('ArrowLeft', 15)} All questions</a><h1>Question unavailable</h1><p>The linked article may have been withdrawn or may still be loading. If the question arrives from Nostr, it will appear here.</p><span data-nostr-status></span></div>`
 }
 export function showNote(n: Note) {
   const critique = critiqueById.get(n.id)
@@ -134,7 +134,7 @@ export function showMap(n: Note) {
     ${rows.map((m) => `<a class="map-link" href="#map/${m.id}">${esc(m.title)}</a>`).join('') || '<p>No incoming links yet.</p>'}
   </div>`
   $('#main').innerHTML = `<div class="wrap cortex map-page">
-    <a class="up-link" href="#brain">${icon('ArrowLeft', 15)} All questions</a>
+    <a class="up-link" href="#brain/questions">${icon('ArrowLeft', 15)} All questions</a>
     <div class="brain-heading"><h1>Argument map</h1><button id="map-find">${icon('Search', 16)} Find a question</button></div>
     <p>Select any connected question to trace its links. Open the center note to examine the objection and reply.</p>
     <section class="map-view"><svg aria-hidden="true" id="wires"></svg>${branch(prev, 'Backlinks')}

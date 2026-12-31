@@ -10,10 +10,6 @@
   min-height: 100vh;
   background: var(--paper);
 }
-.in-brain #site-header {
-  background: var(--paper);
-  border-bottom: 1px solid var(--line);
-}
 .cortex {
   --chalk: var(--ink);
   --quiet: var(--muted);

@@ -83,7 +83,7 @@ export function bookIndex(id?: string) {
   let collection = collections.find((c) => c.key === (id === 'faq' ? 'faq' : 'all'))!
   let active = requested || collection.rows[0]
   $('#main').innerHTML = `<div class="wrap cortex book-index">
-    <a class="up-link" href="#brain">${icon('ArrowLeft', 15)} All questions</a>
+    <a class="up-link" href="#brain/questions">${icon('ArrowLeft', 15)} All questions</a>
     <div class="folio-heading"><h1>The book <em>index</em></h1>
       <p>Follow a passage from Urza or Rothbard to its argument, the strongest objection and the evidence behind the reply.</p></div>
     <div class="folio-tools">

@@ -2,9 +2,17 @@ import './style.css'
 import './library/library.css'
 import './brain/brain.css'
 import './shell.css'
+import './entrance.css'
 import { $, brand, icon } from './shared/ui'
 import { dialog, modal } from './shared/modal'
-import { installKeys, restorePosition, showKeys } from './shared/keys'
+import {
+  destinationLink,
+  destinations,
+  installKeys,
+  keycaps,
+  restorePosition,
+  showKeys,
+} from './shared/keys'
 import { openSearch, loadIndex } from './brain/search'
 import { brainHome } from './brain/home'
 import { syncArticleNotes } from './brain/data'
@@ -17,14 +25,45 @@ const main = $('#main')
 const nav = ['brain', 'simulators', 'proofs', 'archive', 'library'] as const
 const labels = ['Brain', 'Simulators', 'Lean proofs', 'Evidence', 'Library']
 let current = ''
-function header() {
+function navigation() {
+  const links = Object.keys(destinations).map(destinationLink).join('')
+  modal(
+    'navigation',
+    'Explore',
+    `<nav aria-label="Main">${links}</nav>
+    <button class="menu-keys">${icon('Keyboard')} Keyboard shortcuts ${keycaps('?')}</button>`,
+  )
+  const menu = $('.navigation-modal nav')
+  dialog.addEventListener('close', () => menu.remove(), { once: true })
+  menu.onclick = (event) => {
+    if ((event.target as Element).closest('a')) dialog.close()
+  }
+  $('.menu-keys').onclick = () => {
+    dialog.close()
+    showKeys()
+  }
+}
+function header(index: boolean) {
+  const sections = `<nav aria-label="Main">${nav.map((s, i) => `<a ${current === s ? 'aria-current="page"' : ''} href="#${s}">${labels[i]}</a>`).join('')}</nav>`
   $('#site-header').innerHTML = `<div class="wrap bar">
     <a class="wordmark" href="#brain" aria-label="Praxeum home">${brand}</a>
-    <nav aria-label="Main">${nav.map((s, i) => `<a ${current === s ? 'aria-current="page"' : ''} href="#${s}">${labels[i]}</a>`).join('')}</nav>
-    <div class="actions"><button id="quick-find" aria-label="Search Praxeum" title="Search (Ctrl K)">${icon('Search', 19)}</button><button id="translate" title="Translate · Přeložit" aria-label="Translate · Přeložit">${icon('Languages', 20)}<span>EN ↔ CS</span></button><a class="saved-link" aria-label="Saved" title="Saved · g v" href="#saved" ${current === 'saved' ? 'aria-current="page"' : ''}>${icon('Bookmark', 18)}</a>
-    <button id="shortcuts" aria-label="Keyboard shortcuts" title="Keyboard shortcuts · ?">${icon('Keyboard', 19)}</button><button id="about" aria-label="About Praxeum" title="About Praxeum">${icon('CircleHelp', 20)}</button></div></div>`
-  $('#shortcuts').onclick = showKeys
-  $('#quick-find').onclick = () => openSearch()
+    ${index ? '' : sections}
+    <div class="actions">
+      ${index ? '' : `<button id="quick-find" aria-label="Search Praxeum" title="Search (Ctrl K)">${icon('Search', 19)}</button>`}
+      <button id="translate" title="Translate · Přeložit" aria-label="Translate · Přeložit">${icon('Languages', 20)}</button>
+      <a class="saved-link" aria-label="Saved" title="Saved · g v" href="#saved" ${current === 'saved' ? 'aria-current="page"' : ''}>${icon('Bookmark', 18)}</a>
+      ${
+        index
+          ? '<button id="navigation" aria-label="Open menu" aria-haspopup="dialog" title="Menu"><svg width="24" height="20" viewBox="0 0 24 20" aria-hidden="true"><path stroke="currentColor" stroke-width="1.5" d="M1 6h22M1 14h22"/></svg></button>'
+          : `<button id="shortcuts" aria-label="Keyboard shortcuts" title="Keyboard shortcuts · ?">${icon('Keyboard', 19)}</button>`
+      }
+      <button id="about" hidden>About Praxeum</button>
+    </div></div>`
+  if (index) $('#navigation').onclick = navigation
+  else {
+    $('#shortcuts').onclick = showKeys
+    $('#quick-find').onclick = () => openSearch()
+  }
   $('#translate').onclick = openTranslate
   $('#about').onclick = () =>
     modal(
@@ -39,7 +78,7 @@ function header() {
     <h3>Translate a passage</h3><p>Choose the language icon to translate a reading or paste text. Translation runs locally. The first use may fetch the selected language pack from Mozilla. The catalog has bilingual guides built in.</p>
     <h3>Follow an objection</h3><p>Open a note, choose a follow-up question or explore the map. A backlink shows where a question came up elsewhere. Use Ctrl K or ⌘ K for search. The Evidence archive connects historical records and research to specific arguments.</p><h3>A library of arguments</h3><p>Praxeum explores Austrian economics and libertarian ideas, including anarcho-capitalism. Authors within these traditions disagree. Each reading separates its case from the evidence and objections a reader can use to test it.</p>
     <h3>Read an argument study</h3><p>Choose Argument studies to find a passage in Urza or Rothbard and follow its challenge, reply and sources. Filter by subject or show only cases with a checked Lean theorem.</p>
-    <h3>Examine a critique</h3><p>Choose Critiques on the Brain homepage to look up objections in everyday language. Each question offers a short answer, a stronger formulation, a way to test it and a reading with sources.</p><h3>Try a guided debate</h3><p>Choose a case from the Brain homepage. Test several answers and follow the evidence behind each one. The app remembers your choices locally when storage is available. A shared link includes only the case.</p>
+    <h3>Examine a critique</h3><p>Choose Common critiques from the homepage menu to look up objections in everyday language. Each question offers a short answer, a stronger formulation, a way to test it and a reading with sources.</p><h3>Try a guided debate</h3><p>Choose Guided debates from the homepage menu. Test several answers and follow the evidence behind each one. The app remembers your choices locally when storage is available. A shared link includes only the case.</p>
     <h3>Find a question</h3><p>Press / to search by topic, author, or question. Try “roads”, “intellectual property”, “Walmart”, or “Cybersyn”. Filter by level or format. Save items with the bookmark icon. Your selections stay in this browser when local storage is available.</p>
     <h3>Read the sources</h3><p>Numbered citations point to the source notes below each reading. Articles are original educational syntheses. The paper format gives a longer research discussion. None of the site's own readings has been peer reviewed.</p>
     <h3>Read and comment on Nostr</h3><p>The library checks its configured relay for signed articles and public comments. Open a signed article’s byline to inspect its author and address. A NIP-07 browser extension can sign a comment with your account. The bundled readings and models work offline.</p>
@@ -74,10 +113,9 @@ function render() {
             ? route
             : 'brain'
   document.body.classList.toggle('in-brain', current === 'brain')
-  header()
-
   const index = !route || route === 'brain'
   document.body.classList.toggle('at-home', index)
+  header(index)
   const show = () => {
     if (version !== generation) return
     main.removeAttribute('aria-busy')
@@ -100,7 +138,7 @@ function render() {
       if (version !== generation) return
       main.removeAttribute('aria-busy')
       main.innerHTML =
-        '<div class="wrap load-failed"><h1>This page could not load</h1><a href="#brain">Back to questions</a> <button id="retry">Reload</button></div>'
+        '<div class="wrap load-failed"><h1>This page could not load</h1><a href="#brain/questions">Back to questions</a> <button id="retry">Reload</button></div>'
       $('#retry').onclick = () => location.reload()
     },
   )
@@ -108,6 +146,10 @@ function render() {
 window.addEventListener('nostr-content', (event) => {
   if ((event as CustomEvent<boolean>).detail && document.body.classList.contains('at-home')) home()
 })
+$('.skip').onclick = (event) => {
+  event.preventDefault()
+  main.focus()
+}
 installKeys()
 document.addEventListener('pointerover', (event) => {
   if ((event.target as Element).closest('#brain-find,#quick-find')) void loadIndex().catch(() => {})

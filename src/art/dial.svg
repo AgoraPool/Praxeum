@@ -1,0 +1,12 @@
+<svg viewBox="-310 -205 620 410" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <g stroke="#e6b151">
+    <circle r="180" stroke-width=".65" opacity=".27"/>
+    <circle r="185" stroke-width="4" stroke-dasharray=".65 3.386" opacity=".5"/>
+    <circle r="189" stroke-width="11" stroke-dasharray=".8 32.187" opacity=".44"/>
+    <path opacity=".5" stroke-width=".75" d="M0 -205V-162M-241 0H-183M241 0H183"/>
+  </g>
+  <g fill="#e6b151">
+    <path d="M0 -198L3 -189L0 -180L-3 -189Z"/>
+    <path d="M-231 0l-4 -1 -1 -4 -1 4 -4 1 4 1 1 4 1 -4Z M231 0l4 -1 1 -4 1 4 4 1 -4 1 -1 4 -1 -4Z"/>
+  </g>
+</svg>

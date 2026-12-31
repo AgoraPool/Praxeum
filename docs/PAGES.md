@@ -10,7 +10,7 @@ npm run build:pages
 npm run test:pages
 ```
 
-Serve the **contents of `dist/site/`**. Keep the hashed files in `assets/` next to `index.html`. The app uses relative paths and fragment links, so it works on a custom domain and on GitHub Pages at `/AncapBrain/`. For a local check, run `python3 -m http.server 3000 --directory dist/site` and open [the questions](http://localhost:3000/#brain). Any static host with HTTPS works. Hash routes require no rewrite rules or custom 404 page.
+Serve the **contents of `dist/site/`**. Keep the hashed files in `assets/` next to `index.html`. The app uses relative paths and fragment links, so it works on a custom domain and on GitHub Pages at `/AncapBrain/`. For a local check, run `python3 -m http.server 3000 --directory dist/site` and open [the homepage](http://localhost:3000/#brain) or [the question index](http://localhost:3000/#brain/questions). Any static host with HTTPS works. Hash routes require no rewrite rules or custom 404 page.
 
 The optional [workflow template](pages.yml) runs only on manual dispatch. To enable it in GitHub, put it at `.github/workflows/pages.yml` in the default branch. Select **GitHub Actions** in **Settings → Pages → Build and deployment**. From **Actions → Publish Praxeum**, run the workflow for the desired revision. It tests and uploads only the static site. Publishing makes everything in that artifact public, including the bundled texts. No signing key or Nostr account is needed.
 

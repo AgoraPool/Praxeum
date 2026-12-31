@@ -4,7 +4,7 @@ import { critiqueTopics, findNote, notes } from './data'
 import { debates } from './debates'
 import { count, resume } from './progress'
 import { openSearch } from './search'
-import { destinations, keycaps, showKeys } from '../shared/keys'
+import { destinationLink, destinations, keycaps, showKeys } from '../shared/keys'
 
 const groups = [
   [
@@ -116,12 +116,7 @@ function indexList() {
 function explore() {
   const continuing = debates.filter((d) => count(d) && count(d) < d.cases.length)
   return `<div class="hero-links guide-feature">
-    ${['m', 'c', 'd', 'a', 'b', 'l']
-      .map((k) => {
-        const { id, label, symbol } = destinations[k]
-        return `<a class="${k === 'a' ? 'study-banner' : ''}" href="#${id}">${icon(symbol, 18)}${label}<span aria-hidden="true">${keycaps('g ' + k)}</span></a>`
-      })
-      .join('')}
+    ${['m', 'c', 'd', 'a', 'b', 'l'].map(destinationLink).join('')}
     </div>
     ${continuing.length ? `<h3>Continue a debate</h3>${continuing.map((d) => `<a href="${resume(d)}" class="debate-row">${esc(d.title)} ${icon('ArrowRight', 16)}</a>`).join('')}` : ''}
     <button class="home-shortcuts">${icon('Keyboard', 18)} Keyboard shortcuts ${keycaps('?')}</button>`
@@ -129,17 +124,20 @@ function explore() {
 export function brainHome() {
   if (chosen > groups.length && !fromArticles().length) chosen = 0
   $('#main').innerHTML = `<div class="home wrap">
-    <section class="frontispiece">
-      <div>
-        <h1>The Ancap <em>Brain</em></h1>
-        <p>Explore anarcho-capitalism, one question at a time.</p>
-        <button id="brain-find">${icon('Search', 20)}<span>Search questions, books and research…</span>${keycaps('/')}</button>
-      </div>
-      <a href="#map/ancap" class="front-art" aria-label="Explore the argument map"></a>
+    <section class="frontispiece" aria-labelledby="brain-title">
+      <div class="front-art" aria-hidden="true"></div>
+      <h1 id="brain-title">The Ancap <em>Brain</em></h1>
+      <button id="brain-find" aria-label="Search the Brain" aria-haspopup="dialog">${icon('Search', 21)}<span>Search the Brain…</span>${keycaps('/')}</button>
+      <nav class="entry-links" aria-label="Explore">
+        <a href="#${destinations.q.id}">Questions</a>
+        <a href="#map/ancap">Argument map</a>
+        <a href="#library">Library</a>
+      </nav>
+      <a class="scroll-cue" aria-label="Browse questions" href="#${destinations.q.id}">${icon('ChevronDown', 20)}</a>
     </section>
     <div class="home-body">
       <section>
-        <div class="questions-head"><h2>Questions <span id="question-count" aria-live="polite"></span></h2>
+        <div class="questions-head"><h2 id="${destinations.q.id}" tabindex="-1">Questions <span id="question-count" aria-live="polite"></span></h2>
           <div class="pickers"><label><select id="brain-group" aria-label="Question topic">${['All topics', ...groups.map((g) => g[0]), ...(fromArticles().length ? ['From articles'] : [])].map((s, i) => `<option value="${i}">${s}</option>`).join('')}</select>${icon('ChevronDown', 15)}</label>
           <label><select id="brain-level" aria-label="Question level"><option value="">All levels</option>${levels.map((l) => `<option>${l}</option>`).join('')}</select>${icon('ChevronDown', 15)}</label></div>
         </div>

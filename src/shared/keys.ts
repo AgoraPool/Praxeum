@@ -6,7 +6,7 @@ export const destinations: Record<
   string,
   { id: string; label: string; symbol: Parameters<typeof icon>[0] }
 > = {
-  q: { id: 'brain', label: 'Questions', symbol: 'Brain' },
+  q: { id: 'brain/questions', label: 'Questions', symbol: 'Brain' },
   m: { id: 'map/ancap', label: 'Argument map', symbol: 'Network' },
   c: { id: 'critiques', label: 'Common critiques', symbol: 'MessageSquare' },
   d: { id: 'debates', label: 'Guided debates', symbol: 'MessagesSquare' },
@@ -24,6 +24,10 @@ export const keycaps = (keys: string) =>
     .split(' ')
     .map((k) => '<kbd>' + k + '</kbd>')
     .join('')
+export function destinationLink(key: string) {
+  const { id, label, symbol } = destinations[key]
+  return `<a${key === 'a' ? ' class="study-banner"' : ''} href="#${id}">${icon(symbol)}${label}<span aria-hidden="true">${keycaps('g ' + key)}</span></a>`
+}
 const storageKey = 'praxeum.keyboard'
 let enabled = true
 try {
@@ -92,6 +96,11 @@ function select(el: HTMLElement) {
   el.focus({ preventScroll: true })
   el.scrollIntoView({ block: 'nearest', inline: 'nearest', behavior: 'instant' })
 }
+function showQuestions() {
+  const heading = document.getElementById(destinations.q.id)
+  heading?.focus({ preventScroll: true })
+  heading?.scrollIntoView({ block: 'start' })
+}
 function move(step: number) {
   const list = rows()
   if (!list.length) {
@@ -101,6 +110,11 @@ function move(step: number) {
   const index = list.indexOf(document.activeElement as HTMLElement)
   let next = index + step
   if (index < 0) {
+    if (
+      list[0].matches('#question-list .question') &&
+      list[0].getBoundingClientRect().top >= innerHeight
+    )
+      showQuestions()
     const first = list.findIndex((el) => el.getBoundingClientRect().bottom > 0)
     next = Math.max(first, 0) + Math.max(0, step - 1)
   }
@@ -124,14 +138,35 @@ function pending(s: string) {
   const badge = document.createElement('span')
   badge.id = 'key-sequence'
   badge.textContent = s
-  document.body.append(badge)
+  ;(dialog.open ? dialog : document.body).append(badge)
   timeout = window.setTimeout(clear, 1400)
+}
+// In the menu, j/k and the displayed g shortcuts act only on menu entries.
+function navigateMenu(event: KeyboardEvent) {
+  const k = event.key
+  const previous = sequence
+  clear()
+  const links = Array.from(dialog.querySelectorAll<HTMLElement>('nav a, .menu-keys'))
+  const index = links.indexOf(document.activeElement as HTMLElement)
+  if (previous === 'g' && destinations[k]) {
+    links.find((a) => a.getAttribute('href') === '#' + destinations[k].id)?.click()
+  } else if (k === 'g' && previous !== 'g') pending(k)
+  else if (k === 'g' || k === 'G') select(k === 'g' ? links[0] : links[links.length - 1])
+  else if (k === 'j' || k === 'k') {
+    const next = index + (k === 'j' ? 1 : -1)
+    select(links[Math.max(0, Math.min(links.length - 1, next))])
+  } else if (k === 'l' && index >= 0) links[index].click()
+  else if (k === '?') $('.menu-keys').click()
+  else return
+  event.preventDefault()
 }
 function links() {
   clear()
   const letters = 'asdfghjklqwertyuiopzxcvbnm'
   const targets = Array.from(
-    document.querySelectorAll<HTMLElement>('header a[href^="#"], main a[href^="#"], main summary'),
+    document.querySelectorAll<HTMLElement>(
+      'header a[href^="#"], main a[href^="#"], main summary, #navigation, #brain-find',
+    ),
   )
     .map((target) => ({ target, rect: target.getBoundingClientRect() }))
     .filter(
@@ -194,6 +229,7 @@ const remember = () => history.replaceState({ ...history.state, praxeum: session
 export function restorePosition() {
   const state = history.state
   if (state?.praxeum !== session || !state.fromLink) {
+    if (location.hash === '#' + destinations.q.id) return showQuestions()
     window.scrollTo(0, 0)
     return
   }
@@ -230,11 +266,16 @@ export function installKeys() {
   })
   for (const event of ['pointerdown', 'blur', 'resize', 'scroll'])
     window.addEventListener(event, clear, { passive: true })
+  dialog.addEventListener('close', clear)
   document.addEventListener('keydown', (event) => {
-    if (event.defaultPrevented || event.isComposing || event.altKey || dialog.open) return
+    if (event.defaultPrevented || event.isComposing || event.altKey) return
     const el = event.target as HTMLElement
     const k = event.key
     const ctrl = event.ctrlKey || event.metaKey
+    if (dialog.open) {
+      if (enabled && !ctrl && dialog.matches('.navigation-modal')) navigateMenu(event)
+      return
+    }
     if (location.hash.startsWith('#studio')) return
     const filter = el instanceof HTMLInputElement && el.type === 'search'
     if (
@@ -281,6 +322,7 @@ export function installKeys() {
     clear()
     if (previous === 'g' && destinations[k]) {
       event.preventDefault()
+      if (k === 'q' && location.hash === '#' + destinations.q.id) return showQuestions()
       const current = location.hash.match(/^#note\/([a-z0-9-]+)$/)
       location.hash = k === 'm' && current ? 'map/' + current[1] : destinations[k].id
       return
@@ -291,7 +333,9 @@ export function installKeys() {
     else if (k === 'g' && previous !== 'g') pending('g')
     else if (k === 'G' || k === 'g') {
       const list = rows()
-      if (list.length) select(k === 'G' ? list[list.length - 1] : list[0])
+      const search = document.getElementById('brain-find')
+      if (k === 'g' && search) search.focus({ preventScroll: true })
+      else if (list.length) select(k === 'G' ? list[list.length - 1] : list[0])
       window.scrollTo(0, k === 'G' ? document.body.scrollHeight : 0)
     } else if (k === 'j' || k === 'k') move(times * (k === 'j' ? 1 : -1))
     else if (k === 'h' && !event.repeat) {

@@ -53,15 +53,6 @@
 #site-header .actions :is(button, a):hover {
   background: #ffffff0d;
 }
-#site-header .actions #translate span {
-  display: none;
-}
-#site-header .actions #about {
-  display: none;
-}
-#site-header .actions #shortcuts {
-  display: inline-flex;
-}
 #site-header .actions svg {
   width: 19px;
   height: 19px;
@@ -88,105 +79,36 @@
   margin-left: 18px;
   text-decoration: underline;
 }
-body.at-home,
 body #site-header {
-  background: #faf9f5;
-  color: #201f1b;
-}
-body #site-header {
-  border-bottom: 1px solid var(--line);
+  background: #10100f;
+  border-bottom: 1px solid #373329;
+  color: #f7f3e8;
 }
 body #site-header .actions,
 body #site-header nav a {
-  color: #4a4944;
-}
-body #site-header .actions :is(button, a):hover {
-  background: #eae7dd;
+  color: #d3cec3;
 }
 body #site-header nav a[aria-current] {
-  color: #1e1e1b;
-  font-weight: 650;
+  font-weight: 620;
 }
 body #site-header nav a[aria-current]:after {
-  background: #b88a30;
+  background: #e5ba60;
 }
-body #site-header .wordmark svg {
-  color: #ae791d;
-}
+body #site-header .wordmark svg,
+body #site-header nav a[aria-current],
+body #site-header .actions a[aria-current],
 body #site-header a:hover,
 body #site-header button:hover {
-  color: #905c08;
+  color: #f4c664;
 }
 .home {
-  --accent: #91620e;
-  --rule: #dedbd1;
-  --quiet: #706d64;
-  --gold: var(--accent);
+  --accent: #f2c56a;
+  --rule: #373328;
+  --quiet: #b4ad9e;
   padding-bottom: 45px;
 }
-.frontispiece {
-  display: grid;
-  grid-template-columns: 1.28fr 1fr;
-  gap: 5%;
-  align-items: center;
-  padding: 31px 0 35px;
-  border-bottom: 1px solid var(--rule);
-}
-.frontispiece h1 {
-  font: 520 clamp(58px, 5.75vw, 82px) / 1.07 var(--serif);
-  font-variation-settings: 'opsz' 42;
-  letter-spacing: -0.054em;
-  text-wrap: nowrap;
-}
-.frontispiece h1 em {
-  font-weight: 490;
-  color: #9e711f;
-  letter-spacing: -0.06em;
-}
-.frontispiece p {
-  font: 400 clamp(15px, 1.26vw, 17px) / 1.5 var(--sans);
-  letter-spacing: -0.25px;
-  color: #625f56;
-  margin: 13px 0 26px;
-}
-.front-art {
-  width: 100%;
-  height: clamp(228px, 20.5vw, 284px);
-  background: url('./art/web/brain.webp') center/contain no-repeat;
-  mix-blend-mode: multiply;
-  filter: invert(1) hue-rotate(180deg) saturate(0.78) contrast(1.04);
-}
-#brain-find {
-  background: var(--white);
-  width: min(100%, 538px);
-  height: 54px;
-  padding: 0 16px 0 18px;
-  font-size: 15px;
-  letter-spacing: -0.1px;
-  justify-content: start;
-  gap: 13px;
-  color: #79766b;
-  border: 1px solid #d5d1c4;
-  border-radius: 8px;
-  box-shadow:
-    0 2px 3px #33250005,
-    0 5px 16px #392a0605;
-}
-#brain-find svg {
-  color: #5a574f;
-}
-#brain-find:hover {
-  border-color: #b4a57f;
-  color: #37362d;
-}
-#brain-find kbd {
-  margin-left: auto;
-  color: #69665b;
-  font-size: 14px;
-  min-width: 24px;
-  height: 25px;
-}
 .home kbd,
+.navigation-modal kbd,
 .key-guide kbd {
   font:
     500 12px/1 ui-monospace,
@@ -205,7 +127,8 @@ body #site-header button:hover {
   display: grid;
   grid-template-columns: minmax(0, 2.2fr) minmax(255px, 1fr);
   gap: clamp(48px, 6.6vw, 102px);
-  padding-top: 34px;
+  padding-top: 44px;
+  border-top: 1px solid var(--rule);
 }
 .questions-head,
 .directory h2 {
@@ -242,7 +165,7 @@ body #site-header button:hover {
 .pickers select {
   border: 0;
   appearance: none;
-  color: #514f49;
+  color: #d3cbbb;
   background: none;
   font: 500 13px/1.5 var(--sans);
   padding: 8px 21px 8px 2px;
@@ -265,7 +188,7 @@ body #site-header button:hover {
   font:
     400 12px/1 ui-monospace,
     monospace;
-  color: #898475;
+  color: #b79a61;
   letter-spacing: 0.2px;
 }
 .home .question strong {
@@ -274,12 +197,12 @@ body #site-header button:hover {
 }
 .home .question small {
   display: block;
-  color: #736f64;
+  color: var(--quiet);
   font-size: 12px;
   min-width: 73px;
 }
 .home .question > svg {
-  color: #908c7e;
+  color: #ab9467;
   margin-left: 0;
 }
 .home .question:is(:hover, :focus-visible) :is(span, svg, strong) {
@@ -302,7 +225,7 @@ body #site-header button:hover {
   min-height: 48px;
 }
 .directory svg {
-  color: #986d24;
+  color: var(--accent);
 }
 .directory a > span {
   display: flex;
@@ -321,7 +244,7 @@ body #site-header button:hover {
   margin-top: 8px;
   font-size: 13px;
   font-weight: 440;
-  color: #6b675e;
+  color: var(--quiet);
   width: 100%;
 }
 .home-shortcuts svg {
@@ -330,7 +253,7 @@ body #site-header button:hover {
 .home-shortcuts kbd {
   margin-left: auto;
 }
-.no-vim .home kbd {
+.no-vim :is(.home, .navigation-modal) kbd {
   display: none;
 }
 .no-matches button {
@@ -418,16 +341,6 @@ body #site-header button:hover {
   .home-body {
     gap: 40px;
   }
-  .frontispiece {
-    grid-template-columns: 1.4fr 1fr;
-    gap: 3%;
-  }
-  .frontispiece h1 {
-    font-size: 6.25vw;
-  }
-  .front-art {
-    height: 22vw;
-  }
   .home .question {
     gap: 13px;
   }
@@ -470,18 +383,8 @@ body #site-header button:hover {
   .home .question > svg {
     margin-left: auto;
   }
-  .frontispiece p {
-    font-size: 14px;
-    margin: 12px 0 20px;
-  }
-  .frontispiece h1 {
-    font-size: 6.8vw;
-  }
   .home-body h2 {
     font-size: 25px;
-  }
-  #brain-find {
-    font-size: 14px;
   }
   .directory a {
     font-size: 14px;
@@ -508,34 +411,6 @@ body #site-header button:hover {
   }
   #site-header .actions :is(a, button) {
     min-width: 32px;
-  }
-  .frontispiece {
-    display: block;
-    position: relative;
-    padding: 26px 0 23px;
-  }
-  .front-art {
-    position: absolute;
-    top: 12px;
-    right: 0;
-    width: 34%;
-    height: calc(100% - 92px);
-  }
-  .frontispiece h1 {
-    font-size: 7.6vw;
-  }
-  .frontispiece p {
-    max-width: 62%;
-    font-size: 14px;
-    line-height: 1.45;
-    margin: 10px 0 21px;
-  }
-  #brain-find {
-    width: 100%;
-    height: 47px;
-    font-size: 14px;
-    gap: 10px;
-    padding: 0 12px;
   }
   .home-body {
     display: flex;
@@ -589,18 +464,6 @@ body #site-header button:hover {
   #site-header nav a {
     font-size: 12px;
   }
-  .frontispiece h1 {
-    font-size: 8.1vw;
-  }
-  .front-art {
-    width: 32%;
-  }
-  .frontispiece p {
-    font-size: 13px;
-  }
-  #brain-find {
-    font-size: 13px;
-  }
   .directory .hero-links {
     grid-template-columns: 1fr 1fr;
     padding: 12px 0;
@@ -624,9 +487,6 @@ body #site-header button:hover {
   .home .question span {
     display: none;
   }
-  .frontispiece {
-    padding-top: 23px;
-  }
 }
 @media (max-width: 370px) {
   #site-header nav a {
@@ -645,12 +505,6 @@ body #site-header button:hover {
     max-width: 84px;
     font-size: 11px;
   }
-  #brain-find kbd {
-    display: none;
-  }
-  #brain-find {
-    font-size: 12px;
-  }
   .directory .hero-links a {
     font-size: 12px;
     gap: 6px;
@@ -660,9 +514,6 @@ body #site-header button:hover {
   color: var(--muted);
   font-size: 12px;
   padding: 14px 0 0;
-}
-body #site-header .actions a[aria-current] {
-  color: var(--accent);
 }
 body #site-header .actions a[aria-current] svg {
   fill: currentColor;

@@ -35,13 +35,13 @@ Choose **Fieldwork** in the topic selector. Each of the four questions links a p
 
 ## Keyboard navigation
 
-Press **?** or use the keyboard button to see every shortcut or turn off single-key navigation. Shortcuts stay inactive while editing articles, comments and translations.
+Press **?** or open the top-right menu on the homepage and choose **Keyboard shortcuts** to see every shortcut or turn off single-key navigation. Shortcuts stay inactive while editing articles, comments and translations.
 
 | Keys | Action |
 | --- | --- |
 | `j`, `k` | Select the next or previous entry, or scroll a reading. A count such as `3j` moves three steps. |
 | `Enter` or `l`, then `h` | Open the highlighted entry and return to it. |
-| `gg`, `G` | Jump to the start or end. |
+| `gg`, `G` | Jump to the start or end. On the homepage, `gg` returns focus to search. |
 | `f` | Show letters on visible internal links. Type the letters to follow a link. |
 | `/`, `Ctrl K` or `⌘ K` | Search this list or search everything. Use the arrow keys or Ctrl J and Ctrl K to select results. |
 | `g q`, `g m`, `g l` | Go to the questions, the argument map or the bilingual catalog. |
@@ -102,7 +102,7 @@ The 120 studies with proof links draw on 99 distinct theorems, including 89 adde
 
 ## Book index
 
-Select **Books** on the homepage or open `#books`. Search 58 sections of Urza’s *Anarchokapitalismus* in English or by the Czech heading. Open `#books/faq` for the 23 named objections. Explore Gordon’s preface, Fuller’s introduction and all 282 entries in *Rothbard A to Z*. The anthology view lists 4,436 original source locators, including repeated pages and compound references. Open the question to see the argument in more depth and follow the book references back to related sections.
+Choose **Book index** from the homepage menu or open `#books`. Search 58 sections of Urza’s *Anarchokapitalismus* in English or by the Czech heading. Open `#books/faq` for the 23 named objections. Explore Gordon’s preface, Fuller’s introduction and all 282 entries in *Rothbard A to Z*. The anthology view lists 4,436 original source locators, including repeated pages and compound references. Open the question to see the argument in more depth and follow the book references back to related sections.
 
 The [coverage report](docs/BOOKS.md) compares 342 units with version 6. The earlier Brain covered 65 substantially and 137 in part. Another 140 brought in new topics. These are editorial assessments at the section level. They group repeated issues and do not claim independent verification of every quotation.
 
@@ -144,7 +144,7 @@ Read [Can a contract solve the free rider problem?](content/articles/assurance-c
 
 ## Start with an objection
 
-The landing page and `#brain` show the question index. Use **Ctrl K**, **⌘ K** or **/** for search across the collection. Open a note, choose a follow-up objection or follow a linked premise. **Map connections** shows questions that lead into the current note and the arguments it leads to. You can bookmark notes locally or copy a link with the chain icon. People opening a private preview need access to it. An offline link needs the same HTML file available locally.
+The homepage and `#brain` open with search and three links. Choose **Questions**, scroll down or open `#brain/questions` to browse the index. The top-right menu also leads to the simulations, proofs and evidence. Use **Ctrl K**, **⌘ K** or **/** for search across the collection. Open a note, choose a follow-up objection or follow a linked premise. **Map connections** shows questions that lead into the current note and the arguments it leads to. You can bookmark notes locally or copy a link with the chain icon. People opening a private preview need access to it. An offline link needs the same HTML file available locally.
 
 - Start with `#note/ancap` for the argument about political authority and consent.
 - Try `#map/calculation` to trace the argument about economic calculation. The map shows cross-references, including disagreements. Edges do not mean logical entailment.

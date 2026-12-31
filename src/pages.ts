@@ -20,7 +20,6 @@ import { bookIndex } from './brain/books'
 import { critiqueIndex } from './brain/critiques'
 import { findNote } from './brain/data'
 import { showArchive } from './brain/archive'
-import { brainHome } from './brain/home'
 
 const main = $('#main')
 let current = ''
@@ -65,9 +64,9 @@ export function show(currentPage: string, route: string, id: string, step: strin
     try {
       topicIndex(decodeURIComponent(id))
     } catch {
-      brainHome()
+      location.replace('#brain')
     }
-  } else if (current === 'brain') brainHome()
+  } else if (current === 'brain') location.replace('#brain')
   else if (current === 'archive') showArchive(id)
   else if (route === 'read') showReading(id)
   else if (idx >= 0) startModel(idx)
@@ -108,8 +107,7 @@ window.addEventListener('nostr-content', (event) => {
     if (!node) missingQuestion()
     else if (route === 'note') showNote(node)
     else showMap(node)
-  } else if (!route || route === 'brain') brainHome()
-  else if (route === 'tag' && id) {
+  } else if (route === 'tag' && id) {
     try {
       topicIndex(decodeURIComponent(id))
     } catch {

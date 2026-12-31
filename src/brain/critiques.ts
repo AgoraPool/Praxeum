@@ -120,7 +120,7 @@ function draw() {
 
 export function critiqueIndex() {
   $('#main').innerHTML = `<div class="wrap cortex critique-index">
-    <a class="up-link" href="#brain">${icon('ArrowLeft', 15)} All questions</a>
+    <a class="up-link" href="#brain/questions">${icon('ArrowLeft', 15)} All questions</a>
     <h1>Common <em>critiques</em></h1>
     <p>Choose a question for a short answer. Open the argument to examine its assumptions, strongest objection and sources.</p>
     <div class="critique-layout">

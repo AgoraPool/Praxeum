@@ -42,6 +42,29 @@ try {
   const shown = async (selector) => page.waitForSelector(selector)
   const active = () => page.evaluate(() => document.activeElement?.getAttribute('href'))
   const hash = () => new URL(page.url()).hash
+  const checkEntrance = async () => {
+    await shown('#brain-find')
+    await page.evaluate(() => document.fonts.ready)
+    assert.deepEqual(await page.locator('.entry-links a').allTextContents(), [
+      'Questions',
+      'Argument map',
+      'Library',
+    ])
+    assert.ok(
+      await page.evaluate(() => {
+        const bounds = (selector) => document.querySelector(selector).getBoundingClientRect()
+        return (
+          bounds('.home-body').top >= innerHeight - 1 &&
+          bounds('.entry-links').bottom <= innerHeight &&
+          bounds('.front-art').top >= 0 &&
+          bounds('#brain-find').width > 220 &&
+          document.body.scrollWidth <= innerWidth + 1
+        )
+      }),
+      'Keep the entrance controls in view and the index below the fold at ' +
+        JSON.stringify(page.viewportSize()),
+    )
+  }
   await page.goto(base)
   await shown('#brain-find')
   await page.evaluate(() => document.fonts.ready)
@@ -50,6 +73,16 @@ try {
   assert.ok(bytes < 1250000, 'Home exceeded 1.25 MB at ' + bytes + ' bytes')
   assert.ok(![...loaded.keys()].some((path) => /translator|bergamot|pages-|view-|KaTeX/.test(path)))
   console.log('Home requested', loaded.size, 'assets,', bytes, 'bytes,', gz, 'gzip bytes')
+  await checkEntrance()
+  await page.click('#navigation')
+  await shown('.navigation-modal[open] [href="#simulators"]')
+  await press('j', 'j')
+  assert.equal(await active(), '#map/ancap')
+  await press('Escape')
+  assert.equal(await page.evaluate(() => document.activeElement.id), 'navigation')
+  await page.click('#brain-find')
+  await shown('#lookup')
+  await press('Escape')
   assert.equal(await page.locator('.question').count(), builtinNotes.length)
   await press('j', 'j', 'k')
   assert.equal(await active(), '#note/calculation')
@@ -72,7 +105,8 @@ try {
   await press('Shift+G')
   assert.equal(await active(), '#note/' + builtinNotes.at(-1).id)
   await press('g', 'g')
-  assert.equal(await active(), '#note/calculation')
+  assert.equal(await page.evaluate(() => document.activeElement.id), 'brain-find')
+  await checkEntrance()
   await press('f')
   await shown('.link-hint')
   await press('Escape')
@@ -80,7 +114,7 @@ try {
   await press('f')
   await shown('.link-hint')
   const target = await page.evaluate(() => {
-    const box = document.querySelector('[href="#library"]').getBoundingClientRect()
+    const box = document.querySelector('.entry-links [href="#library"]').getBoundingClientRect()
     return Array.from(document.querySelectorAll('.link-hint')).find(
       (x) => Math.abs(x.getBoundingClientRect().left - box.left + 8) < 1,
     )?.textContent
@@ -133,6 +167,44 @@ try {
   await page.goto(base + '#archive/kananga-tax-bills')
   await shown('#kananga-tax-bills')
   assert.equal(await page.locator('.archive-comparison dd').count(), 4)
+  await press('g', 'q')
+  await shown('.questions-head h2:focus')
+  assert.equal(hash(), '#brain/questions')
+  await press('j')
+  assert.equal(await active(), '#note/calculation')
+  assert.ok(await page.evaluate(() => document.activeElement.getBoundingClientRect().top < 150))
+  await press('g', 'g')
+  for (const [width, height] of [
+    [320, 568],
+    [640, 360],
+    [390, 844],
+  ]) {
+    await page.setViewportSize({ width, height })
+    await checkEntrance()
+  }
+  await page.click('#navigation')
+  await page.click('.navigation-modal [href="#proofs"]')
+  await shown('.proof-row')
+  assert.equal(await page.locator('dialog[open]').count(), 0)
+  await page.click('#site-header .wordmark')
+  await checkEntrance()
+  await page.click('.entry-links [href="#brain/questions"]')
+  await shown('.questions-head h2:focus')
+  await page.click('.question[href="#note/calculation"]')
+  await shown('.node-page')
+  await press('h')
+  await shown('.question:focus')
+  assert.equal(await active(), '#note/calculation')
+  await press('g', 'g')
+  await page.click('.entry-links [href="#map/ancap"]')
+  await shown('#map-center')
+  assert.equal(hash(), '#map/ancap')
+  await page.goto(base + '#unknown')
+  await checkEntrance()
+  await page.click('#navigation')
+  await press('g', 'p')
+  await shown('.proof-row')
+  assert.equal(hash(), '#proofs')
   for (const w of [320, 390, 768, 1024, 1440]) {
     await page.setViewportSize({ width: w, height: 820 })
     for (const [hash, selector] of [
@@ -143,6 +215,7 @@ try {
     ]) {
       await page.goto(base + '#' + hash)
       await shown(selector)
+      if (hash === 'brain') await checkEntrance()
       assert.ok(
         await page.evaluate(() => document.body.scrollWidth <= innerWidth + 1),
         hash + ' overflow at ' + w,

@@ -80,7 +80,7 @@ function matching() {
 }
 function index() {
   $('#main').innerHTML = `<div class="wrap cortex study-index">
-  <a href="#brain" class="up-link">${back} All questions</a>
+  <a href="#brain/questions" class="up-link">${back} All questions</a>
   <div class="folio-heading"><h1>Argument <em>studies</em></h1>
    <p>Start with a claim from either book. Examine the strongest challenge, check the evidence and see which conclusions follow.</p></div>
   <div class="study-grid">

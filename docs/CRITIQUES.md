@@ -1,6 +1,6 @@
 # Research guide to the critique index
 
-Open **Critiques** on the Brain homepage or visit `#critiques`. Filter by subject or type of dispute. Each everyday question is an original paraphrase. The short answer leads to a stronger objection, a reply, a limit and a concrete test. A reader can send a link to a single question or bookmark it. The associated readings include numbered references, source notes and a Nostr discussion.
+Open **Common critiques** in the homepage menu or visit `#critiques`. Filter by subject or type of dispute. Each everyday question is an original paraphrase. The short answer leads to a stronger objection, a reply, a limit and a concrete test. A reader can send a link to a single question or bookmark it. The associated readings include numbered references, source notes and a Nostr discussion.
 
 ## Where the questions came from
 
