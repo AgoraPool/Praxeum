@@ -1,3 +1,4 @@
+import { caseIds } from '../simulators/caseIndex.ts'
 import { compareEvents, validateEvent, verifyEvent } from 'nostr-tools/pure'
 import type { Event, EventTemplate } from 'nostr-tools/pure'
 import { articleBody, brainFields, isArticleId, parseBody, parseBrain } from './article.ts'
@@ -14,6 +15,7 @@ const reserved = new Set([
   'rental-access',
   'uncertain-choice',
   'exit-ledger',
+  ...caseIds,
   'menger',
   'bohm-bawerk',
   'mises',

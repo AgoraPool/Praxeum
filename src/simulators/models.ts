@@ -12,6 +12,7 @@ const tables = data as {
   housing: typeof data.housing
   ambiguity: typeof data.ambiguity
   division: typeof data.division
+  investigations: typeof data.investigations
   ecp: typeof data.ecp
   cycle: typeof data.cycle
   goods: [string, number][][]
@@ -173,7 +174,9 @@ export const models: Model[] = [
     min: 0,
     max: 10,
     defaults: [5, 10],
-    params: [{ name: 'Annual premium', values: Array.from({ length: 21 }, (_, i) => i + '%'), min: 0 }],
+    params: [
+      { name: 'Annual premium', values: Array.from({ length: 21 }, (_, i) => i + '%'), min: 0 },
+    ],
     view: ([t, r]) => {
       const row = tables.capital[r],
         a = prev(t),
@@ -187,7 +190,10 @@ export const models: Model[] = [
         format: cents,
         tip: (i) => `PV = ${cents(row[i])}`,
         steps: [
-          ['Fix the future payment', 'Compare the same guaranteed $100 payment at two different dates.'],
+          [
+            'Fix the future payment',
+            'Compare the same guaranteed $100 payment at two different dates.',
+          ],
           [
             'Discount each year',
             `At ${r}% a year, its value today is ${cents(row[a])} for year ${a} and ${cents(row[b])} for year ${b}.`,

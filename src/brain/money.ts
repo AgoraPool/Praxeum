@@ -1,3 +1,4 @@
+import { caseLink } from '../simulators/caseIndex.ts'
 import type { BookEntry, Critique } from './types.ts'
 import type { Evidence } from './archiveType.ts'
 
@@ -505,6 +506,7 @@ export const moneyNotes: Critique[] = [
   },
   {
     id: 'exchange-rates',
+    ...caseLink('exchange-rates'),
     title: 'Would rival currencies make trade impossible?',
     prompt: 'Do I have to be a currency trader just to buy lunch?',
     topic: 'Economics',
@@ -665,6 +667,7 @@ export const moneyNotes: Critique[] = [
   },
   {
     id: 'cantillon',
+    ...caseLink('cantillon'),
     title: 'Who benefits from getting new money first?',
     prompt: 'Is inflation just a way to make bankers rich at my expense?',
     topic: 'Economics',
@@ -722,6 +725,7 @@ export const moneyNotes: Critique[] = [
   },
   {
     id: 'speculation',
+    ...caseLink('speculation'),
     title: 'Do speculators make shortages worse?',
     prompt: 'A trader bought up grain and sold it for more. How is that helping anyone?',
     topic: 'Economics',

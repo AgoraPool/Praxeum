@@ -12,15 +12,15 @@ Both languages are priorities for original works and translations. Readers shoul
 
 ## What’s available today
 
-Explore a question about Austrian economics, libertarian ethics, law or political philosophy. Follow an objection to the next argument, inspect its sources, run a simulation or read the underlying Lean proof. The bundled collection includes 122 linked questions in English and Czech, 275 bilingual catalog entries, 277 argument studies, 55 readings, 114 evidence records, eleven simulations, six interactive examples and 166 checked theorems.
+Explore a question about Austrian economics, libertarian ethics, law or political philosophy. Follow an objection to the next argument, inspect its sources, run a simulation or read the underlying Lean proof. The bundled collection includes 122 linked questions in English and Czech, 328 bilingual catalog entries, 277 argument studies, 72 readings, 132 evidence records, 28 simulations, six interactive examples and 203 checked theorems.
 
 [Books and sources](docs/COLLECTION.md) · [Translation · Překlad](docs/TRANSLATION.md) · [Argument studies](docs/STUDIES.md) · [Book index](docs/BOOKS.md) · [Critiques](docs/CRITIQUES.md) · [Guided debates](#guided-debates) · [Road funding](#voluntary-road-funding) · [Edit the articles](content/articles/) · [Authoring guide](content/README.md) · [Nostr protocol](docs/NOSTR.md) · [Lean sources](Economics/) · [Rebuild and verify](#rebuild-and-verify)
 
 ## Books and sources
 
-Open [Books & sources](http://localhost:3000/#collection) in the Library. Browse 95 books, 85 papers, 62 studies and 33 primary or historical documents. Search by author, title, argument or subject without typing Czech diacritics. Save an edition, follow its Brain questions or look up a different edition in the other language. Start with [Urza on private institutions](http://localhost:3000/#collection/cz-urza-anarchokapitalismus), [Mises on human action](http://localhost:3000/#collection/en-human-action), [Komrska on the business cycle](http://localhost:3000/#collection/cz-komrska-cyklus) or [a comparison of stateless Somalia](http://localhost:3000/#collection/research-somalia).
+Open [Books & sources](http://localhost:3000/#collection) in the Library. Browse 96 books, 114 papers, 74 studies and 44 primary or historical documents. Search by author, title, argument or subject without typing Czech diacritics. Save an edition, follow its Brain questions or look up a different edition in the other language. Start with [Urza on private institutions](http://localhost:3000/#collection/cz-urza-anarchokapitalismus), [Mises on human action](http://localhost:3000/#collection/en-human-action), [Komrska on the business cycle](http://localhost:3000/#collection/cz-komrska-cyklus) or [a comparison of stateless Somalia](http://localhost:3000/#collection/research-somalia).
 
-The [bilingual catalog](docs/COLLECTION.md), also available as [CSV](docs/collection.csv), indexes 90 Czech and 185 English entries. Each entry is an edition or a source guide. 224 link to a text or PDF and 51 link to a publication record or abstract. The catalog includes critical research and primary evidence alongside libertarian authors. The source remains on the publisher’s or archive’s site. Use **Source language** to filter editions independently of the site language.
+The [bilingual catalog](docs/COLLECTION.md), also available as [CSV](docs/collection.csv), indexes 102 Czech and 226 English entries. Each entry is an edition or a source guide. 244 link to a text or PDF and 84 link to a publication record or abstract. The catalog includes critical research and primary evidence alongside libertarian authors. The source remains on the publisher’s or archive’s site. Use **Source language** to filter editions independently of the site language.
 
 ## Switch languages · Změna jazyka
 
@@ -30,7 +30,21 @@ Přepínačem **CZ / ENG** v záhlaví nebo klávesou `t` změníte jazyk celéh
 
 The Czech edition combines editorial translations with longer passages translated locally in advance. New or revised article text and comments can be translated on your device. See the [bilingual guide](docs/TRANSLATION.md) for privacy, model downloads and offline use.
 
-## Six questions with limited evidence · Šest otázek s malým počtem podkladů
+## Seventeen investigations · Sedmnáct rozborů
+
+The [before and after audit](docs/COVERAGE.md) starts from the [17 remaining questions](docs/coverage-328f123.json) in commit `328f123`. Every one has a bilingual reading linked to the objection, a new archive record, a simulator and a Lean result. The audit also lists the journal sources and their access conditions. The link counts measure coverage. Assess the strength of each argument separately.
+
+[Porovnání pokrytí](docs/COVERAGE.md) vychází ze [17 zbývajících otázek](docs/coverage-328f123.json) ve verzi `328f123`. Ke každé najdete dvojjazyčný článek s námitkami, nový záznam v archivu, simulátor a důkaz v Leanu. Přehled uvádí i odborné články a dostupnost jejich textů. Počty odkazů samy o sobě neurčují sílu argumentu.
+
+- **Markets · Trhy** — [coin exchange](http://localhost:3000/#simulator/coin-sale), [first recipients](http://localhost:3000/#simulator/first-receipt), [grain storage](http://localhost:3000/#simulator/grain-carry), [water use](http://localhost:3000/#simulator/basin-budget), [long-term investment](http://localhost:3000/#simulator/orchard-sale), [industry learning](http://localhost:3000/#simulator/learning-cost).
+- **Bargaining · Vyjednávání** — [recruitment](http://localhost:3000/#simulator/hiring-cost), [union agreements](http://localhost:3000/#simulator/job-openings), [profit tax](http://localhost:3000/#simulator/wage-bargain), [pension transition](http://localhost:3000/#simulator/pension-gap), [arts funding](http://localhost:3000/#simulator/gallery-gifts).
+- **Rights and evidence · Práva a důkazy** — [permission to cross](http://localhost:3000/#simulator/invited-route), [recovery limits](http://localhost:3000/#simulator/award-limit), [repair invoices](http://localhost:3000/#simulator/repair-invoice), [firearm policy and trends](http://localhost:3000/#simulator/policy-trends), [animal standing](http://localhost:3000/#simulator/moral-patients), [Sen’s liberal paradox](http://localhost:3000/#simulator/reading-rights).
+
+Use a preset or change the inputs. In a chart, select the horizontal variable and click a point or use the slider’s arrow keys. The dashed marker follows the current value. In a rule comparison, switch individual conditions on or off. Copying a scenario preserves the inputs. Identical values and orderings work in Czech and English.
+
+Vyberte ukázku nebo změňte vstupy. Pod grafem lze zvolit proměnnou na vodorovné ose. Klikněte do grafu nebo použijte na posuvníku šipky. Přerušovaná čára vyznačí aktuální hodnotu. Při porovnávání pravidel můžete jednotlivé podmínky zapínat a vypínat. Zkopírovaný odkaz zachová vstupy. Hodnoty i pořadí zůstávají při přepnutí jazyka stejné.
+
+## First six investigations · Prvních šest rozborů
 
 The [bilingual audit](docs/COVERAGE.md) maps 122 questions to 342 indexed sections, the reading list, evidence, original-language sources, models and proofs. Run `node scripts/coverage.mjs` to update the report. The comparison uses a fixed [baseline](docs/coverage-baseline.json) from commit `c8eb498`.
 
@@ -257,6 +271,9 @@ The formal statements live under [Economics](Economics). They hold for all input
 - [Capital.lean](Economics/Capital.lean) compares fractions by cross multiplication and separately treats rounding and zero premium.
 - [Exchange.lean](Economics/Exchange.lean) proves when both parties have positive monetary margins and when such an integer price exists.
 - [Prices.lean](Economics/Prices.lean) combines two local demand responses into a result about total demand.
+- [Allocation.lean](Economics/Allocation.lean) checks exchange costs, real gains from receipt timing, the conditions for profitable storage, irrigation rebound, the resale wedge and spillovers from learning.
+- [Bargaining.lean](Economics/Bargaining.lean) checks uniform recruitment pay, changes in hiring and headcount, the division of a tax, transition finance and grant crowding.
+- [Standing.lean](Economics/Standing.lean) checks travel permissions, collectibility, invoice conditions, counterfactual trends, criteria of moral standing and Sen’s three comparisons. The assumptions are open to challenge in the linked articles.
 - [Ambiguity.lean](Economics/Ambiguity.lean) proves when the expected upside covers the downside, derives maximin and minimax regret comparisons and bounds the fee for perfect information. The tests cover all 1,050 choices of payoffs and prior.
 - [Division.lean](Economics/Division.lean) proves the unique transfer under equal net shares, conservation, symmetry and the precise liquidity condition. The tests cover all 1,859 partitions and enumerate affordable cash transfers independently.
 - [Housing.lean](Economics/Housing.lean) partitions the rental stock into renewals and openings, derives the construction threshold and proves when growth can coincide with fewer openings. All 7,161 slider combinations are evaluated in Lean.
@@ -273,11 +290,12 @@ npm ci
 npm run check
 ```
 
-- `npm run check` runs the full build, model and protocol tests, then both browser suites.
+- `npm run check` runs the full build, model and protocol tests, then the interface, publication and case browser tests.
 - `lake build` checks the Lean library independently of the web app.
-- `npm run proofs` checks each module at trust level 0 with warnings as errors, checks the output of `#print axioms` for all 166 public theorems, and regenerates [the audit](src/verified/audit.json) and [the tables](src/verified/tables.json). Only Lean's standard foundations `propext`, `Quot.sound` and `Classical.choice` are permitted by the audit.
+- `npm run proofs` checks each module at trust level 0 with warnings as errors, checks the output of `#print axioms` for all 203 public theorems, and regenerates [the audit](src/verified/audit.json) and [the tables](src/verified/tables.json). Only Lean's standard foundations `propext`, `Quot.sound` and `Classical.choice` are permitted by the audit.
 - `npm run build` runs the proof step, type checks the interface and emits a single self-contained `dist/index.html`. This is the file distributed as `Praxeum.html`.
 - `npm test` independently checks 19,119 entries in the five original grids and 9,477 quarterly observations in 729 business cycle paths. The calculation tests enumerate 2,025 feasible allocations, 1,215 quote comparisons and 810 feedback paths across 405 scenarios. It also checks the Lean source digest, version, theorem audit, article citation mappings, and related links. Some grid rows are reserved for indexing.
+- `npm run test:cases` opens all 17 new readings in both languages and checks 51 presets in each language, including proof dialogs, responsive layout and scenario links. The separate `npm test` suite recomputes all 16,330 rows without calling the renderer.
 - `node tests/collection-routes.mjs` checks every edition, Czech answer and question link at a 320-pixel width in the standalone file.
 - `node tests/study-routes.mjs` opens all 277 studies on a 320-pixel screen in Chromium, expands all citations and checks the highlighted declaration for each proof. Run it after building the HTML file.
 - `npm run test:ui` needs Chromium at `/usr/bin/chromium` or the path set in `CHROMIUM`. Playwright serves the built artifact offline and simulates a Nostr relay. The second suite tests publishing, editing, withdrawing and commenting with disposable signers. Set `APP_URL` for the first suite to test an existing server.

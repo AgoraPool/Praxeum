@@ -1,3 +1,5 @@
+import { caseIndex } from '../simulators/caseIndex'
+import { caseText } from '../simulators/caseText'
 import { math } from '../shared/math'
 import { $, icon, esc, seal } from '../shared/ui'
 import { models } from '../simulators/models'
@@ -154,6 +156,13 @@ export function showProofs() {
       summary:
         'Examples about remedies, vetoes, voting and enforcement. The choice of rights and duties is a separate argument.',
     },
+    ...caseIndex.map((item) => ({
+      title: caseText[item.id].title,
+      module: item.module,
+      url: '#simulator/' + item.id,
+      summary: caseText[item.id].method,
+      prefix: item.prefix,
+    })),
     ...models.map((m) => ({
       title: m.title,
       module: m.module,
@@ -181,6 +190,7 @@ export function showProofs() {
       .map((g) => {
         const list = names.filter((n) => {
           const [mod, id] = n.split('.')
+          if ('prefix' in g) return n.startsWith(g.prefix)
           if (g.module === 'Institutions' && 'proof' in g)
             return id === g.proof || (g.proof === 'bridge_reversal' && id === 'bridge_comparison')
           return mod === g.module || (g.module === 'Marginal' && mod === 'Examples')

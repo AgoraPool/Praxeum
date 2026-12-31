@@ -1,3 +1,4 @@
+import { caseLink } from '../simulators/caseIndex.ts'
 import type { BookEntry, Critique } from './types.ts'
 import type { Evidence } from './archiveType.ts'
 
@@ -1044,6 +1045,7 @@ export const ideasNotes: Critique[] = [
   },
   {
     id: 'art-funding',
+    ...caseLink('art-funding'),
     title: 'Would the arts survive without subsidies?',
     topic: 'Economics',
     level: 'Beginner',
@@ -1092,6 +1094,7 @@ export const ideasNotes: Critique[] = [
   },
   {
     id: 'long-horizons',
+    ...caseLink('long-horizons'),
     title: 'Can a market plan beyond the next quarter?',
     topic: 'Economics',
     level: 'Intermediate',
@@ -1190,6 +1193,7 @@ export const ideasNotes: Critique[] = [
   },
   {
     id: 'tax-incidence',
+    ...caseLink('tax-incidence'),
     title: 'Can a tax on profits come out of wages?',
     topic: 'Economics',
     level: 'Advanced',

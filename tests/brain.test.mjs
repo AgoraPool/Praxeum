@@ -1,3 +1,4 @@
+import { caseIds } from '../src/simulators/caseIndex.ts'
 import assert from 'node:assert/strict'
 import test from 'node:test'
 import { articles } from './repository.mjs'
@@ -13,6 +14,7 @@ const simulators = new Set([
   'rental-access',
   'uncertain-choice',
   'exit-ledger',
+  ...caseIds,
   'cycle',
   'menger',
   'bohm-bawerk',

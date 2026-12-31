@@ -1,3 +1,4 @@
+import { caseIndex } from '../simulators/caseIndex'
 import { written } from '../translation/origin'
 import { collection, editions } from '../collection'
 import { citations, reference } from '../studies/references'
@@ -62,6 +63,7 @@ function annotated(s: string) {
   )
 }
 export function read(a: Article) {
+  const experiment = caseIndex.find((item) => item.article === a.id)
   const linked = notes.filter((n) => n.readings.includes(a.id) || a.notes?.includes(n.id))
   const live = publication(a.id)?.event
   const published = new Date((live?.created_at ?? 0) * 1000)
@@ -80,6 +82,7 @@ export function read(a: Article) {
       <h1 ${original}>${esc(a.title)}</h1>
       ${provenance}
       <p class="lead" ${original}>${annotated(a.answer)}</p>
+      ${experiment ? `<a class="action" href="#simulator/${experiment.id}">Test the argument in a model →</a>` : ''}
       ${['roads', 'public-goods', 'assurance-contracts'].includes(a.id) ? '<a class="action" href="#simulator/road-funding">Try the road funding simulator →</a>' : ''}
       ${['rent-control', 'housing-supply', 'czech-housing', 'private-zoning'].includes(a.id) ? '<a class="action" href="#simulator/rental-access">Test rental availability →</a>' : ''}
       ${['robust-choice', 'science-funding'].includes(a.id) ? '<a class="action" href="#simulator/uncertain-choice">Compare decision rules →</a>' : ''}

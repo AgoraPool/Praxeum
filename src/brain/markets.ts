@@ -1,3 +1,4 @@
+import { caseLink } from '../simulators/caseIndex.ts'
 import type { BookEntry, Critique } from './types.ts'
 import type { Evidence } from './archiveType.ts'
 
@@ -725,6 +726,7 @@ export const marketsNotes: Critique[] = [
   },
   {
     id: 'monopsony',
+    ...caseLink('monopsony'),
     title: 'Can an employer profit from keeping a job vacant?',
     prompt: 'If another worker would earn the shop money, why leave a vacancy?',
     kind: 'Logical',
@@ -740,7 +742,7 @@ export const marketsNotes: Critique[] = [
     claim:
       'Two applicants would each bring in $17 an hour. One accepts $10 and the other needs $14. At a uniform wage the owner keeps $7 by hiring one and only $6 by hiring both. Recruiting the second requires raising the first worker’s pay too.',
     objection:
-      'A [[minimum-wage|$14 floor]] leaves only $3 on one hire and $6 on two. The business expands after a mandated raise. Does this settle the policy question?',
+      '[[minimum-wage|A $14 floor]] leaves only $3 on one hire and $6 on two. The business expands after a mandated raise. Does this settle the policy question?',
     reply:
       'With separate offers of $10 and $14 the shop could already hire both. A nearby competitor offering $14 could also end the original arrangement.',
     limit:
@@ -755,6 +757,7 @@ export const marketsNotes: Critique[] = [
   },
   {
     id: 'unions',
+    ...caseLink('unions'),
     title: 'Do unions raise wages by excluding other workers?',
     prompt: 'Why call our union a cartel when the company bargains as one team?',
     kind: 'Institutional',
@@ -803,6 +806,7 @@ export const marketsNotes: Critique[] = [
   },
   {
     id: 'infant-industries',
+    ...caseLink('infant-industries'),
     title: 'Can an infant industry learn behind a tariff?',
     prompt: 'How can a new factory catch up if established exporters beat it on price?',
     kind: 'Institutional',
@@ -943,6 +947,7 @@ export const marketsNotes: Critique[] = [
   },
   {
     id: 'resource-depletion',
+    ...caseLink('resource-depletion'),
     title: 'Can rising prices prevent resource exhaustion?',
     prompt: 'What good is a price signal if we discover the damage too late?',
     kind: 'Logical',
@@ -1028,6 +1033,7 @@ export const marketsNotes: Critique[] = [
   },
   {
     id: 'social-security',
+    ...caseLink('social-security'),
     title: 'Is Social Security a Ponzi scheme?',
     prompt: 'If my contributions pay today’s retirees, who saved the money for my pension?',
     kind: 'Institutional',

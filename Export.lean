@@ -141,8 +141,73 @@ def divisionRows : Json :=
         let y := Division.sideB a d
         [x, y, t, x - t, y + t])
 
+/-! The renderer reads both the control domains and the result rows from
+this export. The final axis varies fastest. Monetary displays in tens are
+converted here, so copied links use the same units as the controls. -/
+def span (start : Int) (count : Nat) (step : Int := 1) : List Int :=
+  (List.range count).map fun i => start + step * Int.ofNat i
+
+def scenario (axes : List (List Int)) (rows : List (List Int)) : Json :=
+  Json.mkObj [("axes", toJson axes), ("rows", toJson rows)]
+
+def grid (xs ys zs : List Int) (f : Int → Int → Int → List Int) : Json :=
+  scenario [xs,ys,zs] (xs.flatMap fun x => ys.flatMap fun y => zs.map fun z => f x y z)
+
+def flag (b : Bool) : Int := if b then 1 else 0
+
+def switches (f : Bool → Bool → Bool → Bool → List Int) : Json :=
+  let bits := [false,true]
+  scenario (List.replicate 4 [0,1]) (bits.flatMap fun a => bits.flatMap fun b =>
+    bits.flatMap fun c => bits.map fun d => f a b c d)
+
+open Allocation Bargaining Standing in
+def investigations : Json :=
+  let bit := [0,1]
+  let tenths := span 0 11 10
+  Json.mkObj [
+    ("coin-sale", grid (span 13 9) (span 0 5) (span 0 5) fun bid fee trip =>
+      [sale bid fee trip, 15, fee + trip]),
+    ("first-receipt", grid (span 0 11) (span 0 11) (span 0 6) fun cost saving relief =>
+      [early saving cost, relief, saving + relief - cost]),
+    ("grain-carry", grid (span 2 9) (span 0 6) (span 0 11) fun price loss lots =>
+      [receipts lots loss price, outlay lots, delivered lots loss]),
+    ("basin-budget", grid (span 0 11) (span 0 7) (span 60 9 10) fun extra saved recharge =>
+      [balance extra saved recharge, recharge - 100, draw extra saved]),
+    ("orchard-sale", grid tenths (span 0 11 20) (span 20 9 10) fun share future cost =>
+      [premium (share / 10) (future / 10), cost, future - cost]),
+    ("learning-cost", grid (span 0 13) (span 0 13) (span 6 13) fun outside rents loss =>
+      [supported rents outside loss, 0, privateReturn rents loss]),
+    ("hiring-cost", grid (span 10 11) (span 1 6) (span 10 16) fun wage staff product =>
+      [product, marginalBill wage staff, product - wage]),
+    ("job-openings", grid (span 0 11) (span 0 11) (span 0 11 2) fun retained expansion cap =>
+      [hires retained expansion cap, 10, jobs retained expansion cap]),
+    ("wage-bargain", grid tenths tenths tenths fun share levy fallback =>
+      [laborLoss (levy / 10) (fallback / 10) (share / 10), levy,
+       ownerLoss (levy / 10) (fallback / 10) (share / 10)]),
+    ("pension-gap", grid (span 0 11 2) (span 1 6) (span 0 9 5) fun diversion workers reserves =>
+      [cash workers diversion reserves, 60, gap workers diversion reserves]),
+    ("gallery-gifts", grid tenths tenths (span 0 9 5) fun grant displaced signal =>
+      [resources (grant / 10) (displaced / 10) signal, 100,
+       gifts (grant / 10) (displaced / 10) signal]),
+    ("invited-route", switches fun i p e v =>
+      [flag (p || e), flag (privateRoute i p e), flag (entry i p e v)]),
+    ("award-limit", grid tenths (span 0 16 20) (span 0 16 20) fun p award assets =>
+      [expected (p / 10) (award / 10) (assets / 10), 100, min award assets]),
+    ("repair-invoice", switches fun i k r f =>
+      [flag (!i), flag (deception i k r), flag f]),
+    ("policy-trends", grid (span (-10) 21) (span 30 11 4) (span 20 11 4) fun delta treated control =>
+      [treated, untreated control delta, effect treated control 0]),
+    ("moral-patients", grid bit bit bit fun s a h =>
+      [s, a, h, flag (hybrid (s == 1) (a == 1) (h == 1))]),
+    ("reading-rights", grid bit bit bit fun x y z =>
+      [Int.ofNat (accepted (x == 1) (y == 1) (z == 1))] ++
+        orders.map fun (n,a,b) => flag (admissible (x == 1) (y == 1) (z == 1) n a b))
+  ]
+
+
 def main : IO Unit := do
   let data := Json.mkObj [
+    ("investigations", investigations),
     ("examples", Json.mkObj [
       ("predation", toJson ((List.range 9).map Debate.recovery)),
       ("cartels", toJson ((List.range 100).map Debate.collusion)),

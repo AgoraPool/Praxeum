@@ -1,3 +1,12 @@
+import latestBaseline from '../docs/coverage-328f123.json' with { type: 'json' }
+import { caseIndex } from '../src/simulators/caseIndex.ts'
+import { caseText } from '../src/simulators/caseText.ts'
+import { marketsResearch } from '../src/collection/marketsResearch.ts'
+import { laborResearch } from '../src/collection/laborResearch.ts'
+import { ethicsResearch } from '../src/collection/ethicsResearch.ts'
+import tables from '../src/verified/tables.json' with { type: 'json' }
+import metadata from '../src/verified/audit.json' with { type: 'json' }
+
 import { writeFileSync } from 'node:fs'
 import { pathToFileURL } from 'node:url'
 import { builtinNotes, evidence } from '../src/brain/data.ts'
@@ -64,11 +73,74 @@ const model = (r) =>
 const fields = (r) =>
   `${r.books} | ${r.readings} | ${r.records} | ${r.cs} / ${r.en} | ${model(r)} | ${r.proof || '—'}`
 
+// The list is bound to the second audit, independent of later improvements
+// to the same questions. A journal article can be theoretical or a review.
+const newWorks = [...marketsResearch, ...laborResearch, ...ethicsResearch]
+const journals = newWorks.filter(
+  (w) =>
+    ['paper', 'study'].includes(w.kind) &&
+    !['cz-urza-prace', 'cz-urza-umeni', 'ethics-rothbard-welfare'].includes(w.id),
+)
+function recentCoverage(rows) {
+  const before = latestBaseline.filter(thin).sort(compare)
+  const totalStates = caseIndex.reduce((sum, c) => sum + tables.investigations[c.id].rows.length, 0)
+  const totalProofs = Object.keys(metadata.audit).filter((t) =>
+    caseIndex.some((i) => t.startsWith(i.prefix)),
+  ).length
+  const lines = [
+    '## The remaining 17 questions · Zbývajících 17 otázek',
+    '',
+    `The [second snapshot](coverage-328f123.json) records the ${before.length} remaining questions at commit 328f123. Each now has a dedicated bilingual article, a model, a proof and source material in both languages. Counts include links from other articles. The models have ${totalStates} selectable states and ${totalProofs} formal results. A small example can overturn a universal claim without showing how often it fails.`,
+    '',
+    `[Druhý přehled](coverage-328f123.json) zachycuje ${before.length} zbývajících otázek ve verzi 328f123. Každá má nyní vlastní dvojjazyčný článek, model, důkaz a prameny v obou jazycích. Započítáváme také odkazy z jiných článků. Modely mají ${totalStates} možných nastavení a ${totalProofs} formálních výsledků. Protipříklad může vyvrátit obecný výrok, aniž bychom věděli, jak často selhává.`,
+    '',
+    '| Article · Článek | Readings · Články | Records · Doklady | CZ / EN | Simulator · Simulátor | Lean |',
+    '|---|---:|---:|---:|---|---|',
+  ]
+  for (const old of before) {
+    const row = rows.find((r) => r.id === old.id)
+    const item = caseIndex.find((c) => c.note === row.id)
+    const a = articles.find((a) => a.id === item.article)
+    const t = caseText[item.id]
+    const path = 'http://localhost:3000/#simulator/' + item.id
+    lines.push(
+      `| [${a.title}](../content/articles/${a.id}.md)<br>${translateCzech(a.title)} | ${old.readings} → ${row.readings} | ${old.records} → ${row.records} | ${row.cs} / ${row.en} | [${t.title}](${path})<br>${translateCzech(t.title)} | [${item.proof}](../Economics/${item.module}.lean) |`,
+    )
+  }
+  lines.push(
+    '',
+    '### Journal articles by question · Časopisecké práce podle otázky',
+    '',
+    `The ${newWorks.length} new catalog records include ${journals.length} distinct journal articles. The list includes empirical studies, reviews and theory. Publication records may provide only an abstract. Read the source guide and the limitations before interpreting a numeric result. A paper cited more than once counts as one work.`,
+    '',
+    `Mezi ${newWorks.length} novými záznamy je ${journals.length} různých časopiseckých článků. Seznam zahrnuje empirické studie, přehledy a teoretické práce. U některých vydavatelů je dostupný jen abstrakt. Před výkladem čísel si přečtěte průvodce i omezení výsledku. Opakovaně citovanou práci počítáme jednou.`,
+    '',
+  )
+  for (const item of caseIndex) {
+    const a = articles.find((a) => a.id === item.article)
+    const sources = new Set(a.sources.map((s) => s.url))
+    lines.push(`#### ${titles.get(item.note)} · ${questions[item.note]}`, '')
+    for (const w of journals.filter((w) => sources.has(w.url))) {
+      lines.push(
+        `- [${w.title}](COLLECTION.md#${w.id}) · ${w.publisher} (${w.year}) · ${w.access === 'record' ? 'record or abstract / záznam či abstrakt' : 'full text / plný text'}`,
+      )
+    }
+    const record = evidence.find((r) => r.notes[0] === item.note && sources.has(r.url))
+    if (record)
+      lines.push(
+        '',
+        `[${record.title}](http://localhost:3000/#archive/${record.id}) · ${translateCzech(record.title)}`,
+      )
+    lines.push('')
+  }
+  return lines
+}
+
 export function coverageReport() {
   const rows = measureCoverage()
   const remaining = rows.filter(thin).sort(compare)
   function count(label, predicate) {
-    return `| ${label} | ${baseline.filter(predicate).length} | ${rows.filter(predicate).length} |`
+    return `| ${label} | ${baseline.filter(predicate).length} | ${latestBaseline.filter(predicate).length} | ${rows.filter(predicate).length} |`
   }
   const lines = [
     '# Brain coverage · Pokrytí otázek',
@@ -77,15 +149,16 @@ export function coverageReport() {
     '',
     'U všech vestavěných otázek jsme prověřili vazby na oba knižní rejstříky, články, archiv dokladů, katalog pramenů, simulátory a důkazy. Počet odkazů ukazuje rozsah podkladů. Nevypovídá o zájmu čtenářů, pravdivosti ani kvalitě výzkumu.',
     '',
-    '| Questions with … · Otázky podle pokrytí | [c8eb498](coverage-baseline.json) | Current · Nyní |',
-    '|---|---:|---:|',
+    '| Questions with … · Otázky podle pokrytí | [c8eb498](coverage-baseline.json) | [328f123](coverage-328f123.json) | Current · Nyní |',
+    '|---|---:|---:|---:|',
     count('At most one reading · Nejvýše jeden článek', (r) => r.readings <= 1),
     count('At most one evidence record · Nejvýše jeden doklad', (r) => r.records <= 1),
     count('No Czech source · Bez českého pramene', (r) => !r.cs),
     count('No English source · Bez anglického pramene', (r) => !r.en),
     count('Thin coverage · Slabé pokrytí', thin),
     '',
-    '## Selection · Výběr',
+    ...recentCoverage(rows),
+    '## First six questions · Prvních šest otázek',
     '',
     `We marked a question as thin when it had at most one reading, at most one evidence record and no direct simulator or proof. We took every such question linked to at least five of the ${bookRows.length} sections in [Rothbard A to Z and Anarchokapitalismus](BOOKS.md). This favors recurring questions in these books. Many sections can discuss just one argument.`,
     '',
@@ -116,7 +189,9 @@ export function coverageReport() {
     '',
     '## Next questions · Další otázky',
     '',
-    'Sorted by book sections, then by fewer Czech and English sources. · Řazeno podle počtu oddílů a pak od nejnižšího počtu českých a anglických pramenů.',
+    remaining.length
+      ? 'Sorted by book sections, then by fewer Czech and English sources. · Řazeno podle počtu oddílů a pak od nejnižšího počtu českých a anglických pramenů.'
+      : 'No question still meets all four conditions for thin coverage. Some questions still have a single reading or lack a source in one language. See the table below. · Žádná otázka už nesplňuje všechny čtyři podmínky slabého pokrytí. Některé otázky však mají jediný článek nebo jim chybí pramen v jednom jazyce. Podrobnosti jsou v tabulce níže.',
     '',
     ...remaining.map((r) => `- ${renderLink(r.id)} · ${r.books} · CZ / EN ${r.cs} / ${r.en}`),
     '',

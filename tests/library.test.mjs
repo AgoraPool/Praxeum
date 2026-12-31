@@ -1,3 +1,4 @@
+import { caseIds } from '../src/simulators/caseIndex.ts'
 import assert from 'node:assert/strict'
 import test from 'node:test'
 import { formats, levels, topics } from '../src/library/types.ts'
@@ -9,6 +10,7 @@ const simulators = [
   'rental-access',
   'uncertain-choice',
   'exit-ledger',
+  ...caseIds,
   'cycle',
   'menger',
   'bohm-bawerk',

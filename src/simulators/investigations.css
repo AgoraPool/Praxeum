@@ -1,0 +1,225 @@
+.investigation {
+  --ochre: #a87516;
+  font-variant-numeric: tabular-nums;
+}
+.investigation-totals,
+.investigation-key,
+.investigation-axis,
+.case-share,
+.logic-findings > div,
+.rank-count,
+#case-copy,
+.logic-findings dd {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.investigation-totals,
+.case-share,
+.logic-findings > div,
+.rank-count {
+  justify-content: space-between;
+}
+.investigation-totals,
+.investigation-key,
+.investigation-axis,
+.case-share,
+.rank-title,
+.rank-count {
+  font: 480 13px/1.35 var(--sans);
+  color: var(--muted);
+}
+.investigation-totals > div:last-child {
+  text-align: right;
+}
+.investigation-totals strong,
+.rank-count strong {
+  display: block;
+  color: var(--ink);
+  font: 500 clamp(35px, 4vw, 51px) / 1.1 var(--serif);
+  letter-spacing: -0.04em;
+  margin-top: 4px;
+}
+.investigation-totals > div:last-child strong,
+.rank-count strong {
+  color: var(--accent);
+  font-size: clamp(28px, 3vw, 37px);
+}
+.investigation-key,
+.investigation-axis {
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 5px 15px;
+  margin: 12px 0 6px;
+}
+.investigation-key b {
+  color: var(--ink);
+  margin-left: 3px;
+}
+.investigation-key span:before {
+  content: '';
+  display: inline-block;
+  margin: 0 6px 2px 0;
+  width: 14px;
+  height: 4px;
+  background: var(--ink);
+}
+.investigation-key span:first-child:before {
+  background: var(--ochre);
+}
+#case-plot {
+  display: block;
+  color: var(--muted);
+  width: 100%;
+  font: 500 12px var(--sans);
+  cursor: crosshair;
+}
+.investigation-axis {
+  margin: 0;
+  gap: 6px;
+}
+.investigation-axis select {
+  max-width: 100%;
+  font-size: 13px;
+  color: var(--ink);
+  font-weight: 550;
+  padding: 4px 3px;
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid var(--border);
+}
+#case-verdict {
+  font: 480 19px/1.35 var(--serif);
+  border-top: 1px solid var(--line);
+  padding-top: 14px;
+  margin: 17px 0 0;
+}
+.investigation .lab-cases {
+  margin: 15px 0 23px;
+}
+.investigation .lab-inputs output {
+  white-space: nowrap;
+}
+.investigation .lab-inputs .case-toggle {
+  border-top: 1px solid var(--line);
+  cursor: pointer;
+  line-height: 1.45;
+  padding: 15px 0;
+}
+.investigation .lab-inputs .case-toggle input {
+  flex: 0 0 19px;
+  height: 19px;
+  margin: 0;
+  accent-color: var(--accent);
+  cursor: pointer;
+}
+.case-share {
+  font-size: 12px;
+  border-top: 1px solid var(--line);
+  padding-top: 17px;
+  margin-top: 8px;
+  flex-wrap: wrap;
+}
+#case-copy {
+  font-size: 13px;
+  font-weight: 550;
+  color: var(--accent);
+  gap: 6px;
+}
+#case-copy:hover {
+  text-decoration: underline;
+}
+.investigation .lab-foot h3 {
+  font-size: 14px;
+  margin: 17px 0 6px;
+}
+#case-equation {
+  font: 500 24px/1.3 var(--serif);
+  border-left: 2px solid var(--ochre);
+  padding-left: 12px;
+}
+.logic-findings {
+  margin: 14px 0 0;
+}
+.logic-findings > div {
+  padding: 14px 0;
+  font: 500 16px/1.45 var(--sans);
+  border-bottom: 1px solid var(--line);
+}
+.logic-findings > div:last-child {
+  border-bottom: none;
+  padding-bottom: 6px;
+}
+.logic-findings dd {
+  margin: 0;
+  color: var(--muted);
+  font: 530 13px/1.3 var(--sans);
+  gap: 6px;
+  flex: none;
+}
+.logic-findings dd.yes {
+  color: var(--accent);
+}
+.case-cycle {
+  width: 100%;
+  height: auto;
+  max-height: 201px;
+  margin: 8px auto 16px;
+  font: 500 19px var(--serif);
+}
+.case-cycle rect {
+  fill: var(--white);
+  stroke: var(--border);
+}
+.case-cycle text {
+  fill: var(--ink);
+}
+.cycle-edge {
+  stroke: var(--border);
+  stroke-dasharray: 3 4;
+  stroke-width: 2;
+}
+.cycle-edge.on {
+  stroke: var(--ochre);
+  stroke-dasharray: none;
+  marker-end: url(#case-arrow);
+}
+#case-orders {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 18px;
+  margin: 7px 0 2px;
+  font: 500 18px/1.3 var(--serif);
+}
+@media (max-width: 540px) {
+  .investigation-key,
+  .case-share,
+  .investigation-axis,
+  .investigation-axis select,
+  .investigation-totals {
+    font-size: 12px;
+  }
+  .investigation-key {
+    justify-content: flex-start;
+    gap: 4px 10px;
+  }
+  .logic-findings > div {
+    font-size: 14px;
+  }
+  .logic-findings dd {
+    font-size: 12px;
+    gap: 2px;
+  }
+  #case-plot {
+    font-size: 16px;
+  }
+  #case-verdict {
+    font-size: 17px;
+  }
+  .investigation .lab-cases {
+    margin-bottom: 16px;
+  }
+  .investigation .lab-inputs .case-toggle {
+    padding: 12px 0;
+  }
+}

@@ -1,3 +1,4 @@
+import { caseIds } from '../src/simulators/caseIndex.ts'
 import assert from 'node:assert/strict'
 import { readdirSync, readFileSync } from 'node:fs'
 import test from 'node:test'
@@ -132,6 +133,7 @@ test('an authentic kind 30023 is insufficient without the site tag, a valid slug
       'rental-access',
       'uncertain-choice',
       'exit-ledger',
+      ...caseIds,
       'rothbard',
       '',
     ].map((id) => [['d', id], ...valid.slice(1)]),

@@ -1,7 +1,61 @@
 {
   "version": "Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)",
-  "sourceHash": "8220c8b1fbeed14ed927c92f117d6afc617743af11077f2974aaaa7cff3dd69e",
+  "sourceHash": "5f83d99a0a67f35fef020c64a88b7196dce822ceca4570c2767ba189869da41d",
   "audit": {
+    "Allocation.coin_band": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Allocation.coin_friction": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Allocation.timing_reversal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Allocation.timing_both": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Allocation.carry_threshold": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Allocation.carry_supply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Allocation.carry_unprofitable": [],
+    "Allocation.water_rebound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Allocation.water_deficit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Allocation.horizon_wedge": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Allocation.horizon_resale": [],
+    "Allocation.learning_window": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Allocation.learning_limit": [
+      "propext",
+      "Quot.sound"
+    ],
     "Ambiguity.weighted_tradeoff": [
       "propext",
       "Classical.choice",
@@ -32,6 +86,56 @@
       "Quot.sound"
     ],
     "Ambiguity.disagreement": [],
+    "Bargaining.vacancy_gap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bargaining.vacancy_staff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Bargaining.union_fewer_hires": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bargaining.union_bottleneck": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bargaining.tax_bargain": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Bargaining.tax_overshift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bargaining.tax_split": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Bargaining.pension_buffer": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bargaining.pension_transition": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Bargaining.art_crowding": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bargaining.art_full_offset": [
+      "propext",
+      "Quot.sound"
+    ],
     "Calculation.marginal_change": [
       "propext",
       "Quot.sound"
@@ -694,6 +798,41 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
-    ]
+    ],
+    "Standing.route_veto": [],
+    "Standing.route_easement": [],
+    "Standing.remedy_threshold": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Standing.remedy_ceiling": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Standing.invoice_test": [
+      "propext"
+    ],
+    "Standing.invoice_independent": [],
+    "Standing.trend_sign": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Standing.trend_ambiguity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Standing.standing_separation": [
+      "propext"
+    ],
+    "Standing.standing_counterexample": [],
+    "Standing.liberty_cycle": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Standing.liberty_orders": [],
+    "Standing.liberty_relax": []
   }
 }

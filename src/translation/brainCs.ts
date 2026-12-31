@@ -1,3 +1,4 @@
+import { caseNotesCs } from './caseNotesCs.ts'
 import { builtinNotes, evidence, critiques } from '../brain/data.ts'
 import { bookRows } from '../brain/bookData.ts'
 import { questions } from './questions.ts'
@@ -645,6 +646,7 @@ export const brainCs: Record<string, string> = {
 // A pair of bars marks the translated span of an inline note link. The
 // dictionary supports both the complete rendered paragraph and its text nodes.
 const replies: Record<string, [string, string, string]> = {
+  ...caseNotesCs,
   'civilian-immunity': [
     'Kdyby obránci nesměli nevinné lidi vystavit žádnému předvídatelnému riziku, mohli by jiní nevinní lidé zůstat bez ochrany. I rozhodnutí nezasáhnout má následky.',
     'Je rozdíl mezi útokem přímo na civilisty a tím, že je ohrozí útok na vojenský cíl. Mezinárodní humanitární právo první postup zakazuje. U druhého vyžaduje preventivní opatření a dodržení zásady přiměřenosti. V afrických konfliktech se větší nasazení vojáků a policistů OSN pojilo s menším počtem civilistů, kteří se stali terčem násilí.',

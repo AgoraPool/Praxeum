@@ -17,3 +17,6 @@ import Economics.Liberties
 import Economics.Housing
 import Economics.Ambiguity
 import Economics.Division
+import Economics.Allocation
+import Economics.Bargaining
+import Economics.Standing

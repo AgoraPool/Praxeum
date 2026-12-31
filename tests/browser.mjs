@@ -1,3 +1,4 @@
+import { caseIds } from '../src/simulators/caseIndex.ts'
 import { testDecisions } from './decision-browser.mjs'
 import { testRentalAccess } from './rental-browser.mjs'
 import { testCollection } from './collection-browser.mjs'
@@ -70,7 +71,7 @@ try {
       el.value = n
       el.dispatchEvent(new Event('input', { bubbles: true }))
     }, n)
-  assert.equal(await page.locator('.card').count(), articles.length + 11)
+  assert.equal(await page.locator('.card').count(), articles.length + 11 + caseIds.length)
   await snapshot('library')
   for (const [query, id] of [
     ['who would build the roads without the gov', 'roads'],

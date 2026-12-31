@@ -1,3 +1,6 @@
+import { marketsEvidence as marketCaseEvidence } from './marketsEvidence.ts'
+import { laborEvidence } from './laborEvidence.ts'
+import { ethicsEvidence } from './ethicsEvidence.ts'
 import { discoveryEvidence } from './discoveryEvidence.ts'
 import { exitEvidence } from './exitEvidence.ts'
 import { rightsEvidence } from './rightsEvidence.ts'
@@ -149,6 +152,9 @@ export const evidence = [
   ...discoveryEvidence,
   ...exitEvidence,
   ...rightsEvidence,
+  ...marketCaseEvidence,
+  ...laborEvidence,
+  ...ethicsEvidence,
   ...empirical,
   ...provisionEvidence,
   ...cospaia,

@@ -1,3 +1,5 @@
+import { startInvestigation } from './simulators/investigations'
+import { caseIndex } from './simulators/caseIndex'
 import { showCollection } from './collection/view'
 import { showStudies } from './studies/view'
 import { startDecision } from './simulators/decisions'
@@ -50,6 +52,7 @@ export function show(currentPage: string, route: string, id: string, step: strin
   // A link may be opened before the next batch of relay updates is painted.
   refreshCatalog()
   const idx = route === 'simulator' ? models.findIndex((m) => m.id === id) : -1
+  const investigation = route === 'simulator' && caseIndex.find((item) => item.id === id)
   const cycle = route === 'simulator' && id === 'cycle'
   const node = (route === 'note' || route === 'map') && findNote(id)
   if (route === 'studio') showStudio(id)
@@ -71,6 +74,7 @@ export function show(currentPage: string, route: string, id: string, step: strin
   } else if (current === 'brain') location.replace('#brain')
   else if (current === 'archive') showArchive(id)
   else if (route === 'read') showReading(id)
+  else if (investigation) startInvestigation(investigation, step)
   else if (idx >= 0) startModel(idx)
   else if (route === 'simulator' && (id === 'exit-ledger' || id === 'uncertain-choice'))
     startDecision(id, step)

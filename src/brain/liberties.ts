@@ -1,3 +1,4 @@
+import { caseLink } from '../simulators/caseIndex.ts'
 import type { BookEntry, Critique } from './types.ts'
 import type { Evidence } from './archiveType.ts'
 
@@ -671,6 +672,7 @@ export const libertiesNotes: Critique[] = [
   },
   {
     id: 'immigration',
+    ...caseLink('immigration'),
     title: 'Can private owners close a border to invited guests?',
     prompt: 'I rented an apartment abroad. Who can stop me getting there?',
     kind: 'Institutional',
@@ -720,6 +722,7 @@ export const libertiesNotes: Critique[] = [
   },
   {
     id: 'punishment',
+    ...caseLink('punishment'),
     title: 'What does a victim have the right to demand?',
     prompt: 'If I recover my stolen $200, can I demand another $200 as punishment?',
     kind: 'Ethical',
@@ -744,6 +747,7 @@ export const libertiesNotes: Critique[] = [
   },
   {
     id: 'fraud',
+    ...caseLink('fraud'),
     title: 'How can a voluntary exchange count as theft?',
     prompt: 'I paid the repair bill willingly. What if the mechanic never installed the part?',
     kind: 'Logical',
@@ -800,6 +804,7 @@ export const libertiesNotes: Critique[] = [
   },
   {
     id: 'guns',
+    ...caseLink('guns'),
     title: 'Does the right to defend yourself settle gun policy?',
     prompt: 'If a restriction saves lives, can I still insist on owning a gun?',
     kind: 'Empirical',
@@ -938,6 +943,7 @@ export const libertiesNotes: Critique[] = [
   },
   {
     id: 'animal-rights',
+    ...caseLink('animal-rights'),
     title: 'Must a creature understand duties to have rights?',
     prompt: 'Why should a wolf have to respect my rights before I owe it anything?',
     kind: 'Ethical',
@@ -995,6 +1001,7 @@ export const libertiesNotes: Critique[] = [
   },
   {
     id: 'utility',
+    ...caseLink('utility'),
     title: 'Can personal rights conflict with unanimous preferences?',
     prompt: 'If everyone prefers one outcome, how could liberty require the other?',
     kind: 'Logical',

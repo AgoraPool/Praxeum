@@ -3,11 +3,15 @@ import { readdirSync, readFileSync, writeFileSync, mkdirSync } from 'node:fs'
 import { createHash } from 'node:crypto'
 import { strict as assert } from 'node:assert'
 
-const run = (command, args, input) => execFileSync(command, args, { input, encoding: 'utf8' })
+const run = (command, args, input) =>
+  execFileSync(command, args, { input, encoding: 'utf8', maxBuffer: 8 * 1024 * 1024 })
 const read = (file) => readFileSync(file, 'utf8')
 const strict = ['-t0', '-DwarningAsError=true', '-DautoImplicit=false']
 const version = run('lean', ['--version']).trim()
-assert.ok(version.includes('version ' + read('lean-toolchain').trim().split(':v')[1] + ','), version)
+assert.ok(
+  version.includes('version ' + read('lean-toolchain').trim().split(':v')[1] + ','),
+  version,
+)
 console.log(version)
 execFileSync('lake', ['build'], { stdio: 'inherit' })
 

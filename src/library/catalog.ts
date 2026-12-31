@@ -1,3 +1,5 @@
+import { caseIndex } from '../simulators/caseIndex'
+import { caseText } from '../simulators/caseText'
 import { written } from '../translation/origin'
 import { collection } from '../collection'
 import { workLink } from '../collection/search'
@@ -136,6 +138,19 @@ const simulations: CatalogEntry[] = [
     summary:
       'Split a balance sheet between two regions. Can they afford the payment that would equalize net wealth per person?',
   },
+  ...caseIndex.map(({ note, id }): CatalogEntry => {
+    const n = notes.find((x) => x.id === note)!
+    const t = caseText[id]
+    return {
+      id,
+      title: t.title,
+      summary: t.intro,
+      topic: n.topic,
+      level: n.level,
+      kind: 'Simulator',
+      tags: [...n.tags, 'Lean 4 proof'],
+    }
+  }),
   ...models.map(
     (m, i): CatalogEntry => ({
       id: m.id,
@@ -156,6 +171,7 @@ const order = [
   'rental-access',
   'uncertain-choice',
   'exit-ledger',
+  ...caseIndex.flatMap((c) => [c.article, c.id]),
   'robust-choice',
   'dividing-assets',
   'civilian-protection',
@@ -287,6 +303,13 @@ const sharedCovers = new Map([
   ['rental-access', 'ownership'],
   ['uncertain-choice', 'praxeology'],
   ['exit-ledger', 'courts'],
+  ...caseIndex.flatMap(
+    (c) =>
+      [
+        [c.id, c.cover],
+        [c.article, c.cover],
+      ] as [string, string][],
+  ),
   ['robust-choice', 'calculation'],
   ['dividing-assets', 'ownership'],
   ['civilian-protection', 'nap'],
