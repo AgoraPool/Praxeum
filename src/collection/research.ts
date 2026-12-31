@@ -111,7 +111,7 @@ export const research: Work[] = [
     publisher: 'American Economic Review 109, 3365–3394',
     access: 'record',
     url: 'https://www.aeaweb.org/articles?id=10.1257/aer.20181289',
-    notes: ['ownership', 'inequality', 'exclusion'],
+    notes: ['ownership', 'inequality', 'exclusion', 'rent-control'],
     en: 'A 1994 policy change let researchers follow both tenants and owners. Fewer incumbent renters were displaced, while affected landlords cut rental supply by 15%. Ask whether a policy can benefit existing tenants at the expense of future entrants.',
     cs: 'Změna pravidel v roce 1994 umožnila sledovat nájemníky i majitele. Méně dosavadních nájemníků muselo odejít, ale dotčení majitelé snížili nabídku nájemního bydlení o 15 %. Mohou stávající nájemníci získat na úkor budoucích zájemců?',
   },

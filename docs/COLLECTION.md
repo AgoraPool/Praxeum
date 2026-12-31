@@ -1,6 +1,6 @@
 # Books and sources · Knihy a prameny
 
-The catalog contains 233 entries, including 79 in Czech and 154 in English. 25 works have links to editions in both languages. Counts include separate editions. A paired edition can have different supplementary material.
+The catalog contains 250 entries, including 83 in Czech and 167 in English. 25 works have links to editions in both languages. Counts include separate editions. A paired edition can have different supplementary material.
 
 Read the sources alongside the competing arguments. The guides are editorial summaries. A record link may lead to an abstract or a restricted publication. Dates refer to the work or the linked edition. Links to the Brain open a [local copy of Praxeum](../README.md#run-locally).
 
@@ -44,7 +44,7 @@ Vycházeli jsme z otázek v sekci Brain. K textům o svobodě a trhu jsme hledal
 
 **[Wouldn’t private judges favor the rich?](http://localhost:3000/#note/courts)**  Nenadržovali by soukromí soudci bohatým?
 
-[Anarchokapitalismus: Stát je špatný sluha, ale zlý pán](#cz-urza-anarchokapitalismus) · [Somalia after state collapse: Chaos or improvement?](#research-somalia) · [Právo a obrana jako zboží na trhu](#cz-sima-pravo) · [For a New Liberty: The Libertarian Manifesto](#en-new-liberty) · [Engineering Informal Institutions: Long-Run Impacts of Alternative Dispute Resolution on Violence and Property Rights in Liberia](#emp-liberia-follow-up) · [The Story of Burnt Njal: From the Icelandic of the Njals Saga](#hist-njal-arbitration) · [Contract Enforceability and Economic Institutions in Early Trade: The Maghribi Traders' Coalition](#hist-maghribi-agents) · [Freedom and the Law](#en-freedom-law) · [Právo a svoboda](#cz-leoni-svoboda) · [Private Creation and Enforcement of Law: A Historical Case](#en-iceland-law) · [Magna Carta Translation](#hist-magna-carta) · [The Bill of Rights: A Transcription](#en-bill-of-rights) · [Anarchie](#cz-rieger-anarchie) · [The Production of Security](#en-production-security) · [How to Promote Order and Property Rights under Weak Rule of Law? An Experiment in Changing Dispute Resolution Behavior through Community Education](#emp-liberia-mediation) · [Merchant Law in a Merchant Court: Rethinking the Code’s Search for Immanent Business Norms](#emp-grain-arbitration) · [Private Commercial Law in the Cotton Industry: Creating Cooperation Through Rules, Norms, and Institutions](#emp-cotton-rules) · [An Essay on the Trial by Jury](#hist-spooner-juries) · [The Unconstitutionality of Slavery](#hist-spooner-abolition) · [Manifest svobody](#cz-rothbard-manifest) · [Právo, vlastnická práva a znečištění ovzduší](#cz-rothbard-ovzdusi) · [How Important is State Enforcement for Trade?](#emp-arbitration-enforcement) · [The Laws of Lawlessness](#emp-border-restitution) · [The Republic of Cospaia: history of a state born by mistake in Valtiberina](#hist-cospaia-map) · [Chaos Theory: Two Essays on Market Anarchy](#en-chaos-theory) · [Libertarian Anarchism: Responses to Ten Objections](#en-long-objections) · [Libertariánský anarchismus: Odpověd na deset námitek](#cz-long-namitky) · [Courts](#emp-court-procedure) · [Leviathan](#en-leviathan) · [The Effects of Pretrial Detention on Conviction, Future Crime, and Employment: Evidence from Randomly Assigned Judges](#emp-pretrial-detention)
+[Anarchokapitalismus: Stát je špatný sluha, ale zlý pán](#cz-urza-anarchokapitalismus) · [Somalia after state collapse: Chaos or improvement?](#research-somalia) · [Právo a obrana jako zboží na trhu](#cz-sima-pravo) · [For a New Liberty: The Libertarian Manifesto](#en-new-liberty) · [Engineering Informal Institutions: Long-Run Impacts of Alternative Dispute Resolution on Violence and Property Rights in Liberia](#emp-liberia-follow-up) · [The Story of Burnt Njal: From the Icelandic of the Njals Saga](#hist-njal-arbitration) · [Contract Enforceability and Economic Institutions in Early Trade: The Maghribi Traders' Coalition](#hist-maghribi-agents) · [Freedom and the Law](#en-freedom-law) · [Právo a svoboda](#cz-leoni-svoboda) · [Deed Restrictions](#doc-houston-deeds) · [Private Creation and Enforcement of Law: A Historical Case](#en-iceland-law) · [Magna Carta Translation](#hist-magna-carta) · [The Bill of Rights: A Transcription](#en-bill-of-rights) · [Anarchie](#cz-rieger-anarchie) · [The Production of Security](#en-production-security) · [How to Promote Order and Property Rights under Weak Rule of Law? An Experiment in Changing Dispute Resolution Behavior through Community Education](#emp-liberia-mediation) · [Merchant Law in a Merchant Court: Rethinking the Code’s Search for Immanent Business Norms](#emp-grain-arbitration) · [Private Commercial Law in the Cotton Industry: Creating Cooperation Through Rules, Norms, and Institutions](#emp-cotton-rules) · [An Essay on the Trial by Jury](#hist-spooner-juries) · [The Unconstitutionality of Slavery](#hist-spooner-abolition) · [Manifest svobody](#cz-rothbard-manifest) · [Právo, vlastnická práva a znečištění ovzduší](#cz-rothbard-ovzdusi) · [How Important is State Enforcement for Trade?](#emp-arbitration-enforcement) · [The Laws of Lawlessness](#emp-border-restitution) · [The Republic of Cospaia: history of a state born by mistake in Valtiberina](#hist-cospaia-map) · [Chaos Theory: Two Essays on Market Anarchy](#en-chaos-theory) · [Libertarian Anarchism: Responses to Ten Objections](#en-long-objections) · [Libertariánský anarchismus: Odpověd na deset námitek](#cz-long-namitky) · [Courts](#emp-court-procedure) · [Nahrstedt v. Lakeside Village Condominium Assn.](#doc-nahrstedt) · [Shelley v. Kraemer](#doc-shelley) · [Leviathan](#en-leviathan) · [The Effects of Pretrial Detention on Conviction, Future Crime, and Employment: Evidence from Randomly Assigned Judges](#emp-pretrial-detention)
 
 **[Didn’t Chile’s Cybersyn make planning work?](http://localhost:3000/#note/cybersyn)**  Neukázal chilský Cybersyn, že plánování funguje?
 
@@ -56,7 +56,7 @@ Vycházeli jsme z otázek v sekci Brain. K textům o svobodě a trhu jsme hledal
 
 **[Why can a corporation own an idea?](http://localhost:3000/#note/ip)**  Jak může firma vlastnit myšlenku?
 
-[State Socialism and Anarchism: How Far They Agree, and Wherein They Differ](#en-state-socialism) · [Intelektuální vlastnictví jako překážka na cestě k prosperitě](#cz-sima-vlastnictvi) · [Man, Economy, and State with Power and Market](#en-man-economy) · [Against Intellectual Property](#en-kinsella-ip) · [Obžaloba duševního vlastnictví](#cz-kinsella-vlastnictvi)
+[State Socialism and Anarchism: How Far They Agree, and Wherein They Differ](#en-state-socialism) · [Intelektuální vlastnictví jako překážka na cestě k prosperitě](#cz-sima-vlastnictvi) · [Man, Economy, and State with Power and Market](#en-man-economy) · [Property Rights and the Theory of Contracts](#en-title-transfer) · [Against Intellectual Property](#en-kinsella-ip) · [Obžaloba duševního vlastnictví](#cz-kinsella-vlastnictvi)
 
 **[Did medieval Iceland have private law?](http://localhost:3000/#note/iceland)**  Bylo právo na středověkém Islandu v soukromých rukou?
 
@@ -68,7 +68,7 @@ Vycházeli jsme z otázek v sekci Brain. K textům o svobodě a trhu jsme hledal
 
 **[Why can’t we count materials and hours?](http://localhost:3000/#note/opportunity-cost)**  Proč nestačí spočítat materiál a hodiny práce?
 
-[Principles of Economics](#en-principles) · [Zásady ekonomie](#cz-menger-zasady) · [On the Principles of Political Economy, and Taxation](#en-ricardo-principles) · [Stimulace hospodářství z pohledu rakouské školy](#cz-kindlova-stimulace) · [Co je vidět a co není vidět a jiné záhady ekonomie](#cz-bastiat-videt) · [Petice za zákaz slunce a jiné absurdity ekonomie](#cz-bastiat-petice) · [Selected Essays on Political Economy](#en-selected-essays) · [The Economic Point of View: An Essay in the History of Economic Thought](#en-economic-point-of-view) · [Politika očima ekonoma](#cz-buchanan-politika)
+[Principles of Economics](#en-principles) · [Zásady ekonomie](#cz-menger-zasady) · [On the Principles of Political Economy, and Taxation](#en-ricardo-principles) · [Stimulace hospodářství z pohledu rakouské školy](#cz-kindlova-stimulace) · [Co je vidět a co není vidět a jiné záhady ekonomie](#cz-bastiat-videt) · [Petice za zákaz slunce a jiné absurdity ekonomie](#cz-bastiat-petice) · [Selected Essays on Political Economy](#en-selected-essays) · [The Economic Point of View: An Essay in the History of Economic Thought](#en-economic-point-of-view) · [Politika očima ekonoma](#cz-buchanan-politika) · [Rozvoj dostupného bydlení](#cz-rental-fund) · [The impact of upzoning on housing construction in Auckland](#research-auckland-upzoning)
 
 **[Couldn’t we put all that knowledge online?](http://localhost:3000/#note/knowledge)**  Nemohli bychom všechny ty znalosti dát na internet?
 
@@ -88,11 +88,11 @@ Vycházeli jsme z otázek v sekci Brain. K textům o svobodě a trhu jsme hledal
 
 **[What if a project benefits people who never pay?](http://localhost:3000/#note/externalities)**  Co když z projektu těží i lidé, kteří za něj nikdy nezaplatí?
 
-[Place-Based Interventions at Scale: The Direct and Spillover Effects of Policing and City Services on Crime](#emp-bogota-patrols) · [Ekonomie a životní prostředí: Nepřátelé, či spojenci?](#cz-camrova-prostredi) · [Law, Property Rights, and Air Pollution](#en-air-pollution) · [Ekonomie, stát a drogy](#cz-pisar-drogy)
+[Local Effects of Large New Apartment Buildings in Low-Income Areas](#research-apartment-rents) · [Housing Market Spillovers: Evidence from the End of Rent Control in Cambridge, Massachusetts](#rent-cambridge) · [Place-Based Interventions at Scale: The Direct and Spillover Effects of Policing and City Services on Crime](#emp-bogota-patrols) · [Ekonomie a životní prostředí: Nepřátelé, či spojenci?](#cz-camrova-prostredi) · [Law, Property Rights, and Air Pollution](#en-air-pollution) · [Ekonomie, stát a drogy](#cz-pisar-drogy)
 
 **[Why should the first settler get the land?](http://localhost:3000/#note/ownership)**  Proč má půda připadnout prvnímu osadníkovi?
 
-[K bytové krisi](#cz-rasin-bytova-krise) · [Instead of a Book, by a Man Too Busy to Write One: A Fragmentary Exposition of Philosophical Anarchism](#en-instead-of-a-book) · [The Economics and Ethics of Private Property: Studies in Political Economy and Philosophy](#en-private-property) · [Second Treatise of Government](#hist-locke-labour) · [Intelektuální vlastnictví jako překážka na cestě k prosperitě](#cz-sima-vlastnictvi) · [Komunismus](#cz-havlicek-komunismus) · [Analýza teorie vlastnických práv](#cz-zeman-vlastnictvi) · [Liberalism: In the Classical Tradition](#en-liberalism) · [Against Intellectual Property](#en-kinsella-ip) · [Obžaloba duševního vlastnictví](#cz-kinsella-vlastnictvi) · [Kde domov můj? O nedostupnosti bydlení a problémech při výstavbě](#cz-kde-domov) · [What is Property? An Inquiry into the Principle of Right and of Government](#en-what-is-property) · [Listina základních práv a svobod](#hist-charter-rights) · [The Effects of Rent Control Expansion on Tenants, Landlords, and Inequality: Evidence from San Francisco](#research-rent) · [Property rights for the poor: Effects of land titling](#research-land-titles) · [Property Rights and Investment Incentives: Theory and Evidence from Ghana](#research-ghana) · [Z knihovničky utopického socialismu](#cz-nikodym-utopie)
+[K bytové krisi](#cz-rasin-bytova-krise) · [Instead of a Book, by a Man Too Busy to Write One: A Fragmentary Exposition of Philosophical Anarchism](#en-instead-of-a-book) · [Ceny nemovitostí - za období 2022–2024](#cz-prices-flats) · [Housing Market Spillovers: Evidence from the End of Rent Control in Cambridge, Massachusetts](#rent-cambridge) · [The Economics and Ethics of Private Property: Studies in Political Economy and Philosophy](#en-private-property) · [Second Treatise of Government](#hist-locke-labour) · [Intelektuální vlastnictví jako překážka na cestě k prosperitě](#cz-sima-vlastnictvi) · [Komunismus](#cz-havlicek-komunismus) · [Analýza teorie vlastnických práv](#cz-zeman-vlastnictvi) · [Liberalism: In the Classical Tradition](#en-liberalism) · [Property Rights and the Theory of Contracts](#en-title-transfer) · [Against Intellectual Property](#en-kinsella-ip) · [Obžaloba duševního vlastnictví](#cz-kinsella-vlastnictvi) · [Kde domov můj? O nedostupnosti bydlení a problémech při výstavbě](#cz-kde-domov) · [What is Property? An Inquiry into the Principle of Right and of Government](#en-what-is-property) · [Listina základních práv a svobod](#hist-charter-rights) · [The Effects of Rent Control Expansion on Tenants, Landlords, and Inequality: Evidence from San Francisco](#research-rent) · [Property rights for the poor: Effects of land titling](#research-land-titles) · [Property Rights and Investment Incentives: Theory and Evidence from Ghana](#research-ghana) · [Z knihovničky utopického socialismu](#cz-nikodym-utopie)
 
 **[Isn’t eviction an act of aggression?](http://localhost:3000/#note/nap)**  Není vystěhování projevem agrese?
 
@@ -100,7 +100,7 @@ Vycházeli jsme z otázek v sekci Brain. K textům o svobodě a trhu jsme hledal
 
 **[Didn’t we consent when we voted?](http://localhost:3000/#note/consent)**  Nevyjádřili jsme souhlas už tím, že jsme šli volit?
 
-[The Federalist Papers](#en-federalist-papers) · [Íslendingabók — Kristni saga: The Book of the Icelanders — The Story of the Conversion](#hist-iceland-one-law) · [Freedom and the Law](#en-freedom-law) · [Ústava České republiky](#hist-czech-constitution) · [The Politics of Obedience: The Discourse of Voluntary Servitude](#en-politics-obedience) · [Psaní ze dne 11. dubna 1848 do Frankfurtu](#hist-palacky-frankfurt) · [On the Duty of Civil Disobedience](#hist-thoreau-tax) · [Social Statics (1851)](#hist-spencer-exit) · [Prohlášení Charty 77](#hist-charter-77) · [Politika očima ekonoma](#cz-buchanan-politika) · [Second Treatise of Government](#hist-locke-labour) · [The Participation Dividend of Taxation: How Citizens in Congo Engage More with the State When it Tries to Tax Them](#emp-tax-participation) · [Toleranční patent](#hist-toleration-moravia) · [Co jest obec? (2)](#hist-havlicek-obec) · [Liberalism: In the Classical Tradition](#en-liberalism) · [Liberalismus](#cz-mises-liberalismus) · [No Treason](#en-no-treason) · [Anatomie Státu](#cz-rothbard-anatomie) · [Anatomy of the State](#en-anatomy) · [The Ethics of Liberty](#en-ethics-liberty) · [Against Intellectual Property](#en-kinsella-ip) · [The Republic of Cospaia: history of a state born by mistake in Valtiberina](#hist-cospaia-map) · [Declaration of Independence: A Transcription](#hist-american-independence) · [Prohlášení nezávislosti československého národa jeho prozatímní vládou československou](#hist-washington-declaration) · [A Fine is a Price](#research-fine)
+[The Federalist Papers](#en-federalist-papers) · [Íslendingabók — Kristni saga: The Book of the Icelanders — The Story of the Conversion](#hist-iceland-one-law) · [Freedom and the Law](#en-freedom-law) · [Ústava České republiky](#hist-czech-constitution) · [The Politics of Obedience: The Discourse of Voluntary Servitude](#en-politics-obedience) · [Psaní ze dne 11. dubna 1848 do Frankfurtu](#hist-palacky-frankfurt) · [On the Duty of Civil Disobedience](#hist-thoreau-tax) · [Social Statics (1851)](#hist-spencer-exit) · [Prohlášení Charty 77](#hist-charter-77) · [Politika očima ekonoma](#cz-buchanan-politika) · [Second Treatise of Government](#hist-locke-labour) · [The Participation Dividend of Taxation: How Citizens in Congo Engage More with the State When it Tries to Tax Them](#emp-tax-participation) · [Toleranční patent](#hist-toleration-moravia) · [Co jest obec? (2)](#hist-havlicek-obec) · [Liberalism: In the Classical Tradition](#en-liberalism) · [Liberalismus](#cz-mises-liberalismus) · [No Treason](#en-no-treason) · [Anatomie Státu](#cz-rothbard-anatomie) · [Anatomy of the State](#en-anatomy) · [Property Rights and the Theory of Contracts](#en-title-transfer) · [The Ethics of Liberty](#en-ethics-liberty) · [Against Intellectual Property](#en-kinsella-ip) · [The Republic of Cospaia: history of a state born by mistake in Valtiberina](#hist-cospaia-map) · [Declaration of Independence: A Transcription](#hist-american-independence) · [Nahrstedt v. Lakeside Village Condominium Assn.](#doc-nahrstedt) · [Prohlášení nezávislosti československého národa jeho prozatímní vládou československou](#hist-washington-declaration) · [A Fine is a Price](#research-fine)
 
 **[Why call taxes theft when society makes earnings possible?](http://localhost:3000/#note/taxation)**  Proč říkat daním krádež, když nám společnost umožňuje vydělávat?
 
@@ -136,7 +136,7 @@ Vycházeli jsme z otázek v sekci Brain. K textům o svobodě a trhu jsme hledal
 
 **[Why tolerate inherited inequality?](http://localhost:3000/#note/inequality)**  Proč tolerovat nerovnost, která se dědí?
 
-[Peněžní reforma](#hist-currency-reform-1953) · [Vývoj genderové mzdové nerovnosti v České republice za posledních 20 let](#cz-bilkova-mzdy) · [Vnímání příjmových nerovností a preference ohledně rozdělení příjmů v České republice](#cz-petrusek-nerovnosti) · [Vývoj cen a dostupnosti potravin v Česku 2010–2025](#cz-ceny-potravin) · [Matematický model Giniho koeficientu a zhodnocení redistribuční funkce daňového systému České republiky](#cz-gencev-gini) · [The Effects of Rent Control Expansion on Tenants, Landlords, and Inequality: Evidence from San Francisco](#research-rent)
+[City-wide effects of new housing supply: Evidence from moving chains](#research-helsinki-chains) · [Peněžní reforma](#hist-currency-reform-1953) · [Vývoj genderové mzdové nerovnosti v České republice za posledních 20 let](#cz-bilkova-mzdy) · [Vnímání příjmových nerovností a preference ohledně rozdělení příjmů v České republice](#cz-petrusek-nerovnosti) · [Vývoj cen a dostupnosti potravin v Česku 2010–2025](#cz-ceny-potravin) · [Matematický model Giniho koeficientu a zhodnocení redistribuční funkce daňového systému České republiky](#cz-gencev-gini) · [The Effects of Rent Control Expansion on Tenants, Landlords, and Inequality: Evidence from San Francisco](#research-rent)
 
 **[Why would anyone pay if everyone benefits?](http://localhost:3000/#note/public-goods)**  Proč by někdo platil za něco, z čeho mají užitek všichni?
 
@@ -192,7 +192,7 @@ Vycházeli jsme z otázek v sekci Brain. K textům o svobodě a trhu jsme hledal
 
 **[Is praxeology unfalsifiable?](http://localhost:3000/#note/falsifiability)**  Je praxeologie nevyvratitelná?
 
-[Human Action: A Treatise on Economics](#en-human-action) · [Rakouská teorie hospodářského cyklu: VAR analýza pro USA v letech 1978–2013](#cz-komrska-cyklus) · [Investigations into the Method of the Social Sciences with Special Reference to Economics](#en-menger-investigations) · [Competition as a Discovery Procedure](#en-competition-discovery) · [Historické prostředí vzniku Rakouské ekonomické školy](#cz-mises-historie) · [Lidské jednání: Pojednání o ekonomii](#cz-mises-jednani) · [The Historical Setting of the Austrian School of Economics](#en-historical-setting) · [Theory and History: An Interpretation of Social and Economic Evolution](#en-theory-history) · [Taktické omyly ekonomů rakouské školy při „dobývání ortodoxie“](#cz-kovanda-ortodoxie) · [Praxeology: The Methodology of Austrian Economics](#en-praxeology) · [Od Misese k Schutzovi. Otázka apriorismu v ekonomii](#cz-specian-apriorismus)
+[Human Action: A Treatise on Economics](#en-human-action) · [Rakouská teorie hospodářského cyklu: VAR analýza pro USA v letech 1978–2013](#cz-komrska-cyklus) · [Investigations into the Method of the Social Sciences with Special Reference to Economics](#en-menger-investigations) · [Competition as a Discovery Procedure](#en-competition-discovery) · [Historické prostředí vzniku Rakouské ekonomické školy](#cz-mises-historie) · [Lidské jednání: Pojednání o ekonomii](#cz-mises-jednani) · [The Historical Setting of the Austrian School of Economics](#en-historical-setting) · [Theory and History: An Interpretation of Social and Economic Evolution](#en-theory-history) · [Taktické omyly ekonomů rakouské školy při „dobývání ortodoxie“](#cz-kovanda-ortodoxie) · [Praxeology: The Methodology of Austrian Economics](#en-praxeology) · [Od Misese k Schutzovi. Otázka apriorismu v ekonomii](#cz-specian-apriorismus) · [The impact of upzoning on housing construction in Auckland](#research-auckland-upzoning)
 
 **[Does behavioral economics refute Mises?](http://localhost:3000/#note/rationality)**  Vyvrací behaviorální ekonomie Misesovu teorii?
 
@@ -204,11 +204,11 @@ Vycházeli jsme z otázek v sekci Brain. K textům o svobodě a trhu jsme hledal
 
 **[Why wouldn’t investors see cheap credit ending?](http://localhost:3000/#note/expectations)**  Proč by investoři nepočítali s koncem levných úvěrů?
 
-[Rakouská teorie hospodářského cyklu: VAR analýza pro USA v letech 1978–2013](#cz-komrska-cyklus) · [Prices and Production and Other Works: F. A. Hayek on Money, the Business Cycle, and the Gold Standard](#en-prices-production) · [The General Theory of Employment, Interest and Money](#en-keynes-general-theory) · [Možnosti identifikace bublin cen aktiv v české ekonomice](#cz-komarek-bubliny) · [Capital and Its Structure](#en-capital-structure) · [Taktické omyly ekonomů rakouské školy při „dobývání ortodoxie“](#cz-kovanda-ortodoxie) · [Současná finanční krize očima rakouské školy](#cz-pfeifer-krize) · [When Credit Bites Back](#research-credit-bites)
+[Rakouská teorie hospodářského cyklu: VAR analýza pro USA v letech 1978–2013](#cz-komrska-cyklus) · [Prices and Production and Other Works: F. A. Hayek on Money, the Business Cycle, and the Gold Standard](#en-prices-production) · [The General Theory of Employment, Interest and Money](#en-keynes-general-theory) · [Možnosti identifikace bublin cen aktiv v české ekonomice](#cz-komarek-bubliny) · [Capital and Its Structure](#en-capital-structure) · [Taktické omyly ekonomů rakouské školy při „dobývání ortodoxie“](#cz-kovanda-ortodoxie) · [Současná finanční krize očima rakouské školy](#cz-pfeifer-krize) · [When Credit Bites Back](#research-credit-bites) · [Upzoning Chicago: Impacts of a Zoning Reform on Property Values and Housing Construction](#research-chicago-upzoning)
 
 **[Can the first owners close off an entire coast?](http://localhost:3000/#note/exclusion)**  Mohou první vlastníci uzavřít celé pobřeží?
 
-[Instead of a Book, by a Man Too Busy to Write One: A Fragmentary Exposition of Philosophical Anarchism](#en-instead-of-a-book) · [Second Treatise of Government](#hist-locke-labour) · [The Effects of Rent Control Expansion on Tenants, Landlords, and Inequality: Evidence from San Francisco](#research-rent)
+[Instead of a Book, by a Man Too Busy to Write One: A Fragmentary Exposition of Philosophical Anarchism](#en-instead-of-a-book) · [Second Treatise of Government](#hist-locke-labour) · [Effectiveness and supply effects of high-coverage rent control policies](#rent-catalonia) · [The Effects of Rent Control Expansion on Tenants, Landlords, and Inequality: Evidence from San Francisco](#research-rent) · [Shelley v. Kraemer](#doc-shelley) · [The rise and effects of homeowners associations](#study-hoa-premium)
 
 **[Can I freely accept a job if refusal means hunger?](http://localhost:3000/#note/work-or-starve)**  Mohu práci přijmout svobodně, když mi při odmítnutí hrozí hlad?
 
@@ -236,7 +236,7 @@ Vycházeli jsme z otázek v sekci Brain. K textům o svobodě a trhu jsme hledal
 
 **[Who gets covered when healthy people leave?](http://localhost:3000/#note/insurance)**  Kdo zůstane pojištěný, když zdraví lidé odejdou?
 
-[Risk, Uncertainty, and Profit](#en-risk-uncertainty-profit) · [The Private Production of Defense](#en-private-defense) · [Ne až tak divoký „divoký“ kapitalismus](#cz-rihak-kapitalismus) · [Mutual Aid: A Factor of Evolution](#hist-kropotkin-mutual-aid)
+[Risk, Uncertainty, and Profit](#en-risk-uncertainty-profit) · [The Private Production of Defense](#en-private-defense) · [Ne až tak divoký „divoký“ kapitalismus](#cz-rihak-kapitalismus) · [Affordable Housing and City Welfare](#rent-insurance) · [Mutual Aid: A Factor of Evolution](#hist-kropotkin-mutual-aid)
 
 **[Who would accept money without a state?](http://localhost:3000/#note/money-origins)**  Kdo by přijímal peníze bez státu?
 
@@ -280,7 +280,7 @@ Vycházeli jsme z otázek v sekci Brain. K textům o svobodě a trhu jsme hledal
 
 **[Do speculators make shortages worse?](http://localhost:3000/#note/speculation)**  Prohlubují spekulanti nedostatek zboží?
 
-[On the Behaviour of Commodity Prices](#econ-commodity-storage) · [Defending the Undefendable: The Pimp, Prostitute, Scab, Slumlord, Libeler, Moneylender, and Other Scapegoats in the Rogue’s Gallery of American Society](#en-defending-undefendable)
+[On the Behaviour of Commodity Prices](#econ-commodity-storage) · [Defending the Undefendable: The Pimp, Prostitute, Scab, Slumlord, Libeler, Moneylender, and Other Scapegoats in the Rogue’s Gallery of American Society](#en-defending-undefendable) · [Upzoning Chicago: Impacts of a Zoning Reform on Property Values and Housing Construction](#research-chicago-upzoning)
 
 **[Does waiting explain all interest?](http://localhost:3000/#note/time-preference)**  Stačí k vysvětlení úroku samotné čekání?
 
@@ -340,7 +340,7 @@ Vycházeli jsme z otázek v sekci Brain. K textům o svobodě a trhu jsme hledal
 
 **[Does paying benefits keep people poor?](http://localhost:3000/#note/poverty)**  Udržují sociální dávky lidi v chudobě?
 
-[Vývoj cen a dostupnosti potravin v Česku 2010–2025](#cz-ceny-potravin) · [Property rights for the poor: Effects of land titling](#research-land-titles)
+[Local Effects of Large New Apartment Buildings in Low-Income Areas](#research-apartment-rents) · [City-wide effects of new housing supply: Evidence from moving chains](#research-helsinki-chains) · [Příjmy a životní podmínky domácností - data za rok 2025](#cz-housing-burden) · [Vývoj cen a dostupnosti potravin v Česku 2010–2025](#cz-ceny-potravin) · [Zákon o podpoře bydlení](#cz-housing-support) · [Property rights for the poor: Effects of land titling](#research-land-titles)
 
 **[Is Social Security a Ponzi scheme?](http://localhost:3000/#note/social-security)**  Je americký důchodový systém Social Security Ponziho schéma?
 
@@ -364,7 +364,7 @@ Vycházeli jsme z otázek v sekci Brain. K textům o svobodě a trhu jsme hledal
 
 **[Will competition make discrimination disappear?](http://localhost:3000/#note/discrimination)**  Odstraní konkurence diskriminaci?
 
-[Antidiskriminační zákon a jeho ekonomické a právní souvislosti z pohledu liberální ekonomie](#cz-brozova-diskriminace) · [Vývoj genderové mzdové nerovnosti v České republice za posledních 20 let](#cz-bilkova-mzdy) · [A Vindication of the Rights of Woman With Strictures on Political and Moral Subjects](#hist-wollstonecraft-education) · [Prohlášení nezávislosti československého národa jeho prozatímní vládou československou](#hist-washington-declaration)
+[Antidiskriminační zákon a jeho ekonomické a právní souvislosti z pohledu liberální ekonomie](#cz-brozova-diskriminace) · [Vývoj genderové mzdové nerovnosti v České republice za posledních 20 let](#cz-bilkova-mzdy) · [A Vindication of the Rights of Woman With Strictures on Political and Moral Subjects](#hist-wollstonecraft-education) · [Shelley v. Kraemer](#doc-shelley) · [Prohlášení nezávislosti československého národa jeho prozatímní vládou československou](#hist-washington-declaration)
 
 **[What does a victim have the right to demand?](http://localhost:3000/#note/punishment)**  Co má oběť právo požadovat?
 
@@ -416,11 +416,11 @@ Vycházeli jsme z otázek v sekci Brain. K textům o svobodě a trhu jsme hledal
 
 **[Does competition reward cutting corners?](http://localhost:3000/#note/service-quality)**  Vyplácí se v konkurenci šetřit na kvalitě?
 
-[The Privatization of Roads and Highways: Human and Economic Factors](#en-roads) · [Tax Farming Redux: Experimental Evidence on Performance Pay for Tax Collectors](#emp-collector-pay) · [Bureaucracy](#en-bureaucracy) · [Byrokracie](#cz-mises-byrokracie) · [Power to the People: Evidence from a Randomized Field Experiment on Community-Based Monitoring in Uganda](#emp-uganda-clinics) · [The Proper Scope of Government: Theory and an Application to Prisons](#inst-prison-contracts) · [Active and Passive Waste in Government Spending: Evidence from a Policy Experiment](#emp-italy-procurement) · [A Fine is a Price](#research-fine)
+[The Privatization of Roads and Highways: Human and Economic Factors](#en-roads) · [Tax Farming Redux: Experimental Evidence on Performance Pay for Tax Collectors](#emp-collector-pay) · [Bureaucracy](#en-bureaucracy) · [Byrokracie](#cz-mises-byrokracie) · [Power to the People: Evidence from a Randomized Field Experiment on Community-Based Monitoring in Uganda](#emp-uganda-clinics) · [Zákon o podpoře bydlení](#cz-housing-support) · [The Proper Scope of Government: Theory and an Application to Prisons](#inst-prison-contracts) · [Active and Passive Waste in Government Spending: Evidence from a Policy Experiment](#emp-italy-procurement) · [A Fine is a Price](#research-fine)
 
 **[Can a bureaucracy police itself?](http://localhost:3000/#note/public-audits)**  Dokáže úřad sám sebe kontrolovat?
 
-[Pitfalls of Participatory Programs: Evidence from a Randomized Evaluation in Education in India](#emp-india-reading-camps) · [Tax Farming Redux: Experimental Evidence on Performance Pay for Tax Collectors](#emp-collector-pay) · [The Federalist Papers](#en-federalist-papers) · [The State Capacity Ceiling on Tax Rates: Evidence from Randomized Tax Abatements in the DRC](#emp-congo-tax-rates) · [Exposing Corrupt Politicians: The Effects of Brazil’s Publicly Released Audits on Electoral Outcomes](#emp-brazil-audit-timing) · [Co jest byrokratie?](#cz-havlicek-byrokratie) · [Analýza vývoje ekonomické kondice a efektivnosti privatizačního procesu bank v České republice](#cz-zeman-banky) · [Bureaucracy](#en-bureaucracy) · [Byrokracie](#cz-mises-byrokracie) · [Power to the People: Evidence from a Randomized Field Experiment on Community-Based Monitoring in Uganda](#emp-uganda-clinics) · [Active and Passive Waste in Government Spending: Evidence from a Policy Experiment](#emp-italy-procurement) · [Local Elites as State Capacity: How City Chiefs Use Local Information to Increase Tax Compliance in the Democratic Republic of the Congo](#emp-congo-local-chiefs) · [Kde domov můj? O nedostupnosti bydlení a problémech při výstavbě](#cz-kde-domov) · [The Regulation of Entry](#research-entry)
+[Pitfalls of Participatory Programs: Evidence from a Randomized Evaluation in Education in India](#emp-india-reading-camps) · [Tax Farming Redux: Experimental Evidence on Performance Pay for Tax Collectors](#emp-collector-pay) · [The Federalist Papers](#en-federalist-papers) · [The State Capacity Ceiling on Tax Rates: Evidence from Randomized Tax Abatements in the DRC](#emp-congo-tax-rates) · [Exposing Corrupt Politicians: The Effects of Brazil’s Publicly Released Audits on Electoral Outcomes](#emp-brazil-audit-timing) · [Co jest byrokratie?](#cz-havlicek-byrokratie) · [Analýza vývoje ekonomické kondice a efektivnosti privatizačního procesu bank v České republice](#cz-zeman-banky) · [Bureaucracy](#en-bureaucracy) · [Byrokracie](#cz-mises-byrokracie) · [Power to the People: Evidence from a Randomized Field Experiment on Community-Based Monitoring in Uganda](#emp-uganda-clinics) · [Rozvoj dostupného bydlení](#cz-rental-fund) · [Active and Passive Waste in Government Spending: Evidence from a Policy Experiment](#emp-italy-procurement) · [Local Elites as State Capacity: How City Chiefs Use Local Information to Increase Tax Compliance in the Democratic Republic of the Congo](#emp-congo-local-chiefs) · [Kde domov můj? O nedostupnosti bydlení a problémech při výstavbě](#cz-kde-domov) · [The Regulation of Entry](#research-entry)
 
 **[Who gets a road when the state sells it?](http://localhost:3000/#note/privatization)**  Komu připadne silnice, když ji stát prodá?
 
@@ -472,7 +472,7 @@ Vycházeli jsme z otázek v sekci Brain. K textům o svobodě a trhu jsme hledal
 
 **[Can we add up gains and losses?](http://localhost:3000/#note/welfare-comparisons)**  Můžeme sčítat zisky a ztráty různých lidí?
 
-[Principles of Economics](#en-principles) · [Vnímání příjmových nerovností a preference ohledně rozdělení příjmů v České republice](#cz-petrusek-nerovnosti) · [Ekonomie státních zásahů](#cz-rothbard-zasahy) · [Power and Market: Government and the Economy](#en-power-market)
+[Principles of Economics](#en-principles) · [Příjmy a životní podmínky domácností - data za rok 2025](#cz-housing-burden) · [Vnímání příjmových nerovností a preference ohledně rozdělení příjmů v České republice](#cz-petrusek-nerovnosti) · [Affordable Housing and City Welfare](#rent-insurance) · [Ekonomie státních zásahů](#cz-rothbard-zasahy) · [Power and Market: Government and the Economy](#en-power-market)
 
 **[Can Austrian economics use equations and experiments?](http://localhost:3000/#note/math-models)**  Může rakouská ekonomie používat rovnice a experimenty?
 
@@ -493,6 +493,22 @@ Vycházeli jsme z otázek v sekci Brain. K textům o svobodě a trhu jsme hledal
 **[Can a city collect more by cutting a tax?](http://localhost:3000/#note/tax-capacity)**  Může město po snížení daně vybrat víc?
 
 [Tax Farming Redux: Experimental Evidence on Performance Pay for Tax Collectors](#emp-collector-pay) · [The State Capacity Ceiling on Tax Rates: Evidence from Randomized Tax Abatements in the DRC](#emp-congo-tax-rates) · [Local Elites as State Capacity: How City Chiefs Use Local Information to Increase Tax Compliance in the Democratic Republic of the Congo](#emp-congo-local-chiefs) · [The Origins of State Capacity: Property Rights, Taxation, and Politics](#emp-legal-fiscal-capacity)
+
+**[Can rent control help current tenants but hurt newcomers?](http://localhost:3000/#note/rent-control)**  Může regulace nájemného pomoci stávajícím nájemníkům a uškodit nově příchozím?
+
+[K bytové krisi](#cz-rasin-bytova-krise) · [Civil Code § 4741 — Rental restrictions in common interest developments](#doc-ca-rentals) · [Housing Market Spillovers: Evidence from the End of Rent Control in Cambridge, Massachusetts](#rent-cambridge) · [Affordable Housing and City Welfare](#rent-insurance) · [Effectiveness and supply effects of high-coverage rent control policies](#rent-catalonia) · [The Effects of Rent Control Expansion on Tenants, Landlords, and Inequality: Evidence from San Francisco](#research-rent)
+
+**[How could a flat I can’t afford help me?](http://localhost:3000/#note/housing-supply)**  Jak mi může pomoci byt, na který nemám?
+
+[Local Effects of Large New Apartment Buildings in Low-Income Areas](#research-apartment-rents) · [Civil Code § 4741 — Rental restrictions in common interest developments](#doc-ca-rentals) · [Deed Restrictions](#doc-houston-deeds) · [City-wide effects of new housing supply: Evidence from moving chains](#research-helsinki-chains) · [Kde domov můj? O nedostupnosti bydlení a problémech při výstavbě](#cz-kde-domov) · [The impact of upzoning on housing construction in Auckland](#research-auckland-upzoning) · [The rise and effects of homeowners associations](#study-hoa-premium) · [Upzoning Chicago: Impacts of a Zoning Reform on Property Values and Housing Construction](#research-chicago-upzoning)
+
+**[Is housing getting less affordable in Czechia?](http://localhost:3000/#note/czech-housing)**  Je bydlení v Česku stále méně dostupné?
+
+[K bytové krisi](#cz-rasin-bytova-krise) · [Ceny nemovitostí - za období 2022–2024](#cz-prices-flats) · [Příjmy a životní podmínky domácností - data za rok 2025](#cz-housing-burden) · [Rozvoj dostupného bydlení](#cz-rental-fund) · [Zákon o podpoře bydlení](#cz-housing-support) · [Kde domov můj? O nedostupnosti bydlení a problémech při výstavbě](#cz-kde-domov)
+
+**[Could a private neighborhood ban affordable housing?](http://localhost:3000/#note/private-zoning)**  Mohla by soukromá čtvrť zakázat dostupné bydlení?
+
+[Civil Code § 4741 — Rental restrictions in common interest developments](#doc-ca-rentals) · [Deed Restrictions](#doc-houston-deeds) · [Property Rights and the Theory of Contracts](#en-title-transfer) · [Nahrstedt v. Lakeside Village Condominium Assn.](#doc-nahrstedt) · [Shelley v. Kraemer](#doc-shelley) · [The rise and effects of homeowners associations](#study-hoa-premium)
 
 <a id="book"></a>
 
@@ -2364,6 +2380,20 @@ Podnikatel si všimne příležitosti ke směně, kterou oba obchodníci přehl�
 
 [Back to questions · Zpět k otázkám](#questions)
 
+<a id="rent-insurance"></a>
+
+### Affordable Housing and City Welfare
+
+**Jack Favilukis, Pierre Mabille and Stijn Van Nieuwerburgh** · 2022 · Columbia Business School · April 2022 manuscript · EN · [PDF](<https://business.columbia.edu/sites/default/files-efs/citation_file_upload/Affordablehousing_01112022.pdf>)
+
+A predictable rent can protect a household when income drops. This model of metropolitan New York weighs that insurance against effects on construction and where people live. The welfare estimate depends on which households get access to protected apartments.
+
+Předvídatelné nájemné může domácnost ochránit při poklesu příjmů. Model newyorské metropolitní oblasti porovnává přínos této pojistky s dopady na výstavbu a volbu bydliště. Výsledek závisí na tom, které domácnosti se k chráněným bytům dostanou.
+
+[Can rent control help current tenants but hurt newcomers?](http://localhost:3000/#note/rent-control) · [Who gets covered when healthy people leave?](http://localhost:3000/#note/insurance) · [Can we add up gains and losses?](http://localhost:3000/#note/welfare-comparisons)
+
+[Back to questions · Zpět k otázkám](#questions)
+
 <a id="cz-havel-law"></a>
 
 ### John Law a jeho Systém: 1716–1720
@@ -2712,6 +2742,20 @@ Rothbard rozlišuje výroky, které podle něj plynou ze samotného pojmu jedná
 
 [Back to questions · Zpět k otázkám](#questions)
 
+<a id="en-title-transfer"></a>
+
+### Property Rights and the Theory of Contracts
+
+**Murray N. Rothbard** · 2007 · Mises Institute · The Ethics of Liberty, ch. 19 · EN · [Text](<https://mises.org/mises-daily/property-rights-and-theory-contracts>)
+
+Rothbard asks what passed from one person to another when they signed. Apply that test to a deed. Did the buyer receive a limited right to build, or did the buyer merely promise to keep a garden?
+
+Rothbard se ptá, jaké právo přešlo podpisem z jednoho člověka na druhého. Zkuste to u kupní smlouvy. Získal kupující jen omezené právo stavět, nebo pouze slíbil, že zachová zahradu?
+
+[Could a private neighborhood ban affordable housing?](http://localhost:3000/#note/private-zoning) · [Didn’t we consent when we voted?](http://localhost:3000/#note/consent) · [Why should the first settler get the land?](http://localhost:3000/#note/ownership) · [Why can a corporation own an idea?](http://localhost:3000/#note/ip)
+
+[Back to questions · Zpět k otázkám](#questions)
+
 <a id="en-kinsella-ip"></a>
 
 ### Against Intellectual Property
@@ -3016,6 +3060,34 @@ Ve srovnání 61 zemí v letech 1980–1997 souviselo zavedení výslovných zá
 
 [Back to questions · Zpět k otázkám](#questions)
 
+<a id="research-apartment-rents"></a>
+
+### Local Effects of Large New Apartment Buildings in Low-Income Areas
+
+**Brian J. Asquith, Evan Mast and Davin Reed** · 2023 · The Review of Economics and Statistics 105(2), 359–375 · EN · [Record · Záznam](<https://ideas.repec.org/a/tpr/restat/v105y2023i2p359-375.html>)
+
+A new building can attract both tenants and shops. The authors compare rents close to large projects with rents farther away or near later projects. Their estimate captures the net local effect, while the fate of a particular household facing eviction remains open.
+
+Nový dům může přilákat nájemníky i obchody. Autoři srovnávají nájemné v okolí velkých novostaveb s nájemným ve větší vzdálenosti nebo poblíž pozdější výstavby. Odhad zachycuje celkový místní dopad. Osud konkrétní domácnosti, které hrozí vystěhování, z něj nevyčteme.
+
+[How could a flat I can’t afford help me?](http://localhost:3000/#note/housing-supply) · [What if a project benefits people who never pay?](http://localhost:3000/#note/externalities) · [Does paying benefits keep people poor?](http://localhost:3000/#note/poverty)
+
+[Back to questions · Zpět k otázkám](#questions)
+
+<a id="research-helsinki-chains"></a>
+
+### City-wide effects of new housing supply: Evidence from moving chains
+
+**Cristina Bratu, Oskari Harjunen and Tuukka Saarimaa** · 2021 · VATT Working Papers 146 · EN · [Text](<https://www.doria.fi/handle/10024/181666>)
+
+In Helsinki, follow the people who moved into new homes back to their previous addresses, then repeat. Page 14 and table A1 show how the estimated reach of the chains changes with neighborhood boundaries. A vacancy in a poorer district and a rent cut are different outcomes.
+
+Autoři v Helsinkách zjišťují, odkud přišli obyvatelé nových bytů, a pak stejným způsobem sledují další stěhování. Na straně 14 a v tabulce A1 ukazují, jak odhadovaný dosah řetězců závisí na vymezení čtvrtí. Uvolnění bytu v chudší čtvrti a pokles nájemného jsou různé věci.
+
+[How could a flat I can’t afford help me?](http://localhost:3000/#note/housing-supply) · [Does paying benefits keep people poor?](http://localhost:3000/#note/poverty) · [Why tolerate inherited inequality?](http://localhost:3000/#note/inequality)
+
+[Back to questions · Zpět k otázkám](#questions)
+
 <a id="hist-currency-reform-1953"></a>
 
 ### Peněžní reforma
@@ -3044,6 +3116,20 @@ Historie ČNB rozlišuje kolkování bankovek při měnové odluce roku 1919 a z
 
 [Back to questions · Zpět k otázkám](#questions)
 
+<a id="cz-housing-burden"></a>
+
+### Příjmy a životní podmínky domácností - data za rok 2025
+
+**Český statistický úřad** · 2026 · Český statistický úřad · CS · [Text](<https://csu.gov.cz/produkty/prijmy-a-zivotni-podminky-domacnosti-2025>)
+
+The share of income spent on housing fell, yet more households described the expense as a heavy burden. Open Stručný komentář and compare the two percentages. The survey relates costs in spring 2025 to income earned in 2024.
+
+Podíl výdajů na bydlení na příjmech klesl, přesto více domácností označilo tyto výdaje za velkou zátěž. Ve Stručném komentáři porovnejte oba podíly. Šetření vztahuje náklady z jara 2025 k příjmům za rok 2024.
+
+[Is housing getting less affordable in Czechia?](http://localhost:3000/#note/czech-housing) · [Does paying benefits keep people poor?](http://localhost:3000/#note/poverty) · [Can we add up gains and losses?](http://localhost:3000/#note/welfare-comparisons)
+
+[Back to questions · Zpět k otázkám](#questions)
+
 <a id="research-mariel"></a>
 
 ### The Impact of the Mariel Boatlift on the Miami Labor Market
@@ -3069,6 +3155,20 @@ Could a sugar refiner recover the cost of a price war by buying rivals more chea
 Mohla se rafinerii cukru cenová válka vyplatit díky tomu, že pak levněji koupila konkurenty? Autoři odhadují náklady a marže při dvou vlnách vstupu nových firem na trh a v jednom případě nacházejí pro tuto hypotézu oporu. Ze samotného zlevnění těžko poznáme, zda se predátorská strategie vyplatila.
 
 [Can selling below cost pay off?](http://localhost:3000/#note/predation)
+
+[Back to questions · Zpět k otázkám](#questions)
+
+<a id="rent-cambridge"></a>
+
+### Housing Market Spillovers: Evidence from the End of Rent Control in Cambridge, Massachusetts
+
+**David H. Autor, Christopher J. Palmer and Parag A. Pathak** · 2014 · Journal of Political Economy 122(3), 661–717 · MIT Economics · EN · [PDF](<https://economics.mit.edu/sites/default/files/publications/housing%20market%202014.pdf>)
+
+After Cambridge lifted controls, prices also rose for nearby homes that had never been regulated. Look at how the authors compare neighborhoods. Higher property values can enrich owners while putting buyers under pressure.
+
+Po zrušení regulace v Cambridge zdražily i okolní nemovitosti, které jí nikdy nepodléhaly. Všimněte si, jak autoři porovnávají jednotlivé čtvrti. Růst cen může obohatit majitele a současně ztížit situaci kupujícím.
+
+[Can rent control help current tenants but hurt newcomers?](http://localhost:3000/#note/rent-control) · [What if a project benefits people who never pay?](http://localhost:3000/#note/externalities) · [Why should the first settler get the land?](http://localhost:3000/#note/ownership)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -3254,6 +3354,20 @@ V obchodních čtvrtích Los Angeles se ze společných prostředků hradily mí
 
 [Back to questions · Zpět k otázkám](#questions)
 
+<a id="rent-catalonia"></a>
+
+### Effectiveness and supply effects of high-coverage rent control policies
+
+**Jordi Jofre-Monseny, Rodrigo Martínez-Mazza and Mariona Segú** · 2023 · Institut d’Economia de Barcelona · Working Paper 2022/02, March 2023 revision · EN · [PDF](<https://ieb.ub.edu/wp-content/uploads/2022/02/Doc2022-02.pdf>)
+
+In Catalonia, the authors find lower rents without a detectable decline in the number of active rentals. They use contracts registered during a short policy window. A builder deciding whether to break ground next year may take longer to respond.
+
+V Katalánsku autoři zjistili nižší nájemné, aniž zaznamenali pokles počtu pronajímaných bytů. Vycházejí ze smluv evidovaných během krátkého období regulace. Reakce stavebníka, který se rozhoduje, zda příští rok zahájí stavbu, se může projevit později.
+
+[Can rent control help current tenants but hurt newcomers?](http://localhost:3000/#note/rent-control) · [Can the first owners close off an entire coast?](http://localhost:3000/#note/exclusion)
+
+[Back to questions · Zpět k otázkám](#questions)
+
 <a id="econ-retail-concentration"></a>
 
 ### Minimum Wage Employment Effects and Labour Market Concentration
@@ -3432,7 +3546,7 @@ The contributors examine Czech housing affordability through planning, construct
 
 Autoři zkoumají dostupnost bydlení v Česku z pohledu plánování, výstavby i odporu místních obyvatel. U každého návrhu sledujte zvlášť délku povolování, počet dokončených bytů a nájemné. Tyto ukazatele se mohou vyvíjet různě.
 
-[Can one owner block a road that thousands need?](http://localhost:3000/#note/holdout) · [Why should the first settler get the land?](http://localhost:3000/#note/ownership) · [Can a bureaucracy police itself?](http://localhost:3000/#note/public-audits)
+[Can one owner block a road that thousands need?](http://localhost:3000/#note/holdout) · [Why should the first settler get the land?](http://localhost:3000/#note/ownership) · [Can a bureaucracy police itself?](http://localhost:3000/#note/public-audits) · [Is housing getting less affordable in Czechia?](http://localhost:3000/#note/czech-housing) · [How could a flat I can’t afford help me?](http://localhost:3000/#note/housing-supply)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -3446,7 +3560,7 @@ A 1994 policy change let researchers follow both tenants and owners. Fewer incum
 
 Změna pravidel v roce 1994 umožnila sledovat nájemníky i majitele. Méně dosavadních nájemníků muselo odejít, ale dotčení majitelé snížili nabídku nájemního bydlení o 15 %. Mohou stávající nájemníci získat na úkor budoucích zájemců?
 
-[Why should the first settler get the land?](http://localhost:3000/#note/ownership) · [Why tolerate inherited inequality?](http://localhost:3000/#note/inequality) · [Can the first owners close off an entire coast?](http://localhost:3000/#note/exclusion)
+[Why should the first settler get the land?](http://localhost:3000/#note/ownership) · [Why tolerate inherited inequality?](http://localhost:3000/#note/inequality) · [Can the first owners close off an entire coast?](http://localhost:3000/#note/exclusion) · [Can rent control help current tenants but hurt newcomers?](http://localhost:3000/#note/rent-control)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -3475,6 +3589,20 @@ Allen finds that British productivity rose in the first half of the nineteenth c
 Podle Allenových odhadů v Británii v první polovině 19. století rostla produktivita, zatímco reálné mzdy stagnovaly. Mzdy začaly s produktivitou držet krok až později. Z celostátních údajů nezjistíme, kolik si mohl konkrétní dělník z textilky vydělat jinde.
 
 [Did the Industrial Revolution quickly make workers richer?](http://localhost:3000/#note/factory-wages)
+
+[Back to questions · Zpět k otázkám](#questions)
+
+<a id="research-auckland-upzoning"></a>
+
+### The impact of upzoning on housing construction in Auckland
+
+**Ryan Greenaway-McGrevy and Peter C. B. Phillips** · 2023 · Journal of Urban Economics 136, 103555 · EN · [Record · Záznam](<https://ideas.repec.org/a/eee/juecon/v136y2023ics0094119023000244.html>)
+
+If a builder switches sites after a planning reform, the newly eligible area gains a project while the comparison area loses one. Read the Auckland estimates alongside the authors’ tests of how much such switching would change their conclusion.
+
+Když stavebník po změně územního plánu přesune projekt, v oblasti s novými pravidly jeden přibude a ve srovnávací oblasti jeden ubude. U odhadů z Aucklandu sledujte, jak autoři ověřují citlivost závěru na rozsah takových přesunů.
+
+[How could a flat I can’t afford help me?](http://localhost:3000/#note/housing-supply) · [Why can’t we count materials and hours?](http://localhost:3000/#note/opportunity-cost) · [Is praxeology unfalsifiable?](http://localhost:3000/#note/falsifiability)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -3576,6 +3704,34 @@ Krupova bakalářská práce porovnává výklady kupní síly peněz a oběhu p
 
 [Back to questions · Zpět k otázkám](#questions)
 
+<a id="study-hoa-premium"></a>
+
+### The rise and effects of homeowners associations
+
+**Wyatt Clarke and Matthew Freedman** · 2019 · Journal of Urban Economics 112, 1–15 · RePEc · EN · [Record · Záznam](<https://ideas.repec.org/a/eee/juecon/v112y2019icp1-15.html>)
+
+The authors use mortgage records to map US homeowners associations. More expensive homes may reflect better services, the sorting of buyers or constraints on supply. Check what the price comparison can identify.
+
+Autoři mapují americká sdružení vlastníků domů pomocí hypotečních záznamů. Vyšší ceny mohou odrážet lepší služby, složení kupujících či omezenou nabídku. Zvažte, které vlivy lze z porovnání cen určit.
+
+[Could a private neighborhood ban affordable housing?](http://localhost:3000/#note/private-zoning) · [How could a flat I can’t afford help me?](http://localhost:3000/#note/housing-supply) · [Can the first owners close off an entire coast?](http://localhost:3000/#note/exclusion)
+
+[Back to questions · Zpět k otázkám](#questions)
+
+<a id="research-chicago-upzoning"></a>
+
+### Upzoning Chicago: Impacts of a Zoning Reform on Property Values and Housing Construction
+
+**Yonah Freemark** · 2020 · Urban Affairs Review 56(3), 758–789 · EN · [Record · Záznam](<https://doi.org/10.1177/1078087418824672>)
+
+In Chicago, the option to build more could change what buyers paid for land before anyone applied to build. Compare transaction prices with five years of permit data. A short-run increase in property values alone cannot tell tenants what they will pay in ten years.
+
+Možnost stavět ve větším rozsahu se v Chicagu mohla promítnout do ceny pozemku ještě před podáním žádosti o povolení. Porovnejte prodejní ceny s údaji o povoleních za pět let. Ze samotného krátkodobého růstu cen nemovitostí nelze vyčíst, kolik budou nájemníci platit za deset let.
+
+[How could a flat I can’t afford help me?](http://localhost:3000/#note/housing-supply) · [Do speculators make shortages worse?](http://localhost:3000/#note/speculation) · [Why wouldn’t investors see cheap credit ending?](http://localhost:3000/#note/expectations)
+
+[Back to questions · Zpět k otázkám](#questions)
+
 <a id="document"></a>
 
 ## Historical and primary documents · Historické a primární prameny
@@ -3618,7 +3774,35 @@ Rašín attacks the extension of tenant protections and connects rents to the co
 
 Rašín kritizuje prodloužení ochrany nájemníků a rozebírá, co výše činží znamená pro hospodaření majitelů domů. Článek z roku 1922 zachycuje jednu stranu sporu. Zkuste jeho argumenty posoudit i očima nájemníka, kterému hrozí výpověď.
 
-[Why should the first settler get the land?](http://localhost:3000/#note/ownership) · [Can one owner block a road that thousands need?](http://localhost:3000/#note/holdout) · [Can a tax on profits come out of wages?](http://localhost:3000/#note/tax-incidence)
+[Why should the first settler get the land?](http://localhost:3000/#note/ownership) · [Can one owner block a road that thousands need?](http://localhost:3000/#note/holdout) · [Can a tax on profits come out of wages?](http://localhost:3000/#note/tax-incidence) · [Is housing getting less affordable in Czechia?](http://localhost:3000/#note/czech-housing) · [Can rent control help current tenants but hurt newcomers?](http://localhost:3000/#note/rent-control)
+
+[Back to questions · Zpět k otázkám](#questions)
+
+<a id="doc-ca-rentals"></a>
+
+### Civil Code § 4741 — Rental restrictions in common interest developments
+
+**California Legislature** · 2022 · California Legislative Information · Civil Code · EN · [Text](<https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=4741.&lawCode=CIV>)
+
+Subsections (b) and (c) distinguish the share of homes that owners may let from the length of a stay. Count how many leases a cap permits, then ask which owners actually want to rent out a home.
+
+Odstavce b a c rozlišují přípustný podíl pronajímaných bytů a délku pobytu. Spočítejte, kolik bytů lze podle pravidla pronajímat a kolik majitelů o to skutečně stojí.
+
+[Could a private neighborhood ban affordable housing?](http://localhost:3000/#note/private-zoning) · [Can rent control help current tenants but hurt newcomers?](http://localhost:3000/#note/rent-control) · [How could a flat I can’t afford help me?](http://localhost:3000/#note/housing-supply)
+
+[Back to questions · Zpět k otázkám](#questions)
+
+<a id="doc-houston-deeds"></a>
+
+### Deed Restrictions
+
+**City of Houston Legal Department** · n.d. · City of Houston · Office of the City Attorney · EN · [Text](<https://www.houstontx.gov/legal/deed>)
+
+Houston lists restrictions that its lawyers can ask a court to enforce. Follow the route from the words in a deed to an injunction and distinguish the drafter, the complainant and the enforcer.
+
+Houston uvádí omezení, jejichž vymáhání mohou městští právníci žádat u soudu. Sledujte cestu od smluvní doložky k soudnímu zákazu. Kdo pravidlo sepsal, kdo podal stížnost a kdo je vymáhá?
+
+[Could a private neighborhood ban affordable housing?](http://localhost:3000/#note/private-zoning) · [How could a flat I can’t afford help me?](http://localhost:3000/#note/housing-supply) · [Wouldn’t private judges favor the rich?](http://localhost:3000/#note/courts)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -3635,6 +3819,20 @@ Articles 99–101 recognize territorial self-government, representative bodies a
 **EN** · The Constitution of the Czech Republic · Prague Castle · [Text](<https://www.hrad.cz/en/czech-republic/constitution-of-the-cr>)
 
 [Who can leave a newly independent territory?](http://localhost:3000/#note/secession) · [Didn’t we consent when we voted?](http://localhost:3000/#note/consent) · [Why would anyone pay if everyone benefits?](http://localhost:3000/#note/public-goods)
+
+[Back to questions · Zpět k otázkám](#questions)
+
+<a id="cz-prices-flats"></a>
+
+### Ceny nemovitostí - za období 2022–2024
+
+**Český statistický úřad** · 2025 · Český statistický úřad · CS · [Text](<https://csu.gov.cz/produkty/ceny-nemovitosti-2022-2024>)
+
+In table 2-1 compare 2024 flat purchase prices per square metre in Prague and the Moravian-Silesian region. A buyer can use those figures to estimate a deposit. The mix of flats sold also differs, so the gap cannot tell us what an identical home would fetch in each place.
+
+V tabulce 2-1 porovnejte kupní ceny bytů za metr čtvereční v Praze a v Moravskoslezském kraji za rok 2024. Kupující si může odhadnout, kolik bude potřebovat vlastních peněz. Protože se ale liší i skladba prodaných bytů, z rozdílu cen nevyčteme, za kolik by se na obou místech prodal stejný byt.
+
+[Is housing getting less affordable in Czechia?](http://localhost:3000/#note/czech-housing) · [Why should the first settler get the land?](http://localhost:3000/#note/ownership)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -3806,6 +4004,34 @@ Petr má přebytečné kůže a potřebuje sůl. Na potížích s hledáním pro
 
 [Back to questions · Zpět k otázkám](#questions)
 
+<a id="cz-rental-fund"></a>
+
+### Rozvoj dostupného bydlení
+
+**Ministerstvo pro místní rozvoj ČR** · 2024–2025 · Ministerstvo pro místní rozvoj ČR · CS · [Text](<https://mmr.gov.cz/cs/ministerstvo/bytova-politika/rozvoj-dostupneho-bydleni>)
+
+The ministry describes how its 2024–2025 rental programs finance purchases, renovation and construction. Compare the number of leases made cheaper with the number of extra usable homes. A program target gives neither outcome on its own.
+
+Ministerstvo popisuje, jak se v programech z let 2024 a 2025 financuje nákup, rekonstrukce a výstavba nájemních bytů. Porovnejte počet domácností, kterým kleslo nájemné, s přírůstkem obyvatelných bytů. Ze samotného cíle programu ani jeden výsledek nezjistíme.
+
+[Is housing getting less affordable in Czechia?](http://localhost:3000/#note/czech-housing) · [Why can’t we count materials and hours?](http://localhost:3000/#note/opportunity-cost) · [Can a bureaucracy police itself?](http://localhost:3000/#note/public-audits)
+
+[Back to questions · Zpět k otázkám](#questions)
+
+<a id="cz-housing-support"></a>
+
+### Zákon o podpoře bydlení
+
+**Ministerstvo pro místní rozvoj ČR** · 2026 · Ministerstvo pro místní rozvoj ČR · CS · [Text](<https://mmr.gov.cz/cs/ministerstvo/bytova-politika/zakon-o-podpore-bydleni>)
+
+The ministry explains who can ask for advice on a lease and who may qualify for additional housing support. A recorded need for assistance gives no guarantee of an immediate vacancy. How many households still have secure housing a year after their first visit?
+
+Ministerstvo vysvětluje, kdo se může poradit o nájemní smlouvě a kdo může získat další podporu bydlení. Zápis potřeby pomoci do evidence nezaručuje okamžité přidělení bytu. Kolik domácností má jisté bydlení i rok po první návštěvě poradny?
+
+[Is housing getting less affordable in Czechia?](http://localhost:3000/#note/czech-housing) · [Does paying benefits keep people poor?](http://localhost:3000/#note/poverty) · [Does competition reward cutting corners?](http://localhost:3000/#note/service-quality)
+
+[Back to questions · Zpět k otázkám](#questions)
+
 <a id="hist-charter-rights"></a>
 
 ### Listina základních práv a svobod
@@ -3833,6 +4059,34 @@ The declaration grounds legitimate government in consent and asserts a people’
 Deklarace odvozuje oprávněnost vlády ze souhlasu ovládaných a přiznává lidu právo změnit či zrušit vládu, která ničí jeho práva. Zda toto kolektivní právo přísluší i jednotlivci, který se chce odtrhnout, vyžaduje další zdůvodnění.
 
 [Does human nature uniquely imply libertarian rights?](http://localhost:3000/#note/natural-law) · [Didn’t we consent when we voted?](http://localhost:3000/#note/consent) · [Who can leave a newly independent territory?](http://localhost:3000/#note/secession)
+
+[Back to questions · Zpět k otázkám](#questions)
+
+<a id="doc-nahrstedt"></a>
+
+### Nahrstedt v. Lakeside Village Condominium Assn.
+
+**Supreme Court of California** · 1994 · 8 Cal. 4th 361 · Justia · EN · [Text](<https://law.justia.com/cases/california/supreme-court/4th/8/361.html>)
+
+Three indoor cats put the review of a recorded rule in dispute. Compare the majority’s concern for predictable common rules with Justice Arabian’s dissent about the reach of collective decisions inside a home.
+
+Kvůli třem kočkám chovaným v bytě se soud zabýval závazností zapsaného pravidla. Porovnejte důraz většiny na předvídatelnost společných pravidel s nesouhlasným stanoviskem soudce Arabiana o zásazích do soukromí bytu.
+
+[Could a private neighborhood ban affordable housing?](http://localhost:3000/#note/private-zoning) · [Didn’t we consent when we voted?](http://localhost:3000/#note/consent) · [Wouldn’t private judges favor the rich?](http://localhost:3000/#note/courts)
+
+[Back to questions · Zpět k otázkám](#questions)
+
+<a id="doc-shelley"></a>
+
+### Shelley v. Kraemer
+
+**Supreme Court of the United States** · 1948 · 334 U.S. 1 · Justia · EN · [Text](<https://supreme.justia.com/cases/federal/us/334/1/>)
+
+A willing seller and a willing buyer faced neighbors seeking a court order on racial grounds. Read pages 14–23 for the difference between private conduct and judicial enforcement under the Fourteenth Amendment.
+
+Prodávající i kupující chtěli obchod uzavřít. Sousedé žádali soud, aby jim v tom z rasových důvodů zabránil. Na stranách 14–23 soud rozlišuje soukromé jednání a soudní vymáhání podle čtrnáctého dodatku.
+
+[Could a private neighborhood ban affordable housing?](http://localhost:3000/#note/private-zoning) · [Will competition make discrimination disappear?](http://localhost:3000/#note/discrimination) · [Wouldn’t private judges favor the rich?](http://localhost:3000/#note/courts) · [Can the first owners close off an entire coast?](http://localhost:3000/#note/exclusion)
 
 [Back to questions · Zpět k otázkám](#questions)
 

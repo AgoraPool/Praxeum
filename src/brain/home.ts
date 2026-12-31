@@ -73,6 +73,7 @@ const groups = [
     'pollution',
     'restitution',
   ],
+  ['Housing', 'rent-control', 'housing-supply', 'czech-housing', 'private-zoning'],
   ['History', 'iceland', 'cospaia'],
   [
     'Fieldwork',

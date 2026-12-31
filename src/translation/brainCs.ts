@@ -4,6 +4,11 @@ import { questions } from './questions.ts'
 import { answers } from './answers.ts'
 
 export const brainCs: Record<string, string> = {
+  'Does a wider income gap imply greater poverty?':
+    'Znamenají větší příjmové rozdíly větší chudobu?',
+  'Can discrimination persist among competing landlords?':
+    'Může diskriminace přetrvat i v konkurenci pronajímatelů?',
+  'What counts as consent to a neighborhood rule?': 'Co se počítá jako souhlas s pravidly čtvrti?',
   // Questions, navigation and reading
   'All questions': 'Všechny otázky',
   'From the library': 'Z knihovny',
@@ -600,6 +605,26 @@ export const brainCs: Record<string, string> = {
 // A pair of bars marks the translated span of an inline note link. The
 // dictionary supports both the complete rendered paragraph and its text nodes.
 const replies: Record<string, [string, string, string]> = {
+  'rent-control': [
+    'Jde mi právě o to zůstat blízko práce a školy mého dítěte. Proč by se odvrácené stěhování mělo počítat jako společenská ztráta?',
+    'Pro vaši domácnost je to přínos. Zvlášť měřte, jak dlouho hledají bydlení noví zájemci a jaké možnosti si mohou dovolit. Srovnejte strop s dlouhými smlouvami, předem sjednanou valorizací a cíleným pojištěním. Která možnost ochrání rodinu při náhlé změně, aniž by ztížila |výstavbu nových bytů|?',
+    'Samotný pokles počtu volných bytů nevypovídá o hodnotě stability. Z účetní rovnosti také nezjistíme, kolik majitelů by za konkrétního zákona prodávalo nebo stavělo.',
+  ],
+  'housing-supply': [
+    'V naší ulici zmizely levné byty, aby uvolnily místo drahým. Řetězec stěhování na druhém konci města sotva pomůže rodinám, které se musí vystěhovat dnes.',
+    'Odečtěte zbourané byty, sledujte původní nájemníky a porovnejte nájmy v okolí s obdobnými ulicemi, kde se dostavělo později. Řetězec může skončit i přistěhováním ze zahraničí. Ověřte, |kdo se může skutečně nastěhovat| a za jaké nájemné.',
+    'Sledováním adres změříme stěhování. Zvlášť musíme odhadnout, jak by se bez výstavby změnilo nájemné nebo kolik ztratily vystěhované domácnosti.',
+  ],
+  'czech-housing': [
+    'Pokud domácnosti vydávají na bydlení menší část příjmů, jak by se mohla krize zhoršovat?',
+    'Představte si, že jedné domácnosti klesne podíl z 20 % na 10 % a druhé vzroste z 29 % na 31 %. Prostý průměr klesne, ale jedna domácnost překročí hranici 30 %. U českých údajů rozlišujte skutečné výdaje a pociťovanou zátěž a porovnejte |nově příchozí| s již usazenými domácnostmi.',
+    'Oba rozpočty jsou ilustrační. Odpověď v šetření o zátěži je osobní hodnocení. Pevná hranice podílu výdajů a test dostupnosti hypotéky odpovídají na jiné otázky.',
+  ],
+  'private-zoning': [
+    'Na všechny použitelné parcely u nádraží se vztahuje stejné omezení. Jak pomůže možnost koupit jinde někomu, kdo vlak potřebuje k cestě do práce?',
+    'Prakticky nemusí existovat žádná alternativa. U každé parcely dohledávejte původ práva. Rozlište vlastníka, který právo výstavby prodal, a toho, kterého omezuje pozdější hlasování sousedů. Mohl by si někdo zvenčí vyjednat zrušení omezení za úplatu nebo se obrátit na |jiný soud| bez svolení sdružení?',
+    'Platný řetězec převodů by vyřešil jednu námitku. Vyloučení nájemníků s nižšími příjmy, náklady odchodu a možnost diskriminace by stále vyžadovaly samostatné posouzení.',
+  ],
   calculation: [
     'Dejme plánovací komisi přehled zásob oceli, kapacity všech závodů a seznam nutných oprav. Inženýři dokážou sestavit proveditelný plán.',
     'V příkladu s ocelí odpovídají stejné údaje o fyzických zdrojích dvěma situacím. V jedné by měla železnice dostat dvě dávky oceli, ve druhé šest. Každé pevné rozhodnutí založené jen na těchto údajích připraví v jedné ze situací plán nejméně o 8 dolarů z celkové hodnoty nabídek.',

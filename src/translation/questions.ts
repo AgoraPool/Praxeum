@@ -1,4 +1,8 @@
 export const questions: Record<string, string> = {
+  'rent-control': 'Může regulace nájemného pomoci stávajícím nájemníkům a uškodit nově příchozím?',
+  'housing-supply': 'Jak mi může pomoci byt, na který nemám?',
+  'czech-housing': 'Je bydlení v Česku stále méně dostupné?',
+  'private-zoning': 'Mohla by soukromá čtvrť zakázat dostupné bydlení?',
   'arbitration-blacklist':
     'Může jediná prohraná arbitráž obchodníkovi zavřít dveře do celého odvětví?',
   'informal-settlement': 'Znamená méně násilí při sporech o půdu spravedlivější dohody?',

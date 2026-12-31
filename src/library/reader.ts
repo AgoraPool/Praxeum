@@ -25,6 +25,25 @@ import {
 import { saveButton } from './saved'
 import type { Article, Source } from './types'
 
+// Join only identical source links, retaining edition paths, queries and fragments.
+const sourceKey = (url: string) => url.replace(/\/$/, '')
+const guideLinks = new Map<string, string>()
+for (const work of collection) {
+  guideLinks.set(sourceKey(work.url), work.id)
+  if (work.alternate) guideLinks.set(sourceKey(work.alternate.url), work.id)
+}
+const evidenceLinks = new Map(evidence.map((record) => [sourceKey(record.url), record.id]))
+
+function companionLinks(source: Source) {
+  const key = sourceKey(source.url)
+  const guide = guideLinks.get(key)
+  const record = evidenceLinks.get(key)
+  if (!guide && !record) return ''
+  return `<div class="source-companions">
+    ${record ? `<a href="#archive/${record}">${icon('ChartSpline', 15)} View evidence record</a>` : ''}
+    ${guide ? `<a href="#collection/${guide}">${icon('BookOpen', 15)} Reading guide</a>` : ''}
+  </div>`
+}
 function citation(s: Source) {
   return `<div class="citation"><span>${esc(s.author)} · ${esc(s.year)}</span>
     <a target="_blank" rel="noopener noreferrer" href="${esc(s.url).replaceAll('"', '&quot;')}">${esc(s.title)} ${icon('ExternalLink', 15)}</a><p>${esc(s.note)}</p></div>`
@@ -62,11 +81,12 @@ export function read(a: Article) {
       ${provenance}
       <p class="lead" ${original}>${annotated(a.answer)}</p>
       ${['roads', 'public-goods', 'assurance-contracts'].includes(a.id) ? '<a class="action" href="#simulator/road-funding">Try the road funding simulator →</a>' : ''}
+      ${['rent-control', 'housing-supply', 'czech-housing', 'private-zoning'].includes(a.id) ? '<a class="action" href="#simulator/rental-access">Test rental availability →</a>' : ''}
       ${a.id === 'cycle-paper' ? '<a class="action" href="#simulator/cycle">Run the business cycle model →</a>' : ''}
       ${['calculation-debate', 'calculation', 'cybersyn', 'walmart'].includes(a.id) ? '<a class="action" href="#simulator/ecp">Run the calculation experiment →</a>' : ''}
       ${a.sections.map((s, i) => `<section id="part-${i}"><h2 ${original}>${esc(s.heading)}</h2>${s.paragraphs.map((p) => `<p ${original}>${annotated(p)}</p>`).join('')}</section>`).join('')}
       ${capsule(a.id)}
-      ${refs.length ? `<section id="bibliography"><h2>Sources &amp; notes</h2><ol class="bibliography">${refs.map((s, i) => `<li id="cite-${i + 1}">${citation(s)}<button class="return-link" hidden>${icon('ArrowLeft', 14)}Return to passage</button></li>`).join('')}</ol></section>` : ''}
+      ${refs.length ? `<section id="bibliography"><h2>Sources &amp; notes</h2><ol class="bibliography">${refs.map((s, i) => `<li id="cite-${i + 1}">${citation(s)}${companionLinks(s)}<button class="return-link" hidden>${icon('ArrowLeft', 14)}Return to passage</button></li>`).join('')}</ol></section>` : ''}
       ${linked.length ? `<section class="next"><h2>Related questions</h2>${linked.map((n) => `<a href="#note/${n.id}">${esc(n.title)} ${icon('ArrowRight')}</a>`).join('')}</section>` : ''}
       ${related.length ? `<section class="next"><h2>Related reading</h2>${related.map((e) => `<a href="${entryUrl(e)}">${esc(e.title)} ${icon('ArrowRight')}</a>`).join('')}</section>` : ''}
       ${commentsMarkup()}
@@ -84,7 +104,7 @@ export function read(a: Article) {
 export function bibliography() {
   const works = new Map<string, { s: Source; entries: string[] }>()
   function add(s: Source, id: string) {
-    const key = s.url.replace(/\/$/, '')
+    const key = sourceKey(s.url)
     if (!works.has(key)) works.set(key, { s, entries: [] })
     works.get(key)!.entries.push(id)
   }

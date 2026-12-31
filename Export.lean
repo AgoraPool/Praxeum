@@ -109,6 +109,14 @@ def roadRows : Json :=
     ("seeds", toJson seeds), ("values", toJson values), ("rows", toJson rows),
     ("equilibria", toJson equilibria)]
 
+/-- Table indexed by extra renewals, withdrawals, then additions. -/
+def housingRows : Json :=
+  toJson ((List.range 21).map fun extra =>
+    (List.range 11).map fun removed =>
+      (List.range 31).map fun added =>
+        [Housing.stock 100 added removed, 70 + extra,
+          Housing.openings 100 70 extra added removed, removed + extra])
+
 def main : IO Unit := do
   let data := Json.mkObj [
     ("examples", Json.mkObj [
@@ -119,6 +127,7 @@ def main : IO Unit := do
       ("welfare-comparisons", toJson ((List.range 6).map fun i => Debate.totals (i + 1))),
       ("insurance", toJson ((List.range 101).map Debate.pool))]),
     ("roads", roadRows),
+    ("housing", housingRows),
     ("ecp", toJson economies),
     ("cycle", toJson cycleRows),
     ("goods", toJson ([Examples.water, Examples.grain, Examples.firewood].map useRows)),

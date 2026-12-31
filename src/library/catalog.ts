@@ -80,6 +80,25 @@ const simulations: CatalogEntry[] = [
     summary:
       'Nine neighbors have decided whether to chip in. Will your $100 repair the road, stay in your pocket, or pay for a repair you would get anyway?',
   },
+  {
+    id: 'rental-access',
+    title: 'Who can move in?',
+    topic: 'Economics',
+    level: 'Beginner',
+    kind: 'Simulator',
+    tags: [
+      'Housing',
+      'Rental market',
+      'Rent control',
+      'Vacancies',
+      'Construction',
+      'bydlení',
+      'nájemné',
+      'Lean 4 proof',
+    ],
+    summary:
+      'Can a growing neighborhood offer fewer homes to newcomers? Change renewals, withdrawals and construction on one block.',
+  },
   ...models.map(
     (m, i): CatalogEntry => ({
       id: m.id,
@@ -97,6 +116,11 @@ const order = [
   'road-funding',
   'roads',
   'cycle',
+  'rental-access',
+  'rent-control',
+  'housing-supply',
+  'czech-housing',
+  'private-zoning',
   'assurance-contracts',
   'calculation-debate',
   'warlords',
@@ -215,6 +239,11 @@ const sharedCovers = new Map([
   ['moral-boundaries', 'nap'],
 
   ['road-funding', 'roads'],
+  ['rental-access', 'ownership'],
+  ['rent-control', 'consent'],
+  ['czech-housing', 'ancap'],
+  ['housing-supply', 'public-goods'],
+  ['private-zoning', 'courts'],
   ['assurance-contracts', 'public-goods'],
   ['warlords', 'courts'],
   ['equal-justice', 'restitution'],

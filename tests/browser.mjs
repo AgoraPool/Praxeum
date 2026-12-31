@@ -1,3 +1,4 @@
+import { testRentalAccess } from './rental-browser.mjs'
 import { testCollection } from './collection-browser.mjs'
 import { testStudies } from './studies-browser.mjs'
 import { testBooks } from './books-browser.mjs'
@@ -68,7 +69,7 @@ try {
       el.value = n
       el.dispatchEvent(new Event('input', { bubbles: true }))
     }, n)
-  assert.equal(await page.locator('.card').count(), articles.length + 8)
+  assert.equal(await page.locator('.card').count(), articles.length + 9)
   await snapshot('library')
   for (const [query, id] of [
     ['who would build the roads without the gov', 'roads'],
@@ -148,6 +149,7 @@ try {
   console.log('Library search, bookmarks, articles, cycle controls and proof links passed.')
   await testEcp(page)
   await testRoads(page)
+  await testRentalAccess(page)
   await testDebates(page)
   await navigate('simulator/menger')
   await page.waitForSelector('#chart svg')
@@ -254,6 +256,7 @@ try {
       'archive/turnpike-investment',
       'simulator/ecp',
       'simulator/road-funding',
+      'simulator/rental-access',
       'debates',
       'debate/roads/pivotal-pledge',
       'read/assurance-contracts',

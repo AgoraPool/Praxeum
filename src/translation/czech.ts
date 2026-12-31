@@ -5,6 +5,12 @@ import { modelCs, modelTextCs } from './modelCs.ts'
 import { studyTitles } from './studyTitles.ts'
 import { tagsCs } from './tagsCs.ts'
 import { topicsCs } from './topicsCs.ts'
+import { rentControlCs } from './rentControlCs.ts'
+import { housingSupplyCs } from './housingSupplyCs.ts'
+import { privateZoningCs } from './privateZoningCs.ts'
+import { czechHousingCs } from './czechHousingCs.ts'
+import { housingEvidenceCs } from './housingEvidenceCs.ts'
+import { rentalAccessCs } from './rentalAccessCs.ts'
 import machine from './passages.json' with { type: 'json' }
 import { coreCs } from './coreCs.ts'
 
@@ -16,6 +22,12 @@ const edited: Record<string, string> = Object.assign(
   brainCs,
   topicsCs,
   modelCs,
+  rentControlCs,
+  housingSupplyCs,
+  privateZoningCs,
+  czechHousingCs,
+  housingEvidenceCs,
+  rentalAccessCs,
   tagsCs,
   studyTitles,
   coreCs,

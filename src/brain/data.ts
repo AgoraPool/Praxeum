@@ -1,3 +1,5 @@
+import { housingNotes } from './housing.ts'
+import { housingEvidence } from './housingEvidence.ts'
 import { fieldworkNotes, fieldworkEvidence } from './fieldwork.ts'
 import { moneyNotes, moneyEvidence } from './money.ts'
 import { marketsNotes, marketsEvidence } from './markets.ts'
@@ -22,6 +24,8 @@ import type { Note } from './types.ts'
 // Paths from the original questions to the book-led investigations.
 const connections: Record<string, string[]> = {
   calculation: ['math-models'],
+  ownership: ['private-zoning'],
+  externalities: ['housing-supply'],
   knowledge: ['uncertainty'],
   recession: ['stimulus', 'deflation'],
   expectations: ['bank-runs', 'cantillon'],
@@ -33,7 +37,7 @@ const connections: Record<string, string[]> = {
   exploitation: ['factory-wages', 'automation'],
   'work-or-starve': ['unemployment-insurance', 'poverty'],
   charity: ['foreign-aid', 'social-security'],
-  inequality: ['trade-shock', 'welfare-comparisons'],
+  inequality: ['trade-shock', 'welfare-comparisons', 'czech-housing', 'rent-control'],
   walmart: ['tariffs'],
   commons: ['water', 'resource-depletion'],
   exclusion: ['immigration', 'discrimination'],
@@ -53,6 +57,7 @@ const connections: Record<string, string[]> = {
   ancap: ['transition'],
 }
 const additions = [
+  ...housingNotes,
   ...fieldworkNotes,
   ...moneyNotes,
   ...marketsNotes,
@@ -107,6 +112,7 @@ export const builtinNotes = [
   ...historyNotes.map(extend),
   ...critiques,
   ...fieldworkNotes,
+  ...housingNotes,
 ].sort((a, b) => priority(a) - priority(b))
 // Keep static nodes immutable. Signed questions live in their own namespace so a
 // new article can add links to the graph without replacing an editorial note.
@@ -136,6 +142,7 @@ export function syncArticleNotes(articles: Article[]) {
 }
 export const evidence = [
   ...fieldworkEvidence,
+  ...housingEvidence,
   ...empirical,
   ...provisionEvidence,
   ...cospaia,

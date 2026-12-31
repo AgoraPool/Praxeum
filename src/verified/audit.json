@@ -1,6 +1,6 @@
 {
   "version": "Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)",
-  "sourceHash": "5e403de6ffb2c1c5005839a9e802ec73865dba09214f133f45ab5f8d56efb240",
+  "sourceHash": "e1757518ae6bef81b2f8719ab5ead1e2abfe9b3bce2aa00cd5216a220f9f2f5a",
   "audit": {
     "Calculation.marginal_change": [
       "propext",
@@ -185,6 +185,28 @@
       "Quot.sound"
     ],
     "Feedback.frozen_quote": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Housing.partition": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Housing.flow_balance": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Housing.break_even": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Housing.more_stock_fewer_openings": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Housing.controls_feasible": [
       "propext",
       "Quot.sound"
     ],

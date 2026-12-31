@@ -1,3 +1,7 @@
+import { rentControl } from './rentControl.ts'
+import { housingSupply } from './housingSupply.ts'
+import { privateZoning } from './privateZoning.ts'
+import { czechHousing } from './czechHousing.ts'
 import { textsFurther } from './textsFurther.ts'
 import { empiricalFurther } from './empiricalFurther.ts'
 import { czechFurther } from './czechFurther.ts'
@@ -58,6 +62,10 @@ export const collection: Work[] = [
   ...institutions,
   ...economy,
   ...textsFurther,
+  ...rentControl,
+  ...housingSupply,
+  ...privateZoning,
+  ...czechHousing,
   ...empiricalFurther,
   ...czechFurther,
 ].sort(

@@ -102,6 +102,12 @@ export function showProofs() {
         'How a refund changes the risk of pledging, when one household can tip a repair into funding and when it can ride for free.',
     },
     {
+      title: 'Rental homes and openings',
+      module: 'Housing',
+      url: '#simulator/rental-access',
+      summary: 'When can rental stock grow while fewer homes become available to new tenants?',
+    },
+    {
       title: 'Incentives, funding and welfare',
       module: 'Debate',
       url: '#critiques',

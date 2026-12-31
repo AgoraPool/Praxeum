@@ -9,7 +9,10 @@ export async function testBrain(page) {
     await page.locator('.question').count(),
     builtinNotes.length + articles.filter((a) => a.brain).length,
   )
-  await page.selectOption('#brain-group', '5')
+  await page.selectOption('#brain-group', { label: 'Housing' })
+  assert.equal(await page.locator('.question').count(), 4)
+  assert.ok(await page.locator('.question[href="#note/czech-housing"]').isVisible())
+  await page.selectOption('#brain-group', { label: 'History' })
   assert.equal(await page.locator('.question').count(), 2)
   await page.selectOption('#brain-group', '0')
   await page.selectOption('#brain-level', 'Academic')

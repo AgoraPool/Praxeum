@@ -125,7 +125,7 @@ test('an authentic kind 30023 is insufficient without the site tag, a valid slug
     [...valid, ['source', 'javascript:alert(1)', 'Title', 'Author', '2000', 'Chapter']],
     [...valid, ['question', '../bad']],
     [...valid, ['topic', 'Unknown']],
-    ...['../bad', 'ecp', 'road-funding', 'rothbard', ''].map((id) => [
+    ...['../bad', 'ecp', 'road-funding', 'rental-access', 'rothbard', ''].map((id) => [
       ['d', id],
       ...valid.slice(1),
     ]),

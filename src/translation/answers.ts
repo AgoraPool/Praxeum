@@ -1,4 +1,12 @@
 export const answers: Record<string, string> = {
+  'rent-control':
+    'Ano. Prodloužení nájmu může rodině ušetřit náročné stěhování. Rodina hledající první byt ale potřebuje, aby se nějaký byt uvolnil. I když všechny domy zůstanou stát, při větším počtu prodloužených nájmů může letos zbýt méně volných bytů.',
+  'housing-supply':
+    'Domácnost stěhující se do nového bytu může uvolnit levnější byt. Kdo se do něj nastěhuje, může uvolnit další. Řetězec může propojit různé příjmové skupiny, i když si nový byt nekoupí nikdo z vaší ulice.',
+  'czech-housing':
+    'Záleží na tom, o čí rozpočet jde. Kupující v Praze řeší kupní cenu a náklady úvěru. Dlouhodobý nájemník řeší měsíční platby. Celostátní průměr může klesat a zároveň může růst podíl domácností, pro které jsou výdaje velkou zátěží.',
+  'private-zoning':
+    'Ano. Pravidlo jedné bytové jednotky na parcelu může vyloučit levnější dům se dvěma byty, aniž by zmiňovalo příjem. Obhájce vlastnických práv musí doložit, kdo tuto pravomoc získal a jak daleko sahá.',
   'arbitration-blacklist':
     'Prohrát spor a odmítnout splnit rozhodčí nález jsou dvě různé věci. Obchodní sdružení může druhé jednání prodražit tím, že na ně upozorní další obchodníky. Stejnou cestou se ale může šířit i omyl.',
   'informal-settlement':

@@ -277,3 +277,21 @@ select#theorem {
     flex-wrap: wrap;
   }
 }
+
+.source-companions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 20px;
+  margin-top: 6px;
+}
+.source-companions a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font: 530 13px/1.6 var(--sans);
+  color: var(--accent);
+  padding: 4px 0;
+}
+.source-companions a:hover {
+  text-decoration: underline;
+}

@@ -9,6 +9,7 @@ import data from '../verified/tables.json'
 const tables = data as {
   examples: typeof data.examples
   roads: typeof data.roads
+  housing: typeof data.housing
   ecp: typeof data.ecp
   cycle: typeof data.cycle
   goods: [string, number][][]

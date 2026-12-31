@@ -29,7 +29,7 @@ A question inherits its article’s level, topic and tags. An article called `ti
 
 ## Edit in GitHub
 
-Open [articles](articles/) and choose an existing file or create a new `.md` file. The filename without the extension is the slug. Use lowercase letters, digits and single hyphens, with at most 80 characters. The eight simulator IDs are reserved. Keep published filenames stable so bookmarks and discussions keep working.
+Open [articles](articles/) and choose an existing file or create a new `.md` file. The filename without the extension is the slug. Use lowercase letters, digits and single hyphens, with at most 80 characters. The nine simulator IDs are reserved, including `rental-access`. Keep published filenames stable so bookmarks and discussions keep working.
 
 For a new file named `tin-prices.md`, the following sample is ready to copy.
 

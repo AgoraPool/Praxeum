@@ -10,6 +10,7 @@ const readings = new Set(articles.map((article) => article.id))
 const simulators = new Set([
   'ecp',
   'road-funding',
+  'rental-access',
   'cycle',
   'menger',
   'bohm-bawerk',

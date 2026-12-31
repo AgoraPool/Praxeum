@@ -159,18 +159,23 @@ function archiveIndex() {
 function comparison({ unit, values }: NonNullable<Evidence['series']>) {
   const peak = Math.max(...values.map(([, value]) => value)) || 1
   const precision = Math.max(...values.map(([, value]) => String(value).split('.')[1]?.length ?? 0))
-  const numbers = new Intl.NumberFormat('en-US', {
-    minimumFractionDigits: precision,
-    maximumFractionDigits: precision,
-  })
-  return `<figure class="archive-comparison">
+  const numbers = (locale: string) =>
+    new Intl.NumberFormat(locale, {
+      minimumFractionDigits: precision,
+      maximumFractionDigits: precision,
+    })
+  const en = numbers('en-US'),
+    cs = numbers('cs-CZ')
+  // Give every bar the same scale, including six-digit prices on a phone.
+  const digits = Math.max(5, en.format(peak).length, cs.format(peak).length)
+  return `<figure class="archive-comparison" style="--value-width:${digits}ch">
     <figcaption>${esc(unit)}</figcaption>
     <dl>${values
       .map(
         ([label, value]) => `<div>
       <dt>${esc(label)}</dt>
       <dd><span aria-hidden="true"><i style="width:${(value / peak) * 100}%"></i></span>
-        ${numbers.format(value)}
+        <bdi data-cs="${cs.format(value)}">${en.format(value)}</bdi>
       </dd>
     </div>`,
       )

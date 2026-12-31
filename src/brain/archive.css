@@ -265,11 +265,14 @@
   column-gap: 12px;
 }
 .archive-comparison dd {
-  grid-template-columns: 1fr 5ch;
+  grid-template-columns: minmax(0, 1fr) var(--value-width, 5ch);
   margin: 0;
   text-align: right;
   font-weight: 580;
   font-variant-numeric: tabular-nums;
+}
+.archive-comparison bdi {
+  white-space: nowrap;
 }
 .archive-comparison dd span {
   background: #f0ede3;

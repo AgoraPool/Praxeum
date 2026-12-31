@@ -6,6 +6,7 @@ import { articles } from './repository.mjs'
 const simulators = [
   'ecp',
   'road-funding',
+  'rental-access',
   'cycle',
   'menger',
   'bohm-bawerk',
