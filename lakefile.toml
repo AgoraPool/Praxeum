@@ -1,0 +1,10 @@
+name = "praxeum"
+version = "1.0.0"
+defaultTargets = ["Economics"]
+
+[leanOptions]
+autoImplicit = false
+warningAsError = true
+
+[[lean_lib]]
+name = "Economics"

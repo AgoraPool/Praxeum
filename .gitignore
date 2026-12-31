@@ -1,0 +1,4 @@
+.lake/
+dist/
+node_modules/
+*.log

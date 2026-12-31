@@ -1,0 +1,400 @@
+.entries {
+  display: grid;
+  gap: 15px;
+  margin-top: 8px;
+}
+.entry {
+  gap: 24px;
+  padding: 27px 30px;
+}
+.entry .portrait {
+  width: 72px;
+  height: 72px;
+}
+.detail {
+  flex: 1;
+}
+.detail h2 {
+  margin-bottom: 6px;
+  font-size: 25px;
+}
+.eyebrow {
+  font-weight: 620;
+  font-size: 13px;
+  color: var(--accent);
+  margin-bottom: 6px;
+}
+.entry-actions {
+  gap: 9px 22px;
+  flex-wrap: wrap;
+  margin-top: 17px;
+}
+.entry-actions button,
+.source-note button {
+  color: var(--green);
+  font-weight: 580;
+  gap: 6px;
+}
+.entry-actions button:hover,
+.source-note button:hover,
+.work a:hover,
+.under button:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.entry .formula {
+  width: 33%;
+  margin-left: 20px;
+  padding: 25px 10px;
+}
+.work h3 {
+  margin: 0 0 4px;
+  color: #42534a;
+  font-size: 14px;
+}
+.work a {
+  display: inline;
+  color: var(--green);
+  font: 560 22px/1.28 var(--serif);
+  letter-spacing: -0.4px;
+}
+.work a svg {
+  display: inline;
+  vertical-align: baseline;
+}
+.work p {
+  margin: 5px 0 0;
+}
+.books .work {
+  flex: 1;
+}
+.source-note {
+  width: 46%;
+  border-left: 1px solid var(--line);
+  padding-left: 26px;
+}
+.source-note button {
+  margin-top: 12px;
+}
+.books .panel:is(details) {
+  padding: 20px 26px;
+}
+summary {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--green);
+}
+details[open] summary {
+  margin-bottom: 14px;
+}
+.credits {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  line-height: 1.55;
+  font: 14px/1.6 var(--sans);
+  color: var(--muted);
+}
+.credits a {
+  text-decoration: underline;
+  color: var(--green);
+}
+body:has(dialog[open]) {
+  overflow: hidden;
+}
+dialog {
+  padding: 0;
+  max-height: 88dvh;
+  width: min(92vw, 595px);
+  max-width: 95vw;
+  color: var(--ink);
+  box-shadow: 0 18px 90px #041e1a3b;
+  overscroll-behavior: contain;
+}
+dialog::backdrop {
+  background: #0b211c67;
+  backdrop-filter: blur(3px);
+}
+.dialog-top {
+  background: var(--white);
+  border-bottom: 1px solid var(--line);
+  position: sticky;
+  top: 0;
+  z-index: 3;
+  padding: 17px 26px;
+}
+.dialog-top h2 {
+  font-size: 25px;
+}
+#close {
+  height: 34px;
+  width: 34px;
+  border-radius: 8px;
+  color: #405047;
+}
+.dialog-content {
+  padding: 24px 28px 27px;
+  font-size: 14px;
+}
+.dialog-content p,
+.dialog-content ul {
+  line-height: 1.6;
+  color: var(--muted);
+  margin: 7px 0 0;
+}
+.dialog-content h3 {
+  font-size: 16px;
+}
+.dialog-content .work h3 {
+  font-size: 14px;
+}
+.dialog-content .formula {
+  margin: 18px 0 0;
+}
+.manual h3:not(:first-child) {
+  margin-top: 20px;
+}
+.manual ul {
+  padding-left: 20px;
+}
+.manual li {
+  padding-left: 3px;
+  margin: 6px 0;
+}
+.scope {
+  background: #f1f5ef;
+  padding: 18px 20px;
+  margin-top: 20px;
+  border-radius: 10px;
+}
+.scope .seal {
+  font-size: 14px;
+  width: max-content;
+  padding: 0 0 3px;
+}
+.manual .work {
+  margin-top: 19px;
+  border-top: 1px solid var(--line);
+  padding-top: 18px;
+}
+.scope p,
+.manual li {
+  font-size: 14px;
+}
+.proof-modal {
+  width: min(92vw, 800px);
+}
+.proof-select {
+  gap: 12px;
+  margin: 20px 0 12px;
+}
+.proof-select .field {
+  margin: 0;
+}
+.proof-select .seal {
+  margin-left: auto;
+}
+.code-head {
+  padding: 8px 17px;
+  border-radius: 9px 9px 0 0;
+  background: #234137;
+  color: #fff;
+  gap: 9px;
+}
+.code-head span {
+  margin-right: auto;
+  overflow-wrap: anywhere;
+}
+.code-head button {
+  font-size: 12px;
+  padding: 6px;
+}
+.code-head button:hover {
+  color: #c3efdb;
+}
+.code {
+  background: #142c24;
+  position: relative;
+  color: #f4f4ef;
+  border-radius: 0 0 9px 9px;
+  padding: 15px 19px;
+  overflow: auto;
+  max-height: 38dvh;
+  tab-size: 2;
+}
+.code code,
+.code-head span,
+.audit code {
+  font:
+    13px/1.62 'SFMono-Regular',
+    Consolas,
+    'Liberation Mono',
+    monospace;
+}
+.code code > span {
+  display: block;
+  width: max-content;
+  min-width: 100%;
+}
+.code b {
+  color: #90dfca;
+  font-weight: 560;
+}
+.code .highlight {
+  color: white;
+  border-left: 3px solid #8bd1ac;
+  padding-left: 13px;
+  margin-left: -16px;
+}
+.comment {
+  color: #bcccbc;
+}
+.audit {
+  margin-top: 18px;
+  overflow-wrap: anywhere;
+}
+.audit code {
+  font-size: 12px;
+}
+.audit ul {
+  font-size: 13px;
+  padding-left: 20px;
+}
+.table-note {
+  font-size: 13px;
+}
+table {
+  width: 100%;
+  margin-top: 15px;
+  font-variant-numeric: tabular-nums;
+  border-spacing: 0;
+  font-size: 14px;
+  text-align: right;
+}
+th {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--green);
+}
+td,
+th {
+  border-bottom: 1px solid var(--line);
+  padding: 8px;
+}
+tr > *:first-child {
+  text-align: left;
+}
+tr.current {
+  font-weight: 630;
+  color: var(--green);
+  background: var(--light);
+}
+@media (max-width: 1050px) {
+  .entry .formula {
+    font-size: 13px;
+    margin-left: 0;
+    width: 36%;
+  }
+  .entry {
+    gap: 15px;
+    padding: 22px;
+  }
+  .entry .portrait {
+    height: 60px;
+    width: 60px;
+  }
+}
+@media (max-width: 945px) {
+  .entry {
+    display: grid;
+    align-items: start;
+    grid-template-columns: 55px minmax(0, 1fr);
+  }
+  .entry .formula,
+  .source-note {
+    width: auto;
+    grid-column: 2;
+    padding: 13px 10px;
+    border: none;
+  }
+  .entry .portrait {
+    width: 52px;
+    height: 52px;
+  }
+  .source-note {
+    padding: 0;
+  }
+}
+@media (max-width: 590px) {
+  .entry {
+    padding: 17px;
+    grid-template-columns: 41px minmax(0, 1fr);
+    gap: 12px;
+  }
+  .entry .portrait {
+    width: 41px;
+    height: 41px;
+  }
+  .detail h2,
+  .work a {
+    font-size: 20px;
+  }
+  .detail p,
+  .source-note p {
+    font-size: 13px;
+  }
+  .entry .formula,
+  .source-note {
+    grid-column: 1/-1;
+  }
+  .formula {
+    font-size: 12px;
+    overflow: auto;
+  }
+  .entry .formula {
+    font-size: 12px;
+  }
+  .dialog-top {
+    padding: 13px 17px;
+  }
+  .dialog-content {
+    padding: 19px 16px;
+  }
+  .dialog-top h2 {
+    font-size: 23px;
+  }
+  .proof-select label {
+    display: none;
+  }
+  .proof-select .field {
+    min-width: 0;
+  }
+  .proof-select {
+    gap: 6px;
+  }
+  .proof-select .field select {
+    font-size: 12px;
+    padding-left: 8px;
+  }
+  .code code,
+  .code-head span {
+    font-size: 11.5px;
+  }
+  .code-head {
+    padding: 7px 10px;
+    gap: 3px;
+  }
+  .code {
+    padding: 12px;
+  }
+  .code .highlight {
+    padding-left: 7px;
+    margin-left: -10px;
+  }
+  table {
+    font-size: 12px;
+  }
+  th,
+  td {
+    padding: 6px 4px;
+  }
+}

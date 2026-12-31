@@ -1,0 +1,77 @@
+{
+  "version": "Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)",
+  "sourceHash": "c443ef61073e96a8bc4acc7251bcc9698f264222158f5df00c58ae730321cddc",
+  "audit": {
+    "Capital.den_pos": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Capital.presentValue_strict": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Capital.cents_nonincreasing": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Capital.zero_premium_exact": [
+      "propext"
+    ],
+    "Capital.zero_premium": [
+      "propext"
+    ],
+    "Ceiling.clearing_price_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Ceiling.binding_shortage": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Ceiling.nonbinding_clears": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Examples.examples_ranked": [],
+    "Exchange.mutualGain_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Exchange.gain_sum": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Exchange.exists_mutualGain_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Marginal.least_served": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Marginal.diminishing": [
+      "propext"
+    ],
+    "Marginal.strict_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Prices.local_cut": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Prices.total_nonincreasing": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Prices.aggregate_cut": [
+      "propext",
+      "Quot.sound"
+    ]
+  }
+}

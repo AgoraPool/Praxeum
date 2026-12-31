@@ -1,0 +1,29 @@
+{
+  "name": "praxeum",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "proofs": "node scripts/prove.mjs",
+    "typecheck": "tsc -p tsconfig.json",
+    "dev": "vite --host 0.0.0.0 --port 3000 --strictPort",
+    "build": "npm run proofs && npm run typecheck && vite build",
+    "build:ui": "npm run typecheck && vite build",
+    "test": "node --test tests/*.test.mjs",
+    "test:ui": "node tests/browser.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "^5.3.2",
+    "@fontsource-variable/source-serif-4": "^5.3.2",
+    "katex": "^0.16.47",
+    "lucide": "^0.545.0"
+  },
+  "devDependencies": {
+    "@types/katex": "^0.16.8",
+    "@types/node": "^24.19.5",
+    "playwright-core": "^1.58.2",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.8",
+    "vite-plugin-singlefile": "^2.3.4"
+  }
+}
