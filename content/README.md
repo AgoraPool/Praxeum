@@ -2,6 +2,12 @@
 
 There are two ways to edit the same material. Use the unlisted studio for live publication. Use a Markdown file for a versioned copy that ships with the app.
 
+## Building the Czech and English collection
+
+The [project mission](../README.md#mission) gives equal weight to answering questions and building a library readers can explore independently. Seek out original Czech and English works on libertarianism, anarcho-capitalism and Austrian economics, alongside translations, historical documents, peer-reviewed studies, datasets and serious critiques.
+
+Keep the original title and language visible. When a translation is available, link the two editions and credit the translator. Identify the edition, relevant pages or tables and a stable source link. Distinguish full texts, excerpts, translations and editorial summaries. Link to the publisher or archive when redistribution rights are unclear.
+
 ## Publish from the studio
 
 1. Open the app on HTTPS or localhost. Append `#studio` to the URL for a new draft, or use `#studio/roads` to edit the roads article. No editor link appears in the reader.

@@ -41,6 +41,10 @@ function header() {
       'help',
       'About Praxeum',
       `<article class="manual">
+    <h3>Our mission</h3>
+    <p>We want anyone with a question about anarcho-capitalism to find a clear, well-sourced answer in one place. Our second goal is to build the largest publicly accessible collection of libertarian and anarcho-capitalist books, original texts, historical sources and research studies in Czech and English.</p>
+    <h3 lang="cs">Naše poslání</h3>
+    <p lang="cs">Chceme, aby každý našel na jednom místě srozumitelnou a podloženou odpověď na jakoukoli otázku o anarchokapitalismu. Naším druhým cílem je vybudovat největší veřejně přístupnou sbírku libertariánských a anarchokapitalistických knih, původních textů, historických pramenů a odborných studií v češtině a angličtině.</p>
     <h3>Follow an objection</h3><p>Open a note, choose a follow-up question or explore the map. A backlink shows where a question came up elsewhere. Use Ctrl K or ⌘ K for search. The Evidence archive connects historical records and research to specific arguments.</p><h3>A library of arguments</h3><p>Praxeum explores Austrian economics and libertarian ideas, including anarcho-capitalism. Authors within these traditions disagree. Each reading separates its case from the evidence and objections a reader can use to test it.</p>
     <h3>Read an argument study</h3><p>Choose Argument studies to find a passage in Urza or Rothbard and follow its challenge, reply and sources. Filter by subject or show only cases with a checked Lean theorem.</p>
     <h3>Examine a critique</h3><p>Choose Critiques on the Brain homepage to look up objections in everyday language. Each question offers a short answer, a stronger formulation, a way to test it and a reading with sources.</p><h3>Try a guided debate</h3><p>Choose a case from the Brain homepage. Test several answers and follow the evidence behind each one. The app remembers your choices locally when storage is available. A shared link includes only the case.</p>

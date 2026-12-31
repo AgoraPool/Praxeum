@@ -1,5 +1,17 @@
 # Ancap Brain · Praxeum
 
+## Mission
+
+We want anyone with a question about anarcho-capitalism to find a clear, well-sourced answer in one place. Our second goal is to build the largest publicly accessible collection of libertarian and anarcho-capitalist books, original texts, historical sources and research studies in Czech and English.
+
+**Naše poslání**
+
+Chceme, aby každý našel na jednom místě srozumitelnou a podloženou odpověď na jakoukoli otázku o anarchokapitalismu. Naším druhým cílem je vybudovat největší veřejně přístupnou sbírku libertariánských a anarchokapitalistických knih, původních textů, historických pramenů a odborných studií v češtině a angličtině.
+
+Both languages are priorities for original works and translations. Readers should be able to start with a question and trace the answer to a particular edition, study or dataset. They should also be able to start with a source and discover which arguments it supports or challenges.
+
+## What’s available today
+
 Explore a question about Austrian economics, libertarian ethics, law or political philosophy. Follow an objection to the next argument, inspect its sources, run a simulation or read the underlying Lean proof. The bundled collection includes 114 linked questions, 277 argument studies, 45 readings, 95 evidence records, eight simulations, six interactive examples and 148 checked theorems.
 
 [Argument studies](docs/STUDIES.md) · [Book index](docs/BOOKS.md) · [Critiques](docs/CRITIQUES.md) · [Guided debates](#guided-debates) · [Road funding](#voluntary-road-funding) · [Edit the articles](content/articles/) · [Authoring guide](content/README.md) · [Nostr protocol](docs/NOSTR.md) · [Lean sources](Economics/) · [Rebuild and verify](#rebuild-and-verify)
