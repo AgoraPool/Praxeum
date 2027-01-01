@@ -8,4 +8,6 @@ export interface Definition {
   en: Entry
   cs: Entry
   note: string
+  /** One signed edition arrived before its translation. */
+  only?: 'en' | 'cs'
 }

@@ -1,4 +1,5 @@
 ---
+include: debate-wealth-dynasties
 title: "Does a return above growth guarantee hereditary wealth?"
 topic: "Economics"
 level: "Advanced"
@@ -84,13 +85,3 @@ The authors attribute at least half the parent–child correlation to gifts and 
 Black and colleagues link Swedish adoptees to biological and adoptive parents. The adoptive environment matters substantially even before inheritance. Including bequests strengthens the association with adoptive parents. This weakens a story in which inherited aptitudes explain almost everything. Placement practices, differences between families who adopt and other families, and the many things that change together in a household limit the interpretation. The evidence cannot single out a mortgage guarantee, habits learned at home or access to professional contacts. [6]
 
 The evidence puts pressure on a defense of markets based on equal chances. A defense based on the right to give has to address a different conflict. When does assisting a child also give that child power to exclude others? Compare a gift used to build a new workshop with one used to acquire the only permit to operate. Both can preserve wealth rank. Only the second example gives the recipient a legal veto on entry.
-
-## Who enters the inheritance calculation?
-
-The Swedish rank study follows family lines. The adoption comparison separates some effects of upbringing from genetic relatedness. Neither headline shows whose inheritances researchers could actually observe. That selection matters if the most fragile households leave no estates at all. [5, 6]
-
-The Malmö study’s inheritance regression includes 386 observations for people who received bequests from both parents. It compares their wealth ranks in 1991 with their parents’ ranks. The coefficient on parental rank falls from 0.310 to 0.144 after accounting for the size of the inheritance ranked by year of parental death. Ranking inheritances instead by the child’s birth cohort gives 0.149. The result survives that choice of comparison group. [7]
-
-The authors check whether incomplete wealth records near the bottom inflate the apparent role of bequests. A similar reduction survives comparable censoring of inheritance. This still describes a selected group, and other family advantages can travel with a bequest. [7]
-
-The strongest equality-of-opportunity concern survives changes in who tops the rich list. A defender of gifts can grant that point while defending an owner’s right to give. Removing half a statistical association by controlling for inheritance does not tell us how families would change saving, schooling or lifetime gifts under a tax.

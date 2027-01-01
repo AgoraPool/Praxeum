@@ -1,21 +1,27 @@
+import { filterField, filterWords, attachFilter } from './studioFilter'
 import './studio.css'
 import { $, esc, icon } from '../shared/ui'
+import { normalize } from '../shared/normalize'
+import { translateCzech } from '../translation/czech'
 import { builtinNotes } from '../brain/data'
-import {
-  articles,
-  articleById,
-  refreshCatalog,
-  compiledArticles,
-  origins,
-} from '../library/catalog'
+import { refreshCatalog } from '../library/catalog'
+import { repositoryMaps, origins } from '../library/repository'
 import { shelves } from '../library/editions'
+import { importStructuredArticle, repositoryPath } from '../library/structured'
+import { readManuscript } from '../library/includes'
 import { topics, levels, formats, type Article } from '../library/types'
-import { articleBody, brainFields, parseArticle, parseBody, formatArticle } from './article'
-import { validSlug, articleTemplate } from './events'
+import { articleBody, brainFields, parseBody, formatArticle } from './article'
+import { validSlug, articleTemplate, type EditionLanguage } from './events'
 import { wikiTemplates } from './wiki'
 import { definitions } from '../glossary/index'
-import { repositoryArticles } from './seed'
-import { endpoint, publication, publishArticle, withdraw, updateStatus } from './platform'
+import {
+  endpoint,
+  publication,
+  publications,
+  publishArticle,
+  withdraw,
+  updateStatus,
+} from './platform'
 
 const textFields = ['id', 'title', 'summary', 'tags', 'notes', 'related', 'body'] as const
 const fields = [...textFields, 'topic', 'level', 'kind'] as const
@@ -84,7 +90,7 @@ function sourceValues() {
     ),
   )
 }
-function fromArticle(a?: Article): Draft {
+function fromArticle(lang: EditionLanguage, a?: Article): Draft {
   return {
     values: {
       id: a?.id ?? '',
@@ -94,7 +100,9 @@ function fromArticle(a?: Article): Draft {
       topic: a?.topic ?? topics[0],
       level: a?.level ?? levels[0],
       kind: a?.kind ?? 'Explainer',
-      tags: a?.tags.join(', ') ?? '',
+      tags: a?.tags.some((tag) => tag.includes(','))
+        ? JSON.stringify(a.tags)
+        : (a?.tags.join(', ') ?? ''),
       notes: a?.notes?.join(', ') ?? '',
       related: a?.related.join(', ') ?? '',
     },
@@ -102,7 +110,7 @@ function fromArticle(a?: Article): Draft {
     brain: a?.brain,
     attached: !!a?.brain,
     locked: !!a,
-    base: a ? publication(a.id)?.event.id : undefined,
+    base: a ? publication(a.id, lang)?.event.id : undefined,
   }
 }
 function setDraft(draft: Draft) {
@@ -124,7 +132,9 @@ function collect() {
     throw new Error(
       'Use a lowercase slug with letters, numbers and single hyphens. Simulator names are reserved.',
     )
-  const tags = split(v.tags)
+  // Preserve embedded commas in imported tags without changing the usual
+  // comma-separated input for new articles.
+  const tags: string[] = v.tags.trimStart().startsWith('["') ? JSON.parse(v.tags) : split(v.tags)
   if (tags.includes('ancap-brain')) throw new Error('The tag ancap-brain is added automatically.')
   return parseBody(
     v.id,
@@ -165,8 +175,35 @@ function preview(a: Article) {
    ${a.sources.length ? `<section><h2>Sources &amp; notes</h2><ol>${a.sources.map((s) => `<li>${esc(s.author)} · ${esc(s.title)} (${esc(s.year)}) — ${esc(s.note)}</li>`).join('')}</ol></section>` : ''}
    ${previewQuestion(a)}</article>`
 }
-type Session = { slug?: string; dirty: boolean; busy: boolean; base?: string }
+type Session = {
+  slug?: string
+  dirty: boolean
+  busy: boolean
+  base?: string
+  lang: EditionLanguage
+}
 let view: Session | undefined
+const url = (lang: EditionLanguage, slug = '') => '#studio/' + slug + '/' + lang
+const activeEdition = (slug: string, lang: EditionLanguage) =>
+  publication(slug, lang)?.article ?? repositoryMaps[lang].get(slug)
+const paired = (lang: EditionLanguage): EditionLanguage => (lang === 'cs' ? 'en' : 'cs')
+const extraGroups: Record<string, string> = {
+  book: 'Book arguments',
+  reference: 'Sources',
+  example: 'Examples',
+  guide: 'Guided debates',
+  claim: 'Debate claims',
+  work: 'Reading guides',
+}
+const groupNames: Record<string, string> = {
+  'Book arguments': 'Argumenty z knih',
+  'Reading guides': 'Průvodci četbou',
+  'Add translation': 'Doplnit překlad',
+  Examples: 'Příklady',
+}
+window.addEventListener('praxeum-language', () => {
+  if (view) showList()
+})
 export function leaveStudio() {
   view = undefined
 }
@@ -176,29 +213,58 @@ function showStatus(text: string, state = 'info') {
   status.textContent = text
 }
 function showList() {
+  if (!view) return
   const select = pick()
-  const slug = view?.slug
-  const assigned = new Set(articles.map((a) => a.id))
+  const { slug, lang } = view
+  const groups = new Map<string, string[]>()
+  const active = new Map(repositoryMaps[lang])
+  const other = new Map(repositoryMaps[paired(lang)])
+  for (const [id, item] of publications(lang)) active.set(id, item.article)
+  for (const [id, item] of publications(paired(lang))) other.set(id, item.article)
+  const words = filterWords()
+  const cs = document.documentElement.lang === 'cs'
+  el('filter').placeholder = cs ? 'Název nebo ID…' : 'Title or slug…'
+  el('language').setAttribute('aria-label', cs ? 'Jazyk vydání' : 'Edition language')
+  const labelFor = (label: string) =>
+    cs ? (groupNames[label] ?? translateCzech(label) ?? label) : label
+  let matches = 0
+  for (const id of new Set([...active.keys(), ...other.keys()])) {
+    const article = active.get(id) ?? other.get(id)!
+    if (words.length) {
+      const key = normalize(id + ' ' + article.title + ' ' + (other.get(id)?.title ?? ''))
+      if (!words.every((word) => key.includes(word))) continue
+    }
+    const origin = origins.get(id)
+    const group = !active.has(id)
+      ? 'Add translation'
+      : origin
+        ? shelves[origin.shelf]
+        : (extraGroups[id.split('-')[0]] ?? 'Readings')
+    if (!groups.has(group)) groups.set(group, [])
+    groups
+      .get(group)!
+      .push(`<option value="${id}" translate="no">${esc(article.title)} · ${id}</option>`)
+    matches++
+  }
+  const label = (cs ? 'Výsledky' : 'Results') + ' · ' + matches
   select.innerHTML =
-    '<option value="">New article</option>' +
-    articles.map((a) => `<option value="${a.id}">${esc(a.title)}</option>`).join('') +
-    Object.entries(shelves)
-      .filter(([key]) => key !== 'reading')
-      .map(
-        ([key, label]) =>
-          `<optgroup label="${label}">${Array.from(compiledArticles.values())
-            .filter((a) => origins.get(a.id)?.shelf === key && !assigned.has(a.id))
-            .map((a) => `<option value="${a.id}">${esc(a.title)}</option>`)
-            .join('')}</optgroup>`,
-      )
-      .join('')
+    (words.length
+      ? `<option value="" disabled>${label}</option>`
+      : '<option value="">New article</option>') +
+    Array.from(
+      groups,
+      ([label, options]) =>
+        `<optgroup label="${esc(labelFor(label)).replaceAll('"', '&quot;')}">${options.join('')}</optgroup>`,
+    ).join('')
   select.value = slug ?? ''
+  if (select.selectedIndex < 0) select.selectedIndex = 0
+  $('#editor-results').textContent = words.length ? label : ''
 }
 export function refreshStudio() {
   if (!view || view.busy) return
   showList()
   const slug = view.slug
-  const fresh = slug ? publication(slug) : undefined
+  const fresh = slug ? publication(slug, view.lang) : undefined
   if (view.base !== fresh?.event.id) {
     if (view.dirty) {
       showStatus(
@@ -207,24 +273,40 @@ export function refreshStudio() {
       )
       return
     }
-    showStudio(slug)
+    showStudio(slug, view.lang)
   }
 }
-export function showStudio(slug?: string) {
+export function showStudio(slug?: string, selection?: string) {
   if (slug && !validSlug(slug)) slug = undefined
-  const initial = slug ? articleById(slug) : undefined
-  const original = repositoryArticles.find((a) => a.id === slug) ?? compiledArticles.get(slug ?? '')
-  const live = slug ? publication(slug)?.event : undefined
-  const session: Session = { slug, dirty: false, busy: false, base: live?.id }
+  const lang =
+    selection === 'cs' || selection === 'en'
+      ? selection
+      : document.documentElement.lang === 'cs'
+        ? 'cs'
+        : 'en'
+  const original = slug ? repositoryMaps[lang].get(slug) : undefined
+  const opposite = slug ? activeEdition(slug, paired(lang)) : undefined
+  const initial = slug ? activeEdition(slug, lang) : undefined
+  const live = slug ? publication(slug, lang)?.event : undefined
+  const session: Session = { slug, dirty: false, busy: false, base: live?.id, lang }
   view = session
   const cache = () =>
-    'ancap-brain.studio.v1:' + endpoint + ':' + (session.slug ? '/' + session.slug : 'new')
+    'ancap-brain.studio.v1:' +
+    endpoint +
+    ':' +
+    (lang === 'cs' ? 'cs:' : '') +
+    (session.slug ? '/' + session.slug : 'new')
   $('#main').innerHTML = `<div class="wrap page studio">
     <div class="studio-head"><div><h1>Article studio</h1><p>Draft here, then sign with your Nostr extension.</p></div>
     <div><span data-nostr-status></span><small>${esc(endpoint)}</small></div></div>
     <div class="studio-chooser">
+      <select aria-label="Edition language" id="editor-language" translate="no">
+        <option value="en" lang="en">English</option>
+        <option value="cs" lang="cs">Čeština</option>
+      </select>
+      ${filterField}
       <select aria-label="Select article" id="editor-pick"></select>
-      <a href="#studio" class="studio-btn" id="new-article">${icon('Plus', 16)} New article</a>
+      <a href="${url(lang)}" class="studio-btn" id="new-article">${icon('Plus', 16)} New article</a>
       <button id="editor-import" class="studio-btn">Import .md</button>
       <input id="editor-upload" type="file" accept=".md,text/markdown" hidden>
       <button id="editor-download" class="studio-btn">${icon('Download', 16)} Download .md</button>
@@ -257,7 +339,7 @@ export function showStudio(slug?: string) {
             </div>
           </details>
           <details id="editor-refs"><summary>Sources and citations</summary><div id="source-fields"></div><button id="add-source" class="studio-btn">${icon('Plus', 15)} Add source</button></details>
-        </div><div id="studio-preview" class="reader" hidden></div>
+        </div><div id="studio-preview" class="reader" translate="no" lang="${lang}" hidden></div>
       </section>
       <aside><div class="panel publish-pane">
         <h2>Publication</h2>
@@ -267,23 +349,37 @@ export function showStudio(slug?: string) {
         <label>Tags<input id="editor-tags" placeholder="Prices, markets, Mises"></label>
         <label>Related article IDs<input id="editor-related" placeholder="roads, calculation"></label>
         <p>Separate entries with commas. Publishing sends a public NIP-23 event to the configured relay. Sign with the same account to update an article.</p>
-        <button id="editor-publish" class="action">${icon('ArrowUp', 16)} Sign and publish</button>
+        <button id="editor-publish" class="action">${icon('ArrowUp', 16)} <span>Sign and publish</span> <span translate="no">· ${lang === 'cs' ? 'CZ' : 'ENG'}</span></button>
         <div id="editor-status" role="status"></div>
         <div class="studio-tools">
         <button id="editor-event">Download unsigned article · NIP-23</button>
+        <a href="#studio-wiki" data-cs="Upravit definice">Edit definitions</a>
         <button id="editor-wiki">Download unsigned definitions · NIP-54</button>
         <a id="editor-read" ${initial ? `href="#read/${initial.id}"` : 'hidden'}>Open article ${icon('ArrowRight', 15)}</a>
         <button id="editor-reset">Discard local draft</button>
-        ${original ? `<button id="editor-restore">Load repository version</button>` : ''}
+        ${
+          original
+            ? `<button id="editor-restore">Load repository version</button>
+          <a target="_blank" rel="noopener noreferrer" data-cs="Upravit zdroj na GitHubu" href="https://github.com/AgoraPool/Praxeum/edit/main/${repositoryPath(original.id, lang)}">Edit source on GitHub</a>`
+            : ''
+        }
+        ${!initial && opposite ? '<button id="editor-copy" data-cs="Zkopírovat text z anglické nebo české verze">Copy text from other edition</button>' : ''}
         <button id="editor-delete" ${live ? '' : 'hidden'}>Withdraw Nostr edition</button>
         </div>
       </div>
       <p class="studio-help">This unlisted page is accessible to anyone who knows its address. The relay decides which signatures may publish. Local drafts stay in this tab.</p></aside>
     </div>
   </div>`
+  el('language').value = lang
+  el('language').onchange = () => {
+    location.hash = url(paired(lang), session.slug)
+  }
+  for (const name of ['title', 'summary', 'body', ...brainFields.map((f) => 'brain-' + f)])
+    el(name).lang = lang
+  attachFilter(showList, (id) => (location.hash = url(lang, id)))
   showList()
   updateStatus()
-  let draft = fromArticle(initial)
+  let draft = fromArticle(lang, initial)
   if (!initial && slug) {
     draft.values.id = slug
     draft.locked = true
@@ -357,8 +453,7 @@ export function showStudio(slug?: string) {
       )
       .forEach((el) => (el.disabled = on))
   }
-  $('#editor-pick').onchange = () =>
-    (location.hash = 'studio' + (pick().value ? '/' + pick().value : ''))
+  $('#editor-pick').onchange = () => (location.hash = url(lang, pick().value))
   $('.studio-grid').oninput = (e) => {
     if (e.target === questionPicker()) {
       const ids = new Set(split(el('notes').value))
@@ -420,8 +515,14 @@ export function showStudio(slug?: string) {
   $('#editor-event').onclick = () => {
     try {
       const a = collect()
-      const previous = publication(a.id)?.event
-      const event = articleTemplate(a, previous?.id === session.base ? previous : undefined)
+      const previous = publication(a.id, lang)?.event
+      const event = articleTemplate(
+        a,
+        previous?.id === session.base ? previous : undefined,
+        undefined,
+        undefined,
+        lang,
+      )
       download(a.id + '.json', JSON.stringify(event, null, 2) + '\n', 'application/json')
     } catch (e) {
       showStatus(message(e), 'error')
@@ -442,7 +543,9 @@ export function showStudio(slug?: string) {
     el('upload').value = ''
     try {
       if (file.size > 700000) throw new Error('Choose a smaller Markdown file.')
-      const a = parseArticle(file.name.replace(/\.md$/i, ''), await file.text())
+      const id = file.name.replace(/\.md$/i, '')
+      const markdown = await file.text()
+      const a = importStructuredArticle(id, markdown, lang) ?? readManuscript(id, markdown, lang)
       if (
         session !== view ||
         (session.dirty && !confirm('Replace the current draft with this file?'))
@@ -450,8 +553,8 @@ export function showStudio(slug?: string) {
         return
       if (session.slug && a.id !== session.slug)
         throw new Error('Choose New article first, or import a file with the same slug.')
-      const imported = fromArticle(a)
-      if (!session.slug && articleById(a.id))
+      const imported = fromArticle(lang, a)
+      if (!session.slug && activeEdition(a.id, lang))
         throw new Error('Select the existing article before importing an update.')
       imported.locked = !!session.slug
       session.base = imported.base
@@ -465,26 +568,33 @@ export function showStudio(slug?: string) {
   $('#editor-reset').onclick = () => {
     if (!session.dirty || confirm('Discard this tab’s draft and load the latest version?')) {
       clear()
-      showStudio(session.slug)
+      showStudio(session.slug, lang)
     }
   }
   if (original)
     $('#editor-restore').onclick = () => {
       if (session.dirty && !confirm('Replace this tab’s draft with the repository version?')) return
-      const copy = fromArticle(original)
+      const copy = fromArticle(lang, original)
       session.base = copy.base
       setDraft(copy)
+      editMode(true)
+      save()
+    }
+  if (!initial && opposite)
+    $('#editor-copy').onclick = () => {
+      if (session.dirty && !confirm('Replace this draft with the other edition?')) return
+      setDraft(fromArticle(lang, opposite))
       editMode(true)
       save()
     }
   $('#editor-publish').onclick = async () => {
     try {
       const article = collect()
-      if (session.slug !== article.id && articleById(article.id))
+      if (session.slug !== article.id && activeEdition(article.id, lang))
         throw new Error('This slug exists. Select that article to edit it.')
       busy(true)
       showStatus('Waiting for your signer and relay confirmation…', 'pending')
-      const event = await publishArticle(article, session.base)
+      const event = await publishArticle(article, session.base, lang)
       if (view !== session) return
       clear()
       session.slug = article.id
@@ -493,7 +603,7 @@ export function showStudio(slug?: string) {
       session.base = event.id
       session.dirty = false
       el('id').readOnly = true
-      history.replaceState(history.state, '', '#studio/' + article.id)
+      history.replaceState(history.state, '', url(lang, article.id))
       $('#editor-read').hidden = false
       $('#editor-read').setAttribute('href', '#read/' + article.id)
       $('#editor-delete').hidden = false
@@ -505,7 +615,7 @@ export function showStudio(slug?: string) {
     }
   }
   $('#editor-delete').onclick = async () => {
-    const target = session.slug ? publication(session.slug)?.event : undefined
+    const target = session.slug ? publication(session.slug, lang)?.event : undefined
     if (!target || !session.slug || target.id !== session.base)
       return showStatus('Reload this revision before withdrawing it.', 'error')
     if (
@@ -520,7 +630,7 @@ export function showStudio(slug?: string) {
       if (view !== session) return
       session.base = undefined
       $('#editor-delete').hidden = true
-      $('#editor-read').hidden = !original && !publication(session.slug)
+      $('#editor-read').hidden = !original && !publication(session.slug, lang)
       save()
       showStatus('The relay accepted the deletion request. A local draft remains.', 'success')
     } catch (e) {

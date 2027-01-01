@@ -1,4 +1,5 @@
 ---
+include: debate-marx-crisis
 title: "Must labor-saving machines make capitalism collapse?"
 topic: Economics
 level: Academic
@@ -126,13 +127,3 @@ A mill costing 100 now earns six a year after upkeep. At a sale price of 50 the 
 Bernstein, Colonnelli and Iverson use random assignment of bankruptcy judges to separate the effect of liquidation from the weakness that brought a firm to court. Liquidated assets see less use over time than reorganized ones, especially with few potential users or scarce financing. This challenges an automatic rebound through resale. A reorganization can also write down claims while keeping a team intact. [11]
 
 A market defense of insolvency should allow creditors to compare going-concern bids with piecemeal sales. A socialist investment fund could keep specialist crews together through the trough. Ask each to state in advance how many orders would warrant reopening and when it would release idle machines. Across several cycles, compare investment after similar shocks to orders, leverage and credit costs. A profit reversal that consistently leads cancellations even among cash-rich firms would strengthen the cyclical case. A price write-down followed by prolonged idleness weakens its proposed cure.
-
-## Who returned to the bankrupt plant?
-
-A falling profit share before recession and slower reuse after liquidation are observations at different scales. The first paper cannot tell us whether a sale revives a plant. The second can separate the disappearance of a business from the disappearance of work at its address. [10, 11]
-
-US bankruptcy judges differ in their tendency to convert reorganization cases to liquidation. Using random assignment of judges within court divisions, the authors estimate that liquidation lowered the probability the original business was operating at a site five years later by 32.4 percentage points. Count any occupant employing at least one person there and the estimated gap falls to 17.4 points. New users made up part of the difference. [13]
-
-This comparison concerns cases where the assigned judge could change the procedure. It assumes judicial assignment affects later use through that choice. A property with one employee counts as occupied even if hundreds once worked there. A machine moved elsewhere also escapes a site measure. [13]
-
-Both a Marxian account of cheaper capital and an Austrian account of resources finding better uses need buyers able to finance a restart. A discount can coexist with long vacancies. Compare investment by buyers and displaced competitors, especially where there are few potential bidders, before drawing a conclusion about recovery across the economy.

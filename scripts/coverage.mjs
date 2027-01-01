@@ -1,9 +1,6 @@
 import latestBaseline from '../docs/coverage-328f123.json' with { type: 'json' }
 import { caseIndex } from '../src/simulators/caseIndex.ts'
 import { caseText } from '../src/simulators/caseText.ts'
-import { marketsResearch } from '../src/collection/marketsResearch.ts'
-import { laborResearch } from '../src/collection/laborResearch.ts'
-import { ethicsResearch } from '../src/collection/ethicsResearch.ts'
 import tables from '../src/verified/tables.json' with { type: 'json' }
 import metadata from '../src/verified/audit.json' with { type: 'json' }
 
@@ -75,7 +72,61 @@ const fields = (r) =>
 
 // The list is bound to the second audit, independent of later improvements
 // to the same questions. A journal article can be theoretical or a review.
-const newWorks = [...marketsResearch, ...laborResearch, ...ethicsResearch]
+const newWorks = [
+  'markets-metals',
+  'markets-pass-through',
+  'markets-dominant-currency',
+  'markets-income-channels',
+  'markets-danish-rates',
+  'markets-american-rates',
+  'markets-harvest-loans',
+  'markets-trader-entry',
+  'markets-grain-reserves',
+  'markets-scarcity-review',
+  'markets-season-length',
+  'markets-stock-indicators',
+  'markets-fishing-rights',
+  'markets-leaseholds',
+  'markets-vesting',
+  'markets-research-time',
+  'markets-mill-trade',
+  'markets-learning-model',
+  'markets-tinplate',
+  'markets-korea-industry',
+  'cz-urza-prace',
+  'labor-va-nurses',
+  'labor-peer-pay',
+  'cz-kolektivni-smlouva',
+  'labor-union-safety',
+  'labor-union-inequality',
+  'cz-fs-dan-firem',
+  'labor-europe-tax-bargain',
+  'labor-dividend-reform',
+  'cz-cssz-duchod',
+  'labor-old-age-assistance',
+  'labor-pension-accounts',
+  'cz-urza-umeni',
+  'labor-opera-match',
+  'labor-arts-grants',
+  'cz-csu-prace-cizincu',
+  'labor-swiss-border',
+  'labor-bracero',
+  'ethics-bumblebee-choice',
+  'ethics-happy-habeas',
+  'ethics-czech-animal-protection',
+  'ethics-urza-arms',
+  'ethics-waiting-periods',
+  'ethics-sen-liberal',
+  'ethics-rothbard-welfare',
+  'ethics-authority-game',
+  'ethics-decision-rights',
+  'ethics-coi-practices',
+  'ethics-taxi-information',
+  'ethics-expert-liability',
+  'ethics-court-fees',
+  'ethics-italian-clemency',
+  'ethics-czech-mediation',
+].map((id) => editions.get(id))
 const journals = newWorks.filter(
   (w) =>
     ['paper', 'study'].includes(w.kind) &&

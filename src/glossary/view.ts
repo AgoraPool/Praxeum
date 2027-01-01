@@ -1,9 +1,11 @@
+import './live'
+import { naddr } from '../nostr/platform'
 import { $, esc, icon } from '../shared/ui'
 import { normalize } from '../shared/normalize'
 import { articleById, articles, cover } from '../library/catalog'
 import { topics, type Article } from '../library/types'
 import { findNote } from '../brain/data'
-import { definitionById, definitions, findTerms, termUrl } from './index'
+import { definitionById, definitionEvents, definitions, findTerms, termUrl } from './index'
 import { names } from './match'
 import type { Definition } from './types'
 import './view.css'
@@ -18,11 +20,6 @@ const art = {
 }
 let query = '',
   topic = ''
-const index = definitions.map((d) => ({
-  d,
-  title: normalize(names(d).join(' ')),
-  text: normalize(d.en[1] + ' ' + d.cs[1]),
-}))
 
 export function definitionEntries() {
   const lang = language()
@@ -56,7 +53,13 @@ function directory() {
   picker.value = topic
   input.value = query
   const order = new Intl.Collator(lang)
-  const sorted = [...index].sort((a, b) => order.compare(a.d[lang][0], b.d[lang][0]))
+  const sorted = definitions
+    .map((d) => ({
+      d,
+      title: normalize(names(d).join(' ')),
+      text: normalize(d.en[1] + ' ' + d.cs[1]),
+    }))
+    .sort((a, b) => order.compare(a.d[lang][0], b.d[lang][0]))
   function refresh() {
     const words = normalize(query).split(' ').filter(Boolean)
     const groups = new Map<string, Definition[]>()
@@ -132,6 +135,10 @@ function examples(d: Definition) {
 function detail(d: Definition) {
   const lang = language()
   const [name, meaning] = d[lang]
+  const other = lang === 'cs' ? 'en' : 'cs'
+  const fallback = !!d.only
+  const versions = definitionEvents.get(d.id)
+  const signed = versions?.[d.only ?? lang]
   const note = findNote(d.note)!
   const related = new Set([
     ...findTerms(meaning).map((h) => h.term),
@@ -145,8 +152,9 @@ function detail(d: Definition) {
     <article>
       <div class="reading-kicker"><span>Definition</span> · <span>${d.topic}</span></div>
       <h1 data-no-definitions translate="no">${esc(name)}</h1>
-      <div class="translation-line" translate="no"><b>${lang === 'cs' ? 'EN' : 'CZ'}</b> ${esc(d[lang === 'cs' ? 'en' : 'cs'][0])}</div>
-      <p class="term-meaning" translate="no">${esc(meaning)}</p>
+      ${fallback ? '' : `<div class="translation-line" translate="no"><b>${other === 'en' ? 'EN' : 'CZ'}</b> ${esc(d[other][0])}</div>`}
+      ${signed ? `<a class="nostr-signature" href="nostr:${naddr(signed)}" translate="no">${lang === 'cs' ? 'Podepsáno na Nostru' : 'Signed on Nostr'} · ${signed.pubkey.slice(0, 12)}…</a>` : ''}
+      <p class="term-meaning" lang="${d.only ?? lang}" translate="no">${esc(meaning)}</p>
       <a class="article-question" href="#read/question-${note.id}"><span>${esc(note.title)}</span>${arrow}</a>
       ${
         uses.length
@@ -179,4 +187,11 @@ window.addEventListener('praxeum-language', () => {
   if (!document.querySelector('.dictionary')) return
   const id = location.hash.split('/')[1]
   showDefinitions(id)
+})
+
+window.addEventListener('praxeum-definitions', () => {
+  if (!document.querySelector('.dictionary')) return
+  const input = document.activeElement?.id === 'query'
+  showDefinitions(location.hash.split('/')[1])
+  if (input) document.getElementById('query')?.focus({ preventScroll: true })
 })

@@ -1,4 +1,5 @@
 ---
+include: debate-russian-privatization
 title: "Did rapid privatization cost Russian lives?"
 topic: Economics
 level: Advanced
@@ -89,13 +90,3 @@ In Izhevsk, Cook and colleagues started with 1,143 men in regular paid work in 2
 A libertarian can object that an insolvent employer may already be months behind on benefits. Count actual rent payments under continued insider control and ask whether a buyer could assume a funded obligation to tenants. A sale that finances a portable benefit may protect a family better than a promise tied to keeping an unviable job. Honoring accrued claims would reduce what bidders can offer the treasury.
 
 Start with payrolls before a sale is announced. Match towns on arrears, prior drinking and order losses. Follow displaced workers and movers through benefit changes, heavy drinking episodes and deaths. Estimate the overall difference first. Then ask how much runs through drinking. Divergence before the announcement weakens the sale explanation. Divergence concentrated after an abrupt benefit cutoff would challenge reformers to explain why speed required that particular loss.
-
-## What does it mean to stop drinking heavily?
-
-Perlman observes changes in drinking during a later financial crisis. Cook and colleagues start with employed men and test whether prior drinking predicts subsequent work status. These comparisons warn about opposite causal directions. Neither follows the workforce of a privatized plant from before the sale. [5, 6]
-
-Perlman’s right-hand comparison starts with 593 men who frequently drank large quantities of spirits in 1996. How many had left that category by 1998? The results text says 90 and Table 3 says 98. The exact count is uncertain. Among men working at the start, the adjusted odds of leaving the category were 5.52 times as high for those without work in 1998 as for those still working. The 95% confidence interval runs from 2.64 to 11.51. Someone could still drink heavily on occasion after crossing that threshold. [5]
-
-Odds and probabilities differ. The two interviews leave the ordering of events inside the interval uncertain. Men who died or disappeared from the survey could have behaved differently, and the sample starts with a particularly exposed group. [5]
-
-Losing a factory job could still increase harmful drinking among men who previously drank little. Those already spending heavily might have to cut purchases. Compare both groups separately from the date of a sale announcement. Count deaths before the next interview and let later drinking vary when estimating the total health cost.

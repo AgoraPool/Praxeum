@@ -1,6 +1,36 @@
-# Editing an article
+# Edit Praxeum · Úpravy Praxea
 
-There are two ways to edit the same material. Use the unlisted studio for live publication. Use a Markdown file for a versioned copy that ships with the app.
+**On GitHub** choose a folder below, open a file, click the pencil and commit to `main`. Every change runs [Publish Praxeum](https://github.com/AgoraPool/Praxeum/actions/workflows/pages.yml). To change both languages in one commit, press `.` on the repository page to open the web editor. The filename is the permanent ID.
+
+**Na GitHubu** otevřete příslušnou složku, zvolte soubor, klikněte na tužku a uložte změny do větve `main`. Web se sestaví a zveřejní automaticky. Chcete-li upravit obě verze najednou, otevřete v repozitáři webový editor klávesou `.` a uložte obě změny v jednom commitu. Název souboru je trvalý identifikátor.
+
+| What to edit · Co upravit | English | Česky | Example · Příklad |
+| --- | --- | --- | --- |
+| Articles · Články | [articles](articles/) | [články](cs/articles/) | [roads.md](articles/roads.md) |
+| Questions and arguments · Otázky a argumenty | [questions](questions/) | [otázky](cs/questions/) | [question-roads.md](questions/question-roads.md) |
+| Definitions and aliases · Definice a tvary slov | [definitions](definitions/) | [slovník](cs/definitions/) | [market-price.md](definitions/market-price.md) |
+| Argument studies · Rozbory argumentů | [studies](studies/) | [rozbory](cs/studies/) | [study-u17.md](studies/study-u17.md) |
+| Claims and objections · Tvrzení a námitky | [debates](debates/) | [námitky](cs/debates/) | [debate-marx-value.md](debates/debate-marx-value.md) |
+| Guided cases · Řízené debaty | [guides](guides/) | [debaty](cs/guides/) | [guide-roads.md](guides/guide-roads.md) |
+| Evidence and data · Důkazy a data | [evidence](evidence/) | [důkazy](cs/evidence/) | [evidence-cotton-expulsion-survey.md](evidence/evidence-cotton-expulsion-survey.md) |
+| Book arguments · Argumenty z knih | [books](books/) | [knihy](cs/books/) | [book-u11.md](books/book-u11.md) |
+| Study references · Prameny k rozborům | [references](references/) | [prameny](cs/references/) | [reference-i-liberty.md](references/reference-i-liberty.md) |
+| Worked examples · Příklady | [examples](examples/) | [příklady](cs/examples/) | [example-calculation-indistinguishable-reports.md](examples/example-calculation-indistinguishable-reports.md) |
+| Reading guides · Průvodce četbou | [works](works/) | [četba](cs/works/) | [work-en-human-action.md](works/work-en-human-action.md) |
+
+**On Nostr** open [Studio](https://agorapool.github.io/Praxeum/#studio), choose the language, then search either title or paste the filename. Edit and preview the text. **Sign and publish** sends just that edition. **Edit source on GitHub** opens the corresponding Markdown file. Use [Definition Studio](https://agorapool.github.io/Praxeum/#studio-wiki) for terminology.
+
+**Na Nostru** otevřete [Studio](https://agorapool.github.io/Praxeum/#studio), vyberte jazyk a vyhledejte český či anglický název nebo vložte jméno souboru. Zkontrolujte náhled a podepište vybranou verzi. Odkaz na GitHub vede přímo ke zdrojovému souboru. Pojmy upravíte v [editoru slovníku](https://agorapool.github.io/Praxeum/#studio-wiki).
+
+### Keep links intact · Zachování odkazů
+
+- **Ordinary articles** can start in either language. To add the other edition, use the same filename in the other folder. Both files have their own text and bibliography. See the [copyable example](#edit-in-github).
+- **Structured records** use the English header for shared IDs, proof links, source metadata, answer keys and ordering. Edit the text in either file. Keep the existing section order and paragraph layout. Question links use `[[roads|the road question]]`. Translate the label and preserve the ID. A `study-u17` links to `book-u17` and to sources by key. Each source and worked example has its own file.
+- **Research checks** appear once in the [debate file](../docs/DEBATES.md). The matching article's `include: debate-…` line adds the final section and citation numbers automatically. Keep the cited studies in its bibliography. Fifteen reading guides share their findings with these checks.
+- **Definitions** use one paragraph and optional aliases. Add both language files together for a new concept. See [the definition guide](../docs/DEFINITIONS.md).
+- **Signed editions** take precedence only for the corresponding language. Studio downloads complete reading copies. Keep the original file's structure, shared metadata and `include` line when porting changes back to GitHub. Nostr edits never commit to GitHub, and GitHub edits never sign events.
+
+U článků použijte shodný název souboru pro oba jazyky. U rozborů a otázek zachovejte pořadí oddílů i identifikátory. Zápis `[[roads|otázka silnic]]` mění jen popisek odkazu. Řádek `include` přidává závěrečný rozbor studie automaticky. Nové heslo ve slovníku vložte v obou jazycích společně. Podepsaná verze má v daném jazyce přednost. Změny na GitHubu a Nostru se mezi sebou automaticky nepřenášejí.
 
 ## Building the Czech and English collection
 
@@ -84,6 +114,6 @@ The reader supports lead text, headings, paragraphs and numeric citations. Embed
 
 [GitHub Pages](../docs/PAGES.md) automatically picks up new articles and supplies default cover art. You only need to commit the Markdown file. If a check fails, open the failed step in the workflow log, correct the article and commit again.
 
-**Which version do readers see?** A signed edition takes precedence over a file with the same slug. A Git commit never signs or broadcasts an event. To publish a file change live, load the rebuilt app, select that article, choose **Load repository version**, review the text and sign. Alternatively, use **Import .md** directly in the current studio. Download and commit the Markdown after signing if you want the offline edition to match.
+**Which version do readers see?** A signed edition takes precedence over a file with the same slug and language. A Git commit never signs or broadcasts an event. To publish a GitHub change on Nostr too, load the rebuilt app, select that article, choose **Load repository version**, review the text and sign. Alternatively, use **Import .md** directly in the current studio. Download and commit the Markdown after signing if you want the offline edition to match.
 
 See [the Nostr event format and relay policy](../docs/NOSTR.md) for details.

@@ -1,4 +1,5 @@
 ---
+include: debate-congo-concessions
 title: "Who could refuse a rubber company in Leopold’s Congo?"
 topic: Economics
 level: Intermediate
@@ -95,13 +96,3 @@ One might expect discouraging purchases to reverse the effect. Parker and Vadhei
 A libertarian court must distinguish financing a known raid, ignoring credible warnings and buying a lot whose origin could reasonably escape inspection. A contract could require the buyer to post a bond accessible to injured villagers. Give them a channel to report outside the company post and independent protection against retaliation. A certificate signed by the supplier would leave the crucial evidence under its control.
 
 To test the historical claim, find buyers that changed verification rules while guards retained their powers. Match posts by vine depletion, transport costs and previous violence. Compare hostage reports, paid collection and raids in neighboring districts. Fewer detentions alongside voluntary deliveries would favor effective oversight. A fall in reported abuse only where complainants disappeared would be an alarming result for either system of enforcement.
-
-## Who pays when a buyer demands proof of origin?
-
-Berman and colleagues connect mineral prices to conflict near African mines. Parker and Vadheim trace shifts in militia activity after US disclosure rules. Both studies concern modern minerals. Neither follows the cost of complying with a buyer’s requirements back to the people doing the work. [6, 7]
-
-Schleper and colleagues interviewed 46 people from 43 organizations in mineral supply chains in 2018 and 2019. Most interviews placed the costs of checking suppliers near the point of production. One respondent described a tungsten mine where compliance cost 5.5% of export value. Miners received only 55% of that value. Passing the whole charge back to them would consume a tenth of their share, even though the buyer could present the checks as a benefit to workers. [8]
-
-The numbers illustrate one respondent’s account. They do not measure average deductions or the effects of checks on violence. Modern mine audits differ sharply from buying rubber collected by armed concession companies in Leopold’s Congo. [8]
-
-A powerful buyer can demand better conduct while leaving producers to absorb the expense. That strengthens the case for examining purchase prices alongside formal safeguards. Responsibility for coercion still depends on what the buyer knew and could change. Compare posts where buyers funded independent checks with posts where suppliers recovered the cost through larger quotas.

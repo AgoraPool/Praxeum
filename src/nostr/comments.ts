@@ -2,6 +2,8 @@ import { languageOf } from '../translation/origin'
 import './comments.css'
 import { npubEncode } from 'nostr-tools/nip19'
 import { icon } from '../shared/ui'
+import { activePublication, editionLanguage } from '../library/catalog'
+import { tag } from './events'
 import { listComments, postComment } from './platform'
 
 const limit = 2000
@@ -113,6 +115,11 @@ export function refreshComments(slug: string): void {
 export function bindComments(slug: string): void {
   const root = document.getElementById('comments')
   if (!root) return
+  // An unpaired translation may display the signed article in the other
+  // language. Address the actual reading, even if a revision arrives while
+  // the user is composing their comment.
+  const signed = activePublication(slug)?.event
+  const language = signed ? (tag(signed, 'd')?.startsWith('cs:') ? 'cs' : 'en') : editionLanguage()
   root.dataset.slug = slug
   const form = root.querySelector<HTMLFormElement>('#comment-form')!
   const body = form.querySelector('textarea')!
@@ -148,7 +155,7 @@ export function bindComments(slug: string): void {
     update()
     let error = ''
     try {
-      await postComment(slug, content)
+      await postComment(slug, content, language, signed)
       drafts.delete(slug)
     } catch (reason) {
       error =

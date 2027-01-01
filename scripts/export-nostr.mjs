@@ -1,10 +1,9 @@
 import { mkdirSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { definitions } from '../src/glossary/index.ts'
-import { makeEditions } from '../src/library/editions.ts'
-import { articleTemplate, seconds } from '../src/nostr/events.ts'
+import { articleTemplate, seconds, tag } from '../src/nostr/events.ts'
 import { wikiTemplates } from '../src/nostr/wiki.ts'
-import { articles } from '../tests/repository.mjs'
+import { repositoryEditions } from '../src/library/repository.ts'
 
 const directory = process.argv[2]
 if (!directory || process.argv.length !== 3) {
@@ -12,10 +11,13 @@ if (!directory || process.argv.length !== 3) {
   process.exitCode = 1
 } else {
   const now = seconds()
-  const { editions } = makeEditions(articles)
-  const readings = [...articles, ...editions.values()].map((article) =>
-    articleTemplate(article, undefined, now),
+  const readings = ['en', 'cs'].flatMap((lang) =>
+    repositoryEditions(lang).map((article) =>
+      articleTemplate(article, undefined, now, undefined, lang),
+    ),
   )
+  if (new Set(readings.map((row) => tag(row, 'd'))).size !== readings.length)
+    throw new Error('Article address collision. Check the source file slugs.')
   const entries = wikiTemplates(definitions, now)
   mkdirSync(directory, { recursive: true })
   for (const [file, templates] of [

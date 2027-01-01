@@ -5,7 +5,9 @@ import config from '../../nostr.json'
 import {
   Feed,
   address,
+  articleIdentifier,
   articleTemplate,
+  type EditionLanguage,
   checked,
   commentTemplate,
   threadUrls,
@@ -18,6 +20,7 @@ import {
   LEGACY_COMMENT,
 } from './events'
 import { NostrRelay } from './relay'
+import { WIKI, asWiki } from './wiki'
 
 interface Signer {
   getPublicKey(): Promise<string>
@@ -30,8 +33,10 @@ if (new URL(endpoint).protocol !== 'wss:') throw new Error('Use a secure Nostr r
 const cacheKey = 'ancap-brain.events.v1:' + endpoint
 const feed = new Feed()
 const signing = new Set<string>()
-export const publications = () => feed.publications()
-export const publication = (slug: string) => publications().get(slug)
+export const publications = (lang: EditionLanguage = 'en') => feed.publications(lang)
+export const publication = (slug: string, lang: EditionLanguage = 'en') =>
+  publications(lang).get(slug)
+export const wikiPublications = () => feed.wikiPublications()
 export const listComments = (slug: string) => feed.comments(slug)
 export const naddr = (event: Event) =>
   naddrEncode({
@@ -93,6 +98,7 @@ function ingest(raw: unknown) {
       timer = 0
       const detail = articlesChanged
       articlesChanged = false
+      if (detail && watchedSlug) watchThread(watchedSlug)
       window.dispatchEvent(new CustomEvent('nostr-content', { detail }))
     }, 80)
   clearTimeout(saveTimer)
@@ -127,10 +133,16 @@ export function startPlatform() {
     }
   })
 }
+let watchedSlug: string | undefined
 export function watchThread(slug?: string) {
+  watchedSlug = slug
   if (!slug || !validSlug(slug)) return relay.watchComments(null)
-  const root = publication(slug)?.event
-  relay.watchComments(root ? address(root) : null, root?.id, ...threadUrls(slug))
+  const signed = feed.threadRoots(slug)
+  relay.watchComments(
+    signed.map(address),
+    signed.map((root) => root.id),
+    ...threadUrls(slug),
+  )
 }
 async function send(
   request: EventTemplate | ((pubkey: string) => EventTemplate),
@@ -183,27 +195,31 @@ async function send(
   save()
   return event
 }
-export async function postComment(slug: string, content: string): Promise<void> {
-  const root = publication(slug)?.event
+export async function postComment(
+  slug: string,
+  content: string,
+  lang: EditionLanguage,
+  root?: Event,
+): Promise<void> {
   await send(commentTemplate(slug, content, root, seconds(), commentKind), undefined, () =>
     commentKind === COMMENT
-      ? publication(slug)?.event.id === root?.id
-      : publication(slug)?.event.pubkey === root?.pubkey,
+      ? publication(slug, lang)?.event.id === root?.id
+      : publication(slug, lang)?.event.pubkey === root?.pubkey,
   )
 }
-export async function publishArticle(article: Article, base?: string) {
-  const previous = publication(article.id)?.event
+export async function publishArticle(
+  article: Article,
+  base?: string,
+  lang: EditionLanguage = 'en',
+) {
+  const previous = publication(article.id, lang)?.event
   if (previous?.id !== base)
     throw new Error('This slug has a newer published article. Load it first or choose a new slug.')
+  const d = articleIdentifier(article.id, lang)
   return send(
     (pubkey) => {
-      const now = feed.nextPublicationTime(article.id, seconds(), pubkey)
-      const template = articleTemplate(
-        article,
-        feed.previousEdition(article.id, pubkey),
-        now,
-        pubkey,
-      )
+      const now = feed.nextPublicationTime(d, seconds(), pubkey)
+      const template = articleTemplate(article, feed.previousEdition(d, pubkey), now, pubkey, lang)
       if (
         template.content.length > 128000 ||
         template.tags.length > 512 ||
@@ -213,8 +229,33 @@ export async function publishArticle(article: Article, base?: string) {
       return template
     },
     undefined,
-    () => publication(article.id)?.event.id === base,
+    () => publication(article.id, lang)?.event.id === base,
   )
+}
+export async function publishWiki(template: EventTemplate, previousId?: string) {
+  const d = template.tags.find(([name]) => name === 'd')?.[1]
+  if (!d || template.kind !== WIKI || !asWiki(template)) throw new Error('Invalid definition.')
+  const current = wikiPublications().get(d)
+  if (current?.id !== previousId)
+    throw new Error('A newer definition is available. Load it before publishing.')
+  return send(
+    (pubkey) => ({
+      ...template,
+      created_at: feed.nextPublicationTime(
+        d,
+        Math.max(seconds(), (current?.created_at ?? -1) + 1),
+        pubkey,
+        WIKI,
+      ),
+    }),
+    undefined,
+    () => wikiPublications().get(d)?.id === previousId,
+  )
+}
+export async function removeWiki(event: Event) {
+  if (event.kind !== WIKI || wikiPublications().get(tag(event, 'd')!)?.id !== event.id)
+    throw new Error('Load the latest definition before withdrawing it.')
+  await withdraw(event)
 }
 export async function withdraw(event: Event) {
   await send(
@@ -225,7 +266,7 @@ export async function withdraw(event: Event) {
       tags: [
         ['a', address(event)],
         ['e', event.id],
-        ['k', String(ARTICLE)],
+        ['k', String(event.kind)],
       ],
     },
     event.pubkey,

@@ -197,7 +197,7 @@ export function parseBody(id: string, metadata: ArticleMetadata, body: string): 
   }
 }
 
-export function parseArticle(id: string, markdown: string): Article {
+export function splitManuscript(markdown: string) {
   if (typeof markdown !== 'string') throw new Error('Expected a Markdown article')
   const text = markdown.replace(/^\uFEFF/, '').replace(/\r\n?/g, '\n')
   const header = /^---[ \t]*\n([\s\S]*?)^---[ \t]*(?:\n|$)/m.exec(text)
@@ -207,8 +207,13 @@ export function parseArticle(id: string, markdown: string): Article {
   const doc = parseDocument(header[1], { resolveKnownTags: false, merge: false })
   const issue = doc.errors[0] ?? doc.warnings[0]
   if (issue) throw new Error('Invalid YAML frontmatter. ' + issue.message)
-  const metadata = doc.toJS({ maxAliasCount: 0 })
-  return parseBody(id, metadata, text.slice(header[0].length))
+  const metadata = record(doc.toJS({ maxAliasCount: 0 }), 'article metadata')
+  return { metadata, body: text.slice(header[0].length) }
+}
+
+export function parseArticle(id: string, markdown: string): Article {
+  const { metadata, body } = splitManuscript(markdown)
+  return parseBody(id, { ...metadata, title: metadata.title as string }, body)
 }
 
 /** NIP-23 content is the prose alone. Metadata travels separately. */

@@ -4,10 +4,11 @@ import { readFileSync } from 'node:fs'
 import { gzipSync } from 'node:zlib'
 import { notes, syncArticleNotes } from '../src/brain/data.ts'
 import { collection } from '../src/collection/index.ts'
-import { articles } from './repository.mjs'
+import { articles, czechArticles, repositoryEditions } from './repository.mjs'
 
 // Repository articles with Brain questions precede the built-in questions.
-syncArticleNotes(articles)
+const englishIds = new Set(articles.map((a) => a.id))
+syncArticleNotes([...articles, ...czechArticles.filter((a) => !englishIds.has(a.id))])
 const roadsIndex = notes.findIndex((n) => n.id === 'roads')
 assert.ok(roadsIndex > 0)
 
@@ -259,6 +260,30 @@ try {
   await shown('.reader article .lead')
   assert.equal(await page.textContent('.reader article h1'), reading.title)
   assert.equal(await page.getAttribute('#comments', 'data-slug'), reading.id)
+  // Single-language manuscripts must be readable even on a first visit
+  // without a translation pack or a connection.
+  const unpaired = czechArticles.find((a) => !englishIds.has(a.id))
+  if (unpaired) {
+    await page.goto(base + '#read/' + unpaired.id)
+    await page.waitForFunction(
+      (title) => document.querySelector('.reader h1')?.textContent === title,
+      unpaired.title,
+    )
+  }
+  // A direct link loads the editorial tools and the requested language
+  // even when the reader's interface is still English.
+  await page.goto(base + '#studio/study-u17/cs')
+  await page.reload()
+  await shown('#editor-title')
+  assert.equal(
+    await page.inputValue('#editor-title'),
+    repositoryEditions('cs').find((a) => a.id === 'study-u17').title,
+  )
+  assert.equal(await page.inputValue('#editor-language'), 'cs')
+  assert.match(
+    await page.getAttribute('#editor-restore + a', 'href'),
+    /content\/cs\/studies\/study-u17\.md$/,
+  )
   assert.deepEqual(errors, [])
   console.log(
     'Pages prefix, deep links, keyboard controls, form isolation, new evidence and responsive layouts passed.',

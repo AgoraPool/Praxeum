@@ -1,4 +1,5 @@
 ---
+include: debate-depression-slump
 title: "Did capitalism produce too much in 1929?"
 topic: Economics
 level: Advanced
@@ -123,13 +124,3 @@ A useful test looks at a payment that ends on schedule. A household able to borr
 A dollar repaid reaches a creditor. The aggregate argument needs a reason why creditors spend or lend less promptly than borrowers cut purchases. Bank losses, fear of further defaults and a shortage of creditworthy orders could all delay reuse. A fall in sales might then force shorter hours at the mill, confirming the fear that started the cuts. Redistribution toward indebted workers could sustain orders under those conditions. The later vehicle study cannot tell us the size of that effect in 1930. [7, 11]
 
 A lender could promise to sell repossessed furniture transparently and return the proceeds above the debt and agreed costs. Compare such contracts with forfeiture at similar dealers, holding prior earnings and local layoffs as constant as possible. Track grocery purchases, repossessions and the next buyers’ down payments. If protecting equity softens the spending cut but prices poor applicants out of credit, both effects belong in the verdict. If families without debt cut just as deeply, uncertainty deserves more weight.
-
-## How far will borrowers go to avoid a lien?
-
-Olney connects the 1930 contraction to the cost of default. The vehicle study tracks spending when scheduled payments end decades later. Neither comparison directly varies the risk of losing a pledged asset while holding the economic shock fixed. Disaster lending offers a separate test of that incentive. [10, 11]
-
-US federal disaster loans above a threshold required homeowners to pledge their home. The threshold rose from $10,000 to $14,000 and then $25,000 over 2005–18. Borrowing clustered at the limit. The researchers use changes in how close eligible amounts were to the limit to distinguish collateral from borrower selection. Their preferred estimate puts the default hazard about 36% lower with collateral. [14]
-
-The estimate is a relative change in the risk of default among loans still at risk. Households might pay by cutting purchases, drawing on savings or working longer. The study does not observe 1930 installment buyers or distinguish those responses for them. [14]
-
-The threat of loss can protect the lender even while distress grows. That gives the demand argument a plausible first step. It also explains why security can make lending possible. The historical dispute turns on how much spending borrowers sacrificed to stay current and whether others spent the funds creditors recovered.

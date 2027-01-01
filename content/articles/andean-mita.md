@@ -1,4 +1,5 @@
 ---
+include: debate-andean-mita
 title: "How could forced labor coexist with a market for silver miners?"
 topic: "Economics"
 level: "Advanced"
@@ -83,13 +84,3 @@ Suppose the compulsory wage is four coins and food and travel for the posting co
 Gil Montero examines San Antonio del Nuevo Mundo, a mining center without the Potosí draft. Royal inspections in 1683 and 1689 document migrants and their families. Workers described earning money for clothing, food and obligations that included tribute. Even a mine hiring on the market could attract people under pressure from collectors elsewhere. The two centers also differed in geography and settlement. [6]
 
 A libertarian remedy would protect both refusal of the draft and independently established rights to work ore. Link named families across draft lists, mill accounts and bank sales. Compare earnings before and after release where access remained open. If former conscripts kept trading and demanded higher pay to take shifts, independent work gave them leverage. If sales dried up as soon as a quota was filled, investigate who controlled entry and who had borne the cost of recruitment.
-
-## Could a miner take his share of ore to a rival buyer?
-
-Barragán documents overlapping roles for conscripts and ore sellers at Potosí. Gil Montero follows migrants seeking cash for subsistence and tribute at another mining centre. Neither comparison establishes whether a worker who refused the draft could keep selling ore on the same terms. [5, 6]
-
-Barragán compares petitions by mine and mill owners with colonial regulations and customary practice. In 1714 owners sought to cut the interval between compulsory turns from two weeks to one, reducing the time they would have to hire the same miners on paid terms outside the draft. Earlier rules under Viceroy Toledo reserved a quarter of the mines for workers on condition that they sell the resulting metal back to mine and refinery owners. [5]
-
-A petition describes the owners’ desired change. An older rule describes a legal entitlement. Neither records how often miners sold elsewhere, whether officials enforced the condition or how much silver a family kept after processing costs. [5]
-
-A customary share could keep conscript households solvent while preserving a captive supply of metal. It also gave workers a claim against owners who sought exclusive control. The decisive comparison is what independent mills actually paid, after fees, when workers could bypass the designated buyer without losing access on their next shift.

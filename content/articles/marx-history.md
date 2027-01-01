@@ -1,4 +1,5 @@
 ---
+include: debate-marx-history
 title: "If states seized land, does capitalism need a state?"
 topic: Law
 level: Advanced
@@ -131,13 +132,3 @@ The seller’s alternative matters just as much. Keeping a plot but losing a plo
 A libertarian association could keep grazing rights in common and let members pledge only their share of future milk sales. A creditor could collect that income while the next generation retained access. The cost could be a smaller loan, too little for the well. A collective veto could also keep a family from selling to finance a move it genuinely wants.
 
 Neither study compares those exact rules. Look for neighboring villages with equally secure use rights and different limits on collateral before a common drought. Track loan refusals, meals missed, forced sales and the next generation’s holdings. More lending followed by better consumption and no lasting concentration would weaken the objection. More wells alongside permanent dispossession would force a reckoning with whose losses paid for the extra investment.
-
-## What can a land registry miss after a drought?
-
-Deininger and colleagues link rainfall shocks and land transactions in India. Carter and Olinto show how poorer Paraguayan farmers changed what they invested in after gaining stronger rights. Neither tracks which productive assets a family would sacrifice if its land were protected from creditors. [12, 13]
-
-In summer 2013 the researchers surveyed every household in two villages in Karnataka and held group discussions. In Gundlapalli 38% of households reported selling livestock in distress during the preceding five years. In Saddapalli the share was 33%. Some also drew on standing timber. The shares reporting distress sales of trees were 13% and 12%, respectively. A land registry could show unchanged ownership while farms lost animals and trees that took years to raise. [14]
-
-The villages were chosen for their agricultural conditions. Recalled sales do not identify their order, whether the same households sold both assets, or whether lenders could seize land. The survey offers a measure of vulnerability rather than a comparison of mortgage laws. [14]
-
-Keeping communal land beyond a creditor’s reach can protect the means of recovery. But a ban on pledging it could also force sales of livestock that a small loan would have saved. Following the same families into the next good season, compare restored production and retained access to land under both rules.

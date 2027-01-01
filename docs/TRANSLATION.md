@@ -1,5 +1,11 @@
 # English and Czech · Angličtina a čeština
 
+[Edit the paired Markdown files · Upravit anglické a české texty](../content/README.md)
+
+A matching Czech file is read directly. It can have different paragraphs or citations. Change the corresponding file in `content/cs/` when you revise the English text. External source titles stay in the published language.
+
+Česká verze se načítá přímo z odpovídajícího souboru v `content/cs/`. Může mít vlastní členění i citace. Při změně anglického znění zkontrolujte také českou verzi.
+
 ## Reading in either language
 
 Choose **CZ / ENG** in the header or press `t` outside a text field to switch the whole site. The current page stays open. The browser remembers your choice when local storage is available. If single-key shortcuts are off, use the header.
@@ -9,7 +15,7 @@ In **Library → Books & sources**, the **Source language** filter selects editi
 ### Where translations come from
 
 - Editors prepared Czech text for the interface, model labels, questions, study titles, core notes, catalog guides and selected articles, including [roads](../content/articles/roads.md) and [economic calculation](../content/articles/calculation.md).
-- Many longer passages were translated locally in advance using Bergamot and Mozilla Firefox Translations’ English-to-Czech model version 2.0. The [bundled translations](../src/translation/passages.json) require no model download to read. Editorial translations take precedence.
+- Many longer passages were translated locally in advance using Bergamot and Mozilla Firefox Translations’ English-to-Czech model version 2.0. The [bundled translations](../content/cs/) require no model download to read. Editorial translations take precedence.
 - New or revised article text and public comments without a matching translation can be translated on your device. Praxeum first checks for an available browser translator. Otherwise a Bergamot worker uses Mozilla’s version 1.0 English-to-Czech or Czech-to-English model. If translation fails, the original stays visible.
 
 Translation changes only what you see. It leaves signed Nostr events intact. Check names, numbers and quotations against the original before citing a passage.
@@ -27,7 +33,7 @@ V části **Knihovna → Knihy a prameny** vybíráte jazyk samotných vydání 
 ### Jak vznikají překlady
 
 - Redakce připravila české texty rozhraní, popisky modelů, otázky, názvy rozborů, základní výklady, průvodce četbou a vybrané články včetně textů o [silnicích](../content/articles/roads.md) a [ekonomické kalkulaci](../content/articles/calculation.md).
-- Řadu delších pasáží jsme předem přeložili na místním počítači pomocí nástroje Bergamot a modelu Mozilla Firefox Translations pro překlad z angličtiny do češtiny ve verzi 2.0. [Hotové překlady](../src/translation/passages.json) si přečtete bez stahování modelu. Redakční překlady mají přednost.
+- Řadu delších pasáží jsme předem přeložili na místním počítači pomocí nástroje Bergamot a modelu Mozilla Firefox Translations pro překlad z angličtiny do češtiny ve verzi 2.0. [Hotové překlady](../content/cs/) si přečtete bez stahování modelu. Redakční překlady mají přednost.
 - U nových či upravených článků a veřejných komentářů bez odpovídajícího překladu může překlad vzniknout přímo na vašem zařízení. Praxeum nejdřív ověří dostupnost překladače v prohlížeči. Jinak použije Bergamot a model Mozilly ve verzi 1.0 pro příslušný směr překladu mezi češtinou a angličtinou. Pokud se překlad nezdaří, uvidíte originál.
 
 Překlad mění jen zobrazení. Podepsané události na Nostru zůstávají beze změny. Před citováním si v originále ověřte jména, čísla a přesné znění.

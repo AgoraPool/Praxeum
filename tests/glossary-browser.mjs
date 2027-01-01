@@ -2,10 +2,12 @@ import assert from 'node:assert/strict'
 import { fileURLToPath } from 'node:url'
 import { text } from 'node:stream/consumers'
 import { chromium } from 'playwright-core'
+import { finalizeEvent, getPublicKey, verifyEvent } from 'nostr-tools/pure'
+import { formatDefinition } from '../src/glossary/markdown.ts'
 import { definitions, definitionById } from '../src/glossary/index.ts'
 import { wikiTemplates } from '../src/nostr/wiki.ts'
 import { makeEditions } from '../src/library/editions.ts'
-import { articles } from './repository.mjs'
+import { articles, repositoryEditions } from './repository.mjs'
 const { editions, origins } = makeEditions(articles)
 const html =
   process.env.GLOSSARY_HTML || fileURLToPath(new URL('../dist/index.html', import.meta.url))
@@ -23,11 +25,28 @@ try {
     errors.push(r.request().url().slice(0, 120))
     return r.abort()
   })
+  const key = new Uint8Array(32).fill(17)
+  const writes = []
+  const streams = new Map()
+  await page.exposeFunction('fixtureSign', (template) => finalizeEvent(template, key))
+  await page.addInitScript((pubkey) => {
+    window.nostr = {
+      getPublicKey: async () => pubkey,
+      signEvent: (template) => window.fixtureSign(template),
+    }
+  }, getPublicKey(key))
   await page.routeWebSocket('**/*', (s) =>
     s.onMessage((data) => {
-      const [type, id] = JSON.parse(data)
-      if (type === 'REQ') s.send(JSON.stringify(['EOSE', id]))
-      if (type === 'EVENT') errors.push('unexpected publish')
+      const [type, id, filter] = JSON.parse(data)
+      if (type === 'REQ') {
+        streams.set(filter.kinds[0], (event) => s.send(JSON.stringify(['EVENT', id, event])))
+        s.send(JSON.stringify(['EOSE', id]))
+      }
+      if (type === 'EVENT') {
+        assert.ok(verifyEvent(id))
+        writes.push(id)
+        s.send(JSON.stringify(['OK', id.id, true, '']))
+      }
     }),
   )
   const count = (sel) => page.locator(sel).count()
@@ -157,7 +176,10 @@ try {
   await go('simulator/ecp', '#main .definition-link')
   await go('studio/study-u75', '#editor-event')
   assert.equal(await page.inputValue('#editor-title'), editions.get('study-u75').title)
-  assert.equal(await count('#editor-pick option'), articles.length + editions.size + 1)
+  const available = new Set(
+    ['en', 'cs'].flatMap((lang) => repositoryEditions(lang).map((a) => a.id)),
+  )
+  assert.equal(await count('#editor-pick option'), available.size + 1)
   async function save(sel) {
     const [download] = await Promise.all([page.waitForEvent('download'), page.click(sel)])
     return text(await download.createReadStream())
@@ -172,7 +194,103 @@ try {
     .split('\n')
     .map((s) => JSON.parse(s))
   assert.deepEqual(wiki, wikiTemplates(definitions, wiki[0].created_at))
+  assert.deepEqual(writes, [])
+  await page.click('[href="#studio-wiki"]')
+  await shown('#wiki-markdown')
+  await page.fill('#editor-filter', 'trznimi cenami')
+  assert.equal(await count('#editor-pick option[value="market-price"]'), 1)
+  await page.fill('#editor-filter', 'content/cs/definitions/market-price.md')
+  await page.press('#editor-filter', 'Enter')
+  await page.waitForFunction(() => document.getElementById('wiki-id').value === 'market-price')
+  assert.equal(await page.inputValue('#wiki-markdown'), formatDefinition(d, 'en'))
+  await page.click('#wiki-cs')
+  assert.equal(await save('#wiki-download'), formatDefinition(d, 'cs'))
+  const meaning = 'Zkušební text pro ověření publikace definice na Nostru.'
+  await page.setInputFiles('#wiki-file', {
+    name: d.id + '.md',
+    mimeType: 'text/markdown',
+    buffer: Buffer.from(formatDefinition(d, 'cs').replace(d.cs[1], meaning)),
+  })
+  await page.waitForFunction(
+    (s) => document.querySelector('#wiki-markdown').value.includes(s),
+    meaning,
+  )
+  await page.click('#wiki-preview')
+  assert.equal(await page.textContent('#studio-preview p'), meaning)
+  await page.click('#editor-publish')
+  await shown('#editor-status[data-state=success]')
+  assert.equal(writes.length, 1)
+  assert.equal(writes[0].kind, 30818)
+  assert.ok(writes[0].tags.some(([key, value]) => key === 'lang' && value === 'cs'))
+  await go('definitions/' + d.id, '.term-page')
+  assert.equal(await page.textContent('.term-meaning'), d.en[1])
+  await page.click('[data-lang=cs]')
+  assert.equal(await page.textContent('.term-meaning'), meaning)
+  await go('read/question-calculation', term)
+  await page.hover(term)
+  await shown('#definition-tip')
+  assert.ok((await page.textContent('#definition-tip')).includes(meaning))
+  await go('studio-wiki/' + d.id, '#editor-delete:not([hidden])')
+  page.once('dialog', (dialog) => dialog.accept())
+  await page.click('#editor-delete')
+  await shown('#editor-status[data-state=success]')
+  assert.equal(writes[1].kind, 5)
+  await go('definitions/' + d.id, '.term-page')
+  assert.equal(await page.textContent('.term-meaning'), d.cs[1])
+  await page.click('[data-lang=en]')
+  // A signed revision can arrive after this article has already rendered.
+  await go('read/question-calculation', term)
+  const revised = {
+    ...d,
+    en: [d.en[0], 'English text from a verified remote edition.', ...d.en.slice(2)],
+  }
+  const update = finalizeEvent(wikiTemplates([revised])[0], key)
+  await page.focus(term)
+  await shown('#definition-tip')
+  streams.get(30818)(update)
+  await page.waitForFunction(() => document.getElementById('definition-tip').hidden)
+  await page.focus(term)
+  await page.waitForFunction(
+    (s) => document.getElementById('definition-tip').textContent.includes(s),
+    revised.en[1],
+  )
+  streams.get(5)(
+    finalizeEvent(
+      { kind: 5, created_at: update.created_at, tags: [['e', update.id]], content: '' },
+      key,
+    ),
+  )
+  await page.waitForFunction(() => document.getElementById('definition-tip').hidden)
+  await page.focus(term)
+  await page.waitForFunction(
+    (s) => document.getElementById('definition-tip').textContent.includes(s),
+    d.en[1],
+  )
+  await go('studio-wiki', '#wiki-id')
+  const newTerm = {
+    ...d,
+    id: 'temporary-phrase',
+    en: ['Temporary phrase', 'An English definition for the offline publishing test.'],
+    cs: ['Dočasný výraz', 'Česká definice pro test offline publikování.'],
+  }
+  await page.fill('#wiki-id', newTerm.id)
+  await page.fill('#wiki-markdown', formatDefinition(newTerm, 'en'))
+  await page.click('#wiki-cs')
+  await page.fill('#wiki-markdown', formatDefinition(newTerm, 'cs'))
+  await page.click('#editor-publish')
+  await page.waitForURL(/#studio-wiki\/temporary-phrase$/)
+  await page.click('#wiki-en')
+  await page.click('#editor-publish')
+  await shown('#editor-status[data-state=success]')
+  assert.equal(writes.length, 4)
+  await go('definitions/' + newTerm.id, '.term-page')
+  assert.equal(await page.textContent('.term-meaning'), newTerm.en[1])
+  await page.click('[data-lang=cs]')
+  assert.equal(await page.textContent('.term-meaning'), newTerm.cs[1])
   await page.setViewportSize({ width: 320, height: 680 })
+  await go('studio-wiki/' + newTerm.id, '#wiki-id')
+  assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth))
+  await page.click('[data-lang=en]')
   await go('definitions', '#term-list')
   await page.click('[data-lang=cs]')
   for (const [hash, sel] of [

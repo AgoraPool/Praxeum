@@ -13,8 +13,10 @@ import { startModel, stopModel } from './simulators/standard'
 import { inspect, showProofs } from './proofs'
 import { read, bibliography } from './library/reader'
 import { articleById, resetFilters, showCatalog, refreshCatalog } from './library/catalog'
-import { watchThread, updateStatus } from './nostr/platform'
-import { showStudio, leaveStudio, refreshStudio } from './nostr/studio'
+import { watchThread, updateStatus, publications } from './nostr/platform'
+import { prepareEditions, editionLanguage } from './library/catalog'
+import { localize } from './translation/language'
+import { showWikiStudio } from './nostr/wikiStudio'
 import { refreshComments } from './nostr/comments'
 import { changeSaved } from './library/saved'
 
@@ -29,6 +31,16 @@ import { showDefinitions } from './glossary/view'
 import './glossary/links'
 import './library/reading.css'
 
+let studio: typeof import('./nostr/studio') | undefined
+export function prepare(route: string) {
+  if (route === 'studio' && !studio)
+    return import('./nostr/studio').then((module) => {
+      studio = module
+    })
+  return prepareEditions()
+}
+
+export { refreshCatalog as refreshHome }
 const main = $('#main')
 let current = ''
 function showReading(id: string) {
@@ -48,7 +60,7 @@ export function leave() {
   stopModel()
   stopCycle()
   stopEcp()
-  leaveStudio()
+  studio?.leaveStudio()
   current = ''
 }
 export function show(currentPage: string, route: string, id: string, step: string) {
@@ -59,7 +71,8 @@ export function show(currentPage: string, route: string, id: string, step: strin
   const investigation = route === 'simulator' && caseIndex.find((item) => item.id === id)
   const cycle = route === 'simulator' && id === 'cycle'
   const node = (route === 'note' || route === 'map') && findNote(id)
-  if (route === 'studio') showStudio(id)
+  if (route === 'studio') studio!.showStudio(id, step)
+  else if (route === 'studio-wiki') showWikiStudio(id)
   else if (route === 'definitions') showDefinitions(id)
   else if (route === 'collection') showCollection(id, step)
   else if (route === 'studies') showStudies(id)
@@ -92,15 +105,60 @@ export function show(currentPage: string, route: string, id: string, step: strin
   else if (current === 'proofs') showProofs()
   else showCatalog(current, id)
 }
+window.addEventListener('praxeum-language', () => {
+  const request = prepareEditions()
+  if (!request) return switchContent()
+  void request.then(() => {
+    if (editionLanguage() === 'cs') {
+      switchContent()
+      localize()
+    }
+  })
+})
+function switchContent() {
+  const [route, id, step] = location.hash.slice(1).split('/')
+  if (!route || route === 'brain' || route.startsWith('studio')) return
+  refreshCatalog()
+  if (route === 'read') {
+    const draft = document.querySelector<HTMLTextAreaElement>('#comment-body')?.value
+    const lead = main.querySelector('.reader .lead')
+    showReading(id)
+    const next = main.querySelector('.reader .lead')
+    if (lead && next) {
+      lead.setAttribute('data-written', next.getAttribute('data-written') ?? 'en')
+      lead.replaceChildren(...next.childNodes)
+      next.replaceWith(lead)
+    }
+    const comment = document.querySelector<HTMLTextAreaElement>('#comment-body')
+    if (comment && draft) comment.value = draft
+    updateStatus()
+  } else if (route === 'library' || route === 'saved') showCatalog(route, id)
+  else if (route === 'note' || route === 'map') {
+    const n = findNote(id)
+    stopMap()
+    if (n) route === 'note' ? showNote(n) : showMap(n)
+  } else if (publications('cs').size || publications('en').size) {
+    // Re-render signed variants only. Keep an active model and all filters intact.
+    if (route === 'studies' && id) showStudies(id)
+    else if (route === 'books' && id) bookIndex(id)
+    else if (route === 'archive' && id) showArchive(id)
+    else if (route === 'collection' && id) showCollection(id, step)
+    else if (route === 'claims') showClaims(id, step)
+    else if (route === 'debate') showDebate(id, step)
+    else if (route === 'debates') guideIndex()
+    else if (route === 'critiques') critiqueIndex()
+  }
+}
 window.addEventListener('nostr-content', (event) => {
-  const [route, id] = location.hash.slice(1).split('/')
+  const [route, id, step] = location.hash.slice(1).split('/')
   if (!route || route === 'brain') return
   const changed = (event as CustomEvent<boolean>).detail
   const previous = articleById(id)
   if (changed) refreshCatalog()
   if (route === 'read' && previous === articleById(id)) return refreshComments(id)
   if (!changed) return
-  if (route === 'studio') return refreshStudio()
+  if (route === 'studio-wiki') return
+  if (route === 'studio') return studio?.refreshStudio()
   // Keep the current reading position and input when a revision arrives.
   const active = document.activeElement
   const input = document.querySelector<HTMLInputElement>('#query')
@@ -108,6 +166,14 @@ window.addEventListener('nostr-content', (event) => {
     active instanceof HTMLInputElement || active instanceof HTMLTextAreaElement ? active : null
   const y = window.scrollY
   if (route === 'read') showReading(id)
+  else if (route === 'studies') showStudies(id)
+  else if (route === 'books') bookIndex(id)
+  else if (route === 'archive') showArchive(id)
+  else if (route === 'collection') showCollection(id, step)
+  else if (route === 'claims') showClaims(id, step)
+  else if (route === 'debate') showDebate(id, step)
+  else if (route === 'debates') guideIndex()
+  else if (route === 'critiques') critiqueIndex()
   else if (route === 'sources') {
     bibliography()
     if (input?.value) {

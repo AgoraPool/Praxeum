@@ -1,47 +1,4 @@
-import { extractionResearch } from './extractionResearch.ts'
-import { transitionsResearch } from './transitionsResearch.ts'
-import { livelihoodsResearch } from './livelihoodsResearch.ts'
-import { institutionsResearch } from './institutionsResearch.ts'
-import { cyclesResearch } from './cyclesResearch.ts'
-import { tenureResearch } from './tenureResearch.ts'
-import { mobilizationResearch } from './mobilizationResearch.ts'
-import { bargainingResearch } from './bargainingResearch.ts'
-import { welfareResearch } from './welfareResearch.ts'
-import { structureResearch } from './structureResearch.ts'
-import { regimesResearch } from './regimesResearch.ts'
-import { allocationResearch } from './allocationResearch.ts'
-import { careResearch } from './careResearch.ts'
-import { leviesResearch } from './leviesResearch.ts'
-import { cutsResearch } from './cutsResearch.ts'
-import { incidenceResearch } from './incidenceResearch.ts'
-import { empireResearch } from './empireResearch.ts'
-import { hungerResearch } from './hungerResearch.ts'
-import { crisesResearch } from './crisesResearch.ts'
-import { historyResearch } from './historyResearch.ts'
-import { reformResearch } from './reformResearch.ts'
-import { stateResearch } from './stateResearch.ts'
-import { marxResearch } from './marxResearch.ts'
-import { sovietResearch } from './sovietResearch.ts'
-import { marketsResearch } from './marketsResearch.ts'
-import { laborResearch } from './laborResearch.ts'
-import { ethicsResearch } from './ethicsResearch.ts'
-import { uncertaintyCs } from './uncertaintyCs.ts'
-import { discoveryResearch } from './discoveryResearch.ts'
-import { exitResearch } from './exitResearch.ts'
-import { rightsResearch } from './rightsResearch.ts'
-import { rentControl } from './rentControl.ts'
-import { housingSupply } from './housingSupply.ts'
-import { privateZoning } from './privateZoning.ts'
-import { czechHousing } from './czechHousing.ts'
-import { textsFurther } from './textsFurther.ts'
-import { empiricalFurther } from './empiricalFurther.ts'
-import { czechFurther } from './czechFurther.ts'
-import { economy } from './economy.ts'
-import { institutions } from './institutions.ts'
-import { czech } from './czech.ts'
-import { classics } from './classics.ts'
-import { history } from './history.ts'
-import { research } from './research.ts'
+import works from '../art/web/works.json' with { type: 'json' }
 import type { Work } from './types.ts'
 import { textByWork } from '../brain/fullText.ts'
 
@@ -107,53 +64,7 @@ for (const [id, s] of textByWork) {
     cs: s.finding[1],
   })
 }
-export const collection: Work[] = [
-  ...additionalStudies,
-  ...czech,
-  ...classics,
-  ...history,
-  ...research,
-  ...institutions,
-  ...economy,
-  ...textsFurther,
-  ...rentControl,
-  ...housingSupply,
-  ...privateZoning,
-  ...czechHousing,
-  ...discoveryResearch,
-  ...uncertaintyCs,
-  ...exitResearch,
-  ...rightsResearch,
-  ...marketsResearch,
-  ...laborResearch,
-  ...ethicsResearch,
-  ...extractionResearch,
-  ...transitionsResearch,
-  ...livelihoodsResearch,
-  ...institutionsResearch,
-  ...cyclesResearch,
-  ...tenureResearch,
-  ...mobilizationResearch,
-  ...bargainingResearch,
-  ...welfareResearch,
-  ...structureResearch,
-  ...regimesResearch,
-  ...allocationResearch,
-  ...careResearch,
-  ...leviesResearch,
-  ...cutsResearch,
-  ...incidenceResearch,
-  ...empireResearch,
-  ...hungerResearch,
-  ...crisesResearch,
-  ...historyResearch,
-  ...reformResearch,
-  ...stateResearch,
-  ...marxResearch,
-  ...sovietResearch,
-  ...empiricalFurther,
-  ...czechFurther,
-].sort(
+export const collection: Work[] = [...additionalStudies, ...(works as Work[])].sort(
   (a, b) =>
     rank(a.id) - rank(b.id) ||
     a.author.localeCompare(b.author, 'cs') ||

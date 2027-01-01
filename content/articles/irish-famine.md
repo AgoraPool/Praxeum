@@ -1,4 +1,5 @@
 ---
+include: debate-irish-famine
 title: Did laissez-faire starve Ireland while its food was shipped abroad?
 topic: Economics
 level: Intermediate
@@ -119,13 +120,3 @@ Solar warns that Irish counties shared much of the institutional history whose e
 Match estate maps made before the rule to relief files, rent arrears and the next lease. Compare plots just above and below the cutoff on the same estate before and after 1847. Check for paper subdivisions, deaths and departures. A new jump in uncompensated surrenders followed by combined leases would strengthen the charge. A jump only in recorded nonoccupation would leave it open.
 
 A libertarian relief association could pay for meals without taking an assignment of the lease and finance an independent defense of contested claims. Count how many families kept a viable plot through the next planting. Defending a landlord’s title while ignoring an equally valid tenant claim would beg the central question about whose rights count.
-
-## Why would a landlord welcome the loss of a rent payer?
-
-Solar explains why comparing counties can miss common land rules. Goodspeed compares local access to loan funds in districts hit by blight. Credit could cushion a shock under many tenure systems. Neither analysis follows a landlord deciding what to do with a newly vacant plot. [10, 11]
-
-Hutchinson reads Antrim landlord Alexander Shafto Adair’s appeal to Parliament alongside the rules financing poor relief. A provision dating to 1843 made landlords liable for the local levy on holdings valued at £4 or less. That gave them a reason to merge small farms even before the quarter-acre restriction on relief. Adair explicitly advocated absorbing undersized holdings into larger ones and sought government support for landlords who helped tenants emigrate. [12]
-
-A policy appeal documents a preference. It supplies neither the rents actually forgone nor the destination of surrendered plots. The £4 valuation rule and the quarter-acre occupancy rule applied to different decisions and need separate tests. [12]
-
-A class interest in consolidation is visible even where landlords lost income during the famine. Public rules could make clearing tenants cheaper while weakening their ability to stay. Compare plots of similar area just above and below £4 in valuation. If mergers jump at that threshold even without relief applications, part of the incentive preceded the hunger test.

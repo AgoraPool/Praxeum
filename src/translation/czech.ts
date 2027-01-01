@@ -1,142 +1,29 @@
-import { extractionResearchCs } from './extractionResearchCs.ts'
-import { transitionsResearchCs } from './transitionsResearchCs.ts'
-import { livelihoodsResearchCs } from './livelihoodsResearchCs.ts'
-import { institutionsResearchCs } from './institutionsResearchCs.ts'
-import { cyclesResearchCs } from './cyclesResearchCs.ts'
-import { tenureResearchCs } from './tenureResearchCs.ts'
-import { mobilizationResearchCs } from './mobilizationResearchCs.ts'
-import { bargainingResearchCs } from './bargainingResearchCs.ts'
-import { welfareResearchCs } from './welfareResearchCs.ts'
-import { structureResearchCs } from './structureResearchCs.ts'
-import { regimesResearchCs } from './regimesResearchCs.ts'
-import { allocationResearchCs } from './allocationResearchCs.ts'
-import { careResearchCs } from './careResearchCs.ts'
-import { leviesResearchCs } from './leviesResearchCs.ts'
-import { cutsResearchCs } from './cutsResearchCs.ts'
-import { incidenceResearchCs } from './incidenceResearchCs.ts'
-import { empireResearchCs } from './empireResearchCs.ts'
-import { hungerResearchCs } from './hungerResearchCs.ts'
-import { crisesResearchCs } from './crisesResearchCs.ts'
-import { historyResearchCs } from './historyResearchCs.ts'
-import { reformResearchCs } from './reformResearchCs.ts'
-import { stateResearchCs } from './stateResearchCs.ts'
-import { marxResearchCs } from './marxResearchCs.ts'
-import { sovietResearchCs } from './sovietResearchCs.ts'
-import { claimCs } from '../brain/claimData.ts'
-import { reviewCs } from '../brain/reviewData.ts'
-import { reviewLabels } from '../brain/review.ts'
-import { fullTextCs } from '../brain/fullText.ts'
-import { articleLocators } from './articleLocators.ts'
-import { articleMarkets } from './articleMarkets.ts'
-import { articleArguments } from './articleArguments.ts'
-import { marketsResearchCs } from './marketsResearchCs.ts'
-import { laborResearchCs } from './laborResearchCs.ts'
-import { ethicsResearchCs } from './ethicsResearchCs.ts'
-import { caseCs } from './caseCs.ts'
-import { discoveryResearchCs } from './discoveryResearchCs.ts'
-import { exitResearchCs } from './exitResearchCs.ts'
-import { rightsResearchCs } from './rightsResearchCs.ts'
-import { decisionCs } from './decisionCs.ts'
-import { brainCs } from './brainCs.ts'
-export { linkedSegments } from './brainCs.ts'
-import { libraryCs } from './libraryCs.ts'
+import translations from '../art/web/translations.json' with { type: 'json' }
+import readingLabels from '../art/web/readingLabels.json' with { type: 'json' }
+import linked from '../art/web/linked.json' with { type: 'json' }
+import labels from './labels.json' with { type: 'json' }
 import { modelCs, modelTextCs } from './modelCs.ts'
-import { studyTitles } from './studyTitles.ts'
-import { tagsCs } from './tagsCs.ts'
-import { topicsCs } from './topicsCs.ts'
-import { rentControlCs } from './rentControlCs.ts'
-import { housingSupplyCs } from './housingSupplyCs.ts'
-import { privateZoningCs } from './privateZoningCs.ts'
-import { czechHousingCs } from './czechHousingCs.ts'
-import { housingEvidenceCs } from './housingEvidenceCs.ts'
-import { rentalAccessCs } from './rentalAccessCs.ts'
-import machine from './passages.json' with { type: 'json' }
 import { coreCs } from './coreCs.ts'
+import { caseCs } from './caseCs.ts'
+import { decisionCs } from './decisionCs.ts'
+import { reviewLabels } from '../brain/review.ts'
 
-// Editorial terminology and live numerical labels take priority over the
-// machine-generated corpus. Only an exact source match can reuse a passage.
+export const linkedSegments = new Map<string, string>(Object.entries(linked))
+// Interface labels are independent of signed edits. Manuscripts provide the
+// paired text used by search, the interactive views and print companions.
 const edited: Record<string, string> = Object.assign(
   Object.create(null),
-  libraryCs,
-  brainCs,
-  topicsCs,
+  labels,
   modelCs,
-  rentControlCs,
-  housingSupplyCs,
-  privateZoningCs,
-  czechHousingCs,
-  housingEvidenceCs,
-  rentalAccessCs,
-  discoveryResearchCs,
-  exitResearchCs,
-  rightsResearchCs,
+  reviewLabels,
+  readingLabels,
+  translations,
   decisionCs,
   caseCs,
-  marketsResearchCs,
-  laborResearchCs,
-  ethicsResearchCs,
-  extractionResearchCs,
-  transitionsResearchCs,
-  livelihoodsResearchCs,
-  institutionsResearchCs,
-  cyclesResearchCs,
-  tenureResearchCs,
-  mobilizationResearchCs,
-  bargainingResearchCs,
-  welfareResearchCs,
-  structureResearchCs,
-  regimesResearchCs,
-  allocationResearchCs,
-  careResearchCs,
-  leviesResearchCs,
-  cutsResearchCs,
-  incidenceResearchCs,
-  empireResearchCs,
-  hungerResearchCs,
-  crisesResearchCs,
-  historyResearchCs,
-  reformResearchCs,
-  stateResearchCs,
-  marxResearchCs,
-  sovietResearchCs,
-  claimCs,
-  reviewLabels,
-  reviewCs,
-  fullTextCs,
-  articleLocators,
-  articleArguments,
-  articleMarkets,
-  {
-    'Read as article': 'Číst jako článek',
-    'Hover over a dotted underline or focus the term with Tab for a short definition. Follow the link for examples and related arguments. Press G then W to open Definitions.':
-      'Najeďte na tečkovaně podtržený pojem nebo na něj přejděte tabulátorem a zobrazí se krátká definice. Po kliknutí najdete příklady a související argumenty. Slovník otevřete klávesami G a poté W.',
-    'Download unsigned article · NIP-23': 'Stáhnout nepodepsaný článek · NIP-23',
-    'Download unsigned definitions · NIP-54': 'Stáhnout nepodepsaná hesla · NIP-54',
-    Readings: 'Články',
-    Featured: 'Výběr',
-    'Show more articles': 'Zobrazit další články',
-    'Article collections': 'Sbírky článků',
-    'All articles': 'Všechny články',
-    'Definitions →': 'Slovník →',
-    'All definitions': 'Všechna hesla',
-    Definition: 'Definice',
-    Subject: 'Téma',
-    Alphabet: 'Abeceda',
-    'Find a term': 'Vyhledat pojem',
-    'Find a term in English or Czech…': 'Vyhledat pojem česky nebo anglicky…',
-    'No matching terms.': 'Žádné odpovídající pojmy.',
-    'In the articles': 'V článcích',
-    'Related definitions': 'Související pojmy',
-    'Terms in this article': 'Pojmy v článku',
-    'Open study': 'Otevřít rozbor',
-    'Open question': 'Otevřít otázku',
-  },
-  tagsCs,
-  studyTitles,
   coreCs,
+  { 'Common objection': 'Častá námitka', Takeaways: 'Závěry', Examination: 'Rozbor' },
 )
-const passages: Record<string, string> = machine
-const lookup = (s: string) => edited[s] ?? (Object.hasOwn(passages, s) ? passages[s] : undefined)
+const lookup = (s: string) => edited[s]
 const counts: Record<string, string> = {
   record: 'Záznamy',
   records: 'Záznamy',

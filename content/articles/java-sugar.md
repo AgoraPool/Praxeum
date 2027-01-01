@@ -1,4 +1,5 @@
 ---
+include: debate-java-sugar
 title: "Did forced sugar growing make Java richer?"
 topic: Economics
 level: Intermediate
@@ -94,13 +95,3 @@ Kline and Moretti compare the Tennessee Valley Authority with other proposed US 
 Trace business addresses and workers’ origins. Sum production after subtracting purchased inputs across progressively wider areas, including the places people left. A vanishing gain would favor displacement. A durable rise per hour across both destinations and origins would favor learning or lower transport costs.
 
 A libertarian mill proposal could invite repair shops and growers to subscribe jointly to a shared depot. Its advocates must price the risk that too few join. Defenders of compulsory cultivation owe a separate comparison with a mill paying willing suppliers. A genuine regional gain would still leave the first growers’ claim for lost harvests outstanding.
-
-## Could workers follow the mills across colonial boundaries?
-
-Widodo and colleagues link industrial specialization to productivity growth in modern Indonesia. Kline and Moretti model what happens outside the Tennessee Valley when activity clusters inside it. Neither measures how freely workers in colonial Java could move across districts when the mills first opened. [6, 7]
-
-De Zwart and colleagues compare annual forced labour demands and deaths across 16 administrative regions of Java in 1834–1879. They use Amsterdam coffee and sugar prices to isolate shifts in labour demands. Their models suggest mortality could have been roughly 10–30% higher by the late 1870s had the system continued. In checking whether migration distorted the comparison, they document restrictions on crossing even smaller administrative boundaries, alongside accounts of villagers fleeing compulsory work. [3]
-
-Annual migration counts are missing. Restrictions cannot rule out moves within a district or later relocation. Export prices might also affect health through earnings. Regional mortality tells us little about where a particular mill’s mechanics came from. [3]
-
-A prosperous factory district could have drawn scarce skills from elsewhere and imposed severe costs locally. Travel controls weaken one specific story of immediate long-distance recruitment. Look first for losses in workshops within the same district, then for more distant losses as controls eased. Count deaths alongside any gains in output.

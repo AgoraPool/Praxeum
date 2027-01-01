@@ -61,6 +61,9 @@ async function loadAsset(item: Asset, signal: AbortSignal, notify: (bytes: numbe
     notify(local.byteLength)
     return local
   }
+  // Cached and embedded packs still work offline. A missing pack leaves
+  // a single-language article readable without retrying three downloads.
+  if (!navigator.onLine) throw Error('offline')
   const res = await fetch(item.url, { signal, credentials: 'omit', referrerPolicy: 'no-referrer' })
   if (!res.ok || !res.body) throw Error('download')
   const reader = res.body.getReader()

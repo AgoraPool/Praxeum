@@ -3,12 +3,14 @@ import { compareEvents, validateEvent, verifyEvent } from 'nostr-tools/pure'
 import type { Event, EventTemplate } from 'nostr-tools/pure'
 import { articleBody, brainFields, isArticleId, parseBody } from './article.ts'
 import type { Article } from '../library/types.ts'
+import { SITE, seconds } from './constants.ts'
+import { WIKI, asWiki } from './wiki.ts'
+export { SITE, seconds }
 
 export const ARTICLE = 30023
 export const LEGACY_COMMENT = 1088
 export const COMMENT = 1111
 export const DELETE = 5
-export const SITE = 'ancap-brain'
 const reserved = new Set([
   'ecp',
   'cycle',
@@ -26,20 +28,34 @@ const reserved = new Set([
 export function validSlug(s: string) {
   return isArticleId(s) && !reserved.has(s)
 }
-export const seconds = () => Math.floor(Date.now() / 1000)
 export const tag = (event: Event, name: string) => event.tags.find((t) => t[0] === name)?.[1]
 const values = (event: Event, name: string) =>
   event.tags.filter((t) => t[0] === name && t[1]).map((t) => t[1])
-export const address = (event: Event) => ARTICLE + ':' + event.pubkey + ':' + tag(event, 'd')
+export const address = (event: Event) => event.kind + ':' + event.pubkey + ':' + tag(event, 'd')
+
+// Keep existing English NIP-23 addresses. A language tag alone cannot
+// distinguish replaceable events, so the Czech edition also has a distinct d.
+export type EditionLanguage = 'en' | 'cs'
+export const articleIdentifier = (id: string, lang: EditionLanguage) =>
+  lang === 'cs' ? 'cs:' + id : id
+function articleIdentity(event: Event) {
+  const d = tag(event, 'd')
+  if (!d || event.tags.filter(([key]) => key === 'd').length !== 1) return
+  const lang = d.startsWith('cs:') ? 'cs' : 'en'
+  const id = lang === 'cs' ? d.slice(3) : d
+  const labels = event.tags.filter(([key]) => key === 'lang')
+  if (!validSlug(id) || labels.length > 1 || (labels.length && labels[0][1] !== lang)) return
+  return { id, lang }
+}
 // Signed URL tags cannot be renamed. Write the current name and read both.
 const roots = ['Praxeum', 'AncapBrain'].map((name) => ({
   file: `https://github.com/AgoraPool/${name}/blob/main/content/articles/`,
   page: `https://agorapool.github.io/${name}/?article=`,
 }))
-// Edition IDs come from makeEditions. NIP-73 strips fragments, so using
-// #read/<id> for these would merge every generated article into one thread.
+// Retain the original web IDs of the argument editions. NIP-73 strips
+// fragments, so #read/<id> would merge them into one thread.
 function articleLink(slug: string, root: (typeof roots)[number]) {
-  return /^(?:question|study|evidence|debate)-/.test(slug)
+  return /^(?:question|study|evidence|debate|book|reference|example|guide|claim|work)-/.test(slug)
     ? root.page + slug
     : root.file + slug + '.md'
 }
@@ -67,7 +83,7 @@ export function checked(raw: unknown): Event | undefined {
     if (!validateEvent(raw)) return
     const { id, sig, pubkey, kind, created_at, tags, content } = raw as Event
     if (
-      ![LEGACY_COMMENT, COMMENT, ARTICLE, DELETE].includes(kind) ||
+      ![LEGACY_COMMENT, COMMENT, ARTICLE, WIKI, DELETE].includes(kind) ||
       !Number.isSafeInteger(created_at) ||
       created_at < 0 ||
       created_at > seconds() + 600 ||
@@ -89,15 +105,8 @@ export function checked(raw: unknown): Event | undefined {
 }
 
 export function asArticle(event: Event): Article | undefined {
-  const id = tag(event, 'd')
-  if (
-    event.kind !== ARTICLE ||
-    !id ||
-    !validSlug(id) ||
-    values(event, 'd').length !== 1 ||
-    !values(event, 't').includes(SITE)
-  )
-    return
+  const id = articleIdentity(event)?.id
+  if (event.kind !== ARTICLE || !id || !values(event, 't').includes(SITE)) return
   const sources = event.tags
     .filter((t) => t[0] === 'source')
     .map(([, url, title, author, year, note]) => ({ url, title, author, year, note }))
@@ -130,10 +139,12 @@ export function articleTemplate(
   previous?: Event,
   now = seconds(),
   signer = previous?.pubkey,
+  lang: EditionLanguage = 'en',
 ): EventTemplate {
   if (!validSlug(a.id)) throw new Error('Choose a unique article slug, such as private-roads.')
+  const d = articleIdentifier(a.id, lang)
   const prior =
-    previous?.kind === ARTICLE && previous.pubkey === signer && tag(previous, 'd') === a.id
+    previous?.kind === ARTICLE && previous.pubkey === signer && tag(previous, 'd') === d
       ? previous
       : undefined
   const first = prior && tag(prior, 'published_at')
@@ -160,7 +171,8 @@ export function articleTemplate(
     created_at,
     content,
     tags: [
-      ['d', a.id],
+      ['d', d],
+      ['lang', lang],
       ['title', a.title],
       ['summary', a.summary],
       ['published_at', published],
@@ -203,7 +215,7 @@ export function commentTemplate(
         ],
       }
     }
-    if (root.kind !== ARTICLE || tag(root, 'd') !== slug || !checked(root))
+    if (root.kind !== ARTICLE || articleIdentity(root)?.id !== slug || !checked(root))
       throw new Error('A signed article is required for a NIP-22 comment.')
     return {
       kind,
@@ -239,7 +251,7 @@ export function commentTemplate(
   }
 }
 
-const addressKey = (key: string) => /^30023:[0-9a-f]{64}:[a-z0-9-]{1,80}$/.test(key)
+const addressKey = (key: string) => /^30023:[0-9a-f]{64}:(?:cs:)?[a-z0-9-]{1,80}$/.test(key)
 const hexKey = (value: string) => /^[0-9a-f]{64}$/.test(value)
 
 // Only top-level article replies belong in this flat list. Additional p tags
@@ -292,17 +304,40 @@ function matchesReply(event: Event, root: Event) {
 export type Change = 'articles' | 'comments'
 export class Feed {
   private latest = new Map<string, Publication>()
+  private wiki = new Map<string, Event>()
+  private verifiedRevisions = new Set<string>()
   private messages = new Map<string, Event>()
   private removals = new Map<string, Event>()
   private deleted(e: Event) {
     return (
       this.removals.has(e.pubkey + '/' + e.id) ||
-      (e.kind === ARTICLE && (this.removals.get(address(e))?.created_at ?? -1) >= e.created_at)
+      ((e.kind === ARTICLE || e.kind === WIKI) &&
+        (this.removals.get(address(e))?.created_at ?? -1) >= e.created_at)
     )
   }
   accept(raw: unknown): Change | undefined {
+    // Same-second backfill pages overlap. Drop only IDs we have already
+    // verified and retained, never an ID merely observed on the wire.
+    if (
+      raw &&
+      typeof raw === 'object' &&
+      'id' in raw &&
+      typeof raw.id === 'string' &&
+      this.verifiedRevisions.has(raw.id)
+    )
+      return
     const event = checked(raw)
     if (!event) return
+    if (event.kind === WIKI) {
+      const key = address(event)
+      const prev = this.wiki.get(key)
+      if (prev && compareEvents(prev, event) <= 0) return
+      if (!asWiki(event)) return
+      if (prev) this.verifiedRevisions.delete(prev.id)
+      this.verifiedRevisions.add(event.id)
+      this.wiki.set(key, event)
+      return 'articles'
+    }
     if (event.kind === ARTICLE) {
       const key = address(event)
       const prev = this.latest.get(key)
@@ -311,6 +346,8 @@ export class Feed {
       try {
         const article = asArticle(event)
         if (!article) return
+        if (prev) this.verifiedRevisions.delete(prev.event.id)
+        this.verifiedRevisions.add(event.id)
         this.latest.set(key, { event, article })
         return 'articles'
       } catch {
@@ -345,7 +382,9 @@ export class Feed {
     let changed = false
     const keys = [
       ...values(event, 'a').filter(
-        (a) => addressKey(a) && a.startsWith('30023:' + event.pubkey + ':'),
+        (a) =>
+          (addressKey(a) && a.startsWith(ARTICLE + ':' + event.pubkey + ':')) ||
+          a.startsWith(WIKI + ':' + event.pubkey + ':'),
       ),
       ...values(event, 'e')
         .filter((id) => /^[0-9a-f]{64}$/.test(id))
@@ -361,9 +400,9 @@ export class Feed {
   }
   // A reissue shortly after a withdrawal must be newer than the timestamp
   // covered by the signed address deletion, even within the same second.
-  nextPublicationTime(slug: string, now = seconds(), signer?: string) {
+  nextPublicationTime(identifier: string, now = seconds(), signer?: string, kind = ARTICLE) {
     for (const [key, e] of this.removals) {
-      if ((!signer || e.pubkey === signer) && key.endsWith(':' + slug))
+      if ((!signer || e.pubkey === signer) && key === kind + ':' + e.pubkey + ':' + identifier)
         now = Math.max(now, e.created_at + 1)
     }
     return now
@@ -372,17 +411,32 @@ export class Feed {
     const e = this.latest.get(ARTICLE + ':' + signer + ':' + slug)?.event
     return e && !this.deleted(e) ? e : undefined
   }
-  publications() {
+  wikiPublications() {
+    const live = new Map<string, Event>()
+    for (const event of [...this.wiki.values()].sort(compareEvents)) {
+      const d = tag(event, 'd')!
+      if (!this.deleted(event) && !live.has(d)) live.set(d, event)
+    }
+    return live
+  }
+  publications(lang: EditionLanguage = 'en') {
     // Different author addresses remain independent. Project the most recent
     // accepted version of a slug into this single-site catalog.
     const live = new Map<string, Publication>()
     for (const item of [...this.latest.values()].sort((a, b) => compareEvents(a.event, b.event))) {
-      if (!this.deleted(item.event) && !live.has(item.article.id)) live.set(item.article.id, item)
+      const { id } = item.article
+      if (tag(item.event, 'd') !== articleIdentifier(id, lang)) continue
+      if (!this.deleted(item.event) && !live.has(id)) live.set(id, item)
     }
     return live
   }
+  threadRoots(slug: string) {
+    return (['en', 'cs'] as const)
+      .map((lang) => this.publications(lang).get(slug)?.event)
+      .filter((e) => e !== undefined)
+  }
   comments(slug: string) {
-    const root = this.publications().get(slug)?.event
+    const signed = this.threadRoots(slug)
     const urls = threadUrls(slug)
     const files = roots.map((root) => root.file + slug + '.md')
     return [...this.messages.values()]
@@ -390,12 +444,12 @@ export class Feed {
         if (this.deleted(e)) return false
         if (e.kind === COMMENT) {
           const web = tag(e, 'I')
-          return web ? urls.includes(web) : !!root && matchesReply(e, root)
+          return web ? urls.includes(web) : signed.some((root) => matchesReply(e, root))
         }
         const a = e.tags.find((t) => t[0] === 'a' && t[3] === 'root')?.[1] ?? tag(e, 'a')
-        if (a) return !!root && a === address(root)
+        if (a) return signed.some((root) => a === address(root))
         const id = e.tags.find((t) => t[0] === 'e' && t[3] === 'root')?.[1] ?? tag(e, 'e')
-        if (id) return !!root && id === root.id
+        if (id) return signed.some((root) => id === root.id)
         const link = tag(e, 'r')
         return !!link && (urls.includes(link) || files.includes(link))
       })
@@ -404,6 +458,7 @@ export class Feed {
   snapshot() {
     return [
       ...new Set(this.removals.values()),
+      ...this.wiki.values(),
       ...[...this.latest.values()].map((item) => item.event),
       ...[...this.messages.values()].sort(compareEvents).slice(0, 350),
     ]

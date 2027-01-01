@@ -136,7 +136,7 @@ try {
   }
 
   const waitForFeed = () =>
-    until(() => [30023, 1088, 5].every((kind) => subscriptions.has(kind)), 'No relay feed')
+    until(() => [30023, 30818, 1088, 5].every((kind) => subscriptions.has(kind)), 'No relay feed')
   const discard = async () => {
     page.once('dialog', (dialog) => dialog.accept())
     await page.click('#editor-reset')
@@ -464,6 +464,78 @@ The bridge needs two lots. [1]
   await navigate('note/' + questionId)
   await page.waitForSelector('.question-unavailable')
   await noEditor()
+
+  // Both editions of the same article can be revised without touching the
+  // other language, each draft and publication retaining its own identity.
+  await navigate('studio/ancap/en')
+  await page.waitForSelector('#editor-title')
+  const enOriginal = await page.inputValue('#editor-title')
+  assert.equal(await page.inputValue('#editor-language'), 'en')
+  assert.match(
+    await page.getAttribute('#editor-restore + a', 'href'),
+    /content\/articles\/ancap\.md$/,
+  )
+  await page.fill('#editor-title', 'English introduction')
+  await page.fill('#editor-filter', 'ANARCHOKAPITALISMUS')
+  assert.ok(await page.locator('#editor-pick option[value="ancap"]').count())
+  assert.equal(await page.inputValue('#editor-pick'), 'ancap')
+  await page.fill('#editor-filter', 'Kdo by stavel silnice')
+  assert.ok(await page.locator('#editor-pick option[value="roads"]').count())
+  assert.equal(await page.inputValue('#editor-title'), 'English introduction')
+  await page.fill('#editor-filter', 'QUESTION-CALCULATION')
+  await page.press('#editor-filter', 'Enter')
+  await page.waitForURL('**/#studio/question-calculation/en')
+  assert.equal(await page.inputValue('#editor-id'), 'question-calculation')
+  await page.fill('#editor-filter', 'ancap')
+  await page.press('#editor-filter', 'Enter')
+  await page.waitForURL('**/#studio/ancap/en')
+  assert.equal(await page.inputValue('#editor-title'), 'English introduction')
+  await page.selectOption('#editor-language', 'cs')
+  await page.waitForURL('**/#studio/ancap/cs')
+  const csOriginal = await page.inputValue('#editor-title')
+  assert.notEqual(csOriginal, enOriginal)
+  assert.equal(await page.inputValue('#editor-language'), 'cs')
+  assert.match(
+    await page.getAttribute('#editor-restore + a', 'href'),
+    /content\/cs\/articles\/ancap\.md$/,
+  )
+  await page.fill('#editor-title', 'Český úvod do anarchokapitalismu')
+  await page.selectOption('#editor-language', 'en')
+  await page.waitForURL('**/#studio/ancap/en')
+  assert.equal(await page.inputValue('#editor-title'), 'English introduction')
+  const editedEn = await submit(30023)
+  assert.equal(tag(editedEn, 'd'), 'ancap')
+  assert.equal(tag(editedEn, 'lang'), 'en')
+  await page.selectOption('#editor-language', 'cs')
+  await page.waitForURL('**/#studio/ancap/cs')
+  assert.equal(await page.inputValue('#editor-title'), 'Český úvod do anarchokapitalismu')
+  const editedCs = await submit(30023)
+  assert.equal(tag(editedCs, 'd'), 'cs:ancap')
+  assert.equal(tag(editedCs, 'lang'), 'cs')
+  assert.equal(tag(editedCs, 'title'), 'Český úvod do anarchokapitalismu')
+  assert.notEqual(editedCs.content, editedEn.content)
+  await read('ancap')
+  assert.equal(await page.innerText('.reader h1'), 'English introduction')
+  await page.click('[data-lang=cs]')
+  await page
+    .getByRole('heading', { name: 'Český úvod do anarchokapitalismu', exact: true })
+    .waitFor()
+  await page.fill('#comment-body', 'Co je vlastnictví?')
+  const csReply = await submit(1111)
+  assert.equal(tag(csReply, 'A'), `30023:${editedCs.pubkey}:cs:ancap`)
+  await navigate('studio/ancap/cs')
+  const deleteCs = await submit(5)
+  assert.equal(tag(deleteCs, 'a'), tag(csReply, 'A'))
+  await read('ancap')
+  await page.getByRole('heading', { name: csOriginal, exact: true }).waitFor()
+  await page.click('[data-lang=en]')
+  await page.getByRole('heading', { name: 'English introduction', exact: true }).waitFor()
+  await navigate('studio/ancap/en')
+  const deleteEn = await submit(5)
+  assert.equal(tag(deleteEn, 'a'), `30023:${editedEn.pubkey}:ancap`)
+  await read('ancap')
+  assert.equal(await page.innerText('.reader h1'), enOriginal)
+
   assert.deepEqual(errors, [])
   console.log(
     'Isolated drafts, Brain questions, signing, revisions, rejection, comments and withdrawal passed.',

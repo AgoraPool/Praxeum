@@ -1,4 +1,5 @@
 ---
+include: debate-capital-coups
 title: "Did US corporations need coups to protect their investments?"
 topic: "Philosophy"
 level: "Advanced"
@@ -112,13 +113,3 @@ Toke Aidt and Facundo Albornoz model a government with reasons to protect profit
 John Tuman and Craig Emmert reverse the question. Across 15 Latin American and Caribbean countries in 1979–96, US direct investment relative to GDP was higher following more attempted or successful coups, controlling for other factors. Riots pointed the other way. Investors may distinguish a military threat to nationalization from unrest threatening production. Those later data cannot explain the earlier overthrow of Árbenz or Allende. [11]
 
 The strongest libertarian answer starts by asking whose property the investor claims to defend. Give tenants access to the land records, a way to challenge a concession and standing against the investor’s agents. If political risk insurance routinely pays for coercion against third parties, replacing a ministry with an insurer preserves precisely the privilege under dispute.
-
-## How many independent sources stood behind the headlines?
-
-Aidt and Albornoz model when investors stand to gain from intervention. Tuman and Emmert study US investment flows after political upheaval in a later period. Neither observes how a company might help make an intervention politically acceptable before officials authorize it. [10, 11]
-
-Dasso reconstructs two routes from United Fruit to US audiences. He reports that its publicist Edward Bernays arranged distribution of 300,000 pamphlets through the American Legion. Once the coup began, Bernays also supplied information to three news agencies, including the Associated Press. Meanwhile Dasso describes company lobbyist Thomas Corcoran taking its case to CIA leaders. Officials could encounter a story through separate public and private channels that led back to one interested party. [8]
-
-This account relies partly on secondary reports. Circulation is neither readership nor persuasion. Officials who already wanted to remove Árbenz could welcome the same publicity, and the Guatemalan episode cannot establish who drove policy in Chile. [8]
-
-Influence may come from making a single allegation appear independently confirmed. Trace the first dated appearance of disputed claims in company bulletins, wire reports and intelligence assessments. If analysts had already verified them through independent contacts, the company’s reach would say much less about its power to steer policy.

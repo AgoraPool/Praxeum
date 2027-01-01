@@ -1,4 +1,5 @@
 ---
+include: debate-hut-tax
 title: "Did colonial taxes push people into wage work?"
 topic: Economics
 level: Intermediate
@@ -90,13 +91,3 @@ Could better storage let households wait? Negede and colleagues randomized acces
 Look for a district where administrative rescheduling moved collection and a neighboring district that kept its date. Compare the price paid at farms with same-day wholesale prices after freight and quality adjustments. If the local discount follows the tax collector while the crop calendar stays put, the deadline explanation gains ground. A discount that follows harvest across both districts would favor a seasonal glut.
 
 A libertarian could defend payment for storage while demanding freedom to pool grain and borrow against warehouse receipts. Check who controlled the warehouse, whose receipts lenders accepted and what interest cost. If the same buyers controlled credit and storage, legal permission to wait might have been worth very little.
-
-## Could the way we pick the cheapest month manufacture a discount?
-
-Gilbert and colleagues estimate the seasonal spread in market prices. Negede and colleagues test whether better storage helps Ethiopian households postpone sales. Neither varies a colonial tax deadline. Both leave open whether the observed low price was the one a particular taxpayer actually received. [5, 6]
-
-Gilbert and colleagues simulate prices with no annual pattern, then estimate a separate effect for each month and select the highest and lowest. Across 100,000 repetitions the five-year samples produce an average upward bias of 0.213 log points in the gap. Even ten years leave a bias of 0.150. Searching a short price record for its most dramatic spread can make random fluctuations look like a recurring bargain for merchants. [7]
-
-This exercise tests an estimator under assumed random price changes. It says nothing about the exact bias in a colonial archive. A tax date established independently from collection records avoids the particular problem of choosing dates after seeing prices. [7]
-
-A levy could supply traders with desperate sellers. Fix the test window from notices issued before each harvest and compare farm receipts with resale prices net of transport and storage. A widening margin confined to places where the due date moved would make the case for merchant gains much stronger.

@@ -3,7 +3,7 @@ import assert from 'node:assert/strict'
 import test from 'node:test'
 import { formats, levels, topics } from '../src/library/types.ts'
 
-import { articles } from './repository.mjs'
+import { articles, czechArticles } from './repository.mjs'
 const simulators = [
   'ecp',
   'road-funding',
@@ -18,7 +18,8 @@ const simulators = [
   'hayek',
   'rothbard',
 ]
-const catalog = new Set([...simulators, ...articles.map((article) => article.id)])
+const editions = [...articles, ...czechArticles]
+const catalog = new Set([...simulators, ...editions.map((article) => article.id)])
 
 function nonempty(text, label) {
   assert.ok(typeof text === 'string' && text.trim(), `Missing ${label}`)
@@ -38,7 +39,7 @@ test('the articles cover every topic and reading level', () => {
   assert.deepEqual(new Set(articles.map((a) => a.level)), new Set(levels))
 })
 
-for (const article of articles) {
+for (const article of editions) {
   const { id, sections, sources, related } = article
 
   test(`${id} has a title, an answer, readable sections and valid related links`, () => {

@@ -1,3 +1,4 @@
+import './live'
 import { enrichText } from '../translation/language'
 import { definitionById, findTerms, termUrl } from './index'
 import './links.css'

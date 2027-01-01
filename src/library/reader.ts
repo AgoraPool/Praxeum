@@ -1,3 +1,4 @@
+import { searchCzech } from '../translation/language'
 import { caseIndex } from '../simulators/caseIndex'
 import { claimById } from '../brain/claimData'
 import { reviewById } from '../brain/review'
@@ -8,7 +9,7 @@ import { citations, reference } from '../studies/references'
 import { studyById } from '../studies/index'
 import { npubEncode } from 'nostr-tools/nip19'
 import { commentsMarkup, bindComments } from '../nostr/comments'
-import { publication, naddr } from '../nostr/platform'
+import { naddr } from '../nostr/platform'
 import { notes, evidence } from '../brain/data'
 import { $, icon, esc } from '../shared/ui'
 import { capsule } from '../proofs'
@@ -27,7 +28,7 @@ import {
   cover,
 } from './catalog'
 import { saveButton } from './saved'
-import { origins } from './catalog'
+import { activePublication, origins, isCzechEdition } from './catalog'
 import { shelves } from './editions'
 import type { Article, Source } from './types'
 
@@ -76,13 +77,13 @@ export function read(a: Article) {
       : original
   const experiment = caseIndex.find((item) => item.article === a.id)
   const linked = notes.filter((n) => n.readings.includes(a.id) || a.notes?.includes(n.id))
-  const live = publication(a.id)?.event
+  const live = activePublication(a.id)?.event
   const published = new Date((live?.created_at ?? 0) * 1000)
   const provenance = live
     ? `<details class="nostr-signature"><summary>${icon('ShieldCheck', 15)}Signed on Nostr · ${npubEncode(live.pubkey).slice(0, 12)}…${npubEncode(live.pubkey).slice(-5)} · <time data-cs="${published.toLocaleDateString('cs')}">${published.toLocaleDateString('en')}</time></summary><p>Author public key</p><code>${npubEncode(live.pubkey)}</code><p>Nostr address</p><a href="nostr:${naddr(live)}">${naddr(live)}</a><p>Event ID</p><code>${live.id}</code></details>`
     : ''
 
-  const original = written(a.title + ' ' + a.answer)
+  const original = isCzechEdition(a.id) ? 'data-written="cs"' : written(a.title + ' ' + a.answer)
   const refs = a.sources
   const review = reviewById.get(a.id)
   const study = review && fullTexts[a.id]
@@ -109,7 +110,7 @@ export function read(a: Article) {
       ${['orderly-exit', 'dividing-assets'].includes(a.id) ? '<a class="action" href="#simulator/exit-ledger">Divide assets and debt →</a>' : ''}
       ${a.id === 'cycle-paper' ? '<a class="action" href="#simulator/cycle">Run the business cycle model →</a>' : ''}
       ${['calculation-debate', 'calculation', 'cybersyn', 'walmart'].includes(a.id) ? '<a class="action" href="#simulator/ecp">Run the calculation experiment →</a>' : ''}
-      ${a.sections.map((s, i) => `<section id="part-${i}" ${s.heading === review?.section ? 'data-review-start tabindex="-1"' : s.heading === study?.heading[0] ? 'data-evidence-start tabindex="-1"' : ''}><h2 ${headingAttrs(s.heading)}>${esc(s.heading)}</h2>${s.paragraphs.map((p) => `<p ${original}>${annotated(p)}</p>`).join('')}</section>`).join('')}
+      ${a.sections.map((s, i) => `<section id="part-${i}" ${s.heading === review?.section || (review && s.heading === searchCzech(review.section)) ? 'data-review-start tabindex="-1"' : study?.heading.includes(s.heading) ? 'data-evidence-start tabindex="-1"' : ''}><h2 ${headingAttrs(s.heading)}>${esc(s.heading)}</h2>${s.paragraphs.map((p) => `<p ${original}>${annotated(p)}</p>`).join('')}</section>`).join('')}
       ${review ? `<section class="next"><h2>Counterarguments</h2><a href="#claims/review/${a.id}">${esc(review.title)} ${icon('ArrowRight', 16)}</a></section>` : ''}
       ${capsule(a.id)}
       ${refs.length ? `<section id="bibliography"><h2>Sources &amp; notes</h2><ol class="bibliography">${refs.map((s, i) => `<li id="cite-${i + 1}">${citation(s)}${companionLinks(s)}<button class="return-link" hidden>${icon('ArrowLeft', 14)}Return to passage</button></li>`).join('')}</ol></section>` : ''}

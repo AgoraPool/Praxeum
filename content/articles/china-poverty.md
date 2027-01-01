@@ -1,4 +1,5 @@
 ---
+include: debate-china-poverty
 title: Who gets credit for China’s fall in poverty?
 topic: Economics
 level: Intermediate
@@ -119,13 +120,3 @@ Both findings could hold. Imagine the lathe still makes parts for ten pumps a da
 ## Who could refuse the guarantee?
 
 A libertarian can defend a jointly owned workshop that members choose to finance. The harder question is whether rival workshops could borrow on comparable terms without political sponsorship. Compare communities before and after independent lenders enter, including failed firms. Record loan losses, school fees and earnings of families initially below the poverty line. If collective firms keep creating better jobs on equal credit terms while covering their own defaults, advocates of compulsory privatization lose a central argument. If an outsider can offer the same security yet cannot obtain a loan, the success of the favored shop is weak evidence for its ownership form.
-
-## Was the workshop short of ownership rights or cash for materials?
-
-Yano and Shiraishi measure how effectively Wuxi workshops used inputs. Chang and colleagues follow returns to owners as contracts and control changed. Neither comparison tells us whether an otherwise identical workshop would have obtained a loan without village backing, or whether the guarantors came out ahead. [10, 11]
-
-In a separate paper on the same city and overlapping period, Shiraishi and Yano ask which collective enterprises fell furthest behind. They estimate output given inputs, then relate the unexplained difference to working capital. With 127 observations in 1996 and 104 in 1997, firms with more working capital relative to fixed capital performed better in both years, even after allowing for industry and working capital per employee. A workshop can own a lathe and lack money to buy the metal. [12]
-
-Lenders may supply more funds to workshops already doing well. Unmeasured demand can raise both cash balances and output. Reusing the Wuxi setting adds a financial mechanism but gives little independent evidence about other regions. [12]
-
-A collective guarantee could unlock productive work that a new private owner could not finance. It could also divert scarce credit from an equally promising outsider. Compare guaranteed and independent borrowers around a change in bank access. Count defaults paid from village revenue alongside the extra wages before crediting the guarantee with reducing poverty.

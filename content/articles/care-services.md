@@ -1,4 +1,5 @@
 ---
+include: debate-care-services
 title: Who gains when child care becomes a public service?
 topic: Economics
 level: Advanced
@@ -107,13 +108,3 @@ Illness itself can discourage a move. The comparison requires that this effect w
 ## Who owns the right to stay?
 
 A parent cooperative could hold the nursery contract while several hospitals contribute to it. A departing employee keeps the place at the same fee for six months. Someone must finance overlapping claims when a new hire needs care immediately. If every place is taken, a new contribution may pay a teacher’s salary long before a second room opens. Compare this arrangement with equally priced municipal and employer places. Track voluntary moves, pay offers, interruptions and families still waiting. If continuity helps parents leave but shuts newcomers out, publish both outcomes before calling it a gain in freedom.
-
-## How large a raise could a nursery outweigh?
-
-The survey of employees at three firms asks what a workplace center is worth. The US insurance study observes job changes when medical coverage is tied to work. A household that values a nursery highly could still change employers easily if nearby providers have spare places. [8, 9]
-
-Oh, Hwang and Yoon gave 373 South Koreans in their twenties and thirties eight choices among hypothetical workplaces. The offers varied in pay, hours, parental leave, company size and the availability of child care at work. From those choices the authors estimated that a center was worth about 4.83 million won in annual pretax pay on average. The estimates for women and men differed by about 590,000 won, a statistically uncertain gap. [10]
-
-The choices required no one to sign a contract or give up a place. A center can signal a sympathetic employer or offer future insurance to someone without children. The model cannot assign the whole amount to the difficulty of leaving. [10]
-
-A valued benefit gives an employer bargaining power only to the extent that a worker would lose something hard to replace. Offer families in the same center a portable place by lottery while keeping fees fixed. If recipients turn down worse shifts more often without quitting, a study counting only job changes would miss a gain in freedom.

@@ -1,4 +1,5 @@
 ---
+include: debate-czech-leave
 title: "Who gained from a fourth year of Czech parental benefits?"
 topic: "Economics"
 level: "Advanced"
@@ -93,13 +94,3 @@ Rafael Lalive and colleagues studied several Austrian reforms. Longer benefit pa
 A small workshop may struggle to hire a skilled replacement for a single year. A group of workshops could train a shared reserve and offer contractual return rights. A voluntary arrangement risks excluding the least experienced parents. A mandate could move the cost into starting pay or hiring decisions. Each prediction needs evidence. If new hires face a pay cut while experienced employees keep their jobs on better terms, reporting only the returning mothers’ wages misses part of the cost.
 
 Compare parents with equal payments on opposite sides of a change in job protection. Follow offers before childbirth, returns to the same firm, pay and advancement through school entry. Check whether comparable kindergarten places were available. Even a clear improvement in job continuity would leave open how children fare in home care instead of preschool between ages three and four. [3]
-
-## Did Czech mothers stay home longer where jobs were scarce?
-
-Canada’s comparison links protected leave to continuity with an employer. Austria separates payments from protection across reforms, then uses a model to compare other combinations. Neither country supplies the missing Czech comparison between two mothers with identical allowances whose return rights expire a year apart. [7, 8]
-
-Bičáková and Kalíšková used Czech Labour Force Survey data from 1994 to 1997. They compared changes in mothers’ economic inactivity around the eligibility cutoff for an extra year of payments. The narrowest comparison estimated an increase of 8.8 percentage points, with a standard error of 6.7 points. The broadest gave 26.7 points. Did mothers respond more in regions where unemployment had exceeded the median in 1994? None of the four comparisons detected such a difference. [3]
-
-A regional unemployment rate says little about whether a particular workshop still exists three years after a birth. The statutory period of protection stayed fixed. The estimates can miss a sizeable difference between permanent employees and parents whose contracts expired. [3]
-
-Scarce local jobs alone look less convincing as an explanation for taking the fourth year. A parent can still fear losing a particular skilled position. Compare mothers whose firms guarantee an extra year with others in the same occupation, including new applicants. More returns to the same firm alongside fewer hires would expose a tradeoff hidden by the regional average.

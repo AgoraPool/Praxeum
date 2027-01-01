@@ -1,3 +1,4 @@
+import { publications } from '../nostr/platform'
 import { written } from '../translation/origin'
 import { $, icon, esc } from '../shared/ui'
 import { levels } from '../library/types'
@@ -88,6 +89,7 @@ const fromArticles = () => notes.filter((n) => n.article)
 let chosen = 0,
   level = ''
 function indexList() {
+  const live = publications(document.documentElement.lang === 'cs' ? 'cs' : 'en')
   const members = groups[chosen - 1]
   const candidates = !chosen
     ? notes
@@ -102,7 +104,7 @@ function indexList() {
     ? rows
         .map(
           (n, i) =>
-            `<a href="#note/${n.id}" class="question"><span aria-hidden="true">${String(i + 1).padStart(2, '0')}</span><strong ${n.article ? written(n.title + ' ' + n.claim) : ''}>${esc(n.title)}</strong><small>${n.level}</small>${icon('ArrowRight', 16)}</a>`,
+            `<a href="#note/${n.id}" class="question"><span aria-hidden="true">${String(i + 1).padStart(2, '0')}</span><strong ${n.article ? written(n.title + ' ' + n.claim) : ''}>${esc(live.get('question-' + n.id)?.article.title ?? n.title)}</strong><small>${n.level}</small>${icon('ArrowRight', 16)}</a>`,
         )
         .join('')
     : '<div class="no-matches">No questions at this level. <button id="all-levels">Show all levels</button></div>'

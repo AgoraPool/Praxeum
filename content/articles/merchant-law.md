@@ -1,4 +1,5 @@
 ---
+include: debate-merchant-law
 title: "Must every contract have a sovereign behind it?"
 topic: "Law"
 level: "Advanced"
@@ -93,13 +94,3 @@ In their calibrated model, taking selection out of both parties’ hands raises 
 A rule change in US securities arbitration assigned certain cases to one arbitrator instead of three. Gershoni finds that panels were more likely to award everything or nothing. The pattern persists when comparing the same arbitrators in different roles. One possibility is that a panel makes it harder to pin an unpopular decision on any individual. Either side might benefit from an extreme award. The study answers a different question from who gets selected. [7]
 
 A private exchange could guarantee a fee for being on call and draw qualified judges by lot, with recorded challenges for conflicts of interest. Compare that rule with party selection at the same panel size. Have independent reviewers check blinded files against the contract, including rejected claims. If errors against newcomers persist and no rival forum can attract the large houses, competition among judges offers newcomers little protection. The same audit belongs in a public court.
-
-## Does the same pairing matter?
-
-One study simulates removing party choice in securities disputes. The other studies a change in panel size. Neither comparison directly measures whether a worker fares worse against the same employer appearing again before a familiar arbitrator. [6, 7]
-
-Colvin restricts the comparison to employers appearing repeatedly in American Arbitration Association employment cases in 2003–07. Workers won 12.0% of 216 decisions involving an employer and arbitrator who appeared together repeatedly, against 18.6% of 628 others. That definition includes the first encounter in a recurring pair. Count only later encounters as repeats and the comparison becomes 11.4% against 17.9%, with weaker statistical support. [8]
-
-Cases that settle never enter that win rate. Employers may select sympathetic arbitrators, but case strength and which disputes reach a decision may also differ. These were employer-designed procedures. Two merchants choosing a tribunal together may have more balanced alternatives. [8]
-
-A socialist critic can now point to a disparity even among experienced employers. A defender of private arbitration needs a remedy that reaches the first-time claimant. Compare random rotation with mutual strikes, publishing the original lists and tracking settlements. A choice between providers helps only if the worker can exercise it.

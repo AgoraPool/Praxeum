@@ -1,4 +1,5 @@
 ---
+include: debate-india-industry
 title: "Did British rule destroy India’s textile industry?"
 topic: Economics
 level: Intermediate
@@ -105,13 +106,3 @@ Kranton and Swamy model a difficulty on each side. Once a buyer advances cash, t
 A libertarian can defend recovery of a freely accepted advance while rejecting a claim to the next year of a person’s work. Put that distinction to a test. Compare the same grade of cloth in districts where rival buyers lost access at different dates. Deduct yarn, finance charges, rejected pieces and fines. Check whether a weaver who repaid the balance could take a new order elsewhere.
 
 A fall in net receipts confined to newly closed districts despite similar grain prices would support extraction. Similar losses where customers still competed would give more weight to rising production costs. Either result would leave a further question about how many households lost work when machine-made imports arrived decades later.
-
-## Who decided the quality of a finished piece of cloth?
-
-Prakash documents coercion after the East India Company gained political authority. Kranton and Swamy explain how enforcing delivery could make it easier to underpay a weaver. The accounts overlap in Bengal. Neither supplies a series of prices for identical cloth sold with and without a rival bidder. [7, 8]
-
-Kranton and Swamy compare the incentives in an advance contract with historical accounts of procurement. A contractor in Sonargang expanded the grading scale to 24 categories in 1780. An intermediary could now justify a low payment to a weaver while claiming a better grade from the company. The 1783 Board of Trade proceedings also describe weavers buying cheaper yarn with advances and selling cloth elsewhere. Rules in 1787 and 1789 penalized late delivery. [10]
-
-Finer grades might distinguish genuine quality differences. Complaints reveal room for abuse without telling us its frequency. Nor does an intermediary’s gain establish that the company itself received the difference or that the practice explains India’s later industrial decline. [10]
-
-A freely agreed advance gives the buyer a legitimate claim to performance. Letting that same buyer bar competing offers and settle quality disputes can turn credit into a means of extraction. Match the company’s grade and payment to the weaver’s receipt for the same piece. A persistent discrepancy that shrinks under independent inspection would expose the mechanism.

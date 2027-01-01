@@ -67,7 +67,6 @@ For example, the housing-court chart reports [the study’s two group rates](htt
 
 ## Maintaining the index
 
-The [book report](BOOKS.md) records the version 6 baseline. Keep the printed page or anthology ID stable when revising an assessment. Store section metadata in [sections.ts](../src/brain/sections.ts) and original work locators in [anthology.json](../src/brain/anthology.json). Each tuple in [ideas](../src/brain/ideas.ts), [markets](../src/brain/markets.ts), [money](../src/brain/money.ts) or [liberties](../src/brain/liberties.ts) records its section ID, earlier coverage (E, P or N), linked question, paraphrase and critical reading. Run `node scripts/book-report.mjs` after edits. The [book tests](../tests/books.test.mjs) compare all 342 section identities and the rendered report with the checked-in version.
+Edit [book assessments](../content/books/) or their [Czech versions](../content/cs/books/). Keep the printed page or anthology ID stable and preserve the historical E, P or N coverage rating.
 
-
-Each `Critique` extends a Brain note. Register its subject in [data.ts](../src/brain/data.ts), add links from existing questions and list the ID in the appropriate homepage group. Keep `readings[0]` pointed at the bundled Markdown analysis. The `sourceNumbers` array refers to that file’s one-based bibliography. If you reorder those sources, check the references in both the text and the short notes. Signed revisions can supersede an article in the reader, while the editorial note retains its original references. Run `npm run check` after changes.
+Each critique is a [question](../content/questions/) with a prompt, group, test and source numbers. `readings[0]` identifies the bundled reading. `sourceNumbers` refers to that file’s one-based bibliography. Check the citation numbers if you reorder sources. [Editing instructions](../content/README.md) cover both GitHub and Nostr.

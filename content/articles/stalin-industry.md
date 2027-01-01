@@ -1,4 +1,5 @@
 ---
+include: debate-stalin-industry
 title: "Did Stalin’s factories make victory inevitable?"
 topic: Economics
 level: Advanced
@@ -119,13 +120,3 @@ Using a factory history preserved in economic archives, Andrei Markevich and Mar
 An Austrian reply begins by asking what else those workshops could insure. A second supplier sharing the first supplier’s electricity and transport can fail on the same day. A cooperative of customers could pay competing shops annual fees for independently verified readiness and move orders after poor inspections. Local engineers may know which apparent alternatives share one bottleneck. A ministry can use their knowledge too if its managers can challenge a politically favored project.
 
 The hard case is a benefit shared with millions who never subscribe. Compare plants with similar damage but different prewar orders on days to first usable delivery, subsequent repairs and lost civilian production. If voluntary commitments leave critical gaps, the case for collective finance strengthens. That result would still leave the seizure of farm output in need of a separate defense.
-
-## Could a second inspector make reserve capacity more valuable?
-
-Harrison identifies a reserve of civilian suppliers. Markevich and Harrison show how quality varied among vehicles an inspector accepted. Together they make the case for measuring readiness at delivery. Neither study observes an otherwise similar network financed by advance purchase contracts under different ownership. [9, 12]
-
-Markevich and Harrison distinguish inspection by the producer from inspection by its customer. At factory 184 in the first nine months of 1940, the internal quality department scrapped 2.74% of 6.6 million shell cases. The military inspector subsequently scrapped another 10.5%, according to the authors’ archival account. The same factory could report one quantity produced, a smaller one cleared by its own staff and a smaller one still available for delivery. [12]
-
-A rejection records a disagreement with a standard. These files cannot establish whether the inspector saved a user from a failure or held up adequate goods. The episode predates the invasion and measures no restart time. [12]
-
-Public ownership allowed a buyer to challenge a factory inside the same state. That matters for a planner trying to verify reserves. A cooperative buyer could also pay an independent inspector. Compare the time to accepted replacement deliveries under each arrangement and charge both for the spare plant and rejected work before deciding who bought better insurance.

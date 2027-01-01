@@ -1,4 +1,5 @@
 ---
+include: debate-carbon-growth
 title: Can an economy grow while cutting emissions fast enough?
 topic: Economics
 level: Advanced
@@ -94,13 +95,3 @@ Sweden supplies evidence that prices can change actual fuel use. Andersson estim
 Set a ten-year limit including imports. Compare priority allocations with a uniform price adjusted to that limit and a fixed dividend per person independent of fuel use. A dividend can preserve purchasing power while leaving a reward for saving the next tonne. Track indoor temperatures, access to work and total spending by income and region. Include emissions from spending the refund or the money saved on canceled trips. [3, 6]
 
 If targeted cuts protect essentials better at comparable cost, the case for uniform pricing weakens. If households find cheaper substitutions that administrators missed, the knowledge objection gains force. Either result leaves a separate question about who may enforce the limit and hear appeals from households misclassified by the rule.
-
-## What changes when the revenue is spent?
-
-A Swedish study estimates how transport CO₂ emissions responded to fuel taxes. The household model compares tax schedules around the world. The initial comparison leaves revenue unspent. The same paper also asks whether compensating poorer households would undo the estimated carbon saving. [6, 7]
-
-In each country the simulation first restores consumption for the poorest percentile, then for progressively larger groups. The remainder funds home improvements. Compensation raises emissions relative to leaving the receipts untouched. Retrofitting lowers them. Aggregating the countries, the two effects roughly cancel near the 35th percentile. In that scenario about a third of households can be protected while preserving the original modeled emissions reduction. [6]
-
-The crossover varies by country and depends on renovation costs and energy savings. Restoring previous consumption can still leave an underheated flat cold. This exercise neither guarantees an absolute floor for warmth nor tests an equal cash payment to everyone. [6]
-
-A social guarantee and price incentives can coexist under these assumptions. The harder comparison is between a guaranteed service and money people can spend differently. Measure winter temperatures, rent increases after renovations and the emissions of substitute purchases before treating either option as sufficient protection.

@@ -17,7 +17,13 @@ try {
         [false, false],
         [true, false],
       ]) {
-    const page = await browser.newPage({ offline: true, viewport: { width: 375, height: 780 } })
+    // Simulate an online first download using only the intercepted files.
+    // The standalone version must work with the browser fully offline.
+    const page = await browser.newPage({
+      offline: embedded,
+      serviceWorkers: 'block',
+      viewport: { width: 375, height: 780 },
+    })
     await page.addInitScript(() =>
       Object.defineProperty(window, 'Translator', { value: undefined }),
     )
@@ -31,7 +37,7 @@ try {
     )
     const base = pages ? 'https://praxeum.test/Praxeum/' : 'https://praxeum.test/'
     const calls = []
-    await page.route('https://**/*', (route) => {
+    await page.route('**/*', (route) => {
       const url = route.request().url()
       if (pages && url.startsWith(base))
         return route.fulfill({ path: 'dist/site/' + (url.slice(base.length) || 'index.html') })

@@ -1,4 +1,5 @@
 ---
+include: debate-safety-net
 title: "Who looks after people who cannot pay?"
 topic: Economics
 level: Intermediate
@@ -118,13 +119,3 @@ A public entitlement can also take sides through its eligibility rules. In 1988 
 A voluntary federation could accept irrevocable contributions before a dispute, keep names from donors and pay provisional relief during an appeal. Workers could run it themselves. That takes the Dulais example seriously as organized solidarity. A town too poor to build reserves still needs an outside commitment. A legal right backed by a broader tax base has a real advantage if it gets food to those households when a voluntary fund runs dry.
 
 Match families on savings, lost earnings and dependants. Compare application dates, refusals and days without food before and during disputes under both arrangements. Include families who expected rejection and stayed away. If delays follow the donor’s workforce alone, even when the fund has cash, a general shortage becomes a weak explanation.
-
-## Where could a striking community turn when union accounts were frozen?
-
-US corporate gifts can follow political interests without any household ever being turned away. The Welsh strike history shows a community securing money from sympathetic outsiders. These two examples leave the decisive comparison open. Did equally hungry families receive different treatment because one joined a strike? [7, 8]
-
-Kelliher uses contemporary reports, activists’ accounts and collection records to reconstruct the route of a donation. When frozen accounts prevented direct gifts to the miners’ union, local partnerships gave supporters another address. London activists linked up with the Dulais support group. By the end of 1984 customers of a single pub, The Bell, had given about £1,500 to the London campaign, twice the amount collected at any other venue. [11]
-
-One pub collecting twice as much as the next tells us how uneven access to willing donors could be. The accounts document a route into the fund. They do not identify families that got nothing or how long applicants waited. [11]
-
-A strike fund can protect workers from a boss because other workers organize across towns. That supports the case for collective power and gives a libertarian a concrete example of voluntary provision. The harder case is a village without a partner. Would a federation share receipts with it under a rule agreed before anyone knew which pit would close?

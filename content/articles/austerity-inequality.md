@@ -1,4 +1,5 @@
 ---
+include: debate-austerity-inequality
 title: "Does austerity give employers more power?"
 topic: Economics
 level: Advanced
@@ -110,13 +111,3 @@ These comparisons rely on other determinants of pay changing smoothly with age a
 A worker-run placement service could combine a cash reserve with introductions to employers before skills go stale. That addresses both forces. The Austrian result challenges anyone who thinks urgent need always improves a search. The German result challenges a union promising better jobs merely by financing more time away.
 
 Follow everyone near a British eligibility cutoff for a year, including people who never find work. Record offers refused, guaranteed and actual hours, travel costs, pay and repeated layoffs. If faster starts yield equally stable jobs and higher annual take-home income, the cost of waiting deserves more weight. If similar workers take worse terms and firms keep more of the value produced, a rise in employment can conceal a transfer of bargaining power.
-
-## How many tests of a benefit penalty follow the quality of the next job?
-
-The Austrian and German studies compare eligibility durations at age cutoffs. The opposite wage responses make a universal claim about search time hard to defend. Neither measures what a claimant loses by refusing an unsuitable offer under threat of a sanction or how reliably the next job supplies hours. [9, 10]
-
-Pattaro and colleagues classified the outcomes reported in 103 studies of benefit sanctions. Their table counts 44 results for employment and only eleven for job quality. Of those eleven, six linked sanctions to worse quality, four found no effect and one found better quality. The contrast in methods matters. Seven experimental employment results pointed upward. None of the job quality results came from an experiment. [11]
-
-Those counts combine different programs and can include several outcomes from one study. They give no average penalty in wages. Workers facing sanctions may already have worse prospects, and a penalty for breaking a rule differs from shortening everyone’s entitlement. [11]
-
-A claimant who must accept the first shift gives an employer room to offer fewer guarantees. The evidence makes that risk credible without showing the employer pocketed a saving. Where enforcement changes, compare a year of payrolls, canceled shifts and employer margins. Steady hours and rising annual pay would give the case for faster entry real force.

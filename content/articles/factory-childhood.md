@@ -1,4 +1,5 @@
 ---
+include: debate-factory-childhood
 title: Did prosperity or the law get children out of factories?
 topic: Economics
 level: Intermediate
@@ -111,13 +112,3 @@ India’s 1986 law restricted child labor in selected activities. Prashant Bhara
 A relative wage is a ratio. A child earning one coin while an adult still earns eight produces the same ratio as a child earning two while an adult earns sixteen. Only the second adult can cover the family budget alone. The Indian comparison cannot decide how a comprehensive, enforced rule would change adult earnings in the first valley. [9]
 
 A union could negotiate an adult hiring agreement while a school fund guarantees the missing two coins. A rival mill can undercut that agreement by hiring children. Compare districts with similar machinery and orders as inspections or funded agreements reach them. Track adult hours and pay even in households without children, alongside hidden work and school attendance. If only broad enforcement lifts adult earnings enough to sustain school attendance, voluntary coordination has failed a demanding test. Where adult jobs disappear, protecting a child from dangerous work still requires a plan for dinner.
-
-## Whose wages could replace a child’s earnings?
-
-Diamond and Fayed estimate which adult workers might replace children in Egypt. Bharadwaj and colleagues find families adjusting to a partial ban in India. Neither tells us how large a wage gain English parents needed to keep children out of work or which parents could earn it. [8, 9]
-
-Horrell, Humphries and Weisdorf reconstruct family budgets from English wages, prices and household composition. Consider their illustration for 1801, when illness or disability limited a father’s earnings. If the children could find only 50 days of work each instead of roughly 100, their earnings would fill only half the modeled family shortfall. The missing 0.9 of an annual consumption basket would cost £6.30 per family at the authors’ assumed price of £7. [10]
-
-The budgets describe mainly rural workers. The authors vary days of work while valuing goods and labour at given prices. This measures a gap against a chosen living standard. It cannot predict how employers would bid for adults after a general ban. [10]
-
-A common rule might strengthen adults’ bargaining position where individual parents dare not withdraw a child. Yet even a substantial pay rise for healthy men bypasses some of the neediest homes. Check whether mothers’ earnings, relief or schooling grants actually bridged that gap in affected families as enforcement spread.

@@ -6,10 +6,9 @@ import { join } from 'node:path'
 import test from 'node:test'
 import { fileURLToPath } from 'node:url'
 import { definitions } from '../src/glossary/index.ts'
-import { makeEditions } from '../src/library/editions.ts'
-import { asArticle, tag } from '../src/nostr/events.ts'
+import { articleIdentifier, asArticle, tag } from '../src/nostr/events.ts'
 import { wikiSlug, wikiTemplates } from '../src/nostr/wiki.ts'
-import { articles } from './repository.mjs'
+import { repositoryEditions } from './repository.mjs'
 
 const values = (row, key) => row.tags.filter(([k]) => k === key).map(([, value]) => value)
 
@@ -80,13 +79,21 @@ test('offline CLI exports exactly the unsigned library and glossary, one templat
   }
 
   const library = read('articles.jsonl', 30023)
-  const { editions } = makeEditions(articles)
-  assert.equal(library.size, articles.length + editions.size)
-  for (const a of [...articles, ...editions.values()]) {
-    const row = library.get(a.id)
-    assert.equal(tag(row, 'published_at'), String(row.created_at))
-    assert.deepEqual(asArticle(row), JSON.parse(JSON.stringify(a)), a.id)
+  let total = 0
+  for (const lang of ['en', 'cs']) {
+    const articles = repositoryEditions(lang)
+    assert.ok(articles.length >= 899)
+    for (const article of articles) {
+      const d = articleIdentifier(article.id, lang)
+      const row = library.get(d)
+      assert.ok(row, d)
+      assert.equal(tag(row, 'lang'), lang)
+      assert.equal(tag(row, 'published_at'), String(row.created_at))
+      assert.deepEqual(asArticle(row), JSON.parse(JSON.stringify(article)), d)
+    }
+    total += articles.length
   }
+  assert.equal(library.size, total)
 
   const glossary = read('definitions.jsonl', 30818)
   let expected = 0

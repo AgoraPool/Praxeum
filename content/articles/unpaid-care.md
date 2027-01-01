@@ -1,4 +1,5 @@
 ---
+include: debate-unpaid-care
 title: Who owes a wage for unpaid care?
 topic: Economics
 level: Intermediate
@@ -94,13 +95,3 @@ The researchers adjusted for observable differences between workers. A parent wi
 In 2017 Seattle began requiring two weeks’ notice and extra pay for certain changes at large retail and food service employers. Harknett, Schneider and Véronique Irwin compared hourly workers before and after the rule with workers at the same companies in other cities. By the second year, the share reporting last-minute changes without extra pay fell by an estimated 13 percentage points relative to the comparison cities. Reports of good or very good sleep rose by 11 points on the same basis. A Seattle-specific improvement in working conditions could affect the comparison. The sleep result concerns workers, leaving relatives’ sleep unmeasured. [7]
 
 A competing restaurant could guarantee minimum pay for a reserved evening and offer a separate list for workers who actively want extra shifts. Let workers decline without losing future offers. If the guarantee attracts staff and survives a slow season, it offers a voluntary way to price uncertainty. If every local employer penalizes refusal and only an enforceable common rule restores predictable time, the claim that workers can readily bargain away this burden has failed.
-
-## Can a grandparent safely make plans two weeks ahead?
-
-The parental survey connects unstable shifts with siblings helping or children staying alone. The Seattle comparison asks whether a rule changes work schedules and workers’ health. It samples a broader workforce. Neither follows the same relatives from a manager’s change of plan to a canceled evening. [6, 7]
-
-Harknett, Schneider and Irwin separated advance notice from other changes at large retail and food service firms. In Seattle, 57% initially got less than two weeks’ notice. By the second year that share had fallen eleven percentage points. At the same employers in comparison cities the initial 55% barely moved. The estimated relative decline in cancellations without pay was only three points and too imprecise to rule out no change. [7]
-
-A worker may see a schedule two weeks ahead and still have to change plans the night before a shift. The surveys recruited workers online. Changes in who replied or which jobs survived could account for some of the improvement, even within a chain. [7]
-
-The household supplies something valuable when it keeps a second evening free in case the first shift moves. An employer could buy that flexibility explicitly through a standby payment. Compare guaranteed rosters with paid standby at the same weekly earnings. Ask the backup carers how many evenings they could use, including weeks when nobody called.

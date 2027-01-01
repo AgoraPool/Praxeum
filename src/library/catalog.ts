@@ -11,22 +11,44 @@ export { normalize, tokens }
 import { studies } from '../studies/index'
 import { notes, syncArticleNotes } from '../brain/data'
 import { models } from '../simulators/models'
-import { repositoryArticles } from '../nostr/seed'
-import { makeEditions, shelves } from './editions'
+import { shelves } from './editions'
+import { companionIds, compiledArticles, origins, english } from './base'
+import csOnly from '../art/web/csOnly.json'
+import type { Publication } from '../nostr/events'
+import { syncEditorial } from './live'
+export { origins, compiledArticles } from './base'
 import { publications } from '../nostr/platform'
 import { type Article, type CatalogEntry, levels, formats, topics } from './types'
 import { $, esc, icon } from '../shared/ui'
 import { saveButton, saved } from './saved'
 
 export const articles: Article[] = []
-export const { editions: compiledArticles, origins } = makeEditions(repositoryArticles)
 const readingsById = new Map<string, Article>()
-export const articleById = (id: string) => readingsById.get(id) ?? compiledArticles.get(id)
+export const articleById = (id: string) => readingsById.get(id)
 export const allArticles = () => [
   ...articles,
-  ...Array.from(compiledArticles.values()).filter((a) => !publicationIds.has(a.id)),
+  ...Array.from(compiledArticles.keys(), (id) => readingsById.get(id)!),
 ]
-let publicationIds = new Set<string>()
+export const editionLanguage = () => (document.documentElement.lang === 'cs' ? 'cs' : 'en')
+const published = new Map<string, Publication>()
+// On an English visit only fetch Czech manuscripts that lack an English file.
+// A language switch or Studio request loads the full Czech collection once.
+const repositoryMaps = { en: english, cs: new Map((csOnly as Article[]).map((a) => [a.id, a])) }
+let bilingual = false
+export function prepareEditions() {
+  if (bilingual || editionLanguage() !== 'cs') return
+  return import('./repository').then((module) => {
+    repositoryMaps.cs = module.repositoryMaps.cs
+    bilingual = true
+  })
+}
+export const activePublication = (id: string) => published.get(id)
+export function isCzechEdition(id: string) {
+  const p = activePublication(id)
+  return p
+    ? p.event.tags.some((t) => t[0] === 'd' && t[1] === 'cs:' + id)
+    : readingsById.has(id) && readingsById.get(id) === repositoryMaps.cs.get(id)
+}
 const simulations: CatalogEntry[] = [
   {
     id: 'ecp',
@@ -244,16 +266,36 @@ const order = [
 ]
 export const catalog: CatalogEntry[] = []
 export function refreshCatalog() {
-  const live = publications()
-  publicationIds = new Set(live.keys())
+  const lang = editionLanguage()
+  const other = lang === 'cs' ? 'en' : 'cs'
+  const live = publications(lang)
+  const bundled = repositoryMaps[lang]
+  // A signed translation replaces its own language only. For a new unpaired
+  // item we still expose the other language and the on-device translator.
+  published.clear()
+  readingsById.clear()
+  function signed(items: typeof live) {
+    for (const [id, p] of items) {
+      if (readingsById.has(id)) continue
+      published.set(id, p)
+      readingsById.set(id, p.article)
+    }
+  }
+  function include(items: typeof bundled) {
+    for (const [id, a] of items) if (!readingsById.has(id)) readingsById.set(id, a)
+  }
+  signed(live)
+  include(bundled)
+  signed(publications(other))
+  include(repositoryMaps[other])
+  syncEditorial(new Map([...live].map(([id, p]) => [id, p.article])), lang)
   articles.splice(
     0,
     articles.length,
-    ...[...live.values()].map((item) => item.article),
-    ...repositoryArticles.filter((a) => !live.has(a.id)),
+    ...Array.from(readingsById.values()).filter(
+      (a) => !origins.has(a.id) && !companionIds.has(a.id),
+    ),
   )
-  readingsById.clear()
-  for (const a of articles) readingsById.set(a.id, a)
   syncArticleNotes(articles)
   catalog.splice(
     0,
@@ -367,7 +409,11 @@ const kinds = {
 } as const
 export function card(e: CatalogEntry, compact = false) {
   const a = articleById(e.id)
-  const original = a ? written(a.title + ' ' + a.answer) : ''
+  const original = a
+    ? isCzechEdition(a.id)
+      ? 'data-written="cs"'
+      : written(a.title + ' ' + a.answer)
+    : ''
   if (compact)
     return `<article class="card catalog-row" data-id="${e.id}"><a class="card-link" href="${entryUrl(e)}">
       <span class="row-type">${icon(kinds[e.kind], 17)} ${e.kind}</span>
@@ -520,15 +566,11 @@ export function showCatalog(section: string, shelf = '') {
     const rows = folder
       ? [...saved]
           .reverse()
-          .map((id) => catalog.find((e) => e.id === id) ?? compiledArticles.get(id))
+          .map((id) => catalog.find((e) => e.id === id) ?? articleById(id))
           .filter((e): e is CatalogEntry => !!e)
       : library
         ? (words.length && !shelf
-            ? index.concat(
-                (extra ??= buildIndex(
-                  readings.filter((a) => origins.has(a.id) && !publicationIds.has(a.id)),
-                )),
-              )
+            ? index.concat((extra ??= buildIndex(readings.filter((a) => origins.has(a.id)))))
             : index
           )
             .filter(

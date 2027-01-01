@@ -1,4 +1,5 @@
 ---
+include: debate-poverty-counts
 title: "Did capitalism actually reduce poverty or manufacture it?"
 topic: Economics
 level: Intermediate
@@ -102,13 +103,3 @@ Amy Finkelstein, Nathaniel Hendren and Erzo Luttmer applied several valuation me
 An Austrian economist can object that a government invoice cannot measure the value of treatment to a patient. A patient with four spare coins also cannot offer twelve, however desperately she needs the medicine. Give both objections weight. Report actual treatment, waiting time and missed doses alongside the household budget. If the budget already credits the saved prescription fee, adding the same saving as a service benefit counts it twice.
 
 Follow the same families across a funding change and compare districts served later. Count months below the line after taxes and fees. Vary the assumed value of coverage and include families denied care by either provider. If the apparent improvement disappears whenever lost access counts, the wage chart needs a prominent qualification.
-
-## How much of a prescription bill comes out of the grocery budget?
-
-Mexico’s trial measured how often a family faced overwhelming medical bills. Oregon’s study estimates the value people put on escaping that risk. Neither locates families on both sides of a cash poverty line while tracking the same family’s actual access to care. [7, 8]
-
-Finkelstein, Hendren and Luttmer valued the same Medicaid coverage two ways using results from Oregon’s lottery. Both calculations estimated an annual transfer of $661 per recipient. When the authors inferred consumption from medical bills, the additional value of insurance against risk came to $760. Using spending patterns observed in the Consumer Expenditure Survey instead put that component at $133. These are estimates of what people would pay for protection. Nobody handed recipients either amount. [9]
-
-One calculation tightly links medical expenses to other consumption. A family might borrow instead. The spending survey observes consumption more directly but covers different people. Its estimate of total annual value, $793, has a standard error of $417. [9]
-
-Someone who can borrow to buy medicine may still carry the debt for years. Counting only this month’s food misses that burden. Counting every dollar billed as a gain ignores how differently families manage it. Report arrears and skipped treatment alongside disposable income, then check whether the direction of the poverty trend depends on the assumed insurance value.

@@ -1,4 +1,5 @@
 ---
+include: debate-mao-leap
 title: Could weather or the Soviet withdrawal explain Mao’s famine?
 topic: Economics
 level: Advanced
@@ -114,13 +115,3 @@ Kung and Zhou approach the problem through the birthplaces of 181 Central Commit
 If the ten sacks came from a warehouse holding idle stocks, both villages might survive. If they came from the other village’s expected 39, it now has 29. Counting the beneficiaries in the first village alone rewards political influence even when it shifts hunger across a boundary. An Austrian critic should apply the same objection to a wealthy buyer bidding food away from poorer neighbors.
 
 Pair dated requests with warehouse releases, receipts and subsequent deaths on both sides. Check whether officials who reported shortages kept their posts and whether equally needy counties without patrons could appeal. Consistent rescue on evidence of need would strengthen the case for delegated planning. Rescue dependent on birthplace would instead support enforceable local claims on reserves and independent channels for reporting hunger before anyone has to beg a superior.
-
-## How much did an old harvest still predict?
-
-Liu and colleagues compare the political connections of provincial leaders. Kung and Zhou examine hometown ties and grain returned for resale. Both find room for discretion, but neither directly links a dated plea from a threatened village to a delivery and the subsequent fate of its residents. [9, 10]
-
-Meng, Qian and Yared compare reported procurement with grain production two years earlier. An extra kilogram produced per person predicted about 1.24 kilograms more collected per person in their first regression. Adding the urban population share and a combined measure of Great Leap policies leaves an estimate of 0.64 kilograms. Past harvests still predicted current collections after allowing for differences in political mobilization, including participation in communal kitchens. [11]
-
-These coefficients describe a statistical relationship across provinces and years. They are not statutory collection rates. The sample falls from 228 observations to 216 when controls enter, so changes in sample composition may also explain part of the difference. [11]
-
-A well-connected official could win a grain release despite a rigid first demand. That possibility strengthens the case for local discretion while exposing the cost of making survival depend on influence. Compare appeals filed after equally poor harvests, recording the original quota, later returns and deaths before relief arrived.

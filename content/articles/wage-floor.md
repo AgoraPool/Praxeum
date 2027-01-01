@@ -1,4 +1,5 @@
 ---
+include: debate-wage-floor
 title: Can a minimum wage increase hiring?
 topic: Economics
 level: Intermediate
@@ -112,13 +113,3 @@ Arindrajit Dube, T. William Lester and Michael Reich used changes in wage rules 
 Simon Franklin randomly offered transport subsidies to unemployed young people in urban Ethiopia. Recipients searched more intensively and were more likely to find permanent jobs. Temporary work initially fell. The trial shows that reaching vacancies can change job choices. It did not vary a wage floor or give employed Americans a new route to work. [8]
 
 A libertarian could favor commuter cooperatives and easier entry for rival shops. Test the proposal where routes open at different dates. Compare otherwise similar shifts that gain access to another employer with shifts ending after the last bus. Track applications, departures, first hires and hourly pay before and after the same wage increase. Check customer traffic too. A bus bringing shoppers could raise hiring through sales alone. If the floor adds jobs mainly where alternatives remain scarce, the employer power account gains support. If transport helps only established staff, a proposal relying on mobility still owes new entrants a way in.
-
-## Does a higher floor fill more restaurant vacancies?
-
-The US comparison measures hiring and departures around minimum wage changes. The Ethiopian trial changes the cost of reaching a possible job for unemployed young people. Combining their results cannot tell us whether the same wage law would have a different effect after a bus route opens. [7, 8]
-
-Dube, Lester and Reich compared neighboring US counties on opposite sides of state borders, allowing each pair its own time pattern. For restaurant workers, their estimates imply that a 10% increase in the minimum wage corresponded approximately to 2.1% higher earnings, 2.6% fewer hires and 2.3% fewer departures. The estimated change in employment was about minus 0.2% and statistically uncertain. Fewer hires therefore tell only half the story. [9]
-
-A hire can replace someone who just left. The county comparison does not count rejected applications, identify the wage offered by the next restaurant or tell us how many employees could reach it after closing time. [9]
-
-Workers may gain because better pay makes staying worthwhile. A first applicant could then face fewer openings. The figures give little support to a broad promise of extra hiring. Ask restaurants how many vacancies went unfilled before the increase. A rise in first hires at previously understaffed shops with few rivals would favor the employer power explanation.

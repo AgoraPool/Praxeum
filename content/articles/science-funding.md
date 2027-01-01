@@ -1,4 +1,5 @@
 ---
+include: debate-science-funding
 title: Who pays for a discovery that saves other labs from failing?
 topic: Economics
 level: Advanced
@@ -111,13 +112,3 @@ Amy Finkelstein studied policies encouraging use of vaccines that already existe
 A libertarian could propose that patient associations and donors deposit a purchase guarantee with an independent trustee. Pay for a treatment that reaches poor patients at a specified price and meets a clinical target. Rival labs can choose their own methods. The hard part is securing the money for a disease whose patients have few wealthy allies. The same weakness can surface in an elected committee whose voters live elsewhere.
 
 Ask a public fund and a donor coalition to publish their lists of eligible diseases before funding begins. Follow proposals that never attract a bid, time to delivery, patient access and the projects each team set aside. If only a public commitment repeatedly gets equally promising treatments to the poorest patients at comparable cost, a defense of voluntary finance owes those patients a workable alternative.
-
-## How much room was there for a better vaccine?
-
-Demographic changes link potential sales to new medicines. The vaccine paper connects policy to clinical trials. Counting either products or trials gives equal weight to an improvement over an excellent vaccine and to a breakthrough against a poorly controlled disease. [8, 9]
-
-Finkelstein separates the benefits of vaccinating more people with an existing product from the benefits of inducing a better one. Existing hepatitis B vaccines were already highly effective. Her upper estimate of the annual net innovation benefit of the recommendation there is negative $20 million. For Medicare coverage of flu vaccination even her lower estimate is positive $4,287 million. The difference hinges on how much efficacy could improve. [10]
-
-These are modeled health valuations. Footnote 19 assumes regulatory approval for older people and complete replacement of their previous flu vaccine. Approval for that use was still pending in January 2004. The lower estimate is conditional on those assumptions. [10]
-
-A public buyer can make previously weak demand credible. A socialist case for buying research is strongest where need, technical opportunity and weak purchasing power coincide. Compare a purchase guarantee with a charitable prize on the same health target, including research displaced elsewhere and how many patients actually receive the result.

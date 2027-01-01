@@ -1,4 +1,5 @@
 ---
+include: debate-swedish-funds
 title: "Did Sweden put workers in control of capital?"
 topic: "Economics"
 level: "Intermediate"
@@ -88,13 +89,3 @@ Poulsen and colleagues find that where small shareholders could matter more in S
 For a proposed merger, reconstruct expected attendance, votes by share class and written commitments before negotiations. Compare the first takeover terms with the final severance and retraining agreements, including withdrawn bids. Did a documented demand precede a change when the union could block approval? Check comparable targets where it fell just short. Strong workplace bargaining could produce both a larger voting block and better terms independently of the vote.
 
 A concession would establish influence. To judge whom it served, compare the affected workers’ later earnings with pension losses, if any, borne by contributors elsewhere. Even a gain for both groups leaves a libertarian question about compulsory participation. Conversely, an objection to compulsory funding gives no reason to dismiss the bargaining potential of a voluntary worker trust.
-
-## What counted as a concession?
-
-Swedish nomination committees can settle disagreements before a meeting. The British fund’s confidential records show how easily public votes miss such work. A separate difficulty is defining what a fund won. A manager can answer questions without changing a single employment decision. [5, 6]
-
-An international activist fund recorded 847 cases. Around 60% closed successfully by the fund’s criteria. In one example an investor asked about palm oil. The firm explained that it already used very little and bought from sustainable sources, then published the information. The fund secured disclosure. Counting that case as a change in purchasing would give the same intervention credit twice. [7]
-
-The fund chose its targets and evaluated its own requests. This success rate cannot measure the causal effect of holding shares, let alone the leverage of Sweden’s wage-earner funds in a contested merger. Disclosure may still help workers negotiate later. [7]
-
-The socialist argument about influence before a vote deserves a search through correspondence. Separate access to information, revised terms and actual payments. A union may win the first without the second. A promise of severance becomes materially different for workers when it survives a change of owner and reaches their bank accounts.

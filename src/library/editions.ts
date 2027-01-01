@@ -60,7 +60,8 @@ export function makeEditions(readings: Article[]) {
       heading('The reply', plain(n.reply)),
       heading('Where it stops', plain(n.limit)),
     ]
-    if (c) sections.push(heading('How to test it', plain(c.test)))
+    if (c)
+      sections.push(heading('How to test it', plain(c.test)), heading('Common objection', c.prompt))
     add(
       {
         shelf: 'question',
@@ -149,6 +150,13 @@ export function makeEditions(readings: Article[]) {
         heading('The reply', r.reply + ' [1, 2]'),
         heading(s.heading[0], s.gap[0], s.finding[0] + ref, s.limit[0] + ref, s.verdict[0]),
         heading('What would help decide?', r.test),
+        heading(
+          r.gap || r.evidence
+            ? 'What the earlier reading missed'
+            : 'What the earlier reading covered',
+          r.diagnosis,
+        ),
+        heading('Read this passage in context', s.locator[0]),
       ],
       sources,
     })

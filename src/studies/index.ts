@@ -1,22 +1,19 @@
 import { bookById } from '../brain/bookData.ts'
-import { ideasSources, ideasStudies } from './ideas.ts'
-import { libertiesSources, libertiesStudies } from './liberties.ts'
-import { marketsSources, marketsStudies } from './markets.ts'
-import { moneySources, moneyStudies } from './money.ts'
 import type { Source, Study } from './types.ts'
+import studiesData from '../art/web/studies.json' with { type: 'json' }
+import records from '../art/web/references.json' with { type: 'json' }
 
 export const fields = [
-  { title: 'Institutions & method', art: 'praxeology', items: ideasStudies },
-  { title: 'Rights & law', art: 'courts', items: libertiesStudies },
-  { title: 'Markets & labor', art: 'walmart', items: marketsStudies },
-  { title: 'Money & capital', art: 'cycle', items: moneyStudies },
-]
-export const sources: Record<string, Source> = {
-  ...ideasSources,
-  ...libertiesSources,
-  ...marketsSources,
-  ...moneySources,
-}
+  ['Institutions & method', 'praxeology'],
+  ['Rights & law', 'courts'],
+  ['Markets & labor', 'walmart'],
+  ['Money & capital', 'cycle'],
+].map(([title, art]) => ({
+  title,
+  art,
+  items: studiesData.filter((s) => s.field === title).map((s) => s.study) as Study[],
+}))
+export const sources = records as unknown as Record<string, Source>
 const order = new Map(Array.from(bookById.keys(), (key, i) => [key, i]))
 export const studies: Study[] = fields
   .flatMap((f) => f.items)

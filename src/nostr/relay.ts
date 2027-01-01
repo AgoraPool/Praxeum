@@ -99,12 +99,14 @@ export class NostrRelay {
   }
 
   /** Keep the web thread open when a signed edition arrives or changes. */
-  watchComments(address: string | null, revision?: string, ...web: string[]) {
+  watchComments(address: string | string[] | null, revision?: string | string[], ...web: string[]) {
     const next: Scope[] = []
     if (web.length) next.push(['I', web])
-    if (address) {
-      next.push(['a', [address]])
-      if (revision) next.push(['A', [address]], ['E', [revision]])
+    if (address?.length) {
+      const addresses = Array.isArray(address) ? address : [address]
+      next.push(['a', addresses])
+      if (revision?.length)
+        next.push(['A', addresses], ['E', Array.isArray(revision) ? revision : [revision]])
     }
     const includes = (scopes: Scope[], [tag, value]: Scope) =>
       scopes.some(
@@ -171,7 +173,9 @@ export class NostrRelay {
       if (this.socket !== socket) return
       clearTimeout(this.opening)
       this.restricted = false
-      this.subscribe(30023, 2_000)
+      // Allow both language editions of every reading, guide and record.
+      this.subscribe(30023, 6_000)
+      this.subscribe(30818, 2_000)
       this.subscribe(5, 2_000)
       this.subscribe(1088, 2_000)
       this.subscribeThread(this.thread)
@@ -223,7 +227,10 @@ export class NostrRelay {
   private request(stream: Stream, until?: number, overlap = 0) {
     if (this.socket?.readyState !== 1) return
     const id = 'read-' + ++this.nextId
-    const limit = Math.min(stream.cap, Math.min(PAGE, stream.cap - stream.seen.size) + overlap)
+    // Grow the overlap geometrically for a same-second import. Incrementing
+    // by one page would redownload a large bilingual export dozens of times.
+    const remaining = stream.cap - stream.seen.size
+    const limit = Math.min(stream.cap, overlap + Math.min(Math.max(PAGE, overlap), remaining))
     const filter = {
       kinds: [stream.kind],
       limit,
@@ -343,7 +350,7 @@ export class NostrRelay {
     if (count >= Math.min(limit, PAGE) && oldest > 0 && stream.seen.size < stream.cap) {
       // NIP-01 timestamps are in seconds. Include the boundary again with room
       // for ties, unless the relay keeps enforcing a smaller fixed limit.
-      if (stream.pages >= 50) this.markRestricted()
+      if (stream.pages >= 75) this.markRestricted()
       else if (oldest === until && count < limit) {
         // A short final page of tied items can simply mean the end of history.
         // Flag a relay cap only when increasing the limit made no progress.

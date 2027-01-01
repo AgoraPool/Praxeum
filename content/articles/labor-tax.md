@@ -1,4 +1,5 @@
 ---
+include: debate-labor-tax
 title: "Who paid for colonial roads when workers went unpaid?"
 topic: Economics
 level: Intermediate
@@ -109,13 +110,3 @@ The Mexican experiment shows how a street improvement can reach a landlord’s p
 Match work rolls to preexisting leases along completed and postponed routes. Compare rents at renewal, freight bills, sale prices and displacement. Follow families who moved. Where workers held secure rights and kept the savings, the double payment claim weakens. Higher land prices alone cannot settle it.
 
 A voluntary road association could seek pledges from owners before construction and offer workers wages or enforceable rent credits. An owner who can wait for neighbors to pay may refuse. Count stalled projects alongside completed ones, and ask who honors the credit if the land is sold.
-
-## Does the comparison follow the tenant or the house?
-
-The Mexican paving experiment measures how property values and rents respond to a road. Jedwab and Moradi track how African railways reshaped the location of towns. Neither connects individual households’ compulsory workdays to their subsequent rent bills in French colonies. [7, 8]
-
-Of 56 eligible street projects in Mexico, 28 won the lottery and 17 of those were finished before follow-up. The published paper estimates 0.18 log points higher rent from assignment and 0.31 from completed paving using assignment as an instrument. Both use 56 rental observations. Crucially, the baseline rent belongs to whoever occupied the same dwelling in 2006. A tenant priced out before the second survey could disappear from this comparison. [10]
-
-Random assignment strengthens the comparison between streets. The estimate for completed paving additionally requires that winning the lottery affected rent only through paving. Neither estimate values the time saved by tenants or the burden of forced construction elsewhere. [10]
-
-A landlord could collect part of an improvement made by tenants who had no right to refuse the work. Higher rent alone still leaves their net loss uncertain. Trace original workers, including movers, to their next leases and jobs. Compare travel savings and earnings against compulsory days, moving costs and extra rent.

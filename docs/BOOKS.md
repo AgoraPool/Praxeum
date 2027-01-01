@@ -5449,4 +5449,4 @@ The first column gives the route in the running app. Each section link opens its
 
 ## Rebuild this report
 
-The [section catalog](../src/brain/sections.ts) and [anthology references](../src/brain/anthology.json) supply the locators. The [book index](../src/brain/bookData.ts) joins them to the editorial assessments. Run `node scripts/book-report.mjs` with Node.js 24 and then `node --test tests/books.test.mjs` to check completeness, links and report freshness.
+The [English](../content/books/) and [Czech](../content/cs/books/) files hold the assessment, linked question and source locators. GitHub regenerates this report during content checks.

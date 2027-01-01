@@ -1,4 +1,5 @@
 ---
+include: debate-care-penalty
 title: Who pays the career cost of raising a child?
 topic: Economics
 level: Advanced
@@ -94,13 +95,3 @@ Gaëlle Aeby and colleagues surveyed 600 Swiss divorce lawyers. One scenario des
 A libertarian can defend the father’s control over his future work while insisting that an agreed share of current earnings belong to the caregiver immediately. Deposit it in her name before either spouse knows who might leave. Include a separate budget for care after separation. Where one partner cannot secure such terms, an invitation to negotiate offers little protection.
 
 Compare similar couples on either side of a pension reform, starting before the first birth. Follow individual savings, shifts worked, custody, rent arrears and access to retraining. If stronger pension claims change care arrangements even among couples who stay together, bargaining power was at stake long before the move.
-
-## What wage should a court assume a caregiver can earn tomorrow?
-
-The German panel follows actual incomes around separation but cannot attribute the loss to a particular pension rule. The Swiss lawyers face a specific division of pension rights in a fictional family. Their advice reveals competing standards of fairness without showing what a former spouse can collect. [6, 7]
-
-Aeby and colleagues also asked Swiss divorce lawyers about a chef planning a gradual return to paid work after divorce. How much should she be expected to earn when maintenance is set? In this second scenario 86% chose a figure below her former pay. The reasons split almost evenly. Some 42% selected the answer emphasizing lost opportunities during marriage and 44% the answer emphasizing the difficulty of combining a chef’s hours with continued care. [7]
-
-The chef and the computer science graduate in the pension example have different jobs, children and circumstances. The change in answers cannot isolate a preference for maintenance over pension transfers. The survey measured judgments about earning capacity, leaving actual job offers unknown. [7]
-
-Treating yesterday’s wage as available today can make the caregiver pay twice for a family decision. Even a precisely written support agreement can miss that risk. Ask employers for actual offers, once with school pickup fixed and once with the other parent covering it. The difference helps separate a continuing care obligation from a skill that needs rebuilding.

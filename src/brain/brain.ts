@@ -8,7 +8,7 @@ import { catalog, articles, entryUrl } from '../library/catalog'
 import { saveButton } from '../library/saved'
 import { debateLinks } from './guide'
 import { openSearch } from './search'
-import { publication } from '../nostr/platform'
+import { activePublication } from '../library/catalog'
 import { npubEncode } from 'nostr-tools/nip19'
 import './brain.css'
 import { bookLinks } from './books'
@@ -81,7 +81,7 @@ export function showNote(n: Note) {
     ]),
   ]
   const sim = n.simulator && paper(n.simulator)
-  const signer = n.article && publication(n.article)?.event.pubkey
+  const signer = n.article && activePublication(n.article)?.event.pubkey
   const byline = signer
     ? 'Signed on Nostr · ' + npubEncode(signer).slice(0, 12) + '…' + npubEncode(signer).slice(-5)
     : 'Library article'

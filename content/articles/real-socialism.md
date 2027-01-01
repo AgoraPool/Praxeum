@@ -1,4 +1,5 @@
 ---
+include: debate-real-socialism
 title: "Was the USSR really socialist?"
 topic: "Philosophy"
 level: "Advanced"
@@ -95,13 +96,3 @@ For an economic comparison, Arando and colleagues examined monthly changes in st
 A market rent for the press would tell both councils what an outside user would pay. A repair fund financed by poor households might bid very little despite the urgency of restoring water. An Austrian defense of prices has to confront that distribution of buying power. An elected board has to explain what prevents both factories from exaggerating the cost of waiting.
 
 Publish the rejected lease offers, repair delays and cost of substitutes. Let users pool funds outside the federation and compare the results. If a board repeatedly blocks better alternatives by denying access to finance, recall at one factory offers little protection. If users can replace the board and take their savings elsewhere, the Soviet ministry is a poor stand-in for that experiment.
-
-## Which seat belongs to someone who both makes and uses the product?
-
-The Québec cases show that groups with different interests can govern together. Arando and colleagues compare sales and satisfaction across Eroski stores. A working board and rising sales leave the most difficult allocation question open. Who speaks for an outside group that loses access to equipment? [7, 8]
-
-Leviten-Reid and Fairbairn describe Québec rules requiring at least one director from each participating membership group. They also report a survey finding that roughly one in five cooperatives of this kind had people who belonged as both workers and consumers, with bylaws silent about their dual role. Consider a machinist who also needs a pump at home. Representing the factory and representing pump users might lead her to cast different votes. [7]
-
-The reported share counts organizations. The share of individual members in both roles is unknown. Overlapping roles could facilitate compromise. A gap in written rules does not establish double voting, abuse or a failure to represent users. None of these cases reproduces Soviet investment planning. [7]
-
-Joint control can give people affected by production a voice beyond their workplace. To test its reach, publish how delegates with overlapping interests are chosen and who can challenge a vote. A losing group that can raise funds and rent a substitute elsewhere has a practical remedy even if its delegate never wins a majority.

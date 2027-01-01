@@ -1,4 +1,5 @@
 ---
+include: debate-income-security
 title: When does a safety net discourage work?
 topic: Economics
 level: Intermediate
@@ -113,13 +114,3 @@ Simon Jäger and colleagues investigated four Austrian reforms changing the amou
 A voluntary union fund could insure a spell of search and collect vacancy information from its members. An applicant outside the union might also gain when a member waits. That gives the outsider a reason to keep the dues and hope others subscribe. The Austrian results make that difficulty worth taking seriously. They give little reason to promise a large raise to every contributor.
 
 Compare regions over a full hiring cycle. Count new vacancies, entrants’ starting pay, time without work for both groups and the dues or taxes needed to finance the extension. Fewer desperate acceptances alongside stable hiring would count in favor of insurance. Disappearing openings concentrated among new entrants would expose a cost that even satisfied members might never see.
-
-## Could an extension help on the other side of a county line?
-
-The Austrian extension study follows people who could lose a rival for a vacancy without receiving another week of benefits themselves. The second Austrian study changes the weekly amount and examines existing wages. Those are different reforms, with different reasons for a worker to benefit. [8, 9]
-
-Lalive, Landais and Zweimüller compared Austrian counties outside the program. In some, over 15% of recruits normally came from participating regions. They studied men aged 50 to 54 with long work histories outside steel-related industries. During the extension, time on unemployment benefits in the more connected counties shortened by an estimated 3.5 weeks relative to less connected counties, after adjustment. The probability of a spell exceeding 26 weeks fell by 2.4 percentage points. [10]
-
-A benefit spell can end before work begins. The estimated reduction in total time without employment was only about one week and statistically uncertain in this comparison. Grouping workers by county, industry and education instead gives a statistically significant reduction of 2.5 weeks. A regional demand shock could also cross the county line. [10]
-
-A union is right to count effects on neighbors when assessing what income protection buys. A shorter queue can help a particular applicant without creating another position. Match exits to payroll records on both sides of the border. More weeks in paid jobs across both groups would give stronger evidence of a shared gain than an earlier end to benefit payments.

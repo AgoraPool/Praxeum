@@ -1,4 +1,5 @@
 ---
+include: debate-prague-reform
 title: "Did the Prague Spring solve economic calculation?"
 topic: "Economics"
 level: "Advanced"
@@ -83,13 +84,3 @@ The clearer test came on 31 March 1969. The council dismissed three senior offic
 Months of resistance matter. A patron expecting scrutiny may withdraw a weak candidate before a vote. Equally, a capable outsider expecting political reversal may never apply. Count withdrawn applications, compare the first shortlist with the eventual payroll and follow the fate of dissenters. Use plants at the same administrative level. Škoda’s direct access to the ministry made it unusual. [6]
 
 This was meaningful resistance with precarious protection. A local party recommendation differs from a ministerial order. To demonstrate financial autonomy, find a contested transfer of equipment or retained earnings, a dated refusal and accounts showing the resources stayed put. A libertarian should demand comparable evidence of independence when a private parent company promises its workforce a binding voice.
-
-## Who approved the council’s final explanation?
-
-Pravda follows changing constituencies for workplace councils. Šlouf traces the reversal of a personnel decision inside Škoda. Both illuminate political support. To tell whether a council could constrain a ministry, we need to see who could still act once that support disappeared. [5, 6]
-
-Šlouf’s archival reconstruction follows the Škoda council beyond the October change of director. On 11 November 1969 it decided to dissolve itself. Its presidium brought an explanatory resolution already approved by the regional party committee. Eight members refused to endorse the text and were outvoted. In Zruč nad Sázavou the Sázavan council had dissolved in October as reformist allies came under pressure and the director of the larger industrial grouping ignored the council. [6]
-
-The recorded disagreement concerns the wording of a resolution. It gives no tally of how many wanted the council to continue. Both enterprises experienced the same political reversal, so neither provides an unaffected comparison. [6]
-
-A socialist can reasonably argue that suppressing elected bodies cut short an experiment in accountability. The episodes also show how little protection a vote provided once officials stopped cooperating. Look for an appeal that forced a superior to implement a disputed appointment or release funds. That would demonstrate authority beyond the goodwill of a temporary ally.

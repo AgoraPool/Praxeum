@@ -196,7 +196,7 @@ export function renderStudyReport() {
     ...bibliography(works),
     '## Rebuild this companion',
     '',
-    'The [study catalog](../src/studies/index.ts) supplies the essays and the [evidence archive](../src/brain/data.ts) supplies additional references. With Node.js 24, run `node scripts/study-report.mjs` and then `node --test tests/studies.test.mjs` to check the coverage, references, proof links and report.',
+    'The [studies](../content/studies/) cite [evidence](../content/evidence/) and [shared source notes](../content/references/). The [Czech files](../content/cs/studies/) use the same section identifiers.',
     '',
   )
   return lines.join('\n')

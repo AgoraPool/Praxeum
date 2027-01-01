@@ -63,14 +63,14 @@ function setup(t, open = true) {
   return { relay, sockets, socket, events, statuses, clock: t.mock.timers }
 }
 
-test('three independent author-agnostic subscriptions stay live after EOSE', (t) => {
+test('four independent author-agnostic subscriptions stay live after EOSE', (t) => {
   const { relay, socket, statuses, events, sockets, clock } = setup(t)
   relay.start()
   assert.equal(sockets.length, 1)
-  assert.equal(socket.sent.length, 3)
+  assert.equal(socket.sent.length, 4)
   assert.deepEqual(statuses, ['connecting', 'connected'])
   const ids = new Set()
-  for (const kind of [30023, 5, 1088]) {
+  for (const kind of [30023, 30818, 5, 1088]) {
     const [, id, filter] = socket.requests(kind)[0]
     assert.deepEqual(filter, { kinds: [kind], limit: 100 })
     ids.add(id)
@@ -78,17 +78,17 @@ test('three independent author-agnostic subscriptions stay live after EOSE', (t)
     socket.frame('EOSE', id)
     socket.frame('EVENT', id, event(kind, kind, 42))
   }
-  assert.equal(ids.size, 3)
+  assert.equal(ids.size, 4)
   assert.deepEqual(
     events.map((e) => e.kind),
-    [30023, 5, 1088],
+    [30023, 30818, 5, 1088],
   )
   clock.tick(60_000)
   assert.deepEqual(statuses, ['connecting', 'connected', 'live'])
   socket.frame('AUTH', 'challenge')
   socket.frame('NOTICE', 'visit https://private.invalid/')
   assert.equal(statuses.at(-1), 'notice')
-  assert.equal(socket.sent.length, 3)
+  assert.equal(socket.sent.length, 4)
 })
 
 test('drops oversized UTF-8 frames, binary data, malformed and unrelated responses', (t) => {
@@ -115,7 +115,8 @@ test('drops oversized UTF-8 frames, binary data, malformed and unrelated respons
 test('backfill keeps timestamp ties, closes temporary reads and bounds the distinct history', (t) => {
   const { socket, events, statuses } = setup(t)
   for (const [kind, cap] of [
-    [30023, 2_000],
+    [30023, 6_000],
+    [30818, 2_000],
     [5, 2_000],
     [1088, 2_000],
   ]) {
@@ -123,7 +124,7 @@ test('backfill keeps timestamp ties, closes temporary reads and bounds the disti
       event(n, kind, 10_000 - Math.floor(n / 3)),
     )
     for (let page = 0; page < socket.requests(kind).length; page++) {
-      assert.ok(page < 30, 'backfill failed to terminate')
+      assert.ok(page < 70, 'backfill failed to terminate')
       const [, id, filter] = socket.requests(kind)[page]
       const batch = stored
         .filter((e) => e.created_at <= (filter.until ?? Infinity))
@@ -220,7 +221,7 @@ test('disconnect rejects in-flight writes, restarts reads and ignores stale call
   fresh.open()
   assert.deepEqual(
     fresh.sent.map(([op]) => op),
-    ['REQ', 'REQ', 'REQ'],
+    ['REQ', 'REQ', 'REQ', 'REQ'],
   )
   const [, id] = fresh.requests(30023)[0]
   stale({ data: JSON.stringify(['EVENT', id, event(1)]) })
@@ -254,7 +255,7 @@ test('connect timeouts back off, stop cancels reconnect and restart is explicit'
 test('canceling an optional comment read does not block the base feeds', (t) => {
   const { relay, socket, statuses } = setup(t)
   relay.watchComments('30023:example:article')
-  for (const kind of [30023, 5, 1088]) socket.frame('EOSE', socket.requests(kind)[0][1])
+  for (const kind of [30023, 30818, 5, 1088]) socket.frame('EOSE', socket.requests(kind)[0][1])
   assert.equal(statuses.at(-1), 'connected')
   relay.watchComments(null)
   assert.equal(statuses.at(-1), 'live')
@@ -386,12 +387,26 @@ test('a web root subscription remains active through signing, revisions and with
   assert.equal(socket.sent.filter(([op]) => op === 'EVENT').length, 0)
 })
 
-test('all 899 simultaneous articles fit in backfill on a relay honoring limits', (t) => {
+test('multiple signed edition threads are read together in both languages', (t) => {
+  const { relay, socket } = setup(t)
+  const base = '30023:' + 'b'.repeat(64) + ':'
+  const addresses = [base + 'roads', base + 'cs:roads']
+  const ids = ['a'.repeat(64), 'c'.repeat(64)]
+  relay.watchComments(addresses, ids)
+  const [[, , byAddress], [, , byId]] = socket.requests(1111)
+  assert.deepEqual(byAddress['#A'], addresses)
+  assert.deepEqual(byId['#E'], ids)
+  assert.deepEqual(socket.requests(1088)[1][2]['#a'], addresses)
+  relay.watchComments([], [])
+  assert.equal(socket.sent.filter(([op]) => op === 'CLOSE').length, 3)
+})
+
+test('simultaneous English and Czech articles fit in backfill on a relay honoring limits', (t) => {
   const { socket, events, statuses } = setup(t)
-  for (const kind of [5, 1088]) socket.frame('EOSE', socket.requests(kind)[0][1])
-  const stored = Array.from({ length: 899 }, (_, i) => event(i, 30023, 42))
+  for (const kind of [30818, 5, 1088]) socket.frame('EOSE', socket.requests(kind)[0][1])
+  const stored = Array.from({ length: 4490 }, (_, i) => event(i, 30023, 42))
   for (let page = 0; page < socket.requests(30023).length; page++) {
-    assert.ok(page < 15)
+    assert.ok(page < 10, 'the same timestamp must not cost a new request per 100 articles')
     const [, id, filter] = socket.requests(30023)[page]
     for (const row of stored
       .filter((e) => e.created_at <= (filter.until ?? Infinity))

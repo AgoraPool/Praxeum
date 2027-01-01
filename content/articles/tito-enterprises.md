@@ -1,4 +1,5 @@
 ---
+include: debate-tito-enterprises
 title: "Did Tito’s workers’ councils solve economic calculation?"
 topic: Economics
 level: Advanced
@@ -119,13 +120,3 @@ In Uruguay, Dean reports that failing firms taken over by employees survived lon
 Change the vote so only eight permanent members participate. If they retain 100 each by releasing two temporary hands, members have insured themselves at someone else’s expense. Even unanimous consent among members tells us little about the eleventh machinist waiting outside. A libertarian defense of voluntary cooperatives permits members to choose security. It also asks whether outsiders remain free to start a rival shop on comparable credit terms. [8]
 
 Track comparable plants losing the same export customer. Start with everyone on their books before the loss and nearby applicants. Record hours, household income after transfers, arrears, admissions and dismissals through recovery, including people who move. Price guarantees at the cost of equivalent risky loans. Fewer households missing rent without worse outcomes for outsiders would strengthen the insurance case. Persistent queues alongside cheap refinancing would instead locate a cost that members can vote to ignore. [7, 9]
-
-## How much did jobs move when sales surprised the firm?
-
-Pencavel and colleagues compare fluctuations in Italian employment and wages. Dean compares the survival of rescued Uruguayan enterprises with other firms. A surviving enterprise may still dismiss its newest hires. Neither comparison establishes which Yugoslav workers enjoyed security or which households paid for it. [10, 11]
-
-Pencavel, Pistaferri and Schivardi measure a temporary market shock by the gap between a firm’s actual and predicted real sales in logarithms. Their estimates for Italy in 1982–94 imply that a 1% positive surprise went with about 0.38% more employment in conventional firms and 0.27% more in cooperatives, evaluated at sample means. The model estimates how employment responds. It does not count jobs saved in a particular downturn. [12]
-
-An unexpected sale is partly a result of how many people a firm employs. The estimate can therefore mix cause and response. The equations also condition on wages, one of the ways a cooperative may absorb losses. [12]
-
-A smaller response is consistent with workers protecting one another in recessions. It also suggests fewer openings when orders recover. A voluntary cooperative can choose that bargain. To evaluate a system of councils, track failed applicants and temporary workers as well as members and ask whether an independent employer can borrow to hire them.

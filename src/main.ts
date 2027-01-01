@@ -90,11 +90,19 @@ function header(index: boolean) {
 let pages: typeof import('./pages') | undefined
 let generation = 0
 function home() {
-  const live = publications()
-  syncArticleNotes([
-    ...Array.from(live.values(), (p) => p.article),
-    ...(questions as ArticleQuestion[]).filter((q) => !live.has(q.id)),
-  ])
+  pages?.refreshHome()
+  const lang = document.documentElement.lang === 'cs' ? 'cs' : 'en'
+  const live = publications(lang)
+  const other = lang === 'cs' ? 'en' : 'cs'
+  const selected = new Map<string, ArticleQuestion>()
+  for (const language of [lang, other] as const) {
+    const source = language === lang ? live : publications(language)
+    for (const { article } of source.values())
+      if (!selected.has(article.id)) selected.set(article.id, article)
+    for (const q of questions[language] as ArticleQuestion[])
+      if (!selected.has(q.id)) selected.set(q.id, q)
+  }
+  syncArticleNotes([...selected.values()])
   brainHome()
 }
 function render() {
@@ -110,7 +118,10 @@ function render() {
         ? 'library'
         : route === 'sources'
           ? 'sources'
-          : route === 'studio' || route === 'saved' || nav.some((n) => n === route)
+          : route === 'studio' ||
+              route === 'studio-wiki' ||
+              route === 'saved' ||
+              nav.some((n) => n === route)
             ? route
             : 'brain'
   document.body.classList.toggle('in-brain', current === 'brain')
@@ -131,22 +142,26 @@ function render() {
   }
   if (index) return show()
   if (document.documentElement.lang === 'cs') void loadCzech()
-  if (pages) return show()
   main.setAttribute('aria-busy', 'true')
-  void import('./pages').then(
-    (module) => {
+  const load = pages ? Promise.resolve(pages) : import('./pages')
+  void load
+    .then((module) => {
       pages = module
-      show()
-    },
-    () => {
+      return pages.prepare(route)
+    })
+    .then(show, () => {
       if (version !== generation) return
       main.removeAttribute('aria-busy')
       main.innerHTML =
         '<div class="wrap load-failed"><h1>This page could not load</h1><a href="#brain/questions">Back to questions</a> <button id="retry">Reload</button></div>'
       $('#retry').onclick = () => location.reload()
-    },
-  )
+    })
 }
+window.addEventListener('praxeum-language', () => {
+  if (document.body.classList.contains('at-home')) {
+    home()
+  }
+})
 window.addEventListener('nostr-content', (event) => {
   if ((event as CustomEvent<boolean>).detail && document.body.classList.contains('at-home')) home()
 })

@@ -1,4 +1,5 @@
 ---
+include: debate-convict-leasing
 title: "Did prison labor replace slavery after emancipation?"
 topic: "Law"
 level: "Advanced"
@@ -98,13 +99,3 @@ Leasing transferred a prisoner’s labor to a contractor. A surety agreement cou
 Naidu and Yuchtman find that in industrial Britain stronger labor demand brought more prosecutions for breach of employment contracts. After criminal penalties ended in 1875, wages rose relatively more in counties with more previous prosecutions. Wages also became more responsive to demand. A worker might willingly accept lower pay for stability. Criminal sanctions gave employers a way to hold workers precisely when outside offers improved. [8]
 
 A defensible private lender could seek repayment from earnings at a new job. Match Georgia fine receipts to wage books, attempted moves and arrest warrants. Workers switching employers freely while paying down balances would weaken the debt-control account. New fees and arrests triggered by quitting would strengthen it even if prison admissions fell.
-
-## What happened to the option of a fine when cotton yields fell?
-
-Schwarz explains how Georgia’s prison finances encouraged leasing. Naidu and Yuchtman connect British employers’ labour demand to criminal prosecutions for breach of contract. Neither directly measures how a Southern planter might use a payment to keep someone out of prison and under his control. [7, 8]
-
-Muller and Schrage examined sentencing in Georgia’s Hancock County around the arrival of the cotton boll weevil. For property offences that ever drew prison in the records, the option to pay a fine went from the most common sentence in the five years before infestation to the least common in the five years after. Prison sentences moved the other way. A 1921 newspaper account also describes planters becoming less willing to pay defendants’ fines as demand for workers fell. [6]
-
-These records capture sentences in one county after Georgia ended convict leasing. They do not name every payer or show what a debtor owed in return. Changes in charges, judges or defendants could also alter the mix of sentences. [6]
-
-A low imprisonment rate can coexist with severe private domination when employers have an incentive to pay fines. Abolishing a prison contract may leave this route open. To distinguish an advance from forced service, check what happened when workers tried to repay a new employer’s loan with wages earned elsewhere.

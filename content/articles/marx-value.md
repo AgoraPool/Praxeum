@@ -1,4 +1,5 @@
 ---
+include: debate-marx-value
 title: "If workers produce the surplus, who owns it?"
 topic: Economics
 level: Advanced
@@ -142,13 +143,3 @@ In northern Uganda young adults applied in groups for funding to enter skilled t
 After nine years the comparison group had increased its earnings through business and casual work. The groups converged in earnings, employment and consumption. Differences in durable assets and skilled work remained. This later observation qualifies the same experiment. Earlier income can still pay for years of better living, and two jobs with equal earnings can confer different authority over a working day. [16]
 
 A village full of new carpenters might run out of customers or attract a furniture wholesaler. To distinguish these outcomes, vary the share of funded groups across villages and follow unfunded producers, wages and entry into collective ownership. Even a durable shortage of alternatives would leave an ethical question. Which powers over another person’s work require justification, and would shared ownership or easier exit actually remove them?
-
-## Could everyone in one town open a shop?
-
-The four-year and nine-year estimates follow the same Ugandan program. The later study tests whether the recipients kept their lead as other applicants caught up. Both estimates could hold even if some new customers came at the expense of nearby artisans. [15, 16]
-
-The lottery assigned 265 groups to grants and 270 to the comparison group. After four years the estimated gain from assignment was 18,186 Ugandan shillings a month in cash earnings after expenses, measured in 2008 prices. The comparison group earned about 47,800. Now look at the map. The groups were spread over 454 communities and comparison villages were typically far from funded villages. [17]
-
-Distance helps keep a new tailor from taking orders away from a control tailor. It also makes that comparison a poor test of what happens to other shops down the street. Cash earnings omit production for use at home. [17]
-
-The Marxist objection about an entire class leaving wage work survives this trial. The trial does weaken the claim that access to tools makes little difference to an individual. Vary the share of applicants funded in each town and follow incumbent profits and wages as well as entrants’ sales.

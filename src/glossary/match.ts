@@ -9,6 +9,7 @@ export function names(d: Definition) {
 const words = /[\p{L}\p{N}\p{M}_]+/gu
 const gap = /^[\s\u00ad\u2010\u2011-]+$/u
 const key = (s: string) => s.normalize('NFC').toLowerCase()
+export const nameKey = (name: string) => (name.match(words) ?? []).map(key).join(' ')
 type Branch = { next: Map<string, Branch>; definition?: Definition; exact?: string }
 function branch(): Branch {
   return { next: new Map() }

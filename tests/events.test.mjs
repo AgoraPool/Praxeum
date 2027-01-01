@@ -12,6 +12,7 @@ import {
   verifyEvent,
 } from 'nostr-tools/pure'
 import { articleBody, parseArticle, parseBody } from '../src/nostr/article.ts'
+import { wikiTemplates } from '../src/nostr/wiki.ts'
 import {
   Feed,
   address,
@@ -193,6 +194,106 @@ test('a signed article carries one complete Brain question and independent link 
   assert.throws(() => post({ ...article, notes: [] }))
   assert.equal(feed.accept(post(essay, time + 2)), 'articles')
   assert.deepEqual(feed.publications().get(slug).article, essay)
+})
+
+test('language-specific revisions, comments, deletion and cached replay retain the same slug', () => {
+  const source = articleTemplate(essay, undefined, time)
+  // A pre-migration English publication without a language tag keeps its address.
+  const english = sign({ ...source, tags: source.tags.filter(([k]) => k !== 'lang') })
+  const cs = { ...essay, title: 'Co nám říkají ceny?', answer: 'Cena se může zvýšit.' }
+  const first = sign(articleTemplate(cs, english, time + 1, english.pubkey, 'cs'))
+  assert.equal(tag(first, 'lang'), 'cs')
+  assert.equal(tag(first, 'd'), 'cs:' + slug)
+  assert.equal(tag(first, 'published_at'), String(time + 1))
+  assert.deepEqual(asArticle(first), cs)
+  const second = sign(
+    articleTemplate({ ...cs, answer: 'Cena může růst.' }, first, time + 1, first.pubkey, 'cs'),
+  )
+  assert.equal(second.created_at, time + 2)
+  assert.equal(tag(second, 'published_at'), String(time + 1))
+  const enComment = sign(commentTemplate(slug, 'English', english, time), bob)
+  const csComment = sign(commentTemplate(slug, 'Česky', first, time + 1), bob)
+  assert.equal(tag(csComment, 'a'), address(first))
+  const feed = replay([first, csComment, enComment, english, second])
+  assert.equal(feed.publications('cs').get(slug).event.id, second.id)
+  assert.equal(current(feed), english.id)
+  assert.deepEqual(messages(feed), [csComment.id, enComment.id])
+  const saved = replay(feed.snapshot())
+  assert.deepEqual(saved.publications('cs'), feed.publications('cs'))
+  saved.accept(remove(alice, [['a', address(second)]], time + 3))
+  assert.equal(saved.publications('cs').size, 0)
+  assert.equal(current(saved), english.id)
+  assert.equal(saved.nextPublicationTime(slug, time, first.pubkey), time)
+  assert.equal(saved.nextPublicationTime('cs:' + slug, time, first.pubkey), time + 4)
+  assert.deepEqual(messages(saved), [enComment.id])
+})
+
+test('invalid language tags and identifiers cannot shadow either language', () => {
+  const template = articleTemplate(essay, undefined, time)
+  const base = template.tags.filter(([k]) => !['d', 'lang'].includes(k))
+  const feed = new Feed()
+  for (const labels of [
+    [
+      ['d', slug],
+      ['lang', 'cs'],
+    ],
+    [
+      ['d', 'cs:' + slug],
+      ['lang', 'en'],
+    ],
+    [
+      ['d', 'cs:' + slug],
+      ['lang', 'cs'],
+      ['lang', 'cs'],
+    ],
+    [
+      ['d', 'cs:' + slug],
+      ['d', ''],
+    ],
+    [['d', 'cs:cs:' + slug]],
+    [['d', 'cs:ecp']],
+    [['d', 'fr:' + slug]],
+  ]) {
+    assert.equal(feed.accept(sign({ ...template, tags: [...base, ...labels] })), undefined)
+  }
+  assert.equal(feed.snapshot().length, 0)
+})
+
+test('NIP-54 and NIP-23 sharing the same identifier keep independent author histories', () => {
+  const [wiki] = wikiTemplates(
+    [
+      {
+        id: slug,
+        topic: 'Economics',
+        note: 'roads',
+        en: ['New essay', 'A new reading.'],
+        cs: ['Nová esej', 'Nová četba.'],
+      },
+    ],
+    time,
+  )
+  const definition = sign(wiki)
+  const article = post()
+  assert.equal(tag(definition, 'd'), slug)
+  const feed = replay([article, definition, remove(bob, [['a', address(definition)]])])
+  assert.equal(feed.wikiPublications().get(slug).id, definition.id)
+  const next = sign({ ...wiki, content: 'A second reading.', created_at: time + 1 })
+  assert.equal(feed.accept({ ...next, content: 'Tampered.' }), undefined)
+  assert.equal(feed.accept(next), 'articles')
+  assert.equal(feed.accept(definition), undefined)
+  assert.equal(feed.wikiPublications().get(slug).id, next.id)
+  const deleted = remove(alice, [['a', address(next)]])
+  feed.accept(deleted)
+  assert.equal(feed.wikiPublications().size, 0)
+  assert.equal(current(feed), article.id)
+  assert.equal(feed.nextPublicationTime(slug, time, article.pubkey), time)
+  const reissue = feed.nextPublicationTime(slug, time, article.pubkey, 30818)
+  assert.equal(reissue, deleted.created_at + 1)
+  const restored = replay([deleted, next, ...feed.snapshot()])
+  assert.equal(restored.wikiPublications().size, 0)
+  assert.equal(current(restored), article.id)
+  restored.accept(sign({ ...wiki, created_at: reissue }))
+  assert.equal(restored.wikiPublications().size, 1)
 })
 
 test('NIP-01 newer versions win, with the lowest ID breaking ties in either arrival order', () => {

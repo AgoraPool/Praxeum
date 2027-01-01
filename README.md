@@ -1,6 +1,6 @@
 # Ancap Brain · Praxeum
 
-[Open Praxeum](https://agorapool.github.io/Praxeum/) · [All articles](https://agorapool.github.io/Praxeum/#library/articles) · [Definitions](https://agorapool.github.io/Praxeum/#definitions)
+[Open Praxeum](https://agorapool.github.io/Praxeum/) · [All articles](https://agorapool.github.io/Praxeum/#library/articles) · [Definitions](https://agorapool.github.io/Praxeum/#definitions) · [Edit Markdown · Úpravy textů](content/README.md)
 
 ## Mission
 
@@ -22,11 +22,11 @@ Explore a question about Austrian economics, libertarian ethics, law or politica
 
 [Definitions](http://localhost:3000/#definitions) opens with `g w`. Type a term in English or Czech, even without accents. In prose, hover over a dotted underline or focus the term with Tab. Escape closes the preview. Click or tap to see the other language, a related question and examples linked to their original passages. The same links appear in new articles and public comments. Existing links, controls, formulas, code and quoted source titles retain their own behavior.
 
-[All articles](http://localhost:3000/#library/articles) brings together 899 readings. Alongside the 120 Markdown originals, Praxeum generates article editions of 122 questions, 277 studies, 324 evidence records and 56 debate reviews. Each edition links back to the original view for its controls, evidence or proof. The editions reuse the underlying material, so they add no duplicate studies to the research counts.
+[All articles](https://agorapool.github.io/Praxeum/#library/articles) brings together 899 readings. The [Markdown collection](content/README.md) includes 120 standalone articles, 122 questions, 277 studies, 324 evidence records and 56 debate reviews in each language. Each edition links back to the original view for its controls, evidence or proof. The editions reuse the underlying material, so they add no duplicate studies to the research counts.
 
 [Slovník](http://localhost:3000/#definitions) otevřete klávesami `g w`. Hledat můžete i bez diakritiky. Když na tečkovaně podtržený pojem najedete myší nebo na něj přejdete tabulátorem, uvidíte krátkou definici. Kliknutím otevřete celé heslo s příklady. [Všechny články](http://localhost:3000/#library/articles) si můžete číst česky i anglicky. Z článku se dostanete přímo k původní otázce, studii, dokladu nebo rozboru námitky.
 
-To add a definition, edit the appropriate list under [src/glossary](src/glossary/). Give it a stable ID, subject, related question ID and two arrays `en` and `cs`. Each array starts with a headword and definition, followed by any alternative spellings, plurals or case forms. Keep ambiguous abbreviations uppercase. The matcher uses whole words and prefers the longest phrase. Run `node --test tests/glossary.test.mjs tests/export-nostr.test.mjs` to check every alias, link and event address. Glossary links are added during display and never change signed text.
+Edit a [definition in English](content/definitions/) or [česky](content/cs/definitions/) and keep its filename stable. The [definition guide](docs/DEFINITIONS.md) covers aliases, case forms and signed updates. Praxeum links the longest matching phrase when displaying a passage and leaves the signed text intact.
 
 ## Socialism & the state · Socialismus a stát
 
@@ -118,7 +118,7 @@ Try [Who can move in?](http://localhost:3000/#simulator/rental-access/12-4-9) wi
 
 ## From the field
 
-Choose **Fieldwork** in the topic selector. Each of the four questions links a proposed mechanism to a study and its limitations. The [empirical sources](src/collection/empiricalFurther.ts) include critical results as well as examples of voluntary coordination.
+Choose **Fieldwork** in the topic selector. Each of the four questions links a proposed mechanism to a study and its limitations. The [empirical sources](content/works/) include critical results as well as examples of voluntary coordination.
 
 - [Trade arbitration](http://localhost:3000/#note/arbitration-blacklist) asks how an inaccurate default notice could harm a trader across exchanges. A small survey measures stated willingness to trade.
 - [Land disputes](http://localhost:3000/#note/informal-settlement) compares a reduction in violence with the separate question of who kept the disputed land.
@@ -150,10 +150,10 @@ Every push to `main` triggers [Publish Praxeum](https://github.com/AgoraPool/Pra
 
 | Goal | How |
 | --- | --- |
-| Write or edit a live article | Open the unlisted `#studio` route in the running app. Choose an article or start a draft. Preview, then sign with a NIP-07 browser extension. |
+| Write or edit a live article | Open the unlisted [Studio](https://agorapool.github.io/Praxeum/#studio). Select English or Čeština and search by title or ID. Preview, then sign with a NIP-07 browser extension. |
 | Publish a question | Expand **Brain questions** in the studio, choose a linked question and add a claim, objection, reply and limit. The question and article share one signed revision. |
-| Edit from GitHub | Add or edit [a Markdown file](content/articles/) and commit to `main`. The [authoring guide](content/README.md#edit-in-github) includes a ready-to-copy example. |
-| Keep a backup | Use **Download .md** in the studio and commit the file under `content/articles/`. |
+| Edit from GitHub | Choose the [folder and language](content/README.md), edit the Markdown file and commit to `main`. The [authoring guide](content/README.md#edit-in-github) includes a ready-to-copy example. |
+| Keep a backup | Use **Download .md** for a standalone reading copy. For a structured record, choose **Edit source on GitHub** to keep its shared fields. |
 | Discuss a claim | Open a reading such as `#read/roads`. Public comments use NIP-22 kind `1111`. Older kind `1088` comments remain readable. |
 | Prepare unsigned events | Download a NIP-23 article (`30023`) or NIP-54 glossary (`30818`) in the studio. Use `npm run export:nostr -- ../praxeum-unsigned` for the entire local edition. |
 
@@ -161,7 +161,7 @@ Every push to `main` triggers [Publish Praxeum](https://github.com/AgoraPool/Pra
 
 Allow public writes for kind `1111`. Reserve article and wiki writes for your publisher keys. Leave `1088` readable for legacy discussions. See [comment compatibility](docs/NOSTR.md#comment-compatibility) for the temporary legacy write setting and web thread URLs.
 
-Signed NIP-23 articles update the reader, search index and linked questions without a rebuild. A signed revision takes precedence over a local article with the same slug. Definitions are bundled and may be exported as unsigned wiki entries. Git commits and Nostr publication are separate operations. Reading, local search and simulations work offline.
+Signed NIP-23 articles update the reader, search index and linked questions without a rebuild. A signed revision takes precedence over the same slug in its own language. [Definition Studio](https://agorapool.github.io/Praxeum/#studio-wiki) publishes NIP-54 entries. A matching title in both languages shares a single Nostr address. Git commits and Nostr publication are separate operations. Reading, local search and simulations work offline.
 
 ## Run locally
 
@@ -205,7 +205,7 @@ The [coverage report](docs/BOOKS.md) compares 342 units with version 6. The earl
 
 Try `#books/U75` to follow an uninsured homeowner’s case into a dispatch budget. Or open `#note/welfare-comparisons` and vary one person’s utility scale. The Lean proof shows why adding the ratings can reverse a ranking that uses exactly the same individual preferences.
 
-To edit the index, see [the maintenance guide](docs/CRITIQUES.md#maintaining-the-index). Regenerate the report with `node scripts/book-report.mjs`.
+Edit a book argument in [English](content/books/) or [Czech](content/cs/books/). GitHub regenerates the report during the build.
 
 ## Common critiques
 
@@ -352,22 +352,14 @@ npm run check
 
 ## Project structure
 
-- [claimData.ts](src/brain/claimData.ts) links a debate position to its reading by slug. The selected evidence record must appear in that reading’s bibliography. Keep claim wording separate from verbatim quotations, supply Czech text and run `node scripts/claim-report.mjs` after edits.
-
-- [fullTextData.ts](src/brain/fullTextData.ts) pairs each debate with a specific version, a locator, a relevance judgment and six English and Czech passages. Match the article heading and cite its original pair in the first paragraph, then cite the checked edition with the finding and limitation. Reuse an existing catalog ID in `work` for another edition of a paper. Set `notes` only for a new English or Czech title. Refresh the [full-text audit](docs/FULLTEXT.md) using `node scripts/fulltext-report.mjs`, then regenerate the review, catalog, coverage and cost reports.
-
-- [reviewData.ts](src/brain/reviewData.ts) holds one bilingual audit entry per debate. Scores describe coverage at `fc2d22c`. For each revision, set `section` to the first new heading in the English reading. A signed revision that omits the heading opens at the top. New answers cite two records named `review-<slug>` and `reply-<slug>` that also appear in the reading and catalog. Refresh [the audit](docs/REVIEW.md) with `node scripts/review-report.mjs` after changing an entry, source or reading.
-
-- [src/collection/](src/collection/) contains the external source editions and both language guides. Add an edition to the appropriate list, use existing Brain IDs for the links, and pair verified editions in `index.ts`. After edits run `node scripts/collection-report.mjs` to refresh [the catalog](docs/COLLECTION.md).
-- [src/translation/](src/translation/) contains the site language switch, editorial dictionaries, pretranslated passages, on-device translator and model manifest.
-- [src/studies/](src/studies/) holds one study per eligible book ID, the new bibliography and worked examples. Reference keys may also point to existing evidence records. After edits run `node scripts/study-report.mjs` to refresh [the companion](docs/STUDIES.md), then `npm run check:content`. The tests check exact coverage, distinct passages, citations, theorem and example links, and report freshness.
-- `src/brain/` contains the question network and evidence archive. The `Note` type defines a claim, objection, reply, limit and follow-up questions. Use `[[id|linked phrase]]` in text. Register new notes in `data.ts`, the topic lists in `brain.ts` and the integrity tests. Backlinks are computed automatically. The studio can publish new questions linked to built-in notes. [debates.ts](src/brain/debates.ts) defines the cases, answer explanations and reference IDs.
-- Add papers, statistical series or historical materials as `Evidence` records in `src/brain/`. Include the source URL, author, year, page or table, interpretation, limits and question IDs. An optional series is an ordered list of pairs with a label and nonnegative value in a shared unit. Keep transcriptions and translations identified, and use links for external works without redistribution rights.
-- `content/articles/` holds the editable Markdown collection. `src/library/` provides the catalog, search, filters, saved items and reader.
+- [Content](content/README.md) is the source for articles, questions, studies, debates, book arguments, evidence, reference notes, worked examples, source guides and definitions. The Czech edition mirrors these folders under [content/cs](content/cs/).
+- [The content compiler](scripts/compile.mjs) validates the Markdown and prepares browser data. GitHub regenerates the print companions for integrity checks. Authors only edit Markdown.
+- [Questions](content/questions/) link with `[[id|linked phrase]]`. The graph computes backlinks. [Studies](content/studies/) reference a book section and keys in [evidence](content/evidence/) or [references](content/references/). [Debates](docs/DEBATES.md) share their full-text research sections with the linked readings.
+- `src/library/`, `src/collection/`, `src/brain/` and `src/studies/` contain the reader, indexes, filters and interactive views. `src/translation/` contains the language switch, interface labels and on-device translation support.
 - `src/nostr/` contains the article parser, relay connection, signature checks, event handling, authoring studio and public comments.
 - `src/simulators/` contains the five single-chart presentations, the two-chart cycle view, the calculation experiment, the neighborhood funding game and explanatory text. All model functions and mathematical proofs are in Lean.
 - `src/proofs/` renders the theorem index, source viewer and verification details. `src/verified/` contains the generated data and audit.
-- `scripts/assets.mjs` encodes the original illustrations for the browser. It also parses bundled articles and prepares the question index. The Pages build splits the assets into cacheable files, while the single-file build includes them in the HTML.
+- `scripts/assets.mjs` encodes the original illustrations for the browser. The Pages build splits the assets into cacheable files, while the single-file build includes them in the HTML.
 
 ## Sources and credits
 
