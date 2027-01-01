@@ -48,7 +48,7 @@ import { historyNotes } from './history.ts'
 import { empirical } from './empirical.ts'
 import { cospaia } from './cospaia.ts'
 import { iceland } from './iceland.ts'
-import type { Article } from '../library/types.ts'
+import type { ArticleQuestion } from '../library/types.ts'
 import type { Note } from './types.ts'
 
 // Paths from the original questions to the book-led investigations.
@@ -147,7 +147,7 @@ export const builtinNotes = [
 // Keep static nodes immutable. Signed questions live in their own namespace so a
 // new article can add links to the graph without replacing an editorial note.
 export const notes: Note[] = [...builtinNotes]
-export function syncArticleNotes(articles: Article[]) {
+export function syncArticleNotes(articles: ArticleQuestion[]) {
   const added: Note[] = []
   for (const a of articles) {
     if (!a.brain) continue

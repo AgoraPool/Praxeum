@@ -296,7 +296,11 @@ export function installKeys() {
     },
     { passive: true, capture: true },
   )
-  dialog.addEventListener('close', clear)
+  // The dialog close event is queued. A reader may already have started
+  // a new count or command on the page by the time the event arrives.
+  dialog.addEventListener('close', () => {
+    if (dialog.querySelector('#key-sequence')) clear()
+  })
   document.addEventListener('keydown', (event) => {
     if (event.defaultPrevented || event.isComposing || event.altKey) return
     const el = event.target as HTMLElement

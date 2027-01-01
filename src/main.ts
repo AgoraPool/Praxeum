@@ -19,7 +19,7 @@ import { syncArticleNotes } from './brain/data'
 import { installLanguage, languageSwitch, localize, loadCzech } from './translation/language'
 import { startPlatform, publications, watchThread, updateStatus } from './nostr/platform'
 import questions from './art/web/questions.json'
-import type { Article } from './library/types'
+import type { ArticleQuestion } from './library/types'
 
 const main = $('#main')
 const nav = ['brain', 'library', 'definitions', 'simulators', 'proofs', 'archive'] as const
@@ -93,7 +93,7 @@ function home() {
   const live = publications()
   syncArticleNotes([
     ...Array.from(live.values(), (p) => p.article),
-    ...(questions as Article[]).filter((q) => !live.has(q.id)),
+    ...(questions as ArticleQuestion[]).filter((q) => !live.has(q.id)),
   ])
   brainHome()
 }

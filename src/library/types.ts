@@ -32,3 +32,5 @@ export interface Article extends CatalogEntry {
     limit: string
   }
 }
+
+export type ArticleQuestion = Pick<Article, 'id' | 'brain' | 'notes' | 'tags' | 'level' | 'topic'>

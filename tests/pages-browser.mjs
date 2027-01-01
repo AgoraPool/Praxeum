@@ -2,8 +2,14 @@ import { chromium } from 'playwright-core'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { gzipSync } from 'node:zlib'
-import { builtinNotes } from '../src/brain/data.ts'
+import { notes, syncArticleNotes } from '../src/brain/data.ts'
 import { collection } from '../src/collection/index.ts'
+import { articles } from './repository.mjs'
+
+// Repository articles with Brain questions precede the built-in questions.
+syncArticleNotes(articles)
+const roadsIndex = notes.findIndex((n) => n.id === 'roads')
+assert.ok(roadsIndex > 0)
 
 // Reproduce a project site, including the case-sensitive /Praxeum/ prefix.
 // Intercept only URLs present in the artifact. No SPA fallback or CDN.
@@ -83,12 +89,15 @@ try {
   await page.click('#brain-find')
   await shown('#lookup')
   await press('Escape')
-  assert.equal(await page.locator('.question').count(), builtinNotes.length)
+  assert.equal(await page.locator('.question').count(), notes.length)
   await press('j', 'j', 'k')
-  assert.equal(await active(), '#note/calculation')
-  await press('2')
-  // An asynchronous scroll from the last move must not clear the count prefix.
-  await page.evaluate(() => window.dispatchEvent(new Event('scroll')))
+  assert.equal(await active(), '#note/' + notes[0].id)
+  await press(...String(roadsIndex))
+  // Queued dialog and scroll events must not clear a new page command.
+  await page.evaluate(() => {
+    document.querySelector('#dialog').dispatchEvent(new Event('close'))
+    window.dispatchEvent(new Event('scroll'))
+  })
   await press('j')
   assert.equal(await active(), '#note/roads')
   await press('Enter')
@@ -106,7 +115,7 @@ try {
   await shown('#brain-find')
   assert.equal(await active(), '#note/roads')
   await press('Shift+G')
-  assert.equal(await active(), '#note/' + builtinNotes.at(-1).id)
+  assert.equal(await active(), '#note/' + notes.at(-1).id)
   await press('g', 'g')
   assert.equal(await page.evaluate(() => document.activeElement.id), 'brain-find')
   await checkEntrance()
@@ -175,7 +184,7 @@ try {
   await shown('.questions-head h2:focus')
   assert.equal(hash(), '#brain/questions')
   await press('j')
-  assert.equal(await active(), '#note/calculation')
+  assert.equal(await active(), '#note/' + notes[0].id)
   assert.ok(await page.evaluate(() => document.activeElement.getBoundingClientRect().top < 150))
   await press('g', 'g')
   for (const [width, height] of [
@@ -244,6 +253,11 @@ try {
   await page.reload()
   await shown('#pay-short')
   assert.equal(await page.textContent('#pay-short'), '20')
+  const reading = articles.find((a) => a.brain) ?? articles.find((a) => a.id === 'roads')
+  await page.goto(base + '#read/' + reading.id)
+  await shown('.reader article .lead')
+  assert.equal(await page.textContent('.reader article h1'), reading.title)
+  assert.equal(await page.getAttribute('#comments', 'data-slug'), reading.id)
   assert.deepEqual(errors, [])
   console.log(
     'Pages prefix, deep links, keyboard controls, form isolation, new evidence and responsive layouts passed.',

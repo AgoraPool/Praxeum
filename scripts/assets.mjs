@@ -13,8 +13,8 @@ for (const name of ['vienna', 'covers', 'more', 'debates', 'steel', 'brain']) {
     .toFile('src/art/web/' + name + '.webp')
 }
 
-// Parse bundled manuscripts at build time. Keep just the question-bearing
-// articles in the small home entry, where no article body is displayed.
+// Parse bundled manuscripts at build time. The home index needs the fields
+// used by syncArticleNotes, without the body and bibliography of each article.
 const folder = 'content/articles/'
 const articles = await Promise.all(
   (await readdir(folder))
@@ -27,4 +27,7 @@ const articles = await Promise.all(
     }),
 )
 await writeFile('src/art/web/articles.json', JSON.stringify(articles))
-await writeFile('src/art/web/questions.json', JSON.stringify(articles.filter((a) => a.brain)))
+const questions = articles
+  .filter((a) => a.brain)
+  .map(({ id, brain, notes, tags, level, topic }) => ({ id, brain, notes, tags, level, topic }))
+await writeFile('src/art/web/questions.json', JSON.stringify(questions))
