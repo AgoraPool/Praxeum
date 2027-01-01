@@ -280,6 +280,28 @@ Libertarian feminists Long and Johnson take social pressure seriously even where
 
 Ask what happens when parents can rotate shifts without losing advancement and each controls some savings. If the division persists, both report preferring it and either can reverse it, the case for imposed dependence weakens. If caregivers take the first real chance to change shifts, invoking their earlier choices as proof of preference was too quick.
 
+### The family account on moving day
+
+Return to the two technicians. After ten years they separate and divide their savings equally. The father keeps the experience of leading installations. The mother keeps the responsibility for school pickups four days a week. She can spend her share of the savings on retraining, but then she has less for a rental deposit. He can put down a deposit and present his experience to a new employer on the same day.
+
+Engels’s objection still applies even if both negotiated honestly. During the marriage one person’s unpaid work helped the other acquire an asset that no court can split in two. Whoever expects to lose more on leaving may accept a smaller say over spending while the couple are still together. A study confined to couples who actually separate could miss the people for whom leaving is most expensive. ([1](#care-penalty-ref-1))
+
+### How long does the income loss last?
+
+Thomas Leopold followed a West German sample in annual surveys spanning 1984 to 2015. He compared changes within individuals around the year of separation, using three to five years before separation as the reference period. He counted household income after taxes and transfers, including maintenance payments, then adjusted for the number of people sharing it. A household living on one salary can look quite different after it splits into two homes. ([6](#care-penalty-ref-6))
+
+In the separation year women lost roughly 40% on this measure. Men gained about 5%. Women recovered some ground, but even several years later their estimated poverty risk exceeded 25%. Meanwhile homeownership fell by over twenty percentage points for both sexes in the medium term. The risk of losing a home can be similar even when incomes move in opposite directions. ([6](#care-penalty-ref-6))
+
+The sample includes people without children. A change in who lives with the children also changes how many people share each income. A job loss could help precipitate the separation itself. Treating the entire fall as the price of earlier unpaid care would therefore go beyond this design. ([6](#care-penalty-ref-6))
+
+### Should a pension be divided equally?
+
+Gaëlle Aeby and colleagues surveyed 600 Swiss divorce lawyers. One scenario described two computer science graduates. The mother had left paid work to raise two children and would return gradually while retaining day-to-day care. Two answers favoring equal pension shares attracted 43% and 28% respectively. Only 24% chose to give her two thirds to compensate for outdated skills and future gaps in contributions. Each option bundled a division with a justification. These were responses to a hypothetical case with adequate resources, leaving actual settlements and families with little to divide untested. ([7](#care-penalty-ref-7))
+
+A libertarian can defend the father’s control over his future work while insisting that an agreed share of current earnings belong to the caregiver immediately. Deposit it in her name before either spouse knows who might leave. Include a separate budget for care after separation. Where one partner cannot secure such terms, an invitation to negotiate offers little protection.
+
+Compare similar couples on either side of a pension reform, starting before the first birth. Follow individual savings, shifts worked, custody, rent arrears and access to retraining. If stronger pension claims change care arrangements even among couples who stay together, bargaining power was at stake long before the move.
+
 ### Compare two studies
 
 Compare the earnings paths of Danish parents with a British change in who received the money for children.
@@ -340,6 +362,28 @@ Libertariánští feministé Long a Johnson berou společenský tlak vážně i 
 
 Sledujme, co se stane, když se rodiče mohou střídat bez ztráty vyhlídek na postup a každý má vlastní úspory. Jestliže dělba práce přetrvá, oba ji podle svých slov upřednostňují a kterýkoli z nich ji může změnit, výklad o vynucené závislosti slábne. Pokud pečující rodiče využijí první skutečnou možnost změnit směny, bylo předčasné vydávat jejich dřívější volbu za důkaz toho, co si přejí.
 
+### Rodinný účet v den stěhování
+
+Vraťme se k páru techniků. Po deseti letech se rozejdou a rozdělí si úspory napůl. Otci zůstanou zkušenosti s vedením montáží. Matce zůstane čtyřikrát týdně vyzvedávání dítěte ze školy. Svůj díl úspor může dát na rekvalifikaci, pak jí ale zbude méně na kauci za byt. Otec může složit kauci a ještě týž den nabídnout své zkušenosti novému zaměstnavateli.
+
+Engelsova námitka má váhu, i když spolu oba jednali poctivě. Neplacená práce jednoho z manželů pomohla druhému během manželství získat něco, co žádný soud nedokáže rozdělit napůl. Kdo čeká při odchodu větší ztrátu, může se už za soužití smířit s menším vlivem na výdaje. Studie omezená na páry, které se skutečně rozejdou, může minout právě lidi, pro něž by odchod byl nejdražší. ([1](#care-penalty-ref-1))
+
+### Jak dlouho trvá propad příjmů?
+
+Thomas Leopold sledoval západoněmecký vzorek v každoročních šetřeních v letech 1984 až 2015. U jednotlivých lidí porovnal změny kolem roku rozchodu s obdobím tří až pěti let před ním. Vycházel z příjmu domácnosti po zdanění a po započtení transferů včetně výživného. Upravil ho podle počtu lidí, kteří se o něj dělili. Rodina žijící z jediného platu na tom po rozdělení do dvou domácností může být docela jinak. ([6](#care-penalty-ref-6))
+
+V roce rozchodu takto měřený příjem žen klesl zhruba o 40 %. U mužů asi o 5 % vzrostl. Ženy část ztráty dohnaly, ale i po několika letech u nich odhadované riziko chudoby přesahovalo 25 %. Podíl lidí bydlících ve vlastním přitom ve střednědobém výhledu poklesl u obou pohlaví o více než dvacet procentních bodů. Riziko ztráty vlastního bydlení tedy může být podobné, i když se příjmy vyvíjejí opačně. ([6](#care-penalty-ref-6))
+
+Vzorek zahrnuje i bezdětné. Podle toho, s kým děti bydlí, se mění i počet lidí, mezi něž se každý příjem rozpočítává. Ztráta práce navíc mohla přispět k samotnému rozchodu. Připsat celý propad dřívější neplacené péči by proto překračovalo možnosti studie. ([6](#care-penalty-ref-6))
+
+### Mají se důchodové úspory dělit napůl?
+
+Gaëlle Aebyová a její kolegové zkoumali odpovědi 600 švýcarských právníků zabývajících se rozvody. V jednom modelovém případu vystudovali oba rodiče informatiku. Matka kvůli péči o dvě děti odešla z placené práce a při zachování každodenní péče se měla vracet postupně. Dvě varianty rovného rozdělení důchodových úspor získaly 43 % a 28 % hlasů. Jen 24 % zvolilo pro matku dvě třetiny jako náhradu za zastaralou kvalifikaci a budoucí výpadky příspěvků. Každá odpověď spojovala způsob dělení s určitým zdůvodněním. Šlo o smyšlený případ rodiny s dostatkem prostředků. Skutečné dohody ani rodiny, které mají málo co dělit, se tím neprověřily. ([7](#care-penalty-ref-7))
+
+Libertarián může hájit otcovo právo rozhodovat o své budoucí práci a zároveň trvat na tom, že dohodnutý díl současných výdělků má pečujícímu rodiči patřit ihned. Ukládejme jej na účet matky dřív, než kterýkoli z manželů ví, kdo by mohl odejít. Zvlášť počítejme s náklady na péči po rozchodu. Pokud si jeden z partnerů takové podmínky nedokáže zajistit, samotná možnost vyjednávat ho příliš nechrání.
+
+Při změně pravidel dělení důchodových úspor srovnejme podobné páry, z nichž část ještě podléhá starým pravidlům a část už novým. Začněme před narozením prvního dítěte. Sledujme vlastní úspory partnerů, odpracované směny, péči o děti, dluhy na nájemném i dostupnost rekvalifikace. Jestliže silnější nárok na důchodové úspory změní rozdělení péče i u párů, které spolu zůstanou, šlo o vyjednávací sílu dávno před stěhováním.
+
 ### Porovnat dvě studie
 
 Porovnejte vývoj výdělků dánských rodičů s britskou změnou osoby, které stát vyplácel přídavky na děti.
@@ -395,6 +439,18 @@ Journal of Human Resources 32(3), 463–480. Abstract on the late 1970s reform a
 **5.** Roderick T. Long and Charles W. Johnson (2005). [Libertarian Feminism: Can This Marriage Be Saved?](<https://charleswjohnson.name/essays/libertarian-feminism/>)
 
 Authors’ essay, especially the end of section 2 and section 6 on social power, coercion and consent. / Esej autorů, zejména závěr druhého a šestý oddíl o společenské moci, donucení a souhlasu.
+
+<a id="care-penalty-ref-6"></a>
+
+**6.** Thomas Leopold (2018). [Gender Differences in the Consequences of Divorce: A Study of Multiple Outcomes](<https://pmc.ncbi.nlm.nih.gov/articles/PMC5992251/>)
+
+Demography 55(3), 769–797. Full text, sample definition, Table 2 and Figures 1–2. The author dates divorce by the year of separation. / Demography 55(3), 769–797. Plný text, vymezení vzorku, tabulka 2 a obrázky 1–2. Autor datuje rozvod podle roku rozchodu.
+
+<a id="care-penalty-ref-7"></a>
+
+**7.** Gaëlle Aeby, Michelle Cottier, Eric D. Widmer and Bindu Sahdeva (2024). [Gender (in)equality in divorce in Switzerland: Lawyers’ formal-egalitarian vs. compensatory interpretations](<https://pmc.ncbi.nlm.nih.gov/articles/PMC11996061/>)
+
+Journal of Social Welfare and Family Law 46(4), 513–533. Issue dated 2024, published online in 2025. Full text, pension scenario and Figure 1. / Journal of Social Welfare and Family Law 46(4), 513–533. Číslo z roku 2024, na internetu vydáno v roce 2025. Plný text, modelový případ dělení důchodových úspor a obrázek 1.
 
 [Contents · Obsah](#index)
 
@@ -916,6 +972,28 @@ Compare a road to an export depot with a bridge to the nearest clinic. Ask resid
 
 If comparable communities repeatedly failed to finance a valuable crossing despite broad support, the voluntary proposal would need revision. If collectors chose freight routes against local wishes and requisitioned workers at harvest, a growing road network would tell us very little about consent or even local prosperity.
 
+### The first rent payment after the road opens
+
+Suppose a family gives eight days to build a road. Missing work on its rented plot costs the family 24 francs in lost harvest. Better access to a market then saves it 15 francs a year in cartage. With a fixed lease for three more years, the family could save 45 francs and come out 21 ahead over that period. Ignore interest and assume harvests recover after the first year.
+
+Now let the lease expire just as the road opens. Another farmer offers 12 francs more in annual rent because he too can use the road. To stay, the original family matches the bid. It keeps three francs a year of the savings and ends those three years 15 francs behind. The landlord collects 36 francs more. No conspiracy is necessary. Competition for plots can transfer most of the benefit to someone who supplied no labor.
+
+This is the strongest version of the double payment objection. The labor levy was compulsory. The second payment can arise in an ordinary auction for access to improved land. To apply the example to a village, first establish whether the workers actually rented, owned, or held customary use rights that protected them against eviction or rent increases.
+
+### An experiment that followed the rents
+
+In Acayucan, Mexico, researchers randomly selected 28 of 56 eligible street projects for paving. By February 2009, crews had completed 17 of those 28. Assignment gives a fairer comparison than simply picking finished streets, which tended to be closer to the center. The published study puts the gain reflected in property values at roughly the cost of construction. ([7](#labor-tax-ref-7), [9](#labor-tax-ref-9))
+
+The authors’ 2015 paper also reports rents. In Table 5 the estimated effect of assignment is 0.18 log points. Using assignment to estimate the effect of getting paved gives 0.31 log points, about 36% higher rent. The second estimate depends on assignment affecting rents through paving, a concern if landlords raise rents the moment crews arrive. Only 56 rental observations enter this calculation. A house can also change occupants between surveys. ([9](#labor-tax-ref-9))
+
+### What would settle the colonial case?
+
+The Mexican experiment shows how a street improvement can reach a landlord’s pocket. It supplies no rent estimate for French West Africa. Jedwab and Moradi follow railways and cities in Ghana and elsewhere in Africa for over a century. Economic activity remained concentrated along former routes even as rail service declined. That persistence makes the timing of lease renewal worth investigating. The city data cannot identify which workers stayed to share the gains. ([7](#labor-tax-ref-7), [8](#labor-tax-ref-8), [9](#labor-tax-ref-9))
+
+Match work rolls to preexisting leases along completed and postponed routes. Compare rents at renewal, freight bills, sale prices and displacement. Follow families who moved. Where workers held secure rights and kept the savings, the double payment claim weakens. Higher land prices alone cannot settle it.
+
+A voluntary road association could seek pledges from owners before construction and offer workers wages or enforceable rent credits. An owner who can wait for neighbors to pay may refuse. Count stalled projects alongside completed ones, and ask who honors the credit if the land is sold.
+
 ### Compare two studies
 
 Reconstructing missing tax revenue and measuring lasting public investment answer different parts of the cost question.
@@ -975,6 +1053,28 @@ Elise Huilleryová porovnává oblasti Francouzské západní Afriky s různou v
 Porovnejme silnici k vývoznímu skladišti s mostem na cestě k nejbližší ambulanci. Zeptejme se obyvatel, co by financovali za stejný počet placených pracovních dnů. Libertariánskou možností je spojit příspěvky obchodníků se závazky místních, kterým se peníze vrátí, pokud se na most nevybere dost. Zastánci tohoto řešení by měli započítat i neúspěšné sbírky a roky bez údržby.
 
 Kdyby srovnatelné obce navzdory široké podpoře opakovaně nedokázaly zaplatit užitečný most, bylo by nutné dobrovolný způsob financování přehodnotit. Kdyby správci proti vůli místních vybírali trasy pro nákladní dopravu a povolávali pracovníky při sklizni, rozrůstající se síť silnic by o souhlasu obyvatel i o místní prosperitě vypovídala jen málo.
+
+### První platba nájemného po otevření silnice
+
+Rodina odpracuje osm dní na stavbě silnice. Protože chybí na pronajatém poli, přijde o úrodu za 24 franků. Lepší spojení s trhem jí pak ročně ušetří 15 franků na dopravě. Kdyby měla nájemné ještě na tři roky pevně sjednané, mohla by na dopravě uspořit 45 franků a po třech letech vykázat čistý zisk 21 franků. Pro jednoduchost pomiňme úrok a předpokládejme, že od druhého roku už bude úroda zase obvyklá.
+
+Teď nechme smlouvu vypršet právě při otevření silnice. Jiný hospodář nabídne ročně o 12 franků vyšší nájemné, protože i jemu cesta poslouží. Původní rodina musí nabídku dorovnat, chce-li zůstat. Z úspory jí zbudou tři franky ročně a po třech letech jí stále chybí 15 franků. Majitel vybere o 36 franků víc. Nikdo se nemusí tajně domlouvat. Soutěž o pozemky může převést většinu přínosu na člověka, který neodpracoval ani den.
+
+V tom spočívá nejsilnější verze námitky dvojí platby. Pracovní povinnost byla vynucená. Druhá platba může vzniknout při běžné soutěži o užívání lépe dostupné půdy. Než příklad vztáhneme na určitou vesnici, zjistěme, zda tam pracovníci půdu najímali, vlastnili nebo měli podle místních zvyklostí užívací práva, která je chránila před vystěhováním či zdražením nájmu.
+
+### Pokus, při němž se sledovalo i nájemné
+
+V mexickém Acayucanu vědci náhodně vybrali k vyasfaltování 28 z 56 vhodných úseků ulic. Do února 2009 stavební čety dokončily 17 z těchto 28 projektů. Srovnání podle losu je spolehlivější, než kdybychom prostě vybrali hotové ulice. Ty bývaly blíže centru. Podle vydané studie se v cenách nemovitostí projevil přínos zhruba odpovídající stavebním nákladům. ([7](#labor-tax-ref-7), [9](#labor-tax-ref-9))
+
+Pracovní studie autorů z roku 2015 uvádí i nájemné. V tabulce 5 činí odhad účinku samotného zařazení do programu 0,18 logaritmického bodu. Když autoři pomocí výsledku losování odhadnou účinek skutečného vyasfaltování, vyjde 0,31 logaritmického bodu, tedy asi o 36 % vyšší nájemné. Druhý odhad předpokládá, že los ovlivní nájemné prostřednictvím hotové vozovky. To by bylo sporné, kdyby majitelé zdražili už při příjezdu stavebních čet. Výpočet navíc vychází jen z 56 údajů o nájemném. Mezi šetřeními se v domě také mohli vyměnit nájemníci. ([9](#labor-tax-ref-9))
+
+### Co by rozhodlo v případě koloniálních silnic?
+
+Mexický pokus ukazuje, jak se peníze za zlepšení ulice mohou dostat do kapsy pronajímatele. Výši nájemného ve Francouzské západní Africe z něj neodhadneme. Jedwab a Moradi sledují vývoj železnic a měst za více než století v Ghaně i jinde v Africe. Hospodářská činnost se dál soustřeďovala podél někdejších tras i v době úpadku železniční dopravy. Kvůli takové setrvačnosti stojí za to zkoumat termíny obnovení smluv. Údaje o městech neprozradí, kteří pracovníci na místě zůstali a získali podíl na přínosech. ([7](#labor-tax-ref-7), [8](#labor-tax-ref-8), [9](#labor-tax-ref-9))
+
+Propojme seznamy pracovníků s původními nájemními smlouvami podél dokončených i odložených tras. Porovnejme nájemné při obnově smlouvy, účty za přepravu, prodejní ceny a nucené odchody. Sledujme i rodiny, které se odstěhovaly. Pokud měli pracovníci jistá užívací práva a úspory jim zůstaly, námitka dvojí platby slábne. Samotné zdražení půdy nerozhodne.
+
+Dobrovolné sdružení pro stavbu silnice by si mohlo předem zajistit přísliby příspěvků od vlastníků a pracovníkům nabídnout mzdu nebo vymahatelnou slevu z nájmu. Majitel, který si může počkat, až zaplatí sousedé, může odmítnout. Započítejme vedle dokončených staveb i ty, které uvázly, a ptejme se, kdo slevu uzná při prodeji pozemku.
 
 ### Porovnat dvě studie
 
@@ -1037,6 +1137,24 @@ NORMLEX consolidated text, introductory note and deletion of articles 3 to 24 pu
 **6.** Elise Huillery (2009). [History Matters: The Long-Term Impact of Colonial Public Investments in French West Africa](<https://www.aeaweb.org/articles?id=10.1257/app.1.2.176>)
 
 American Economic Journal: Applied Economics 1(2), pp. 176–215. Abstract on spatial comparisons and persistent regional investment. / American Economic Journal: Applied Economics 1(2), s. 176–215. Abstrakt o územních srovnáních a dlouhodobém rozložení investic mezi regiony.
+
+<a id="labor-tax-ref-7"></a>
+
+**7.** Marco Gonzalez-Navarro and Climent Quintana-Domeque (2016). [Paving Streets for the Poor: Experimental Analysis of Infrastructure Effects](<https://ideas.repec.org/a/tpr/restat/v98y2016i2p254-267.html>)
+
+Review of Economics and Statistics 98(2), pp. 254–267. Published abstract on random assignment and the value of paving reflected in property prices. / Review of Economics and Statistics 98(2), s. 254–267. Abstrakt vydaného článku o náhodném výběru ulic a hodnotě asfaltování, která se promítla do cen nemovitostí.
+
+<a id="labor-tax-ref-8"></a>
+
+**8.** Remi Jedwab and Alexander Moradi (2016). [The Permanent Effects of Transportation Revolutions in Poor Countries: Evidence from Africa](<https://ideas.repec.org/a/tpr/restat/v98y2016i2p268-284.html>)
+
+Review of Economics and Statistics 98(2), pp. 268–284. The abstract follows African railways and cities through construction and subsequent rail decline. / Review of Economics and Statistics 98(2), s. 268–284. Abstrakt sleduje vývoj afrických železnic a měst v době výstavby i pozdějšího úpadku železniční dopravy.
+
+<a id="labor-tax-ref-9"></a>
+
+**9.** Marco Gonzalez-Navarro and Climent Quintana-Domeque (2015). [Paving Streets for the Poor: Experimental Analysis of Infrastructure Effects](<https://ora.ox.ac.uk/objects/uuid:01400fba-e2c8-42f4-902a-081fc4fa460d/files/sng451j03z>)
+
+Oxford discussion paper 757, pp. 5–6 and 17–18, Table 5 on p. 36. This version supplies the project counts and the separate estimates for assignment and completed paving. / Oxfordská pracovní studie 757, s. 5–6 a 17–18, tabulka 5 na s. 36. Z této verze pocházejí počty projektů a oddělené odhady účinku zařazení do programu a dokončení asfaltování.
 
 [Contents · Obsah](#index)
 
@@ -1538,6 +1656,26 @@ Alesina, Favero and Giavazzi simulate multiyear plans from 16 OECD countries. Sp
 
 For a libertarian proposal, specify which obligations end and who takes over useful assets. Then track private orders, worker earnings and borrowing costs against a feasible slower adjustment. If comparable firms keep postponing investment while released crews remain idle, the immediate confidence argument fails. A separate argument about the right to tax cannot put those workers back on the payroll.
 
+### Can all the depots win foreign orders?
+
+The ministry cancels a contract. A rail equipment maker in Brno can try selling to Vienna. Its Austrian competitor has the same plan in reverse. Suppose each country initially exports 100 to the other. After spending cuts, Czech buyers import 80 and Austrian buyers import 90. Czech net exports improve by ten even as Czech exporters lose ten in sales. Austria’s balance deteriorates by ten. The accounts balance exactly. Neither factory has more customers.
+
+A socialist critic can accept that one country might cut costs and win market share. When every government pushes for wage restraint, the same policy erodes customers’ incomes across borders. Firms that sell locally lose demand while an exporter can still gain against rivals outside the group. Kalecki gives employers a possible reason to tolerate even a fall in sales. Insecure workers may be less willing to challenge authority at work. Evidence that exports fell cannot tell us whether anyone sought that political outcome. ([2](#austerity-slump-ref-2), [9](#austerity-slump-ref-9))
+
+### How much trouble travels through trade?
+
+Antoine Goujard measures fiscal shocks in export markets. He finds that consolidation abroad slows growth and lowers employment at home, with more damage to growth when buyers abroad are already in a downturn. Membership in a common currency area magnifies the initial effect in his results. That additional difference fades over the medium term. A common credit shock remains a serious rival explanation whenever the same banks finance both sides of the border. ([7](#austerity-slump-ref-7))
+
+House, Proebsting and Tesar measure austerity as government purchases falling short of forecasts. In 2010–14 greater shortfalls went with lower GDP but higher net exports. In their model of 29 economies they can ask what happens to Greece when other European governments together buy an extra 1% of European GDP each year while Greek purchases stay fixed. ([8](#austerity-slump-ref-8))
+
+With euro interest rates stuck at the lower bound, average Greek GDP rises about 0.8% relative to the baseline. When monetary policy tightens in response, Greek GDP falls almost 1.5% below baseline. The rate response outweighs the new export orders. This is a simulated spending increase. Reversing its sign is a poor shortcut for forecasting a cut during a debt panic. The authors’ debt simulations also distinguish Greece, where domestic austerity raises the debt ratio, from Ireland, where it lowers it. ([8](#austerity-slump-ref-8))
+
+### What could replace a simultaneous cut?
+
+No country can count on every trading partner running a deficit forever. Yet households can buy more from one another, private investment can expand and countries outside the group can absorb exports. The accounting constraint limits simultaneous gains in net exports. It places no such ceiling on gains from exchange. A credible market response should identify who can finance the new orders before suppliers dismiss trained crews.
+
+Compare simultaneous cuts with staggered project cancellations and voluntary extensions of debt maturities. Hold the present value of promised payments fixed, then price the risk that waiting increases default. Match firms borrowing from the same bank by industry and use their customer shares before the cuts to predict exposure. If sales and hours fall particularly at firms serving countries that cut first, the trade channel gains support. If losses instead follow the lender across unrelated markets, investigate credit first.
+
 ### Compare two studies
 
 Compare the average response to deliberate deficit cuts with the different effects of spending cuts and tax increases in multiyear plans.
@@ -1597,6 +1735,26 @@ Za konjunktury se může rozpočet zlepšit automaticky díky vyššímu výběr
 Alesina, Favero a Giavazzi simulují víceleté plány ze 16 zemí OECD. Při převaze výdajových škrtů byla ztráta produkce menší než u plánů založených na daních, zvlášť pokud byly změny trvalé. Autoři poukazují na důvěru podniků a investice. Srovnávají celé balíky v čase. Pořadí proto může vyjít jinak než při srovnání bezprostředního dopadu konkrétního investičního škrtu a zvýšení DPH. ([5](#austerity-slump-ref-5))
 
 U libertariánského návrhu určeme, které závazky skončí a kdo převezme užitečný majetek. Pak porovnejme soukromé zakázky, výdělky pracovníků a náklady financování s proveditelnou pomalejší úpravou. Jestliže srovnatelné firmy dál odkládají investice a uvolněné pracovní čety zůstávají bez práce, argument o okamžitém účinku důvěry selhává. Samostatná úvaha o právu vybírat daně těmto lidem práci nezajistí.
+
+### Mohou všechna depa získat zakázky v cizině?
+
+Ministerstvo zruší zakázku. Brněnský výrobce železničního zařízení může zkusit prodat ve Vídni. Jeho rakouský konkurent má stejný plán opačným směrem. Každá země na začátku vyváží do druhé za 100. Po škrtech čeští odběratelé dovezou za 80 a rakouští za 90. Český čistý vývoz se zlepší o deset, ačkoli čeští vývozci ztratí deset na tržbách. Rakouská bilance se o deset zhorší. Účty přesně souhlasí. Ani jedna továrna nemá více zákazníků.
+
+Socialistický kritik může připustit, že jedna země dokáže snížit náklady a získat podíl na trhu. Tlačí-li však všechny vlády na mzdovou zdrženlivost, stejná politika snižuje příjmy zákazníků za hranicemi. Místní prodejci přicházejí o poptávku, zatímco vývozce může získat náskok před soupeři mimo tuto skupinu. Kalecki nabízí možný důvod, proč by zaměstnavatelé strpěli i propad tržeb. Pracovníci v nejistotě mohou méně odporovat vedení. Z poklesu vývozu nelze poznat, zda někdo o takový politický výsledek usiloval. ([2](#austerity-slump-ref-2), [9](#austerity-slump-ref-9))
+
+### Kolik potíží se přenese obchodem?
+
+Antoine Goujard měří rozpočtové šoky na vývozních trzích. Zjišťuje, že konsolidace v zahraničí zpomaluje domácí růst a snižuje zaměstnanost. Újma na růstu je větší, když už zahraniční odběratelé procházejí recesí. Podle jeho výsledků počáteční účinek zesiluje členství ve společné měnové oblasti. Tento dodatečný rozdíl ve středním období mizí. Financují-li obě strany hranice stejné banky, zůstává vážnou alternativou společný úvěrový šok. ([7](#austerity-slump-ref-7))
+
+House, Proebsting a Tesar měří úsporná opatření podle toho, o kolik vládní nákupy zaostaly za prognózou. V letech 2010 až 2014 se větší schodek vůči předpovědi pojil s nižším HDP, ale vyšším čistým vývozem. V modelu 29 ekonomik mohou zkoumat, co se stane s Řeckem, když vlády ostatních evropských zemí každý rok dohromady nakoupí navíc za 1 % evropského HDP a řecké nákupy zůstanou stejné. ([8](#austerity-slump-ref-8))
+
+Při sazbách eurozóny uvázlých na dolní mezi vychází řecký HDP v průměru asi 0,8 % nad základním scénářem. Když měnová politika v reakci na výdaje zpřísní, řecký HDP klesne téměř 1,5 % pod základní scénář. Reakce sazeb převáží nad novými vývozními zakázkami. Jde o simulaci zvýšení výdajů. Pouhé obrácení znaménka by bylo špatnou zkratkou pro předpověď škrtu za dluhové paniky. V simulacích dluhu autorů domácí škrty v Řecku poměr dluhu k HDP zvyšují, zatímco v Irsku ho snižují. ([8](#austerity-slump-ref-8))
+
+### Čím nahradit souběžné škrty?
+
+Žádná země nemůže spoléhat na věčné schodky všech obchodních partnerů. Domácnosti ale mohou více nakupovat jedna od druhé, soukromé investice mohou růst a země mimo skupinu mohou odebírat vývoz. Účetní omezení platí pro současné zlepšení čistého vývozu. Takový strop pro přínosy ze směny neexistuje. Věrohodná tržní odpověď by měla ukázat, kdo dokáže financovat nové zakázky dříve, než dodavatelé propustí vyškolené pracovníky.
+
+Porovnejme souběžné škrty s postupným rušením projektů a dobrovolným prodloužením splatnosti dluhů. Zachovejme současnou hodnotu slíbených plateb a pak oceňme riziko, že čekání zvýší pravděpodobnost nesplacení. Srovnejme podniky téhož odvětví financované stejnou bankou a podle původní skladby odběratelů odhadněme jejich vystavení škrtům. Klesnou-li tržby a odpracované hodiny hlavně u firem dodávajících do zemí, které škrtaly nejdříve, získá obchodní vysvětlení oporu. Pokud ztráty naopak kopírují vazby na věřitele napříč nesouvisejícími trhy, prověřme nejprve úvěr.
 
 ### Porovnat dvě studie
 
@@ -1660,6 +1818,24 @@ Journal of International Economics 96, supplement 1, pp. S19–S42. Linked abstr
 
 American Economic Review 103(3), pp. 117–120. The published abstract relates planned consolidation to errors in growth forecasts. / American Economic Review 103(3), s. 117–120. Abstrakt článku spojuje plánovanou konsolidaci s chybami v předpovědích růstu.
 
+<a id="austerity-slump-ref-7"></a>
+
+**7.** Antoine Goujard (2017). [Cross-Country Spillovers from Fiscal Consolidations](<https://doi.org/10.1111/1475-5890.12096>)
+
+The published abstract separates domestic spending decisions from fiscal shocks in export markets. Compare downturns with other periods and currency unions with other partners. / Publikovaný abstrakt odděluje domácí výdajová rozhodnutí od rozpočtových šoků na vývozních trzích. Srovnejte recese s jinými obdobími a měnové unie s ostatními partnery.
+
+<a id="austerity-slump-ref-8"></a>
+
+**8.** Christopher L. House, Christian Proebsting and Linda L. Tesar (2020). [Austerity in the aftermath of the great recession](<https://infoscience.epfl.ch/bitstreams/1afc44c5-6828-4d32-bfc2-ca27b7fcb7b3/download>)
+
+The EPFL manuscript, pp. 20 and 38, Figure 7, changes spending in other countries. Figure 9, p. 40, compares debt ratios. Journal DOI 10.1016/j.jmoneco.2019.05.004. / Rukopis v archivu EPFL na stranách 20 a 38 včetně obrázku 7 mění výdaje ostatních zemí. Obrázek 9 na straně 40 porovnává poměry dluhu k HDP. DOI článku 10.1016/j.jmoneco.2019.05.004.
+
+<a id="austerity-slump-ref-9"></a>
+
+**9.** Michał Kalecki (1943). [Political Aspects of Full Employment](<https://mronline.org/2010/05/22/political-aspects-of-full-employment/>)
+
+Section II, paragraph 4. Kalecki explains why the desire to discipline labor can conflict with the profits from full employment. The trade example here extends that argument. / Oddíl II, odstavec 4. Kalecki vysvětluje, proč může být snaha udržet kázeň pracovníků v rozporu se zisky z plné zaměstnanosti. Příklad s obchodem tuto úvahu rozvíjí.
+
 [Contents · Obsah](#index)
 
 <a id="austerity-inequality-en"></a>
@@ -1697,6 +1873,26 @@ A separate IMF working paper by Ball and colleagues reports falling wage income 
 A libertarian can object that an employer subsidy or a licensing barrier protects incumbents at workers’ expense. Cut the subsidy, open entry and preserve the picker’s ability to wait. Mises adds a longer-run concern. If the alternative tax prevents investment in equipment, future jobs can disappear from the comparison before anyone sees them. A credible version of this reply must identify the displaced investments and the firms likely to hire. ([8](#austerity-inequality-ref-8))
 
 Compare similar workplaces facing different changes in benefit eligibility. Track refusals of short-notice shifts, pay on reemployment and the time it takes to find another job. If viable offers multiply and terms improve despite lower benefits, the discipline mechanism weakens. If families lose room to refuse while protected firms retain subsidies, a smaller public budget is poor evidence of greater freedom.
+
+### The wage on the next contract
+
+Give the warehouse picker a choice between £12 an hour for twenty guaranteed hours starting today and a chance of £14 for thirty hours after four weeks. The first job promises £240 a week. The second would guarantee £420 if she gets it. Four weeks at the first job would already have brought in £960 before tax. With only three weeks of savings she may accept the first job even if she has an excellent chance of getting the second. An employer who knows when local claims expire could schedule recruitment accordingly.
+
+Kalecki’s argument has a testable consequence. A cut could raise employment and still diminish workers’ command over their time. Staff already at the warehouse could find it harder to insist on a minimum number of shifts if the employer can recruit replacements on cheaper terms. To establish a gain for the owner, check whether hourly labor costs fall relative to what those workers produce. A firm hiring more beginners at lower productivity could display the same payroll figures. ([1](#austerity-inequality-ref-1), [2](#austerity-inequality-ref-2))
+
+### Why waiting sometimes pays
+
+Arash Nekoei and Andrea Weber used an Austrian age threshold at which eligibility for unemployment benefits lasted longer. Comparing workers close to the threshold, they found higher wages on reemployment with the extension. Workers tended to find jobs at better-paying firms and experienced smaller wage losses. A worker need never persuade the warehouse to raise its offer for extra search time to matter. She can take a different job. ([9](#austerity-inequality-ref-9))
+
+Johannes Schmieder, Till von Wachter and Stefan Bender used German age thresholds and found lower reemployment wages after extensions. Their analysis attributes much of the decline to worse offers after a longer spell without work. The lowest wage a worker would accept and the best wage a firm is willing to offer can move in opposite directions. A vacancy disappears, a skill grows rusty or employers become wary of a long gap. The German result alone cannot tell us which of these occurred in any one case. ([10](#austerity-inequality-ref-10))
+
+These comparisons rely on other determinants of pay changing smoothly with age at the relevant cutoff. A pension rule changing on the same birthday would deserve particular scrutiny. Both studies examine extensions. Reversing the sign of either estimate would be a poor way to predict the effect of British cuts during a downturn. Neither wage estimate answers the question about guaranteed hours. ([9](#austerity-inequality-ref-9), [10](#austerity-inequality-ref-10))
+
+### A year of earnings and refusals
+
+A worker-run placement service could combine a cash reserve with introductions to employers before skills go stale. That addresses both forces. The Austrian result challenges anyone who thinks urgent need always improves a search. The German result challenges a union promising better jobs merely by financing more time away.
+
+Follow everyone near a British eligibility cutoff for a year, including people who never find work. Record offers refused, guaranteed and actual hours, travel costs, pay and repeated layoffs. If faster starts yield equally stable jobs and higher annual take-home income, the cost of waiting deserves more weight. If similar workers take worse terms and firms keep more of the value produced, a rise in employment can conceal a transfer of bargaining power.
 
 ### Compare two studies
 
@@ -1755,6 +1951,26 @@ Samostatná pracovní studie Balla a spoluautorů pro MMF uvádí při konsolida
 Libertarián může namítnout, že dotace zaměstnavateli či překážka v podobě povinné licence chrání zavedené firmy na účet pracovníků. Zrušme dotaci, umožněme vstup novým firmám a zachovejme skladnici možnost počkat. Mises upozorňuje na dlouhodobější riziko. Pokud alternativní daň zabrání investici do zařízení, budoucí pracovní místa ze srovnání vypadnou dřív, než je kdokoli uvidí. Věrohodná odpověď musí určit, které investice by odpadly a kdo by pravděpodobně nabíral zaměstnance. ([8](#austerity-inequality-ref-8))
 
 Srovnejme podobná pracoviště, jejichž zaměstnancům se různě změnil nárok na dávky. Sledujme odmítnuté směny ohlášené na poslední chvíli, mzdu v novém místě a dobu hledání práce. Přibývá-li dosažitelných nabídek a zlepšují-li se podmínky i při nižších dávkách, výklad založený na vynucování kázně ztrácí sílu. Pokud rodiny přicházejí o možnost odmítnout nabídku, zatímco chráněným firmám dotace zůstanou, menší veřejný rozpočet sotva dokládá větší svobodu.
+
+### Mzda v nové smlouvě
+
+Pracovnice skladu si může vybrat mezi okamžitým nástupem za 12 liber na hodinu se zárukou dvaceti hodin týdně a šancí získat za čtyři týdny místo za 14 liber na třicet hodin týdně. První nabídka jí zaručuje 240 liber týdně. Druhá by jí zajistila 420 liber, pokud místo dostane. Za první čtyři týdny by si přitom v první práci vydělala už 960 liber před zdaněním. S úsporami na pouhé tři týdny možná přijme první práci i při výborné vyhlídce na druhou. Zaměstnavatel, který ví, kdy místním uchazečům končí podpora, tomu může přizpůsobit nábor.
+
+Z Kaleckého úvahy plyne ověřitelný důsledek. Po škrtech může vzrůst zaměstnanost a zároveň se zmenšit možnost pracujících rozhodovat o vlastním čase. Pro dosavadní zaměstnance skladu může být těžší trvat na minimálním počtu směn, když za ně firma dokáže sehnat levnější náhradu. Chceme-li doložit zisk pro majitele, zjistěme, zda hodinové náklady práce klesly vzhledem k hodnotě toho, co pracovníci za hodinu vytvoří. Stejné údaje ve mzdové evidenci by mohla mít i firma, která ve větším počtu přijímá začátečníky s nižší produktivitou. ([1](#austerity-inequality-ref-1), [2](#austerity-inequality-ref-2))
+
+### Kdy se vyplatí počkat
+
+Arash Nekoei a Andrea Weberová využili rakouské věkové hranice, od níž nárok na podporu v nezaměstnanosti trval déle. U lidí blízko hranice zjistili na straně s delším nárokem vyšší mzdy po návratu do práce. Uchazeči častěji nacházeli práci u lépe platících firem a jejich mzdové ztráty byly menší. Aby pracovnice skladu získala díky času navíc, nemusí sklad přesvědčit, aby nabídku zvýšil. Může prostě nastoupit jinam. ([9](#austerity-inequality-ref-9))
+
+Johannes Schmieder, Till von Wachter a Stefan Bender využili německých věkových hranic a po prodloužení podpory zjistili v novém zaměstnání nižší mzdy. Velkou část poklesu připisují horším nabídkám po delší době bez práce. Nejnižší mzda, kterou by pracovník přijal, a nejvyšší mzda, kterou je firma ochotna nabídnout, se mohou vyvíjet opačně. Volné místo zmizí, dovednost se vytratí nebo se zaměstnavatelé začnou obávat dlouhé mezery v životopisu. Z německého výsledku samotného nepoznáme, co se stalo v jednotlivém případě. ([10](#austerity-inequality-ref-10))
+
+Obě srovnání předpokládají, že se ostatní vlivy na mzdu s věkem mění plynule i kolem rozhodné hranice. Zvláštní pozornost by si zasloužila změna důchodových podmínek od stejných narozenin. Obě studie zkoumají prodloužení podpory. Pouhým obrácením znaménka u jednoho či druhého odhadu účinek britských škrtů za hospodářského poklesu spolehlivě nepředpovíme. Ani jeden odhad mezd neodpovídá na otázku zaručených hodin. ([9](#austerity-inequality-ref-9), [10](#austerity-inequality-ref-10))
+
+### Rok výdělků a odmítnutých nabídek
+
+Zprostředkovatelna práce spravovaná samotnými pracovníky by mohla spojit peněžní rezervu se zajištěním kontaktů na zaměstnavatele dřív, než lidé vyjdou ze cviku. Řešila by tak oba problémy. Rakouský výsledek zpochybňuje představu, že tíseň hledání práce vždy prospívá. Německý výsledek zase ukazuje, že ani odbory nemohou zaručit lepší místa pouhým financováním delší přestávky.
+
+Sledujme po celý rok všechny lidi poblíž britské hranice nároku včetně těch, kteří práci nenajdou. Zaznamenejme odmítnuté nabídky, zaručené i skutečně odpracované hodiny, náklady na cestování, mzdu a opakovaná propuštění. Pokud si lidé při rychlejším nástupu najdou stejně stálá místa a za rok si odnesou víc čistého, zaslouží náklady čekání větší váhu. Jestliže podobní pracovníci přijmou horší podmínky a firmám zůstane víc z vytvořené hodnoty, může růst zaměstnanosti skrývat přesun vyjednávací síly.
 
 ### Porovnat dvě studie
 
@@ -1829,6 +2045,18 @@ IMF Working Paper 13/151. Summary for 1978–2009 on wage income shares and long
 **8.** Ludwig von Mises (1949). [Human Action, Chapter XXXII, §3. Confiscatory Taxation](<https://mises.org/online-book/human-action/chapter-xxxii-confiscation-and-redistribution/3-confiscatory-taxation>)
 
 Mises asks how taxes that slow capital accumulation affect productivity. Whether a specific tax does so requires evidence. / Mises se ptá, jak daně zpomalující akumulaci kapitálu působí na produktivitu. U konkrétní daně je třeba podobný účinek doložit.
+
+<a id="austerity-inequality-ref-9"></a>
+
+**9.** Arash Nekoei and Andrea Weber (2017). [Does Extending Unemployment Benefits Improve Job Quality?](<https://www.aeaweb.org/articles?id=10.1257/aer.20150528>)
+
+American Economic Review 107(2), 527–561. Publisher abstract on Austria’s age cutoff, firm quality and wages after unemployment. / American Economic Review 107(2), 527–561. Abstrakt u vydavatele o rakouské věkové hranici, kvalitě firem a mzdách po nezaměstnanosti.
+
+<a id="austerity-inequality-ref-10"></a>
+
+**10.** Johannes F. Schmieder, Till von Wachter and Stefan Bender (2016). [The Effect of Unemployment Benefits and Nonemployment Durations on Wages](<https://www.aeaweb.org/articles?id=10.1257/aer.20141566>)
+
+American Economic Review 106(3), 739–777. Publisher abstract on German eligibility thresholds, wage offers and time without employment. / American Economic Review 106(3), 739–777. Abstrakt u vydavatele o německých hranicích nároku na podporu, nabízených mzdách a době bez zaměstnání.
 
 [Contents · Obsah](#index)
 

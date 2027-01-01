@@ -58,6 +58,26 @@ sources:
     year: "2020"
     url: "https://doi.org/10.1017/S0022050719000780"
     note: "The Journal of Economic History 80(2), pp. 417–456. Abstract on connected buyers, underpricing and campaign finance after democratization."
+  - author: "Chile, Ministerio del Trabajo y Previsión Social"
+    title: "Decreto Ley 2758. Establece normas sobre negociación colectiva"
+    year: "1979"
+    url: "https://nuevo.leychile.cl/servicios/Consulta/Exportar?exportar_con_notas_al_pie=True&exportar_con_notas_bcn=True&exportar_con_notas_originales=True&exportar_formato=pdf&hddResultadoExportar=6993.1979-07-06.0.0%23&nombrearchivo=Decreto-Ley+2758_06-JUL-1979&radioExportar=Normas"
+    note: "Biblioteca del Congreso Nacional de Chile. Original text published on 6 July, fourth recital and articles 4 and 7. The library distinguishes this text from later legislation."
+  - author: "Pablo Pérez Ahumada"
+    title: "Why Is It So Difficult to Reform Collective Labour Law? Associational Power and Policy Continuity in Chile in Comparative Perspective"
+    year: "2021"
+    url: "https://pperezahumada.com/wp-content/uploads/2026/09/2021_perezahumada_jlas.pdf"
+    note: "Journal of Latin American Studies 53, pp. 81–105. See pp. 88–89 on sources and pp. 91 and 95 on the fate of proposals for wider bargaining."
+  - author: "Oscar Landerretche, Nicolás Lillo and Esteban Puentes"
+    title: "The Union Effect on Wages in Chile: A Two-Stage Approach Using Panel Data"
+    year: "2013"
+    url: "https://openalex.org/W1539502439"
+    note: "LABOUR 27(2), pp. 164–191. Published abstract via OpenAlex, DOI 10.1111/labr.12011. The range refers to the authors’ estimates of membership effects."
+  - author: "Santiago Rosselot Labella and Raimundo Mac Auliffe Menchaca"
+    title: "Unions and Income Distribution: A Study of the Chilean Case"
+    year: "2015"
+    url: "https://repositorio.uchile.cl/handle/2250/135192"
+    note: "Universidad de Chile, undergraduate thesis, repository abstract. An alternative specification using union history, included as a sensitivity check outside the peer-reviewed evidence."
 ---
 
 Chile offers evidence that import competition improved productivity in some factories. It offers much weaker grounds for claiming that dictatorship was necessary for growth. The history also raises a question for defenders of private property. When officials sell public assets cheaply to political allies, who acquires a legitimate title?
@@ -89,3 +109,25 @@ The share of Chileans below the national poverty line fell from 38.6% in 1990 to
 González, Prem and Urzúa identify some underpriced sales to politically connected buyers. Those firms later cultivated connections under democracy. Consider an anarcho-capitalist proposal to enforce current deeds privately. A buyer able to hire the strongest enforcement agency could lock in the benefit of a political favor. A credible transition needs open sale records, standing for excluded claimants and an appeal independent of the buyer. [10]
 
 Chile’s Rettig Commission documented deaths, disappearances and failures of judicial protection. A higher productivity estimate cannot supply consent for those acts. A consistent defense of free exchange must defend the freedom to oppose a government and contest its transfers of wealth, including when that government lowers tariffs. [3]
+
+## Who sat at the bargaining table?
+
+Return to the more productive shirt factory. Suppose fifty people cut cloth and fifty sew. One company employs the cutters, a contractor employs the machinists. A new pattern saves time for both groups. If either group slows down, the other has to wait. Both want to negotiate a common bonus for each extra batch. Could all four parties agree to discuss it together?
+
+Chile’s Decree Law 2758 of July 1979 gave a reason to keep negotiations inside each firm. Pay could better reflect local productivity. Yet article 4 expressly forbade bargaining with workers from more than one company, whatever procedure they chose. Article 7 excluded union federations and confederations from collective bargaining. Even employers willing to hear a joint proposal faced a legal barrier. [11]
+
+The Marxist objection survives a finding of genuine technical progress. The contractor might lose the next order if its workers demand a share of the saving. The lead firm can solicit competing bids while the two groups of workers cannot bargain together. On this account, the state helped determine who kept the gains from a more productive division of labour.
+
+## Why old rules might affect pay after a change of government
+
+A legal ban can disappear faster than the imbalance it created. By Chile’s 2015–16 reform debate, employers could voluntarily agree to bargaining beyond a single firm. Pablo Pérez Ahumada uses 56 interviews and archival records to reconstruct the dispute over going further. Some legislators wanted smaller workplaces to gain access to wider negotiations. Business groups and right-wing parties opposed proposals to ease bargaining through unions spanning firms. The government dropped those proposals. [12]
+
+That history identifies political obstacles. How much might membership itself be worth? Landerretche, Lillo and Puentes follow individuals over time. Their two-stage model uses earlier union membership to distinguish an effect of belonging from a tendency for certain people to join repeatedly. They estimate a wage advantage of 18–24%, larger among lower earners. [13]
+
+Earlier union jobs might also bring training that raises pay in a new job. A University of Chile thesis using membership history finds a 21% premium that loses statistical significance after allowing for unobserved individual differences. This weaker source illustrates the sensitivity of the comparison. Neither estimate measures the cost of the 1979 ban. [13, 14]
+
+## Apply freedom of contract to both sides
+
+A consistent libertarian should defend the cutters’ right to combine with the machinists. Workers may know more about production bottlenecks than either employer. A joint offer can reveal that knowledge. Extending an agreement by law to a workshop that declined it requires a separate defense. A common rate could price a less productive newcomer out of the market.
+
+Compare plants facing similar tariff cuts and earlier wage trends but different bargaining coverage before the restrictions. Where collective bargaining recovered, did real hourly pay catch up with productivity? Follow displaced workers and closures too. A lasting pay gain without lost employment would strengthen the bargaining explanation. If the gap vanishes after tracing who changed jobs, the case for a large transfer weakens. The original ban still violated willing parties’ freedom to negotiate.

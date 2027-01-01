@@ -33,6 +33,26 @@ sources:
     year: "1997"
     url: https://pmc.ncbi.nlm.nih.gov/articles/PMC1380757/
     note: American Journal of Public Health 87(1), 15–20. Abstract and linked scan on the combined crisis, health surveillance and vulnerable groups.
+  - author: "US Department of the Treasury"
+    title: "Fact Sheet: Treasury and Commerce Announce Regulatory Amendments to the Cuba Sanctions"
+    year: "2015"
+    url: "https://home.treasury.gov/news/press-releases/jl9740"
+    note: "15 January, the provision on cash in advance. Compare the trade commission’s 2016 report in source 3, p. 62 on settlement delays and box 4.6 on Alimport."
+  - author: "Cosimo Avesani"
+    title: "An overview of the embargo against Cuba and its impact on the Island’s agricultural and food sectors"
+    year: "2026"
+    url: "https://doi.org/10.1186/s40066-026-00618-8"
+    note: "Agriculture & Food Security 15, article 27. Table 4 and the following discussion distinguish cereal import dependence from import volumes. See the limitations of comparing periods."
+  - author: "Pavel Vidal"
+    title: "Impact of Sanctions Policy Shifts: A Case Study of the United States and Cuba, 1994–2020"
+    year: "2025"
+    url: "https://ideas.repec.org/a/wly/jintdv/v37y2025i2p540-553.html"
+    note: "Journal of International Development 37(2), pp. 540–553. Published abstract via RePEc on exchange flows, households and government consumption."
+  - author: "Pavel Vidal Alejandro"
+    title: "What Effects Do U.S. Sanctions Have on the Cuban Economy?"
+    year: "2025"
+    url: "https://horizontecubano.law.columbia.edu/news/what-effects-do-us-sanctions-have-cuban-economy"
+    note: "Columbia Law School, Cuba Capacity Building Project, 6 February. The author explains the time-series model and data in table 1. This summarizes the same study as source 8."
 ---
 
 US restrictions made trade harder and more expensive. Cuban rules also limited who could import, hire and start a business. Removing one obstacle can expose the next. Neither side has a convincing percentage breakdown of all the resulting losses.
@@ -66,3 +86,23 @@ Some US grain could displace purchases from other suppliers. Some extra meals co
 ## Put the baker back in the comparison
 
 A libertarian can oppose Washington’s interference with willing buyers and sellers and object just as strongly to Havana deciding who may run a bakery. A serious test would track delivered input prices, new businesses and household food purchases around each change, comparing goods differently exposed to the rule and checking earlier trends. If financing eased but ingredients still failed to arrive, look for a binding local restriction, a currency shortage or transport trouble before drawing conclusions. A better supply of bread under either reform would support that reform. It would leave the merits of an entire capitalist or stateless order open.
+
+## Why might a baker want a state buyer?
+
+Suppose twenty bakeries each need $500 of flour. A foreign bank charges $100 to check and clear each payment, regardless of size. Separate orders cost $2,000 in fees. A single order costs $100. If only one agency can persuade a bank to handle Cuban business at all, its advantage is greater still. A socialist can reasonably fear that dissolving a common buyer during a credit squeeze would leave the smallest bakeries without flour.
+
+The arithmetic also gives a limit. An extra $1,900 in delays, storage or spoilage exhausts the saving. If buyers pool voluntarily, a bakery with an urgent order can pay more for speed. An exclusive buyer can deny that option to reserve scarce currency for school meals. That is a choice about whose needs come first. The fee calculation supplies no answer to it.
+
+## What changed on an actual shipment?
+
+In 2005 Washington interpreted payment in advance to require cash before an eligible shipment left a US port. Many transactions switched to letters of credit from banks in other countries. The US trade commission reports that delays sometimes cost exporters their scheduled departures. In January 2015 the Treasury changed the timing. A ship could leave before the buyer paid, provided payment preceded transfer of title and control. A seller still could not simply offer ordinary US credit on the agricultural sale. [3, 6]
+
+The commission’s 2016 report still identified Alimport as the sole Cuban purchaser of US agricultural products. It supplied ration outlets, hospitals and schools. The timing change therefore left central purchasing in place. That weakens a claim that the earlier deadline alone required exclusivity. Remaining credit restrictions leave the broader claim about financial isolation very much alive. [3]
+
+## Who absorbs the shortage?
+
+Cosimo Avesani reports that Cuban dependence on imported cereals averaged 73.7% in 2000–08 and 94.6% in 2021–24. A rising share need not mean ships brought more food. After 2019 domestic cereal production fell steeply even as agricultural imports declined. Financing shortages can affect both sides when local growers need imported inputs. Domestic decisions, weather and the pandemic also complicate comparisons between these periods. [7]
+
+Pavel Vidal reconstructs trade, travel and remittance flows. His time-series model allows changes in one variable to affect others later. He finds evidence of harm to households and private activity when sanctions tighten. The response of government consumption is statistically uncertain. That distinction cannot establish whether officials shielded politically connected buyers or protected services the poorest families needed. [8, 9]
+
+A libertarian proposal should keep the common buyer available while letting a cooperative challenge its price. When comparable goods regain credit at different dates, follow permission to import, the final delivered cost and missed deliveries to schools. If pooling keeps winning on equal terms, retain it. If equally financed rivals remain barred after delays disappear, the surviving restriction needs a justification beyond the embargo.

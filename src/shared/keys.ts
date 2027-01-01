@@ -236,6 +236,15 @@ export function restorePosition() {
   const state = history.state
   if (state?.praxeum !== session || !state.fromLink) {
     if (location.hash === '#' + destinations.q.id) return showQuestions()
+    // A relay revision may lack the bundled section. In that case open at the top.
+    if (location.hash.endsWith('/review')) {
+      const section = document.querySelector<HTMLElement>('.reader [data-review-start]')
+      if (section) {
+        section.focus({ preventScroll: true })
+        section.scrollIntoView({ block: 'start' })
+        return
+      }
+    }
     window.scrollTo(0, 0)
     return
   }

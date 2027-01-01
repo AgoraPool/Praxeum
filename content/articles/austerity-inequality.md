@@ -48,6 +48,16 @@ sources:
     year: "1949"
     url: "https://mises.org/online-book/human-action/chapter-xxxii-confiscation-and-redistribution/3-confiscatory-taxation"
     note: "Mises asks how taxes that slow capital accumulation affect productivity. Whether a specific tax does so requires evidence."
+  - author: "Arash Nekoei and Andrea Weber"
+    title: "Does Extending Unemployment Benefits Improve Job Quality?"
+    year: "2017"
+    url: https://www.aeaweb.org/articles?id=10.1257/aer.20150528
+    note: "American Economic Review 107(2), 527–561. Publisher abstract on Austria’s age cutoff, firm quality and wages after unemployment."
+  - author: "Johannes F. Schmieder, Till von Wachter and Stefan Bender"
+    title: "The Effect of Unemployment Benefits and Nonemployment Durations on Wages"
+    year: "2016"
+    url: https://www.aeaweb.org/articles?id=10.1257/aer.20141566
+    note: "American Economic Review 106(3), 739–777. Publisher abstract on German eligibility thresholds, wage offers and time without employment."
 ---
 
 Cuts can strengthen an employer’s hand when they leave workers with fewer ways to refuse a bad offer. Cross-country studies find increases in inequality during many deficit reductions. To establish a policy of class discipline, we need evidence about the alternatives available to workers and the decisions made by those choosing the cuts.
@@ -75,3 +85,23 @@ A separate IMF working paper by Ball and colleagues reports falling wage income 
 A libertarian can object that an employer subsidy or a licensing barrier protects incumbents at workers’ expense. Cut the subsidy, open entry and preserve the picker’s ability to wait. Mises adds a longer-run concern. If the alternative tax prevents investment in equipment, future jobs can disappear from the comparison before anyone sees them. A credible version of this reply must identify the displaced investments and the firms likely to hire. [8]
 
 Compare similar workplaces facing different changes in benefit eligibility. Track refusals of short-notice shifts, pay on reemployment and the time it takes to find another job. If viable offers multiply and terms improve despite lower benefits, the discipline mechanism weakens. If families lose room to refuse while protected firms retain subsidies, a smaller public budget is poor evidence of greater freedom.
+
+## The wage on the next contract
+
+Give the warehouse picker a choice between £12 an hour for twenty guaranteed hours starting today and a chance of £14 for thirty hours after four weeks. The first job promises £240 a week. The second would guarantee £420 if she gets it. Four weeks at the first job would already have brought in £960 before tax. With only three weeks of savings she may accept the first job even if she has an excellent chance of getting the second. An employer who knows when local claims expire could schedule recruitment accordingly.
+
+Kalecki’s argument has a testable consequence. A cut could raise employment and still diminish workers’ command over their time. Staff already at the warehouse could find it harder to insist on a minimum number of shifts if the employer can recruit replacements on cheaper terms. To establish a gain for the owner, check whether hourly labor costs fall relative to what those workers produce. A firm hiring more beginners at lower productivity could display the same payroll figures. [1, 2]
+
+## Why waiting sometimes pays
+
+Arash Nekoei and Andrea Weber used an Austrian age threshold at which eligibility for unemployment benefits lasted longer. Comparing workers close to the threshold, they found higher wages on reemployment with the extension. Workers tended to find jobs at better-paying firms and experienced smaller wage losses. A worker need never persuade the warehouse to raise its offer for extra search time to matter. She can take a different job. [9]
+
+Johannes Schmieder, Till von Wachter and Stefan Bender used German age thresholds and found lower reemployment wages after extensions. Their analysis attributes much of the decline to worse offers after a longer spell without work. The lowest wage a worker would accept and the best wage a firm is willing to offer can move in opposite directions. A vacancy disappears, a skill grows rusty or employers become wary of a long gap. The German result alone cannot tell us which of these occurred in any one case. [10]
+
+These comparisons rely on other determinants of pay changing smoothly with age at the relevant cutoff. A pension rule changing on the same birthday would deserve particular scrutiny. Both studies examine extensions. Reversing the sign of either estimate would be a poor way to predict the effect of British cuts during a downturn. Neither wage estimate answers the question about guaranteed hours. [9, 10]
+
+## A year of earnings and refusals
+
+A worker-run placement service could combine a cash reserve with introductions to employers before skills go stale. That addresses both forces. The Austrian result challenges anyone who thinks urgent need always improves a search. The German result challenges a union promising better jobs merely by financing more time away.
+
+Follow everyone near a British eligibility cutoff for a year, including people who never find work. Record offers refused, guaranteed and actual hours, travel costs, pay and repeated layoffs. If faster starts yield equally stable jobs and higher annual take-home income, the cost of waiting deserves more weight. If similar workers take worse terms and firms keep more of the value produced, a rise in employment can conceal a transfer of bargaining power.

@@ -7,10 +7,16 @@ export function reviewRecords(r: Review, c: { record: string; comparison?: { rec
   return c.comparison ? [c.record, c.comparison.record] : [c.record]
 }
 export const rankedReviews = [...reviews].sort((a, b) => priority(b) - priority(a))
+// Preserve shared links and the original audit scores across both research rounds.
+export const latestReview = {
+  id: 'next',
+  label: 'Latest research',
+  includes: (r: Review) => priority(r) === 3,
+}
 export const reviewModes = [
   { id: 'review', label: 'All objections', includes: (_r: Review) => true },
-  { id: 'expanded', label: 'New evidence', includes: (r: Review) => !!r.reply },
-  { id: 'next', label: 'Next to investigate', includes: (r: Review) => priority(r) === 3 },
+  latestReview,
+  { id: 'expanded', label: 'First revisions', includes: (r: Review) => priority(r) === 4 },
   { id: 'follow-up', label: 'Further questions', includes: (r: Review) => priority(r) < 3 },
 ]
 export type ReviewMode = (typeof reviewModes)[number]
@@ -18,7 +24,7 @@ export const impactLabels = ['Further application', 'Important qualification', '
 export const supportLabels = ['Direct test', 'Indirect evidence', 'No relevant test']
 export const rubric = [
   'The audit scores each earlier reading against one specific objection. The first score measures how much the objection could change the conclusion. The second measures the gap in the evidence.',
-  'We added the two scores and expanded every case that scored four. Cases scoring three come next. This editorial ranking measures how well we covered the objection. It leaves the merits of each position open.',
+  'We first expanded the 16 cases that scored four, then all 13 that scored three. Scores describe coverage before either revision. They leave the merits of each position open.',
   'These are reconstructions of arguments. Some findings come from journal abstracts or earlier manuscripts. Open each source to see its scope.',
 ]
 
@@ -26,7 +32,9 @@ export const reviewLabels: Record<string, string> = {
   Counterarguments: 'Protiargumenty',
   'All objections': 'Všechny námitky',
   'New evidence': 'Nové důkazy',
-  'Next to investigate': 'K dalšímu výzkumu',
+  'Latest research': 'Nové rozbory',
+  'First revisions': 'První rozšíření',
+  'Jump to the new section': 'Přejít k nové části',
   'Further questions': 'Další otázky',
   'Debate guide': 'Průvodce debatou',
   'The objection': 'Námitka',
@@ -49,7 +57,7 @@ export const reviewLabels: Record<string, string> = {
   [rubric[0]]:
     'Každý původní rozbor hodnotíme vzhledem k jedné konkrétní námitce. První skóre měří, nakolik by mohla změnit závěr. Druhé měří mezeru v důkazech.',
   [rubric[1]]:
-    'Součet obou skóre určuje pořadí četby. Rozšířili jsme všechny případy se čtyřmi body. Tři body označují další priority výzkumu. Skóre vyjadřuje redakční úsudek o pokrytí otázky, nikoli míru jistoty o správnosti některého stanoviska.',
+    'Nejprve jsme rozšířili 16 případů se čtyřmi body a poté všech 13 se třemi body. Skóre popisuje pokrytí před oběma úpravami. Správnost jednotlivých stanovisek ponechává otevřenou.',
   [rubric[2]]:
     'Argumenty formulujeme vlastními slovy. Některá zjištění vycházejí z abstraktů článků nebo dřívějších rukopisů. Rozsah každého zdroje najdete v jeho záznamu.',
 }

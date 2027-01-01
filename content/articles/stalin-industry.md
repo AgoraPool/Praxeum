@@ -48,6 +48,26 @@ sources:
     year: "1929"
     url: https://www.marxists.org/reference/archive/stalin/works/1929/12/27.htm
     note: "Speech of 27 December, Works, vol. 12, pp. 147–178. The concluding discussion sets out the stated aim of eliminating the kulaks as a class."
+  - author: "Mark Harrison"
+    title: "Resource mobilization for World War II: the U.S.A., U.K., U.S.S.R., and Germany, 1938–1945"
+    year: "1988"
+    url: "https://warwick.ac.uk/fac/soc/economics/staff/mharrison/public/ehr88postprint.pdf"
+    note: "Economic History Review 41(2), pp. 171–192. Author’s manuscript, pp. 8–10, on civilian subcontracting, evacuation and local initiative."
+  - author: "Mark Harrison"
+    title: "The Soviet Defense Industry Complex in World War II"
+    year: "1994"
+    url: "https://warwick.ac.uk/fac/soc/economics/staff/mharrison/public/dfc1994postprint.pdf"
+    note: "In World War II and the Transformation of Business Systems, pp. 237–262. Author’s manuscript, wartime performance and table 3 on p. 22. Read quarterly figures as monthly averages."
+  - author: "Senior military representative Kozyrev"
+    title: "Оперативная сводка по заводу № 183 по состоянию на 20 декабря 1941 г."
+    year: "1941"
+    url: "https://ru.wikisource.org/w/index.php?oldid=4831280"
+    note: "Report signed 21 December, opening lines. Unreviewed Russian Wikisource transcription citing a 2005 book, p. 19, and TsAMO, collection 38, inventory 11355, file 32, folios 235–236. No scan is attached."
+  - author: "Andrei Markevich and Mark Harrison"
+    title: "Quality, Experience, and Monopoly: the Soviet Market for Weapons Under Stalin"
+    year: "2006"
+    url: "https://warwick.ac.uk/fac/soc/economics/staff/mharrison/public/ehr05postprint.pdf"
+    note: "Economic History Review 59(1), pp. 113–142. Author’s manuscript p. 16, table 1 and accompanying account of acceptance and retesting."
 ---
 
 Soviet heavy industry gave the Red Army enormous material strength. Historians disagree about how much the planning system added and what households lost along the way. Even a leading economic defense of rapid industrialization finds little extra growth from collectivizing agriculture. Winning a war cannot tell us which parts of the prewar program were indispensable.
@@ -79,3 +99,23 @@ In an earlier 2013 working paper, the second team expressed the cost of the 1928
 Mark Harrison’s table for 1942 puts Soviet tank production at about 24,400 against Germany’s 6,200. This is impressive evidence that the Soviet economy could deliver weapons after a devastating invasion. The figures measure new production across each country. They tell us little about surviving vehicles at a particular front, trained crews, fuel or repairs. [6]
 
 Harrison also places Allied aid at roughly five percent of Soviet gross national product in 1942. A relatively small addition can matter enormously near a breaking point. His analysis cannot locate that point precisely. Industrial strength, the ability to keep civilians working and coalition support all mattered. A credible case for a less coercive alternative must explain wartime supply too. Soviet victory establishes neither the necessity of forced collectivization nor the ability of a capitalist or stateless alternative to win the same war. [6]
+
+## The insurance hidden in a small order
+
+Suppose one large factory can supply all the bearings a railway needs at the lowest price. A second workshop could fill the same orders at a premium. A railway manager paid to reduce this year’s costs has a clear choice. A planner worried about losing the first factory might place a small recurring order with the second shop. The extra payment buys practice for a crew, an inspected product and a supplier that knows how to deliver. Each railway would like the others to carry that cost.
+
+That is a substantive socialist objection to evaluating the five-year plans by peacetime consumption alone. In his comparison of four war economies, Mark Harrison identifies widespread Soviet defense subcontracting to civilian plants as a source of reserve capacity. He also credits local initiative. Much of the evacuation proceeded without waiting for permission from Moscow. A central decision to spread orders could make decentralized improvisation more effective when communications broke down. [9]
+
+## When does a factory count as back at work?
+
+The disruption shows up even in national totals. Harrison’s aircraft series averages 2,200 per month in the third quarter of 1941, falls to 1,059 in the fourth and reaches 2,001 in the second quarter of 1942. These figures combine closures, restarts and changes elsewhere. A national rebound cannot date the recovery of an individual factory. [10]
+
+A report attributed to the military inspector at tank factory no. 183 offers a closer look. As of 20 December 1941, it lists 717 machines installed and 435 operating. Eleven vehicles had passed a running test. None had final clearance for shipment. The online transcription lacks a scan and awaits verification against the archive. Its distinctions matter even if a number needs correction. A machine arriving by rail, a working machine and a finished delivery mark three different dates. [11]
+
+Using a factory history preserved in economic archives, Andrei Markevich and Mark Harrison report that only 7% of tanks accepted at that reassembled plant in 1942 were recorded free of defects. By 1945 the share was 49%. A fault need not disable a vehicle. An improvement could reflect experience, inspection standards or a changing mix of work. The series warns against treating every unit as interchangeable. [12]
+
+## Who pays to preserve a second source?
+
+An Austrian reply begins by asking what else those workshops could insure. A second supplier sharing the first supplier’s electricity and transport can fail on the same day. A cooperative of customers could pay competing shops annual fees for independently verified readiness and move orders after poor inspections. Local engineers may know which apparent alternatives share one bottleneck. A ministry can use their knowledge too if its managers can challenge a politically favored project.
+
+The hard case is a benefit shared with millions who never subscribe. Compare plants with similar damage but different prewar orders on days to first usable delivery, subsequent repairs and lost civilian production. If voluntary commitments leave critical gaps, the case for collective finance strengthens. That result would still leave the seizure of farm output in need of a separate defense.

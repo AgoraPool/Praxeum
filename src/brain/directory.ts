@@ -20,6 +20,13 @@ export function entries() {
       body: 'What could change the answer? Explore the questions in order of research priority.',
     },
     {
+      title: 'Latest research',
+      url: '#claims/next',
+      kind: 'Index',
+      tags: '13 priorities Marxist socialist evidence counterarguments latest research priority námitky priority výzkumu nové rozbory',
+      body: 'Counterarguments',
+    },
+    {
       title: 'Socialism & the state',
       url: '#claims',
       kind: 'Index',

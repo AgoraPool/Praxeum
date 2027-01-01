@@ -38,6 +38,31 @@ sources:
     year: "1997"
     url: https://ideas.repec.org/a/cup/ereveh/v1y1997i01p3-25_00.html
     note: European Review of Economic History 1(1), 3–25. Abstract comparing emigration with deaths across counties of different means.
+  - author: "Karl Marx"
+    title: "Capital, Volume I, Chapter 25, Section 5(f) — Ireland"
+    year: "1867"
+    url: https://www.marxists.org/archive/marx/works/1867-c1/ch25.htm#S5f
+    note: "English edition. See the paragraph on holdings before Table A and the discussion of consolidation, pasture and rents after the tables."
+  - author: "House of Commons"
+    title: "Poor Relief (Ireland) Bill"
+    year: "1849"
+    url: https://api.parliament.uk/historic-hansard/commons/1849/jul/09/poor-relief-ireland-bill
+    note: "Hansard, 9 July, vol. 107, cols. 80–82. Grogan’s proposed clause, the distinction between occupation and surrender, and the division."
+  - author: "Cormac Ó Gráda"
+    title: "Ireland’s Great Famine: An Overview"
+    year: "2004"
+    url: https://www.econstor.eu/bitstream/10419/72311/1/474438384.pdf
+    note: "University College Dublin working paper 04/25, pp. 16–17, “A Hierarchy of Suffering”. Evictions, falling rents and landowners’ earlier debts."
+  - author: "Peter M. Solar"
+    title: "Why Ireland Starved and the Big Issues in Pre-Famine Irish Economic History"
+    year: "2015"
+    url: https://ideas.repec.org/a/sae/ieshis/v42y2015i1p62-75.html
+    note: "Irish Economic and Social History 42(1), pp. 62–75. The abstract asks what county comparisons can establish about landownership and British rule."
+  - author: "Tyler Beck Goodspeed"
+    title: "Microcredit and adjustment to environmental shock: Evidence from the Great Famine in Ireland"
+    year: "2016"
+    url: https://ideas.repec.org/a/eee/deveco/v121y2016icp258-277.html
+    note: "Journal of Development Economics 121, pp. 258–277. The abstract compares blight, population and livestock across districts with different access to loan funds."
 ---
 
 British reliance on trade and inadequate relief left people exposed to a lethal gap between harvests. Food exports were real. Counting ships alone misses both the imports that eventually arrived and the rules that kept families from getting food in time.
@@ -69,3 +94,23 @@ Even leaving required resources. Ó Gráda and O’Rourke found more emigrants p
 ## Who buys before the convoy arrives?
 
 An anarcho-capitalist can object to punitive eligibility rules and defend open imports. The harder obligation is to explain how a voluntary relief fund would cope when most local subscribers lose income together. Show reserves held outside the affected region, contracts for emergency deliveries and a way to serve tenants who never paid dues. Judge that proposal and a tax-funded alternative by how quickly food reached households without cash in the worst winter weeks. That comparison would take the strongest criticism of laissez-faire seriously.
+
+## Did leaving a field cancel the lease?
+
+Take two households with equally ruined crops. One occupies a fifth of an acre, the other a third. The second may have the better chance of feeding itself next year while failing the acreage test for food this week. A landlord wanting to combine several small farms can offer to accept immediate surrender. A family that could normally hold out for compensation may now have to sign before supper.
+
+The legal distinction mattered. On 9 July 1849 Sir George Grey told the Commons that occupying more than a quarter acre barred relief. Another member reported a legal opinion that ceasing to occupy the land sufficed even without formally surrendering it. Sir Henry Barron described tenants returning with leases after landlords had begun cultivating the vacated plots. The House voted 97 to 23 against taking up Grogan’s proposal to invalidate tenure on certification of an application. Counting relief applications as completed transfers would erase the very dispute MPs were trying to settle. [8]
+
+## Can a landlord lose income and gain control?
+
+Marx linked the disappearance of small holdings to consolidation and a shift from crops to pasture. A family once able to raise food on its plot might now depend on wages. A larger grazing farm could leave more produce for sale even as fewer people lived on the land. This argument concerns who controlled the recovery, long after the emergency kitchens closed. [7]
+
+Ó Gráda documents widespread evictions alongside a fall in landlords’ rental income of as much as a third during the crisis. Many estates carried heavy debts before the famine. A hard-pressed owner might seek possession to limit losses. The loss of rent cannot acquit an owner who used hunger to break a lease. An eviction alone cannot establish that the owner profited. [9]
+
+## Follow the next tenant
+
+Solar warns that Irish counties shared much of the institutional history whose effects we want to measure. Goodspeed finds another important difference within Ireland. Using relief reports on blight and loan fund records, he finds that badly affected districts with a fund lost relatively fewer residents and accumulated more livestock as a buffer than similarly affected districts without one. A credit cushion could buy time. Fund locations were not randomized, and a district retaining people need not have retained the same tenants. [10, 11]
+
+Match estate maps made before the rule to relief files, rent arrears and the next lease. Compare plots just above and below the cutoff on the same estate before and after 1847. Check for paper subdivisions, deaths and departures. A new jump in uncompensated surrenders followed by combined leases would strengthen the charge. A jump only in recorded nonoccupation would leave it open.
+
+A libertarian relief association could pay for meals without taking an assignment of the lease and finance an independent defense of contested claims. Count how many families kept a viable plot through the next planting. Defending a landlord’s title while ignoring an equally valid tenant claim would beg the central question about whose rights count.

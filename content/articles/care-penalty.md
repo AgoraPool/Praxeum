@@ -33,6 +33,16 @@ sources:
     year: "2005"
     url: https://charleswjohnson.name/essays/libertarian-feminism/
     note: Authors’ essay, especially the end of section 2 and section 6 on social power, coercion and consent.
+  - author: "Thomas Leopold"
+    title: "Gender Differences in the Consequences of Divorce: A Study of Multiple Outcomes"
+    year: "2018"
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC5992251/
+    note: "Demography 55(3), 769–797. Full text, sample definition, Table 2 and Figures 1–2. The author dates divorce by the year of separation."
+  - author: "Gaëlle Aeby, Michelle Cottier, Eric D. Widmer and Bindu Sahdeva"
+    title: "Gender (in)equality in divorce in Switzerland: Lawyers’ formal-egalitarian vs. compensatory interpretations"
+    year: "2024"
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11996061/
+    note: "Journal of Social Welfare and Family Law 46(4), 513–533. Issue dated 2024, published online in 2025. Full text, pension scenario and Figure 1."
 ---
 
 Having children can open a lasting earnings gap even when both parents value the arrangement. The gap alone cannot establish discrimination. The strongest challenge to a voluntary account is whether the caregiver shares control of the income and assets built up during those years.
@@ -62,3 +72,25 @@ Lundberg, Pollak and Wales examined household spending around the late 1970s cha
 Libertarian feminists Long and Johnson take social pressure seriously even where nobody has violated a legal right. For the technicians, one practical response would be equal retirement contributions, savings in each parent’s name and a provision to fund retraining if either leaves the arrangement. Such terms let partners choose unequal hours without giving one person all the protection against a breakup. [5]
 
 Ask what happens when parents can rotate shifts without losing advancement and each controls some savings. If the division persists, both report preferring it and either can reverse it, the case for imposed dependence weakens. If caregivers take the first real chance to change shifts, invoking their earlier choices as proof of preference was too quick.
+
+## The family account on moving day
+
+Return to the two technicians. After ten years they separate and divide their savings equally. The father keeps the experience of leading installations. The mother keeps the responsibility for school pickups four days a week. She can spend her share of the savings on retraining, but then she has less for a rental deposit. He can put down a deposit and present his experience to a new employer on the same day.
+
+Engels’s objection still applies even if both negotiated honestly. During the marriage one person’s unpaid work helped the other acquire an asset that no court can split in two. Whoever expects to lose more on leaving may accept a smaller say over spending while the couple are still together. A study confined to couples who actually separate could miss the people for whom leaving is most expensive. [1]
+
+## How long does the income loss last?
+
+Thomas Leopold followed a West German sample in annual surveys spanning 1984 to 2015. He compared changes within individuals around the year of separation, using three to five years before separation as the reference period. He counted household income after taxes and transfers, including maintenance payments, then adjusted for the number of people sharing it. A household living on one salary can look quite different after it splits into two homes. [6]
+
+In the separation year women lost roughly 40% on this measure. Men gained about 5%. Women recovered some ground, but even several years later their estimated poverty risk exceeded 25%. Meanwhile homeownership fell by over twenty percentage points for both sexes in the medium term. The risk of losing a home can be similar even when incomes move in opposite directions. [6]
+
+The sample includes people without children. A change in who lives with the children also changes how many people share each income. A job loss could help precipitate the separation itself. Treating the entire fall as the price of earlier unpaid care would therefore go beyond this design. [6]
+
+## Should a pension be divided equally?
+
+Gaëlle Aeby and colleagues surveyed 600 Swiss divorce lawyers. One scenario described two computer science graduates. The mother had left paid work to raise two children and would return gradually while retaining day-to-day care. Two answers favoring equal pension shares attracted 43% and 28% respectively. Only 24% chose to give her two thirds to compensate for outdated skills and future gaps in contributions. Each option bundled a division with a justification. These were responses to a hypothetical case with adequate resources, leaving actual settlements and families with little to divide untested. [7]
+
+A libertarian can defend the father’s control over his future work while insisting that an agreed share of current earnings belong to the caregiver immediately. Deposit it in her name before either spouse knows who might leave. Include a separate budget for care after separation. Where one partner cannot secure such terms, an invitation to negotiate offers little protection.
+
+Compare similar couples on either side of a pension reform, starting before the first birth. Follow individual savings, shifts worked, custody, rent arrears and access to retraining. If stronger pension claims change care arrangements even among couples who stay together, bargaining power was at stake long before the move.

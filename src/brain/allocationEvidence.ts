@@ -97,7 +97,7 @@ export const allocationEvidence: Evidence[] = [
     "kind": "Historical study",
     "author": "Xavier Giroud and Holger M. Mueller",
     "year": "2015",
-    "url": "https://doi.org/10.1111/jofi.12254",
+    "url": "https://www.columbia.edu/~xg2285/CL.pdf",
     "locator": "Pages 1768–1770, travel times and financially constrained firms",
     "finding": "In financially constrained firms a plant made more accessible to headquarters gained about $186,000 in investment. Other plants together lost about $179,000. Firm productivity improved.",
     "limit": "The authors find no comparable spillover in unconstrained firms. They study US plants within a market economy, without estimating the effect of replacing external markets.",

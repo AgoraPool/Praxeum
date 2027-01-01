@@ -38,6 +38,21 @@ sources:
     year: "2022"
     url: https://ideas.repec.org/a/bla/ehsrev/v75y2022i2p530-560.html
     note: Economic History Review 75(2), 530–560. Abstract on reconstructed family incomes, household structure and dependence on children’s earnings.
+  - author: "Kaushik Basu and Pham Hoang Van"
+    title: "The Economics of Child Labor"
+    year: "1998"
+    url: https://ideas.repec.org/a/aea/aecrev/v88y1998i3p412-27.html
+    note: "American Economic Review 88(3), 412–427. Abstract on subsistence, substitution and two possible labor market equilibria. The two valleys are illustrative."
+  - author: "Charles Diamond and Tammy Fayed"
+    title: "Evidence on substitutability of adult and child labour"
+    year: "1998"
+    url: https://ideas.repec.org/a/taf/jdevst/v34y1998i3p62-70.html
+    note: "Journal of Development Studies 34(3), 62–70. Published abstract on an estimated production function for Egypt and simulations of adult employment."
+  - author: "Prashant Bharadwaj, Leah K. Lakdawala and Nicholas Li"
+    title: "Perverse Consequences of Well Intentioned Regulation: Evidence from India’s Child Labor Ban"
+    year: "2020"
+    url: https://ideas.repec.org/a/oup/jeurec/v18y2020i3p1158-1195..html
+    note: "Journal of the European Economic Association 18(3), 1158–1195. Abstract on the comparison by siblings’ ages and child wages relative to adults’."
 ---
 
 Rising adult productivity made it easier to replace children in some industries. Legal restrictions still mattered where firms wanted to keep hiring them. A fair assessment follows the children who left, including those whose earnings had kept a sibling in school.
@@ -71,3 +86,23 @@ That constraint could persist even as average incomes rose. Horrell, Humphries a
 An anarcho-capitalist might propose a school stipend, an independent child advocate and insurers refusing coverage for hazardous jobs. The difficult case is a mill willing to operate uninsured and a parent unwilling to complain. Who can investigate, remove the child from immediate danger and replace the lost income without the permission of either adult?
 
 Compare districts introducing inspections alone with similar districts adding family support. Check prior trends, injuries, attendance and hidden work by siblings. If inspections protect children even where incomes barely change, attributing progress entirely to prosperity fails. If the danger moves into kitchens and workshops, a clean factory register is a poor measure of success.
+
+## Can one family change the wage the next family earns?
+
+Imagine two valleys where a household needs ten coins a day for food and rent. Each family has one adult who can work. In the first valley that adult earns eight and a child earns two. A parent withdrawing a child alone loses two coins, with almost no effect on a mill’s wage offer. Suppose that if all children left together, competition for adult workers would raise their daily pay to eleven. Every household with an employed adult could then afford to keep a child in school. The family still needs ten coins a day during the transition.
+
+Kaushik Basu and Pham Hoang Van show how two such outcomes can sustain themselves when families send children to work out of necessity and employers can substitute adults for children. The jump from eight to eleven is an assumption in our example. Their model explains why families who care deeply about schooling might still need to coordinate. A labor movement has a reason to demand a common rule even when no individual parent could afford to act first. [7]
+
+## Do adults take over the same tasks?
+
+In the second valley children carry supplies to skilled weavers. If the looms stand idle when the runners leave, the mill may cut weavers’ hours. Adults able to carry supplies can gain work while weavers lose income. A single average wage could hide both changes.
+
+Charles Diamond and Tammy Fayed fitted a model of production to Egyptian data. Their estimates suggest that women’s labor could substitute for children’s, while men’s labor complemented it. Their simulations gave inconclusive results for adult employment under a ban. These relationships can reflect which tasks men and women happened to perform. They give no reason to assume the same division in a different industry. [8]
+
+India’s 1986 law restricted child labor in selected activities. Prashant Bharadwaj, Leah Lakdawala and Nicholas Li compared employment changes for children of the same age whose siblings fell on different sides of the legal age limit. They found a relative rise in child work and a fall in children’s wages relative to adults’. The rise was larger in poorer families and places where targeted industries mattered more. A family struggling to secure ten coins might supply more child labor if each hour now earned less. [9]
+
+## Who covers the missing two coins?
+
+A relative wage is a ratio. A child earning one coin while an adult still earns eight produces the same ratio as a child earning two while an adult earns sixteen. Only the second adult can cover the family budget alone. The Indian comparison cannot decide how a comprehensive, enforced rule would change adult earnings in the first valley. [9]
+
+A union could negotiate an adult hiring agreement while a school fund guarantees the missing two coins. A rival mill can undercut that agreement by hiring children. Compare districts with similar machinery and orders as inspections or funded agreements reach them. Track adult hours and pay even in households without children, alongside hidden work and school attendance. If only broad enforcement lifts adult earnings enough to sustain school attendance, voluntary coordination has failed a demanding test. Where adult jobs disappear, protecting a child from dangerous work still requires a plan for dinner.

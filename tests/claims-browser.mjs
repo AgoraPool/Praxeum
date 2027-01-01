@@ -11,7 +11,7 @@ import {
 import { evidence } from '../src/brain/data.ts'
 import { translateCzech } from '../src/translation/czech.ts'
 import { articles } from './repository.mjs'
-import { reviewById, rankedReviews, reviewModes } from '../src/brain/review.ts'
+import { reviewById, rankedReviews, reviewModes, latestReview } from '../src/brain/review.ts'
 
 const browser = await chromium.launch({
   executablePath: process.env.CHROMIUM || '/usr/bin/chromium',
@@ -138,6 +138,18 @@ try {
         }
       }
       await fits('audit ' + r.id)
+      if (latestReview.includes(r)) {
+        const jump = page.locator('#claim-detail [href="#read/' + r.id + '/review"]')
+        assert.equal((await jump.textContent()).trim(), tr('Jump to the new section'))
+        await jump.click()
+        await page.waitForSelector('.reader [data-review-start] h2')
+        assert.equal(await page.textContent('.reader [data-review-start] h2'), tr(r.section), r.id)
+        await page.waitForFunction(() => {
+          const top = document.querySelector('[data-review-start]')?.getBoundingClientRect().top
+          return top >= -1 && top < 120
+        })
+        await fits('new section ' + r.id)
+      }
     }
     console.log(
       lang,

@@ -38,6 +38,21 @@ sources:
     year: "1909"
     url: https://www.mkgandhi.org/hindswaraj/chap19_machinery.php
     note: "Chapter 19, Machinery, in English. Gandhi challenges both imports from Manchester and working conditions in Bombay mills."
+  - author: "Om Prakash"
+    title: "From Negotiation to Coercion: Textile Manufacturing in India in the Eighteenth Century"
+    year: "2007"
+    url: https://www.cambridge.org/core/journals/modern-asian-studies/article/from-negotiation-to-coercion-textile-manufacturing-in-india-in-the-eighteenth-century/9ECA84ADA531FC112E225221E773267D
+    note: "Modern Asian Studies 41(6), pp. 1331–1368. The abstract distinguishes changes in the terms of procurement from changes in output, especially in Bengal."
+  - author: "Rachel Kranton and Anand V. Swamy"
+    title: "Contracts, Hold-Up, and Exports: Textiles and Opium in Colonial India"
+    year: "2008"
+    url: https://www.aeaweb.org/articles?id=10.1257/aer.98.3.967
+    note: "American Economic Review 98(3), pp. 967–989. The abstract describes the model of delivery and payment risks for exporters and producers."
+  - author: "Om Prakash"
+    title: "From market-determined to coercion-based: Textile manufacturing in eighteenth century Bengal"
+    year: "c. 2006"
+    url: https://www.lse.ac.uk/Economic-History/Assets/Documents/Research/GEHN/GEHNConferences/conf8/PUNEPrakash.pdf
+    note: "LSE conference paper, pp. 6 and 11–15. See the use of advances, the 1767 investigation and Samram’s report on Khattorah on p. 15."
 ---
 
 Britain displaced Indian cotton textiles in export markets and at home. Many Indian households lost work, especially in hand spinning. Britain also restricted market access and constrained Indian tariff policy. Yet some competitive losses began before Lancashire’s mechanized mills could explain them. And Indian mill production could rise while work at home disappeared.
@@ -65,3 +80,23 @@ Stephen Broadberry and Bishnupriya Gupta explain how Britain overcame a wage dis
 Britain had restricted sales of Indian cottons at home through legislation in the early eighteenth century. Later, colonial India lacked comparable freedom to set protective duties. A defense of voluntary trade has to reckon with both decisions. To isolate their cost, compare similar grades of cloth facing different legal restrictions and track prices received by weavers after freight, taxes and changes in yarn costs. A falling export share alone cannot price the loss of political choice. [3]
 
 Gandhi pressed a harder objection. He worried about labor in Bombay mills even if they took business from Manchester. Replacing a British owner with an Indian one could preserve output while depriving women of earnings they controlled at home. An anarcho-capitalist defense of the buyer’s freedom to choose cheap cloth owes the spinner the same freedom to organize, seek competing buyers and challenge coercive contracts. Whether she could actually do so is a question for local records. [6]
+
+## An advance that buys a year at the loom
+
+Suppose a merchant offers a weaver four rupees now and six on delivery. The first four pay for yarn and food while the family works. A rival offers twelve on delivery with nothing up front. If borrowing four elsewhere costs three in interest, the rival offer is worth nine rupees after interest, against ten under the first, before production costs. The difference in cloth prices alone can make a valuable service look like exploitation.
+
+Now suppose a group of weavers can lend the four for one rupee in interest. The rival offer is worth eleven. If the first merchant can compel the family to accept enough advances to cover a year’s production, the group can have money ready and still find nobody free to trade. The Marxist charge gains force precisely where cheaper finance or a better buyer exists and the authority behind the contract keeps them out.
+
+## What the Dutch investigators heard
+
+Om Prakash traces a shift in Bengal after the English East India Company gained political power following the battle of Plassey in 1757. Advances had long financed production. In his account, the company’s new power let it press merchants and artisans into supplying it on terms they could previously negotiate. A loom can run at full capacity while a growing share of the return goes to the buyer. This distinction matters even if estimates of output show little decline. [7, 9]
+
+In a 1767 inquiry involving three European companies, Samram, an intermediary for the Dutch, reported that roughly 400 weavers at Khattorah had to work exclusively for the English. Cloth commissioned by the French had reportedly been cut from looms and weavers punished physically and financially. Other informants described advances covering a year’s capacity. The Dutch wanted access to these same suppliers. Their incentive to document obstruction also gives us reason to check their accounts against payments and deliveries. [9]
+
+## Which promises could either side enforce?
+
+Kranton and Swamy model a difficulty on each side. Once a buyer advances cash, the producer might deliver to someone else. Once the weaver has made cloth to order, the buyer or its agent might withhold payment. Protection against the first risk can worsen the second if it leaves a weaver with one customer and no effective appeal. The model identifies the conflict. It cannot price a particular act of coercion. [8]
+
+A libertarian can defend recovery of a freely accepted advance while rejecting a claim to the next year of a person’s work. Put that distinction to a test. Compare the same grade of cloth in districts where rival buyers lost access at different dates. Deduct yarn, finance charges, rejected pieces and fines. Check whether a weaver who repaid the balance could take a new order elsewhere.
+
+A fall in net receipts confined to newly closed districts despite similar grain prices would support extraction. Similar losses where customers still competed would give more weight to rising production costs. Either result would leave a further question about how many households lost work when machine-made imports arrived decades later.

@@ -38,6 +38,21 @@ sources:
     year: "2013"
     url: "https://www.aeaweb.org/articles?id=10.1257/aer.103.3.117"
     note: "American Economic Review 103(3), pp. 117–120. The published abstract relates planned consolidation to errors in growth forecasts."
+  - author: "Antoine Goujard"
+    title: "Cross-Country Spillovers from Fiscal Consolidations"
+    year: "2017"
+    url: "https://doi.org/10.1111/1475-5890.12096"
+    note: "The published abstract separates domestic spending decisions from fiscal shocks in export markets. Compare downturns with other periods and currency unions with other partners."
+  - author: "Christopher L. House, Christian Proebsting and Linda L. Tesar"
+    title: "Austerity in the aftermath of the great recession"
+    year: "2020"
+    url: "https://infoscience.epfl.ch/bitstreams/1afc44c5-6828-4d32-bfc2-ca27b7fcb7b3/download"
+    note: "The EPFL manuscript, pp. 20 and 38, Figure 7, changes spending in other countries. Figure 9, p. 40, compares debt ratios. Journal DOI 10.1016/j.jmoneco.2019.05.004."
+  - author: "Michał Kalecki"
+    title: "Political Aspects of Full Employment"
+    year: "1943"
+    url: "https://mronline.org/2010/05/22/political-aspects-of-full-employment/"
+    note: "Section II, paragraph 4. Kalecki explains why the desire to discipline labor can conflict with the profits from full employment. The trade example here extends that argument."
 ---
 
 A credible plan to reduce borrowing can encourage private investment. Historical evidence also shows that deficit cuts can depress demand, particularly when businesses have few reasons to expand. A plan that loses less output than a tax increase may still deepen a slump.
@@ -67,3 +82,23 @@ A boom can improve the budget automatically as tax receipts rise. Guajardo, Leig
 Alesina, Favero and Giavazzi simulate multiyear plans from 16 OECD countries. Spending-based plans cost less output than tax-based ones, especially when changes lasted. They point to business confidence and investment. This comparison covers whole packages over time. It need not give the same ranking as an immediate comparison between cutting a particular investment and raising VAT. [5]
 
 For a libertarian proposal, specify which obligations end and who takes over useful assets. Then track private orders, worker earnings and borrowing costs against a feasible slower adjustment. If comparable firms keep postponing investment while released crews remain idle, the immediate confidence argument fails. A separate argument about the right to tax cannot put those workers back on the payroll.
+
+## Can all the depots win foreign orders?
+
+The ministry cancels a contract. A rail equipment maker in Brno can try selling to Vienna. Its Austrian competitor has the same plan in reverse. Suppose each country initially exports 100 to the other. After spending cuts, Czech buyers import 80 and Austrian buyers import 90. Czech net exports improve by ten even as Czech exporters lose ten in sales. Austria’s balance deteriorates by ten. The accounts balance exactly. Neither factory has more customers.
+
+A socialist critic can accept that one country might cut costs and win market share. When every government pushes for wage restraint, the same policy erodes customers’ incomes across borders. Firms that sell locally lose demand while an exporter can still gain against rivals outside the group. Kalecki gives employers a possible reason to tolerate even a fall in sales. Insecure workers may be less willing to challenge authority at work. Evidence that exports fell cannot tell us whether anyone sought that political outcome. [2, 9]
+
+## How much trouble travels through trade?
+
+Antoine Goujard measures fiscal shocks in export markets. He finds that consolidation abroad slows growth and lowers employment at home, with more damage to growth when buyers abroad are already in a downturn. Membership in a common currency area magnifies the initial effect in his results. That additional difference fades over the medium term. A common credit shock remains a serious rival explanation whenever the same banks finance both sides of the border. [7]
+
+House, Proebsting and Tesar measure austerity as government purchases falling short of forecasts. In 2010–14 greater shortfalls went with lower GDP but higher net exports. In their model of 29 economies they can ask what happens to Greece when other European governments together buy an extra 1% of European GDP each year while Greek purchases stay fixed. [8]
+
+With euro interest rates stuck at the lower bound, average Greek GDP rises about 0.8% relative to the baseline. When monetary policy tightens in response, Greek GDP falls almost 1.5% below baseline. The rate response outweighs the new export orders. This is a simulated spending increase. Reversing its sign is a poor shortcut for forecasting a cut during a debt panic. The authors’ debt simulations also distinguish Greece, where domestic austerity raises the debt ratio, from Ireland, where it lowers it. [8]
+
+## What could replace a simultaneous cut?
+
+No country can count on every trading partner running a deficit forever. Yet households can buy more from one another, private investment can expand and countries outside the group can absorb exports. The accounting constraint limits simultaneous gains in net exports. It places no such ceiling on gains from exchange. A credible market response should identify who can finance the new orders before suppliers dismiss trained crews.
+
+Compare simultaneous cuts with staggered project cancellations and voluntary extensions of debt maturities. Hold the present value of promised payments fixed, then price the risk that waiting increases default. Match firms borrowing from the same bank by industry and use their customer shares before the cuts to predict exposure. If sales and hours fall particularly at firms serving countries that cut first, the trade channel gains support. If losses instead follow the lender across unrelated markets, investigate credit first.

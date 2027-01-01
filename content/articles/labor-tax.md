@@ -38,6 +38,21 @@ sources:
     year: "2009"
     url: https://www.aeaweb.org/articles?id=10.1257/app.1.2.176
     note: "American Economic Journal: Applied Economics 1(2), pp. 176–215. Abstract on spatial comparisons and persistent regional investment."
+  - author: "Marco Gonzalez-Navarro and Climent Quintana-Domeque"
+    title: "Paving Streets for the Poor: Experimental Analysis of Infrastructure Effects"
+    year: "2016"
+    url: https://ideas.repec.org/a/tpr/restat/v98y2016i2p254-267.html
+    note: "Review of Economics and Statistics 98(2), pp. 254–267. Published abstract on random assignment and the value of paving reflected in property prices."
+  - author: "Remi Jedwab and Alexander Moradi"
+    title: "The Permanent Effects of Transportation Revolutions in Poor Countries: Evidence from Africa"
+    year: "2016"
+    url: https://ideas.repec.org/a/tpr/restat/v98y2016i2p268-284.html
+    note: "Review of Economics and Statistics 98(2), pp. 268–284. The abstract follows African railways and cities through construction and subsequent rail decline."
+  - author: "Marco Gonzalez-Navarro and Climent Quintana-Domeque"
+    title: "Paving Streets for the Poor: Experimental Analysis of Infrastructure Effects"
+    year: "2015"
+    url: https://ora.ox.ac.uk/objects/uuid:01400fba-e2c8-42f4-902a-081fc4fa460d/files/sng451j03z
+    note: "Oxford discussion paper 757, pp. 5–6 and 17–18, Table 5 on p. 36. This version supplies the project counts and the separate estimates for assignment and completed paving."
 ---
 
 Villagers paid in time, food and work left undone. French colonial budgets often missed much of that contribution. Some infrastructure brought lasting gains. To decide whether compulsory labor benefited the people who supplied it, we need to follow both the road and the costs back to particular households.
@@ -67,3 +82,25 @@ Elise Huillery compares areas receiving different levels of early colonial inves
 Compare a road to an export depot with a bridge to the nearest clinic. Ask residents which they would fund with the same number of paid days. A libertarian alternative might combine subscriptions from traders with pledges refunded if the bridge falls short of its funding target. Its advocates should count failed campaigns and years without maintenance.
 
 If comparable communities repeatedly failed to finance a valuable crossing despite broad support, the voluntary proposal would need revision. If collectors chose freight routes against local wishes and requisitioned workers at harvest, a growing road network would tell us very little about consent or even local prosperity.
+
+## The first rent payment after the road opens
+
+Suppose a family gives eight days to build a road. Missing work on its rented plot costs the family 24 francs in lost harvest. Better access to a market then saves it 15 francs a year in cartage. With a fixed lease for three more years, the family could save 45 francs and come out 21 ahead over that period. Ignore interest and assume harvests recover after the first year.
+
+Now let the lease expire just as the road opens. Another farmer offers 12 francs more in annual rent because he too can use the road. To stay, the original family matches the bid. It keeps three francs a year of the savings and ends those three years 15 francs behind. The landlord collects 36 francs more. No conspiracy is necessary. Competition for plots can transfer most of the benefit to someone who supplied no labor.
+
+This is the strongest version of the double payment objection. The labor levy was compulsory. The second payment can arise in an ordinary auction for access to improved land. To apply the example to a village, first establish whether the workers actually rented, owned, or held customary use rights that protected them against eviction or rent increases.
+
+## An experiment that followed the rents
+
+In Acayucan, Mexico, researchers randomly selected 28 of 56 eligible street projects for paving. By February 2009, crews had completed 17 of those 28. Assignment gives a fairer comparison than simply picking finished streets, which tended to be closer to the center. The published study puts the gain reflected in property values at roughly the cost of construction. [7, 9]
+
+The authors’ 2015 paper also reports rents. In Table 5 the estimated effect of assignment is 0.18 log points. Using assignment to estimate the effect of getting paved gives 0.31 log points, about 36% higher rent. The second estimate depends on assignment affecting rents through paving, a concern if landlords raise rents the moment crews arrive. Only 56 rental observations enter this calculation. A house can also change occupants between surveys. [9]
+
+## What would settle the colonial case?
+
+The Mexican experiment shows how a street improvement can reach a landlord’s pocket. It supplies no rent estimate for French West Africa. Jedwab and Moradi follow railways and cities in Ghana and elsewhere in Africa for over a century. Economic activity remained concentrated along former routes even as rail service declined. That persistence makes the timing of lease renewal worth investigating. The city data cannot identify which workers stayed to share the gains. [7, 8, 9]
+
+Match work rolls to preexisting leases along completed and postponed routes. Compare rents at renewal, freight bills, sale prices and displacement. Follow families who moved. Where workers held secure rights and kept the savings, the double payment claim weakens. Higher land prices alone cannot settle it.
+
+A voluntary road association could seek pledges from owners before construction and offer workers wages or enforceable rent credits. An owner who can wait for neighbors to pay may refuse. Count stalled projects alongside completed ones, and ask who honors the credit if the land is sold.

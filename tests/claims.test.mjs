@@ -4,7 +4,13 @@ import { claimReport } from '../scripts/claim-report.mjs'
 import { costReport } from '../scripts/cost-report.mjs'
 import { reviewReport } from '../scripts/review-report.mjs'
 import { reviews } from '../src/brain/reviewData.ts'
-import { priority, rankedReviews, reviewModes, reviewLabels } from '../src/brain/review.ts'
+import {
+  priority,
+  rankedReviews,
+  reviewModes,
+  reviewLabels,
+  latestReview,
+} from '../src/brain/review.ts'
 import assert from 'node:assert/strict'
 import { articles } from './repository.mjs'
 import {
@@ -29,7 +35,7 @@ test('one bilingual counterargument per debate with explicit and reproducible re
   assert.equal(new Set(reviews.map((r) => r.title)).size, reviews.length)
   assert.deepEqual(
     reviewModes.map((m) => reviews.filter(m.includes).length),
-    [56, 16, 13, 27],
+    [56, 13, 16, 27],
   )
   assert.deepEqual(
     rankedReviews.map(priority),
@@ -45,16 +51,20 @@ test('one bilingual counterargument per debate with explicit and reproducible re
     assert.ok(targets.has(anchor), anchor)
   for (const r of reviews) {
     assert.ok([r.gap, r.evidence].every((x) => [0, 1, 2].includes(x)))
-    assert.equal(!!r.reply, priority(r) === 4, r.id)
+    assert.equal(!!r.reply, priority(r) >= 3, r.id)
     assert.equal(reviewModes.slice(1).filter((m) => m.includes(r)).length, 1)
     assert.ok(report.includes('id="audit-' + r.id + '"'))
     if (r.reply) {
       const a = articles.find((a) => a.id === r.id)
+      assert.equal(a.sections.filter((s) => s.heading === r.section).length, 1, r.id)
+      assert.ok(translateCzech(r.section), r.section)
       for (const lang of ['en', 'cs']) {
         const key = r.id + '-' + lang
         assert.ok(targets.has(key))
         const start = report.indexOf('<a id="' + key + '">')
-        const body = report.slice(start, report.indexOf('<a id=', start + 1))
+        const endKey = r.id + (lang === 'en' ? '-cs' : '-refs')
+        const body = report.slice(start, report.indexOf('<a id="' + endKey + '">', start + 1))
+        assert.ok(targets.has(r.id + '-new-' + lang))
         for (const s of a.sections)
           assert.ok(body.includes(lang === 'en' ? s.heading : translateCzech(s.heading)), s.heading)
         for (const [i, s] of a.sources.entries())
@@ -74,7 +84,53 @@ test('one bilingual counterargument per debate with explicit and reproducible re
   )
 })
 
-test('each highest-priority revision cites two new journal records with Czech findings, limits and locators', () => {
+test('the 13 latest revisions include both languages, full readings and local navigation', () => {
+  const report = reviewReport('./Praxeum.html', { latestOnly: true })
+  const ids = [
+    'marx-crisis',
+    'stalin-industry',
+    'cuba-embargo',
+    'safety-net',
+    'india-industry',
+    'factory-childhood',
+    'irish-famine',
+    'depression-slump',
+    'chile-reforms',
+    'care-penalty',
+    'labor-tax',
+    'austerity-slump',
+    'austerity-inequality',
+  ]
+  assert.deepEqual(
+    rankedReviews.filter(latestReview.includes).map((r) => r.id),
+    ids,
+  )
+  assert.doesNotMatch(report, /undefined|localhost/)
+  const anchors = new Set([...report.matchAll(/<a id="([^"]+)"><\/a>/g)].map((m) => m[1]))
+  for (const [, anchor] of report.matchAll(/\]\(#([^)]+)\)/g))
+    assert.ok(anchors.has(anchor), anchor)
+  for (const r of reviews) assert.equal(anchors.has('audit-' + r.id), ids.includes(r.id))
+  for (const r of reviews.filter(latestReview.includes)) {
+    const article = articles.find((a) => a.id === r.id)
+    const revised = article.sections.slice(
+      article.sections.findIndex((s) => s.heading === r.section),
+    )
+    assert.ok(revised.length >= 2, r.id)
+    for (const section of revised) {
+      for (const line of [section.heading, ...section.paragraphs]) {
+        for (const part of line
+          .split(/\[\d+(?:,\s*\d+)*\]/g)
+          .map((s) => s.trim())
+          .filter(Boolean)) {
+          const cs = translateCzech(part)
+          assert.ok(cs && cs !== part && report.includes(part) && report.includes(cs), part)
+        }
+      }
+    }
+  }
+})
+
+test('each revision cites two new journal records with Czech findings, limits and locators', () => {
   const urls = new Set()
   for (const r of reviews.filter((r) => r.reply)) {
     const c = claimById.get(r.id)
@@ -97,7 +153,7 @@ test('each highest-priority revision cites two new journal records with Czech fi
       assert.ok(work.notes.some((n) => e.notes.includes(n)))
     }
   }
-  assert.equal(urls.size, 32)
+  assert.equal(urls.size, 58)
 })
 
 test('debate positions have distinct stable destinations and bilingual search terms', () => {

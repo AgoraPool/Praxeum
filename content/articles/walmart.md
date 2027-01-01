@@ -43,7 +43,7 @@ sources:
   - author: "Xavier Giroud and Holger M. Mueller"
     title: "Capital and Labor Reallocation within Firms"
     year: "2015"
-    url: "https://doi.org/10.1111/jofi.12254"
+    url: "https://www.columbia.edu/~xg2285/CL.pdf"
     note: "Pages 1768–1770 explain the flight-time comparison and report changes at both the newly accessible plant and the firm’s other plants."
   - author: "Ran Duchin and Denis Sosyura"
     title: "Divisional Managers and Internal Capital Markets"

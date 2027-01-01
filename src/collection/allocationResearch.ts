@@ -127,21 +127,15 @@ export const allocationResearch: Work[] = [
     "year": "2015",
     "kind": "study",
     "lang": "en",
-    "publisher": "The Journal of Finance 70, 1767–1804",
-    "url": "https://doi.org/10.1111/jofi.12254",
-    "access": "record",
+    "publisher": "The Journal of Finance 70, 1767–1804 · DOI 10.1111/jofi.12254",
+    "url": "https://www.columbia.edu/~xg2285/CL.pdf",
+    "access": "pdf",
     "notes": [
       "walmart",
       "calculation"
     ],
     "en": "Pages 1768–1770 explain the flight-time comparison and report changes at both the newly accessible plant and the firm’s other plants.",
-    "cs": "Na stranách 1768–1770 autoři vysvětlují srovnání podle délky cest a uvádějí změny v nově dostupnějším závodě i v ostatních závodech firmy.",
-    "alternate": {
-      "title": "Capital and Labor Reallocation within Firms",
-      "publisher": "Columbia University · Xavier Giroud",
-      "access": "pdf",
-      "url": "https://www.columbia.edu/~xg2285/CL.pdf"
-    }
+    "cs": "Na stranách 1768–1770 autoři vysvětlují srovnání podle délky cest a uvádějí změny v nově dostupnějším závodě i v ostatních závodech firmy."
   },
   {
     "id": "allocation-executives",

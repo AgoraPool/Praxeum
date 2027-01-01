@@ -16,6 +16,7 @@ export function reviewPanel(c: Claim, source: (e: Evidence, paired: boolean) => 
  <h3>${r.gap || r.evidence ? 'What the earlier reading missed' : 'What the earlier reading covered'}</h3>
  <p>${esc(r.diagnosis)}</p>
  ${r.reply ? `<h3>Revised answer</h3><p class="review-reply">${esc(r.reply)}</p>` : ''}
+ ${r.section ? `<a class="review-index" href="#read/${c.id}/review">Jump to the new section ${icon('ArrowRight', 16)}</a>` : ''}
  <div class="claim-question"><h3>What would help decide?</h3><p>${esc(r.test)}</p></div>
  <nav class="claim-links">
  <a class="claim-primary" href="#read/${c.id}">Read the full argument ${icon('ArrowRight', 16)}</a>

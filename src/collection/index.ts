@@ -1,3 +1,7 @@
+import { cyclesResearch } from './cyclesResearch.ts'
+import { tenureResearch } from './tenureResearch.ts'
+import { mobilizationResearch } from './mobilizationResearch.ts'
+import { bargainingResearch } from './bargainingResearch.ts'
 import { welfareResearch } from './welfareResearch.ts'
 import { structureResearch } from './structureResearch.ts'
 import { regimesResearch } from './regimesResearch.ts'
@@ -39,6 +43,7 @@ import type { Work } from './types.ts'
 // Separate edition records preserve translators, dates, locators and independent
 // annotations. A matching edition can include supplementary material.
 export const pairs = [
+  ['cycles-credit-cs', 'cycles-credit'],
   ['cz-long-namitky', 'en-long-objections'],
   ['cz-hoppe-monarchie', 'en-hoppe-monarchy'],
   ['cz-hazlitt-selhani', 'en-failure-new-economics'],
@@ -96,6 +101,10 @@ export const collection: Work[] = [
   ...marketsResearch,
   ...laborResearch,
   ...ethicsResearch,
+  ...cyclesResearch,
+  ...tenureResearch,
+  ...mobilizationResearch,
+  ...bargainingResearch,
   ...welfareResearch,
   ...structureResearch,
   ...regimesResearch,

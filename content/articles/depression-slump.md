@@ -53,6 +53,26 @@ sources:
     year: "2009"
     url: "https://ideas.repec.org/a/ucp/jpolec/v117y2009i6p1031-1073.html"
     note: "Journal of Political Economy 117(6), pp. 1031–1073. Abstract comparing the Atlanta and St. Louis districts within Mississippi."
+  - author: "Martha L. Olney"
+    title: "Avoiding Default: The Role of Credit in the Consumption Collapse of 1930"
+    year: "1999"
+    url: "https://ideas.repec.org/a/oup/qjecon/v114y1999i1p319-335..html"
+    note: "The journal abstract compares the consequences of repossession in 1930 and 1938. The size of the household’s stake in the goods is crucial to the argument."
+  - author: "Melvin Stephens Jr."
+    title: "The Consumption Response to Predictable Changes in Discretionary Income: Evidence from the Repayment of Vehicle Loans"
+    year: "2008"
+    url: "https://sites.lsa.umich.edu/mstep/wp-content/uploads/sites/930/2021/06/cars_finalsub.pdf"
+    note: "The author’s April 2007 manuscript, especially section 3, explains the loan maturity restrictions. The published abstract reports the response of nondurable purchases. DOI 10.1162/rest.90.2.241."
+  - author: "Karl Marx"
+    title: "Capital, Volume III, Chapter 30. Money-Capital and Real Capital. I"
+    year: "1894"
+    url: "https://www.marxists.org/archive/marx/works/1894-c3/ch30.htm"
+    note: "Compare the treatment of commercial bills with the later passage on the restricted consumption of the masses. The household installment contract is a modern application."
+  - author: "Karel Marx"
+    title: "Kapitál, III. díl, kapitola 30. Peněžní kapitál a skutečný kapitál. I"
+    year: "1956"
+    url: "https://www.marxists.org/cestina/marx-engels/1894/kapital3/ch30.htm"
+    note: "In the Czech text, search for the phrase “omezená spotřeba mas” and follow the subsequent distinction between credit problems and real purchases and sales."
 ---
 
 Unsold goods and desperate need could coexist because orders depend on purchasing power and expectations. A fall in spending helps explain the onset. To explain why the slump deepened, follow the banks that financed orders and the rules that constrained their response.
@@ -80,3 +100,21 @@ Falling prices leave yesterday’s dollar debts intact. A failed bank can also t
 Mississippi straddled two Federal Reserve districts. During the 1930 panic Atlanta expedited loans to distressed banks. St. Louis held back. Richardson and Troost find higher bank survival, more lending and less contraction of commerce on the Atlanta side. The boundary offers a closer comparison than two national economies, though district policies and local conditions could differ in other ways. [9]
 
 An Austrian can still investigate which investments the earlier boom distorted. The harder question is why a sound mill should lose its payroll facility while those projects unwind. A stateless banking proposal could pool emergency reserves through a clearinghouse. Test who commits funds before a panic, how members distinguish temporary illiquidity from insolvency and whether they honor claims when many banks draw together. The Mississippi comparison makes the cost of delay hard to dismiss. It gives no general warrant to protect bank owners from losses. [2, 9]
+
+## A promise against the next paycheck
+
+A stronger Marxian account starts with timing. A mill can pay low wages and still sell its output today if customers pledge future earnings. Lenders advance funds and the sale validates the producer’s forecast. Tomorrow’s paycheck must cover both current purchases and yesterday’s promises. If capacity keeps growing while labor income lags, continued sales can become sensitive to refinancing. Marx discusses commercial credit and limited mass consumption in the same chapter. Applying that argument to household installment contracts requires an extra step. [12, 13]
+
+Suppose a family has $30 a week after essential bills. Six dollars goes to the furniture dealer. A cut in hours takes the $30 down to $24. If the installment stays fixed, money for other purchases falls from $24 to $18. A 20% shock to the first sum produces a 25% cut in the second. A neighbor still working full time may also hold back to build a reserve against the same risk. Neither family has to believe it bought too much furniture.
+
+## Why keep paying when income falls?
+
+Martha Olney emphasizes the buyer’s stake in the goods. With a large down payment and a short contract the value of the item could soon exceed the remaining debt. Under the terms she describes for 1930, repossession could wipe out that difference. A family with a nearly paid-off item might make drastic cuts elsewhere to avoid losing it. By the 1938 downturn, institutional changes had reduced the cost of default. More of the adjustment could fall on lenders. The two recessions differed in much else, including access to new loans. [10]
+
+A useful test looks at a payment that ends on schedule. A household able to borrow cheaply against next month’s earnings could smooth purchases across that date. Using US spending surveys from 1984 to 2000, Melvin Stephens Jr. estimates that a 10% rise in discretionary income when a vehicle loan ended raised nondurable consumption by 2–3%. Excluding early vehicle sales helps isolate a predictable change. It also leaves out families forced to sell. Responses by age and wealth suggest borrowing limits, though a check using loan length gives a less clear result. [11]
+
+## Would a different contract have stopped the spiral?
+
+A dollar repaid reaches a creditor. The aggregate argument needs a reason why creditors spend or lend less promptly than borrowers cut purchases. Bank losses, fear of further defaults and a shortage of creditworthy orders could all delay reuse. A fall in sales might then force shorter hours at the mill, confirming the fear that started the cuts. Redistribution toward indebted workers could sustain orders under those conditions. The later vehicle study cannot tell us the size of that effect in 1930. [7, 11]
+
+A lender could promise to sell repossessed furniture transparently and return the proceeds above the debt and agreed costs. Compare such contracts with forfeiture at similar dealers, holding prior earnings and local layoffs as constant as possible. Track grocery purchases, repossessions and the next buyers’ down payments. If protecting equity softens the spending cut but prices poor applicants out of credit, both effects belong in the verdict. If families without debt cut just as deeply, uncertainty deserves more weight.

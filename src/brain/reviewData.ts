@@ -8,6 +8,7 @@ export type Review = {
   objection: string
   diagnosis: string
   test: string
+  section?: string
   reply?: string
 }
 export const reviewCs: Record<string, string> = {}
@@ -37,6 +38,7 @@ export const reviews: Review[] = [
       'Vary access to tools across entire local markets. Track durable earnings, customers lost by other producers and the wages available to people who stay in employment.',
       'V různých obcích zpřístupněme nástroje různému podílu obyvatel. Sledujme dlouhodobé výdělky, úbytek zákazníků u jiných výrobců a nabídky mezd pro ty, kdo zůstanou v zaměstnání.',
     ),
+    section: 'Could the whole workshop leave?',
     reply: tr(
       'In northern Uganda, groups offered start-up grants earned 38% more after four years. By year nine the comparison group had caught up, although differences in assets and skilled work remained. The experiment leaves open what happens to customers and wages when everyone can leave.',
       'Na severu Ugandy vydělávaly skupiny, které dostaly nabídku grantu na rozjezd podnikání, po čtyřech letech o 38 % více. Do devátého roku srovnávací skupina náskok dohnala, i když rozdíly v majetku a kvalifikované práci zůstaly. Co se stane se zakázkami a mzdami, když mohou odejít všichni, pokus neřeší.',
@@ -80,6 +82,11 @@ export const reviews: Review[] = [
       'Across several cycles, test whether expected margins lead investment cuts among firms with similar orders, debt and borrowing costs. Check whether buyers of distressed assets restart investment first.',
       'V několika cyklech ověřme, zda u firem s podobnými zakázkami, dluhem a cenou úvěru předchází pokles očekávaných marží škrtům v investicích. Začínají jako první znovu investovat kupci zlevněných aktiv z konkurzu?',
     ),
+    section: 'How a recovery can fit the theory',
+    reply: tr(
+      'A recovery fits a cycle in which lower asset prices restore expected returns. The US evidence shows profitability turning down before output, but the cause of the squeeze varies. Bankruptcy research shows that liquidated assets can remain idle longer than reorganized ones. Cheap equipment helps only when somebody can finance a productive use for it.',
+      'Oživení zapadá do cyklu, v němž pokles cen aktiv obnoví očekávanou výnosnost. V amerických datech se ziskovost obrací dolů dříve než výroba, ale příčina tlaku na zisk se mění. Podle výzkumu úpadků může majetek po likvidaci zůstat ladem déle než po reorganizaci. Levné vybavení pomůže, jen když někdo dokáže financovat jeho produktivní využití.',
+    ),
   },
   {
     id: 'lenin-retreat',
@@ -121,6 +128,11 @@ export const reviews: Review[] = [
     test: tr(
       'Trace substitute suppliers and restart dates for a component in short supply. Could long-term purchase contracts have kept the same fallback available without seizing farms?',
       'Dohledejme náhradní dodavatele nedostatkové součástky a data obnovení výroby. Dokázaly by dlouhodobé odběratelské smlouvy zajistit stejnou zálohu bez zabírání statků?',
+    ),
+    section: 'The insurance hidden in a small order',
+    reply: tr(
+      'Soviet orders gave civilian factories experience they could draw on during the invasion. That is a real case for paying to keep capacity available. Yet at one reassembled plant only 7% of tanks accepted in 1942 were recorded free of defects, so count usable deliveries and repairs as well as output. The evidence leaves open whether advance contracts could have secured comparable reserves without forced collectivization.',
+      'Sovětské zakázky daly civilním továrnám zkušenosti, které mohly využít po napadení země. To je vážný důvod platit za udržování záložních kapacit. V jednom znovu sestaveném závodě však v roce 1942 prošlo přejímkou bez záznamu o závadě jen 7 % převzatých tanků, takže vedle objemu výroby sledujme i provozuschopnost a opravy. Zůstává otevřené, zda by předem uzavřené smlouvy zajistily srovnatelné rezervy bez nucené kolektivizace.',
     ),
   },
   {
@@ -206,6 +218,11 @@ export const reviews: Review[] = [
       'Track comparable inputs as financing restrictions ease at different dates. Do import permissions broaden first for the newly financeable goods, and do independent orders become cheaper than pooled purchases?',
       'Sledujme srovnatelné vstupy, u nichž se omezení financování uvolňují v různou dobu. Uvolní se dovoz nejprve u nově financovatelného zboží a vyjdou samostatné objednávky levněji než společné nákupy?',
     ),
+    section: 'Why might a baker want a state buyer?',
+    reply: tr(
+      'Restrictions on payment made pooling scarce foreign exchange more attractive. Washington eased the timing rule in 2015, yet Cuba’s state buyer still held exclusive authority over US agricultural purchases in the 2016 trade report. Researchers find household consumption vulnerable to sanctions, but no study here isolates the savings from exclusive purchasing. Compare pooled and independent orders on equal credit terms, including delays and unmet demand.',
+      'Omezení plateb zvýšilo přitažlivost společného hospodaření s nedostatkovými devizami. Washington v roce 2015 zmírnil pravidla pro termín úhrady, ale podle obchodní zprávy z roku 2016 měl na nákup amerických zemědělských produktů dál výhradní právo kubánský státní podnik. Výzkum ukazuje citlivost spotřeby domácností na sankce, žádná ze zdejších studií však nevyčísluje samotný přínos výhradního nákupu. Srovnejme společné a samostatné objednávky za stejných úvěrových podmínek včetně zpoždění a neuspokojené poptávky.',
+    ),
   },
   {
     id: 'mao-leap',
@@ -248,6 +265,7 @@ export const reviews: Review[] = [
       'Compare firms facing similar competitors and credit terms before and after ownership changes. Track both output from the same equipment and what happens to household earnings and village debts.',
       'Porovnejme podniky s podobnou konkurencí a úvěrovými podmínkami před změnou vlastnictví a po ní. Sledujme výkon stejných strojů i vývoj příjmů domácností a dluhů obcí.',
     ),
+    section: 'Who owned the workshop next door?',
     reply: tr(
       'Collective workshops could use equipment efficiently even if clearer claims to control and income improved financial performance. The measures answer different questions. Connecting either gain to poverty requires tracing wages, local budgets and who absorbed bad debts.',
       'Kolektivní dílny mohly využívat stroje efektivně, i když jasnější práva na řízení a příjem zlepšovala finanční výsledky. Ukazatele odpovídají na různé otázky. Chceme-li posoudit vliv na chudobu, musíme sledovat mzdy, obecní rozpočty a to, kdo nesl ztráty ze špatných úvěrů.',
@@ -336,6 +354,7 @@ export const reviews: Review[] = [
       'Hold resources constant and change who selects projects. Compare which neighborhoods receive services, health outcomes, maintenance costs and benefits forgone elsewhere.',
       'Při stejných zdrojích změňme způsob výběru projektů. Porovnejme, které čtvrti získají služby, jak se změní zdraví obyvatel, kolik stojí údržba a o co lidé přijdou jinde.',
     ),
+    section: 'What if residents set the priorities?',
     reply: tr(
       'Brazilian budgets link participation to health spending and lower infant mortality. Randomizing voting procedures in Indonesia changed satisfaction more clearly than project selection. Residents can help choose ends. Neither study tests Chile’s network or how to value scarce inputs across an entire economy.',
       'V Brazílii se zapojení veřejnosti pojilo s výdaji na zdraví a nižší kojeneckou úmrtností. Náhodné přidělení způsobu hlasování v Indonésii změnilo spokojenost zřetelněji než výběr projektů. Obyvatelé mohou pomoci zvolit cíle. Ani jedna studie nezkoumá chilskou síť či ocenění vzácných vstupů v celé ekonomice.',
@@ -361,6 +380,7 @@ export const reviews: Review[] = [
       'Follow an unexpected opportunity at one plant. Measure the losses at plants that give up resources, total productivity and whether access to the chief executive also predicts funding.',
       'Sledujme nečekanou příležitost v jednom závodě. Změřme ztráty v závodech, které se vzdají zdrojů, celkovou produktivitu i to, zda financování předpovídají také vazby na vedení.',
     ),
+    section: 'Can a head office invest well?',
     reply: tr(
       'US firms with limited financing shifted investment toward plants that became easier to supervise. Productivity rose overall. Personal connections can convey useful knowledge or reward favoritism. These studies of other firms support internal capital allocation while leaving open who corrects a mistake if every project has the same funder.',
       'Americké firmy s omezeným financováním přesunuly investice k závodům, na které se dalo snáze dohlížet. Celková produktivita vzrostla. Osobní vazby mohou přenášet užitečné znalosti i odměňovat protekci. Studie jiných firem podporují vnitřní přidělování kapitálu. Kdo napraví chybu, mají-li všechny projekty jediného investora, zůstává otevřené.',
@@ -386,6 +406,7 @@ export const reviews: Review[] = [
       'Start with randomly drawn lists and compare who gets appointed with who was available. Does the advantage shrink when claimants share records or when neither side can veto a name?',
       'Začněme náhodně sestavenými seznamy a porovnejme skutečně jmenované rozhodce se všemi navrženými. Zmenší se výhoda firmy, když žalobci sdílejí záznamy nebo když žádná strana nemůže jména vetovat?',
     ),
+    section: 'Who can afford to learn the judges?',
     reply: tr(
       'A repeat player can shape the pool of arbitrators as well as a particular appointment. Securities disputes give reason to take that risk seriously. Changing panel size also changes how awards are distributed, so appointment and voting rules need separate tests.',
       'Opakovaný účastník může vedle konkrétního jmenování ovlivnit i okruh rozhodců. Spory o cenné papíry dávají důvod brát riziko vážně. Velikost senátu rovněž mění rozložení náhrad, proto potřebujeme oddělené testy výběru a hlasování.',
@@ -411,6 +432,7 @@ export const reviews: Review[] = [
       'Compare upkeep of schools and wells in districts with different relocation rates but similar earlier services. Follow displaced claimants and ask whether shared institutions could have formed without compulsory residence.',
       'Srovnejme péči o školy a studny v okresech s různou mírou přesídlení a obdobnými výchozími službami. Sledujme vysídlené žadatele o půdu a ptejme se, zda by společné instituce vznikly i bez povinného bydliště.',
     ),
+    section: 'After the first school opens',
     reply: tr(
       'School funding proved resilient to ethnic diversity in a Tanzanian district. National institutions and compulsory relocation changed together, making attribution difficult. Land disputes reveal losses that a functioning school can easily hide.',
       'Financování škol v jednom tanzanském okrese obstálo i při etnické rozmanitosti. Celostátní instituce se měnily současně s nuceným stěhováním, takže příčinu určíme těžko. Spory o půdu odhalují ztráty, které může fungující škola snadno zakrýt.',
@@ -436,6 +458,7 @@ export const reviews: Review[] = [
       'Track trials across diseases after a buyer promises to purchase a vaccine. Compare expected health gains with those of the projects losing scientists and funding.',
       'Sledujte vývoj klinických studií u různých nemocí poté, co se odběratel zaváže koupit vakcínu. Očekávané přínosy pro zdraví porovnejte s přínosy projektů, které o vědce a peníze přijdou.',
     ),
+    section: 'Whose illness makes a good investment?',
     reply: tr(
       'Expected sales influence drug development. Public purchasing can redirect research, yet estimated benefits from extra vaccine trials vary sharply. A credible proposal must name both the neglected patients and the research that would lose resources.',
       'Očekávané tržby ovlivňují vývoj léčiv. Veřejné nákupy mohou výzkum přesměrovat, ale odhadované přínosy dodatečných zkoušek vakcín se značně liší. Věrohodný návrh musí určit opomíjené pacienty i výzkum, který přijde o zdroje.',
@@ -479,6 +502,11 @@ export const reviews: Review[] = [
       'Compare aid to strikers and equally needy neighbors before and after a walkout. Check whether an appeal restored payments in time under both public and charitable rules.',
       'Porovnejte pomoc stávkujícím a stejně potřebným sousedům před zahájením stávky a po něm. U úřadů i dobročinných spolků ověřte, zda se po odvolání podařilo výplaty včas obnovit.',
     ),
+    section: 'When the donor owns the mill',
+    reply: tr(
+      'Corporate grants can serve political interests. In Britain outside donors helped striking miners, while in the US a law blocked extra food stamps for income lost on strike. These cases show how the source and terms of aid matter. They leave open how often a donor punishes a particular striker or how quickly an appeal restores a meal.',
+      'Firemní dary mohou sloužit politickým zájmům. V Británii pomáhali stávkujícím horníkům dárci odjinud, zatímco v USA zákon bránil navýšení potravinové pomoci kvůli výpadku příjmu při stávce. Záleží tedy na zdroji a podmínkách pomoci. Nevíme však, jak často dárce trestá konkrétního stávkujícího ani jak rychle se rodina po odvolání dostane k jídlu.',
+    ),
   },
   {
     id: 'swedish-funds',
@@ -521,6 +549,7 @@ export const reviews: Review[] = [
       'Compare markets with different customer overlap and different delivery savings from the same merger. Did independent rivals raise prices too, and did entry eventually reverse those increases?',
       'Porovnejme trhy, na nichž se při stejné fúzi různě překrývá okruh zákazníků a různě se šetří na dopravě. Zdražili i nezávislí konkurenti a zvrátil nakonec zdražení vstup dalších firem?',
     ),
+    section: 'When losing a customer starts to pay',
     reply: tr(
       'Savings on shipping can offset part of a merger’s effect on prices. The remaining competitors may also start pricing less aggressively. Both can happen in the same beer market, so the baseline for measuring a price increase matters.',
       'Úspory na dopravě mohou vyrovnat část cenového dopadu fúze. Zbývající konkurenti také mohou zmírnit cenový boj. Obojí se může stát na témže trhu s pivem, proto záleží na tom, vůči čemu růst ceny měříme.',
@@ -567,6 +596,7 @@ export const reviews: Review[] = [
       'After an extension limited to one group, follow nearby jobseekers who did not qualify. Check separately whether raising the weekly payment changed wages for those still employed.',
       'Po prodloužení podpory jen pro jednu skupinu sledujte místní uchazeče, na které se změna nevztahovala. Zvlášť ověřte, zda se zvýšením týdenní dávky změnily mzdy těch, kdo dál pracovali.',
     ),
+    section: 'One vacancy, two jobseekers',
     reply: tr(
       'In Austria some workers outside an extension of benefits found jobs faster. Separate reforms produced little evidence of a large wage gain. Less competition for a vacancy can improve the chance of being hired even when the employer offers the same pay.',
       'V Rakousku někteří pracovníci bez nároku na prodlouženou podporu našli práci rychleji. Jiné reformy poskytly jen málo důkazů pro výrazný růst mezd. Menší konkurence o místo může zvýšit šanci na přijetí, i když zaměstnavatel nabízí stejnou mzdu.',
@@ -631,6 +661,11 @@ export const reviews: Review[] = [
       'Compare weavers of the same cloth before and after a buyer gained exclusive local rights. Track net payments, penalties for selling elsewhere and the cost of replacing advances with independent credit.',
       'Porovnejme tkalce stejné látky před získáním místních výhradních práv jedním odběratelem a po něm. Sledujme čisté platby, tresty za prodej jinam a cenu náhrady záloh nezávislým úvěrem.',
     ),
+    section: 'An advance that buys a year at the loom',
+    reply: tr(
+      'In a 1767 inquiry a merchant working for the Dutch reported that weavers in Khattorah faced punishment for filling French orders. An advance could finance yarn, and a delivery contract could protect the buyer. Compelling artisans to accept an advance could also close off better offers. A loss of bargaining power is compatible with busy looms.',
+      'Při šetření v roce 1767 popsal obchodník ve službách Nizozemců, jak v obci Khattorah trestali tkalce za práci na francouzských zakázkách. Záloha mohla zaplatit přízi a smlouva o dodávce chránit kupce. Vnucená záloha ale mohla tkalcům znemožnit přijetí lepší nabídky. Vyjednávací sílu mohli ztratit, i když stavy běžely naplno.',
+    ),
   },
   {
     id: 'industrial-wages',
@@ -673,6 +708,11 @@ export const reviews: Review[] = [
       'Compare adult pay, hours and family income across districts as enforcement spreads. Look for higher adult earnings even in families with no child directly covered by the rule.',
       'S postupným zaváděním kontrol porovnejte v jednotlivých okresech mzdy a pracovní dobu dospělých i příjmy rodin. Rostly výdělky dospělých i tam, kde se pravidlo přímo netýkalo žádného dítěte v rodině?',
     ),
+    section: 'Can one family change the wage the next family earns?',
+    reply: tr(
+      'An age limit could raise adult pay if firms replace children with adults. Egyptian estimates suggest that children could substitute for women while working alongside men in complementary tasks. After India’s partial ban, relative child pay fell and some children became more likely to work. A rise in adult earnings large enough to keep children in school still needs to be demonstrated.',
+      'Věková hranice může zvednout mzdy dospělých, pokud jimi firmy nahradí děti. Podle egyptských odhadů mohla práce dětí nahrazovat práci žen, zatímco s prací mužů se doplňovala. Po částečném zákazu v Indii klesly relativní mzdy dětí a u některých dětí vzrostla pravděpodobnost, že budou pracovat. Zda výdělky dospělých vzrostly natolik, aby děti mohly zůstat ve škole, je třeba teprve doložit.',
+    ),
   },
   {
     id: 'irish-famine',
@@ -693,6 +733,11 @@ export const reviews: Review[] = [
     test: tr(
       'Link relief applications to estate ledgers and subsequent leases near the acreage cutoff. Check whether loss of tenancy rose after the rule and whether landlords combined the surrendered plots.',
       'Propojte žádosti o pomoc s účty panství a novými smlouvami u pozemků těsně kolem rozhodné výměry. Zanikaly po zavedení pravidla nájmy častěji a slučovali vlastníci uvolněné pozemky?',
+    ),
+    section: 'Did leaving a field cancel the lease?',
+    reply: tr(
+      'Hunger could make surrender cheap for a landlord. In 1849 MPs heard of tenants returning with leases they claimed still applied after leaving their plots. Widespread evictions coincided with falling rental income. To count consolidations caused by the relief rule, match applications to the next leases on both sides of the quarter-acre cutoff.',
+      'Za hladomoru mohl statkář získat půdu zpět levněji. V roce 1849 poslanci slyšeli o pachtýřích, kteří se na opuštěné pozemky vraceli se smlouvami v ruce. Za rozsáhlého vystěhovávání přitom klesaly příjmy z pachtovného. Kolik pozemků se kvůli pravidlu pro přiznání pomoci sloučilo, by pomohlo zjistit propojení žádostí s následnými smlouvami těsně nad hranicí čtvrt akru a pod ní.',
     ),
   },
   {
@@ -736,6 +781,7 @@ export const reviews: Review[] = [
       'Trace who initiated each approach and what the politicians offered before and after it. Did business sponsors change a decision or provide a venue for an alliance already sought by politicians?',
       'Dohledejme, kdo dal podnět k jednotlivým schůzkám a co politici nabízeli před nimi a po nich. Změnili podnikatelé něčí rozhodnutí, nebo poskytli prostor ke spojenectví, o které už politici sami usilovali?',
     ),
+    section: 'The request that came before the appointment',
     reply: tr(
       'A banker helped bring Hitler and Papen together before the appointment. The banking crisis and local associations also helped a mass movement grow. Those mechanisms can coexist. Inferring who controlled the final decision requires evidence about Hindenburg’s alternatives.',
       'Bankéř pomohl zprostředkovat setkání Hitlera s Papenem před jmenováním. Bankovní krize a místní spolky také napomohly růstu masového hnutí. Tyto mechanismy mohou působit současně. K určení, kdo ovládal konečné rozhodnutí, potřebujeme znát Hindenburgovy alternativy.',
@@ -761,6 +807,7 @@ export const reviews: Review[] = [
       'Put corporate requests, government instructions and rejected offers on one timeline. Compare plans pursued despite business reluctance with those abandoned when firms withdrew backing.',
       'Seřaďme žádosti firem, vládní pokyny a odmítnuté nabídky podle data. Porovnejme plány prosazované přes neochotu podniků s těmi, které vláda opustila po odchodu firemních podporovatelů.',
     ),
+    section: 'A company can help define the threat',
     reply: tr(
       'Before Chile’s 1970 election ITT offered funds to the CIA. The agency refused the money but advised on channeling support. After the election a CIA official sought ITT’s help. This exchange shows influence in both directions. It cannot tell us who directed the 1973 coup.',
       'Před chilskými volbami v roce 1970 nabídla ITT peníze CIA. Agentura je odmítla, ale poradila, kudy vést podporu. Po volbách pracovník CIA sám žádal ITT o pomoc. Vliv působil oběma směry. Z této výměny nezjistíme, kdo řídil převrat v roce 1973.',
@@ -786,6 +833,7 @@ export const reviews: Review[] = [
       'Compare offers for equal loan risks across lenders and then within the same lender. Would giving every applicant a low-cost competing quote close the gap in total borrowing costs?',
       'Srovnejme nabídky při stejném úvěrovém riziku mezi věřiteli a pak uvnitř jedné společnosti. Uzavřel by se rozdíl v celkových nákladech, kdyby každý žadatel dostal i levnou konkurenční nabídku?',
     ),
+    section: 'The expensive way into homeownership',
     reply: tr(
       'Which lender a household reaches explains much of the observed gap in high-cost loans. Online lending leaves some rate differences in place. Counting approvals misses unequal terms, and a residual rate gap alone cannot identify who steered a borrower.',
       'Velkou část pozorovaného rozdílu u drahých úvěrů vysvětluje to, ke kterému věřiteli se domácnost dostane. Část rozdílů v sazbách přetrvává i u půjček přes internet. Počet schválených žádostí přehlíží rozdílné podmínky a ze samotného rozdílu sazeb neurčíme, kdo žadatele nasměroval.',
@@ -811,6 +859,11 @@ export const reviews: Review[] = [
       'Match families with similar earnings prospects but different debts contracted before the crash. Did spending fall most where creditors could repossess goods, and did repayments release spending even before jobs recovered?',
       'Porovnejme rodiny s podobnými vyhlídkami na výdělek, ale různými dluhy z doby před krachem. Klesly výdaje nejvíce tam, kde mohli věřitelé zboží odebrat, a ožily po splacení dluhu ještě před obnovou zaměstnanosti?',
     ),
+    section: 'A promise against the next paycheck',
+    reply: tr(
+      'When a missed installment could wipe out a family’s stake in a purchase, cutting other spending made sense. Later US households spent more on everyday goods after a scheduled car loan ended. That supports the importance of payment timing. Explaining the whole slump also requires showing why creditors failed to spend or relend the proceeds promptly.',
+      'Když vynechaná splátka mohla rodinu připravit o celý její podíl na koupené věci, škrty v jiných výdajích dávaly smysl. V pozdějších amerických datech domácnosti po řádném doplacení auta utrácely víc za běžné zboží. Na načasování splátek tedy záleží. K vysvětlení celé krize musíme také ukázat, proč věřitelé přijaté peníze rychle neutratili nebo znovu nepůjčili.',
+    ),
   },
   {
     id: 'mortgage-crisis',
@@ -829,6 +882,7 @@ export const reviews: Review[] = [
       'Match loan disclosures to independent credit files at origination. Compare omissions on loans kept and sold, and identify which intermediary first had both records in hand.',
       'Porovnejme informace o úvěru s nezávislými úvěrovými záznamy v okamžiku jeho poskytnutí. Srovnejme chybějící údaje u ponechaných a prodaných půjček a zjistěme, který zprostředkovatel měl jako první oba záznamy v ruce.',
     ),
+    section: 'The missing second claim on the house',
     reply: tr(
       'Undisclosed debt exposed investors to risks they appear to have underpriced. Yet loans kept by the lender also carried serious reporting problems. An incentive to conceal a weak loan can survive even if selling it is impossible.',
       'Zatajené dluhy vystavily investory rizikům, která zřejmě podcenili. Vážné nedostatky ve vykazování měly i úvěry, které si věřitel ponechal. Motivace skrývat slabý úvěr může přetrvat i bez možnosti prodeje.',
@@ -853,6 +907,11 @@ export const reviews: Review[] = [
     test: tr(
       'Compare sectors with similar import competition but different preexisting bargaining coverage. Did wages catch up with productivity where workers regained collective leverage?',
       'Srovnejme odvětví s podobným tlakem dovozu, v nichž se před reformou kolektivní smlouvy vztahovaly na různý podíl zaměstnanců. Doháněly mzdy růst produktivity tam, kde dělníci znovu získali vyjednávací sílu?',
+    ),
+    section: 'Who sat at the bargaining table?',
+    reply: tr(
+      'Chile’s 1979 decree barred bargaining across firms. Later reform debates reveal how difficult it was to rebuild wider bargaining, and one study estimates a wage premium near 20% for union members. That estimate cannot be read as the cost of the decree. Compare pay and productivity where bargaining power recovered with similar workplaces facing the same import competition.',
+      'Chilský dekret z roku 1979 zakázal společné vyjednávání pracovníků více podniků. Pozdější spory o reformy ukazují, jak těžké bylo širší vyjednávání obnovit, a jedna studie odhaduje mzdovou výhodu členů odborů téměř na 20 %. Z tohoto odhadu nelze vyčíst cenu dekretu. Srovnejme mzdy a produktivitu tam, kde se vyjednávací síla zaměstnanců obnovila, s obdobnými pracovišti vystavenými stejnému tlaku dovozu.',
     ),
   },
   {
@@ -935,6 +994,7 @@ export const reviews: Review[] = [
       'Link the wealth ranks of several generations at similar ages. Compare adoptees with both sets of parents before and after bequests and check sensitivity to placement rules.',
       'Propojme majetkové pořadí několika generací v podobném věku. Porovnejme osvojence s oběma páry rodičů před dědictvím i po něm a prověřme vliv pravidel výběru rodin.',
     ),
+    section: 'Follow a family through the distribution',
     reply: tr(
       'Swedish family records show persistence across generations. Adoptive parents’ wealth predicts children’s wealth even before inheritance. Turnover at the top is a weak defense of equal opportunity. The case for restricting gifts still needs a principle about which advantages violate others’ rights.',
       'Švédské záznamy dokládají přetrvávání výhody napříč generacemi. Majetek osvojitelů předpovídá majetek dětí i před dědictvím. Obměna na špičce je slabou obhajobou rovných příležitostí. Pro omezení darů je stále třeba určit, které výhody porušují práva ostatních.',
@@ -978,6 +1038,7 @@ export const reviews: Review[] = [
       'Change how far ahead shifts are announced and compare parents doing similar work. Count relatives’ canceled plans and children left alone as well as paid hours.',
       'Změňte předstih, s jakým se oznamují směny, a porovnejte rodiče s podobnou prací. Vedle placených hodin sledujte i zrušené plány příbuzných a případy, kdy děti zůstaly samy.',
     ),
+    section: 'When a shift disappears, who was on call?',
     reply: tr(
       'Unstable shifts coincide with greater reliance on siblings for child care. After Seattle changed its rules, workers reported better sleep and fewer unpaid last-minute changes. The value of time relatives had to reserve remains unmeasured.',
       'Nestálé směny se pojí s častějším zapojením sourozenců do péče o děti. Po změně pravidel v Seattlu hlásili pracovníci lepší spánek a méně nekompenzovaných změn na poslední chvíli. Hodnotu času, který si museli vyhradit příbuzní, zatím neznáme.',
@@ -1002,6 +1063,11 @@ export const reviews: Review[] = [
     test: tr(
       'Compare parents with similar earnings before a birth across changes to pension splitting after divorce. Follow personal assets, housing security and the division of care before as well as after separation.',
       'Při změně pravidel dělení důchodových nároků po rozvodu porovnejte rodiče s podobnými výdělky před narozením dítěte. Sledujte osobní majetek, jistotu bydlení a rozdělení péče před rozchodem i po něm.',
+    ),
+    section: 'The family account on moving day',
+    reply: tr(
+      'In a West German sample, household income adjusted for household size fell about 40% for women in the year of separation. In a Swiss scenario most lawyers favored equal pension shares even when the mother faced years of rebuilding her career. The studies show what an equal split can leave unresolved. They cannot establish how a different rule would change the division of care before divorce.',
+      'V roce rozchodu klesl ženám v západoněmeckém vzorku příjem domácnosti přepočtený podle počtu členů asi o 40 %. Ve švýcarském modelovém případu dala většina právníků přednost dělení důchodových úspor napůl, i když matku čekal dlouhý návrat k profesi. Studie ukazují, co může i rovné dělení nechat nevyřešené. Neurčují, jak by jiné pravidlo změnilo rozdělení péče před rozvodem.',
     ),
   },
   {
@@ -1083,6 +1149,11 @@ export const reviews: Review[] = [
     test: tr(
       'Link labor rolls to leases and sales along completed and postponed routes. Compare families’ net income after rents, transport savings and any forced moves.',
       'Propojme seznamy povolaných osob s nájemními smlouvami a prodeji půdy u dokončených i odložených tras. Porovnejme čisté příjmy rodin po započtení nájmů, úspor na dopravě a případného nuceného stěhování.',
+    ),
+    section: 'The first rent payment after the road opens',
+    reply: tr(
+      'A Mexican paving experiment suggests landlords could collect some of the benefit through higher rents. Its working paper estimates a rise of about 36% from just 56 rental observations. African railway research shows lasting changes in where economic activity concentrated. Neither study traces the leases of families compelled to build French colonial roads.',
+      'Pokus s asfaltováním ulic v Mexiku naznačuje, že pronajímatelé mohli část přínosu získat vyšším nájemným. Autoři v pracovní studii odhadli nárůst zhruba o 36 % na základě pouhých 56 údajů o nájemném. Výzkum afrických železnic ukazuje dlouhodobé změny v rozmístění hospodářské činnosti. Ani jedna studie nesleduje nájemní smlouvy rodin, které musely stavět silnice ve francouzských koloniích.',
     ),
   },
   {
@@ -1168,6 +1239,11 @@ export const reviews: Review[] = [
       'Hold the domestic package fixed and compare firms selling to countries with different consolidation dates. Use their export shares before the cuts and check for a common banking shock.',
       'Při stejných domácích opatřeních porovnejme firmy prodávající do zemí s různými termíny rozpočtových škrtů. Použijme podíly vývozu před škrty a prověřme, zda všechny nezasáhl stejný bankovní otřes.',
     ),
+    section: 'Can all the depots win foreign orders?',
+    reply: tr(
+      'Net exports can improve even when sales abroad shrink, if imports fall faster. Goujard finds weaker growth and employment when export customers consolidate. In a separate model the central bank’s response can reverse the effect of foreign spending on Greek output. A successful adjustment in one country gives little guidance without its trading partners’ budgets and monetary conditions.',
+      'Čistý vývoz se může zlepšit i při poklesu zahraničních tržeb, pokud dovoz klesne rychleji. Goujard zjišťuje slabší růst a zaměstnanost při škrtech v zemích odběratelů. V jiném modelu může reakce centrální banky obrátit směr vlivu zahraničních výdajů na řeckou produkci. Úspěch jedné země nám bez znalosti rozpočtů obchodních partnerů a měnových podmínek řekne málo.',
+    ),
   },
   {
     id: 'austerity-inequality',
@@ -1189,6 +1265,11 @@ export const reviews: Review[] = [
       'Compare workers just across a benefit eligibility threshold and follow earnings, guaranteed hours and job duration for a year. Faster hiring with equally good lasting matches would weaken this objection.',
       'Porovnejme pracovníky těsně po obou stranách hranice nároku na podporu a rok sledujme výdělky, zaručené hodiny a trvání práce. Rychlejší nástup na stejně dobrá a trvalá místa by námitku oslabil.',
     ),
+    section: 'The wage on the next contract',
+    reply: tr(
+      'Longer benefit eligibility raised reemployment wages near an Austrian age cutoff and reduced them at German cutoffs. Extra time can help a worker find a better firm or leave her facing worse offers after a longer absence. Neither wage comparison establishes who gained from British cuts or how many hours the next contract guaranteed.',
+      'Delší nárok na podporu zvýšil mzdu v novém zaměstnání u lidí kolem rakouské věkové hranice, zatímco u německých hranic ji snížil. Čas navíc může pomoci najít lepší firmu, ale po delší pauze mohou přicházet i horší nabídky. Ani jedno srovnání mezd neukazuje, kdo získal na britských škrtech a kolik hodin zaručovala nová smlouva.',
+    ),
   },
   {
     id: 'austerity-health',
@@ -1207,6 +1288,7 @@ export const reviews: Review[] = [
       'Compare families affected by a change in eligibility with families whose coverage stayed the same. Measure very long care days and carers’ health separately from the number of people helping.',
       'Porovnejte rodiny, kterým se změnil nárok na služby, s rodinami, jimž zůstal stejný. Vedle počtu pomáhajících zvlášť zjistěte, kolik lidí pečuje velkou část dne a jak na tom jsou zdravotně.',
     ),
+    section: 'Whose medical record would show the cost?',
     reply: tr(
       'Japanese cuts shifted care toward long days and worsened caregivers’ health. Scottish provision drew more women into some informal care. A visit from a professional may relieve an exhausted carer while enabling a different family to start helping at home.',
       'Japonské škrty prodloužily péči a zhoršily zdraví pečujících. Skotské služby přivedly k neformální péči více žen. Návštěva profesionála může vyčerpanému člověku ulevit a jiné rodině umožnit, aby doma začala pomáhat.',
