@@ -21,6 +21,7 @@ import { refreshComments } from './nostr/comments'
 import { changeSaved } from './library/saved'
 
 import { showMap, stopMap, showNote, topicIndex, missingQuestion } from './brain/brain'
+import { questionIndex } from './brain/home'
 import { guideIndex, showDebate } from './brain/guide'
 import { showClaims } from './brain/claims'
 import { bookIndex } from './brain/books'
@@ -40,7 +41,6 @@ export function prepare(route: string) {
   return prepareEditions()
 }
 
-export { refreshCatalog as refreshHome }
 const main = $('#main')
 let current = ''
 function showReading(id: string) {
@@ -73,7 +73,10 @@ export function show(currentPage: string, route: string, id: string, step: strin
   const node = (route === 'note' || route === 'map') && findNote(id)
   if (route === 'studio') studio!.showStudio(id, step)
   else if (route === 'studio-wiki') showWikiStudio(id)
-  else if (route === 'definitions') showDefinitions(id)
+  else if (route === 'definitions' && id && articleById('definition-' + id))
+    showReading('definition-' + id)
+  else if (route === 'definitions') showDefinitions()
+  else if (route === 'brain' && id === 'questions') questionIndex()
   else if (route === 'collection') showCollection(id, step)
   else if (route === 'studies') showStudies(id)
   else if (route === 'books') bookIndex(id)
@@ -106,6 +109,7 @@ export function show(currentPage: string, route: string, id: string, step: strin
   else showCatalog(current, id)
 }
 window.addEventListener('praxeum-language', () => {
+  if (document.body.classList.contains('at-entrance')) return
   const request = prepareEditions()
   if (!request) return switchContent()
   void request.then(() => {
@@ -117,8 +121,12 @@ window.addEventListener('praxeum-language', () => {
 })
 function switchContent() {
   const [route, id, step] = location.hash.slice(1).split('/')
-  if (!route || route === 'brain' || route.startsWith('studio')) return
+  if (!route || route.startsWith('studio') || document.body.classList.contains('at-entrance'))
+    return
   refreshCatalog()
+  if (route === 'brain' && id === 'questions') return questionIndex()
+  if (route === 'definitions' && id && articleById('definition-' + id))
+    return showReading('definition-' + id)
   if (route === 'read') {
     const draft = document.querySelector<HTMLTextAreaElement>('#comment-body')?.value
     const lead = main.querySelector('.reader .lead')
@@ -151,12 +159,16 @@ function switchContent() {
 }
 window.addEventListener('nostr-content', (event) => {
   const [route, id, step] = location.hash.slice(1).split('/')
-  if (!route || route === 'brain') return
+  if (!route || document.body.classList.contains('at-entrance')) return
   const changed = (event as CustomEvent<boolean>).detail
-  const previous = articleById(id)
+  const previous = id && route === 'read' ? articleById(id) : undefined
   if (changed) refreshCatalog()
-  if (route === 'read' && previous === articleById(id)) return refreshComments(id)
+  if (route === 'read' && (!changed || previous === articleById(id))) return refreshComments(id)
+  if (route === 'definitions' && id && !changed) return refreshComments('definition-' + id)
   if (!changed) return
+  if (route === 'brain' && id === 'questions') return questionIndex()
+  if (route === 'definitions' && id)
+    return articleById('definition-' + id) ? showReading('definition-' + id) : showDefinitions()
   if (route === 'studio-wiki') return
   if (route === 'studio') return studio?.refreshStudio()
   // Keep the current reading position and input when a revision arrives.

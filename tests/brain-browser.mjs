@@ -1,13 +1,22 @@
 import { builtinNotes } from '../src/brain/data.ts'
-import { articles } from './repository.mjs'
+import { articles, czechArticles } from './repository.mjs'
 import assert from 'node:assert/strict'
 export async function testBrain(page) {
   const click = (selector) => page.locator(selector).click()
   const wait = (selector) => page.locator(selector).first().waitFor()
   await wait('#brain-find')
+  assert.equal(await page.locator('.entry-links a').count(), 1)
+  await click('#navigation')
+  await click('.navigation-modal details summary')
+  await click('.navigation-modal [href="#brain/questions"]')
+  await wait('.questions-head')
+  const ids = new Set(articles.map((a) => a.id))
+  const manuscriptQuestions = [...articles, ...czechArticles.filter((a) => !ids.has(a.id))].filter(
+    (a) => a.brain,
+  )
   assert.equal(
     await page.locator('.question').count(),
-    builtinNotes.length + articles.filter((a) => a.brain).length,
+    builtinNotes.length + manuscriptQuestions.length,
   )
   await page.selectOption('#brain-group', { label: 'Housing' })
   assert.equal(await page.locator('.question').count(), 4)
@@ -42,9 +51,11 @@ export async function testBrain(page) {
   await page.keyboard.press('Control+k')
   await page.fill('#lookup', 'cybersn')
   await page.keyboard.press('Enter')
-  await wait('.node-columns,.reader')
-  assert.match(page.url(), /cybersyn$/)
-  await click('#site-header a[href="#archive"]')
+  await wait('.reader h1')
+  assert.match(page.url(), /#read\/(?:question-)?cybersyn$/)
+  await click('#navigation')
+  await click('.navigation-modal details summary')
+  await click('.navigation-modal a[href="#archive"]')
   await wait('#archive-query')
   await click('[data-category="Statistics"]')
   assert.ok((await page.locator('.archive-entry').count()) >= 3)
@@ -63,6 +74,7 @@ export async function testBrain(page) {
   await wait('.node-page')
   await click('.follow a[href="#note/iceland"]')
   await wait('.node-page a[href="#archive/iceland-ari"]')
-  await click('#site-header a[href="#library"]')
+  await click('#navigation')
+  await click('.navigation-modal a[href="#library"]')
   console.log('Brain search, links, history, maps, proof, bookmarks and data passed.')
 }

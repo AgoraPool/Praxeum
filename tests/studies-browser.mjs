@@ -62,11 +62,15 @@ export async function testStudies(page) {
   await page.click('.study-nav [data-save]')
   await page.keyboard.press('Control+k')
   await page.fill('#lookup', 'uninsured neighbor')
-  await page.click('.lookup-items [href="#studies/U75"]')
+  await page.click('.lookup-items [href="#read/study-u75"]')
+  await page.click('.reader .reading-link[href="#studies/U75"]')
   await page.click('.study-source a[href="#archive/obion-county"]')
   await page.click('.archive-related a[href="#studies/U75"]')
   await page.waitForSelector('.study-proof')
   await page.click('#site-header a[href="#brain"]')
+  await page.waitForSelector('#brain-find')
+  await page.keyboard.press('g')
+  await page.keyboard.press('q')
   await page.waitForSelector('.study-banner')
   console.log(
     'Study filters, objections, sources, proof selection, bookmarks, global search and backlinks passed.',

@@ -2,6 +2,7 @@ import { readFileSync, readdirSync } from 'node:fs'
 import './definitions.mjs'
 import { debateTranslations } from './debates.mjs'
 import { save } from './content.mjs'
+import { steps } from '../src/library/path.ts'
 
 // Load the readers only after all of the generated inputs exist on a fresh checkout.
 const { readManuscript } = await import('../src/library/includes.ts')
@@ -31,11 +32,15 @@ save(
   'csOnly',
   cs.filter((a) => !originals.has(a.id)),
 )
-const index = (rows) =>
-  rows
-    .filter((a) => a.brain)
-    .map(({ id, brain, notes, tags, level, topic }) => ({ id, brain, notes, tags, level, topic }))
-save('questions', { en: index(en), cs: index(cs) })
+const premiseTitles = (rows) =>
+  Object.fromEntries(
+    steps.map((id) => {
+      const article = rows.find((a) => a.id === id)
+      if (!article) throw new Error('Missing debate article ' + id)
+      return [id, article.title]
+    }),
+  )
+save('premises', { en: premiseTitles(en), cs: premiseTitles(cs) })
 const csById = new Map(cs.map((a) => [a.id, a]))
 const labels = Object.create(null)
 const norm = (s) => s.trim().replace(/\s+/g, ' ')

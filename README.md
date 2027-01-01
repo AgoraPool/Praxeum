@@ -1,6 +1,6 @@
 # Ancap Brain · Praxeum
 
-[Open Praxeum](https://agorapool.github.io/Praxeum/) · [All articles](https://agorapool.github.io/Praxeum/#library/articles) · [Definitions](https://agorapool.github.io/Praxeum/#definitions) · [Edit Markdown · Úpravy textů](content/README.md)
+[Open Praxeum](https://agorapool.github.io/Praxeum/) · [Start the debate](https://agorapool.github.io/Praxeum/#debate) · [All texts](https://agorapool.github.io/Praxeum/#library) · [Definitions](https://agorapool.github.io/Praxeum/#definitions) · [Edit Markdown · Úpravy textů](content/README.md)
 
 ## Mission
 
@@ -14,7 +14,7 @@ Both languages are priorities for original works and translations. Readers shoul
 
 ## What’s available today
 
-Explore a question about Austrian economics, libertarian ethics, law or political philosophy. Follow an objection to the next argument, inspect its sources, run a simulation or read the underlying Lean proof. The bundled collection includes 122 linked questions in English and Czech, 683 bilingual catalog entries, 277 argument studies, 120 readings, 56 debates with counterarguments, 324 evidence records, 28 simulations, six interactive examples and 203 checked theorems.
+Explore a question about Austrian economics, libertarian ethics, law or political philosophy. Follow an objection to the next argument, inspect its sources, run a simulation or read the underlying Lean proof. The bundled collection includes 122 linked questions in English and Czech, 683 bilingual catalog entries, 277 argument studies, 127 standalone articles, 56 debates with counterarguments, 324 evidence records, 28 simulations, six interactive examples and 203 checked theorems.
 
 [Books and sources](docs/COLLECTION.md) · [Translation · Překlad](docs/TRANSLATION.md) · [Argument studies](docs/STUDIES.md) · [Book index](docs/BOOKS.md) · [Critiques](docs/CRITIQUES.md) · [Guided debates](#guided-debates) · [Road funding](#voluntary-road-funding) · [Edit the articles](content/articles/) · [Authoring guide](content/README.md) · [Nostr protocol](docs/NOSTR.md) · [Lean sources](Economics/) · [Rebuild and verify](#rebuild-and-verify)
 
@@ -22,9 +22,9 @@ Explore a question about Austrian economics, libertarian ethics, law or politica
 
 [Definitions](http://localhost:3000/#definitions) opens with `g w`. Type a term in English or Czech, even without accents. In prose, hover over a dotted underline or focus the term with Tab. Escape closes the preview. Click or tap to see the other language, a related question and examples linked to their original passages. The same links appear in new articles and public comments. Existing links, controls, formulas, code and quoted source titles retain their own behavior.
 
-[All articles](https://agorapool.github.io/Praxeum/#library/articles) brings together 899 readings. The [Markdown collection](content/README.md) includes 120 standalone articles, 122 questions, 277 studies, 324 evidence records and 56 debate reviews in each language. Each edition links back to the original view for its controls, evidence or proof. The editions reuse the underlying material, so they add no duplicate studies to the research counts.
+[All texts](https://agorapool.github.io/Praxeum/#library) opens the [Markdown collection](content/README.md) in one reader. Each language has 2,432 entries, including 180 definitions. You can follow a question to a study, a worked example or a source guide without changing readers. Some entries explain the same research from different angles. A guide may link to an external book or paper in its original language.
 
-[Slovník](http://localhost:3000/#definitions) otevřete klávesami `g w`. Hledat můžete i bez diakritiky. Když na tečkovaně podtržený pojem najedete myší nebo na něj přejdete tabulátorem, uvidíte krátkou definici. Kliknutím otevřete celé heslo s příklady. [Všechny články](http://localhost:3000/#library/articles) si můžete číst česky i anglicky. Z článku se dostanete přímo k původní otázce, studii, dokladu nebo rozboru námitky.
+[Slovník](http://localhost:3000/#definitions) otevřete klávesami `g w`. Hledat můžete i bez diakritiky. Když na tečkovaně podtržený pojem najedete myší nebo na něj přejdete tabulátorem, uvidíte krátkou definici. Kliknutím otevřete celé heslo s příklady. [Všechny texty](https://agorapool.github.io/Praxeum/#library) zahrnují 2 432 položek v každém jazyce včetně 180 hesel. Otázky, studie, příklady i průvodce četbou se otevírají ve stejné čtečce. Odkazy na původní knihy a studie mohou vést k cizojazyčným zdrojům.
 
 Edit a [definition in English](content/definitions/) or [česky](content/cs/definitions/) and keep its filename stable. The [definition guide](docs/DEFINITIONS.md) covers aliases, case forms and signed updates. Praxeum links the longest matching phrase when displaying a passage and leaves the signed text intact.
 
@@ -136,6 +136,9 @@ Press **?** or open the top-right menu on the homepage and choose **Keyboard sho
 | `gg`, `G` | Jump to the start or end. On the homepage, `gg` returns focus to search. |
 | `f` | Show letters on visible internal links. Type the letters to follow a link. |
 | `/`, `Ctrl K` or `⌘ K` | Search this list or search everything. Use the arrow keys or Ctrl J and Ctrl K to select results. |
+| `g d` | Choose the first premise you dispute. |
+| `g r` | Browse all texts. |
+| `g i` | Open the interactive debate cases. |
 | `g x` | Open the debate guide on socialism and the state. |
 | `g q`, `g m`, `g l` | Go to the questions, the argument map or the bilingual catalog. |
 | `s` | Toggle a bookmark. |
@@ -241,7 +244,11 @@ Read [Can a contract solve the free rider problem?](content/articles/assurance-c
 
 ## Start with an objection
 
-The homepage and `#brain` open with search and three links. Choose **Questions**, scroll down or open `#brain/questions` to browse the index. The top-right menu also leads to the simulations, proofs and evidence. Use **Ctrl K**, **⌘ K** or **/** for search across the collection. Open a note, choose a follow-up objection or follow a linked premise. **Map connections** shows questions that lead into the current note and the arguments it leads to. You can bookmark notes locally or copy a link with the chain icon. People opening a private preview need access to it. An offline link needs the same HTML file available locally.
+Search by question or topic, or [start the debate](https://agorapool.github.io/Praxeum/#debate). Six claims follow a village dispute over water. Pick the first one you question. For example, [does owning a pump give you a right to exclude others from a spring?](https://agorapool.github.io/Praxeum/#read/premise-property) Follow a challenge, return to that premise or advance. A link such as `#read/question-ownership/from-property` preserves the starting point when you share it. Praxeum does not record your agreement. If you accept all six, [the last reading](https://agorapool.github.io/Praxeum/#read/premise-conclusion) asks what it would still take for voluntary institutions to replace the state.
+
+Vyhledejte otázku nebo téma, případně [začněte debatu](https://agorapool.github.io/Praxeum/#debate). Šest tvrzení vychází ze sporu o vodu ve vesnici. Vyberte první, o kterém pochybujete. Prozkoumejte námitku a vraťte se k původnímu tvrzení nebo pokračujte k dalšímu. Pokud souhlasíte se všemi šesti, závěr zkoumá, za jakých podmínek by dobrovolné instituce mohly nahradit stát.
+
+The menu keeps the [question index](https://agorapool.github.io/Praxeum/#brain/questions), map, simulations, proofs and research tools available. Use **Ctrl K**, **⌘ K** or **/** for search. You can bookmark readings locally or copy a link with the chain icon.
 
 - Start with `#note/ancap` for the argument about political authority and consent.
 - Try `#map/calculation` to trace the argument about economic calculation. The map shows cross-references, including disagreements. Edges do not mean logical entailment.
@@ -250,7 +257,7 @@ The homepage and `#brain` open with search and three links. Choose **Questions**
 
 ## Explore the library
 
-Use the search field or press `/` to look for a question, subject or author. Topic, reading level and format filters work together. Use the bookmark control to save items in the current browser. Browsing requires no sign-in. Search runs locally.
+Use the search field or press `/` to look for a question, subject or author. Search accepts either language, including Czech without accents. The full bilingual index loads on demand. Use the bookmark control to save items in the current browser. Browsing requires no sign-in. Search runs locally.
 
 - Try **roads** for a beginner account of financing, traffic risk, land assembly and access.
 - Try **IP** for the difference between signing a contract, copying a work and independently inventing a device.

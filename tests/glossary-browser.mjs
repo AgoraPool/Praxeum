@@ -86,7 +86,7 @@ try {
   const original = await page.textContent('.reader h1')
   await verifyLinks()
   const d = definitionById.get('market-price')
-  assert.equal(await page.getAttribute(term, 'href'), '#definitions/market-price')
+  assert.equal(await page.getAttribute(term, 'href'), '#read/definition-market-price')
   await page.hover(term)
   await shown('#definition-tip')
   assert.equal(await page.getAttribute(term, 'aria-describedby'), 'definition-tip')
@@ -108,7 +108,7 @@ try {
   await page.click(term)
   await shown('.term-page')
   assert.equal(await page.textContent('.term-meaning'), d.en[1])
-  assert.equal(await count('.term-page .definition-link[href="#definitions/market-price"]'), 0)
+  assert.equal(await count('.term-page .definition-link[href="#read/definition-market-price"]'), 0)
   await page.click('.term-page .up-link')
   await shown('#term-list')
   assert.equal(await count('#term-list a'), definitions.length)
@@ -117,7 +117,7 @@ try {
   await shown('.term-page')
   assert.equal(await page.textContent('.term-page h1'), 'Economic calculation problem')
   await page.click('.term-uses section a')
-  await shown('.reader h1')
+  await shown('.reader:not(.term-page) h1')
   await page.keyboard.press('g')
   await page.keyboard.press('w')
   await shown('#term-list')
@@ -128,13 +128,16 @@ try {
   assert.equal(await count('#term-list a'), definitions.filter((d) => d.topic === 'Law').length)
   await page.keyboard.press('Control+k')
   await page.fill('#lookup', 'marginal utility')
-  await page.click('.lookup-items a[href="#definitions/marginal-utility"]')
+  await page.click('.lookup-items a[href="#read/definition-marginal-utility"]')
   await shown('.term-page')
-  await go('library/articles', '.reading-shelves')
+  await go('library/articles', '#grid .card-link')
   assert.equal(await count('#grid .card-link'), 48)
   assert.equal(
-    await page.innerText('[href="#library/articles"][aria-current] small'),
-    String(articles.length + editions.size),
+    await page.getAttribute('#results-label [data-total]', 'data-total'),
+    String(
+      new Set(['en', 'cs'].flatMap((lang) => repositoryEditions(lang).map((a) => a.id))).size +
+        definitions.length,
+    ),
   )
   await page.click('.more-readings')
   assert.equal(await count('#grid .card-link'), 96)
@@ -296,7 +299,7 @@ try {
   for (const [hash, sel] of [
     ['definitions', '#term-list'],
     ['definitions/economic-calculation', '.term-page'],
-    ['library/articles', '#mobile-shelf'],
+    ['library/articles', '#grid .card-link'],
     ['read/question-calculation', term],
   ]) {
     await go(hash, sel)

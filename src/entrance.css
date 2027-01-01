@@ -1,4 +1,4 @@
-/* The first screen stays independent of the height of the question index. */
+/* The two paths share a quiet dark entrance. */
 html:has(body.at-home),
 body.at-home {
   --night: #0e0e0d;
@@ -146,50 +146,39 @@ body.at-home {
   height: 26px;
 }
 .entry-links {
-  --space: clamp(17px, 3.8vw, 46px);
-  display: flex;
-  gap: var(--space);
-  margin-top: clamp(12px, 2.1svh, 26px);
-  color: #e1d7bf;
-}
-.entry-links a {
-  position: relative;
   display: flex;
   align-items: center;
-  min-height: 44px;
-  font: 470 17px/1.3 var(--serif);
-  letter-spacing: 0.01em;
+  gap: 20px;
+  margin-top: clamp(14px, 2.5svh, 32px);
+  color: var(--brass);
 }
-.entry-links a + a::before {
+.entry-links::before,
+.entry-links::after {
   content: '';
-  position: absolute;
-  right: calc(100% + var(--space) / 2 - 2px);
-  width: 4px;
-  height: 4px;
-  background: #c69b4e;
-  transform: rotate(45deg);
-}
-.scroll-cue {
-  position: absolute;
-  bottom: clamp(10px, 3.4svh, 44px);
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  min-height: 44px;
-  color: #c6a463;
-}
-.scroll-cue svg {
-  stroke-width: 1.35;
-}
-.scroll-cue::before,
-.scroll-cue::after {
-  content: '';
-  width: 65px;
+  width: clamp(36px, 6vw, 84px);
   height: 1px;
-  background: linear-gradient(to right, transparent, #8b6a33);
+  background: linear-gradient(to right, transparent, #806232);
 }
-.scroll-cue::after {
+.entry-links::after {
   transform: scaleX(-1);
+}
+.entry-links a,
+.debate-conclusion {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 46px;
+  font: 500 21px/1.3 var(--serif);
+  letter-spacing: -0.02em;
+}
+.entry-links a:hover,
+.debate-conclusion:hover {
+  color: #ffe49e;
+}
+.entry-links a:hover svg,
+.debate-conclusion:hover svg {
+  transform: translateX(3px);
 }
 .questions-head h2 {
   scroll-margin-top: 34px;
@@ -300,9 +289,6 @@ body.at-home {
   .frontispiece {
     padding: 8px 0 24px;
   }
-  .scroll-cue {
-    display: none;
-  }
   .frontispiece h1 {
     margin: 6px 0 16px;
   }
@@ -341,4 +327,220 @@ body.at-home {
   .entry-links a {
     font-size: min(2.4vw, 16px);
   }
+}
+
+.at-entrance main,
+.at-entrance .home {
+  padding-bottom: 0;
+}
+#site-header .actions #navigation {
+  position: relative;
+  margin-left: clamp(10px, 1.7vw, 27px);
+  color: #e7b958;
+}
+#site-header .actions .nav-debate {
+  padding-inline: 11px;
+  font: 500 17px/1.2 var(--serif);
+  color: #ecc271;
+}
+#site-header .bar {
+  flex-wrap: nowrap;
+}
+.navigation-modal nav details {
+  grid-column: 1/-1;
+}
+.navigation-modal nav summary {
+  padding: 12px 10px 6px;
+  color: var(--muted);
+  font-size: 14px;
+}
+.navigation-modal nav details > div {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr));
+  gap: 2px 22px;
+}
+.lookup-items .lookup-copy {
+  display: block;
+  min-width: 0;
+}
+.lookup-items .lookup-copy strong,
+.lookup-items .lookup-copy small {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.lookup-items .lookup-copy strong {
+  font: 500 18px/1.45 var(--serif);
+  letter-spacing: -0.01em;
+}
+.lookup-items .lookup-copy small {
+  margin-top: 2px;
+  font: 420 13px/1.5 var(--sans);
+}
+.lookup-items a svg {
+  flex: none;
+}
+.premises.wrap {
+  width: min(820px, 89%);
+  padding: clamp(20px, 5.1svh, 85px) 0 30px;
+}
+.debate-caption {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  color: var(--brass);
+  text-transform: uppercase;
+  font: 550 11px/1.5 var(--sans);
+  letter-spacing: 0.16em;
+}
+.debate-caption::before {
+  content: '';
+  width: 36px;
+  height: 1px;
+  background: #a38345;
+}
+.premises-head h1 {
+  color: var(--ivory);
+  margin: 17px 0 13px;
+  font: 460 clamp(40px, 6vw, 74px) / 1.07 var(--serif);
+  letter-spacing: -0.047em;
+  text-wrap: balance;
+}
+.at-home .premises-head p {
+  font: 400 16px/1.5 var(--sans);
+  color: #c6bfae;
+}
+.premise-list {
+  list-style: none;
+  padding: 0;
+  margin: clamp(24px, 4.7svh, 55px) 0 19px;
+  border-top: 1px solid #504631;
+}
+.premise-list a {
+  display: flex;
+  align-items: center;
+  gap: clamp(16px, 2.8vw, 40px);
+  padding: clamp(14px, 2.05svh, 22px) 7px;
+  border-bottom: 1px solid #3e382a;
+}
+.premise-list a span {
+  color: var(--brass);
+  font: 450 13px/1 var(--sans);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.06em;
+}
+.premise-list strong {
+  font: 440 clamp(19px, 2.05vw, 24px) / 1.28 var(--serif);
+  letter-spacing: -0.014em;
+}
+.premise-list svg {
+  margin-left: auto;
+  flex: none;
+  color: #b29258;
+  stroke-width: 1.55;
+}
+.premise-list a:is(:hover, :focus-visible) {
+  color: #f3c875;
+  background: linear-gradient(90deg, transparent, #e6a7330b);
+}
+.premise-list a:is(:hover, :focus-visible) svg {
+  color: currentColor;
+  transform: translateX(3px);
+}
+.debate-conclusion {
+  color: var(--brass);
+  margin-left: 7px;
+  font-size: 19px;
+}
+@media (max-width: 740px) {
+  #site-header .bar {
+    height: 64px;
+  }
+  .at-home .premises-head p {
+    font-size: 15px;
+  }
+  #site-header .actions .nav-debate {
+    display: none;
+  }
+  .premise-list a {
+    padding: 12px 1px;
+  }
+  .premise-list {
+    margin: 24px 0 12px;
+  }
+  .premises-head h1 {
+    font-size: clamp(35px, 8.5vw, 47px);
+    margin: 14px 0;
+  }
+  .premises.wrap {
+    padding-top: 22px;
+  }
+  .premise-list strong {
+    font-size: 18px;
+  }
+  .premise-list a {
+    align-items: baseline;
+  }
+  .premise-list svg {
+    align-self: center;
+  }
+  .premise-list svg {
+    width: 16px;
+  }
+  .debate-conclusion {
+    margin-left: 0;
+  }
+  .entry-links a,
+  html[lang='cs'] .entry-links a {
+    font-size: 19px;
+  }
+  .debate-caption {
+    font-size: 10px;
+    letter-spacing: 0.11em;
+    gap: 10px;
+  }
+  .debate-caption::before {
+    width: 22px;
+  }
+}
+@media (max-width: 390px) {
+  #site-header .actions {
+    gap: 0;
+  }
+  #site-header .actions #navigation {
+    margin-left: 9px;
+  }
+  .at-home #site-header .actions :is(button, a) {
+    min-width: 31px;
+  }
+  .entry-links {
+    gap: 14px;
+  }
+  #brain-find {
+    font-size: 14px;
+    gap: 9px;
+  }
+}
+@media (max-height: 510px) and (min-width: 550px) {
+  .entry-links a,
+  html[lang='cs'] .entry-links a {
+    font-size: 17px;
+  }
+  .entry-links {
+    margin-top: 8px;
+    gap: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  html[lang='cs'] .at-entrance .entry-links a {
+    font-size: 19px;
+  }
+}
+.at-entrance .nav-debate,
+#site-header:has(+ main .discussing) .actions .nav-debate {
+  display: none !important;
 }

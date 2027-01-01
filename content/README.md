@@ -22,6 +22,12 @@
 
 **Na Nostru** otevřete [Studio](https://agorapool.github.io/Praxeum/#studio), vyberte jazyk a vyhledejte český či anglický název nebo vložte jméno souboru. Zkontrolujte náhled a podepište vybranou verzi. Odkaz na GitHub vede přímo ke zdrojovému souboru. Pojmy upravíte v [editoru slovníku](https://agorapool.github.io/Praxeum/#studio-wiki).
 
+### Edit the opening debate · Úpravy úvodní debaty
+
+The [six premises](https://agorapool.github.io/Praxeum/#debate) and conclusion are ordinary `premise-*.md` articles. Start with [the spring example](articles/premise-property.md) or search for `premise-property` in Studio. The `title` is the claim readers choose. Put the questions readers can challenge next in `notes`, in display order. For example, `notes: [ownership, commons, exclusion]` links first to [question-ownership.md](questions/question-ownership.md). That question’s `next` links continue the argument. Use the same ID in both languages. [The conclusion](articles/premise-conclusion.md) has its own “I agree so far” link.
+
+[Šest východisek](https://agorapool.github.io/Praxeum/#debate) a závěr najdete v běžných článcích `premise-*.md`. Otevřete [příklad s pramenem](cs/articles/premise-property.md) nebo ve Studiu vyhledejte `premise-property`. Pole `title` určuje znění tvrzení. Do `notes` zapište navazující otázky v pořadí, v jakém se mají zobrazit. První položka v `notes: [ownership, commons, exclusion]` odkazuje na [question-ownership.md](cs/questions/question-ownership.md). Další průběh určují odkazy `next` u dané otázky. V obou jazycích zachovejte stejné identifikátory. Na [závěr](cs/articles/premise-conclusion.md) vede samostatný odkaz „Zatím souhlasím“.
+
 ### Keep links intact · Zachování odkazů
 
 - **Ordinary articles** can start in either language. To add the other edition, use the same filename in the other folder. Both files have their own text and bibliography. See the [copyable example](#edit-in-github).

@@ -11,7 +11,9 @@ const skip =
 function decorate(node: Text, pending: ReadonlyMap<Text, string>) {
   const el = node.parentElement
   if (!el || pending.has(node) || node.length < 2 || !el.closest(prose) || el.closest(skip)) return
-  const hits = findTerms(node.data).filter((h) => termUrl(h.term.id) !== location.hash)
+  const hits = findTerms(node.data).filter(
+    (h) => termUrl(h.term.id) !== location.hash && location.hash !== '#definitions/' + h.term.id,
+  )
   if (!hits.length) return
   // Keep the text independent of rules for UI labels such as #map-center span.
   const wrapper = document.createElement('glossary-text')

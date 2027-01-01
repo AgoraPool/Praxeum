@@ -10,11 +10,12 @@ export const destinations: Record<
   m: { id: 'map/ancap', label: 'Argument map', symbol: 'Network' },
   c: { id: 'critiques', label: 'Common critiques', symbol: 'MessageSquare' },
   x: { id: 'claims', label: 'Socialism & the state', symbol: 'Scale' },
-  d: { id: 'debates', label: 'Guided debates', symbol: 'MessagesSquare' },
+  d: { id: 'debate', label: 'Start the debate', symbol: 'MessagesSquare' },
+  i: { id: 'debates', label: 'Guided debates', symbol: 'MessagesSquare' },
   a: { id: 'studies', label: 'Argument studies', symbol: 'FileSearch' },
   b: { id: 'books', label: 'Book index', symbol: 'BookOpen' },
   l: { id: 'collection', label: 'Books & sources', symbol: 'LibraryBig' },
-  r: { id: 'library', label: 'Reading library', symbol: 'ScrollText' },
+  r: { id: 'library', label: 'All texts', symbol: 'ScrollText' },
   w: { id: 'definitions', label: 'Definitions', symbol: 'BookOpen' },
   s: { id: 'simulators', label: 'Simulators', symbol: 'ChartSpline' },
   p: { id: 'proofs', label: 'Lean proofs', symbol: 'CodeXml' },
@@ -78,6 +79,8 @@ export function showKeys() {
 }
 
 const rowSelectors = [
+  '.front-choice',
+  '.premise-option',
   '#question-list .question',
   '#term-list .term-item',
   '.tag-index .question',
@@ -155,10 +158,12 @@ function navigateMenu(event: KeyboardEvent) {
   const k = event.key
   const previous = sequence
   clear()
-  const links = Array.from(dialog.querySelectorAll<HTMLElement>('nav a, .menu-keys'))
+  const links = Array.from(
+    dialog.querySelectorAll<HTMLElement>('nav a, nav summary, .menu-keys'),
+  ).filter((a) => a.getClientRects().length)
   const index = links.indexOf(document.activeElement as HTMLElement)
   if (previous === 'g' && destinations[k]) {
-    links.find((a) => a.getAttribute('href') === '#' + destinations[k].id)?.click()
+    dialog.querySelector<HTMLElement>('nav a[href="#' + destinations[k].id + '"]')?.click()
   } else if (k === 'g' && previous !== 'g') pending(k)
   else if (k === 'g' || k === 'G') select(k === 'g' ? links[0] : links[links.length - 1])
   else if (k === 'j' || k === 'k') {
@@ -361,7 +366,7 @@ export function installKeys() {
     if (previous === 'g' && destinations[k]) {
       event.preventDefault()
       if (k === 'q' && location.hash === '#' + destinations.q.id) return showQuestions()
-      const current = location.hash.match(/^#note\/([a-z0-9-]+)$/)
+      const current = location.hash.match(/^#(?:note\/|read\/question-)([a-z0-9-]+)(?:\/|$)/)
       location.hash = k === 'm' && current ? 'map/' + current[1] : destinations[k].id
       return
     }

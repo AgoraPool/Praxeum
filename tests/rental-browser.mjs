@@ -38,10 +38,11 @@ export async function testRentalAccess(page) {
   await page.click('.rental-reading [href="#read/czech-housing"]')
   await page.waitForSelector('#cite-1')
   assert.equal(
-    await page.getAttribute('#cite-1 .source-companions a[href^="#collection"]', 'href'),
-    '#collection/cz-prices-flats',
+    await page.getAttribute('#cite-1 .source-companions a[href^="#read/work-"]', 'href'),
+    '#read/work-cz-prices-flats',
   )
-  await page.click('#cite-1 a[href="#archive/cz-flat-transactions"]')
+  await page.click('#cite-1 a[href="#read/evidence-cz-flat-transactions"]')
+  await page.click('.reader .reading-actions a[href="#archive/cz-flat-transactions"]')
   await page.waitForSelector('.archive-comparison')
   assert.match(await page.textContent('.archive-comparison'), /115\s889/)
   assert.ok(

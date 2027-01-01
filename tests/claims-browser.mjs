@@ -43,6 +43,7 @@ try {
     assert.ok(await page.evaluate(() => document.body.scrollWidth <= innerWidth + 1), id)
   await open('')
   await page.click('#navigation')
+  await page.click('.navigation-modal details summary')
   await page.click('.navigation-modal a[href="#claims"]')
   await casePanel(claims[0])
   assert.equal(await page.locator('.claim-row').count(), claims.length)
@@ -69,7 +70,8 @@ try {
   await page.click('[data-group="-1"]')
   await press('Control+k')
   await page.fill('#lookup', 'Kardelj')
-  await page.click('.lookup-items [href="#claims/tito-enterprises"]')
+  await page.click('.lookup-items [href="#read/claim-tito-enterprises"]')
+  await page.click('.reader [href="#claims/tito-enterprises"]')
   await page.waitForSelector('#claim-detail [href="#read/tito-enterprises"]')
   for (const lang of ['en', 'cs']) {
     const cs = lang === 'cs'
@@ -280,17 +282,17 @@ try {
       await fits(c.id)
       if (!c.featured && !review.reply) continue
       await page.click('.claim-primary')
-      await page.waitForSelector('.reader [href="#claims/' + c.id + '"]')
+      await page.waitForSelector('.reader [href="#read/claim-' + c.id + '"]')
       assert.equal(await page.textContent('.reader h1'), tr(a.title), c.id)
       assert.equal(
-        (await page.textContent('.reader a[href="#claims/review/' + c.id + '"]')).trim(),
+        (await page.textContent('.reader a[href="#read/debate-' + c.id + '"]')).trim(),
         tr(review.title),
       )
       assert.equal(await page.locator('.reader .citation').count(), a.sources.length)
       if (review.reply) {
         for (const prefix of ['review-', 'reply-'])
           assert.ok(
-            await page.locator('.reader [href="#archive/' + prefix + c.id + '"]').count(),
+            await page.locator('.reader [href="#read/evidence-' + prefix + c.id + '"]').count(),
             c.id,
           )
         assert.equal(
@@ -299,7 +301,7 @@ try {
         )
       }
       for (const r of records)
-        assert.ok(await page.locator('.reader [href="#archive/' + r.id + '"]').count(), c.id)
+        assert.ok(await page.locator('.reader [href="#read/evidence-' + r.id + '"]').count(), c.id)
       assert.deepEqual(
         await page.locator('.reader .citation p').allTextContents(),
         a.sources.map((s) => tr(s.note)),

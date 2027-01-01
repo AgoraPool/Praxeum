@@ -4,7 +4,9 @@ import { articles } from './repository.mjs'
 import tables from '../src/verified/tables.json' with { type: 'json' }
 
 export async function testCritiques(page) {
-  await page.click('.hero-links [href="#critiques"]')
+  await page.click('#navigation')
+  await page.click('.navigation-modal details summary')
+  await page.click('.navigation-modal [href="#critiques"]')
   await page.waitForSelector('.quick-critique')
   assert.equal(await page.locator('.quick-critique').count(), critiques.length)
   assert.equal(await page.locator('.quick-critique[open]').count(), 1)

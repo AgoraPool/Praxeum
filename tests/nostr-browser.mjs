@@ -267,7 +267,7 @@ The bridge needs two lots. [1]
 
   const questionId = 'article-' + slug
   const questionLink = `a[href="#note/${questionId}"]`
-  await navigate('brain')
+  await navigate('brain/questions')
   await page.locator('#question-list ' + questionLink).click()
   await page.waitForSelector('.node-page')
   assert.equal(await page.innerText('.node-page h1'), question.title)
@@ -458,7 +458,7 @@ The bridge needs two lots. [1]
   assert.equal(await card.count(), 0)
   await navigate('read/' + slug)
   assert.equal(await page.innerText('.reader h1'), 'Article unavailable')
-  await navigate('brain')
+  await navigate('brain/questions')
   await page.waitForSelector('#question-list')
   assert.equal(await page.locator('#question-list ' + questionLink).count(), 0)
   await navigate('note/' + questionId)

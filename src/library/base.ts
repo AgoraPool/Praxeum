@@ -34,8 +34,8 @@ function companion(
     ...fields,
   }
 }
-// The short annotations have their own addresses in Studio. Keep them out of
-// the reading count, since they already appear in books, studies and sources.
+// Short annotations have their own reading and Studio addresses. The research
+// indexes still count each underlying book, study or source only once.
 function companions() {
   const result = [...claimArticles(repositoryArticles), ...guideArticles]
   for (const row of bookRows)

@@ -1,12 +1,29 @@
-import { builtinNotes } from '../brain/data.ts'
-import { questions } from './questions.ts'
-
 // The entrance never has to download the library or a translation model.
 export const coreCs: Record<string, string> = {
   Definitions: 'Slovník',
   Housing: 'Bydlení',
   'Socialism & the state': 'Socialismus a stát',
-  ...Object.fromEntries(builtinNotes.map((note) => [note.title, questions[note.id]])),
+  'Start the debate': 'Začít debatu',
+  'Where do we disagree?': 'V čem se neshodneme?',
+  'The case for anarcho-capitalism': 'Argumenty pro anarchokapitalismus',
+  'Choose the first claim you disagree with or want to question.':
+    'Vyberte první tvrzení, se kterým nesouhlasíte nebo o kterém pochybujete.',
+  'I agree so far. What follows?': 'Zatím souhlasím. Co z toho plyne?',
+  'All premises': 'Všechna východiska',
+  'Search by question or topic…': 'Hledat otázku nebo téma…',
+  'More tools': 'Další nástroje',
+  'All texts': 'Všechny texty',
+  'Next premise': 'Další východisko',
+  'What follows?': 'Co z toho plyne?',
+  'What would you challenge?': 'S čím nesouhlasíte?',
+  'Return to this premise': 'Zpět k tomuto východisku',
+  'Back to the conclusion': 'Zpět k závěru',
+  'Explore another question': 'Prozkoumat jinou otázku',
+  'Follow the argument': 'Pokračovat v argumentaci',
+  'View on the map': 'Zobrazit na mapě',
+  Premise: 'Východisko',
+  Conclusions: 'Závěry',
+  'Look at the evidence': 'Prozkoumat důkazy',
   Lean: 'Lean',
   'Skip to content': 'Přejít na obsah',
   'Praxeum home': 'Praxeum – úvod',

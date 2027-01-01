@@ -1,14 +1,15 @@
+import './browse.css'
+import { loadIndex, matchingUrls } from '../brain/search'
+import { readingUrl, steps } from './path'
+import { definitions } from '../glossary/index'
+import { definitionArticle, termFor } from '../glossary/reading'
 import { caseIndex } from '../simulators/caseIndex'
 import { claims } from '../brain/claimData'
 import { caseText } from '../simulators/caseText'
 import { written } from '../translation/origin'
 import { collection } from '../collection'
-import { workLink } from '../collection/search'
-import { libraryPanel } from '../collection/view'
 import { normalize, tokens } from '../shared/normalize'
-import { searchCzech } from '../translation/language'
 export { normalize, tokens }
-import { studies } from '../studies/index'
 import { notes, syncArticleNotes } from '../brain/data'
 import { models } from '../simulators/models'
 import { shelves } from './editions'
@@ -18,13 +19,23 @@ import type { Publication } from '../nostr/events'
 import { syncEditorial } from './live'
 export { origins, compiledArticles } from './base'
 import { publications } from '../nostr/platform'
-import { type Article, type CatalogEntry, levels, formats, topics } from './types'
+import { type Article, type CatalogEntry } from './types'
 import { $, esc, icon } from '../shared/ui'
 import { saveButton, saved } from './saved'
 
 export const articles: Article[] = []
 const readingsById = new Map<string, Article>()
-export const articleById = (id: string) => readingsById.get(id)
+export const articleById = (id: string) => {
+  const d = termFor(id)
+  return d ? definitionArticle(d, editionLanguage()) : readingsById.get(id)
+}
+export function readingEntries() {
+  const lang = editionLanguage()
+  return [
+    ...Array.from(readingsById.values()).filter((a) => !termFor(a.id)),
+    ...definitions.map((d) => definitionArticle(d, lang)),
+  ]
+}
 export const allArticles = () => [
   ...articles,
   ...Array.from(compiledArticles.keys(), (id) => readingsById.get(id)!),
@@ -44,6 +55,8 @@ export function prepareEditions() {
 }
 export const activePublication = (id: string) => published.get(id)
 export function isCzechEdition(id: string) {
+  const d = termFor(id)
+  if (d) return (d.only ?? editionLanguage()) === 'cs'
   const p = activePublication(id)
   return p
     ? p.event.tags.some((t) => t[0] === 'd' && t[1] === 'cs:' + id)
@@ -276,7 +289,7 @@ export function refreshCatalog() {
   readingsById.clear()
   function signed(items: typeof live) {
     for (const [id, p] of items) {
-      if (readingsById.has(id)) continue
+      if (readingsById.has(id) || termFor(id)) continue
       published.set(id, p)
       readingsById.set(id, p.article)
     }
@@ -305,7 +318,7 @@ export function refreshCatalog() {
 }
 refreshCatalog()
 export const entryUrl = (e: CatalogEntry) =>
-  `#${e.kind === 'Simulator' ? 'simulator' : 'read'}/${e.id}`
+  e.kind === 'Simulator' ? '#simulator/' + e.id : readingUrl(e.id)
 export const minutes = (a: Article) =>
   Math.max(
     1,
@@ -337,6 +350,13 @@ const portraits = (id: string) =>
   id === 'cycle-paper' ? [models[2], models[3]] : models.filter((m) => m.id === id)
 const sharedCovers = new Map([
   ...claims.filter((c) => c.featured).map((c): [string, string] => [c.id, c.cover]),
+  ['premise-value', 'praxeology'],
+  ['premise-choice', 'ownership'],
+  ['premise-property', 'restitution'],
+  ['premise-exchange', 'calculation'],
+  ['premise-force', 'consent'],
+  ['premise-law', 'courts'],
+  ['premise-conclusion', 'ancap'],
   ['service-contracts', 'roads'],
   ['school-choice', 'praxeology'],
   ['patronage', 'ip'],
@@ -414,12 +434,7 @@ export function card(e: CatalogEntry, compact = false) {
       ? 'data-written="cs"'
       : written(a.title + ' ' + a.answer)
     : ''
-  if (compact)
-    return `<article class="card catalog-row" data-id="${e.id}"><a class="card-link" href="${entryUrl(e)}">
-      <span class="row-type">${icon(kinds[e.kind], 17)} ${e.kind}</span>
-      <div><h2 ${original}>${esc(e.title)}</h2><p ${original}>${esc(e.summary)}</p></div>
-      <small>${e.level}${a ? ` · ${minutes(a)} min` : ''}</small>
-    </a>${saveButton(e.id)}</article>`
+  if (compact) return row({ ...e, url: entryUrl(e) })
   return `<article class="card" data-id="${e.id}">
     <a class="card-link" href="${entryUrl(e)}">
       <div class="cover">${cover(e.id)}<span class="kind ${a ? '' : 'interactive'}">${icon(kinds[e.kind], 15)}${e.kind}</span></div>
@@ -444,207 +459,172 @@ export function hero(title: string, subtitle: string, search = false) {
 export function searchBar(placeholder: string) {
   return `<div class="finder" role="search">${icon('Search', 21)}<input aria-label="${placeholder}" id="query" placeholder="${placeholder}…" autocomplete="off" type="search"/><kbd>/</kbd><button id="empty-input" aria-label="Clear search" hidden>${icon('X', 19)}</button></div>`
 }
-function picker(name: string, label: string, items: readonly string[]) {
-  return `<div class="picker">${icon(name === 'level' ? 'ChartNoAxesColumn' : 'Layers', 16)}
-    <select aria-label="${label}" id="${name}"><option value="">All ${label.toLowerCase()}s</option>${items.map((i) => `<option>${i}</option>`).join('')}</select>${icon('ChevronDown', 15)}</div>`
+type Row = Pick<CatalogEntry, 'id' | 'title' | 'summary'> & { url: string }
+function row({ id, title, summary, url }: Row) {
+  const a = articleById(id)
+  const original = a
+    ? isCzechEdition(id)
+      ? 'data-written="cs"'
+      : written(title + ' ' + summary)
+    : ''
+  const source = a && /^(work|reference|evidence)-/.test(id) ? a.sources[0] : undefined
+  const byline = source ? esc(source.author + ' · ' + source.year) : ''
+  return `<article class="card catalog-row" data-id="${id}">
+    <a class="card-link" href="${url}">
+      <h2 ${byline ? 'translate="no"' : original}>${esc(title)}</h2>
+      <p ${byline ? 'translate="no"' : original}>${byline || esc(summary)}</p>
+    </a>${saveButton(id)}</article>`
 }
 
-const scopeIcons = ['LayoutGrid', 'ChartNoAxesColumn', 'Scale', 'Brain', 'Landmark'] as const
-const aliases: Record<string, string> = {
-  ip: 'intellectual property IP idea patents copying copyright anti IP piracy',
-  nap: 'nonaggression principle',
-  taxation: 'tax taxes theft',
-  pollution: 'environment climate tort externalities',
-  ancap: 'anarchist AnCap libertarianism libertarian',
-  roads:
-    'private roads without the government gov street highway road privatize privatise privatization infrastructure pavement',
-  walmart: 'wallmart wal mart ecp central planning socialism project',
-  cybersyn: 'project cybersyn central planning ecp',
-  cycle:
-    'austrian business cycle theory artificial low interest credit boom or bust ABCT economic crisis',
-}
-function buildIndex(entries: CatalogEntry[]) {
-  return entries.map((e) => {
-    const a = articleById(e.id)
-    const main = normalize(
-      [e.id, e.title, e.topic, e.kind, e.level, ...e.tags, aliases[e.id] || ''].join(' '),
-    )
-    const rest = normalize(
-      [
-        e.summary,
-        a?.answer,
-        ...(a?.sources.map((s) => s.author + ' ' + s.title) ?? []),
-        ...(a?.sections.flatMap((s) => [s.heading, ...s.paragraphs]) ?? []),
-      ].join(' '),
-    )
-    return { e, main, rest }
-  })
-}
-function score(keywords: string[], main: string, rest: string, e: CatalogEntry) {
-  if (!keywords.length) return 1
-  main += ' ' + normalize(searchCzech(e.title))
-  rest += ' ' + normalize(searchCzech(e.summary))
-  const term = keywords.join(' ')
-  let rank = normalize(e.id) === term ? 32 : normalize(e.title).includes(term) ? 15 : 0
-  // Prefer an exact editorial alias to an incidental tag on a narrower reading.
-  const alias = normalize(aliases[e.id] || '')
-  if (alias === term || (keywords.length > 1 && alias.startsWith(term + ' '))) rank += 16
-  if (keywords.includes(e.id)) rank += 6
-  let hits = 0
-  for (const s of keywords) {
-    const t = s.length > 4 ? s.replace(/s$/, '') : s
-    const has = (field: string) =>
-      t.length <= 2 ? (' ' + field + ' ').includes(' ' + t + ' ') : field.includes(t)
-    const value = has(main) ? 7 : has(rest) ? 1 : 0
-    rank += value
-    if (value) hits++
+// Older bookmarks identify an interactive view. Keep the saved link and
+// deletion key intact, but render them in the same list as current readings.
+function legacyBookmark(id: string): Row | undefined {
+  const url = '#' + id
+  if (id.startsWith('collection/')) {
+    const w = collection.find((w) => 'collection/' + w.id === id)
+    if (w) return { id, url, title: w.title, summary: w.author + ' · ' + w.year }
+  } else if (id.startsWith('note/')) {
+    const n = notes.find((n) => 'note/' + n.id === id)
+    if (n)
+      return {
+        id,
+        url,
+        title: n.title,
+        summary: n.claim.replace(/\[\[[a-z0-9-]+\|([^\]]+)\]\]/g, '$1'),
+      }
+  } else if (/^studies\/[a-zA-Z0-9-]+$/.test(id)) {
+    const study = articleById('study-' + id.slice(8).toLowerCase())
+    if (study) return { id, url, title: study.title, summary: study.summary }
   }
-  return hits >= Math.ceil(keywords.length * 0.55) || rank >= 14 ? rank : 0
 }
 
-const defaults = () => ({ q: '', topic: '', level: '', kind: '' })
-const filters = defaults()
+const pageSize = 48
+const savedList = { q: '', limit: pageSize }
+const browse = { q: '', limit: pageSize, shelf: '' }
 export function resetFilters() {
-  Object.assign(filters, defaults())
+  browse.q = ''
+  browse.limit = pageSize
 }
+
 export function showCatalog(section: string, shelf = '') {
-  if (shelf !== 'articles' && !Object.hasOwn(shelves, shelf)) shelf = ''
-  const savedWorks = collection.filter((w) => saved.has('collection/' + w.id))
-  const savedStudies = studies.filter(([id]) => saved.has('studies/' + id))
-  const savedNotes = [...saved]
-    .reverse()
-    .map((key) => notes.find((n) => 'note/' + n.id === key))
-    .filter((n) => !!n)
-  const library = section === 'library',
-    folder = section === 'saved'
-  const readings = library ? allArticles() : []
-  const category = (a: Article) => origins.get(a.id)?.shelf ?? 'reading'
-  const tabs = [['', 'Featured'], ['articles', 'All articles'], ...Object.entries(shelves)]
-  const top = library
-    ? hero(
-        'The Liberty Library',
-        'Explore Austrian economics, libertarian philosophy, and the case for a free society.',
-        true,
-      )
-    : folder
-      ? hero('Saved items', 'Your reading list and simulations, saved in this browser.')
-      : hero(
-          'Simulators',
-          'Run an experiment, inspect the assumptions, and follow the proof in Lean 4.',
-        )
-  $('#main').innerHTML =
-    top +
-    `<div class="wrap results">
-    ${
-      library
-        ? `<nav class="reading-shelves" aria-label="Article collections">${tabs.map(([key, label]) => `<a href="#library${key ? '/' + key : ''}" ${key === shelf ? 'aria-current="page"' : ''}><span>${label}</span>${key ? `<small translate="no">${key === 'articles' ? readings.length : readings.filter((a) => category(a) === key).length}</small>` : ''}</a>`).join('')}
-    <select id="mobile-shelf" aria-label="Article collections">${tabs.map(([key, label]) => `<option value="${key}" ${key === shelf ? 'selected' : ''}>${label}</option>`).join('')}</select></nav>
-    <div id="library-panel"></div><div class="shelf-links"><a href="#definitions">Definitions →</a><a href="#studies">Argument studies →</a><a href="#sources">Browse all sources →</a><a href="#archive">Evidence archive →</a><span data-nostr-status></span></div>`
-        : ''
+  if (section !== 'library' && section !== 'saved') {
+    $('#main').innerHTML =
+      hero(
+        'Simulators',
+        'Run an experiment, inspect the assumptions, and follow the proof in Lean 4.',
+      ) +
+      `<div class="wrap results"><div class="catalog" id="grid">${cards(simulations)}</div></div>`
+    return
+  }
+  const folder = section === 'saved'
+  // Previous links to a shelf still open its subset. The default library and
+  // #library/articles expose the same complete list.
+  if (!Object.hasOwn(shelves, shelf)) shelf = ''
+  if (shelf !== browse.shelf && !folder) {
+    resetFilters()
+    browse.shelf = shelf
+  }
+  const state = folder ? savedList : browse
+  const title = folder ? 'Saved' : (shelves[shelf as keyof typeof shelves] ?? 'All texts')
+  $('#main').innerHTML = `<div class="wrap browse">
+    <div class="browse-head"><h1>${title}</h1>
+      ${folder || shelf ? '<a href="#library">All texts ' + icon('ArrowRight', 16) + '</a>' : ''}
+    </div>
+    ${folder ? '' : searchBar(editionLanguage() === 'cs' ? 'Název, autor, téma' : 'Title, author, or topic')}
+    <div id="results-label" aria-live="polite"></div>
+    <div class="catalog reading-rows${folder ? ' saved-notes' : ''}" id="grid"></div>
+  </div>`
+  const grid = $('#grid')
+  const count = $('#results-label')
+  const entries = readingEntries().filter(
+    (a) =>
+      !shelf ||
+      (shelf === 'reading'
+        ? !origins.has(a.id) && !companionIds.has(a.id) && !a.id.startsWith('definition-')
+        : origins.get(a.id)?.shelf === shelf),
+  )
+  const byId = new Map<string, CatalogEntry>(entries.map((e) => [e.id, e]))
+  if (!shelf) for (const e of simulations) byId.set(e.id, e)
+  const resolve = (id: string): Row | undefined => {
+    const e = byId.get(id)
+    return e ? { id, url: entryUrl(e), title: e.title, summary: e.summary } : legacyBookmark(id)
+  }
+  function display(ids: string[]) {
+    const total = ids.length
+    count.innerHTML = `<span data-total="${total}">${total} ${state.q ? (total === 1 ? 'result' : 'results') : total === 1 ? 'item' : 'items'}</span>`
+    if (!total) {
+      grid.innerHTML = `<div class="empty">${icon(folder ? 'Bookmark' : 'SearchX', 29)}
+        <h2>${folder ? 'Your reading list is empty' : 'No matching items'}</h2>
+        ${folder ? '<a class="action" href="#library">Browse the library</a>' : '<button id="clear-filters">Clear search</button>'}</div>`
+      if (!folder) $('#clear-filters').onclick = () => $('#empty-input').click()
+      return
     }
-    ${folder && savedWorks.length ? `<section class="saved-notes"><h2>Saved sources</h2>${savedWorks.map((w) => `<div><a href="${workLink(w)}" lang="${w.lang}">${esc(w.title)}</a>${saveButton('collection/' + w.id)}</div>`).join('')}</section>` : ''}
-    ${folder && savedStudies.length ? `<section class="saved-notes"><h2>Saved studies</h2>${savedStudies.map(([id, title]) => `<div><a href="#studies/${id}">${esc(title)}</a>${saveButton('studies/' + id)}</div>`).join('')}</section>` : ''}
-    ${folder && savedNotes.length ? `<section class="saved-notes"><h2>Saved questions</h2>${savedNotes.map((n) => `<div><a href="#note/${n.id}">${esc(n.title)}</a>${saveButton('note/' + n.id)}</div>`).join('')}</section>` : ''}
-    ${
-      library
-        ? `<div class="tools">
-      <div class="topics" role="group" aria-label="Topics">${['All topics', ...topics].map((t, i) => `<button data-topic="${i ? t : ''}">${icon(scopeIcons[i], 17)}${t}</button>`).join('')}</div>
-      <div class="choices">${picker('level', 'Level', levels)}${picker('kind', 'Format', formats)}</div>
-    </div>`
-        : ''
-    }
-    <div id="results-label" aria-live="polite"></div><div class="catalog ${library || folder ? 'reading-rows' : ''}" id="grid"></div></div>`
-  const index = library
-    ? buildIndex(
-        shelf ? readings.filter((a) => shelf === 'articles' || category(a) === shelf) : catalog,
-      )
-    : []
-  let extra: ReturnType<typeof buildIndex> | undefined
-  const render = (limit = 48) => {
-    const active = library && !!(filters.topic || filters.q || filters.level || filters.kind)
-    const words = tokens(filters.q)
-    const rows = folder
-      ? [...saved]
-          .reverse()
-          .map((id) => catalog.find((e) => e.id === id) ?? articleById(id))
-          .filter((e): e is CatalogEntry => !!e)
-      : library
-        ? (words.length && !shelf
-            ? index.concat((extra ??= buildIndex(readings.filter((a) => origins.has(a.id)))))
-            : index
-          )
-            .filter(
-              ({ e }) =>
-                (!filters.topic || filters.topic === e.topic) &&
-                (!filters.level || filters.level === e.level) &&
-                (!filters.kind || filters.kind === e.kind),
-            )
-            .map((row) => ({ ...row, score: score(words, row.main, row.rest, row.e) }))
-            .filter((r) => r.score > 0)
-            .sort((a, b) => b.score - a.score)
-            .map((r) => r.e)
-        : simulations
-    document
-      .querySelectorAll<HTMLElement>('[data-topic]')
-      .forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.topic === filters.topic)))
-    const showSources = library && !shelf && !filters.topic && !filters.kind && !filters.level
-    const sources = showSources ? libraryPanel(filters.q) : ''
-    if (library) {
-      syncSearch(filters.q)
-      $('#library-panel').innerHTML = sources
-    }
-    const page = library && (shelf || words.length) ? rows.slice(0, limit) : rows
-    $('#grid').innerHTML = rows.length
-      ? cards(page, library || folder)
-      : (folder && (savedNotes.length || savedStudies.length || savedWorks.length)) || sources
-        ? ''
-        : `<div class="empty">${icon(folder ? 'Bookmark' : 'SearchX', 32)}
-      <h2>${folder ? 'Your reading list is empty' : 'No matching items'}</h2><p>${folder ? 'Use the bookmark button to keep an article or simulator here.' : 'Try a shorter query or clear the filters.'}</p>
-      ${folder ? '<a class="action" href="#library">Browse the library</a>' : ''}</div>`
-    if (page.length < rows.length) {
-      $('#grid').insertAdjacentHTML(
+    const visible = ids.slice(0, state.limit)
+    grid.innerHTML = visible.map((id) => row(resolve(id)!)).join('')
+    if (visible.length < total) {
+      grid.insertAdjacentHTML(
         'beforeend',
-        `<button class="more-readings"><span>Show more articles</span> <small translate="no">${page.length} / ${rows.length}</small></button>`,
+        `<button class="more-readings"><span data-cs="Zobrazit další">Show more</span> <small translate="no">${visible.length} / ${total}</small></button>`,
       )
       $('.more-readings').onclick = () => {
-        render(limit + 48)
-        document.querySelectorAll<HTMLElement>('#grid .card-link')[limit]?.focus()
+        state.limit += pageSize
+        display(ids)
+        grid.querySelectorAll<HTMLElement>('.card-link')[visible.length]?.focus()
       }
     }
-    $('#results-label').innerHTML = active
-      ? `<div class="count">${rows.length} ${rows.length === 1 ? 'result' : 'results'}${sources ? ' in articles and simulators' : ''} <button id="clear-filters">Clear all ${icon('X', 14)}</button></div>`
-      : ''
-    if (active)
-      $('#clear-filters').onclick = () => {
-        resetFilters()
-        showCatalog('library', shelf)
-        $('#query').focus({ preventScroll: true })
-      }
   }
-  if (library) {
-    const mobile = $('#mobile-shelf') as HTMLSelectElement
-    mobile.onchange = () => {
-      location.hash = 'library' + (mobile.value ? '/' + mobile.value : '')
+  if (folder) return display([...saved].reverse().filter((id) => resolve(id)))
+  const alphabet = new Intl.Collator(editionLanguage(), { numeric: true })
+  const priority = (a: Article) =>
+    published.has(a.id) ? -1 : steps.includes(a.id) ? steps.indexOf(a.id) : steps.length
+  const all = entries
+    .sort((a, b) => priority(a) - priority(b) || alphabet.compare(a.title, b.title))
+    .map((e) => e.id)
+  let pending = false
+  let openFirst = false
+  const input = $('#query') as HTMLInputElement
+  function render() {
+    const query = state.q.trim()
+    const matches = query ? matchingUrls(query) : []
+    if (!matches) {
+      if (pending) return
+      pending = true
+      count.textContent = 'Loading index…'
+      grid.replaceChildren()
+      void loadIndex().then(
+        () => {
+          pending = false
+          if (grid.isConnected) render()
+        },
+        () => {
+          pending = false
+          if (!grid.isConnected || !state.q.trim()) return
+          count.innerHTML = '<button data-cs="Zkusit znovu">Retry</button>'
+          count.querySelector('button')?.addEventListener('click', render)
+        },
+      )
+      return
     }
-    initSearch(filters.q, (q) => {
-      filters.q = q
-      render()
-    })
-    document.querySelectorAll<HTMLElement>('[data-topic]').forEach(
-      (b) =>
-        (b.onclick = () => {
-          filters.topic = b.dataset.topic!
-          render()
-        }),
-    )
-    for (const k of ['kind', 'level'] as const) {
-      const sel = $('#' + k) as HTMLSelectElement
-      sel.value = filters[k]
-      sel.onchange = () => {
-        filters[k] = sel.value
-        render()
-      }
-    }
+    const ids = query ? matches.map((url) => url.split('/')[1]).filter((id) => byId.has(id)) : all
+    display(ids)
+    if (openFirst && document.activeElement === input)
+      grid.querySelector<HTMLAnchorElement>('.card-link')?.click()
+    openFirst = false
+  }
+  initSearch(state.q, (q) => {
+    state.q = q
+    state.limit = pageSize
+    openFirst = false
+    render()
+  })
+  input.onkeydown = (event) => {
+    if (event.key === 'Escape') openFirst = false
+    if (event.isComposing || (event.key !== 'Enter' && event.key !== 'ArrowDown')) return
+    event.preventDefault()
+    const first = grid.querySelector<HTMLAnchorElement>('.card-link')
+    if (event.key === 'ArrowDown') first?.focus()
+    else if (first) first.click()
+    else if (pending) openFirst = true
   }
   render()
 }

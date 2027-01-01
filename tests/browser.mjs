@@ -4,7 +4,8 @@ import { testRentalAccess } from './rental-browser.mjs'
 import { testCollection } from './collection-browser.mjs'
 import { testStudies } from './studies-browser.mjs'
 import { testBooks } from './books-browser.mjs'
-import { articles } from './repository.mjs'
+import { repositoryEditions } from './repository.mjs'
+import { definitions } from '../src/glossary/index.ts'
 import { testDebates } from './debates-browser.mjs'
 import { testRoads } from './roads-browser.mjs'
 import audit from '../src/verified/audit.json' with { type: 'json' }
@@ -71,7 +72,18 @@ try {
       el.value = n
       el.dispatchEvent(new Event('input', { bubbles: true }))
     }, n)
-  assert.equal(await page.locator('.card').count(), articles.length + 11 + caseIds.length)
+  const texts = new Set(['en', 'cs'].flatMap((lang) => repositoryEditions(lang).map((a) => a.id)))
+  const total = texts.size + definitions.length
+  assert.equal(await page.getAttribute('#results-label [data-total]', 'data-total'), String(total))
+  assert.equal(await page.locator('#grid .card').count(), 48)
+  await click('.more-readings')
+  assert.equal(await page.locator('#grid .card').count(), 96)
+  assert.equal(
+    await page.evaluate(
+      () => document.activeElement === document.querySelectorAll('#grid .card-link')[48],
+    ),
+    true,
+  )
   await snapshot('library')
   for (const [query, id] of [
     ['who would build the roads without the gov', 'roads'],
@@ -89,14 +101,24 @@ try {
     await page.fill('#query', query)
     assert.equal(await page.locator('.card').first().getAttribute('data-id'), id, query)
   }
-  await click('#clear-filters')
-  await click('[data-topic=Law]')
-  await page.selectOption('#level', 'Advanced')
-  await page.selectOption('#kind', 'Critique')
-  assert.ok(await page.locator('[data-id=ip]').isVisible())
+  await page.fill('#query', 'definition-market-price')
+  await click('[data-save="definition-market-price"]')
+  await page.fill('#query', 'anti IP')
+  await page.press('#query', 'Enter')
+  await page.waitForURL('**/#read/ip')
+  await page.goBack()
+  await page.waitForSelector('[data-id=ip]')
+  assert.equal(await page.inputValue('#query'), 'anti IP')
+  await click('#empty-input')
+  assert.equal(await page.inputValue('#query'), '')
+  assert.equal(await page.getAttribute('#results-label [data-total]', 'data-total'), String(total))
+  await page.fill('#query', 'anti IP')
+  await page.waitForSelector('[data-id=ip]')
   await click('[data-save=ip]')
   await click('.saved-link')
-  await page.waitForSelector('[data-id=ip]')
+  await page.waitForSelector('.browse .saved-notes [href="#read/definition-market-price"]')
+  await click('.saved-notes [data-save="definition-market-price"]')
+  await page.waitForSelector('.saved-notes [data-id=ip]')
   assert.equal(await page.locator('.card').count(), 1)
   await click('.card-link')
   await page.waitForSelector('#bibliography')
@@ -109,7 +131,10 @@ try {
   assert.match(await text('.highlight'), /contract_counterexample/)
   await close()
   await click('[data-save=ip]')
-  await click('a[href="#simulators"]')
+  await click('#navigation')
+  await click('.navigation-modal a[href="#simulators"]')
+  await page.waitForSelector('[data-id=cycle]')
+  assert.equal(await page.locator('#grid .card').count(), 11 + caseIds.length)
   await click('[data-id=cycle] .card-link')
   await page.waitForSelector('#timeline svg')
   await snapshot('abct')
@@ -217,14 +242,18 @@ try {
     await click('[data-act=reset]')
     console.log(name, 'passed')
   }
-  await click('#shortcuts')
+  await click('#navigation')
+  await click('.navigation-modal .menu-keys')
   await click('#about-site')
   await close()
-  await click('a[href="#proofs"]')
+  await click('#navigation')
+  await click('.navigation-modal a[href="#proofs"]')
   await page.locator('.proof-row').first().waitFor()
   await snapshot('proofs')
   assert.equal(await page.locator('.lemmas button').count(), Object.keys(audit.audit).length)
-  await click('#site-header a[href="#archive"]')
+  await click('#navigation')
+  await click('.navigation-modal details summary')
+  await click('.navigation-modal a[href="#archive"]')
   await click('a[href="#sources"]')
   await page.locator('.sources').waitFor()
   assert.ok((await page.locator('.source-row').count()) > 30)
@@ -237,6 +266,11 @@ try {
     await page.setViewportSize({ width, height: 844 })
     for (const route of [
       'brain',
+      'brain/questions',
+      'debate',
+      'read/premise-property',
+      'read/question-roads/from-law',
+      'read/definition-market-price',
       'critiques',
       'collection',
       'collection/en-human-action',

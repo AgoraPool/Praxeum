@@ -1,5 +1,5 @@
 import { parseDocument, stringify } from 'yaml'
-import { builtinNotes } from '../brain/data.ts'
+import titles from '../art/web/noteTitles.json' with { type: 'json' }
 import { formats, levels, topics, type Article, type Source } from '../library/types.ts'
 
 // The filename (or NIP-23 d tag) supplies the ID. Only a title is required
@@ -18,7 +18,7 @@ export interface ArticleMetadata {
 }
 
 export const brainFields = ['title', 'claim', 'objection', 'reply', 'limit'] as const
-const questionIds = new Set(builtinNotes.map((n) => n.id))
+const questionIds = new Set(Object.keys(titles))
 
 export function isArticleId(value: unknown): value is string {
   return (

@@ -17,5 +17,6 @@ export const assessments: BookEntry[] = bookRows.map((r) => [
   r.examination,
 ])
 export const bookById = new Map(bookRows.map((row) => [row.id, row]))
+export const bookBySlug = new Map(bookRows.map((row) => ['book-' + row.id.toLowerCase(), row]))
 export const bookName = (id: string) =>
   id.startsWith('R') ? 'Rothbard A to Z' : 'Anarchokapitalismus'

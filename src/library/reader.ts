@@ -10,7 +10,7 @@ import { studyById } from '../studies/index'
 import { npubEncode } from 'nostr-tools/nip19'
 import { commentsMarkup, bindComments } from '../nostr/comments'
 import { naddr } from '../nostr/platform'
-import { notes, evidence } from '../brain/data'
+import { evidence } from '../brain/data'
 import { $, icon, esc } from '../shared/ui'
 import { capsule } from '../proofs'
 import { credits } from '../proofs/reference'
@@ -19,7 +19,6 @@ import {
   articles,
   catalog,
   entryUrl,
-  minutes,
   hero,
   searchBar,
   initSearch,
@@ -29,7 +28,14 @@ import {
 } from './catalog'
 import { saveButton } from './saved'
 import { activePublication, origins, isCzechEdition } from './catalog'
-import { shelves } from './editions'
+import { readingUrl } from './path'
+import { follow } from './follow'
+import { termFor } from '../glossary/reading'
+import { definitionEvents } from '../glossary'
+import { definitionExtras } from '../glossary/view'
+import { articleById, editionLanguage } from './catalog'
+import { companionIds } from './base'
+import './follow.css'
 import type { Article, Source } from './types'
 
 // Join only identical source links, retaining edition paths, queries and fragments.
@@ -42,14 +48,18 @@ for (const work of collection) {
 }
 const evidenceLinks = new Map(evidence.map((record) => [sourceKey(record.url), record.id]))
 
-function companionLinks(source: Source) {
+function companionLinks(source: Source, id: string) {
   const key = sourceKey(source.url)
   const guide = guideLinks.get(key)
   const record = evidenceLinks.get(key)
-  if (!guide && !record) return ''
+  const guideId =
+    guide &&
+    (articleById('work-' + guide) ? 'work-' + guide : 'debate-' + textByWork.get(guide)?.id)
+  const recordId = record && 'evidence-' + record
+  if ((!guideId || guideId === id) && (!recordId || recordId === id)) return ''
   return `<div class="source-companions">
-    ${record ? `<a href="#archive/${record}">${icon('ChartSpline', 15)} View evidence record</a>` : ''}
-    ${guide ? `<a href="#collection/${guide}">${icon('BookOpen', 15)} Reading guide</a>` : ''}
+    ${recordId && recordId !== id ? `<a href="${readingUrl(recordId)}">${icon('ChartSpline', 15)} View evidence record</a>` : ''}
+    ${guideId && guideId !== id ? `<a href="${readingUrl(guideId)}">${icon('BookOpen', 15)} Reading guide</a>` : ''}
   </div>`
 }
 function citation(s: Source) {
@@ -76,33 +86,45 @@ export function read(a: Article) {
       ? 'translate="no" data-no-definitions'
       : original
   const experiment = caseIndex.find((item) => item.article === a.id)
-  const linked = notes.filter((n) => n.readings.includes(a.id) || a.notes?.includes(n.id))
-  const live = activePublication(a.id)?.event
+  const path = follow(a)
+  const term = termFor(a.id)
+  const lang = editionLanguage()
+  const other = lang === 'en' ? 'cs' : 'en'
+  const live = term
+    ? definitionEvents.get(term.id)?.[term.only ?? lang]
+    : activePublication(a.id)?.event
   const published = new Date((live?.created_at ?? 0) * 1000)
   const provenance = live
     ? `<details class="nostr-signature"><summary>${icon('ShieldCheck', 15)}Signed on Nostr · ${npubEncode(live.pubkey).slice(0, 12)}…${npubEncode(live.pubkey).slice(-5)} · <time data-cs="${published.toLocaleDateString('cs')}">${published.toLocaleDateString('en')}</time></summary><p>Author public key</p><code>${npubEncode(live.pubkey)}</code><p>Nostr address</p><a href="nostr:${naddr(live)}">${naddr(live)}</a><p>Event ID</p><code>${live.id}</code></details>`
     : ''
 
-  const original = isCzechEdition(a.id) ? 'data-written="cs"' : written(a.title + ' ' + a.answer)
+  const original = term
+    ? 'translate="no"'
+    : isCzechEdition(a.id)
+      ? 'data-written="cs"'
+      : written(a.title + ' ' + a.answer)
   const refs = a.sources
   const review = reviewById.get(a.id)
   const study = review && fullTexts[a.id]
-  const related = catalog.filter((e) => a.related.includes(e.id))
-  $('#main').innerHTML = `<div class="page wrap reader">
-    <div class="crumb"><a href="#library">Library</a> / ${origin ? `<a href="#library/${origin.shelf}">${shelves[origin.shelf]}</a>` : `<a href="#library/reading">Readings</a>`} ${saveButton(a.id)}</div>
+  const claim = companionIds.has(a.id) && a.id.startsWith('claim-') ? a.id.slice(6) : undefined
+  const proof = origin?.proof ?? path.proof
+  const art = term
+    ? { Law: 'courts', Ethics: 'ownership', Philosophy: 'praxeology', Economics: 'calculation' }[
+        term.topic
+      ]
+    : (origin?.cover ?? a.id)
+  $('#main').innerHTML =
+    `<div class="page wrap reader${term ? ' term-page' : ''}${path.root ? ' discussing' : ''}">
+    <div class="crumb">${path.trail} ${saveButton(a.id)}</div>
     <div class="reader-layout">
     <article>
-      <div class="byline"><span>${a.topic}</span><b>·</b>${a.kind}<b>·</b>${a.level}<b>·</b>${minutes(a)} min read</div>
-      <h1 ${original}>${esc(a.title)}</h1>
+      <div class="byline">${path.byline}</div>
+      <h1 ${original} ${term ? 'data-no-definitions' : ''}>${esc(a.title)}</h1>
+      ${term && !term.only ? `<div class="translation-line" translate="no"><b>${other === 'en' ? 'EN' : 'CZ'}</b> ${esc(term[other][0])}</div>` : ''}
       ${provenance}
-      <p class="lead" ${original}>${annotated(a.answer)}</p>
-      ${
-        origin
-          ? `<div class="reading-actions"><a class="reading-link" href="${origin.href}">${icon('ArrowUpRight', 16)} ${{ question: 'Open question', study: 'Open study', evidence: 'View evidence record', debate: 'See the debate guide' }[origin.shelf]}</a>
-        ${origin.proof && !live ? `<button class="reading-link" data-theorem-id="${esc(origin.proof)}">${icon('ShieldCheck', 16)} View Lean proof</button>` : ''}</div>`
-          : ''
-      }
-      ${claimById.has(a.id) ? `<a class="action" href="#claims/${a.id}">See the debate guide ${icon('ArrowRight', 16)}</a>` : ''}
+      <p class="lead${term ? ' term-meaning' : ''}" ${original}>${term ? esc(a.answer) : annotated(a.answer)}</p>
+      ${path.isStep ? `<a class="skip-argument" data-anchor="follow" href="#follow">${path.choiceTitle} ${icon('ChevronDown', 16)}</a>` : ''}
+      ${claimById.has(a.id) ? `<a class="reading-link" href="${readingUrl('claim-' + a.id)}">The strongest case ${icon('ArrowRight', 16)}</a>` : ''}
       ${experiment ? `<a class="action" href="#simulator/${experiment.id}">Test the argument in a model →</a>` : ''}
       ${['roads', 'public-goods', 'assurance-contracts'].includes(a.id) ? '<a class="action" href="#simulator/road-funding">Try the road funding simulator →</a>' : ''}
       ${['rent-control', 'housing-supply', 'czech-housing', 'private-zoning'].includes(a.id) ? '<a class="action" href="#simulator/rental-access">Test rental availability →</a>' : ''}
@@ -111,17 +133,30 @@ export function read(a: Article) {
       ${a.id === 'cycle-paper' ? '<a class="action" href="#simulator/cycle">Run the business cycle model →</a>' : ''}
       ${['calculation-debate', 'calculation', 'cybersyn', 'walmart'].includes(a.id) ? '<a class="action" href="#simulator/ecp">Run the calculation experiment →</a>' : ''}
       ${a.sections.map((s, i) => `<section id="part-${i}" ${s.heading === review?.section || (review && s.heading === searchCzech(review.section)) ? 'data-review-start tabindex="-1"' : study?.heading.includes(s.heading) ? 'data-evidence-start tabindex="-1"' : ''}><h2 ${headingAttrs(s.heading)}>${esc(s.heading)}</h2>${s.paragraphs.map((p) => `<p ${original}>${annotated(p)}</p>`).join('')}</section>`).join('')}
-      ${review ? `<section class="next"><h2>Counterarguments</h2><a href="#claims/review/${a.id}">${esc(review.title)} ${icon('ArrowRight', 16)}</a></section>` : ''}
+      ${path.branch}
+      ${a.brain ? `<a class="reading-link" href="#note/article-${a.id}">${esc(a.brain.title)} ${icon('Network', 16)}</a>` : ''}
+      ${term ? definitionExtras(term) : ''}
+      ${review ? `<section class="next"><h2>Counterarguments</h2><a href="${readingUrl('debate-' + a.id)}">${esc(articleById('debate-' + a.id)?.title ?? review.title)} ${icon('ArrowRight', 16)}</a></section>` : ''}
       ${capsule(a.id)}
-      ${refs.length ? `<section id="bibliography"><h2>Sources &amp; notes</h2><ol class="bibliography">${refs.map((s, i) => `<li id="cite-${i + 1}">${citation(s)}${companionLinks(s)}<button class="return-link" hidden>${icon('ArrowLeft', 14)}Return to passage</button></li>`).join('')}</ol></section>` : ''}
-      ${linked.length ? `<section class="next"><h2>Related questions</h2>${linked.map((n) => `<a href="#note/${n.id}">${esc(n.title)} ${icon('ArrowRight')}</a>`).join('')}</section>` : ''}
-      ${related.length ? `<section class="next"><h2>Related reading</h2>${related.map((e) => `<a href="${entryUrl(e)}">${esc(e.title)} ${icon('ArrowRight')}</a>`).join('')}</section>` : ''}
+      ${
+        origin || path.detail || claim || proof
+          ? `<div class="reading-actions">
+        ${origin ? `<a class="reading-link" href="${origin.href}">${icon('ArrowUpRight', 16)} ${{ question: 'Open question', study: 'Open study', evidence: 'View evidence record', debate: 'See the debate guide' }[origin.shelf]}</a>` : ''}
+        ${claim ? `<a class="reading-link" href="#claims/${claim}">See the debate guide ${icon('ArrowUpRight', 16)}</a>` : ''}
+        ${path.detail}
+        ${proof && !live ? `<button class="reading-link" data-theorem-id="${esc(proof)}">${icon('ShieldCheck', 16)} View Lean proof</button>` : ''}
+      </div>`
+          : ''
+      }
+      ${refs.length ? `<section id="bibliography"><h2>Sources &amp; notes</h2><ol class="bibliography">${refs.map((s, i) => `<li id="cite-${i + 1}">${citation(s)}${companionLinks(s, a.id)}<button class="return-link" hidden>${icon('ArrowLeft', 14)}Return to passage</button></li>`).join('')}</ol></section>` : ''}
+      ${path.related ? `<section class="next"><h2>Related reading</h2>${path.related}</section>` : ''}
       ${commentsMarkup()}
     </article>
-    <aside class="contents"><div class="cover">${cover(origin?.cover ?? a.id)}</div>
+    <aside class="contents"><div class="cover">${cover(art)}</div>
       <details class="reading-terms" hidden><summary>${icon('BookOpen', 16)} <span>Terms in this article</span><small translate="no"></small></summary><div translate="no"></div></details>
       <h3>On this page</h3>
       ${a.sections.map((s, i) => jump('part-' + i, esc(s.heading), headingAttrs(s.heading))).join('')}
+      ${path.branch ? jump('follow', path.choiceTitle) : ''}
       ${refs.length ? jump('bibliography', 'Sources & notes') : ''}
       ${jump('comments', 'Public comments')}
       <span data-nostr-status></span>

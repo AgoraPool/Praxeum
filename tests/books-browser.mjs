@@ -34,10 +34,11 @@ export async function testBooks(page) {
   assert.equal(await rows.count(), 342)
   await page.keyboard.press('Control+k')
   await page.fill('#lookup', 'dlouhodobe cile')
-  await page.click('.lookup-items a[href="#books/U204"]')
+  await page.click('.lookup-items a[href="#read/book-u204"]')
+  await page.click('.reader .reading-link[href="#books/U204"]')
   await page.waitForSelector('#folio-body[data-section="U204"]')
   await page.click('.book-index .up-link')
-  await page.waitForSelector('#brain-find')
+  await page.waitForSelector('.questions-head')
   console.log(
     'Book filtering, Czech search, page references, deep links and note backlinks passed.',
   )

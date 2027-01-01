@@ -1,23 +1,17 @@
 import './live'
-import { naddr } from '../nostr/platform'
+import { readingUrl } from '../library/path'
 import { $, esc, icon } from '../shared/ui'
 import { normalize } from '../shared/normalize'
 import { articleById, articles, cover } from '../library/catalog'
 import { topics, type Article } from '../library/types'
 import { findNote } from '../brain/data'
-import { definitionById, definitionEvents, definitions, findTerms, termUrl } from './index'
+import { definitions, findTerms, termUrl } from './index'
 import { names } from './match'
 import type { Definition } from './types'
 import './view.css'
 
 const language = () => (document.documentElement.lang === 'cs' ? 'cs' : 'en')
 const arrow = icon('ArrowRight', 16)
-const art = {
-  Law: 'courts',
-  Ethics: 'ownership',
-  Philosophy: 'praxeology',
-  Economics: 'calculation',
-}
 let query = '',
   topic = ''
 
@@ -39,7 +33,7 @@ function entry(d: Definition) {
 function directory() {
   const lang = language()
   $('#main').innerHTML = `<div class="wrap dictionary">
-   <div class="dictionary-title"><div><a href="#library/articles" class="up-link">${icon('ArrowLeft', 15)} All articles</a>
+   <div class="dictionary-title"><div><a href="#library" class="up-link">${icon('ArrowLeft', 15)} All texts</a>
     <h1>Definitions</h1></div><div class="term-seal" aria-hidden="true">${cover('praxeology')}</div></div>
    <div class="term-controls">
     <label>${icon('Search', 19)}<input type="search" id="query" placeholder="Find a term in English or Czech…" aria-label="Find a term" autocomplete="off"><kbd>/</kbd></label>
@@ -132,66 +126,39 @@ function examples(d: Definition) {
   }
   return found
 }
-function detail(d: Definition) {
+export function definitionExtras(d: Definition) {
   const lang = language()
-  const [name, meaning] = d[lang]
-  const other = lang === 'cs' ? 'en' : 'cs'
-  const fallback = !!d.only
-  const versions = definitionEvents.get(d.id)
-  const signed = versions?.[d.only ?? lang]
-  const note = findNote(d.note)!
   const related = new Set([
-    ...findTerms(meaning).map((h) => h.term),
+    ...findTerms(d[lang][1]).map((h) => h.term),
     ...definitions.filter((other) => other.note === d.note),
   ])
   related.delete(d)
   const uses = examples(d)
-  $('#main').innerHTML = `<div class="wrap dictionary term-page">
-    <a class="up-link" href="#definitions">${icon('ArrowLeft', 15)} All definitions</a>
-    <div class="reader-layout">
-    <article>
-      <div class="reading-kicker"><span>Definition</span> · <span>${d.topic}</span></div>
-      <h1 data-no-definitions translate="no">${esc(name)}</h1>
-      ${fallback ? '' : `<div class="translation-line" translate="no"><b>${other === 'en' ? 'EN' : 'CZ'}</b> ${esc(d[other][0])}</div>`}
-      ${signed ? `<a class="nostr-signature" href="nostr:${naddr(signed)}" translate="no">${lang === 'cs' ? 'Podepsáno na Nostru' : 'Signed on Nostr'} · ${signed.pubkey.slice(0, 12)}…</a>` : ''}
-      <p class="term-meaning" lang="${d.only ?? lang}" translate="no">${esc(meaning)}</p>
-      <a class="article-question" href="#read/question-${note.id}"><span>${esc(note.title)}</span>${arrow}</a>
-      ${
-        uses.length
-          ? `<section class="term-uses"><h2>In the articles</h2>${uses
-              .map(
-                ({ a, passage, section }) =>
-                  `<section><a href="#read/${a.id}${section >= 0 ? '/part-' + section : ''}"><span>${esc(a.title)}</span>${arrow}</a><p>${passage
-                    .split(/\s*\[[\d, ]+\]/g)
-                    .filter(Boolean)
-                    .map((p) => `<span>${esc(p)}</span>`)
-                    .join('')}</p></section>`,
-              )
-              .join('')}</section>`
-          : ''
-      }
-    </article>
-    <aside><div class="cover">${cover(art[d.topic])}</div>
-      ${related.size ? `<h3>Related definitions</h3>${[...related].slice(0, 6).map(entry).join('')}` : ''}
-      <a class="up-link" href="#definitions">${icon('BookOpen', 16)} Definitions</a>
-    </aside>
-    </div>
-  </div>`
+  const passages = uses
+    .map(({ a, passage, section }) => {
+      const locationLink = readingUrl(a.id)
+      const href =
+        section >= 0 && !locationLink.includes('/from-')
+          ? locationLink + '/part-' + section
+          : locationLink
+      return `<section><a href="${href}"><span>${esc(a.title)}</span>${arrow}</a><p>${esc(passage.replace(/\s*\[[\d, ]+\]/g, ''))}</p></section>`
+    })
+    .join('')
+  return `${uses.length ? '<section class="term-uses"><h2>In the articles</h2>' + passages + '</section>' : ''}
+    ${related.size ? '<section class="next"><h2>Related definitions</h2>' + [...related].slice(0, 4).map(entry).join('') + '</section>' : ''}`
 }
-export function showDefinitions(id: string) {
-  const d = definitionById.get(id)
-  if (d) detail(d)
-  else directory()
+
+export function showDefinitions() {
+  directory()
 }
 window.addEventListener('praxeum-language', () => {
   if (!document.querySelector('.dictionary')) return
-  const id = location.hash.split('/')[1]
-  showDefinitions(id)
+  showDefinitions()
 })
 
 window.addEventListener('praxeum-definitions', () => {
   if (!document.querySelector('.dictionary')) return
   const input = document.activeElement?.id === 'query'
-  showDefinitions(location.hash.split('/')[1])
+  showDefinitions()
   if (input) document.getElementById('query')?.focus({ preventScroll: true })
 })

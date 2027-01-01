@@ -39,7 +39,7 @@ export async function testDecisions(page) {
   await check('exp-rule', 'Rozšířit výrobu')
   await check('exp-floor', 'Nerozšiřovat')
   await page.click('.lab-reading [href="#read/robust-choice"]')
-  await page.waitForSelector('#cite-6 a[href="#collection/cz-mosna-probability"]')
+  await page.waitForSelector('#cite-6 a[href="#read/work-cz-mosna-probability"]')
   await page.click('.reader a[href="#simulator/uncertain-choice"]')
   await page.waitForSelector('#exp-rule')
   await check('exp-rule', 'Nerozšiřovat')

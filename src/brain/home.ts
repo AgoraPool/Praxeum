@@ -5,7 +5,6 @@ import { levels } from '../library/types'
 import { critiqueTopics, findNote, notes } from './data'
 import { debates } from './debates'
 import { count, resume } from './progress'
-import { openSearch } from './search'
 import { destinationLink, destinations, keycaps, showKeys } from '../shared/keys'
 
 const groups = [
@@ -125,20 +124,9 @@ function explore() {
     ${continuing.length ? `<h3>Continue a debate</h3>${continuing.map((d) => `<a href="${resume(d)}" class="debate-row">${esc(d.title)} ${icon('ArrowRight', 16)}</a>`).join('')}` : ''}
     <button class="home-shortcuts">${icon('Keyboard', 18)} Keyboard shortcuts ${keycaps('?')}</button>`
 }
-export function brainHome() {
+export function questionIndex() {
   if (chosen > groups.length && !fromArticles().length) chosen = 0
   $('#main').innerHTML = `<div class="home wrap">
-    <section class="frontispiece" aria-labelledby="brain-title">
-      <div class="front-art" aria-hidden="true"></div>
-      <h1 id="brain-title" data-no-definitions>The Ancap <em data-cs="ankapu">Brain</em></h1>
-      <button id="brain-find" aria-label="Search the Brain" aria-haspopup="dialog">${icon('Search', 21)}<span>Search the Brain…</span>${keycaps('/')}</button>
-      <nav class="entry-links" aria-label="Explore">
-        <a href="#${destinations.q.id}">Questions</a>
-        <a href="#map/ancap">Argument map</a>
-        <a href="#library">Library</a>
-      </nav>
-      <a class="scroll-cue" aria-label="Browse questions" href="#${destinations.q.id}">${icon('ChevronDown', 20)}</a>
-    </section>
     <div class="home-body">
       <section>
         <div class="questions-head"><h2 id="${destinations.q.id}" tabindex="-1">Questions <span id="question-count" aria-live="polite"></span></h2>
@@ -153,7 +141,6 @@ export function brainHome() {
       </aside>
     </div>
   </div>`
-  $('#brain-find').onclick = () => openSearch()
   $('.home-shortcuts').onclick = showKeys
   const picker = $('#brain-level') as HTMLSelectElement
   const topic = $('#brain-group') as HTMLSelectElement

@@ -1,0 +1,89 @@
+.browse.wrap {
+  width: min(88%, 828px);
+  padding-block: clamp(32px, 6vw, 72px) 72px;
+}
+.browse-head {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px 18px;
+}
+.browse-head h1 {
+  font: 510 clamp(38px, 5vw, 56px) / 1.1 var(--serif);
+  letter-spacing: -0.045em;
+}
+.browse-head a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+  color: var(--accent);
+  font-size: 14px;
+  gap: 7px;
+}
+.browse-head a:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.browse .finder {
+  margin-top: 24px;
+  width: 100%;
+  border-color: var(--border);
+  border-radius: 6px;
+  background: var(--white);
+  box-shadow: none;
+}
+.browse .finder:focus-within {
+  border-color: var(--accent);
+}
+.browse #results-label {
+  margin-top: 22px;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 11px;
+  color: var(--muted);
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+.browse .reading-rows .card-link {
+  display: block;
+  padding: 17px 0;
+  overflow-wrap: anywhere;
+}
+.browse .card-link p {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.browse .reading-rows .save {
+  width: 40px;
+  height: 40px;
+  border: 0;
+}
+.browse .save[aria-pressed='false']:not(:hover) {
+  color: var(--muted);
+  background: transparent;
+}
+.browse .empty {
+  display: grid;
+  padding: 46px 14px;
+  border: none;
+  background: transparent;
+}
+.browse .empty button {
+  color: var(--accent);
+}
+@media (max-width: 500px) {
+  .browse-head a {
+    font-size: 13px;
+  }
+  .browse .finder {
+    padding-inline: 12px;
+    gap: 8px;
+  }
+  .browse .finder input {
+    font-size: 16px;
+  }
+  .browse .finder kbd {
+    display: none;
+  }
+}

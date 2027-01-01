@@ -1,0 +1,126 @@
+.reader .crumb a {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 36px;
+  font-size: 14px;
+  color: var(--muted);
+}
+.reader .crumb a:hover,
+.reader .skip-argument:hover {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.reader .skip-argument {
+  display: inline-flex;
+  margin-top: 17px;
+  align-items: center;
+  gap: 6px;
+  color: var(--accent);
+  font: 500 14px/1.5 var(--sans);
+}
+.reader article .fork {
+  margin: 44px 0 18px;
+  scroll-margin-top: 28px;
+}
+.fork-options {
+  border-top: 1px solid var(--border);
+  margin-top: 16px;
+}
+.fork-options a,
+.fork .next-step a {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  color: var(--ink);
+  padding-block: 15px;
+}
+.fork-options a {
+  justify-content: space-between;
+  border-bottom: 1px solid var(--border);
+  font: 480 19px/1.4 var(--serif);
+  letter-spacing: -0.01em;
+}
+.fork-options summary {
+  color: var(--muted);
+  padding: 13px 0;
+  font-size: 14px;
+}
+.fork-options svg,
+.next-step svg {
+  flex: none;
+  color: var(--accent);
+}
+.fork-options a:hover,
+.fork .next-step a:hover {
+  color: var(--accent);
+}
+.next-step {
+  margin-top: 19px;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.fork .next-step a {
+  font-weight: 550;
+  gap: 10px;
+  font-size: 14px;
+}
+.fork .next-step .advance {
+  margin-left: auto;
+  background: #201e19;
+  color: #ffe4a0;
+  border-radius: 6px;
+  padding: 13px 19px;
+}
+.fork .next-step .advance svg {
+  color: inherit;
+}
+.fork .next-step .advance:hover {
+  background: #3d3221;
+  color: #ffe9b7;
+}
+.reader article .action {
+  background: transparent;
+  color: var(--accent);
+  font-weight: 550;
+  padding: 4px 0;
+  max-width: 100%;
+}
+.reader article .action:hover {
+  color: var(--ink);
+}
+.reader article .reading-actions {
+  padding-top: 8px;
+}
+.reader article .next a svg {
+  flex: none;
+}
+.reader .contents .cover {
+  border-radius: 4px;
+}
+.reader .contents a[data-anchor='follow'] {
+  color: var(--accent);
+  font-weight: 550;
+}
+@media (max-width: 520px) {
+  .reader .crumb {
+    gap: 6px;
+    margin-bottom: 15px;
+  }
+  .reader .crumb a {
+    font-size: 13px;
+    gap: 4px;
+  }
+  .reader .next-step {
+    gap: 2px 14px;
+  }
+  .fork .next-step a {
+    font-size: 13px;
+  }
+  .reader .fork-options a {
+    font-size: 18px;
+  }
+}

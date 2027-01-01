@@ -1,3 +1,4 @@
+import { readingUrl } from '../library/path.ts'
 import compiled from '../art/web/definitions.json' with { type: 'json' }
 import type { Event } from 'nostr-tools/pure'
 import { asWiki, wikiSlug } from '../nostr/wiki.ts'
@@ -8,7 +9,7 @@ export const repositoryDefinitions = compiled as Definition[]
 export const definitions = [...repositoryDefinitions]
 export const definitionById = new Map(definitions.map((d) => [d.id, d]))
 export let findTerms = dictionary(definitions)
-export const termUrl = (id: string) => '#definitions/' + id
+export const termUrl = (id: string) => readingUrl('definition-' + id)
 type Revisions = { en?: Event; cs?: Event }
 export const definitionEvents = new Map<string, Revisions>()
 let revision = ''

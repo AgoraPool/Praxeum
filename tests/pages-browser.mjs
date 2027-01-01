@@ -3,6 +3,8 @@ import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { gzipSync } from 'node:zlib'
 import { notes, syncArticleNotes } from '../src/brain/data.ts'
+import { conclusion, premises } from '../src/library/path.ts'
+import { definitions } from '../src/glossary/index.ts'
 import { collection } from '../src/collection/index.ts'
 import { articles, czechArticles, repositoryEditions } from './repository.mjs'
 
@@ -52,24 +54,21 @@ try {
   const checkEntrance = async () => {
     await shown('#brain-find')
     await page.evaluate(() => document.fonts.ready)
-    assert.deepEqual(await page.locator('.entry-links a').allTextContents(), [
-      'Questions',
-      'Argument map',
-      'Library',
-    ])
+    assert.equal(await page.locator('main .front-choice').count(), 2)
+    assert.equal(await page.getAttribute('.entry-links a', 'href'), '#debate')
+    assert.equal(await page.locator('.home-body').count(), 0)
     assert.ok(
       await page.evaluate(() => {
         const bounds = (selector) => document.querySelector(selector).getBoundingClientRect()
         return (
-          bounds('.home-body').top >= innerHeight - 1 &&
+          document.body.scrollWidth <= innerWidth &&
           bounds('.entry-links').bottom <= innerHeight &&
           bounds('.front-art').top >= 0 &&
           bounds('#brain-find').width > 220 &&
           document.body.scrollWidth <= innerWidth + 1
         )
       }),
-      'Keep the entrance controls in view and the index below the fold at ' +
-        JSON.stringify(page.viewportSize()),
+      'Keep both entrance controls in view at ' + JSON.stringify(page.viewportSize()),
     )
   }
   await page.goto(base)
@@ -77,19 +76,23 @@ try {
   await page.evaluate(() => document.fonts.ready)
   const bytes = [...loaded.values()].reduce((s, data) => s + data.length, 0)
   const gz = [...loaded.values()].reduce((s, data) => s + gzipSync(data).length, 0)
-  assert.ok(bytes < 1250000, 'Home exceeded 1.25 MB at ' + bytes + ' bytes')
+  assert.ok(bytes < 770000, 'Home exceeded 770 kB at ' + bytes + ' bytes')
   assert.ok(![...loaded.keys()].some((path) => /translator|bergamot|pages-|view-|KaTeX/.test(path)))
   console.log('Home requested', loaded.size, 'assets,', bytes, 'bytes,', gz, 'gzip bytes')
   await checkEntrance()
   await page.click('#navigation')
   await shown('.navigation-modal[open] [href="#simulators"]')
   await press('j', 'j')
-  assert.equal(await active(), '#map/ancap')
+  assert.equal(await active(), '#library')
   await press('Escape')
   assert.equal(await page.evaluate(() => document.activeElement.id), 'navigation')
   await page.click('#brain-find')
   await shown('#lookup')
-  await press('Escape')
+  await page.fill('#lookup', 'Kdo by stavel silnice')
+  await press('Enter')
+  await shown('#comments[data-slug="question-roads"]')
+  await press('g', 'q')
+  await shown('.questions-head h2:focus')
   assert.equal(await page.locator('.question').count(), notes.length)
   await press('j', 'j', 'k')
   assert.equal(await active(), '#note/' + notes[0].id)
@@ -113,10 +116,12 @@ try {
   await shown('.node-page')
   assert.equal(hash(), '#note/roads')
   await press('h')
-  await shown('#brain-find')
+  await shown('.question:focus')
   assert.equal(await active(), '#note/roads')
   await press('Shift+G')
   assert.equal(await active(), '#note/' + notes.at(-1).id)
+  await page.click('#site-header .wordmark')
+  await shown('#brain-find')
   await press('g', 'g')
   assert.equal(await page.evaluate(() => document.activeElement.id), 'brain-find')
   await checkEntrance()
@@ -128,14 +133,61 @@ try {
   await press('f')
   await shown('.link-hint')
   const target = await page.evaluate(() => {
-    const box = document.querySelector('.entry-links [href="#library"]').getBoundingClientRect()
+    const box = document.querySelector('.entry-links [href="#debate"]').getBoundingClientRect()
     return Array.from(document.querySelectorAll('.link-hint')).find(
       (x) => Math.abs(x.getBoundingClientRect().left - box.left + 8) < 1,
     )?.textContent
   })
   assert.ok(target)
   await press(...target)
-  await shown('.library-portal')
+  await shown('.premise-list')
+  assert.equal(hash(), '#debate')
+  assert.deepEqual(
+    await page.locator('.premise-list a').evaluateAll((rows) => rows.map((a) => a.hash)),
+    premises.map((id) => '#read/' + id),
+  )
+  assert.equal(await page.getAttribute('.debate-conclusion', 'href'), '#read/' + conclusion)
+  await press('3', 'j')
+  await page.evaluate(() =>
+    window.dispatchEvent(new CustomEvent('nostr-content', { detail: true })),
+  )
+  assert.equal(await active(), '#read/' + premises[2])
+  await press('Enter')
+  const premise = premises[2]
+  await shown('#comments[data-slug="' + premise + '"]')
+  await page.click('.skip-argument')
+  await shown('.fork:focus')
+  const branch = await page.getAttribute('.fork-options a', 'href')
+  assert.match(branch, /^#read\/question-[a-z0-9-]+\/from-property$/)
+  await page.locator('.fork-options a').first().click()
+  await shown('.discussing .crumb [href="#read/premise-property"]')
+  assert.equal(hash(), branch)
+  await page.reload()
+  await shown('.discussing .fork-options a')
+  assert.equal(await page.locator('.fork-options a:not([href$="/from-property"])').count(), 0)
+  await page.click('.next-step .advance')
+  await shown('#comments[data-slug="premise-exchange"]')
+  await press('g', 'd')
+  await shown('.premise-list')
+  await page.click('.debate-conclusion')
+  await shown('#comments[data-slug="premise-conclusion"]')
+  await page.click('.advance')
+  await shown('.premise-list')
+  await press('t')
+  assert.equal(
+    await page.textContent('.premise-list li:first-child strong'),
+    czechArticles.find((a) => a.id === premises[0]).title,
+  )
+  await press('t', 'g', 'r')
+  await shown('.browse #grid .card-link')
+  const textIds = new Set(['en', 'cs'].flatMap((lang) => repositoryEditions(lang).map((a) => a.id)))
+  assert.equal(
+    await page.getAttribute('#results-label [data-total]', 'data-total'),
+    String(textIds.size + definitions.length),
+  )
+  await page.fill('#query', 'market-price')
+  await page.click('#grid [href="#read/definition-market-price"]')
+  await shown('.reader .term-meaning')
   await press('g', 'l')
   await shown('.work-row')
   assert.equal(await page.locator('.work-row').count(), collection.length)
@@ -159,7 +211,7 @@ try {
   await press('/')
   await shown('#lookup')
   await page.fill('#lookup', 'Kdo by stavel silnice')
-  await shown('.lookup-items a[href="#note/roads"]')
+  await shown('.lookup-items a[href="#read/question-roads"]')
   const first = await page.getAttribute('.picked', 'href')
   await press('Control+j')
   assert.notEqual(await page.getAttribute('.picked', 'href'), first)
@@ -172,7 +224,8 @@ try {
   assert.equal(hash(), '#collection/' + collection[0].id)
   await page.reload()
   await shown('.work-detail')
-  await page.click('#shortcuts')
+  await page.click('#navigation')
+  await page.click('.menu-keys')
   assert.equal(await page.isChecked('#key-toggle'), false)
   await page.check('#key-toggle')
   await press('Escape', 'g', 'e')
@@ -188,7 +241,7 @@ try {
   await press('j')
   assert.equal(await active(), '#note/' + notes[0].id)
   assert.ok(await page.evaluate(() => document.activeElement.getBoundingClientRect().top < 150))
-  await press('g', 'g')
+  await page.click('#site-header .wordmark')
   for (const [width, height] of [
     [320, 568],
     [640, 360],
@@ -203,7 +256,7 @@ try {
   assert.equal(await page.locator('dialog[open]').count(), 0)
   await page.click('#site-header .wordmark')
   await checkEntrance()
-  await page.click('.entry-links [href="#brain/questions"]')
+  await press('g', 'q')
   await shown('.questions-head h2:focus')
   await page.click('.question[href="#note/calculation"]')
   await shown('.node-page')
@@ -211,7 +264,7 @@ try {
   await shown('.question:focus')
   assert.equal(await active(), '#note/calculation')
   await press('g', 'g')
-  await page.click('.entry-links [href="#map/ancap"]')
+  await press('g', 'm')
   await shown('#map-center')
   assert.equal(hash(), '#map/ancap')
   await page.goto(base + '#unknown')
@@ -223,10 +276,13 @@ try {
   for (const w of [320, 390, 768, 1024, 1440]) {
     await page.setViewportSize({ width: w, height: 820 })
     for (const [hash, selector] of [
-      ['brain', '.questions-head'],
+      ['brain', '#brain-find'],
+      ['debate', '.premise-list'],
+      ['read/premise-law', '.reader .fork'],
+      ['brain/questions', '.questions-head'],
       ['note/crime-displacement', '.node-page'],
       ['collection', '.collection-grid'],
-      ['library', '.library-portal'],
+      ['library', '.browse'],
       ['simulator/uncertain-choice/0-14-100', '#exp-profit'],
       ['simulator/exit-ledger/11-0-72', '#pay-direction'],
     ]) {

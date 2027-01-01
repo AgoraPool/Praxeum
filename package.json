@@ -18,7 +18,7 @@
     "prebuild:ui": "npm run check:content && npm run assets",
     "test:claims": "node tests/claims-browser.mjs",
     "check": "npm run build && npm test && npm run test:ui && npm run test:cases && npm run test:claims",
-    "check:content": "node --test --test-reporter=dot tests/library.test.mjs tests/brain.test.mjs tests/markdown.test.mjs tests/debates.test.mjs tests/critiques.test.mjs tests/books.test.mjs tests/studies.test.mjs tests/collection.test.mjs tests/claims.test.mjs tests/glossary.test.mjs tests/editorial.test.mjs tests/studio-import.test.mjs tests/export-nostr.test.mjs tests/debate-markdown.test.mjs",
+    "check:content": "node --test --test-reporter=dot tests/library.test.mjs tests/brain.test.mjs tests/markdown.test.mjs tests/debates.test.mjs tests/critiques.test.mjs tests/books.test.mjs tests/studies.test.mjs tests/collection.test.mjs tests/claims.test.mjs tests/glossary.test.mjs tests/editorial.test.mjs tests/studio-import.test.mjs tests/export-nostr.test.mjs tests/debate-markdown.test.mjs tests/path.test.mjs tests/search.test.mjs",
     "offline": "node scripts/offline.mjs",
     "prebuild:pages": "npm run check:content && npm run assets",
     "build:pages": "npm run typecheck && vite build --mode pages",

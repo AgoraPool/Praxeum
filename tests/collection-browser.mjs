@@ -13,10 +13,11 @@ export async function testCollection(page) {
     await page.click(`#site-header [data-lang="${code}"]`)
     await page.waitForSelector(`html[lang="${code}"]`)
   }
-  await go('library', '.library-portal')
+  await go('library', '.browse #query')
   await language('en')
   await page.fill('#query', 'komrska')
-  await page.click('[href="#collection/cz-komrska-cyklus"]')
+  await page.click('#grid [href="#read/work-cz-komrska-cyklus"]')
+  await page.click('.reader .reading-link[href="#collection/cz-komrska-cyklus"]')
   await page.waitForSelector('.work-detail')
   await page.click('.work-navigation a')
   await page.waitForSelector('#work-list')
@@ -53,10 +54,7 @@ export async function testCollection(page) {
     await page.textContent('.edition-questions a:first-child span'),
     questions[work.notes[0]],
   )
-  assert.equal(
-    await page.getAttribute('.edition-grid article > .source-action', 'href'),
-    work.url,
-  )
+  assert.equal(await page.getAttribute('.edition-grid article > .source-action', 'href'), work.url)
   assert.equal(
     await page.getAttribute('.other-edition a[href^="#"]', 'href'),
     '#collection/cz-mises-jednani',
@@ -82,13 +80,14 @@ export async function testCollection(page) {
   await language('en')
   await page.keyboard.press('Control+k')
   await page.fill('#lookup', 'Kdo by stavel silnice')
-  assert.ok(await page.locator('.lookup-items [href="#note/roads"]').isVisible())
+  await page.waitForSelector('.lookup-items [href="#read/question-roads"]')
   await page.click('#close')
-  await page.click('#site-header a[href="#library"]')
-  await page.waitForSelector('.library-portal')
+  await page.click('#navigation')
+  await page.click('.navigation-modal a[href="#library"]')
+  await page.waitForSelector('.browse #query')
   await page.fill('#query', '')
   await page.waitForSelector('#grid .card')
-  await go('brain', '.study-banner')
+  await go('brain/questions', '.study-banner')
   console.log(
     'Collection filters, bilingual guides, saved editions and global Czech answers passed.',
   )

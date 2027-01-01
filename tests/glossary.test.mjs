@@ -24,7 +24,7 @@ const ids = (text) => findTerms(text).map((h) => h.term.id)
 test('every bilingual headword and alias resolves to its own definition and a real question', () => {
   assert.equal(definitions.length, definitionById.size)
   for (const d of definitions) {
-    assert.match(termUrl(d.id), /^#definitions\/[a-z0-9-]+$/)
+    assert.match(termUrl(d.id), /^#read\/definition-[a-z0-9-]+$/)
     assert.ok(
       builtinNotes.some((n) => n.id === d.note),
       d.note,
