@@ -14,7 +14,7 @@ const cs = (s) => {
 
 // The reader translates prose separately from citation markers. Preserve the
 // source numbers in both editions, including grouped references such as [1, 3].
-function paragraph(id, text, tr) {
+export function paragraph(id, text, tr) {
   return text
     .split(/(\[\d+(?:,\s*\d+)*\])/g)
     .map((part) => {
@@ -24,6 +24,20 @@ function paragraph(id, text, tr) {
       return ' (' + refs.join(', ') + ')'
     })
     .join('')
+}
+
+export function references(a) {
+  const lines = [`<a id="${a.id}-refs"></a>`, '### Sources · Prameny']
+  a.sources.forEach((s, i) => {
+    const alt = collection.find((w) => w.url === s.url)?.alternate
+    lines.push(
+      `<a id="${a.id}-ref-${i + 1}"></a>`,
+      `**${i + 1}.** ${s.author} (${s.year}). [${s.title}](<${s.url}>)`,
+      s.note + ' / ' + cs(s.note),
+    )
+    if (alt) lines.push(`[${alt.title}](<${alt.url}>)`)
+  })
+  return lines
 }
 
 export function costReport() {
@@ -76,16 +90,7 @@ export function costReport() {
       }
       lines.push('> ' + tr(c.question))
     }
-    lines.push(`<a id="${a.id}-refs"></a>`, '### Sources · Prameny')
-    a.sources.forEach((s, i) => {
-      const alt = collection.find((w) => w.url === s.url)?.alternate
-      lines.push(
-        `<a id="${a.id}-ref-${i + 1}"></a>`,
-        `**${i + 1}.** ${s.author} (${s.year}). [${s.title}](<${s.url}>)`,
-        s.note + ' / ' + cs(s.note),
-      )
-      if (alt) lines.push(`[${alt.title}](<${alt.url}>)`)
-    })
+    lines.push(...references(a))
     lines.push('[Contents · Obsah](#index)')
   }
   return lines.join('\n\n') + '\n'

@@ -1,3 +1,7 @@
+import { welfareResearchCs } from './welfareResearchCs.ts'
+import { structureResearchCs } from './structureResearchCs.ts'
+import { regimesResearchCs } from './regimesResearchCs.ts'
+import { allocationResearchCs } from './allocationResearchCs.ts'
 import { careResearchCs } from './careResearchCs.ts'
 import { leviesResearchCs } from './leviesResearchCs.ts'
 import { cutsResearchCs } from './cutsResearchCs.ts'
@@ -11,6 +15,8 @@ import { stateResearchCs } from './stateResearchCs.ts'
 import { marxResearchCs } from './marxResearchCs.ts'
 import { sovietResearchCs } from './sovietResearchCs.ts'
 import { claimCs } from '../brain/claimData.ts'
+import { reviewCs } from '../brain/reviewData.ts'
+import { reviewLabels } from '../brain/review.ts'
 import { marketsResearchCs } from './marketsResearchCs.ts'
 import { laborResearchCs } from './laborResearchCs.ts'
 import { ethicsResearchCs } from './ethicsResearchCs.ts'
@@ -57,6 +63,10 @@ const edited: Record<string, string> = Object.assign(
   marketsResearchCs,
   laborResearchCs,
   ethicsResearchCs,
+  welfareResearchCs,
+  structureResearchCs,
+  regimesResearchCs,
+  allocationResearchCs,
   careResearchCs,
   leviesResearchCs,
   cutsResearchCs,
@@ -70,6 +80,8 @@ const edited: Record<string, string> = Object.assign(
   marxResearchCs,
   sovietResearchCs,
   claimCs,
+  reviewLabels,
+  reviewCs,
   tagsCs,
   studyTitles,
   coreCs,

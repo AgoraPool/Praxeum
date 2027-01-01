@@ -12,13 +12,17 @@ Both languages are priorities for original works and translations. Readers shoul
 
 ## What’s available today
 
-Explore a question about Austrian economics, libertarian ethics, law or political philosophy. Follow an objection to the next argument, inspect its sources, run a simulation or read the underlying Lean proof. The bundled collection includes 122 linked questions in English and Czech, 551 bilingual catalog entries, 277 argument studies, 120 readings, 56 debate claims, 212 evidence records, 28 simulations, six interactive examples and 203 checked theorems.
+Explore a question about Austrian economics, libertarian ethics, law or political philosophy. Follow an objection to the next argument, inspect its sources, run a simulation or read the underlying Lean proof. The bundled collection includes 122 linked questions in English and Czech, 584 bilingual catalog entries, 277 argument studies, 120 readings, 56 debates with counterarguments, 244 evidence records, 28 simulations, six interactive examples and 203 checked theorems.
 
 [Books and sources](docs/COLLECTION.md) · [Translation · Překlad](docs/TRANSLATION.md) · [Argument studies](docs/STUDIES.md) · [Book index](docs/BOOKS.md) · [Critiques](docs/CRITIQUES.md) · [Guided debates](#guided-debates) · [Road funding](#voluntary-road-funding) · [Edit the articles](content/articles/) · [Authoring guide](content/README.md) · [Nostr protocol](docs/NOSTR.md) · [Lean sources](Economics/) · [Rebuild and verify](#rebuild-and-verify)
 
 ## Socialism & the state · Socialismus a stát
 
 Open the [debate guide](http://localhost:3000/#claims) or press `g x`. Search for a claim or a name in either language, select a subject, or use `j`, `k` and Enter to follow a case. Each link can be shared directly. The [bilingual companion](docs/CLAIMS.md) collects all 56 cases and their source notes.
+
+[Counterarguments](http://localhost:3000/#claims/review) compares each of the 56 earlier readings with a serious socialist or Marxist objection. The [bilingual audit and full readings](docs/REVIEW.md) explain the two editorial scores, the original gaps and what evidence could change the answer. We expanded [16 cases](http://localhost:3000/#claims/expanded) with 32 journal papers. Some findings draw on the published abstract or an earlier manuscript. The two papers in a case may use the same sample or examine different parts of the argument. See [the next 13 research questions](http://localhost:3000/#claims/next) and [27 further questions](http://localhost:3000/#claims/follow-up).
+
+[Protiargumenty](http://localhost:3000/#claims/review) staví proti každému z 56 původních rozborů závažnou socialistickou či marxistickou námitku. [Dvojjazyčný přehled s celými články](docs/REVIEW.md) vysvětluje obě redakční skóre, původní mezery a co by mohlo odpověď změnit. Rozšířili jsme [16 případů](http://localhost:3000/#claims/expanded) o 32 časopiseckých studií. Některá zjištění vycházejí z vydaného abstraktu či staršího rukopisu. Dvojice studií může pracovat se stejným vzorkem nebo zkoumat různé části argumentu. Zbývá [13 výzkumných priorit](http://localhost:3000/#claims/next) a [27 dalších otázek](http://localhost:3000/#claims/follow-up).
 
 [Who pays?](http://localhost:3000/#claims/costs) follows the remaining questions from the [coverage review](docs/HISTORY.md) through 13 cases on [care](http://localhost:3000/#claims/care), [colonial taxation and forced labor](http://localhost:3000/#claims/forced-labor) and [austerity and debt](http://localhost:3000/#claims/austerity). The [standalone bilingual edition](docs/COSTS.md) includes the complete readings, journal comparisons and linked references. Run `node scripts/cost-report.mjs` to refresh it after editing these cases.
 
@@ -36,7 +40,7 @@ V [průvodci debatou](http://localhost:3000/#claims) můžete hledat česky i be
 
 Open [Books & sources](http://localhost:3000/#collection) in the Library. Browse 102 books, 145 papers, 98 studies and 64 primary or historical documents. Search by author, title, argument or subject without typing Czech diacritics. Save an edition, follow its Brain questions or look up a different edition in the other language. Start with [Urza on private institutions](http://localhost:3000/#collection/cz-urza-anarchokapitalismus), [Mises on human action](http://localhost:3000/#collection/en-human-action), [Komrska on the business cycle](http://localhost:3000/#collection/cz-komrska-cyklus) or [a comparison of stateless Somalia](http://localhost:3000/#collection/research-somalia).
 
-The [bilingual catalog](docs/COLLECTION.md), also available as [CSV](docs/collection.csv), indexes 108 Czech and 443 English entries. Each entry is an edition or a source guide. 368 link to a text or PDF and 183 link to a publication record or abstract. The catalog includes critical research and primary evidence alongside libertarian authors. The source remains on the publisher’s or archive’s site. Use **Source language** to filter editions independently of the site language.
+The [bilingual catalog](docs/COLLECTION.md), also available as [CSV](docs/collection.csv), indexes 108 Czech and 476 English entries. Each entry is an edition or a source guide. 374 primary links open a text or PDF and 210 lead to a publication record or abstract. The catalog includes critical research and primary evidence alongside libertarian authors. The source remains on the publisher’s or archive’s site. Use **Source language** to filter editions independently of the site language.
 
 ## Switch languages · Změna jazyka
 
@@ -322,6 +326,8 @@ npm run check
 ## Project structure
 
 - [claimData.ts](src/brain/claimData.ts) links a debate position to its reading by slug. The selected evidence record must appear in that reading’s bibliography. Keep claim wording separate from verbatim quotations, supply Czech text and run `node scripts/claim-report.mjs` after edits.
+
+- [reviewData.ts](src/brain/reviewData.ts) holds one bilingual audit entry per debate. Scores describe coverage at `fc2d22c`. New answers cite two records named `review-<slug>` and `reply-<slug>` that also appear in the reading and catalog. Refresh [the audit](docs/REVIEW.md) with `node scripts/review-report.mjs` after changing an entry, source or reading.
 
 - [src/collection/](src/collection/) contains the external source editions and both language guides. Add an edition to the appropriate list, use existing Brain IDs for the links, and pair verified editions in `index.ts`. After edits run `node scripts/collection-report.mjs` to refresh [the catalog](docs/COLLECTION.md).
 - [src/translation/](src/translation/) contains the site language switch, editorial dictionaries, pretranslated passages, on-device translator and model manifest.

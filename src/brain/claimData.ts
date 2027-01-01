@@ -1,4 +1,5 @@
 import { normalize, tokens } from '../shared/normalize.ts'
+import { reviewTerms } from './review.ts'
 
 // These are common positions reconstructed for debate, never quotations.
 // The article slug also gives each position a permanent link.
@@ -126,7 +127,10 @@ export const claims = [
     0,
     'ownership',
     'Karl Marx · 1867',
-    tr('Profit is theft from workers', 'Zisk je krádež na pracujících'),
+    tr(
+      'A fair wage can still leave workers exploited',
+      'I za férovou mzdu může být pracovník vykořisťován',
+    ),
     tr(
       'A competitive wage can buy a full day of labor power while the worker reproduces the value of that wage in only part of the day. A fair exchange can therefore reproduce class power.',
       'I konkurenční mzda může koupit pracovní sílu na celý den, ačkoli dělník vytvoří hodnotu odpovídající mzdě už za část dne. I férová směna tak může upevňovat třídní moc.',
@@ -135,7 +139,7 @@ export const claims = [
       'If workers in a cooperative keep the same surplus for investment, what gives them a better claim to it than a private investor?',
       'Když si zaměstnanci v družstvu odloží stejný přebytek na investice, co jim na něj dává silnější nárok než soukromému investorovi?',
     ),
-    'Marxism marxismus labor theory of value surplus value exploitation wage theft nadhodnota vykořisťování pracovní teorie hodnoty',
+    'Marxism marxismus labor theory of value surplus value exploitation wage theft nadhodnota vykořisťování pracovní teorie hodnoty Profit is theft from workers Zisk je krádež na pracujících',
   ),
   claim(
     'marx-history',
@@ -158,7 +162,7 @@ export const claims = [
     0,
     'cycle',
     'Karl Marx · 1894',
-    tr('Automation must drive profits to collapse', 'Automatizace musí vést ke zhroucení zisků'),
+    tr('Automation can undermine profitability', 'Automatizace může snižovat ziskovost'),
     tr(
       'A firm that mechanizes first gains a temporary advantage. Once rivals catch up, competition cuts prices and a growing stock of machinery draws on a narrower base of living labor.',
       'Firma, která první zavede stroje, má dočasnou výhodu. Jakmile ji soupeři doženou, konkurence sníží ceny a rostoucí zásoba strojů se opírá o menší základnu živé práce.',
@@ -167,7 +171,7 @@ export const claims = [
       'Are we measuring a return on yesterday’s outlay or the cost of replacing the machinery today? What happens to real wages?',
       'Měříme výnos z původního výdaje, nebo jej vztahujeme k dnešním nákladům na obnovu strojů? Co se stane s reálnou mzdou?',
     ),
-    'Okishio falling rate of profit temporal crisis capitalism akumulace pokles míry zisku krize automatizace',
+    'Okishio falling rate of profit temporal crisis capitalism akumulace pokles míry zisku krize automatizace Automation must drive profits to collapse Automatizace musí vést ke zhroucení zisků',
   ),
   claim(
     'lenin-retreat',
@@ -223,8 +227,8 @@ export const claims = [
     'argumentation',
     tr('Pannekoek & Trotsky · 1936', 'Pannekoek a Trockij · 1936'),
     tr(
-      'Soviet history tells us nothing about real socialism',
-      'Sovětské dějiny o skutečném socialismu nic neříkají',
+      'State ownership alone falls short of socialism',
+      'Samotné státní vlastnictví k socialismu nestačí',
     ),
     tr(
       'If workers cannot remove the people who command them, describing state assets as the property of everyone leaves a basic socialist demand unmet. Critics made this distinction before the Soviet Union existed.',
@@ -234,7 +238,7 @@ export const claims = [
       'Which power over investment would workers hold, and how could they take it back from their representatives?',
       'Jaké pravomoci nad investicemi by měli pracující a jak by je mohli získat zpět od svých zástupců?',
     ),
-    'USSR Soviet state capitalism Engels Anton Pannekoek Leon Trotsky not true socialism no true scotsman real communism SSSR nebyl pravý skutečný socialismus státní kapitalismus komunismus Lev Trockij',
+    'USSR Soviet state capitalism Engels Anton Pannekoek Leon Trotsky not true socialism no true scotsman real communism SSSR nebyl pravý skutečný socialismus státní kapitalismus komunismus Lev Trockij Soviet history tells us nothing about real socialism Sovětské dějiny o skutečném socialismu nic neříkají',
   ),
   claim(
     'cuba-health',
@@ -260,7 +264,10 @@ export const claims = [
     2,
     'walmart',
     tr('Cuba · US sanctions', 'Kuba · sankce USA'),
-    tr('The embargo explains all of Cuba’s hardship', 'Za všechny potíže Kuby může embargo'),
+    tr(
+      'The embargo can distort Cuba’s entire economy',
+      'Embargo může narušit celé kubánské hospodářství',
+    ),
     tr(
       'Restrictions by a large, nearby trading partner can raise financing, freight and search costs even when trade with other countries remains legal.',
       'Omezení ze strany velkého obchodního partnera v sousedství mohou zdražit financování, dopravu i hledání dodavatelů, přestože obchod s jinými zeměmi zůstává legální.',
@@ -269,7 +276,7 @@ export const claims = [
       'Holding US policy fixed, what changes when Cuban importers can choose different suppliers and terms?',
       'Co se při stejné politice USA změní, mohou-li kubánští dovozci volit jiné dodavatele a podmínky?',
     ),
-    'Castro Cuba blockade sanctions trade imports blokáda embargo Kuba sankce dovoz obchod',
+    'Castro Cuba blockade sanctions trade imports blokáda embargo Kuba sankce dovoz obchod The embargo explains all of Cuba’s hardship Za všechny potíže Kuby může embargo',
   ),
   claim(
     'mao-leap',
@@ -295,7 +302,10 @@ export const claims = [
     2,
     'roads',
     tr('Deng Xiaoping · China', 'Teng Siao-pching · Čína'),
-    tr('Planning lifted China out of poverty', 'Čínu vyvedlo z chudoby plánování'),
+    tr(
+      'Public institutions helped China escape poverty',
+      'Veřejné instituce pomohly Číně z chudoby',
+    ),
     tr(
       'Land institutions, schooling, infrastructure and a state able to run experiments may have made later reforms productive. Markets worked within a political system that retained extensive public ownership.',
       'Pozemkové uspořádání, školství, infrastruktura a stát schopný experimentovat mohly zvýšit účinnost pozdějších reforem. Trhy fungovaly v politickém systému s rozsáhlým veřejným vlastnictvím.',
@@ -304,7 +314,7 @@ export const claims = [
       'What changed when households could keep more of their extra output, and how much of the national trend can farm evidence explain?',
       'Co se změnilo, když si domácnosti mohly ponechat více dodatečné produkce? Jak velkou část celostátního vývoje lze vysvětlit údaji ze zemědělství?',
     ),
-    '800 million Chinese reforms Deng Mao decollectivization world bank poverty China chudoba čínské reformy Čína dekolektivizace Teng',
+    '800 million Chinese reforms Deng Mao decollectivization world bank poverty China chudoba čínské reformy Čína dekolektivizace Teng Planning lifted China out of poverty Čínu vyvedlo z chudoby plánování',
   ),
   claim(
     'lange-prices',
@@ -328,8 +338,8 @@ export const claims = [
     'ownership',
     tr('Tito & Kardelj · Yugoslavia', 'Tito a Kardelj · Jugoslávie'),
     tr(
-      'Worker councils solved the ownership problem',
-      'Dělnické rady vyřešily problém vlastnictví',
+      'Workers can govern firms without outside owners',
+      'Pracovníci mohou řídit podniky bez vnějších vlastníků',
     ),
     tr(
       'Workers know the production process and have much to lose when an enterprise fails. An elected council can put that knowledge to use while competing in product markets.',
@@ -339,14 +349,17 @@ export const claims = [
       'When a profitable plant expands, who admits new members and who can reclaim the capital if it fails?',
       'Když ziskový závod rozšiřuje výrobu, kdo přijímá nové členy a kdo může získat kapitál zpět při neúspěchu?',
     ),
-    'Josip Broz Tito Edvard Kardelj Yugoslav Illyrian cooperative self management samospráva družstva jugoslávský socialismus',
+    'Josip Broz Tito Edvard Kardelj Yugoslav Illyrian cooperative self management samospráva družstva jugoslávský socialismus Worker councils solved the ownership problem Dělnické rady vyřešily problém vlastnictví',
   ),
   claim(
     'prague-reform',
     3,
     'praxeology',
     tr('Ota Šik · Prague, 1968', 'Ota Šik · Praha 1968'),
-    tr('The Prague Spring solved calculation', 'Pražské jaro vyřešilo kalkulaci'),
+    tr(
+      'The Prague Spring offered a route to market socialism',
+      'Pražské jaro otevřelo cestu k tržnímu socialismu',
+    ),
     tr(
       'Reform economists saw that plan targets distorted reports. They proposed real competition, more room for prices to adjust and managers answerable to employees. The invasion cut short the test.',
       'Reformní ekonomové věděli, že úkoly plánu zkreslují hlášení. Navrhovali skutečnou soutěž, pružnější ceny a vedení odpovědné zaměstnancům. Invaze pokus přerušila.',
@@ -355,7 +368,7 @@ export const claims = [
       'Which failing enterprises lost their assets to new entrants before the invasion?',
       'Které ztrátové podniky před invazí přišly o svůj majetek ve prospěch nových konkurentů?',
     ),
-    'Czechoslovakia Karel Kouba Dubček socialism human face KSČ ČSSR Československo socialismus s lidskou tváří Pražské jaro',
+    'Czechoslovakia Karel Kouba Dubček socialism human face KSČ ČSSR Československo socialismus s lidskou tváří Pražské jaro The Prague Spring solved calculation Pražské jaro vyřešilo kalkulaci',
   ),
 
   claim(
@@ -363,7 +376,10 @@ export const claims = [
     3,
     'cybersyn',
     tr('Allende & Beer · Chile', 'Allende a Beer · Chile'),
-    tr('Cybersyn solved the calculation problem', 'Cybersyn vyřešil problém kalkulace'),
+    tr(
+      'Cybersyn showed how planning could use local knowledge',
+      'Cybersyn ukázal, jak při plánování využít místní znalosti',
+    ),
     tr(
       'In an emergency the important knowledge may be which truck is free and which plant is about to run out. A network can relay those facts and leave ordinary choices to local managers.',
       'V nouzi může být rozhodující informace, které auto je volné a kterému závodu docházejí zásoby. Síť může předat tyto údaje a nechat běžná rozhodnutí na místních vedoucích.',
@@ -372,7 +388,7 @@ export const claims = [
       'Which records show the system choosing between building a new truck fleet and expanding the railways?',
       'Které záznamy ukazují, jak systém volil mezi pořízením nových nákladních aut a rozšířením železnice?',
     ),
-    'Salvador Allende Stafford Beer Chile telex ECP planning 1972 kybernetika stávka kalkulace',
+    'Salvador Allende Stafford Beer Chile telex ECP planning 1972 kybernetika stávka kalkulace Cybersyn solved the calculation problem Cybersyn vyřešil problém kalkulace',
     'chilean-telex',
   ),
   claim(
@@ -380,7 +396,10 @@ export const claims = [
     3,
     'walmart',
     tr('Walmart · United States', 'Walmart · USA'),
-    tr('Walmart proves a planned economy works', 'Walmart dokazuje funkčnost plánované ekonomiky'),
+    tr(
+      'Walmart shows that planning can work at scale',
+      'Walmart ukazuje, že plánování může fungovat ve velkém',
+    ),
     tr(
       'A giant retailer can coordinate thousands of decisions by instructions, forecasts and inventory rules. No internal auction is needed for every shipment.',
       'Obří prodejce může sladit tisíce rozhodnutí pomocí pokynů, předpovědí a pravidel řízení zásob. Každá zásilka nevyžaduje vnitropodnikovou aukci.',
@@ -389,7 +408,7 @@ export const claims = [
       'After absorbing all suppliers and competitors, how would the firm learn whether to build another warehouse or sell the land?',
       'Jak by firma po pohlcení všech dodavatelů a konkurentů zjistila, zda má postavit další sklad, nebo pozemek prodat?',
     ),
-    'Walmart Wallmart people’s republic planning logistics firm Coase Amazon socialist calculation podnik logistika plánování',
+    'Walmart Wallmart people’s republic planning logistics firm Coase Amazon socialist calculation podnik logistika plánování Walmart proves a planned economy works Walmart dokazuje funkčnost plánované ekonomiky',
     'walmart-distribution',
   ),
   claim(
@@ -397,7 +416,10 @@ export const claims = [
     4,
     'courts',
     tr('Hobbes · The Champagne fairs', 'Hobbes · Trhy v Champagne'),
-    tr('Every contract needs a sovereign', 'Každá smlouva potřebuje svrchovaného vládce'),
+    tr(
+      'Trade between strangers needs credible enforcement',
+      'Obchod mezi cizími lidmi vyžaduje věrohodné vymáhání dohod',
+    ),
     tr(
       'A seller who delivers first risks losing everything. A court able to seize property can give both strangers a reason to proceed even if they will never meet again.',
       'Prodávající, který dodá jako první, riskuje vše. Soud s pravomocí zabavit majetek může oběma cizím lidem dát důvod k obchodu, i když se už nesetkají.',
@@ -406,14 +428,17 @@ export const claims = [
       'Who can enforce a judgment against the party that pays the judges?',
       'Kdo dokáže vymoci rozsudek proti tomu, kdo platí soudce?',
     ),
-    'Hobbes statism monopoly violence contracts arbitration Lagny sovereign state etatismus stát vymahatelnost práva smluv soudy',
+    'Hobbes statism monopoly violence contracts arbitration Lagny sovereign state etatismus stát vymahatelnost práva smluv soudy Every contract needs a sovereign Každá smlouva potřebuje svrchovaného vládce',
   ),
   claim(
     'ujamaa-villages',
     4,
     'ancap',
     tr('Julius Nyerere · Tanzania', 'Julius Nyerere · Tanzanie'),
-    tr('Ujamaa was voluntary cooperation', 'Udžamá byla dobrovolná spolupráce'),
+    tr(
+      'Ujamaa made shared services easier to provide',
+      'Udžamá usnadnila poskytování společných služeb',
+    ),
     tr(
       'Living nearby lowers the cost of wells, schools and clinics. Families may want to move together yet hesitate to go first. Common institutions also gave villagers a voice against plantation owners.',
       'Blízké bydlení snižuje náklady na studny, školy i ordinace. Rodiny se mohou chtít stěhovat společně, ale váhat s prvním krokem. Společné instituce také daly vesničanům hlas proti majitelům plantáží.',
@@ -422,14 +447,17 @@ export const claims = [
       'Could a family keep its plot, refuse to move and still use local services?',
       'Směla si rodina ponechat pole, odmítnout stěhování a dál využívat místní služby?',
     ),
-    'African socialism ujamaa Arusha villagization communal land Nyerere Tanzania africký socialismus udžamá přesídlení půda',
+    'African socialism ujamaa Arusha villagization communal land Nyerere Tanzania africký socialismus udžamá přesídlení půda Ujamaa was voluntary cooperation Udžamá byla dobrovolná spolupráce',
   ),
   claim(
     'science-funding',
     4,
     'public-goods',
     tr('Public research · US patents', 'Veřejný výzkum · Patenty v USA'),
-    tr('Innovation depends on the state', 'Inovace závisejí na státu'),
+    tr(
+      'Public research fills gaps left by profit incentives',
+      'Veřejný výzkum vyplňuje mezery, které zanechává motiv zisku',
+    ),
     tr(
       'A basic discovery may help hundreds of firms. An investor who can collect only a small fraction of that value may rationally pass on an excellent project.',
       'Základní objev může pomoci stovkám firem. Investor, který získá jen zlomek této hodnoty, může zcela rozumně odmítnout výborný projekt.',
@@ -438,7 +466,7 @@ export const claims = [
       'Which discoveries would have been lost without the grant, and which projects were displaced to pay for it?',
       'Které objevy by bez grantu nevznikly a které projekty musely ustoupit, aby se zaplatil?',
     ),
-    'entrepreneurial state industrial innovation internet NIH patents science public funding stát patenty inovace výzkum věda dotace',
+    'entrepreneurial state industrial innovation internet NIH patents science public funding stát patenty inovace výzkum věda dotace Innovation depends on the state Inovace závisejí na státu',
     'nih-patenting',
     tr(
       'US research grants appear to generate additional private patents. That is evidence for a real contribution. A patent count leaves open the value of the discoveries, the cost of competing projects and whether tax finance was indispensable.',
@@ -450,7 +478,10 @@ export const claims = [
     4,
     'nap',
     tr('Private security · Medellín', 'Soukromá bezpečnost · Medellín'),
-    tr('Without the state, gangs always rule', 'Bez státu vždy vládnou gangy'),
+    tr(
+      'Private protection can turn into territorial rule',
+      'Soukromá ochrana může přerůst v územní nadvládu',
+    ),
     tr(
       'Protection firms have weapons, clients depend on them, and rivals may find it cheaper to divide a territory than to protect defectors.',
       'Bezpečnostní firmy mají zbraně, klienti na nich závisejí a pro soupeře může být levnější rozdělit si území než chránit ty, kdo přejdou jinam.',
@@ -459,7 +490,7 @@ export const claims = [
       'Can customers safely dismiss an armed provider? What happens when police and gangs both have reasons to govern a neighborhood?',
       'Mohou zákazníci bezpečně propustit ozbrojeného poskytovatele? Co se stane, když má policie i gang důvod řídit stejnou čtvrť?',
     ),
-    'security police monopoly violence mafia feudalism warlords Colombia gangs anarchie mafie policie násilí ochrana ozbrojenci',
+    'security police monopoly violence mafia feudalism warlords Colombia gangs anarchie mafie policie násilí ochrana ozbrojenci Without the state, gangs always rule Bez státu vždy vládnou gangy',
     'medellin-governance',
     tr(
       'Predation is a genuine danger for stateless security. Yet in parts of Medellín, closer state services went together with more gang governance. A public police force and a criminal protection racket can coexist. Neither arrangement guarantees a safe exit.',
@@ -493,8 +524,8 @@ export const claims = [
     'ip',
     tr('Rudolf Meidner · Sweden', 'Rudolf Meidner · Švédsko'),
     tr(
-      'Sweden proves worker control works at scale',
-      'Švédsko prokázalo úspěch zaměstnanecké kontroly ve velkém',
+      'Worker funds can shift power in large companies',
+      'Zaměstnanecké fondy mohou změnit poměr sil ve velkých firmách',
     ),
     tr(
       'When unions moderate pay claims, owners of productive firms keep more profit. Collective funds could give workers a share of the gains and a vote over future investment.',
@@ -504,14 +535,14 @@ export const claims = [
       'How much voting power did workers gain under the enacted law, and how did it differ from the union proposal?',
       'Jakou hlasovací sílu zaměstnanci získali podle přijatého zákona a jak se lišil od návrhu odborů?',
     ),
-    'Nordic welfare socialism Scandinavia social democracy wage earner funds taxes Sweden severský model sociální demokracie Skandinávie daně Švédsko',
+    'Nordic welfare socialism Scandinavia social democracy wage earner funds taxes Sweden severský model sociální demokracie Skandinávie daně Švédsko Sweden proves worker control works at scale Švédsko prokázalo úspěch zaměstnanecké kontroly ve velkém',
   ),
   claim(
     'market-power',
     5,
     'walmart',
     tr('Market power · Cartels', 'Tržní síla · Kartely'),
-    tr('Competition inevitably ends in monopoly', 'Konkurence nevyhnutelně končí monopolem'),
+    tr('Competition can create lasting market power', 'Konkurence může vést k trvalé tržní síle'),
     tr(
       'A firm with deep pockets can survive a price war. Firms that remain can coordinate, especially if new entrants need large sunk investments to challenge them.',
       'Bohatá firma může přežít cenovou válku. Zbylé firmy se mohou dohodnout, zejména když noví konkurenti potřebují velké nevratné investice.',
@@ -520,7 +551,7 @@ export const claims = [
       'After a rival leaves, what prevents entry or cheating on the agreement when prices rise?',
       'Když konkurent odejde a ceny stoupnou, co brání vstupu dalších firem nebo porušení dohody?',
     ),
-    'Marx monopoly predatory pricing capitalism competition market power kapitalismus monopol konkurence kartel predátorské ceny',
+    'Marx monopoly predatory pricing capitalism competition market power kapitalismus monopol konkurence kartel predátorské ceny Competition inevitably ends in monopoly Konkurence nevyhnutelně končí monopolem',
     'cartel-duration',
     tr(
       'A price war is costly. Recouping that cost takes durable barriers to entry. Cartel histories show both rapid failures and decades of persistence. Neither automatic collapse nor inevitable concentration fits those different outcomes.',
@@ -532,7 +563,7 @@ export const claims = [
     5,
     'ownership',
     tr('Minimum wages · US states', 'Minimální mzdy · Státy USA'),
-    tr('Raising the wage floor costs no jobs', 'Zvýšení minimální mzdy nestojí žádná místa'),
+    tr('A minimum wage can raise employment', 'Minimální mzda může zvýšit zaměstnanost'),
     tr(
       'If a dominant employer can hold down wages by limiting hiring, a moderate legal floor can raise pay and employment together. Many US increases produced little net job loss.',
       'Pokud dominantní zaměstnavatel drží mzdu nízko omezováním náboru, může mírná zákonná hranice zvýšit mzdu i zaměstnanost zároveň. Mnoho zvýšení v USA vedlo jen k malým čistým změnám zaměstnanosti.',
@@ -541,7 +572,7 @@ export const claims = [
       'At what wage would the last hire stop covering her cost, and do the data include a floor that high?',
       'Při jaké mzdě by se poslední přijatá pracovnice přestala vyplácet a zahrnují údaje tak vysokou hranici?',
     ),
-    'minimum wage monopsony labor market employment workers regulation wages minimální mzda nezaměstnanost práce monopson',
+    'minimum wage monopsony labor market employment workers regulation wages minimální mzda nezaměstnanost práce monopson Raising the wage floor costs no jobs Zvýšení minimální mzdy nestojí žádná místa',
     'wage-bins',
     tr(
       'The small average change after 138 increases challenges a prediction of large, universal job losses. It cannot guarantee zero harm at every level. Count hours and entrants as well as jobs retained by incumbents.',
@@ -553,7 +584,10 @@ export const claims = [
     5,
     'public-goods',
     tr('Cash transfers · Work incentives', 'Peněžní dávky · Motivace k práci'),
-    tr('Cash benefits never discourage work', 'Peněžní dávky nikdy nesnižují motivaci pracovat'),
+    tr(
+      'Cash benefits can help workers find better jobs',
+      'Peněžní dávky mohou lidem pomoci najít lepší práci',
+    ),
     tr(
       'Cash can pay for transport, childcare or a better job search. In several evaluated programs recipients did not systematically reduce work.',
       'Peníze mohou zaplatit dopravu, péči o děti nebo důkladnější hledání zaměstnání. V několika hodnocených programech příjemci práci soustavně neomezovali.',
@@ -562,7 +596,7 @@ export const claims = [
       'How much of one additional paycheck remains after the household loses eligibility for benefits?',
       'Kolik z další výplaty domácnosti zbude po ztrátě nároku na dávky?',
     ),
-    'welfare trap universal basic income UBI work disincentives transfers poverty benefits dávky práce příjem chudoba sociální past',
+    'welfare trap universal basic income UBI work disincentives transfers poverty benefits dávky práce příjem chudoba sociální past Cash benefits never discourage work Peněžní dávky nikdy nesnižují motivaci pracovat',
     'transfer-work',
     tr(
       'A transfer that covers bus fare can make a job feasible. A benefit withdrawn in full when earnings cross a threshold can make a shift cost money. A program average cannot settle the incentive facing a particular household at that threshold.',
@@ -724,7 +758,10 @@ export const claims = [
     'business-hitler',
     'courts',
     tr('Germany · 1933', 'Německo · 1933'),
-    tr('Big business put Hitler in power', 'Velký kapitál dostal Hitlera k moci'),
+    tr(
+      'Business leaders helped open Hitler’s path to office',
+      'Podnikatelé pomohli Hitlerovi do kancléřského úřadu',
+    ),
     tr(
       'Industrialists could finance the destruction of independent labor organizations and gain from access to the regime. Preserving private industrial ownership gave them something worth defending even under political direction.',
       'Průmyslníci mohli financovat likvidaci nezávislých dělnických organizací a těžit z přístupu k režimu. Zachování soukromého vlastnictví v průmyslu jim dávalo důvod režim podporovat i při politickém řízení.',
@@ -737,16 +774,13 @@ export const claims = [
       'Share prices measure expected gains from political ties. Radio coverage offers a different way to study how popular support changed.',
       'Ceny akcií měří očekávané přínosy politických vazeb. Dosah rozhlasu umožňuje jinak zkoumat změny podpory mezi voliči.',
     ),
-    'Nazi Nazism fascism finance capital Dimitrov Reichstag industrialists Krupp Hitler capitalism fašismus nacismus nacisté Německo Hitler průmyslníci',
+    'Nazi Nazism fascism finance capital Dimitrov Reichstag industrialists Krupp Hitler capitalism fašismus nacismus nacisté Německo Hitler průmyslníci Big business put Hitler in power Velký kapitál dostal Hitlera k moci',
   ),
   historicalClaim(
     'capital-coups',
     'defense',
     tr('Guatemala & Chile · CIA', 'Guatemala a Chile · CIA'),
-    tr(
-      'US corporations drove Cold War coups',
-      'Americké korporace stály za převraty studené války',
-    ),
+    tr('US firms helped shape covert intervention', 'Americké firmy ovlivňovaly tajné zásahy'),
     tr(
       'A plantation owner cannot move the land when reform threatens profits. Firms with political access can shift the cost of protecting their investments onto taxpayers and people living abroad.',
       'Majitel plantáže nemůže přemístit půdu, když reforma ohrozí zisky. Firmy s politickými kontakty mohou přenést náklady ochrany investic na daňové poplatníky a lidi v zahraničí.',
@@ -759,7 +793,7 @@ export const claims = [
       'Compare what investors expected at secret decisions with which suppliers actually gained orders later.',
       'Porovnejte očekávání investorů v době tajných rozhodnutí se skutečnými zakázkami, které dodavatelé získali později.',
     ),
-    'United Fruit Árbenz Allende Nixon PBSUCCESS coup imperialism Lenin banana republic 1954 1973 Guatemala Chile převrat imperialismus banánová republika',
+    'United Fruit Árbenz Allende Nixon PBSUCCESS coup imperialism Lenin banana republic 1954 1973 Guatemala Chile převrat imperialismus banánová republika US corporations drove Cold War coups Americké korporace stály za převraty studené války',
   ),
   historicalClaim(
     'redlining',
@@ -920,8 +954,8 @@ export const claims = [
     'taxation',
     tr('Piketty · Inheritance', 'Piketty · Dědictví'),
     tr(
-      'When returns beat growth, dynasties take over',
-      'Když výnosy předčí růst, převládnou majetkové dynastie',
+      'High returns can entrench inherited advantage',
+      'Vysoké výnosy mohou upevnit zděděnou výhodu',
     ),
     tr(
       'Large fortunes let families reinvest much of their income, ride out losses and finance their children’s ventures. When existing wealth grows faster than wages, years of saving may never close the gap.',
@@ -935,7 +969,7 @@ export const claims = [
       'National balance sheets measure total wealth relative to income. Tax records help estimate who owns that wealth.',
       'Národní rozvahy měří celkové bohatství vůči příjmu. Daňové záznamy pomáhají odhadnout, komu toto bohatství patří.',
     ),
-    'Thomas Piketty r > g r>g Capital twenty first century Zucman inequality top 1 percent wealth concentration dědictví majetková nerovnost koncentrace bohatství',
+    'Thomas Piketty r > g r>g Capital twenty first century Zucman inequality top 1 percent wealth concentration dědictví majetková nerovnost koncentrace bohatství When returns beat growth, dynasties take over Když výnosy předčí růst, převládnou majetkové dynastie',
   ),
   historicalClaim(
     'carbon-growth',
@@ -1271,7 +1305,14 @@ const search = new Map(
   claims.map((c) => [
     c,
     normalize(
-      [claimKeywords(c), c.defense, claimCs[c.defense], c.question, claimCs[c.question]].join(' '),
+      [
+        claimKeywords(c),
+        c.defense,
+        claimCs[c.defense],
+        c.question,
+        claimCs[c.question],
+        reviewTerms(c.id),
+      ].join(' '),
     ),
   ]),
 )

@@ -33,6 +33,16 @@ sources:
     year: "2001"
     url: "https://chicagounbound.uchicago.edu/cgi/viewcontent.cgi?article=10107&context=journal_articles"
     note: "The introduction describes industry rules and private arbitration in cotton trading. Consider which protections still depend on the surrounding legal order."
+  - author: "Mark Egan, Gregor Matvos and Amit Seru"
+    title: "Arbitration with Uninformed Consumers"
+    year: "2025"
+    url: https://ideas.repec.org/a/oup/restud/v92y2025i6p3888-3923..html
+    note: "Review of Economic Studies 92(6), pp. 3888–3923. The abstract separates selection from changes in the pool of available arbitrators."
+  - author: "Naomi Gershoni"
+    title: "Individual vs. group decision-making: Evidence from a natural experiment in arbitration proceedings"
+    year: "2021"
+    url: https://ideas.repec.org/a/eee/pubeco/v201y2021ics0047272721001158.html
+    note: "Journal of Public Economics 201. The abstract describes a change in panel size and comparisons of the same arbitrators across settings."
 ---
 
 A seller can keep a promise because default would cost more in future business than it saves today. That refutes a universal claim about every exchange. The hard case for stateless law is a powerful defaulter who can silence a judge, ignore a boycott or leave the victim outside the trading club.
@@ -60,3 +70,21 @@ On 2 January 1297 at Lagny, French royal officials arrested Flemish merchants an
 ## The test neither camp gets to skip
 
 Follow a judgment against the largest customer of a private tribunal and another against the treasury that funds a public court. Can a stranger file a complaint, correct the record, collect compensation and survive retaliation? Include victims who never filed because the cost was prohibitive. A record of orderly trade tells us least about the people it kept out.
+
+## Who can afford to learn the judges?
+
+Suppose a merchant house and a weaver may each strike one name from a list of three. The weaver has never filed a claim. The house knows from dozens of disputes which judge interprets ambiguous delivery terms most favorably to buyers. If the house buys cloth, it can strike the judge most likely to credit the weaver’s complaint about late payment. The weaver has the same right on paper. What can she do with it?
+
+Now let judges earn a fee only when appointed. Those consistently struck by large clients get less work. Everyone could be honest and the available bench could still come to favor the regular customer. A union or claims cooperative could pool records to help occasional claimants. It would also have to change who finds it worthwhile to hear cases.
+
+## What a random list reveals
+
+Egan, Matvos and Seru can see something unusual in two decades of securities disputes. They observe the randomly generated lists offered to the parties as well as the arbitrators chosen and the awards. This lets them ask who gets passed over. The final appointment still reflects strategic choices. Random lists alone cannot tell us what would happen if the parties lost their say. [6]
+
+In their calibrated model, taking selection out of both parties’ hands raises average consumer awards by $60,000. They attribute 40% of that change to competition for appointments reshaping the pool. Even a fully informed claimant faces the resulting pool. The estimate depends on how arbitrators respond to incentives. A bigger award by itself tells us nothing about the amount actually owed. [6]
+
+## Would three judges protect the weaker party?
+
+A rule change in US securities arbitration assigned certain cases to one arbitrator instead of three. Gershoni finds that panels were more likely to award everything or nothing. The pattern persists when comparing the same arbitrators in different roles. One possibility is that a panel makes it harder to pin an unpopular decision on any individual. Either side might benefit from an extreme award. The study answers a different question from who gets selected. [7]
+
+A private exchange could guarantee a fee for being on call and draw qualified judges by lot, with recorded challenges for conflicts of interest. Compare that rule with party selection at the same panel size. Have independent reviewers check blinded files against the contract, including rejected claims. If errors against newcomers persist and no rival forum can attract the large houses, competition among judges offers newcomers little protection. The same audit belongs in a public court.

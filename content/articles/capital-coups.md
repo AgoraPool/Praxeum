@@ -43,6 +43,26 @@ sources:
     year: "2013"
     url: "https://www.aeaweb.org/articles?id=10.1257/aer.103.2.863"
     note: "The abstract separates imports from exports and reports where US suppliers gained even with a comparative disadvantage."
+  - author: "Étienne Dasso"
+    title: "Aux origines du coup d’État de 1954 au Guatemala : le rôle de la United Fruit Company dans la préparation du soulèvement contre Jacobo Arbenz"
+    year: "2008"
+    url: "https://doi.org/10.4000/orda.2667"
+    note: "L’Ordinaire des Amériques 210, pp. 175–192, paragraphs 21–25 on public relations and Edward Bernays. Full article in French."
+  - author: "United States Senate Select Committee to Study Governmental Operations with Respect to Intelligence Activities"
+    title: "Covert Action in Chile, 1963–1973"
+    year: "1975"
+    url: "https://www.intelligence.senate.gov/sites/default/files/94chile.pdf"
+    note: "Staff report, part II.C, pp. 11–13. Compare the agency’s response to ITT before the election with its request on 29 September 1970."
+  - author: "Toke S. Aidt and Facundo Albornoz"
+    title: "Political regimes and foreign intervention"
+    year: "2011"
+    url: "https://ideas.repec.org/a/eee/deveco/v94y2011i2p192-201.html"
+    note: "Journal of Development Economics 94(2), pp. 192–201. Journal abstract via RePEc. These conditional predictions come from a theoretical model."
+  - author: "John P. Tuman and Craig F. Emmert"
+    title: "The Political Economy of U.S. Foreign Direct Investment in Latin America: A Reappraisal"
+    year: "2004"
+    url: "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/DEE5BB683E0E544DF133E19B975A447E/S0023879100035913a.pdf/the-political-economy-of-us-foreign-direct-investment-in-latin-america-a-reappraisal.pdf"
+    note: "Latin American Research Review 39(3), pp. 9–28. See the coup measure on p. 17 and table 2 on p. 19. The study treats investment as the outcome."
 ---
 
 Washington used covert force against elected governments and US suppliers gained from political influence. That supports a serious charge against the way American business and foreign policy interacted. The harder claim is that the need to earn returns abroad explains which governments Washington chose to overthrow.
@@ -72,3 +92,23 @@ A stronger test would include threatened investments where Washington did nothin
 ## Who bears the cost of protection?
 
 A valid claim against an expropriator gives no warrant to depose a population’s government or bill unrelated taxpayers for an operation. A libertarian alternative would require proof of title before an independent forum, limit recovery to the wrong and make investors pay for political risk. Its credibility depends on whether residents can bring equally effective claims against the security providers those investors hire.
+
+## A company can help define the threat
+
+Suppose a foreign ministry asks whether a land reform is the start of a hostile takeover. A company with local offices can supply briefings, arrange interviews and choose which farms a visiting reporter sees. By the time a minister decides, the company’s interpretation may have become the common starting point. The minister could act on sincere security concerns while the company exercised considerable power.
+
+Étienne Dasso describes the press campaign Edward Bernays organized for United Fruit, including guided trips for journalists and publicity linking reform in Guatemala to communism. This gives the class argument a mechanism before the overthrow. It leaves another step to establish. Compare confidential assessments with the company’s briefings. Did officials change course on claims that independent sources had contradicted? [8]
+
+## An offer refused and advice accepted
+
+A US Senate investigation reconstructs a revealing exchange in Chile. The American company ITT owned the telephone subsidiary threatened with nationalization. Before the September 1970 presidential election ITT offered the CIA a million dollars to support Jorge Alessandri against Salvador Allende. The agency refused the money. Stopping there would badly misrepresent the record. The committee also describes CIA advice on moving company funds to the opposition and reports that ITT passed at least $350,000 to the campaign. [9]
+
+After the election the direction of pressure changed. On 29 September a CIA official sought more active corporate involvement in economic pressure on Chile. According to agency documents summarized by the committee, ITT took note but did not actively respond to that presentation. Cooperation was real and its limits were real. Neither exchange establishes who directed Chilean officers three years later. [9]
+
+## Which way does investment run?
+
+Toke Aidt and Facundo Albornoz model a government with reasons to protect profitable investments abroad. In their model a government particularly responsive to investors is more likely to intervene where returns and inequality are high. Protection can also mean sustaining an existing dictatorship. Counting only overturned governments could miss a political service investors value. [10]
+
+John Tuman and Craig Emmert reverse the question. Across 15 Latin American and Caribbean countries in 1979–96, US direct investment relative to GDP was higher following more attempted or successful coups, controlling for other factors. Riots pointed the other way. Investors may distinguish a military threat to nationalization from unrest threatening production. Those later data cannot explain the earlier overthrow of Árbenz or Allende. [11]
+
+The strongest libertarian answer starts by asking whose property the investor claims to defend. Give tenants access to the land records, a way to challenge a concession and standing against the investor’s agents. If political risk insurance routinely pays for coercion against third parties, replacing a ministry with an insurer preserves precisely the privilege under dispute.

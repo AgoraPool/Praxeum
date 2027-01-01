@@ -43,6 +43,16 @@ sources:
     year: "1949"
     url: "https://mises.org/online-book/human-action/chapter-xxxv-welfare-principle-versus-market-principle/2-poverty"
     note: "See the discussion of voluntary institutions, saving, insurance and the adequacy of charity around p. 838 in the online text."
+  - author: "Atsushi Miyawaki, Yasuki Kobayashi, Haruko Noguchi, Taeko Watanabe, Hideto Takahashi and Nanako Tamiya"
+    title: "Effect of reduced formal care availability on formal/informal care patterns and caregiver health: a quasi-experimental study using the Japanese long-term care insurance reform"
+    year: "2020"
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC7291452/
+    note: "BMC Geriatrics 20, article 207. Full text, Figure 1 on care categories and Tables 2–3 on services, time and caregiver health."
+  - author: "Sarah Karlsberg Schaffer"
+    title: "The Effect of Free Personal Care for the Elderly on Informal Caregiving"
+    year: "2015"
+    url: https://ideas.repec.org/a/wly/hlthec/v24y2015is1p104-117.html
+    note: "Health Economics 24(S1), 104–117. Published abstract on the British Household Panel Survey and Scotland’s free personal care reform."
 ---
 
 Some work moves to relatives, some to emergency departments, and some may go undone. English evidence makes it hard to claim that cutting a council’s care bill releases an equal amount of resources. It also gives little support to the prediction that hospitals automatically swallow every pound saved.
@@ -72,3 +82,19 @@ Mortality warrants separate scrutiny. Alexiou and colleagues associate each £10
 Mises argues that prosperity expands savings, insurance and the capacity to donate. A mutual society could promise home visits in advance and let members replace a provider who repeatedly misses them. The hardest case is someone already frail when the society opens. An affordable premium cannot cover a near-certain large claim without a transfer. Ask which donors have committed funds and who will honor a promise if a provider fails. [7]
 
 Compare similar districts before and after a replacement service opens. Track unmet needs, lost paid hours, patient choice and repeat visits, including people refused membership. Stable care with less involuntary family work would weaken the cost-shifting account. A cheaper service that screens out the frailest would fail the very test its advocates need to pass.
+
+## Whose medical record would show the cost?
+
+The daughter who leaves her shop now helps her father out of the bath. She stops him from falling and spends the next month working through back pain. In a study of her father’s hospital use this could look like a success. Fraser’s criticism deserves a test that follows the person providing the care. A budget can balance for years if the cost appears as pain, broken sleep or a lost business in somebody else’s household. [1]
+
+Japan’s 2006 long-term care insurance reform reduced coverage for older people at home with relatively low care needs. Atsushi Miyawaki and colleagues used repeated household surveys from 2001 to 2016. They compared changes for relatives living with and caring for people in the affected category with changes for those caring for people with greater needs whose home coverage was preserved. They matched caregivers on observed characteristics. [8]
+
+Use of home help fell by an estimated 6.2 percentage points relative to the comparison group. The share of caregivers providing more than three hours a day rose by 7.4 points, with a wide 95% confidence interval from 0.2 to 14.5. The share reporting stiff shoulders, back pain or joint pain rose by 4.7 points. These surveys sampled households afresh. A shortage of nursing home beds could also change which families were still caring at home, particularly in the comparison group. [8]
+
+## More helpers can mean less exhaustion
+
+Sarah Karlsberg Schaffer studied Scotland’s introduction of free personal care for older people. Using the British Household Panel Survey, she compared changes in Scotland with those elsewhere in Britain. She estimates that women became about six percentage points more likely to provide informal care. For both sexes, hours shifted away from the shortest and longest commitments toward the middle. Comparing trends assumes Scotland would otherwise have changed much like the rest of Britain. [9]
+
+A professional who helps with bathing might make it possible for two siblings to share shopping and meals. More relatives would report helping even if the primary caregiver finally had a day off. This is one possible explanation. The Scottish estimates cannot tell us whether the English daughter would volunteer another hour if a visit returned. Adding a service in one country need not reverse the effects of withdrawing one elsewhere.
+
+A mutual insurer could pay for respite days out of its reserves and let a caregiver request them directly. Before counting a single pound saved, ask whether the caregiver can decline a task without leaving the patient unsafe. Compare missed visits, lifting injuries and days free of care among households with equally frail relatives, including those without a nearby daughter. A scheme that works only while she is available has made her its insurer of last resort.

@@ -73,6 +73,21 @@ sources:
     year: "2020"
     url: "https://ideas.repec.org/a/sae/reorpe/v52y2020i1p115-136.html"
     note: "Review of Radical Political Economics 52, pp. 115–136. The abstract separates deviations across sectors from changes in relative prices over time."
+  - author: "G. A. Cohen"
+    title: "The Structure of Proletarian Unfreedom"
+    year: "1983"
+    url: "https://philpapers.org/rec/COHTSO"
+    note: "Cohen asks whether options open to individual proletarians can be exercised collectively. The workshop example here is our illustration."
+  - author: "Christopher Blattman, Nathan Fiala and Sebastian Martinez"
+    title: "Generating Skilled Self-Employment in Developing Countries: Experimental Evidence from Uganda"
+    year: "2014"
+    url: "https://doi.org/10.1093/qje/qjt057"
+    note: "The four-year estimates in the abstract compare eligible groups offered grants with eligible controls. The relevant margin is access to start-up capital."
+  - author: "Christopher Blattman, Nathan Fiala and Sebastian Martinez"
+    title: "The Long-Term Impacts of Grants on Poverty: Nine-Year Evidence from Uganda’s Youth Opportunities Program"
+    year: "2020"
+    url: "https://doi.org/10.1257/aeri.20190224"
+    note: "The abstract revisits the same experiment after nine years. Compare differences in earnings with differences in assets and skilled work."
 ---
 
 A buyer can pay the full value of labor power and still obtain a surplus in Marx’s account. Calling the surplus stolen requires a further argument about who owns the mill, what the worker transferred and what alternatives the owner foreclosed.
@@ -108,3 +123,17 @@ Vaona finds no support in ten OECD countries for the particular Ricardian approx
 Suppose the spinner owns a spinning wheel at home but prefers a guaranteed wage today. The mill owner buys cotton before learning whether fashion will favor the yarn. Mises distinguishes gains from anticipating demand better than rival bidders from interest on advanced funds. A bad forecast can wipe out the advance. Bearing that risk can explain why a spinner would trade a residual claim for a fixed payment. [8]
 
 A Marxist can grant all this and ask why one class routinely owns the equipment. Suppose the owner seized the household tools yesterday. The same wage can now beat starvation while the spinner retains a claim to the tools. Examine the chain of title, barriers to cooperative entry and whether a worker can take another offer without retaliation. A voluntary mill is conceivable. Defending an actual mill, even under private enforcement, takes evidence on all three points. [2]
+
+## Could the whole workshop leave?
+
+Give ten employees access to one spare set of tools. Each could take it and work independently if the other nine stayed. For every worker there is a feasible way out. Yet there is no way for all ten to leave separately today. G. A. Cohen’s argument about collective unfreedom survives the observation that any particular worker could become an owner. [14]
+
+Now let the ten share the tools in shifts. They might jointly own the shop and escape dependence on a boss while still depending on one another. The relevant option for a socialist is often control of investment together. Counting sole proprietors misses it. A defender of markets can reasonably ask which obstacle stops such a team from leasing equipment or raising funds against orders. A legal barrier to forming a cooperative, a lender who cannot verify a new team’s skill and a physical shortage of tools call for different remedies.
+
+## What buying the tools changed
+
+In northern Uganda young adults applied in groups for funding to enter skilled trades. Eligible groups were randomly selected for grants averaging $382 per member. Much of the money went into tools and materials. Four years later the funded groups had 57% more business assets and earned 38% more than the comparison groups. Some hired workers. Capital access changed real opportunities, including the opportunity to become an employer. [15]
+
+After nine years the comparison group had increased its earnings through business and casual work. The groups converged in earnings, employment and consumption. Differences in durable assets and skilled work remained. This later observation qualifies the same experiment. Earlier income can still pay for years of better living, and two jobs with equal earnings can confer different authority over a working day. [16]
+
+A village full of new carpenters might run out of customers or attract a furniture wholesaler. To distinguish these outcomes, vary the share of funded groups across villages and follow unfunded producers, wages and entry into collective ownership. Even a durable shortage of alternatives would leave an ethical question. Which powers over another person’s work require justification, and would shared ownership or easier exit actually remove them?

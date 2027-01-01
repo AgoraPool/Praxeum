@@ -43,6 +43,16 @@ sources:
     year: "2013"
     url: "https://ideas.repec.org/a/oup/qjecon/v128y2013i4p1687-1726.html"
     note: "The Quarterly Journal of Economics 128(4), pp. 1687–1726. The abstract compares US housing wealth losses and consumption across ZIP codes from 2006 to 2009."
+  - author: "Tomasz Piskorski, Amit Seru and James Witkin"
+    title: "Asset Quality Misrepresentation by Financial Intermediaries: Evidence from the RMBS Market"
+    year: "2015"
+    url: https://ideas.repec.org/a/bla/jfinan/v70y2015i6p2635-2678.html
+    note: "Journal of Finance 70(6), pp. 2635–2678. The abstract reports discrepancies in housing equity, defaults and pricing at issuance."
+  - author: "Abdullah Yavas and Shuang Zhu"
+    title: "Misreporting of second liens in portfolio mortgages and privately securitized mortgages"
+    year: "2024"
+    url: https://ideas.repec.org/a/bla/reesec/v52y2024i1p73-109.html
+    note: "Real Estate Economics 52(1), pp. 73–109. The abstract compares missing second liens on mortgages held by lenders and those sold into private securities."
 ---
 
 Selling loans can weaken incentives to check borrowers. The evidence from a famous credit score comparison is disputed. Explaining the scale of the crisis also requires a reason why losses spread through highly indebted households and financial firms.
@@ -70,3 +80,23 @@ Peter Wallison’s dissent makes federal housing policy indispensable to the cri
 A $200,000 home with $180,000 still owed loses its owner’s entire equity after a 10% price fall. The borrower may keep paying while cutting purchases. Comparing US ZIP codes over 2006–2009, Mian, Rao and Sufi estimate an average spending response of five to seven cents per dollar of housing wealth, larger in poorer and more indebted areas. This helps explain a slump even among businesses that never traded mortgage securities. [7]
 
 A defender of stateless finance can insist that shareholders and creditors bear losses. The difficult case is a firm financing long mortgages with borrowing renewed every morning. When lenders refuse renewal, who keeps customer payments moving during liquidation? Judge a proposed system by enforceable disclosure, funding committed before trouble and continuity of payments without shifting losses to strangers. A promise to let bad firms fail answers only the first question of who loses. [1]
+
+## The missing second claim on the house
+
+A lender finances $160,000 of a $200,000 purchase. The buyer appears to have $40,000 of equity. But suppose a second lender advances $30,000 against the same house at closing. The buyer has put in only $10,000. After a 10% fall in the house price, the buyer owes $10,000 more than the house is worth. An investor who saw only the first loan would still think the buyer had $20,000 at stake.
+
+The first creditor still has priority. The immediate change concerns the owner’s incentive to keep paying and ability to refinance. A credit score might be recorded perfectly while a crucial fact about the transaction goes missing. The sharper criticism of finance asks who gets paid to check that fact when each intermediary can finish a sale before the first payment comes due.
+
+## Did investors price in the errors?
+
+Piskorski, Seru and Witkin examine what intermediaries disclosed when selling mortgages. They report false information about the borrower’s equity on 7–14% of loans. The default rate on misrepresented loans was 70% higher than on similar loans. If comparable loans had a 10% default rate, a relative increase that large would imply 17%. The authors find no discount at issuance for pools containing misrepresentations. They place the likely source of these errors late in the chain. [8]
+
+An investor might suspect trouble across the entire market and demand a general discount while failing to identify the worst pools. Even then honest sellers would struggle to earn a premium for accuracy. That gives the critic a mechanism by which competition can erode verification. The default comparison alone cannot establish that correcting a disclosure would have saved a house.
+
+## Would keeping the mortgage fix it?
+
+Yavas and Zhu use nationwide mortgage servicing data to examine lenders’ own portfolios as well as privately securitized mortgages. More than 40% of second liens went unreported in the portfolio setting. The denominator here is second liens. It would be a mistake to compare that percentage directly with the earlier share of all loans. For loans with limited documentation, the misreporting rate was 47% lower in relative terms among securitized loans than among observably similar retained loans. [9]
+
+Some errors can arise early. An issuer can also catch some before purchase. Loans chosen for sale may differ in ways missing from the data, so forcing a bank to hold a loan need not reproduce either comparison. [9]
+
+A credible contractual remedy would timestamp both liens at closing, preserve each handoff and require the seller to post collateral for false warranties. Randomly audit retained and sold files against independent records. Where do omissions first appear, who could correct them, and do buyers actually recover from a failed seller? If verification costs swallow the savings or warranties vanish in insolvency, invoking a right to sue offers little protection.

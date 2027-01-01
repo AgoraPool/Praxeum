@@ -2,6 +2,7 @@ import { writeFileSync } from 'node:fs'
 import { pathToFileURL } from 'node:url'
 import { claims, costGroup, costTopics } from '../src/brain/claimData.ts'
 import { evidence } from '../src/brain/data.ts'
+import { reviewById } from '../src/brain/review.ts'
 import { translateCzech as cs } from '../src/translation/czech.ts'
 import { articles } from '../tests/repository.mjs'
 
@@ -15,6 +16,7 @@ export function claimReport(app = 'http://localhost:3000/') {
       ? 'App links work with Praxeum running locally on port 3000. · Odkazy do aplikace fungují při místním spuštění na portu 3000.'
       : 'Keep Praxeum.html beside this guide to open the full readings. · Pro otevření celých článků ponechte soubor Praxeum.html ve stejné složce.',
     '[Debate guide · Průvodce debatou](' + app + '#claims)',
+    '[Counterarguments · Protiargumenty](' + app + '#claims/review)',
     '[Capitalism in history · Dějiny kapitalismu](' + app + '#claims/history)',
     `[${costGroup} · ${cs(costGroup)}](${app}#claims/costs)`,
     costTopics.map((t) => `[${t.label} · ${cs(t.label)}](${app}#claims/${t.id})`).join(' · '),
@@ -34,6 +36,7 @@ export function claimReport(app = 'http://localhost:3000/') {
       ].join('\n\n')
     }
     const reply = c.reply ?? a.answer
+    const audit = reviewById.get(c.id)
     lines.push(
       `<a id="case-${c.id}"></a>`,
       `## ${number(i)} · ${c.title}`,
@@ -57,6 +60,7 @@ export function claimReport(app = 'http://localhost:3000/') {
         ]
       }),
       `[Debate · Debata](${app}#claims/${c.id}) · [Full reading · Celý rozbor](${app}#read/${c.id})`,
+      `[${audit.title} · ${cs(audit.title)}](${app}#claims/review/${c.id})`,
     )
   })
   return lines.join('\n\n') + '\n'

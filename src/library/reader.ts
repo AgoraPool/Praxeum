@@ -1,5 +1,6 @@
 import { caseIndex } from '../simulators/caseIndex'
 import { claimById } from '../brain/claimData'
+import { reviewById } from '../brain/review'
 import { written } from '../translation/origin'
 import { collection, editions } from '../collection'
 import { citations, reference } from '../studies/references'
@@ -74,6 +75,7 @@ export function read(a: Article) {
 
   const original = written(a.title + ' ' + a.answer)
   const refs = a.sources
+  const review = reviewById.get(a.id)
   const related = catalog.filter((e) => a.related.includes(e.id))
   $('#main').innerHTML = `<div class="page wrap reader">
     <div class="crumb"><a href="#library">Library</a> / ${a.topic} ${saveButton(a.id)}</div>
@@ -92,6 +94,7 @@ export function read(a: Article) {
       ${a.id === 'cycle-paper' ? '<a class="action" href="#simulator/cycle">Run the business cycle model →</a>' : ''}
       ${['calculation-debate', 'calculation', 'cybersyn', 'walmart'].includes(a.id) ? '<a class="action" href="#simulator/ecp">Run the calculation experiment →</a>' : ''}
       ${a.sections.map((s, i) => `<section id="part-${i}"><h2 ${original}>${esc(s.heading)}</h2>${s.paragraphs.map((p) => `<p ${original}>${annotated(p)}</p>`).join('')}</section>`).join('')}
+      ${review ? `<section class="next"><h2>Counterarguments</h2><a href="#claims/review/${a.id}">${esc(review.title)} ${icon('ArrowRight', 16)}</a></section>` : ''}
       ${capsule(a.id)}
       ${refs.length ? `<section id="bibliography"><h2>Sources &amp; notes</h2><ol class="bibliography">${refs.map((s, i) => `<li id="cite-${i + 1}">${citation(s)}${companionLinks(s)}<button class="return-link" hidden>${icon('ArrowLeft', 14)}Return to passage</button></li>`).join('')}</ol></section>` : ''}
       ${linked.length ? `<section class="next"><h2>Related questions</h2>${linked.map((n) => `<a href="#note/${n.id}">${esc(n.title)} ${icon('ArrowRight')}</a>`).join('')}</section>` : ''}

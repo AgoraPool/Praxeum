@@ -46,6 +46,16 @@ sources:
     year: "1993"
     url: https://users.wfu.edu/cottrell/socialism_book/calculation_debate.pdf
     note: Sections 4.2.1–4.2.2 develop a computational alternative using labor time and consumer feedback. PDF.
+  - author: "Sónia Gonçalves"
+    title: "The Effects of Participatory Budgeting on Municipal Expenditures and Infant Mortality in Brazil"
+    year: "2014"
+    url: "https://doi.org/10.1016/j.worlddev.2013.01.009"
+    note: "The journal abstract links participatory budgeting to the composition of spending and infant mortality in Brazil. Municipal adoption was a political choice."
+  - author: "Benjamin A. Olken"
+    title: "Direct Democracy and Local Public Goods: Evidence from a Field Experiment in Indonesia"
+    year: "2010"
+    url: "https://doi.org/10.1017/S0003055410000079"
+    note: "The journal abstract separates village satisfaction from the types and locations of projects chosen by alternative voting procedures."
 ---
 
 Cybersyn showed how a public network could mobilize dispersed knowledge. Its use during a transport crisis offers little evidence about how to value rival capital investments without markets for production goods.
@@ -89,3 +99,17 @@ The more demanding Austrian objection concerns the options that never enter the 
 For emergency distribution, compare delivery times, spoilage and unmet essential orders across similarly affected districts with different network access. Account for the possibility that the worst affected districts received better connections first. For investment, follow rival project proposals, forecasts, resources committed and subsequent revisions over several years.
 
 The strike supplies evidence for the first inquiry. The short life and limited scope of Cybersyn leave the second unresolved. Its violent termination also makes its disappearance poor evidence of economic failure. The defensible conclusion is that a public communication network helped coordinate a crisis response. The broader question of economic calculation remains open to competing institutional proposals.
+
+## What if residents set the priorities?
+
+Suppose the dispatch reports keep flagging the same clinic. A planner could invite residents to propose investments and let them allocate a fixed public budget. Mothers point to contaminated water. The clinic asks for refrigeration. A neighborhood upstream proposes drain repairs. This changes the alternatives on offer. A family that could never finance a drain can supply knowledge about where infection starts and cast the same vote as its landlord.
+
+A vote can authorize a sacrifice that no individual buyer could arrange. It can also conceal a cost borne by an unrepresented district. Ask the clinic to report expected illnesses prevented, have engineers publish the labor and parts displaced by each proposal and give residents a chance to revise the ranking. A list of priorities becomes more informative when people can see what must be given up at the margin.
+
+## Two ways to test public choice
+
+Brazilian municipalities using participatory budgeting in 1990–2004 devoted a larger budget share to health and sanitation. Infant mortality fell alongside this shift. A social return can thus be investigated through an outcome that matters to residents even when projects earn no sales revenue. A reforming mayor might also improve public health administration while introducing participation. The association alone cannot separate those channels. [6]
+
+In Indonesia Olken randomly assigned 49 villages to select projects through meetings of representatives or direct votes. Direct voting substantially improved satisfaction and knowledge. Project choices changed much less, though some evidence suggests projects selected by women were located in poorer areas under direct voting. The comparison isolates a particular change in decision rights. The Brazilian comparison goes further toward final health outcomes but leaves more room for political selection. [7]
+
+These later institutions illustrate a possible addition to Chile’s network. Neither study evaluates Cybersyn. The hardest next experiment would let several districts compete for the same engineers and steel, publish the projects each would cancel, and check whether disappointing results actually release resources. Choosing ends democratically has empirical support in a limited setting. Extending that judgment to the cost of producing the steel itself requires a further mechanism.

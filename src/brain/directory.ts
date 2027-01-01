@@ -7,10 +7,18 @@ import { articles, catalog, entryUrl, refreshCatalog } from '../library/catalog'
 import { bookRows, bookName } from './bookData'
 import { debates } from './debates'
 import { claims, claimKeywords, costGroup, historyGroup } from './claimData'
+import { rankedReviews, reviewTerms } from './review'
 
 export function entries() {
   refreshCatalog()
   return [
+    {
+      title: 'Counterarguments',
+      url: '#claims/review',
+      kind: 'Index',
+      tags: 'audit debates socialist Marxist objections new evidence protiargumenty audit námitky marxismus socialismus nové důkazy',
+      body: 'What could change the answer? Explore the questions in order of research priority.',
+    },
     {
       title: 'Socialism & the state',
       url: '#claims',
@@ -80,6 +88,13 @@ export function entries() {
       kind: 'Debate',
       tags: claimKeywords(c),
       body: [c.defense, c.reply, c.question].join(' '),
+    })),
+    ...rankedReviews.map((r) => ({
+      title: r.title,
+      url: '#claims/review/' + r.id,
+      kind: 'Debate',
+      tags: 'counterarguments objections protiargumenty námitky ' + r.id,
+      body: reviewTerms(r.id),
     })),
     ...catalog.map((c) => ({
       title: c.title,

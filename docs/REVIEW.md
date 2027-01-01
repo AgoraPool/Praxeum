@@ -1,0 +1,5219 @@
+# Counterarguments · Protiargumenty
+
+We compared the debate cards, full readings and their cited evidence at `fc2d22c`. Each entry reconstructs one serious objection, explains what the original treatment covered and proposes a test. A direct test can leave important details unsettled. The scores refer to coverage before the new answers.
+
+Porovnali jsme stručná tvrzení, celé rozbory a citované důkazy ve verzi `fc2d22c`. U každé debaty formulujeme jednu závažnou námitku, hodnotíme dosavadní výklad a navrhujeme způsob ověření. I po přímém ověření mohou zůstat důležité podrobnosti otevřené. Skóre se vztahuje ke stavu před doplněním odpovědí.
+
+## Where the answer changed · Kde se odpověď změnila
+
+**Individual choices and collective constraints.** [A single worker](#audit-marx-value) might be able to leave a job only because others stay. [A family](#audit-wealth-dynasties) can pass on a substantial advantage even when its children leave the top wealth bracket. In each case a demonstration of mobility leaves the distribution of opportunities unresolved.
+
+**Individuální volba a kolektivní omezení.** [Jeden pracovník](#audit-marx-value) se možná dokáže osamostatnit jen proto, že ostatní zůstanou. [Rodina](#audit-wealth-dynasties) může předat výrazný náskok i dětem, které se neudrží v nejbohatší skupině. V obou případech zůstává navzdory doložené mobilitě otevřené rozdělení příležitostí.
+
+**Who makes a decision and who can challenge it?** [Head offices](#audit-walmart) can reallocate capital productively. [Local votes](#audit-cybersyn) can confer legitimacy even when the project changes little. A comparison of planning institutions must also ask how a rejected alternative gets another hearing and who bears a forecast error.
+
+**Kdo rozhoduje a kdo se může ozvat?** [Podniková ústředí](#audit-walmart) dokážou produktivně přesměrovat kapitál. [Místní hlasování](#audit-cybersyn) může dodat rozhodnutí legitimitu i při malé změně projektu. Při srovnání plánovacích institucí se musíme také ptát, jak se zamítnutá alternativa dostane znovu na pořad a kdo zaplatí za chybnou prognózu.
+
+**Whose costs disappear from the records?** A [shift change](#audit-unpaid-care) can consume a relative’s evening. A [reduction in care](#audit-austerity-health) can show up in the health record of a caregiver. The employer’s payroll and the patient’s hospital use each omit a person whose time or health may have changed.
+
+**Čí náklady z výkazů mizí?** [Změna směny](#audit-unpaid-care) může připravit příbuzného o volný večer. [Omezení péče](#audit-austerity-health) se může projevit ve zdravotní dokumentaci pečujícího. Ve mzdové evidenci podniku i v údajích o hospitalizaci pacienta chybí někdo, komu mohlo ubýt času či zdraví.
+
+**Who influenced events before the outcome?** A later profit can motivate an investigation. It takes dated evidence of meetings, requests and refusals to reconstruct [access to German political leaders](#audit-business-hitler) or [a company’s role in US intervention](#audit-capital-coups). Even a documented meeting can leave the decisive alternative unknown.
+
+**Kdo zasahoval do dění před rozhodnutím?** Pozdější zisk může být podnětem k pátrání. K rekonstrukci [přístupu k německým politikům](#audit-business-hitler) či [úlohy firmy v americkém zásahu](#audit-capital-coups) potřebujeme datované záznamy o schůzkách, žádostech i odmítnutích. Ani doložené setkání nemusí odhalit, co by se stalo bez něj.
+
+[Counterarguments · Protiargumenty](http://localhost:3000/#claims/review) · [Debate guide · Průvodce debatou](http://localhost:3000/#claims)
+
+App links use local port 3000. · Odkazy do aplikace používají místní port 3000.
+
+## How we chose the cases · Jak jsme vybírali případy
+
+The audit scores each earlier reading against one specific objection. The first score measures how much the objection could change the conclusion. The second measures the gap in the evidence. We added the two scores and expanded every case that scored four. Cases scoring three come next. This editorial ranking measures how well we covered the objection. It leaves the merits of each position open. These are reconstructions of arguments. Some findings come from journal abstracts or earlier manuscripts. Open each source to see its scope.
+
+Každý původní rozbor hodnotíme vzhledem k jedné konkrétní námitce. První skóre měří, nakolik by mohla změnit závěr. Druhé měří mezeru v důkazech. Součet obou skóre určuje pořadí četby. Rozšířili jsme všechny případy se čtyřmi body. Tři body označují další priority výzkumu. Skóre vyjadřuje redakční úsudek o pokrytí otázky, nikoli míru jistoty o správnosti některého stanoviska. Argumenty formulujeme vlastními slovy. Některá zjištění vycházejí z abstraktů článků nebo dřívějších rukopisů. Rozsah každého zdroje najdete v jeho záznamu.
+
+| | 0 | 1 | 2 |
+|---|---|---|---|
+| Impact on the argument · Dopad na argument | Further application · Další použití | Important qualification · Důležitá výhrada | Rival explanation · Konkurenční vysvětlení |
+| Gap in the evidence · Mezera v důkazech | Direct test · Přímé ověření | Indirect evidence · Nepřímé důkazy | No relevant test · Chybí relevantní ověření |
+
+The two journal papers in each expanded case address parts of the objection. They may study different countries, revisit the same sample or model a mechanism. Supporting documents appear in the full readings.
+
+Oba recenzované články v každém rozšířeném rozboru zkoumají dílčí otázky. Mohou se zabývat různými zeměmi, vracet se ke stejnému vzorku nebo modelovat mechanismus. Doplňující prameny jsou v celých rozborech.
+
+<a id="index"></a>
+
+## New evidence · Nové důkazy (16)
+
+- 2 + 2 · [Can workers leave wage labor together? · Mohou se zaměstnanci osamostatnit všichni najednou?](#audit-marx-value)
+- 2 + 2 · [Did collective firms help rural China prosper? · Pomohly kolektivní podniky čínskému venkovu k prosperitě?](#audit-china-poverty)
+- 2 + 2 · [Could residents choose what to build? · Mohli by obyvatelé rozhodovat, co se postaví?](#audit-cybersyn)
+- 2 + 2 · [Can a head office invest well without internal bids? · Umí ústředí dobře investovat bez vnitřní dražby?](#audit-walmart)
+- 2 + 2 · [Can repeat customers steer private justice? · Mohou stálí klienti ovlivnit rozhodčí řízení?](#audit-merchant-law)
+- 2 + 2 · [Did forced resettlement leave a legacy of cooperation? · Vedlo nucené přesídlení k trvalejší spolupráci?](#audit-ujamaa-villages)
+- 2 + 2 · [Whose illnesses attract research funding? · Na čí nemoci se najdou peníze na výzkum?](#audit-science-funding)
+- 2 + 2 · [When does buying a rival make price hikes pay? · Kdy se po koupi konkurenta vyplatí zdražit?](#audit-market-power)
+- 2 + 2 · [Does the power to refuse a job help other workers? · Pomáhá možnost odmítnout práci i ostatním?](#audit-income-security)
+- 2 + 2 · [Who gave Hitler access to conservative leaders? · Kdo Hitlerovi otevřel dveře k vůdcům konzervativců?](#audit-business-hitler)
+- 2 + 2 · [How did firms influence covert intervention? · Jak firmy ovlivňovaly tajné zásahy?](#audit-capital-coups)
+- 2 + 2 · [Can wider access to mortgages deepen inequality? · Může snazší přístup k hypotékám prohloubit nerovnost?](#audit-redlining)
+- 2 + 2 · [Who hid the second mortgage? · Kdo zatajil druhou hypotéku?](#audit-mortgage-crisis)
+- 2 + 2 · [Can wealth persist even as the richest families change? · Dědí se majetková výhoda i při obměně nejbohatších rodin?](#audit-wealth-dynasties)
+- 2 + 2 · [Who is on call when a shift changes? · Kdo drží pohotovost, když se změní směna?](#audit-unpaid-care)
+- 2 + 2 · [Whose health suffers when care is cut? · Čí zdraví poškodí škrty v péči?](#audit-austerity-health)
+
+## Next to investigate · K dalšímu výzkumu (13)
+
+- 2 + 1 · [Can a recovery fit Marx’s theory of crisis? · Zapadá oživení do Marxovy teorie krizí?](#audit-marx-crisis)
+- 2 + 1 · [Who would have paid for spare wartime capacity? · Kdo by zaplatil záložní kapacity pro případ války?](#audit-stalin-industry)
+- 2 + 1 · [Did isolation help create Cuba’s controls? · Přispěla izolace Kuby k zavedení regulací?](#audit-cuba-embargo)
+- 1 + 2 · [Can a donor silence a striker? · Může dárce umlčet stávkujícího?](#audit-safety-net)
+- 2 + 1 · [Could colonial buyers dictate prices to weavers? · Mohli koloniální odběratelé diktovat tkalcům ceny?](#audit-india-industry)
+- 2 + 1 · [Did cheap child labor keep adult wages low? · Držela levná dětská práce mzdy dospělých nízko?](#audit-factory-childhood)
+- 1 + 2 · [Did hunger help landlords take over farms? · Usnadnil hlad statkářům získávání půdy?](#audit-irish-famine)
+- 2 + 1 · [Could installment debt spread the Depression? · Mohly nákupy na splátky prohloubit velkou hospodářskou krizi?](#audit-depression-slump)
+- 2 + 1 · [Did repression decide who gained from reform? · Určily represe, kdo na reformě vydělal?](#audit-chile-reforms)
+- 2 + 1 · [What happens to the caregiver after a separation? · Co po rozchodu čeká toho, kdo pečoval?](#audit-care-penalty)
+- 1 + 2 · [Did tenants pay twice for a road? · Platili nájemci za cestu dvakrát?](#audit-labor-tax)
+- 2 + 1 · [Can every country export its way out of cuts? · Mohou všechny země překonat dopady škrtů vývozem?](#audit-austerity-slump)
+- 1 + 2 · [What jobs do workers accept after benefits fall? · Jakou práci lidé přijímají po snížení dávek?](#audit-austerity-inequality)
+
+## Further questions · Další otázky (27)
+
+- 1 + 1 · [Can a crop failure undo land reform? · Může neúroda zvrátit pozemkovou reformu?](#audit-marx-history)
+- 1 + 1 · [Could markets feed the poorest factory workers? · Dokázaly trhy uživit nejchudší dělníky?](#audit-lenin-retreat)
+- 1 + 1 · [Who speaks for workers outside the factory? · Kdo zastupuje pracovníky mimo podnik?](#audit-real-socialism)
+- 1 + 1 · [What protection does universal care buy? · Před čím chrání všeobecná zdravotní péče?](#audit-cuba-health)
+- 1 + 1 · [Would a deposit make planners tell the truth? · Přiměla by záloha plánovače k pravdivým hlášením?](#audit-lange-prices)
+- 1 + 1 · [Can worker control insure jobs? · Může samospráva zaměstnanců ochránit pracovní místa?](#audit-tito-enterprises)
+- 1 + 1 · [Could Czech councils stand up to ministries? · Dokázaly se podnikové rady postavit ministerstvům?](#audit-prague-reform)
+- 1 + 1 · [Can competing police firms serve the same landlords? · Mohou si bezpečnostní firmy konkurovat ve službách stejných pronajímatelů?](#audit-warlords)
+- 1 + 1 · [Can a minority fund win without a vote? · Může menšinový fond prosadit svou bez hlasování?](#audit-swedish-funds)
+- 1 + 1 · [How quickly could free labor have supplied cotton? · Jak rychle mohli bavlnu dodat svobodní pracovníci?](#audit-atlantic-slavery)
+- 1 + 1 · [Did buyers reward violence in the Congo? · Odměňovali odběratelé násilí v Kongu?](#audit-congo-concessions)
+- 1 + 1 · [Did landlords capture industrial wage gains? · Připadlo zvýšení průmyslových mezd majitelům domů?](#audit-industrial-wages)
+- 1 + 1 · [Did wartime priorities divert rice from villages? · Odčerpaly válečné priority rýži z vesnic?](#audit-bengal-famine)
+- 1 + 1 · [Can exporters gain while workers lose bargaining power? · Mohou vývozci vydělat, i když pracovníci ztratí vyjednávací sílu?](#audit-unequal-exchange)
+- 1 + 1 · [What does an income poverty line miss? · Co nezachytí příjmová hranice chudoby?](#audit-poverty-counts)
+- 1 + 1 · [Who gets to emit when carbon is scarce? · Komu připadnou emise při omezeném uhlíkovém rozpočtu?](#audit-carbon-growth)
+- 1 + 1 · [Can a nursery place make it easier to quit? · Může místo ve školce usnadnit odchod z práce?](#audit-care-services)
+- 1 + 1 · [Who profited as the tax deadline approached? · Kdo vydělal na blížící se splatnosti daně?](#audit-hut-tax)
+- 1 + 1 · [Did sugar mills drain investment from nearby districts? · Odlákaly cukrovary investice z okolních okresů?](#audit-java-sugar)
+- 1 + 1 · [Did selling ore help finance forced labor? · Pomáhal prodej rudy financovat nucenou práci?](#audit-andean-mita)
+- 1 + 1 · [Did creditors gain power even while losing money? · Získali věřitelé vliv, i když prodělali?](#audit-greek-bonds)
+- 1 + 0 · [Who got grain when transport was at risk? · Kdo dostal obilí, když hrozilo ochromení dopravy?](#audit-grain-famine)
+- 1 + 0 · [Was alcohol part of the cost of privatization? · Bylo pití alkoholu součástí ceny za privatizaci?](#audit-russian-privatization)
+- 1 + 0 · [Would job protection change the cost of longer leave? · Změnila by ochrana místa náklady delší rodičovské?](#audit-czech-leave)
+- 0 + 0 · [Could local officials soften a disastrous plan? · Mohli místní úředníci zmírnit následky zhoubného plánu?](#audit-mao-leap)
+- 0 + 0 · [Can a minimum wage help fill vacancies? · Může minimální mzda pomoci obsadit volná místa?](#audit-wage-floor)
+- 0 + 0 · [Could paying a fine buy control of a worker? · Šlo si zaplacením pokuty koupit moc nad pracovníkem?](#audit-convict-leasing)
+
+<a id="audit-marx-value"></a>
+
+## Can workers leave wage labor together?
+
+**2 + 2 = 4/4** · Rival explanation · Konkurenční vysvětlení · No relevant test · Chybí relevantní ověření
+
+*A fair wage can still leave workers exploited*
+
+**The objection** — Each worker might be able to set up shop if the others stay employed. A class can still depend on selling its labor because too few workers can exercise that option together.
+
+**What the earlier reading missed** — Changing the spinner’s options clarifies one bargain. Neither that example nor correlations between prices and labor hours show how many people could secure independent livelihoods at once.
+
+**Revised answer** — In northern Uganda, groups offered start-up grants earned 38% more after four years. By year nine the comparison group had caught up, although differences in assets and skilled work remained. The experiment leaves open what happens to customers and wages when everyone can leave.
+
+> **What would help decide?** Vary access to tools across entire local markets. Track durable earnings, customers lost by other producers and the wages available to people who stay in employment.
+
+**New evidence**
+
+1. **Tools and earnings in northern Uganda** — Groups randomly offered funding had 57% more business assets and 38% higher earnings relative to controls after four years. Applicants proposed trades in a region recovering from conflict. The comparison cannot tell us what would happen if nearly everyone received tools.
+
+2. **Who caught up after nine years?** — Employment, earnings and consumption converged as the controls caught up. Differences in durable assets and skilled work persisted. This is a later measurement of the same program. Convergence leaves the cumulative value of earlier gains and control over working conditions open.
+
+### Mohou se zaměstnanci osamostatnit všichni najednou?
+
+*I za férovou mzdu může být pracovník vykořisťován*
+
+**Námitka** — Každý pracovník by si mohl otevřít dílnu, kdyby ostatní zůstali zaměstnanci. Celá třída však může být dál závislá na prodeji pracovní síly, protože tuto možnost má současně jen málokdo.
+
+**Co v původním rozboru chybělo** — Změnou možností přadláka lépe porozumíme jedné dohodě. Příklad ani korelace cen s odpracovanými hodinami nám neřeknou, kolik lidí by se současně dokázalo uživit ve vlastním.
+
+**Upravená odpověď** — Na severu Ugandy vydělávaly skupiny, které dostaly nabídku grantu na rozjezd podnikání, po čtyřech letech o 38 % více. Do devátého roku srovnávací skupina náskok dohnala, i když rozdíly v majetku a kvalifikované práci zůstaly. Co se stane se zakázkami a mzdami, když mohou odejít všichni, pokus neřeší.
+
+> **Co by pomohlo rozhodnout?** V různých obcích zpřístupněme nástroje různému podílu obyvatel. Sledujme dlouhodobé výdělky, úbytek zákazníků u jiných výrobců a nabídky mezd pro ty, kdo zůstanou v zaměstnání.
+
+**Nové důkazy**
+
+1. **Nářadí a výdělky v severní Ugandě** — Skupiny, které losem získaly nabídku financování, měly po čtyřech letech o 57 % více podnikatelského majetku a o 38 % vyšší výdělky než kontrolní skupiny. Uchazeči navrhovali řemeslné projekty v oblasti po konfliktu. Srovnání neříká, co by se stalo, kdyby nástroje dostali téměř všichni.
+
+2. **Kdo po devíti letech dohnal náskok?** — Zaměstnanost, výdělky a spotřeba se sblížily, protože kontrolní skupina doháněla náskok. Rozdíly v majetku dlouhodobé spotřeby a kvalifikované práci přetrvaly. Jde o pozdější měření téhož programu. Sblížení výsledků neříká, jakou měly dřívější zisky celkovou hodnotu ani kdo rozhodoval o pracovních podmínkách.
+
+**Sources · Prameny**
+
+1. Christopher Blattman, Nathan Fiala and Sebastian Martinez (2014). [Generating Skilled Self-Employment in Developing Countries: Experimental Evidence from Uganda](<https://doi.org/10.1093/qje/qjt057>) · The Quarterly Journal of Economics 129, 697–752. Journal abstract, four-year follow-up of eligible groups · Abstrakt studie, způsobilé skupiny po čtyřech letech · [Evidence · Doklady](http://localhost:3000/#archive/review-marx-value)
+
+2. Christopher Blattman, Nathan Fiala and Sebastian Martinez (2020). [The Long-Term Impacts of Grants on Poverty: Nine-Year Evidence from Uganda’s Youth Opportunities Program](<https://doi.org/10.1257/aeri.20190224>) · American Economic Review: Insights 2, 287–304. Journal abstract, nine-year follow-up of the same experiment · Abstrakt studie, devítileté sledování téhož experimentu · [Evidence · Doklady](http://localhost:3000/#archive/reply-marx-value)
+
+[Full reading](#marx-value-en) · [Celý rozbor](#marx-value-cs) · [Audit](http://localhost:3000/#claims/review/marx-value) · [Index · Rejstřík](#index)
+
+<a id="audit-china-poverty"></a>
+
+## Did collective firms help rural China prosper?
+
+**2 + 2 = 4/4** · Rival explanation · Konkurenční vysvětlení · No relevant test · Chybí relevantní ověření
+
+*Public institutions helped China escape poverty*
+
+**The objection** — Collective ownership could give a rural workshop access to credit and customers while households kept more of their harvest. A village might need both institutions to make the jump into manufacturing.
+
+**What the earlier reading missed** — The reading tests crop incentives, tariff changes and support to larger firms. It misses the contested role of local collective ownership in creating jobs outside agriculture.
+
+**Revised answer** — Collective workshops could use equipment efficiently even if clearer claims to control and income improved financial performance. The measures answer different questions. Connecting either gain to poverty requires tracing wages, local budgets and who absorbed bad debts.
+
+> **What would help decide?** Compare firms facing similar competitors and credit terms before and after ownership changes. Track both output from the same equipment and what happens to household earnings and village debts.
+
+**New evidence**
+
+1. **Could collectively owned workshops use machinery efficiently?** — Allowing for how much equipment was in use, Yano and Shiraishi question the claim that loosely defined rights had undermined technical efficiency in collective rural firms in Wuxi. A comparison before the sales cannot tell us what the same firms gained from a sale or how loans and profits affected the poorest families.
+
+2. **What changed when rural firms clarified ownership?** — The authors report significantly stronger financial performance under clearer income and control rights than under community ownership with managerial incentives. The estimated gain from incentives alone was statistically uncertain. Firms could change legal form when market conditions improved. Accounting returns omit changes in household welfare and may rise when expenses move to another budget.
+
+### Pomohly kolektivní podniky čínskému venkovu k prosperitě?
+
+*Veřejné instituce pomohly Číně z chudoby*
+
+**Námitka** — Kolektivní vlastnictví mohlo venkovské dílně otevřít přístup k úvěru a zákazníkům, zatímco domácnostem zůstávalo víc z úrody. K přechodu na průmyslovou výrobu mohla obec potřebovat obě instituce.
+
+**Co v původním rozboru chybělo** — Rozbor zkoumá motivaci pěstitelů, změny cel i podporu větších firem. Míjí spor o to, jakou úlohu mělo místní kolektivní vlastnictví při vytváření pracovních míst mimo zemědělství.
+
+**Upravená odpověď** — Kolektivní dílny mohly využívat stroje efektivně, i když jasnější práva na řízení a příjem zlepšovala finanční výsledky. Ukazatele odpovídají na různé otázky. Chceme-li posoudit vliv na chudobu, musíme sledovat mzdy, obecní rozpočty a to, kdo nesl ztráty ze špatných úvěrů.
+
+> **Co by pomohlo rozhodnout?** Porovnejme podniky s podobnou konkurencí a úvěrovými podmínkami před změnou vlastnictví a po ní. Sledujme výkon stejných strojů i vývoj příjmů domácností a dluhů obcí.
+
+**Nové důkazy**
+
+1. **Uměly kolektivní dílny efektivně využívat stroje?** — Po zohlednění využití strojů Yano a Shiraishi zpochybňují tvrzení, že volné vymezení práv podkopalo technickou efektivitu kolektivních venkovských podniků ve Wu-si. Srovnání před prodejem neurčí, co stejné firmy prodejem získaly ani jak úvěry a zisky ovlivnily nejchudší rodiny.
+
+2. **Co se změnilo po vyjasnění vlastnictví venkovských podniků?** — Podle autorů si podniky s jasnějšími právy na příjem a rozhodování vedly finančně významně lépe než obecní podniky s motivačními smlouvami pro vedení. Samostatný přínos těchto smluv byl statisticky nejistý. Firmy mohly měnit právní formu v době zlepšení podmínek na trhu. Účetní rentabilita nezachycuje životní úroveň domácností a může růst po přesunu nákladů do jiného rozpočtu.
+
+**Sources · Prameny**
+
+1. Go Yano and Maho Shiraishi (2004). [Efficiency of Chinese Township and Village Enterprises and Property Rights in the 1990s: Case Study of Wuxi](<https://doi.org/10.1057/palgrave.ces.8100037>) · Comparative Economic Studies 46. Comparative Economic Studies 46 (2004), pp. 311–340. Journal abstract on Wuxi before privatization began in 1998. · Comparative Economic Studies 46 (2004), s. 311–340. Abstrakt o Wu-si před zahájením privatizace v roce 1998. · [Evidence · Doklady](http://localhost:3000/#archive/review-china-poverty)
+
+2. Chun Chang, Brian P. McCall and Yijiang Wang (2003). [Incentive contracting versus ownership reforms: evidence from China's township and village enterprises](<https://ideas.repec.org/a/eee/jcecon/v31y2003i3p414-428.html>) · Journal of Comparative Economics 31. Journal of Comparative Economics 31 (2003), pp. 414–428. RePEc abstract from another version, ten years of records for 80 enterprises. · Journal of Comparative Economics 31 (2003), s. 414–428. Abstrakt jiné verze na RePEc, údaje z 80 podniků za deset let. · [Evidence · Doklady](http://localhost:3000/#archive/reply-china-poverty)
+
+[Full reading](#china-poverty-en) · [Celý rozbor](#china-poverty-cs) · [Audit](http://localhost:3000/#claims/review/china-poverty) · [Index · Rejstřík](#index)
+
+<a id="audit-cybersyn"></a>
+
+## Could residents choose what to build?
+
+**2 + 2 = 4/4** · Rival explanation · Konkurenční vysvětlení · No relevant test · Chybí relevantní ověření
+
+*Cybersyn showed how planning could use local knowledge*
+
+**The objection** — A network could report bottlenecks while affected residents choose among rival investments. A community can value fewer preventable deaths more than larger cash returns even if poor families have little purchasing power.
+
+**What the earlier reading missed** — The truck example shows why faster reports leave the choice of priorities open. It provides no evidence on whether deliberation can fill that gap in a real investment budget.
+
+**Revised answer** — Brazilian budgets link participation to health spending and lower infant mortality. Randomizing voting procedures in Indonesia changed satisfaction more clearly than project selection. Residents can help choose ends. Neither study tests Chile’s network or how to value scarce inputs across an entire economy.
+
+> **What would help decide?** Hold resources constant and change who selects projects. Compare which neighborhoods receive services, health outcomes, maintenance costs and benefits forgone elsewhere.
+
+**New evidence**
+
+1. **When residents help set a budget** — Participatory budgeting in Brazilian municipalities went with a higher share of spending on health and sanitation and lower infant mortality. Political changes could influence both adoption and outcomes. The municipalities still bought inputs from suppliers at prevailing prices.
+
+2. **Do village votes change the projects?** — Direct votes raised satisfaction and knowledge much more clearly than they changed the projects selected. There was some evidence of different siting for women’s proposals. Both procedures involved local participation. Reported willingness to contribute cannot establish long-run returns on an investment.
+
+### Mohli by obyvatelé rozhodovat, co se postaví?
+
+*Cybersyn ukázal, jak při plánování využít místní znalosti*
+
+**Námitka** — Síť by mohla hlásit úzká místa a dotčení obyvatelé by vybírali mezi investicemi. Obec může dát přednost menšímu počtu odvratitelných úmrtí před vyšším peněžním výnosem, i když mají chudé rodiny nízkou kupní sílu.
+
+**Co v původním rozboru chybělo** — Příklad s nákladními vozy ukazuje, proč rychlejší hlášení ponechává volbu priorit otevřenou. Nedokládá, zda ji dokáže v reálném investičním rozpočtu vyřešit veřejná diskuse.
+
+**Upravená odpověď** — V Brazílii se zapojení veřejnosti pojilo s výdaji na zdraví a nižší kojeneckou úmrtností. Náhodné přidělení způsobu hlasování v Indonésii změnilo spokojenost zřetelněji než výběr projektů. Obyvatelé mohou pomoci zvolit cíle. Ani jedna studie nezkoumá chilskou síť či ocenění vzácných vstupů v celé ekonomice.
+
+> **Co by pomohlo rozhodnout?** Při stejných zdrojích změňme způsob výběru projektů. Porovnejme, které čtvrti získají služby, jak se změní zdraví obyvatel, kolik stojí údržba a o co lidé přijdou jinde.
+
+**Nové důkazy**
+
+1. **Když o rozpočtu spolurozhodují obyvatelé** — S participativními rozpočty se v brazilských obcích pojil vyšší podíl výdajů na zdravotnictví a hygienickou infrastrukturu i nižší kojenecká úmrtnost. Politické změny mohly ovlivnit zavedení rozpočtu i výsledky. Obce stále nakupovaly vstupy od dodavatelů za běžné ceny.
+
+2. **Mění obecní hlasování výběr projektů?** — Přímé hlasování zřetelněji zvýšilo spokojenost a informovanost, než změnilo výběr projektů. Některé výsledky naznačují jiné umístění projektů vybraných ženami. Oba postupy zapojovaly místní obyvatele. Vyjádřená ochota přispívat nedokládá dlouhodobou návratnost investice.
+
+**Sources · Prameny**
+
+1. Sónia Gonçalves (2014). [The Effects of Participatory Budgeting on Municipal Expenditures and Infant Mortality in Brazil](<https://doi.org/10.1016/j.worlddev.2013.01.009>) · World Development 53, 94–110. Journal abstract, Brazilian municipalities, 1990–2004 · Abstrakt studie, brazilské obce v letech 1990–2004 · [Evidence · Doklady](http://localhost:3000/#archive/review-cybersyn)
+
+2. Benjamin A. Olken (2010). [Direct Democracy and Local Public Goods: Evidence from a Field Experiment in Indonesia](<https://doi.org/10.1017/S0003055410000079>) · American Political Science Review 104, 243–267. Journal abstract, randomized decision rules in 49 Indonesian villages · Abstrakt studie, náhodné přidělení rozhodovacích pravidel ve 49 indonéských vesnicích · [Evidence · Doklady](http://localhost:3000/#archive/reply-cybersyn)
+
+[Full reading](#cybersyn-en) · [Celý rozbor](#cybersyn-cs) · [Audit](http://localhost:3000/#claims/review/cybersyn) · [Index · Rejstřík](#index)
+
+<a id="audit-walmart"></a>
+
+## Can a head office invest well without internal bids?
+
+**2 + 2 = 4/4** · Rival explanation · Konkurenční vysvětlení · No relevant test · Chybí relevantní ověření
+
+*Walmart shows that planning can work at scale*
+
+**The objection** — Headquarters can move investment between plants without each plant bidding for capital on a market. If managers pool information and redirect scarce funding well, internal planning reaches beyond routine logistics.
+
+**What the earlier reading missed** — The dispatch example identifies outside prices and a profit constraint. It leaves the actual productivity of investment decisions inside that constraint untested.
+
+**Revised answer** — US firms with limited financing shifted investment toward plants that became easier to supervise. Productivity rose overall. Personal connections can convey useful knowledge or reward favoritism. These studies of other firms support internal capital allocation while leaving open who corrects a mistake if every project has the same funder.
+
+> **What would help decide?** Follow an unexpected opportunity at one plant. Measure the losses at plants that give up resources, total productivity and whether access to the chief executive also predicts funding.
+
+**New evidence**
+
+1. **Investment gained and forgone inside a firm** — In financially constrained firms a plant made more accessible to headquarters gained about $186,000 in investment. Other plants together lost about $179,000. Firm productivity improved. The authors find no comparable spillover in unconstrained firms. They study US plants within a market economy, without estimating the effect of replacing external markets.
+
+2. **Who gets a hearing at headquarters?** — Managers with social ties to the chief executive receive more capital. The authors associate these ties with worse investment efficiency under weak governance and better efficiency when information is uneven. Relationships form selectively. The same allocation pattern can reflect better communication, favoritism or the appointment of able managers to promising divisions.
+
+### Umí ústředí dobře investovat bez vnitřní dražby?
+
+*Walmart ukazuje, že plánování může fungovat ve velkém*
+
+**Námitka** — Ústředí může přesouvat investice mezi závody, aniž každý závod soutěží o kapitál na trhu. Dokážou-li vedoucí propojit informace a dobře přesměrovat vzácné zdroje, sahá vnitřní plánování za běžnou logistiku.
+
+**Co v původním rozboru chybělo** — Příklad s dispečinkem ukazuje vnější ceny a požadavek ziskovosti. Produktivitu investičních rozhodnutí uvnitř těchto mezí však neověřuje.
+
+**Upravená odpověď** — Americké firmy s omezeným financováním přesunuly investice k závodům, na které se dalo snáze dohlížet. Celková produktivita vzrostla. Osobní vazby mohou přenášet užitečné znalosti i odměňovat protekci. Studie jiných firem podporují vnitřní přidělování kapitálu. Kdo napraví chybu, mají-li všechny projekty jediného investora, zůstává otevřené.
+
+> **Co by pomohlo rozhodnout?** Sledujme nečekanou příležitost v jednom závodě. Změřme ztráty v závodech, které se vzdají zdrojů, celkovou produktivitu i to, zda financování předpovídají také vazby na vedení.
+
+**Nové důkazy**
+
+1. **Přírůstek a úbytek investic uvnitř firmy** — V podnicích s omezeným přístupem k financím vzrostly investice v závodě nově dostupnějším z ústředí asi o 186 tisíc dolarů. V ostatních závodech celkem klesly asi o 179 tisíc. Produktivita firmy stoupla. U podniků bez finančních omezení autoři podobný přenos nenašli. Zkoumají americké závody v tržní ekonomice a neodhadují dopad nahrazení vnějších trhů.
+
+2. **Koho vyslechne ústředí?** — Ředitelé divizí s osobními vazbami na generálního ředitele dostávají více kapitálu. Autoři spojují vazby s nižší efektivitou investic při slabé kontrole a s vyšší při nerovnoměrném přístupu k informacím. Vztahy nevznikají náhodně. Stejné rozdělení zdrojů může odrážet lepší komunikaci, protekci či dosazení schopných vedoucích do slibných divizí.
+
+**Sources · Prameny**
+
+1. Xavier Giroud and Holger M. Mueller (2015). [Capital and Labor Reallocation within Firms](<https://doi.org/10.1111/jofi.12254>) · The Journal of Finance 70, 1767–1804. Pages 1768–1770, travel times and financially constrained firms · Strany 1768–1770, délka cest a finančně omezené podniky · [Evidence · Doklady](http://localhost:3000/#archive/review-walmart)
+
+2. Ran Duchin and Denis Sosyura (2013). [Divisional Managers and Internal Capital Markets](<https://doi.org/10.1111/jofi.12003>) · The Journal of Finance 68, 387–429. Journal abstract, division managers at S&P 500 firms · Abstrakt studie, vedoucí divizí ve firmách z indexu S&P 500 · [Evidence · Doklady](http://localhost:3000/#archive/reply-walmart)
+
+[Full reading](#walmart-en) · [Celý rozbor](#walmart-cs) · [Audit](http://localhost:3000/#claims/review/walmart) · [Index · Rejstřík](#index)
+
+<a id="audit-merchant-law"></a>
+
+## Can repeat customers steer private justice?
+
+**2 + 2 = 4/4** · Rival explanation · Konkurenční vysvětlení · No relevant test · Chybí relevantní ověření
+
+*Trade between strangers needs credible enforcement*
+
+**The objection** — A merchant house that hires arbitrators every month knows whose name to strike. A worker who appears once cannot exert the same pressure, even if nobody pays a bribe.
+
+**What the earlier reading missed** — The fair records show who could seize goods, and the collusion model explains when rivals might discipline a corrupt judge. Neither checks whether honest arbitrators lose work when they rule against the regular customer.
+
+**Revised answer** — A repeat player can shape the pool of arbitrators as well as a particular appointment. Securities disputes give reason to take that risk seriously. Changing panel size also changes how awards are distributed, so appointment and voting rules need separate tests.
+
+> **What would help decide?** Start with randomly drawn lists and compare who gets appointed with who was available. Does the advantage shrink when claimants share records or when neither side can veto a name?
+
+**New evidence**
+
+1. **Who gets hired from a random list of arbitrators?** — Using securities disputes, the authors model selection without party input. Average consumer awards rise by $60,000 in the model, with 40% of that increase coming from a change in the pool of arbitrators. The initial lists were random. The change in appointment rules is simulated, and award size alone cannot establish accuracy.
+
+2. **Do panels split the difference?** — A rule moved some cases from three arbitrators to one. Panels made more all-or-nothing awards, even comparing the same arbitrators in both settings. Either side can win outright. This comparison cannot measure a repeat customer’s advantage in selecting the judges.
+
+### Mohou stálí klienti ovlivnit rozhodčí řízení?
+
+*Obchod mezi cizími lidmi vyžaduje věrohodné vymáhání dohod*
+
+**Námitka** — Obchodní dům, který vybírá rozhodce každý měsíc, ví, čí jméno vyškrtnout. Pracovník, který se řízení účastní jednou v životě, nemá stejný vliv, i když nikdo nikoho neuplatí.
+
+**Co v původním rozboru chybělo** — Záznamy z trhů ukazují, kdo mohl zabavit zboží, a model tajné dohody vysvětluje, kdy mohou konkurenti usměrnit úplatného soudce. Nezjistíme z nich, zda i poctiví rozhodci přicházejí o práci, když rozhodnou proti stálému zákazníkovi.
+
+**Upravená odpověď** — Opakovaný účastník může vedle konkrétního jmenování ovlivnit i okruh rozhodců. Spory o cenné papíry dávají důvod brát riziko vážně. Velikost senátu rovněž mění rozložení náhrad, proto potřebujeme oddělené testy výběru a hlasování.
+
+> **Co by pomohlo rozhodnout?** Začněme náhodně sestavenými seznamy a porovnejme skutečně jmenované rozhodce se všemi navrženými. Zmenší se výhoda firmy, když žalobci sdílejí záznamy nebo když žádná strana nemůže jména vetovat?
+
+**Nové důkazy**
+
+1. **Kdo z náhodně sestaveného seznamu rozhodců dostane práci?** — Na datech ze sporů o cenné papíry autoři modelují výběr rozhodců bez účasti stran. Průměrná náhrada spotřebiteli v modelu vzroste o 60 000 dolarů. Z tohoto nárůstu připadá 40 % na změnu složení sboru rozhodců. Výchozí seznamy vznikly náhodně. Změnu pravidel autoři simulovali. Výše přiznané částky sama nevypovídá o správnosti rozhodnutí.
+
+2. **Volí rozhodčí senáty častěji kompromis?** — Po změně pravidel dostal část sporů místo tříčlenného senátu jediný rozhodce. Senáty častěji přiznávaly vše nebo nic, a to i při porovnání týchž rozhodců v obou rolích. Jednoznačně vyhrát může každá ze stran. Srovnání nezměří výhodu stálého klienta při výběru rozhodců.
+
+**Sources · Prameny**
+
+1. Mark Egan, Gregor Matvos and Amit Seru (2025). [Arbitration with Uninformed Consumers](<https://ideas.repec.org/a/oup/restud/v92y2025i6p3888-3923..html>) · Review of Economic Studies. Review of Economic Studies 92(6), 2025, pp. 3888–3923, abstract. · Review of Economic Studies 92(6), 2025, s. 3888–3923, abstrakt. · [Evidence · Doklady](http://localhost:3000/#archive/review-merchant-law)
+
+2. Naomi Gershoni (2021). [Individual vs. group decision-making: Evidence from a natural experiment in arbitration proceedings](<https://ideas.repec.org/a/eee/pubeco/v201y2021ics0047272721001158.html>) · Journal of Public Economics. Journal of Public Economics 201, 2021, abstract on the change in FINRA panel size. · Journal of Public Economics 201, 2021, abstrakt ke změně velikosti rozhodčích senátů FINRA. · [Evidence · Doklady](http://localhost:3000/#archive/reply-merchant-law)
+
+[Full reading](#merchant-law-en) · [Celý rozbor](#merchant-law-cs) · [Audit](http://localhost:3000/#claims/review/merchant-law) · [Index · Rejstřík](#index)
+
+<a id="audit-ujamaa-villages"></a>
+
+## Did forced resettlement leave a legacy of cooperation?
+
+**2 + 2 = 4/4** · Rival explanation · Konkurenční vysvětlení · No relevant test · Chybí relevantní ověření
+
+*Ujamaa made shared services easier to provide*
+
+**The objection** — Bringing families together might build habits of cooperation that outlast the first school or well. Children could inherit a stronger voice in public decisions even when their parents opposed relocation.
+
+**What the earlier reading missed** — The reading establishes compulsion and describes later collective land claims. It offers no comparison of whether cooperation improved public services more broadly or who bore the long-term costs.
+
+**Revised answer** — School funding proved resilient to ethnic diversity in a Tanzanian district. National institutions and compulsory relocation changed together, making attribution difficult. Land disputes reveal losses that a functioning school can easily hide.
+
+> **What would help decide?** Compare upkeep of schools and wells in districts with different relocation rates but similar earlier services. Follow displaced claimants and ask whether shared institutions could have formed without compulsory residence.
+
+**New evidence**
+
+1. **Did more diverse villages raise less for school?** — In Busia the move from ethnic homogeneity to average local diversity corresponded to about 25% less local school funding per pupil. Meatu showed no statistically significant decline. The comparison spans two districts subject to many different institutions. It cannot establish that forcing families to relocate produced cooperation.
+
+2. **Who could afford to recover a plot in Mbulu?** — The district history describes former holders recovering plots through litigation while poorer claimants abandoned cases they could not afford. Restitution also created uncertainty for the families resettled there. The cases explain how two households acquired competing claims. They cannot establish how common the problem was across Tanzania or who had the strongest title in each dispute.
+
+### Vedlo nucené přesídlení k trvalejší spolupráci?
+
+*Udžamá usnadnila poskytování společných služeb*
+
+**Námitka** — Soustředění rodin mohlo vést k návykům spolupráce, které přetrvaly déle než první škola či studna. Děti mohly získat větší vliv na veřejné rozhodování, i když jejich rodiče přesídlení odmítali.
+
+**Co v původním rozboru chybělo** — Rozbor dokládá donucení a popisuje pozdější společné nároky na půdu. Chybí srovnání, zda spolupráce zlepšila i další veřejné služby a na koho dopadly dlouhodobé náklady.
+
+**Upravená odpověď** — Financování škol v jednom tanzanském okrese obstálo i při etnické rozmanitosti. Celostátní instituce se měnily současně s nuceným stěhováním, takže příčinu určíme těžko. Spory o půdu odhalují ztráty, které může fungující škola snadno zakrýt.
+
+> **Co by pomohlo rozhodnout?** Srovnejme péči o školy a studny v okresech s různou mírou přesídlení a obdobnými výchozími službami. Sledujme vysídlené žadatele o půdu a ptejme se, zda by společné instituce vznikly i bez povinného bydliště.
+
+**Nové důkazy**
+
+1. **Vybraly etnicky pestřejší vesnice na školu méně?** — V keňském okrese Busia byl při průměrné místní etnické rozmanitosti odhadovaný příspěvek na školu na žáka zhruba o 25 % nižší než v etnicky stejnorodé obci. V Meatu se statisticky významný pokles neprokázal. Oba okresy se liší v řadě institucí. Ze srovnání nelze vyvodit, že spolupráce vznikla díky nucenému přesídlení rodin.
+
+2. **Kdo si v okrese Mbulu mohl dovolit vymáhat pozemek zpět?** — Dějiny okresu zachycují případy, kdy původní držitelé vysoudili pozemky zpět, zatímco chudší lidé spor kvůli nákladům vzdali. Vrácení půdy také vyvolalo nejistotu u nově usazených rodin. Případy vysvětlují, jak vznikly protichůdné nároky dvou domácností. Neurčují četnost problému v celé Tanzanii ani to, kdo měl v každém sporu silnější vlastnický nárok.
+
+**Sources · Prameny**
+
+1. Edward Miguel (2004). [Tribe or Nation? Nation Building and Public Goods in Kenya versus Tanzania](<https://emiguel.econ.berkeley.edu/wordpress/wp-content/uploads/2021/03/Paper__Tribe_or_Nation_-_Nation_Building_and_Public_Goods_in_Kenya_versus_Tanzania.pdf>) · World Politics 56. World Politics 56 (2004), pp. 346–347 and 353, table 2. Compare Busia in Kenya and Meatu in Tanzania. · World Politics 56 (2004), s. 346–347 a 353, tabulka 2. Srovnání keňského okresu Busia a tanzanského Meatu. · [Evidence · Doklady](http://localhost:3000/#archive/review-ujamaa-villages)
+
+2. Juma Marmo Paresso (2018). [Operation Vijiji and its Aftermath: Land Nationalisation, Villagisation and Disputes in Mbulu District, North-Western Tanzania, 1961–2006](<https://journals.codesria.org/index.php/az/en/article/download/1773/1832>) · Afrika Zamani 26. Afrika Zamani 26 (2018), pp. 109–132, especially p. 114 on court claims in 1979–80 and notes 37–40 on sources for local disputes. · Afrika Zamani 26 (2018), s. 109–132, zejména s. 114 o soudních nárocích v letech 1979–1980 a poznámky 37–40 k pramenům o místních sporech. · [Evidence · Doklady](http://localhost:3000/#archive/reply-ujamaa-villages)
+
+[Full reading](#ujamaa-villages-en) · [Celý rozbor](#ujamaa-villages-cs) · [Audit](http://localhost:3000/#claims/review/ujamaa-villages) · [Index · Rejstřík](#index)
+
+<a id="audit-science-funding"></a>
+
+## Whose illnesses attract research funding?
+
+**2 + 2 = 4/4** · Rival explanation · Konkurenční vysvětlení · No relevant test · Chybí relevantní ověření
+
+*Public research fills gaps left by profit incentives*
+
+**The objection** — Patients with the most to gain can offer the least revenue. Even a research industry rich in patents may systematically neglect their diseases.
+
+**What the earlier reading missed** — The grant studies ask whether more patents or papers appear. They leave open which patients move to the front of the queue when purchasing power changes.
+
+**Revised answer** — Expected sales influence drug development. Public purchasing can redirect research, yet estimated benefits from extra vaccine trials vary sharply. A credible proposal must name both the neglected patients and the research that would lose resources.
+
+> **What would help decide?** Track trials across diseases after a buyer promises to purchase a vaccine. Compare expected health gains with those of the projects losing scientists and funding.
+
+**New evidence**
+
+1. **Does the age of potential patients steer drug development?** — The authors use demographic changes to track potential demand. Larger potential markets attracted substantially more new drugs, including products with new molecular entities. The study considers alternative explanations involving research technology and supply. Counting new products cannot establish whether the next research dollar would save more lives elsewhere.
+
+2. **Does using a vaccine today lead to better ones tomorrow?** — Policies promoting existing vaccines were associated with 2.5 times as many trials for new vaccines. Estimated net gains from the extra innovation were slightly negative in several cases and large and positive in one. A trial may fail or duplicate an existing treatment. The welfare comparison depends on what that trial costs and how much better a successful product would be.
+
+### Na čí nemoci se najdou peníze na výzkum?
+
+*Veřejný výzkum vyplňuje mezery, které zanechává motiv zisku*
+
+**Námitka** — Pacienti, kterým by léčba pomohla nejvíc, mohou firmám přinést nejmenší tržby. I odvětví s mnoha patenty může jejich nemoci soustavně opomíjet.
+
+**Co v původním rozboru chybělo** — Studie o grantech zjišťují, zda přibude patentů či článků. Neříkají, kteří pacienti dostanou přednost, když se změní kupní síla.
+
+**Upravená odpověď** — Očekávané tržby ovlivňují vývoj léčiv. Veřejné nákupy mohou výzkum přesměrovat, ale odhadované přínosy dodatečných zkoušek vakcín se značně liší. Věrohodný návrh musí určit opomíjené pacienty i výzkum, který přijde o zdroje.
+
+> **Co by pomohlo rozhodnout?** Sledujte vývoj klinických studií u různých nemocí poté, co se odběratel zaváže koupit vakcínu. Očekávané přínosy pro zdraví porovnejte s přínosy projektů, které o vědce a peníze přijdou.
+
+**Nové důkazy**
+
+1. **Ovlivňuje věk budoucích pacientů vývoj léků?** — Autoři sledují změny potenciální poptávky na základě demografického vývoje. Na větší potenciální trhy přicházelo podstatně více nových léků včetně přípravků s novými účinnými látkami. Studie zvažuje i jiná vysvětlení související s výzkumnými postupy a nabídkou. Počet nových přípravků neukáže, zda by další dolar na výzkum nezachránil více životů jinde.
+
+2. **Povede dnešní očkování k lepším vakcínám v budoucnu?** — S opatřeními na podporu dostupných vakcín souvisel dvaapůlnásobný počet klinických studií nových vakcín. Odhad čistého přínosu dodatečných inovací byl v několika případech mírně záporný a v jednom výrazně kladný. Studie může skončit neúspěchem nebo vést k obdobě už dostupné léčby. Při posuzování společenského přínosu záleží na nákladech studie i na tom, o kolik lepší by byl úspěšný přípravek.
+
+**Sources · Prameny**
+
+1. Daron Acemoglu and Joshua Linn (2004). [Market Size in Innovation: Theory and Evidence from the Pharmaceutical Industry](<https://ideas.repec.org/a/oup/qjecon/v119y2004i3p1049-1090..html>) · The Quarterly Journal of Economics 119(3), 1049–1090. The Quarterly Journal of Economics 119(3), 2004, pp. 1049–1090. Published abstract on US market size and new molecular entities. · The Quarterly Journal of Economics 119(3), 2004, s. 1049–1090. Abstrakt článku o velikosti amerického trhu a nových účinných látkách. · [Evidence · Doklady](http://localhost:3000/#archive/review-science-funding)
+
+2. Amy Finkelstein (2004). [Static and Dynamic Effects of Health Policy: Evidence from the Vaccine Industry](<https://ideas.repec.org/a/oup/qjecon/v119y2004i2p527-564..html>) · The Quarterly Journal of Economics 119(2), 527–564. The Quarterly Journal of Economics 119(2), 2004, pp. 527–564. Published abstract comparing gains from vaccination and from induced innovation. · The Quarterly Journal of Economics 119(2), 2004, s. 527–564. Abstrakt článku porovnává přínosy očkování s přínosy inovací, které očkovací politika podnítila. · [Evidence · Doklady](http://localhost:3000/#archive/reply-science-funding)
+
+[Full reading](#science-funding-en) · [Celý rozbor](#science-funding-cs) · [Audit](http://localhost:3000/#claims/review/science-funding) · [Index · Rejstřík](#index)
+
+<a id="audit-market-power"></a>
+
+## When does buying a rival make price hikes pay?
+
+**2 + 2 = 4/4** · Rival explanation · Konkurenční vysvětlení · No relevant test · Chybí relevantní ověření
+
+*Competition can create lasting market power*
+
+**The objection** — Owners can buy a rival and keep both plants open. Once lost customers become sales for a sister brand, a price increase can pay without a cartel or a costly campaign to drive anyone out.
+
+**What the earlier reading missed** — The ferry example asks how an incumbent recovers an initial sacrifice. The discussion recognizes common ownership but never measures how combining sellers changes prices once production savings are counted.
+
+**Revised answer** — Savings on shipping can offset part of a merger’s effect on prices. The remaining competitors may also start pricing less aggressively. Both can happen in the same beer market, so the baseline for measuring a price increase matters.
+
+> **What would help decide?** Compare markets with different customer overlap and different delivery savings from the same merger. Did independent rivals raise prices too, and did entry eventually reverse those increases?
+
+**New evidence**
+
+1. **Did savings offset the price effect of concentration?** — The authors compare local retail prices after Miller and Coors combined operations. At the mean, estimated efficiencies nearly offset a 2% price increase attributed to the predicted rise in concentration. Local contrasts can miss changes shared by every market. The average can also conceal price rises where savings are small.
+
+2. **What would independent pricing have looked like after the deal?** — MillerCoors and Anheuser-Busch retail prices rose abruptly. Simulations put prices after the deal 6–8% above prices under independent profit maximization with the new ownership structure. The comparison depends on modeled costs and substitution. The percentage measures a gap from a simulated alternative, rather than growth from the previous year.
+
+### Kdy se po koupi konkurenta vyplatí zdražit?
+
+*Konkurence může vést k trvalé tržní síle*
+
+**Námitka** — Vlastníci mohou koupit konkurenta a oba závody nechat otevřené. Když ztracení zákazníci přejdou k sesterské značce, může se zdražení vyplatit i bez kartelu a nákladného vytlačování soupeře.
+
+**Co v původním rozboru chybělo** — Příklad s přívozem zkoumá, jak zavedená firma získá zpět počáteční ztrátu. Výklad sice zmiňuje společné vlastnictví, ale neměří, jak spojení prodejců změní ceny po započtení úspor ve výrobě.
+
+**Upravená odpověď** — Úspory na dopravě mohou vyrovnat část cenového dopadu fúze. Zbývající konkurenti také mohou zmírnit cenový boj. Obojí se může stát na témže trhu s pivem, proto záleží na tom, vůči čemu růst ceny měříme.
+
+> **Co by pomohlo rozhodnout?** Porovnejme trhy, na nichž se při stejné fúzi různě překrývá okruh zákazníků a různě se šetří na dopravě. Zdražili i nezávislí konkurenti a zvrátil nakonec zdražení vstup dalších firem?
+
+**Nové důkazy**
+
+1. **Vyrovnaly úspory vliv koncentrace na ceny?** — Autoři porovnávají místní maloobchodní ceny po spojení provozů Miller a Coors. Odhadované úspory v průměru téměř vyrovnaly dvouprocentní růst ceny připisovaný očekávané vyšší koncentraci. Srovnání místních rozdílů může přehlédnout změny společné všem trhům. Průměr může zakrýt i zdražení tam, kde jsou úspory malé.
+
+2. **Jak by vypadaly ceny při nezávislém rozhodování firem po spojení?** — Maloobchodní ceny piv MillerCoors i Anheuser-Busch prudce vzrostly. Podle simulací byly ceny po spojení o 6 až 8 % vyšší, než kdyby firmy při nové vlastnické struktuře maximalizovaly zisk nezávisle na sobě. Srovnání závisí na modelu nákladů a zastupitelnosti výrobků. Procenta vyjadřují odchylku od simulované ceny. Meziroční růst z nich nevyčteme.
+
+**Sources · Prameny**
+
+1. Orley C. Ashenfelter, Daniel S. Hosken and Matthew C. Weinberg (2015). [Efficiencies brewed: pricing and consolidation in the US beer industry](<https://ideas.repec.org/a/bla/randje/v46y2015i2p328-361.html>) · RAND Journal of Economics. RAND Journal of Economics 46(2), 2015, pp. 328–361, abstract. · RAND Journal of Economics 46(2), 2015, s. 328–361, abstrakt. · [Evidence · Doklady](http://localhost:3000/#archive/review-market-power)
+
+2. Nathan H. Miller and Matthew C. Weinberg (2017). [Understanding the Price Effects of the MillerCoors Joint Venture](<https://ideas.repec.org/a/wly/emetrp/v85y2017i6p1763-1791.html>) · Econometrica. Econometrica 85(6), 2017, pp. 1763–1791, abstract. · Econometrica 85(6), 2017, s. 1763–1791, abstrakt. · [Evidence · Doklady](http://localhost:3000/#archive/reply-market-power)
+
+[Full reading](#market-power-en) · [Celý rozbor](#market-power-cs) · [Audit](http://localhost:3000/#claims/review/market-power) · [Index · Rejstřík](#index)
+
+<a id="audit-income-security"></a>
+
+## Does the power to refuse a job help other workers?
+
+**2 + 2 = 4/4** · Rival explanation · Konkurenční vysvětlení · No relevant test · Chybí relevantní ověření
+
+*Cash benefits can help workers find better jobs*
+
+**The objection** — Workers who can afford to turn down bad jobs may stop underbidding one another. A longer search for one claimant could improve another worker’s prospects.
+
+**What the earlier reading missed** — The bus fare and severance examples explain a recipient’s decision. Following recipients alone misses the competing applicants and the offers employers make to people already on staff.
+
+**Revised answer** — In Austria some workers outside an extension of benefits found jobs faster. Separate reforms produced little evidence of a large wage gain. Less competition for a vacancy can improve the chance of being hired even when the employer offers the same pay.
+
+> **What would help decide?** After an extension limited to one group, follow nearby jobseekers who did not qualify. Check separately whether raising the weekly payment changed wages for those still employed.
+
+**New evidence**
+
+1. **Who finds work sooner when others can wait?** — Workers outside the extension in affected areas found jobs at higher rates, spent less time unemployed and faced less risk of long-term unemployment. Faster hiring for one group can reflect a change in who gets a vacancy. To infer a gain in total employment we also need the outcome for eligible workers and the response of employers.
+
+2. **How much of a higher prospective benefit reaches today’s pay?** — Across four Austrian reforms the estimated wage response was less than one cent per additional dollar of unemployment benefits. The authors reject responses above three cents. The study tests one route from a better fallback income to higher wages. It leaves open how extending the duration of eligibility affects other candidates for the same vacancy.
+
+### Pomáhá možnost odmítnout práci i ostatním?
+
+*Peněžní dávky mohou lidem pomoci najít lepší práci*
+
+**Námitka** — Lidé, kteří si mohou dovolit odmítnout špatnou práci, se nemusí předhánět v tom, kdo přijme nižší mzdu. Delší hledání jednoho uchazeče může zlepšit vyhlídky druhého.
+
+**Co v původním rozboru chybělo** — Příklady s jízdným a odstupným vysvětlují rozhodování příjemce. Pokud sledujeme jen příjemce, unikne nám dopad na ostatní uchazeče i na nabídky pro stávající zaměstnance.
+
+**Upravená odpověď** — V Rakousku někteří pracovníci bez nároku na prodlouženou podporu našli práci rychleji. Jiné reformy poskytly jen málo důkazů pro výrazný růst mezd. Menší konkurence o místo může zvýšit šanci na přijetí, i když zaměstnavatel nabízí stejnou mzdu.
+
+> **Co by pomohlo rozhodnout?** Po prodloužení podpory jen pro jednu skupinu sledujte místní uchazeče, na které se změna nevztahovala. Zvlášť ověřte, zda se zvýšením týdenní dávky změnily mzdy těch, kdo dál pracovali.
+
+**Nové důkazy**
+
+1. **Kdo najde práci dřív, když si ostatní mohou počkat?** — Lidé bez nároku na prodlouženou podporu v dotčených oblastech úspěšněji nacházeli práci, trávili méně času bez zaměstnání a méně jim hrozila dlouhodobá nezaměstnanost. Pokud jedna skupina nastupuje do práce rychleji, mohla se změnit jen skladba přijatých uchazečů. Pro posouzení celkové zaměstnanosti potřebujeme znát i výsledky lidí s nárokem na delší podporu a reakci zaměstnavatelů.
+
+2. **Jak se zvýšení případné podpory promítne do dnešní mzdy?** — Ve čtyřech rakouských reformách nedosáhla odhadovaná reakce mzdy ani centu na dolar zvýšení podpory v nezaměstnanosti. Autoři vyloučili odezvu větší než tři centy. Studie ověřuje jeden ze způsobů, jak se může vyšší příjem pro případ ztráty práce promítnout do mezd. Neříká, jak prodloužení podpory ovlivní ostatní uchazeče o totéž místo.
+
+**Sources · Prameny**
+
+1. Rafael Lalive, Camille Landais and Josef Zweimüller (2015). [Market Externalities of Large Unemployment Insurance Extension Programs](<https://www.aeaweb.org/articles?id=10.1257/aer.20131273>) · American Economic Review 105(12), 3564–3596. American Economic Review 105(12), 2015, pp. 3564–3596. Published abstract on the Regional Extension Benefit Program in Austria. · American Economic Review 105(12), 2015, s. 3564–3596. Abstrakt článku o rakouském programu prodloužení podpory v nezaměstnanosti ve vybraných regionech. · [Evidence · Doklady](http://localhost:3000/#archive/review-income-security)
+
+2. Simon Jäger, Benjamin Schoefer, Samuel Young and Josef Zweimüller (2020). [Wages and the Value of Nonemployment](<https://ideas.repec.org/a/oup/qjecon/v135y2020i4p1905-1963..html>) · The Quarterly Journal of Economics 135(4), 1905–1963. The Quarterly Journal of Economics 135(4), 2020, pp. 1905–1963. Published abstract on workers employed before benefit changes. · The Quarterly Journal of Economics 135(4), 2020, s. 1905–1963. Abstrakt článku o pracovnících, kteří byli před změnami podpory zaměstnáni. · [Evidence · Doklady](http://localhost:3000/#archive/reply-income-security)
+
+[Full reading](#income-security-en) · [Celý rozbor](#income-security-cs) · [Audit](http://localhost:3000/#claims/review/income-security) · [Index · Rejstřík](#index)
+
+<a id="audit-business-hitler"></a>
+
+## Who gave Hitler access to conservative leaders?
+
+**2 + 2 = 4/4** · Rival explanation · Konkurenční vysvětlení · No relevant test · Chybí relevantní ověření
+
+*Business leaders helped open Hitler’s path to office*
+
+**The objection** — A few financiers could bring Hitler into negotiations with conservative leaders while most firms stayed aloof. Access before the appointment could matter more than campaign cash afterward.
+
+**What the earlier reading missed** — The February fundraiser comes too late to explain the appointment. The reading leaves the earlier petition and the banker who hosted talks in Cologne outside the inquiry.
+
+**Revised answer** — A banker helped bring Hitler and Papen together before the appointment. The banking crisis and local associations also helped a mass movement grow. Those mechanisms can coexist. Inferring who controlled the final decision requires evidence about Hindenburg’s alternatives.
+
+> **What would help decide?** Trace who initiated each approach and what the politicians offered before and after it. Did business sponsors change a decision or provide a venue for an alliance already sought by politicians?
+
+**New evidence**
+
+1. **When a bank failed, where did Nazi votes rise?** — Nazi votes rose more in places more exposed to the failing bank through earlier ties. The response was stronger in cities with a history of antisemitism. This measures electoral responses in different places. It cannot reveal individual motives, prove bankers intended the effect or explain the president’s appointment decision.
+
+2. **Political recruitment through local associations** — Where association density was one standard deviation higher, entry into the Nazi Party was at least 15% faster. The association disappeared in states with more stable governments. Faster recruitment can strengthen a party’s bargaining position. The local comparison cannot estimate who decided the terms of a national coalition.
+
+### Kdo Hitlerovi otevřel dveře k vůdcům konzervativců?
+
+*Podnikatelé pomohli Hitlerovi do kancléřského úřadu*
+
+**Námitka** — Několik finančníků mohlo Hitlerovi otevřít cestu k jednání s konzervativními předáky, i když většina podniků zůstala stranou. Přístup k jednání před jmenováním mohl mít větší váhu než pozdější peníze na kampaň.
+
+**Co v původním rozboru chybělo** — Únorová sbírka přišla příliš pozdě na to, aby vysvětlila jmenování. Stranou rozboru zůstává dřívější petice i bankéř, který v Kolíně nad Rýnem hostil jednání.
+
+**Upravená odpověď** — Bankéř pomohl zprostředkovat setkání Hitlera s Papenem před jmenováním. Bankovní krize a místní spolky také napomohly růstu masového hnutí. Tyto mechanismy mohou působit současně. K určení, kdo ovládal konečné rozhodnutí, potřebujeme znát Hindenburgovy alternativy.
+
+> **Co by pomohlo rozhodnout?** Dohledejme, kdo dal podnět k jednotlivým schůzkám a co politici nabízeli před nimi a po nich. Změnili podnikatelé něčí rozhodnutí, nebo poskytli prostor ke spojenectví, o které už politici sami usilovali?
+
+**Nové důkazy**
+
+1. **Kde po pádu banky přibyly hlasy pro nacisty?** — Více hlasů pro nacisty přibylo tam, kde existovaly silnější vazby na krachující banku už před krizí. Výrazněji reagovala města s historií antisemitismu. Studie měří volební reakce v různých místech. Neodhalí motivy jednotlivců, neprokáže úmysl bankéřů ani nevysvětlí prezidentovo rozhodnutí o jmenování.
+
+2. **Politický nábor přes místní spolky** — Tam, kde byla hustota spolků o jednu směrodatnou odchylku vyšší, přibývali členové nacistické strany alespoň o 15 % rychleji. V zemích se stabilnějšími vládami se tato souvislost neprojevila. Rychlejší nábor může posílit vyjednávací pozici strany. Z místního srovnání nezjistíme, kdo určil podmínky celostátní koalice.
+
+**Sources · Prameny**
+
+1. Sebastian Doerr, Stefan Gissler, José-Luis Peydró and Hans-Joachim Voth (2022). [Financial Crises and Political Radicalization: How Failing Banks Paved Hitler's Path to Power](<https://ideas.repec.org/a/bla/jfinan/v77y2022i6p3339-3372.html>) · Journal of Finance 77. Journal of Finance 77 (2022), pp. 3339–3372. Abstract on branch and firm data around the German banking crisis of 1931. · Journal of Finance 77 (2022), s. 3339–3372. Abstrakt k údajům o pobočkách a firmách v době německé bankovní krize roku 1931. · [Evidence · Doklady](http://localhost:3000/#archive/review-business-hitler)
+
+2. Shanker Satyanath, Nico Voigtländer and Hans-Joachim Voth (2017). [Bowling for Fascism: Social Capital and the Rise of the Nazi Party](<https://ideas.repec.org/a/ucp/jpolec/doi10.1086-690949.html>) · Journal of Political Economy 125. Journal of Political Economy 125 (2017), pp. 478–526. Abstract covering 229 German towns and cities between the wars. · Journal of Political Economy 125 (2017), s. 478–526. Abstrakt o 229 německých městech v meziválečném období. · [Evidence · Doklady](http://localhost:3000/#archive/reply-business-hitler)
+
+[Full reading](#business-hitler-en) · [Celý rozbor](#business-hitler-cs) · [Audit](http://localhost:3000/#claims/review/business-hitler) · [Index · Rejstřík](#index)
+
+<a id="audit-capital-coups"></a>
+
+## How did firms influence covert intervention?
+
+**2 + 2 = 4/4** · Rival explanation · Konkurenční vysvětlení · No relevant test · Chybí relevantní ověření
+
+*US firms helped shape covert intervention*
+
+**The objection** — A corporation can help choose an opponent, channel campaign funds and make intervention easier without issuing orders. Officials who share its priorities may even invite that cooperation.
+
+**What the earlier reading missed** — The reading shows market gains and trade advantages after political decisions. Those outcomes miss the prior bargaining between firms and officials over who should act and pay.
+
+**Revised answer** — Before Chile’s 1970 election ITT offered funds to the CIA. The agency refused the money but advised on channeling support. After the election a CIA official sought ITT’s help. This exchange shows influence in both directions. It cannot tell us who directed the 1973 coup.
+
+> **What would help decide?** Put corporate requests, government instructions and rejected offers on one timeline. Compare plans pursued despite business reluctance with those abandoned when firms withdrew backing.
+
+**New evidence**
+
+1. **When does investment encourage a government to intervene?** — The model predicts more intervention when the foreign government favors investors, returns are high and the destination is unequal. With weak local elites, valuable investments can instead encourage support for a dictatorship already in place. The predictions depend on political incentives assumed in the model. A high return alone does not establish whether an official acted at a firm’s request.
+
+2. **Did US investment follow military intervention in politics?** — After adjusting for economic and political factors, the authors find higher net US direct investment relative to GDP after more coup attempts or successes. Riots and deaths in revolutionary conflict carry negative coefficients. The sample begins after the Guatemalan and Chilean coups. The model tests how investment responded and does not identify foreign sponsorship of a coup.
+
+### Jak firmy ovlivňovaly tajné zásahy?
+
+*Americké firmy ovlivňovaly tajné zásahy*
+
+**Námitka** — Firma může pomoci vybrat protikandidáta, směrovat peníze do kampaně a usnadnit zásah, aniž by vydávala rozkazy. Úředníci se stejnými prioritami ji mohou ke spolupráci sami přizvat.
+
+**Co v původním rozboru chybělo** — Rozbor dokládá burzovní zisky a obchodní výhody po politických rozhodnutích. Z těchto výsledků nevyčteme, jak předtím firmy s úředníky vyjednávaly o tom, kdo má jednat a platit.
+
+**Upravená odpověď** — Před chilskými volbami v roce 1970 nabídla ITT peníze CIA. Agentura je odmítla, ale poradila, kudy vést podporu. Po volbách pracovník CIA sám žádal ITT o pomoc. Vliv působil oběma směry. Z této výměny nezjistíme, kdo řídil převrat v roce 1973.
+
+> **Co by pomohlo rozhodnout?** Seřaďme žádosti firem, vládní pokyny a odmítnuté nabídky podle data. Porovnejme plány prosazované přes neochotu podniků s těmi, které vláda opustila po odchodu firemních podporovatelů.
+
+**Nové důkazy**
+
+1. **Kdy investice motivují vládu k zásahu v cizině?** — Model předpovídá častější zásahy tam, kde zahraniční vláda straní investorům, výnosy jsou vysoké a v cílové zemi panuje velká nerovnost. Při slabých místních elitách mohou výnosné investice podnítit podporu již vládnoucí diktatury. Předpovědi závisí na předpokladech o politických motivacích. Samotný vysoký výnos nedokazuje, že úředník jednal na žádost firmy.
+
+2. **Následovaly po zásazích armády do politiky americké investice?** — Po zohlednění hospodářských a politických faktorů autoři nacházejí vyšší čisté přímé investice z USA v poměru k HDP po větším počtu pokusů o převrat či úspěšných převratů. Nepokoje a oběti revolučních konfliktů mají záporné koeficienty. Sledované období začíná až po převratech v Guatemale a Chile. Model zkoumá reakci investic a nezjišťuje, zda převrat podpořil někdo ze zahraničí.
+
+**Sources · Prameny**
+
+1. Toke S. Aidt and Facundo Albornoz (2011). [Political regimes and foreign intervention](<https://ideas.repec.org/a/eee/deveco/v94y2011i2p192-201.html>) · Journal of Development Economics 94. Journal of Development Economics 94 (2011), pp. 192–201. Abstract on a model of regime change and consolidation. · Journal of Development Economics 94 (2011), s. 192–201. Abstrakt o modelu změny a upevnění režimu. · [Evidence · Doklady](http://localhost:3000/#archive/review-capital-coups)
+
+2. John P. Tuman and Craig F. Emmert (2004). [The Political Economy of U.S. Foreign Direct Investment in Latin America: A Reappraisal](<https://www.cambridge.org/core/services/aop-cambridge-core/content/view/DEE5BB683E0E544DF133E19B975A447E/S0023879100035913a.pdf/the-political-economy-of-us-foreign-direct-investment-in-latin-america-a-reappraisal.pdf>) · Latin American Research Review 39. Latin American Research Review 39 (2004), pp. 17 and 19, table 2. Annual panel for 15 countries, 1979–96, 270 observations. · Latin American Research Review 39 (2004), s. 17 a 19, tabulka 2. Roční panelová data z 15 zemí za období 1979–1996, 270 pozorování. · [Evidence · Doklady](http://localhost:3000/#archive/reply-capital-coups)
+
+[Full reading](#capital-coups-en) · [Celý rozbor](#capital-coups-cs) · [Audit](http://localhost:3000/#claims/review/capital-coups) · [Index · Rejstřík](#index)
+
+<a id="audit-redlining"></a>
+
+## Can wider access to mortgages deepen inequality?
+
+**2 + 2 = 4/4** · Rival explanation · Konkurenční vysvětlení · No relevant test · Chybí relevantní ověření
+
+*Housing markets reproduced racial inequality*
+
+**The objection** — Lenders can profit from segregation by offering costly loans to households excluded from cheaper channels. Approval can expand while fees and interest drain the equity that families hoped to build.
+
+**What the earlier reading missed** — The two map studies distinguish earlier segregation from subsequent neighborhood decline. Neither tracks which lender an approved applicant reaches or what comparable customers of that lender actually pay.
+
+**Revised answer** — Which lender a household reaches explains much of the observed gap in high-cost loans. Online lending leaves some rate differences in place. Counting approvals misses unequal terms, and a residual rate gap alone cannot identify who steered a borrower.
+
+> **What would help decide?** Compare offers for equal loan risks across lenders and then within the same lender. Would giving every applicant a low-cost competing quote close the gap in total borrowing costs?
+
+**New evidence**
+
+1. **Which lender did the applicant reach?** — Across seven US metropolitan areas in 2004–07, differences in which lenders served different groups accounted for 55–65% of the estimated racial and ethnic gaps in high-cost home purchase lending. The comparison cannot distinguish a referral from a preference for a quick closing or an unobserved barrier at another lender.
+
+2. **Does online mortgage lending close the interest rate gap?** — Among comparable borrowers, gaps in rates paid by Black and Latino borrowers were similar for online and conventional lenders on mortgages securitized by government-sponsored enterprises. Online gaps were smaller for some federally insured loans. The risk comparison relies on underwriting criteria. Rates on completed loans leave out people who never secured a mortgage.
+
+### Může snazší přístup k hypotékám prohloubit nerovnost?
+
+*Trhy s bydlením reprodukovaly rasovou nerovnost*
+
+**Námitka** — Věřitelé mohou vydělávat na segregaci tím, že domácnostem bez přístupu k levnějším úvěrům nabídnou drahé půjčky. I při větším počtu schválených žádostí mohou poplatky a úroky ukrajovat z majetku, který si rodiny chtěly vytvořit.
+
+**Co v původním rozboru chybělo** — Obě studie map rozlišují dřívější segregaci a následný úpadek čtvrtí. Ani jedna nesleduje, u kterého věřitele schválený žadatel skončí a kolik srovnatelní klienti téže společnosti skutečně platí.
+
+**Upravená odpověď** — Velkou část pozorovaného rozdílu u drahých úvěrů vysvětluje to, ke kterému věřiteli se domácnost dostane. Část rozdílů v sazbách přetrvává i u půjček přes internet. Počet schválených žádostí přehlíží rozdílné podmínky a ze samotného rozdílu sazeb neurčíme, kdo žadatele nasměroval.
+
+> **Co by pomohlo rozhodnout?** Srovnejme nabídky při stejném úvěrovém riziku mezi věřiteli a pak uvnitř jedné společnosti. Uzavřel by se rozdíl v celkových nákladech, kdyby každý žadatel dostal i levnou konkurenční nabídku?
+
+**Nové důkazy**
+
+1. **Ke kterému věřiteli se žadatel dostal?** — V sedmi amerických metropolitních oblastech v letech 2004 až 2007 vysvětlovalo odlišné zastoupení skupin u jednotlivých věřitelů 55 až 65 % odhadovaného rozdílu mezi rasovými a etnickými skupinami v pravděpodobnosti získání drahé hypotéky na koupi bydlení. Srovnání nerozliší vliv doporučení, přání vyřídit hypotéku rychle a skryté překážky u jiného věřitele.
+
+2. **Stírá vyřízení hypotéky přes internet rozdíl v úrocích?** — U hypoték převedených do cenných papírů státem podporovanými společnostmi platili černošští a latinskoameričtí klienti proti srovnatelným klientům podobnou přirážku na internetu i u tradičních věřitelů. U části federálně pojištěných úvěrů byla přirážka na internetu menší. Srovnání rizik závisí na kritériích posuzování žadatelů. V sazbách sjednaných hypoték se neobjeví lidé, kteří úvěr vůbec nezískali.
+
+**Sources · Prameny**
+
+1. Patrick Bayer, Fernando Ferreira and Stephen L. Ross (2018). [What Drives Racial and Ethnic Differences in High-Cost Mortgages? The Role of High-Risk Lenders](<https://ideas.repec.org/a/oup/rfinst/v31y2018i1p175-205..html>) · Review of Financial Studies. Review of Financial Studies 31(1), 2018, pp. 175–205, abstract. · Review of Financial Studies 31(1), 2018, s. 175–205, abstrakt. · [Evidence · Doklady](http://localhost:3000/#archive/review-redlining)
+
+2. Robert Bartlett, Adair Morse, Richard Stanton and Nancy Wallace (2022). [Consumer-lending discrimination in the FinTech Era](<https://ideas.repec.org/a/eee/jfinec/v143y2022i1p30-56.html>) · Journal of Financial Economics. Journal of Financial Economics 143(1), 2022, pp. 30–56, published abstract. · Journal of Financial Economics 143(1), 2022, s. 30–56, abstrakt vydaného článku. · [Evidence · Doklady](http://localhost:3000/#archive/reply-redlining)
+
+[Full reading](#redlining-en) · [Celý rozbor](#redlining-cs) · [Audit](http://localhost:3000/#claims/review/redlining) · [Index · Rejstřík](#index)
+
+<a id="audit-mortgage-crisis"></a>
+
+## Who hid the second mortgage?
+
+**2 + 2 = 4/4** · Rival explanation · Konkurenční vysvětlení · No relevant test · Chybí relevantní ověření
+
+*Selling mortgages rewarded reckless lending*
+
+**The objection** — A chain of paid intermediaries can sell a mortgage on terms that conceal another claim on the same house. Investors can reward volume even when the missing information is easy to state and costly to verify independently.
+
+**What the earlier reading missed** — The credit score debate tests whether lenders worked less hard to screen some applicants. It never checks whether the facts passed to investors matched records that already existed.
+
+**Revised answer** — Undisclosed debt exposed investors to risks they appear to have underpriced. Yet loans kept by the lender also carried serious reporting problems. An incentive to conceal a weak loan can survive even if selling it is impossible.
+
+> **What would help decide?** Match loan disclosures to independent credit files at origination. Compare omissions on loans kept and sold, and identify which intermediary first had both records in hand.
+
+**New evidence**
+
+1. **Did mortgage buyers pay less for unreliable disclosures?** — Disclosures misstated housing equity on 7–14% of loans. The default rate on affected loans was 70% higher than on similar loans, yet the authors found no discount for affected pools at issuance. The comparison does not establish intent in individual cases or rule out investors discounting the whole market.
+
+2. **Do lenders report second liens when they keep the loan?** — Over 40% of second liens went unreported in lenders’ own portfolios. Among mortgages with limited documentation, privately securitized loans had a 47% lower relative misreporting rate than comparable retained loans. The first percentage counts second liens. The second compares loans selected into different channels, which can differ even after adjusting for observed characteristics.
+
+### Kdo zatajil druhou hypotéku?
+
+*Prodej hypoték odměňoval nezodpovědné úvěrování*
+
+**Námitka** — Řetězec placených zprostředkovatelů může prodat hypotéku a přitom zamlčet další zástavní právo k témuž domu. Investoři mohou odměňovat objem obchodů i tehdy, když lze chybějící údaj snadno uvést, ale těžko nezávisle ověřit.
+
+**Co v původním rozboru chybělo** — Spor o úvěrové skóre zkoumá, zda věřitelé některé žadatele prověřovali méně důkladně. Neověřuje, zda údaje předané investorům odpovídaly již existujícím záznamům.
+
+**Upravená odpověď** — Zatajené dluhy vystavily investory rizikům, která zřejmě podcenili. Vážné nedostatky ve vykazování měly i úvěry, které si věřitel ponechal. Motivace skrývat slabý úvěr může přetrvat i bez možnosti prodeje.
+
+> **Co by pomohlo rozhodnout?** Porovnejme informace o úvěru s nezávislými úvěrovými záznamy v okamžiku jeho poskytnutí. Srovnejme chybějící údaje u ponechaných a prodaných půjček a zjistěme, který zprostředkovatel měl jako první oba záznamy v ruce.
+
+**Nové důkazy**
+
+1. **Platili kupci hypoték méně za úvěry s nespolehlivými údaji?** — U 7 až 14 % úvěrů byl chybně uveden vlastní podíl dlužníka na hodnotě nemovitosti. Míra selhání byla u těchto úvěrů o 70 % vyšší než u podobných hypoték. Při emisi autoři nezjistili srážku z ceny dotčených balíků. Srovnání neprokazuje úmysl v jednotlivých případech ani nevylučuje, že investoři požadovali slevu na celém trhu.
+
+2. **Uvádějí věřitelé druhé zástavy u úvěrů, které si ponechají?** — Ve vlastních portfoliích věřitelů chyběly údaje o více než 40 % druhých zástav. U hypoték s omezenou dokumentací byl podíl chybně vykázaných případů při soukromé sekuritizaci o 47 % nižší než u srovnatelných ponechaných úvěrů. První procentní údaj se vztahuje k počtu druhých zástav. Druhý porovnává úvěry vybrané pro různé způsoby financování. Ty se mohou lišit i po zohlednění pozorovaných vlastností.
+
+**Sources · Prameny**
+
+1. Tomasz Piskorski, Amit Seru and James Witkin (2015). [Asset Quality Misrepresentation by Financial Intermediaries: Evidence from the RMBS Market](<https://ideas.repec.org/a/bla/jfinan/v70y2015i6p2635-2678.html>) · Journal of Finance. Journal of Finance 70(6), 2015, pp. 2635–2678, abstract. · Journal of Finance 70(6), 2015, s. 2635–2678, abstrakt. · [Evidence · Doklady](http://localhost:3000/#archive/review-mortgage-crisis)
+
+2. Abdullah Yavas and Shuang Zhu (2024). [Misreporting of second liens in portfolio mortgages and privately securitized mortgages](<https://ideas.repec.org/a/bla/reesec/v52y2024i1p73-109.html>) · Real Estate Economics. Real Estate Economics 52(1), 2024, pp. 73–109, abstract. · Real Estate Economics 52(1), 2024, s. 73–109, abstrakt. · [Evidence · Doklady](http://localhost:3000/#archive/reply-mortgage-crisis)
+
+[Full reading](#mortgage-crisis-en) · [Celý rozbor](#mortgage-crisis-cs) · [Audit](http://localhost:3000/#claims/review/mortgage-crisis) · [Index · Rejstřík](#index)
+
+<a id="audit-wealth-dynasties"></a>
+
+## Can wealth persist even as the richest families change?
+
+**2 + 2 = 4/4** · Rival explanation · Konkurenční vysvětlení · No relevant test · Chybí relevantní ověření
+
+*High returns can entrench inherited advantage*
+
+**The objection** — Families can transmit an advantage through housing, credit and gifts even when the names at the very top change. A persistent head start needs no permanent monopoly by one dynasty.
+
+**What the earlier reading missed** — The retention example and wealth shares show why a national ratio cannot identify heirs. They offer no family links with which to measure persistence or isolate transfers.
+
+**Revised answer** — Swedish family records show persistence across generations. Adoptive parents’ wealth predicts children’s wealth even before inheritance. Turnover at the top is a weak defense of equal opportunity. The case for restricting gifts still needs a principle about which advantages violate others’ rights.
+
+> **What would help decide?** Link the wealth ranks of several generations at similar ages. Compare adoptees with both sets of parents before and after bequests and check sensitivity to placement rules.
+
+**New evidence**
+
+1. **Family wealth across generations** — Wealth rank correlations were 0.3–0.4 between parents and children and 0.1–0.2 between grandparents and grandchildren. Gifts and bequests accounted for at least half the parent–child association in the authors’ decomposition. These are correlations across ranks. They give neither a probability of remaining in the top percentile nor the effect of taxing transfers.
+
+2. **Wealth before a bequest** — Adoptive family wealth predicts adoptees’ wealth even before inheritance. Including bequests strengthens the link to adoptive parents considerably. Placement and selection into adoption matter for interpretation. The comparison groups many forms of family support together.
+
+### Dědí se majetková výhoda i při obměně nejbohatších rodin?
+
+*Vysoké výnosy mohou upevnit zděděnou výhodu*
+
+**Námitka** — Rodiny mohou předávat výhodu díky bydlení, úvěrům a darům, i když se jména na špičce mění. Trvalý náskok nevyžaduje věčný monopol jedné dynastie.
+
+**Co v původním rozboru chybělo** — Příklad se spořením a majetkové podíly ukazují, proč ze souhrnného poměru nepoznáme dědice. Chybí rodinné vazby, z nichž by šlo změřit přetrvávání výhody a rozlišit úlohu převodů.
+
+**Upravená odpověď** — Švédské záznamy dokládají přetrvávání výhody napříč generacemi. Majetek osvojitelů předpovídá majetek dětí i před dědictvím. Obměna na špičce je slabou obhajobou rovných příležitostí. Pro omezení darů je stále třeba určit, které výhody porušují práva ostatních.
+
+> **Co by pomohlo rozhodnout?** Propojme majetkové pořadí několika generací v podobném věku. Porovnejme osvojence s oběma páry rodičů před dědictvím i po něm a prověřme vliv pravidel výběru rodin.
+
+**Nové důkazy**
+
+1. **Rodinný majetek napříč generacemi** — Korelace majetkového pořadí rodičů a dětí činila 0,3 až 0,4 a u prarodičů a vnoučat 0,1 až 0,2. V rozkladu autorů vysvětlily dary a dědictví alespoň polovinu souvislosti mezi rodiči a dětmi. Jde o korelace pořadí. Neudávají pravděpodobnost setrvání v nejbohatším procentu ani dopad zdanění převodů.
+
+2. **Majetek před dědictvím** — Majetek osvojitelů předpovídá majetek osvojenců už před dědictvím. Po jeho započtení souvislost s majetkem osvojitelů výrazně zesílí. Výklad závisí na výběru dětí i na jejich přiřazení do rodin. Srovnání zahrnuje více forem rodinné podpory najednou.
+
+**Sources · Prameny**
+
+1. Adrian Adermon, Mikael Lindahl and Daniel Waldenström (2018). [Intergenerational Wealth Mobility and the Role of Inheritance: Evidence from Multiple Generations](<https://doi.org/10.1111/ecoj.12535>) · The Economic Journal 128, F482–F513. Published abstract, Swedish wealth ranks and transfers · Publikovaný abstrakt, majetkové pořadí a převody ve Švédsku · [Evidence · Doklady](http://localhost:3000/#archive/review-wealth-dynasties)
+
+2. Sandra E. Black, Paul J. Devereux, Petter Lundborg and Kaveh Majlesi (2020). [Poor Little Rich Kids? The Role of Nature versus Nurture in Wealth and Other Economic Outcomes and Behaviours](<https://doi.org/10.1093/restud/rdz038>) · The Review of Economic Studies 87, 1683–1725. Journal abstract, Swedish adoptees and both sets of parents · Abstrakt studie, švédští osvojenci a oba páry rodičů · [Evidence · Doklady](http://localhost:3000/#archive/reply-wealth-dynasties)
+
+[Full reading](#wealth-dynasties-en) · [Celý rozbor](#wealth-dynasties-cs) · [Audit](http://localhost:3000/#claims/review/wealth-dynasties) · [Index · Rejstřík](#index)
+
+<a id="audit-unpaid-care"></a>
+
+## Who is on call when a shift changes?
+
+**2 + 2 = 4/4** · Rival explanation · Konkurenční vysvětlení · No relevant test · Chybí relevantní ověření
+
+*Employers depend on care they never pay for*
+
+**The objection** — An employer can keep a worker on call by relying on a relative to stand by for free. The firm may create the need for unpredictable care even if someone would have cared for the child anyway.
+
+**What the earlier reading missed** — The household accounts put a price on work at home. They cannot show how often a manager’s last-minute decision forces a family to rearrange care.
+
+**Revised answer** — Unstable shifts coincide with greater reliance on siblings for child care. After Seattle changed its rules, workers reported better sleep and fewer unpaid last-minute changes. The value of time relatives had to reserve remains unmeasured.
+
+> **What would help decide?** Change how far ahead shifts are announced and compare parents doing similar work. Count relatives’ canceled plans and children left alone as well as paid hours.
+
+**New evidence**
+
+1. **Who watches the children of parents on call?** — In US retail and food service, estimated use of sibling care was 21% among parents with both on-call work and last-minute changes, against 16% among those with neither. The survey compares different households at one point in time. Ready access to a sibling’s help might itself affect the kind of job a parent accepts.
+
+2. **What changed after Seattle adopted scheduling rules?** — Relative to workers at the same companies elsewhere, the share reporting last-minute changes without extra pay fell by 13 percentage points and the share reporting good or very good sleep rose by 11 points. Other changes specific to Seattle could affect the comparison. The ordinance combined several rules, and the surveys tracked workers’ sleep without measuring that of their relatives.
+
+### Kdo drží pohotovost, když se změní směna?
+
+*Zaměstnavatelé závisejí na péči, za kterou neplatí*
+
+**Námitka** — Zaměstnavatel může počítat s pracovníkem na zavolání, pokud je příbuzný zdarma připraven hlídat. Dítě by hlídání potřebovalo tak jako tak, ale nutnost být neustále v pohotovosti může vznikat přímo ve firmě.
+
+**Co v původním rozboru chybělo** — Účty domácností oceňují práci doma. Neukazují, jak často musí rodina kvůli rozhodnutí vedoucího na poslední chvíli měnit domluvené hlídání.
+
+**Upravená odpověď** — Nestálé směny se pojí s častějším zapojením sourozenců do péče o děti. Po změně pravidel v Seattlu hlásili pracovníci lepší spánek a méně nekompenzovaných změn na poslední chvíli. Hodnotu času, který si museli vyhradit příbuzní, zatím neznáme.
+
+> **Co by pomohlo rozhodnout?** Změňte předstih, s jakým se oznamují směny, a porovnejte rodiče s podobnou prací. Vedle placených hodin sledujte i zrušené plány příbuzných a případy, kdy děti zůstaly samy.
+
+**Nové důkazy**
+
+1. **Kdo hlídá děti rodičům, kteří pracují na zavolání?** — U amerických rodičů zaměstnaných v maloobchodě a ve stravování, kteří pracovali na zavolání a zažívali změny směn na poslední chvíli, byl odhadovaný podíl hlídání sourozenci 21 %. U rodičů bez obou těchto zkušeností činil 16 %. Šetření porovnává různé domácnosti v jednom období. Už samotná dostupnost pomoci staršího sourozence může ovlivnit, jakou práci rodič přijme.
+
+2. **Co se změnilo po zavedení pravidel pro plánování směn v Seattlu?** — Oproti zaměstnancům stejných firem v jiných městech klesl podíl pracovníků uvádějících změny na poslední chvíli bez příplatku o 13 procentních bodů. Podíl lidí s dobrým nebo velmi dobrým spánkem se zvýšil o 11 bodů. Výsledek mohly ovlivnit i jiné změny přímo v Seattlu. Vyhláška spojila několik pravidel a šetření sledovala spánek zaměstnanců, ale spánek jejich příbuzných neměřila.
+
+**Sources · Prameny**
+
+1. Kristen Harknett, Daniel Schneider and Sigrid Luhr (2022). [Who Cares if Parents have Unpredictable Work Schedules?: The Association between Just-in-Time Work Schedules and Child Care Arrangements](<https://pmc.ncbi.nlm.nih.gov/articles/PMC10634609/>) · Social Problems 69(1), 164–183. Social Problems 69(1), 2022, pp. 164–183. Author manuscript, Figure 1, estimates for children aged zero to nine. · Social Problems 69(1), 2022, s. 164–183. Autorská verze, obrázek 1, odhady pro děti od narození do devíti let včetně. · [Evidence · Doklady](http://localhost:3000/#archive/review-unpaid-care)
+
+2. Kristen Harknett, Daniel Schneider and Véronique Irwin (2021). [Improving health and economic security by reducing work schedule uncertainty](<https://pmc.ncbi.nlm.nih.gov/articles/PMC8545454/>) · Proceedings of the National Academy of Sciences 118(42), e2107828118. Proceedings of the National Academy of Sciences 118(42), 2021, e2107828118. Figures 1B and 2, second year after implementation. · Proceedings of the National Academy of Sciences 118(42), 2021, e2107828118. Obrázky 1B a 2, druhý rok po zavedení pravidel. · [Evidence · Doklady](http://localhost:3000/#archive/reply-unpaid-care)
+
+[Full reading](#unpaid-care-en) · [Celý rozbor](#unpaid-care-cs) · [Audit](http://localhost:3000/#claims/review/unpaid-care) · [Index · Rejstřík](#index)
+
+<a id="audit-austerity-health"></a>
+
+## Whose health suffers when care is cut?
+
+**2 + 2 = 4/4** · Rival explanation · Konkurenční vysvětlení · No relevant test · Chybí relevantní ověření
+
+*Care cuts send the bill back to families*
+
+**The objection** — An older person can stay out of hospital because a relative has taken on exhausting daily care. The illness caused by a cut may appear in the caregiver’s record.
+
+**What the earlier reading missed** — The English studies distinguish emergency visits from admissions. Neither count tells us how many relatives began providing long hours of care or what happened to their health.
+
+**Revised answer** — Japanese cuts shifted care toward long days and worsened caregivers’ health. Scottish provision drew more women into some informal care. A visit from a professional may relieve an exhausted carer while enabling a different family to start helping at home.
+
+> **What would help decide?** Compare families affected by a change in eligibility with families whose coverage stayed the same. Measure very long care days and carers’ health separately from the number of people helping.
+
+**New evidence**
+
+1. **Did relatives spend longer caring after a cut in coverage?** — Relative to caregivers for people with greater needs whose coverage was maintained at home, the share providing over three hours daily rose by 7.4 percentage points. The share reporting musculoskeletal symptoms rose by 4.7 points. The surveys drew new samples each time. Changes in who could enter a nursing home may have altered the mix of relatives providing care at home.
+
+2. **Can free personal care bring more relatives into caregiving?** — Women became about six percentage points more likely to provide informal care. For both sexes, care hours shifted from both ends of the distribution toward the middle. The estimate depends on comparable underlying trends. More people helping says little by itself about the total hours of work or the strain on the most involved relative.
+
+### Čí zdraví poškodí škrty v péči?
+
+*Škrty v péči vracejí účet rodinám*
+
+**Námitka** — Senior se může vyhnout nemocnici díky tomu, že někdo z rodiny převzal vyčerpávající každodenní péči. Zdravotní následky škrtů se pak mohou objevit v kartě pečujícího.
+
+**Co v původním rozboru chybělo** — Anglické studie rozlišují návštěvy pohotovosti a přijetí na lůžko. Ani z jednoho počtu nevyčteme, kolik příbuzných začalo pečovat dlouhé hodiny a jak se změnilo jejich zdraví.
+
+**Upravená odpověď** — Japonské škrty prodloužily péči a zhoršily zdraví pečujících. Skotské služby přivedly k neformální péči více žen. Návštěva profesionála může vyčerpanému člověku ulevit a jiné rodině umožnit, aby doma začala pomáhat.
+
+> **Co by pomohlo rozhodnout?** Porovnejte rodiny, kterým se změnil nárok na služby, s rodinami, jimž zůstal stejný. Vedle počtu pomáhajících zvlášť zjistěte, kolik lidí pečuje velkou část dne a jak na tom jsou zdravotně.
+
+**Nové důkazy**
+
+1. **Věnovali příbuzní péči víc času po omezení úhrad?** — Ve skupině dotčené škrty vzrostl podíl lidí pečujících přes tři hodiny denně o 7,4 procentního bodu oproti lidem, kteří pečovali o seniory s větší potřebou pomoci a zachovanou úhradou služeb. Podíl pečujících s obtížemi pohybového aparátu vzrostl o 4,7 bodu. Každé šetření pracovalo s novým vzorkem. Změny v dostupnosti pobytových zařízení mohly ovlivnit složení skupiny příbuzných, kteří dál pečovali doma.
+
+2. **Může bezplatná osobní péče přivést k pomoci víc příbuzných?** — Pravděpodobnost, že žena bude neformálně pečovat, stoupla přibližně o šest procentních bodů. U obou pohlaví se rozsah péče posunul od nejkratších a nejdelších časových závazků ke středu. Odhad předpokládá srovnatelný vývoj bez reformy. Vyšší počet pomáhajících sám o sobě mnoho nevypovídá o celkovém počtu hodin práce ani o zátěži příbuzného, který pečuje nejvíc.
+
+**Sources · Prameny**
+
+1. Atsushi Miyawaki, Yasuki Kobayashi, Haruko Noguchi, Taeko Watanabe, Hideto Takahashi and Nanako Tamiya (2020). [Effect of reduced formal care availability on formal/informal care patterns and caregiver health: a quasi-experimental study using the Japanese long-term care insurance reform](<https://pmc.ncbi.nlm.nih.gov/articles/PMC7291452/>) · BMC Geriatrics 20, 207. BMC Geriatrics 20, 2020, article 207. Tables 2–3, matched samples before and after the Japanese reform of 2006. · BMC Geriatrics 20, 2020, článek 207. Tabulky 2–3, srovnatelné skupiny před japonskou reformou z roku 2006 a po ní. · [Evidence · Doklady](http://localhost:3000/#archive/review-austerity-health)
+
+2. Sarah Karlsberg Schaffer (2015). [The Effect of Free Personal Care for the Elderly on Informal Caregiving](<https://ideas.repec.org/a/wly/hlthec/v24y2015is1p104-117.html>) · Health Economics 24(S1), 104–117. Health Economics 24(S1), 2015, pp. 104–117. Published abstract comparing changes in informal care in Scotland and elsewhere in Britain. · Health Economics 24(S1), 2015, s. 104–117. Abstrakt článku porovnává změny neformální péče ve Skotsku a ve zbytku Británie. · [Evidence · Doklady](http://localhost:3000/#archive/reply-austerity-health)
+
+[Full reading](#austerity-health-en) · [Celý rozbor](#austerity-health-cs) · [Audit](http://localhost:3000/#claims/review/austerity-health) · [Index · Rejstřík](#index)
+
+<a id="audit-marx-crisis"></a>
+
+## Can a recovery fit Marx’s theory of crisis?
+
+**2 + 1 = 3/4** · Rival explanation · Konkurenční vysvětlení · Indirect evidence · Nepřímé důkazy
+
+*Automation can undermine profitability*
+
+**The objection** — A temporary squeeze on profitability can stall accumulation. Bankruptcies can then cheapen assets enough for investment to resume, so recovery itself can fit a Marxian account of recurrent crises.
+
+**What the earlier reading missed** — The technology example and the profit series challenge an inevitable slide toward collapse. They do little to separate a cyclical profit squeeze from a fall in demand or tighter credit.
+
+> **What would help decide?** Across several cycles, test whether expected margins lead investment cuts among firms with similar orders, debt and borrowing costs. Check whether buyers of distressed assets restart investment first.
+
+**Earlier evidence**
+
+1. **Did the US profit rate trend downward?** — The authors examine the time-series properties of the profit rate and explicitly model countertendencies. They report evidence suggesting nonstationarity and weak evidence for a long-run decline. Weak trend evidence is compatible with substantial uncertainty over the direction of long-run change. The abstract reports no date of collapse or universal result across countries, technologies and wage arrangements.
+
+### Zapadá oživení do Marxovy teorie krizí?
+
+*Automatizace může snižovat ziskovost*
+
+**Námitka** — Dočasný pokles ziskovosti může zastavit akumulaci. Úpadky pak mohou zlevnit aktiva natolik, že se investice obnoví. I oživení tedy může zapadat do marxovského výkladu opakovaných krizí.
+
+**Co v původním rozboru chybělo** — Příklad s technologií a časová řada ziskovosti zpochybňují nevyhnutelný sestup ke kolapsu. Cyklický pokles ziskovosti však jen obtížně odliší od propadu poptávky či zpřísnění úvěru.
+
+> **Co by pomohlo rozhodnout?** V několika cyklech ověřme, zda u firem s podobnými zakázkami, dluhem a cenou úvěru předchází pokles očekávaných marží škrtům v investicích. Začínají jako první znovu investovat kupci zlevněných aktiv z konkurzu?
+
+**Dosavadní důkazy**
+
+1. **Měla míra zisku v USA klesající trend?** — Autoři zkoumají vlastnosti časové řady míry zisku a výslovně modelují opačně působící vlivy. Nacházejí známky nestacionarity a slabé doklady dlouhodobého poklesu. Slabé doklady trendu ponechávají značnou nejistotu ohledně směru dlouhodobé změny. Abstrakt neuvádí datum kolapsu ani výsledek platný pro všechny země, technologie a způsoby sjednávání mezd.
+
+**Sources · Prameny**
+
+1. Deepankar Basu and Panayiotis T. Manolakos (2013). [Is There a Tendency for the Rate of Profit to Fall? Econometric Evidence for the U.S. Economy, 1948-2007](<https://ideas.repec.org/a/sae/reorpe/v45y2013i1p76-95.html>) · Review of Radical Political Economics · IDEAS/RePEc. Basu and Manolakos, Review of Radical Political Economics 45(1), pp. 76–95. Published abstract, US general profit rate from 1948 through 2007. · Basu a Manolakos, Review of Radical Political Economics 45(1), s. 76–95. Abstrakt článku o všeobecné míře zisku v USA v letech 1948 až 2007. · [Evidence · Doklady](http://localhost:3000/#archive/marx-profit-trend)
+
+[Audit](http://localhost:3000/#claims/review/marx-crisis) · [Debate · Debata](http://localhost:3000/#claims/marx-crisis) · [Full reading · Celý rozbor](http://localhost:3000/#read/marx-crisis) · [Index · Rejstřík](#index)
+
+<a id="audit-stalin-industry"></a>
+
+## Who would have paid for spare wartime capacity?
+
+**2 + 1 = 3/4** · Rival explanation · Konkurenční vysvětlení · Indirect evidence · Nepřímé důkazy
+
+*Only Stalin’s plan could defeat Hitler*
+
+**The objection** — A network of machine shops able to switch production after an invasion has insurance value. A peacetime buyer might never pay to keep that spare capacity alive.
+
+**What the earlier reading missed** — Comparing investment with collectivization is essential. The tank totals tell us little about which prewar redundancies kept production going after plants were lost.
+
+> **What would help decide?** Trace substitute suppliers and restart dates for a component in short supply. Could long-term purchase contracts have kept the same fallback available without seizing farms?
+
+**Earlier evidence**
+
+1. **How many tanks did Soviet factories build in 1942?** — Harrison compiles national estimates of wartime manufacturing. Soviet plants produced almost four times as many tanks as German plants in 1942, despite the shock of invasion. Factory output includes all fronts. It measures neither operational strength nor the number a different prewar policy would have produced.
+
+### Kdo by zaplatil záložní kapacity pro případ války?
+
+*Hitlera mohl porazit jen Stalinův plán*
+
+**Námitka** — Síť strojíren, které dokážou po napadení země změnit výrobu, má hodnotu pojistky. V době míru se nemusí najít zákazník ochotný udržovat rezervní kapacitu.
+
+**Co v původním rozboru chybělo** — Rozlišit investice a kolektivizaci je zásadní. Souhrnné počty tanků ale málo vypovídají o tom, které předválečné rezervy umožnily pokračovat ve výrobě po ztrátě závodů.
+
+> **Co by pomohlo rozhodnout?** Dohledejme náhradní dodavatele nedostatkové součástky a data obnovení výroby. Dokázaly by dlouhodobé odběratelské smlouvy zajistit stejnou zálohu bez zabírání statků?
+
+**Dosavadní důkazy**
+
+1. **Kolik tanků vyrobily sovětské továrny v roce 1942?** — Harrison shromáždil odhady válečné výroby jednotlivých zemí. Sovětské závody v roce 1942 navzdory následkům invaze vyrobily téměř čtyřikrát více tanků než německé. Celostátní výroba zahrnuje dodávky pro všechny fronty. Neměří bojovou sílu ani počet tanků, které by se vyrobily při jiné předválečné politice.
+
+**Sources · Prameny**
+
+1. Mark Harrison (2005). [The USSR and Total War: Why Didn’t the Soviet Economy Collapse in 1942?](<https://warwick.ac.uk/fac/soc/economics/staff/mharrison/public/totalwar2005.pdf>) · A World at Total War, 137–156 · University of Warwick manuscript. A World at Total War, author’s manuscript, Table 4, tank column, national production rows. · A World at Total War, autorská verze, tabulka 4, sloupec tanků a řádky celostátní výroby. · [Evidence · Doklady](http://localhost:3000/#archive/tank-production)
+
+[Audit](http://localhost:3000/#claims/review/stalin-industry) · [Debate · Debata](http://localhost:3000/#claims/stalin-industry) · [Full reading · Celý rozbor](http://localhost:3000/#read/stalin-industry) · [Index · Rejstřík](#index)
+
+<a id="audit-cuba-embargo"></a>
+
+## Did isolation help create Cuba’s controls?
+
+**2 + 1 = 3/4** · Rival explanation · Konkurenční vysvětlení · Indirect evidence · Nepřímé důkazy
+
+*The embargo can distort Cuba’s entire economy*
+
+**The objection** — When an embargo cuts access to credit, a central importer may stretch scarce foreign exchange by pooling orders. Some domestic controls could be responses to isolation, so holding them fixed understates the cost of sanctions.
+
+**What the earlier reading missed** — The two-barrier example shows why adding losses double counts a shipment. The trade scenarios leave open how Havana would change its rules after reliable credit returned.
+
+> **What would help decide?** Track comparable inputs as financing restrictions ease at different dates. Do import permissions broaden first for the newly financeable goods, and do independent orders become cheaper than pooled purchases?
+
+**Earlier evidence**
+
+1. **Two trade barriers in one Cuban import model** — Average US exports to Cuba in the selected sectors were $312.8 million. The model projects $797.1 million after US restrictions are removed and $886.2 million with lower Cuban import barriers too. These are simulated trade flows including tourism effects. Substitution for other suppliers and spending by visitors complicate inference about Cuban household incomes.
+
+### Přispěla izolace Kuby k zavedení regulací?
+
+*Embargo může narušit celé kubánské hospodářství*
+
+**Námitka** — Když embargo omezí přístup k úvěrům, společný dovozce může sdružováním objednávek šetřit nedostatkové devizy. Část domácí regulace může být reakcí na izolaci, takže předpoklad její neměnnosti podhodnotí dopady sankcí.
+
+**Co v původním rozboru chybělo** — Příklad dvou překážek ukazuje, jak bychom mohli ztrátu jedné zásilky započítat dvakrát. Obchodní scénáře nechávají otevřené, jak by Havana změnila pravidla po obnovení spolehlivého úvěrování.
+
+> **Co by pomohlo rozhodnout?** Sledujme srovnatelné vstupy, u nichž se omezení financování uvolňují v různou dobu. Uvolní se dovoz nejprve u nově financovatelného zboží a vyjdou samostatné objednávky levněji než společné nákupy?
+
+**Dosavadní důkazy**
+
+1. **Dvě obchodní překážky v jednom modelu kubánského dovozu** — Průměrný americký vývoz na Kubu ve vybraných odvětvích činil 312,8 milionu dolarů. Model odhaduje po odstranění amerických omezení 797,1 milionu a po snížení kubánských dovozních překážek navíc 886,2 milionu. Jde o simulované obchodní toky včetně dopadů turistiky. Vytlačení jiných dodavatelů a útraty návštěvníků ztěžují úsudek o příjmech kubánských domácností.
+
+**Sources · Prameny**
+
+1. United States International Trade Commission (2016). [Overview of Cuban Imports of Goods and Services and Effects of U.S. Restrictions](<https://www.usitc.gov/publications/332/pub4597.pdf>) · US International Trade Commission · Publication 4597. USITC publication 4597, chapter 8, tables 8.3 and 8.5. Nine agricultural sectors, 2010–13 baseline. · Publikace USITC 4597, kapitola 8, tabulky 8.3 a 8.5. Devět zemědělských odvětví, výchozí období 2010 až 2013. · [Evidence · Doklady](http://localhost:3000/#archive/evidence-cuba-embargo)
+
+[Audit](http://localhost:3000/#claims/review/cuba-embargo) · [Debate · Debata](http://localhost:3000/#claims/cuba-embargo) · [Full reading · Celý rozbor](http://localhost:3000/#read/cuba-embargo) · [Index · Rejstřík](#index)
+
+<a id="audit-safety-net"></a>
+
+## Can a donor silence a striker?
+
+**1 + 2 = 3/4** · Important qualification · Důležitá výhrada · No relevant test · Chybí relevantní ověření
+
+*Private charity cannot protect the poor*
+
+**The objection** — A meal can buy a donor influence over a hungry family. A right to relief matters most when the applicant has just joined a strike against the largest donor.
+
+**What the earlier reading missed** — Church accounts measure how much money moved and the Oregon lottery measures protection against medical bills. Neither tracks retaliation against applicants after a labor dispute.
+
+> **What would help decide?** Compare aid to strikers and equally needy neighbors before and after a walkout. Check whether an appeal restored payments in time under both public and charitable rules.
+
+**Earlier evidence**
+
+1. **Church charity and New Deal relief** — Using six Christian denominations and variation in local relief spending, the authors estimated crowding out equivalent to about 30% of church spending and 3% of New Deal spending. The same change looks different with each denominator. The causal reading needs the instruments to shift church charity only through public relief. The estimates leave the response of other donors and the long-run effect of withdrawing aid unresolved.
+
+### Může dárce umlčet stávkujícího?
+
+*Soukromá dobročinnost nedokáže ochránit chudé*
+
+**Námitka** — Jídlem si může dárce koupit vliv na hladovějící rodinu. Na vymahatelném nároku na pomoc záleží nejvíc, když se žadatel právě přidal ke stávce proti největšímu dárci.
+
+**Co v původním rozboru chybělo** — Církevní účty zachycují objem peněz a oregonská loterie míru ochrany před účty za léčení. Ani jedna studie nesleduje odvetu vůči žadatelům po pracovním sporu.
+
+> **Co by pomohlo rozhodnout?** Porovnejte pomoc stávkujícím a stejně potřebným sousedům před zahájením stávky a po něm. U úřadů i dobročinných spolků ověřte, zda se po odvolání podařilo výplaty včas obnovit.
+
+**Dosavadní důkazy**
+
+1. **Církevní charita a New Deal úleva** — S využitím šesti křesťanských denominací a variací v místních výdajích na pomoc autoři odhadují, že se vyrovná přibližně 30% výdajů na církev a 3% výdajů na New Deal. Stejná změna vypadá s každým jmenovatelem jinak. Příčinné čtení potřebuje nástroje k posunu církevní charity pouze prostřednictvím veřejné úlevy. Odhady ponechávají reakci ostatních dárců a dlouhodobý účinek stažení pomoci nevyřešen.
+
+**Sources · Prameny**
+
+1. Jonathan Gruber and Daniel M. Hungerman (2007). [Faith-based charity and crowd-out during the Great Depression](<https://ideas.repec.org/a/eee/pubeco/v91y2007i5-6p1043-1069.html>). Faith-based charity and crowd-out during the Great Depression. Journal of Public Economics 91, pp. 1043–1069, abstract. · Charita založená na víře a dav během Velké hospodářské krize. Časopis veřejné ekonomie 91, s. 1043–1069, abstraktní. · [Evidence · Doklady](http://localhost:3000/#archive/church-relief)
+
+[Audit](http://localhost:3000/#claims/review/safety-net) · [Debate · Debata](http://localhost:3000/#claims/safety-net) · [Full reading · Celý rozbor](http://localhost:3000/#read/safety-net) · [Index · Rejstřík](#index)
+
+<a id="audit-india-industry"></a>
+
+## Could colonial buyers dictate prices to weavers?
+
+**2 + 1 = 3/4** · Rival explanation · Konkurenční vysvětlení · Indirect evidence · Nepřímé důkazy
+
+*Britain destroyed Indian industry to sell its own cloth*
+
+**The objection** — Colonial buyers could squeeze weavers through compulsory advances and exclusive delivery before British machinery won the price contest. Early losses might therefore be evidence of imperial power as well as local supply trouble.
+
+**What the earlier reading missed** — Grain prices and the timing of mechanization challenge a simple import story. They say little about the gap between what a merchant received abroad and what a tied producer could keep.
+
+> **What would help decide?** Compare weavers of the same cloth before and after a buyer gained exclusive local rights. Track net payments, penalties for selling elsewhere and the cost of replacing advances with independent credit.
+
+**Earlier evidence**
+
+1. **When did Indian manufacturing start losing ground?** — A three-sector model and reconstructed relative prices point to local supply pressures as early as 1700. The authors place the sharpest deindustrialization around 1750–1860. A shift in grain prices relative to cloth can reflect several shocks. The timing cannot establish what an independent Indian government would have done.
+
+2. **How did expensive British labor become competitive?** — Early eighteenth-century British wages exceeded four times those in India. Broadberry and Gupta argue this encouraged mechanization, while rising cotton costs delayed the full competitive shift until after the Napoleonic Wars. The cost comparison cannot tell us whether displaced spinners found equally attractive work or who captured the savings on cloth.
+
+### Mohli koloniální odběratelé diktovat tkalcům ceny?
+
+*Británie zničila indický průmysl, aby prodala vlastní látky*
+
+**Námitka** — Koloniální odběratelé mohli tkalce tlačit do nevýhodných podmínek vnucenými zálohami a povinnými výhradními dodávkami dřív, než britské stroje zvítězily cenou. Rané ztráty tak mohou svědčit i o moci impéria vedle místních výrobních potíží.
+
+**Co v původním rozboru chybělo** — Ceny obilí a načasování mechanizace zpochybňují jednoduché vysvětlení dovozem. Málo ale vypovídají o rozdílu mezi zahraniční tržbou obchodníka a tím, co zůstalo vázanému výrobci.
+
+> **Co by pomohlo rozhodnout?** Porovnejme tkalce stejné látky před získáním místních výhradních práv jedním odběratelem a po něm. Sledujme čisté platby, tresty za prodej jinam a cenu náhrady záloh nezávislým úvěrem.
+
+**Dosavadní důkazy**
+
+1. **Kdy začala indická výroba ztrácet náskok?** — Model tří odvětví a rekonstruované poměry cen ukazují na místní potíže s nabídkou už kolem roku 1700. Nejprudší deindustrializaci kladou autoři zhruba do let 1750–1860. Poměr cen obilí a látek se může měnit z různých příčin. Z časového průběhu nevyplývá, jak by jednala nezávislá indická vláda.
+
+2. **Jak mohla drahá britská práce obstát v konkurenci?** — Na počátku osmnáctého století dosahovaly britské mzdy více než čtyřnásobku indických. Podle autorů to podnítilo mechanizaci, ale dražší bavlna oddálila plný nástup britské převahy až na dobu po napoleonských válkách. Ze srovnání nákladů nezjistíme, zda přadleny, které přišly o výdělek, našly stejně výhodnou práci ani komu připadla úspora na látce.
+
+**Sources · Prameny**
+
+1. David Clingingsmith and Jeffrey G. Williamson (2008). [Deindustrialization in 18th and 19th century India: Mughal decline, climate shocks and British industrial ascent](<https://ideas.repec.org/a/eee/exehis/v45y2008i3p209-234.html>) · Explorations in Economic History. Explorations in Economic History 45(3), 2008, pp. 209–234, abstract. · Explorations in Economic History 45(3), 2008, s. 209–234, abstrakt. · [Evidence · Doklady](http://localhost:3000/#archive/evidence-india-industry)
+
+2. Stephen Broadberry and Bishnupriya Gupta (2009). [Lancashire, India, and shifting competitive advantage in cotton textiles, 1700–1850: the neglected role of factor prices](<https://ideas.repec.org/a/bla/ehsrev/v62y2009i2p279-305.html>) · Economic History Review. Economic History Review 62(2), 2009, pp. 279–305, abstract. · Economic History Review 62(2), 2009, s. 279–305, abstrakt. · [Evidence · Doklady](http://localhost:3000/#archive/contrast-india-industry)
+
+[Audit](http://localhost:3000/#claims/review/india-industry) · [Debate · Debata](http://localhost:3000/#claims/india-industry) · [Full reading · Celý rozbor](http://localhost:3000/#read/india-industry) · [Index · Rejstřík](#index)
+
+<a id="audit-factory-childhood"></a>
+
+## Did cheap child labor keep adult wages low?
+
+**2 + 1 = 3/4** · Rival explanation · Konkurenční vysvětlení · Indirect evidence · Nepřímé důkazy
+
+*Only regulation got children out of factories*
+
+**The objection** — Children working cheaply can depress adult wages enough to keep other children at work. A common age limit might raise adult earnings enough to let families keep their children in school.
+
+**What the earlier reading missed** — The cannery evidence separates legal pressure from new machinery. The sibling study measures a response at home, leaving the district’s adult wage response unresolved.
+
+> **What would help decide?** Compare adult pay, hours and family income across districts as enforcement spreads. Look for higher adult earnings even in families with no child directly covered by the rule.
+
+**Earlier evidence**
+
+1. **Children missing from British factory employment counts** — Linking cotton mill records to the 1851 census, You and Tertzakian estimate that the census undercounted children’s factory employment by about one third. A child remains in the employment count after a cut in hours. The study cannot by itself rule out gains from shorter shifts.
+
+2. **When canneries switched to adult labor** — Across states and over time, demand for adult workers rose with technological change. Employment and school laws still restricted child labor in plants using older methods. The relative importance of law and technology in one industry cannot establish which mattered more for every child or sector.
+
+### Držela levná dětská práce mzdy dospělých nízko?
+
+*Teprve regulace dostala děti z továren*
+
+**Námitka** — Levná dětská práce může srazit mzdy dospělých natolik, že do práce musejí i další děti. Jednotná věková hranice by mohla výdělky dospělých zvýšit natolik, aby si rodiny mohly dovolit nechat děti ve škole.
+
+**Co v původním rozboru chybělo** — Údaje z konzerváren rozlišují vliv zákona a nových strojů. Studie sourozenců měří reakci domácnosti, ale neříká, jak se v celém okrese změnily mzdy dospělých.
+
+> **Co by pomohlo rozhodnout?** S postupným zaváděním kontrol porovnejte v jednotlivých okresech mzdy a pracovní dobu dospělých i příjmy rodin. Rostly výdělky dospělých i tam, kde se pravidlo přímo netýkalo žádného dítěte v rodině?
+
+**Dosavadní důkazy**
+
+1. **Děti, které chybějí ve statistikách zaměstnanosti v britských továrnách** — You a Tertzakian propojili evidenci bavlnářských závodů se sčítáním z roku 1851. Podle jejich odhadu sčítání nezachytilo přibližně třetinu zaměstnaných dětí v továrnách. I po zkrácení směny zůstává dítě mezi zaměstnanými. Studie sama nevylučuje, že dětem kratší pracovní doba prospěla.
+
+2. **Kdy konzervárny přešly na práci dospělých** — V průběhu času rostla s technologickými změnami v jednotlivých státech poptávka po dospělých pracovnících. Pracovní a školské předpisy přesto omezovaly dětskou práci v závodech se staršími postupy. Poměr vlivu zákonů a technologií v jednom odvětví neurčí, co bylo důležitější pro každé dítě nebo pro jiné obory.
+
+**Sources · Prameny**
+
+1. Xuesheng You and Alexander Tertzakian (2026). [Child labour and industrialization: Evidence from factory records and the 1851 British census](<https://ideas.repec.org/a/bla/ehsrev/v79y2026i1p163-188.html>) · Economic History Review 79(1), 163–188. Economic History Review 79(1), 2026, pp. 163–188. Abstract on linked factory and census records. · Economic History Review 79(1), 2026, s. 163–188. Abstrakt o propojení údajů z továren a ze sčítání. · [Evidence · Doklady](http://localhost:3000/#archive/evidence-factory-childhood)
+
+2. Martin Brown, Jens Christiansen and Peter Philips (1992). [The Decline of Child Labor in the U.S. Fruit and Vegetable Canning Industry: Law or Economics?](<https://ideas.repec.org/a/cup/buhirw/v66y1992i04p723-770_06.html>) · Business History Review 66(4), 723–770. Business History Review 66(4), 1992, pp. 723–770. Abstract on US fruit and vegetable canning. · Business History Review 66(4), 1992, s. 723–770. Abstrakt o amerických konzervárnách ovoce a zeleniny. · [Evidence · Doklady](http://localhost:3000/#archive/contrast-factory-childhood)
+
+[Audit](http://localhost:3000/#claims/review/factory-childhood) · [Debate · Debata](http://localhost:3000/#claims/factory-childhood) · [Full reading · Celý rozbor](http://localhost:3000/#read/factory-childhood) · [Index · Rejstřík](#index)
+
+<a id="audit-irish-famine"></a>
+
+## Did hunger help landlords take over farms?
+
+**1 + 2 = 3/4** · Important qualification · Důležitá výhrada · No relevant test · Chybí relevantní ověření
+
+*Laissez-faire let Ireland starve while food left its ports*
+
+**The objection** — The threat of hunger could let landlords consolidate holdings cheaply. Tenants surrendering plots for food might lose the means of surviving the next harvest failure.
+
+**What the earlier reading missed** — The debate on the quarter-acre clause records both the incentive and objections to it. County migration totals cannot tell us who ended up controlling the plots.
+
+> **What would help decide?** Link relief applications to estate ledgers and subsequent leases near the acreage cutoff. Check whether loss of tenancy rose after the rule and whether landlords combined the surrendered plots.
+
+**Earlier evidence**
+
+1. **When Irish relief wages fell behind food prices** — McGregor’s model estimates a four-week lag in public works pay adjustments and an incomplete response to price changes. The estimated wage rule cannot establish how many deaths faster payment or direct food relief would have prevented.
+
+2. **Could the poorest Irish families afford to leave?** — Richer Irish counties had more emigrants per death than poorer ones. The authors interpret this as evidence that poverty restricted access to emigration as relief. County comparisons cannot isolate the survival effect of a ticket from differences in local deprivation and migrant networks.
+
+### Usnadnil hlad statkářům získávání půdy?
+
+*Laissez-faire nechalo Irsko hladovět při vývozu potravin*
+
+**Námitka** — Hrozba hladu mohla statkářům umožnit levně scelovat pozemky. Nájemci, kteří se kvůli jídlu vzdali půdy, mohli přijít o prostředky k přežití příští neúrody.
+
+**Co v původním rozboru chybělo** — Rozprava o pravidle čtvrt akru zachycuje motivaci i námitky proti němu. Z celkových počtů vystěhovalců v hrabstvích nepoznáme, kdo nakonec půdu ovládal.
+
+> **Co by pomohlo rozhodnout?** Propojte žádosti o pomoc s účty panství a novými smlouvami u pozemků těsně kolem rozhodné výměry. Zanikaly po zavedení pravidla nájmy častěji a slučovali vlastníci uvolněné pozemky?
+
+**Dosavadní důkazy**
+
+1. **Když irské mzdy z veřejných prací zaostávaly za cenami potravin** — Podle McGregorova modelu se mzdy na veřejných pracích upravovaly se čtyřtýdenním zpožděním a změny cen zohledňovaly jen částečně. Odhad pravidla pro výpočet mezd neukazuje, kolika úmrtím by zabránila rychlejší výplata nebo přímá potravinová pomoc.
+
+2. **Mohly si nejchudší irské rodiny dovolit odjet?** — V bohatších irských hrabstvích připadalo na jedno úmrtí více vystěhovalců než v chudších. Podle autorů bránila chudoba využít vystěhování jako cestu k záchraně. Porovnání hrabství neoddělí vliv zakoupení lodního lístku na přežití od rozdílů v místní nouzi a kontaktech s dřívějšími vystěhovalci.
+
+**Sources · Prameny**
+
+1. Pat McGregor (2004). [“Insufficient for the Support of a Family” - Wages on the Public Works During the Great Irish Famine](<https://ideas.repec.org/a/eso/journl/v35y2004i2p219-239.html>) · The Economic and Social Review 35(2), 219–239. The Economic and Social Review 35(2), 2004, pp. 219–239. Abstract on wage adjustment. · The Economic and Social Review 35(2), 2004, s. 219–239. Abstrakt o úpravách mezd. · [Evidence · Doklady](http://localhost:3000/#archive/evidence-irish-famine)
+
+2. Cormac Ó Gráda and Kevin H. O’Rourke (1997). [Migration as disaster relief: Lessons from the Great Irish Famine](<https://ideas.repec.org/a/cup/ereveh/v1y1997i01p3-25_00.html>) · European Review of Economic History 1(1), 3–25. European Review of Economic History 1(1), 1997, pp. 3–25. Abstract on cross-county migration and mortality. · European Review of Economic History 1(1), 1997, s. 3–25. Abstrakt o srovnání migrace a úmrtnosti mezi hrabstvími. · [Evidence · Doklady](http://localhost:3000/#archive/contrast-irish-famine)
+
+[Audit](http://localhost:3000/#claims/review/irish-famine) · [Debate · Debata](http://localhost:3000/#claims/irish-famine) · [Full reading · Celý rozbor](http://localhost:3000/#read/irish-famine) · [Index · Rejstřík](#index)
+
+<a id="audit-depression-slump"></a>
+
+## Could installment debt spread the Depression?
+
+**2 + 1 = 3/4** · Rival explanation · Konkurenční vysvětlení · Indirect evidence · Nepřímé důkazy
+
+*The Great Depression exposed a crisis of overproduction*
+
+**The objection** — If wages lag behind productive capacity, households may sustain purchases with installment debt until layoffs force them to protect goods bought on credit. Spending can then contract fastest among families that still have jobs.
+
+**What the earlier reading missed** — The decline in durable purchases fits precautionary delay, and emergency lending explains part of the later contraction. Neither comparison separates fear of future unemployment from the pressure of installments already due.
+
+> **What would help decide?** Match families with similar earnings prospects but different debts contracted before the crash. Did spending fall most where creditors could repossess goods, and did repayments release spending even before jobs recovered?
+
+**Earlier evidence**
+
+1. **Which purchases stopped after the crash?** — Spending on consumer durables fell sharply while spending on perishables rose slightly. Romer also finds an inverse prewar relationship between stock market volatility and durable goods production. The evidence supports postponement under uncertainty. It cannot explain the entire contraction through 1933 or establish that a general glut is inevitable.
+
+2. **Did faster emergency loans matter in Mississippi?** — Atlanta expedited emergency lending while St. Louis held back. On the Atlanta side more banks survived, credit held up better and commerce contracted less. The boundary helps compare responses within one state. It cannot isolate every local difference or measure the long-run incentives of a standing rescue commitment.
+
+### Mohly nákupy na splátky prohloubit velkou hospodářskou krizi?
+
+*Velká hospodářská krize odhalila krizi z nadvýroby*
+
+**Námitka** — Pokud mzdy zaostávají za výrobními možnostmi, domácnosti mohou nakupovat na splátky, dokud je hrozba propuštění nepřiměje chránit zboží koupené na úvěr. Nejrychleji pak mohou omezit nákupy i rodiny, které stále mají práci.
+
+**Co v původním rozboru chybělo** — Pokles nákupů zboží dlouhodobé spotřeby odpovídá opatrnému odkladu a nouzové úvěry objasňují část pozdějšího propadu. Ani jedno srovnání neodděluje strach z nezaměstnanosti od tlaku již splatných závazků.
+
+> **Co by pomohlo rozhodnout?** Porovnejme rodiny s podobnými vyhlídkami na výdělek, ale různými dluhy z doby před krachem. Klesly výdaje nejvíce tam, kde mohli věřitelé zboží odebrat, a ožily po splacení dluhu ještě před obnovou zaměstnanosti?
+
+**Dosavadní důkazy**
+
+1. **Které nákupy po krachu ustaly?** — Útrata za zboží dlouhodobé spotřeby prudce klesla, zatímco výdaje na rychle se kazící zboží mírně vzrostly. Romerová nachází také záporný vztah mezi předválečným kolísáním akciového trhu a výrobou zboží dlouhodobé spotřeby. Výsledky podporují výklad o odkládání nákupů za nejistoty. Nevysvětlí celý propad do roku 1933 ani nedokládají nevyhnutelnost všeobecné nadvýroby.
+
+2. **Pomohly v Mississippi rychlejší nouzové úvěry?** — Atlanta urychlila nouzové úvěrování, zatímco St. Louis postupovalo zdrženlivě. Na straně Atlanty přežil vyšší podíl bank, úvěry se udržely na vyšší úrovni a obchod poklesl méně. Hranice umožňuje srovnat reakce uvnitř jednoho státu. Neodstraní všechny místní rozdíly ani nezměří dlouhodobé pobídky vytvořené trvalým příslibem záchrany.
+
+**Sources · Prameny**
+
+1. Christina D. Romer (1990). [The Great Crash and the Onset of the Great Depression](<https://ideas.repec.org/a/oup/qjecon/v105y1990i3p597-624..html>) · The Quarterly Journal of Economics · IDEAS/RePEc. The Quarterly Journal of Economics 105(3), 1990, pp. 597–624. Abstract on late 1929 spending and prewar volatility. · The Quarterly Journal of Economics 105(3), 1990, s. 597–624. Abstrakt o výdajích koncem roku 1929 a předválečných výkyvech. · [Evidence · Doklady](http://localhost:3000/#archive/evidence-depression-slump)
+
+2. Gary Richardson and William Troost (2009). [Monetary Intervention Mitigated Banking Panics during the Great Depression: Quasi-Experimental Evidence from a Federal Reserve District Border, 1929–1933](<https://ideas.repec.org/a/ucp/jpolec/v117y2009i6p1031-1073.html>) · Journal of Political Economy · IDEAS/RePEc. Journal of Political Economy 117(6), 2009, pp. 1031–1073. Abstract comparing the two Federal Reserve districts in Mississippi during the 1930 panic. · Journal of Political Economy 117(6), 2009, s. 1031–1073. Abstrakt srovnávající dva obvody Fedu v Mississippi během paniky v roce 1930. · [Evidence · Doklady](http://localhost:3000/#archive/contrast-depression-slump)
+
+[Audit](http://localhost:3000/#claims/review/depression-slump) · [Debate · Debata](http://localhost:3000/#claims/depression-slump) · [Full reading · Celý rozbor](http://localhost:3000/#read/depression-slump) · [Index · Rejstřík](#index)
+
+<a id="audit-chile-reforms"></a>
+
+## Did repression decide who gained from reform?
+
+**2 + 1 = 3/4** · Rival explanation · Konkurenční vysvětlení · Indirect evidence · Nepřímé důkazy
+
+*Chile’s market reforms relied on dictatorship*
+
+**The objection** — Repression can change which reforms survive even if open trade needs no dictator. Weakening collective bargaining before privatization could determine who captures later gains under democracy.
+
+**What the earlier reading missed** — Plant productivity and sales to political allies address efficiency and ownership. The national income series does little to identify the wage consequences of restrictions on organizing.
+
+> **What would help decide?** Compare sectors with similar import competition but different preexisting bargaining coverage. Did wages catch up with productivity where workers regained collective leverage?
+
+**Earlier evidence**
+
+1. **Did Chilean plants improve as imports rose?** — Pavcnik accounts for plant exit in estimating productivity. She finds improvements within plants facing import competition as well as shifts of output and resources toward more efficient producers. A manufacturing productivity measure leaves out much of household welfare. It cannot establish that dictatorship was necessary for trade reform.
+
+2. **How did Chile fare against a weighted comparison?** — Escalante combines other economies to approximate Chile’s earlier path. Income per capita lagged the synthetic comparison for at least the first fifteen years of military rule. The broad result survives alternative comparison sets. The comparison combines many simultaneous changes. Inherited instability and the banking crisis complicate attribution to particular policies.
+
+### Určily represe, kdo na reformě vydělal?
+
+*Chilské tržní reformy závisely na diktatuře*
+
+**Námitka** — Represe může změnit, které reformy přetrvají, i když otevřený obchod diktátora nepotřebuje. Oslabení kolektivního vyjednávání před privatizací mohlo určit, kdo za demokracie získá pozdější výnosy.
+
+**Co v původním rozboru chybělo** — Produktivita závodů a prodeje politickým spojencům osvětlují efektivitu a vlastnictví. Z řady údajů o národním důchodu se málo dozvíme o dopadu omezení odborové činnosti na mzdy.
+
+> **Co by pomohlo rozhodnout?** Srovnejme odvětví s podobným tlakem dovozu, v nichž se před reformou kolektivní smlouvy vztahovaly na různý podíl zaměstnanců. Doháněly mzdy růst produktivity tam, kde dělníci znovu získali vyjednávací sílu?
+
+**Dosavadní důkazy**
+
+1. **Zlepšily se chilské provozy s otevřením dovozu?** — Pavcniková při odhadu produktivity zohledňuje zánik provozů. Zjišťuje zlepšení uvnitř závodů vystavených dovozní konkurenci i přesun produkce a zdrojů k výkonnějším výrobcům. Produktivita průmyslu zachycuje jen malou část toho, co ovlivňuje životní úroveň rodin. Nedokládá, že reforma obchodu vyžadovala diktaturu.
+
+2. **Jak dopadlo Chile ve váženém srovnání?** — Escalante kombinuje jiné ekonomiky tak, aby vystihl dřívější vývoj Chile. Příjem na obyvatele za tímto protějškem zaostával nejméně prvních patnáct let vojenské vlády. Základní závěr obstál i při změně srovnávacího souboru. Do srovnání vstupuje mnoho současných změn. Zděděná nestabilita a bankovní krize ztěžují určení dopadů jednotlivých opatření.
+
+**Sources · Prameny**
+
+1. Nina Pavcnik (2002). [Trade Liberalization, Exit, and Productivity Improvements: Evidence from Chilean Plants](<https://ideas.repec.org/a/oup/restud/v69y2002i1p245-276.html>) · The Review of Economic Studies · IDEAS/RePEc. The Review of Economic Studies 69(1), 2002, pp. 245–276. Abstract on Chilean manufacturing, plant exit and comparisons between sectors. · The Review of Economic Studies 69(1), 2002, s. 245–276. Abstrakt o chilském průmyslu, zániku provozů a srovnání odvětví. · [Evidence · Doklady](http://localhost:3000/#archive/evidence-chile-reforms)
+
+2. Edwar E. Escalante (2022). [The Influence of Pinochet on the Chilean Miracle](<https://doi.org/10.1017/lar.2022.54>) · Latin American Research Review · Cambridge University Press. Latin American Research Review 57(4), 2022, pp. 831–847. “Results analysis” and the expansion of the donor pool and pretreatment period. · Latin American Research Review 57(4), 2022, s. 831–847. Oddíl „Results analysis“ a rozšíření souboru srovnávacích zemí i výchozího období. · [Evidence · Doklady](http://localhost:3000/#archive/contrast-chile-reforms)
+
+[Audit](http://localhost:3000/#claims/review/chile-reforms) · [Debate · Debata](http://localhost:3000/#claims/chile-reforms) · [Full reading · Celý rozbor](http://localhost:3000/#read/chile-reforms) · [Index · Rejstřík](#index)
+
+<a id="audit-care-penalty"></a>
+
+## What happens to the caregiver after a separation?
+
+**2 + 1 = 3/4** · Rival explanation · Konkurenční vysvětlení · Indirect evidence · Nepřímé důkazy
+
+*The price of raising children falls on mothers*
+
+**The objection** — A mother can agree to specialize in care and still have little bargaining power once her experience falls behind. A partner’s promise to share may be worth least at separation.
+
+**What the earlier reading missed** — Danish records track earnings and British data track spending on clothing. Neither measures what a caregiver could take away after a breakup or how long recovery took.
+
+> **What would help decide?** Compare parents with similar earnings before a birth across changes to pension splitting after divorce. Follow personal assets, housing security and the division of care before as well as after separation.
+
+**Earlier evidence**
+
+1. **When did Danish parents’ earnings diverge?** — Ten years after first childbirth, the estimated earnings penalty for women relative to men was 19.4%. Employment, hours and wage rates all contributed. The estimate includes subsequent children. It cannot separate discrimination in equal jobs from every change in work, family decisions and constraints.
+
+2. **Does it matter who receives child benefit?** — The shift of income toward wives coincided with increased spending on women’s and children’s clothing relative to men’s clothing. Relative clothing purchases test a prediction of complete income pooling. They do not measure each family member’s well-being directly.
+
+### Co po rozchodu čeká toho, kdo pečoval?
+
+*Cenu za výchovu dětí platí matky*
+
+**Námitka** — Matka může souhlasit s tím, že se ujme péče, a přesto ztratit vyjednávací sílu, jakmile začne zaostávat v praxi. Příslib partnera dělit se o příjem může mít nejmenší cenu právě při rozchodu.
+
+**Co v původním rozboru chybělo** — Dánské záznamy sledují výdělky a britská data zachycují výdaje na oblečení. Ani jedna studie neměří, co pečujícímu rodiči po rozchodu zůstalo a jak dlouho trvalo, než se finančně vzpamatoval.
+
+> **Co by pomohlo rozhodnout?** Při změně pravidel dělení důchodových nároků po rozvodu porovnejte rodiče s podobnými výdělky před narozením dítěte. Sledujte osobní majetek, jistotu bydlení a rozdělení péče před rozchodem i po něm.
+
+**Dosavadní důkazy**
+
+1. **Kdy se začaly rozcházet výdělky dánských rodičů?** — Deset let po narození prvního dítěte činil odhad znevýhodnění žen ve výdělcích oproti mužům 19,4 %. Podílela se na něm zaměstnanost, pracovní doba i mzdové sazby. Odhad zahrnuje i vliv dalších dětí. Nedokáže plně oddělit diskriminaci na stejných místech od změn práce, rodinných rozhodnutí a omezení.
+
+2. **Záleží na tom, kdo dostane přídavek na dítě?** — Když začaly větší část příjmů dostávat manželky, vzrostly výdaje na dámské a dětské oděvy v poměru k výdajům na pánské oblečení. Poměr nákupů oděvů prověřuje jeden důsledek předpokladu plně společného hospodaření. Blahobyt jednotlivých členů rodiny přímo neměří.
+
+**Sources · Prameny**
+
+1. Henrik Kleven, Camille Landais and Jakob Egholt Søgaard (2019). [Children and Gender Inequality: Evidence from Denmark](<https://researchonline.lse.ac.uk/id/eprint/102364/1/app.20180010.pdf>) · American Economic Journal: Applied Economics 11(4), 181–209. American Economic Journal: Applied Economics 11(4), 2019, pp. 181–209. Figure 1A, p. 190. · American Economic Journal: Applied Economics 11(4), 2019, s. 181–209. Obrázek 1A, s. 190. · [Evidence · Doklady](http://localhost:3000/#archive/evidence-care-penalty)
+
+2. Shelly J. Lundberg, Robert A. Pollak and Terence J. Wales (1997). [Do Husbands and Wives Pool Their Resources? Evidence from the United Kingdom Child Benefit](<https://ideas.repec.org/a/uwp/jhriss/v32y1997i3p463-480.html>) · Journal of Human Resources 32(3), 463–480. Journal of Human Resources 32(3), 1997, pp. 463–480. Abstract on the UK Family Expenditure Survey. · Journal of Human Resources 32(3), 1997, s. 463–480. Abstrakt o britském šetření Family Expenditure Survey. · [Evidence · Doklady](http://localhost:3000/#archive/contrast-care-penalty)
+
+[Audit](http://localhost:3000/#claims/review/care-penalty) · [Debate · Debata](http://localhost:3000/#claims/care-penalty) · [Full reading · Celý rozbor](http://localhost:3000/#read/care-penalty) · [Index · Rejstřík](#index)
+
+<a id="audit-labor-tax"></a>
+
+## Did tenants pay twice for a road?
+
+**1 + 2 = 3/4** · Important qualification · Důležitá výhrada · No relevant test · Chybí relevantní ověření
+
+*Colonial budgets hid a tax paid in labor*
+
+**The objection** — A road paid for in compulsory work can raise the rent on nearby land. A tenant who helped build it may end up paying a landlord for the improved access.
+
+**What the earlier reading missed** — The budget reconstruction values labor days and the investment study follows districts. Neither identifies who owned roadside land or whether higher rents absorbed the workers’ gains.
+
+> **What would help decide?** Link labor rolls to leases and sales along completed and postponed routes. Compare families’ net income after rents, transport savings and any forced moves.
+
+**Earlier evidence**
+
+1. **How much revenue did forced work conceal?** — Van Waijenburg estimates a lower bound on the resources supplied in labor across French Africa. In most places these contributions were the largest component of early colonial budgets. Imputed revenue measures what the administration obtained. A household’s loss depends on the season, travel and work it had to abandon.
+
+2. **Did districts that received early investment keep an advantage?** — Spatial comparisons in French West Africa link early investments to lasting gains in corresponding sectors. Continued investment in already favored places explains part of that persistence. The comparison concerns the location of spending. It does not compare the same project built by paid workers and by conscripts.
+
+### Platili nájemci za cestu dvakrát?
+
+*Koloniální rozpočty skrývaly daň placenou prací*
+
+**Námitka** — Silnice zaplacená povinnou prací může zvednout nájemné za okolní půdu. Nájemce, který ji pomohl postavit, tak může za lepší přístup nakonec platit majiteli.
+
+**Co v původním rozboru chybělo** — Rekonstrukce rozpočtu oceňuje dny práce a studie investic sleduje okresy. Nezjišťují, komu patřila půda podél cest a zda přínos pro pracovníky nepohltil vyšší nájem.
+
+> **Co by pomohlo rozhodnout?** Propojme seznamy povolaných osob s nájemními smlouvami a prodeji půdy u dokončených i odložených tras. Porovnejme čisté příjmy rodin po započtení nájmů, úspor na dopravě a případného nuceného stěhování.
+
+**Dosavadní důkazy**
+
+1. **Kolik příjmů skrývala pracovní povinnost?** — Van Waijenburgová odhaduje dolní mez hodnoty práce vynucené ve francouzských afrických koloniích. Na většině míst šlo v počátcích koloniální správy o největší rozpočtovou položku na straně příjmů. Dopočtený příjem měří, co získala správa. Ztráta domácnosti závisí na roční době, cestování a práci, které se musela vzdát.
+
+2. **Udržely si okresy s počátečními investicemi náskok?** — Územní srovnání ve Francouzské západní Africe spojuje rané investice s trvalým zlepšením v příslušných oborech. Část náskoku vysvětlují další investice do již zvýhodněných míst. Srovnání se týká umístění výdajů. Neporovnává tentýž projekt postavený jednou za mzdu a podruhé z donucení.
+
+**Sources · Prameny**
+
+1. Marlous van Waijenburg (2018). [Financing the African Colonial State: The Revenue Imperative and Forced Labor](<https://doi.org/10.1017/S0022050718000049>) · Journal of Economic History. Journal of Economic History 78(1), 2018, pp. 40–80, abstract on corvée estimates. · Journal of Economic History 78(1), 2018, s. 40–80, abstrakt k odhadům hodnoty roboty. · [Evidence · Doklady](http://localhost:3000/#archive/evidence-labor-tax)
+
+2. Elise Huillery (2009). [History Matters: The Long-Term Impact of Colonial Public Investments in French West Africa](<https://www.aeaweb.org/articles?id=10.1257/app.1.2.176>) · American Economic Journal: Applied Economics. American Economic Journal: Applied Economics 1(2), 2009, pp. 176–215, abstract. · American Economic Journal: Applied Economics 1(2), 2009, s. 176–215, abstrakt. · [Evidence · Doklady](http://localhost:3000/#archive/contrast-labor-tax)
+
+[Audit](http://localhost:3000/#claims/review/labor-tax) · [Debate · Debata](http://localhost:3000/#claims/labor-tax) · [Full reading · Celý rozbor](http://localhost:3000/#read/labor-tax) · [Index · Rejstřík](#index)
+
+<a id="audit-austerity-slump"></a>
+
+## Can every country export its way out of cuts?
+
+**2 + 1 = 3/4** · Rival explanation · Konkurenční vysvětlení · Indirect evidence · Nepřímé důkazy
+
+*Austerity can deepen the slump it is supposed to cure*
+
+**The objection** — One country can offset lost orders by selling abroad while its trading partners spend. When creditors demand simultaneous cuts, each exporter can lose the foreign customers on whom its recovery plan depends.
+
+**What the earlier reading missed** — The comparisons separate spending cuts from tax rises and distinguish immediate forecasts from multiyear plans. They do not measure how much of a successful adjustment depended on borrowing or demand elsewhere.
+
+> **What would help decide?** Hold the domestic package fixed and compare firms selling to countries with different consolidation dates. Use their export shares before the cuts and check for a common banking shock.
+
+**Earlier evidence**
+
+1. **What followed deliberate deficit cuts?** — The authors use policy records to isolate deficit cuts unrelated to expected economic conditions. They estimate contractions in private demand and GDP where conventional measures can suggest expansion. Recorded motives help distinguish policy from automatic budget changes. They cannot rule out every simultaneous financial shock or identify the effect of each kind of cut.
+
+2. **Does the composition of a multiyear plan matter?** — Spending-based adjustments cost less output than tax-based plans in the simulations, particularly with lasting changes. The authors highlight different reactions of investment and business confidence. A smaller output cost can still be a loss. Average results for entire plans cannot rank two individual services for the next budget.
+
+### Mohou všechny země překonat dopady škrtů vývozem?
+
+*Úspory mohou prohloubit krizi, kterou mají řešit*
+
+**Námitka** — Jedna země může nahradit výpadek zakázek prodejem do zahraničí, dokud obchodní partneři utrácejí. Když věřitelé žádají souběžné škrty, mohou vývozci přijít o zahraniční zákazníky, na nichž stojí jejich plán oživení.
+
+**Co v původním rozboru chybělo** — Srovnání rozlišují výdajové škrty od růstu daní a krátkodobé předpovědi od víceletých plánů. Neměří, nakolik úspěšná úprava rozpočtu závisela na půjčkách či poptávce v jiných zemích.
+
+> **Co by pomohlo rozhodnout?** Při stejných domácích opatřeních porovnejme firmy prodávající do zemí s různými termíny rozpočtových škrtů. Použijme podíly vývozu před škrty a prověřme, zda všechny nezasáhl stejný bankovní otřes.
+
+**Dosavadní důkazy**
+
+1. **Co následovalo po záměrném snižování schodků?** — Autoři vybírají opatření přijatá za účelem snížení schodků, u nichž nebyl důvodem očekávaný vývoj ekonomiky. Odhadují pokles soukromé poptávky i HDP tam, kde běžná měřítka mohou naznačovat růst. Zaznamenané motivy pomáhají odlišit záměrnou politiku od automatických změn rozpočtu. Nevyloučí každý souběžný finanční otřes ani neurčí dopad každého druhu škrtu.
+
+2. **Záleží na skladbě víceletého plánu?** — Při převaze úspor ve výdajích byla v simulacích ztráta produkce menší než u daňových plánů, zvlášť při trvalých změnách. Autoři zdůrazňují rozdílné reakce investic a důvěry podniků. I menší ztráta výroby je pořád ztráta. Průměrné výsledky celých plánů neurčí, které ze dvou služeb dát v příštím rozpočtu přednost.
+
+**Sources · Prameny**
+
+1. Jaime Guajardo, Daniel Leigh and Andrea Pescatori (2014). [Expansionary Austerity? International Evidence](<https://ideas.repec.org/a/bla/jeurec/v12y2014i4p949-968.html>) · Journal of the European Economic Association · IDEAS/RePEc. Journal of the European Economic Association 12(4), 2014, pp. 949–968. Abstract on policy documents and short-run outcomes in OECD economies. · Journal of the European Economic Association 12(4), 2014, s. 949–968. Abstrakt o dobových dokumentech a krátkodobých výsledcích ekonomik OECD. · [Evidence · Doklady](http://localhost:3000/#archive/evidence-austerity-slump)
+
+2. Alberto Alesina, Carlo Favero and Francesco Giavazzi (2015). [The output effect of fiscal consolidation plans](<https://ideas.repec.org/a/eee/inecon/v96y2015is1ps19-s42.html>) · Journal of International Economics · IDEAS/RePEc. Journal of International Economics 96, supplement 1, 2015, pp. S19–S42. Abstract on simulations of 30 years of plans across 16 OECD countries. · Journal of International Economics 96, příloha 1, 2015, s. S19–S42. Abstrakt o simulacích plánů ze 16 zemí OECD za třicet let. · [Evidence · Doklady](http://localhost:3000/#archive/contrast-austerity-slump)
+
+[Audit](http://localhost:3000/#claims/review/austerity-slump) · [Debate · Debata](http://localhost:3000/#claims/austerity-slump) · [Full reading · Celý rozbor](http://localhost:3000/#read/austerity-slump) · [Index · Rejstřík](#index)
+
+<a id="audit-austerity-inequality"></a>
+
+## What jobs do workers accept after benefits fall?
+
+**1 + 2 = 3/4** · Important qualification · Důležitá výhrada · No relevant test · Chybí relevantní ověření
+
+*Austerity disciplines workers by weakening their alternatives*
+
+**The objection** — A benefit cut can shorten unemployment by forcing people to accept jobs with lower pay and fewer guaranteed hours. Employers can capture the savings even while the headline employment rate improves.
+
+**What the earlier reading missed** — The picker’s shrinking cash reserve illustrates the mechanism. Income deciles and wage shares cannot distinguish a worse offer for the same worker from a change in who has a job.
+
+> **What would help decide?** Compare workers just across a benefit eligibility threshold and follow earnings, guaranteed hours and job duration for a year. Faster hiring with equally good lasting matches would weaken this objection.
+
+**Earlier evidence**
+
+1. **When did income gaps widen during consolidation?** — The authors report rising income inequality during consolidation. Spending cuts tended to widen gaps, tax increases tended to narrow them and the estimates were larger following banking crises. Crises affect income and the choice of policy together. The national estimates cannot identify a particular employer’s leverage or a deliberate attempt to discipline workers.
+
+2. **Can a smaller budget still protect low incomes?** — Woo and colleagues identify unemployment as a channel for higher inequality. Their results suggest that progressive taxes and targeted transfers can offset part of the damage during wider spending reductions. The study compares policy packages. It cannot establish that every eligible household receives the intended support or that protected income restores bargaining power.
+
+### Jakou práci lidé přijímají po snížení dávek?
+
+*Rozpočtové škrty oslabují vyjednávací pozici pracujících*
+
+**Námitka** — Krácení podpory může zkrátit nezaměstnanost tím, že lidi přiměje přijmout hůře placená místa s menším počtem zaručených hodin. Zaměstnavatelé mohou na úsporách vydělat, i když se vykazovaná zaměstnanost zlepší.
+
+**Co v původním rozboru chybělo** — Příklad pracovnice skladu ukazuje, jak se jí tenčí rezerva. Příjmové decily ani podíl mezd neodliší horší nabídku pro tutéž pracovnici od změny ve složení zaměstnaných.
+
+> **Co by pomohlo rozhodnout?** Porovnejme pracovníky těsně po obou stranách hranice nároku na podporu a rok sledujme výdělky, zaručené hodiny a trvání práce. Rychlejší nástup na stejně dobrá a trvalá místa by námitku oslabil.
+
+**Dosavadní důkazy**
+
+1. **Kdy se při konsolidaci zvětšily příjmové rozdíly?** — Autoři uvádějí růst příjmové nerovnosti při konsolidaci. Výdajové škrty rozdíly zpravidla zvětšovaly, zvýšení daní je obvykle zmenšovalo. Po bankovních krizích byly odhadované dopady větší. Krize ovlivňují zároveň příjmy i volbu politiky. Celostátní odhady neurčí vyjednávací sílu konkrétního zaměstnavatele ani záměr přimět pracovníky k poslušnosti.
+
+2. **Může i menší rozpočet chránit nízké příjmy?** — Woo a spoluautoři označují nezaměstnanost za jednu z cest k větší nerovnosti. Podle výsledků mohou progresivní daně a cílené transfery při celkovém snižování výdajů část škod vyrovnat. Studie srovnává balíky opatření. Neprokazuje, že zamýšlenou pomoc dostane každá domácnost s nárokem ani že ochrana příjmu obnoví vyjednávací sílu.
+
+**Sources · Prameny**
+
+1. Luca Agnello and Ricardo M. Sousa (2014). [How Does Fiscal Consolidation Impact on Income Inequality?](<https://ideas.repec.org/a/bla/revinw/v60y2014i4p702-726.html>) · Review of Income and Wealth · IDEAS/RePEc. Review of Income and Wealth 60(4), 2014, pp. 702–726. Abstract on a panel of 18 industrialized countries from 1978 to 2009. · Review of Income and Wealth 60(4), 2014, s. 702–726. Abstrakt o panelu 18 průmyslových zemí za léta 1978 až 2009. · [Evidence · Doklady](http://localhost:3000/#archive/evidence-austerity-inequality)
+
+2. Jaejoon Woo, Elva Bova, Tidiane Kinda and Y. Sophia Zhang (2017). [Distributional Consequences of Fiscal Adjustments: What Do the Data Say?](<https://link.springer.com/article/10.1057/s41308-016-0021-1>) · IMF Economic Review · Springer Nature. IMF Economic Review 65(2), 2017, pp. 273–307. Abstract on a panel of 17 OECD countries and selected cases. · IMF Economic Review 65(2), 2017, s. 273–307. Abstrakt o panelu 17 zemí OECD a vybraných případech. · [Evidence · Doklady](http://localhost:3000/#archive/contrast-austerity-inequality)
+
+[Audit](http://localhost:3000/#claims/review/austerity-inequality) · [Debate · Debata](http://localhost:3000/#claims/austerity-inequality) · [Full reading · Celý rozbor](http://localhost:3000/#read/austerity-inequality) · [Index · Rejstřík](#index)
+
+<a id="audit-marx-history"></a>
+
+## Can a crop failure undo land reform?
+
+**1 + 1 = 2/4** · Important qualification · Důležitá výhrada · Indirect evidence · Nepřímé důkazy
+
+*Wage labor requires dispossession*
+
+**The objection** — Even an honest initial division can leave households more vulnerable if customary access becomes a plot that a creditor can seize. A shared crop failure may force many families to sell at once.
+
+**What the earlier reading missed** — The enclosure evidence covers yields and distribution at reorganization. The restitution argument asks who lost land then, leaving open how new rules redistribute it in a later crisis.
+
+> **What would help decide?** Compare neighboring villages hit by the same bad harvest under different rights to mortgage land. Follow credit access, consumption and land concentration through recovery.
+
+**Earlier evidence**
+
+1. **What did the Hawaii apology leave open?** — Congress described the cession of crown, government and public lands without Native Hawaiian consent or compensation. It apologized for American involvement in the overthrow and expressly disclaimed a settlement of claims against the United States. The recital records what Congress acknowledged a century after the overthrow. It neither identifies the rightful holder of each parcel nor sets compensation. The later Supreme Court ruling addresses the legal reach of the resolution.
+
+### Může neúroda zvrátit pozemkovou reformu?
+
+*Námezdní práce se neobejde bez vyvlastnění*
+
+**Námitka** — I poctivé počáteční rozdělení může domácnosti ohrozit, když se zvykové právo užívání změní v parcelu, kterou může zabavit věřitel. Při plošné neúrodě musí mnoho rodin prodávat najednou.
+
+**Co v původním rozboru chybělo** — Výzkum ohrazování sleduje výnosy a rozdělení půdy při změně uspořádání. Úvaha o restitucích se ptá, kdo tehdy přišel o půdu. Jak ji nová pravidla přerozdělí při pozdější krizi, zůstává otevřené.
+
+> **Co by pomohlo rozhodnout?** Po stejné neúrodě porovnejme sousední vesnice s různými pravidly pro zastavení půdy. Až do zotavení sledujme dostupnost úvěru, spotřebu a koncentraci vlastnictví.
+
+**Dosavadní důkazy**
+
+1. **Co havajská omluva ponechala otevřené?** — Kongres popsal postoupení korunní, vládní a veřejné půdy bez souhlasu původních Havajců a bez náhrady. Omluvil se za účast Američanů na svržení království a výslovně vyloučil, že by rezoluce vypořádávala nároky vůči Spojeným státům. Preambule zachycuje, co Kongres uznal sto let po svržení království. Neurčuje oprávněného držitele každé parcely ani výši náhrady. Pozdější rozsudek Nejvyššího soudu se týká právního dosahu rezoluce.
+
+**Sources · Prameny**
+
+1. United States Congress (1993). [Public Law 103-150. Joint Resolution to acknowledge the 100th anniversary of the January 17, 1893 overthrow of the Kingdom of Hawaii, and to offer an apology to Native Hawaiians on behalf of the United States for the overthrow of the Kingdom of Hawaii](<https://www.govinfo.gov/content/pkg/STATUTE-107/pdf/STATUTE-107-Pg1510.pdf>) · United States Statutes at Large · GovInfo. Public Law 103-150, 107 Stat. 1512–1514. Recital concerning 1,800,000 acres, section 1(3) on the overthrow and section 3 on claims. · Public Law 103-150, 107 Stat. 1512–1514. Preambule o 1 800 000 akrech, § 1 odst. 3 o svržení království a § 3 o nárocích. · [Evidence · Doklady](http://localhost:3000/#archive/marx-hawaii-cession)
+
+[Audit](http://localhost:3000/#claims/review/marx-history) · [Debate · Debata](http://localhost:3000/#claims/marx-history) · [Full reading · Celý rozbor](http://localhost:3000/#read/marx-history) · [Index · Rejstřík](#index)
+
+<a id="audit-lenin-retreat"></a>
+
+## Could markets feed the poorest factory workers?
+
+**1 + 1 = 2/4** · Important qualification · Důležitá výhrada · Indirect evidence · Nepřímé důkazy
+
+*Civil war left Lenin no choice*
+
+**The objection** — The urgent constraint was getting food to workers with worthless wages. Traders could supply half the grain and still leave a factory unable to feed its poorest shift.
+
+**What the earlier reading missed** — The sack example explains a grower’s incentive and Lenin’s figures distinguish suppliers. Neither follows the bread into households with different purchasing power.
+
+> **What would help decide?** Compare days without food among low-paid workers with similar access to trains but different ration coverage. Check how much grain a fixed levy could have supported at the same time.
+
+**Earlier evidence**
+
+1. **How far did incomes recover under the New Economic Policy?** — Markevich and Harrison reconstruct net national income per person at 1913 market prices including military services. The low point in 1921 was followed by rapid recovery, still short of the prewar benchmark in 1927/28. Selected calendar and economic years from the same reconstruction. War damage, disarmament, harvests and reform all changed, so the rebound cannot be assigned to one measure.
+
+### Dokázaly trhy uživit nejchudší dělníky?
+
+*Občanská válka nedala Leninovi na výběr*
+
+**Námitka** — Naléhavým úkolem bylo dostat jídlo k dělníkům, jejichž mzdy ztratily hodnotu. Obchodníci mohli dodat polovinu obilí, a přesto nemuselo zbýt na nejchudší dělníky v továrně.
+
+**Co v původním rozboru chybělo** — Příklad s pytli vysvětluje motivaci zemědělců a Leninova čísla rozlišují dodavatele. Ani jeden zdroj nesleduje, jak se chléb dostal do domácností s různou kupní silou.
+
+> **Co by pomohlo rozhodnout?** Porovnejme počet dnů bez jídla u špatně placených dělníků se stejně dostupnou železnicí, ale různým přístupem k přídělům. Kolik obilí by tehdy vynesla předem stanovená dávka v naturáliích?
+
+**Dosavadní důkazy**
+
+1. **Nakolik se za nové ekonomické politiky obnovily příjmy?** — Markevich a Harrison rekonstruují čistý národní důchod na obyvatele v tržních cenách roku 1913 včetně vojenských služeb. Po propadu na dno v roce 1921 přišlo rychlé oživení, které ještě v roce 1927/28 nedosáhlo předválečné úrovně. Vybrané kalendářní a hospodářské roky z téže rekonstrukce. Souběžně se měnily následky války, rozsah demobilizace, úroda i hospodářská pravidla. Oživení nelze připsat jedinému opatření.
+
+**Sources · Prameny**
+
+1. Andrei Markevich and Mark Harrison (2011). [Great War, Civil War, and Recovery: Russia’s National Income, 1913 to 1928](<https://warwick.ac.uk/fac/soc/economics/staff/mharrison/public/jeh2011_postprint.pdf>) · Journal of Economic History 71(3), 672–703 · University of Warwick manuscript. Journal of Economic History 71(3), authors’ manuscript, Table 6, Soviet interwar territory, percent column A. · Journal of Economic History 71(3), rukopis autorů, tabulka 6, území meziválečného SSSR, procentní sloupec A. · [Evidence · Doklady](http://localhost:3000/#archive/war-income-path)
+
+[Audit](http://localhost:3000/#claims/review/lenin-retreat) · [Debate · Debata](http://localhost:3000/#claims/lenin-retreat) · [Full reading · Celý rozbor](http://localhost:3000/#read/lenin-retreat) · [Index · Rejstřík](#index)
+
+<a id="audit-real-socialism"></a>
+
+## Who speaks for workers outside the factory?
+
+**1 + 1 = 2/4** · Important qualification · Důležitá výhrada · Indirect evidence · Nepřímé důkazy
+
+*State ownership alone falls short of socialism*
+
+**The objection** — Workers in one factory can defend their jobs by shifting costs to everyone else. Socialist control might therefore require consumers and workers elsewhere to share investment decisions.
+
+**What the earlier reading missed** — The reading separates control from inheritance and asks who can remove a director. Recall by one workforce leaves open the standing of people who lose access to a scarce input.
+
+> **What would help decide?** Give two elected councils incompatible claims on one machine. Specify who can override the allocation and whether losing users can finance a replacement outside the federation.
+
+**Earlier evidence**
+
+1. **Two classes of property under Stalin** — After the decrees of 4 June 1947 the average sentence for theft of socialist property rose from 3.2 to 8.7 years. For personal property it rose from 1.3 to 6.2 years. These are average sentences imposed. Changes in prosecutions can change which cases enter the average. The figures do not measure time served or worker control.
+
+### Kdo zastupuje pracovníky mimo podnik?
+
+*Samotné státní vlastnictví k socialismu nestačí*
+
+**Námitka** — Dělníci jedné továrny mohou chránit svá místa přenesením nákladů na ostatní. Socialistická kontrola by proto mohla vyžadovat, aby o investicích spolurozhodovali i spotřebitelé a zaměstnanci jiných podniků.
+
+**Co v původním rozboru chybělo** — Rozbor odděluje rozhodovací pravomoc od dědictví a ptá se, kdo může ředitele odvolat. Možnost odvolání zaměstnanci jediného závodu neřeší hlas těch, kdo přijdou o přístup ke vzácnému vstupu.
+
+> **Co by pomohlo rozhodnout?** Dvě volené rady si nárokují týž stroj. Určeme, kdo může rozhodnutí o přídělu změnit a zda neúspěšní zájemci mohou financovat náhradní stroj mimo svaz.
+
+**Dosavadní důkazy**
+
+1. **Dvě kategorie majetku za Stalina** — Po výnosech ze 4. června 1947 vzrostl průměrný trest za krádež socialistického majetku ze 3,2 na 8,7 roku. U osobního majetku vzrostl z 1,3 na 6,2 roku. Jde o průměrné uložené tresty. Změny ve stíhání mohou ovlivnit skladbu případů. Čísla neměří skutečnou dobu ve vězení ani míru dělnické kontroly.
+
+**Sources · Prameny**
+
+1. Yoram Gorlizki (2016). [Theft under Stalin: a property rights analysis](<https://pure.manchester.ac.uk/ws/files/25976103/POST-PEER-REVIEW-NON-PUBLISHERS.PDF>) · Economic History Review 69(1), 288–313 · University of Manchester, accepted manuscript. Accepted manuscript, p. 21, note 75. January 1946–June 1947 versus July 1947–December 1952. · Přijatý rukopis, s. 21, poznámka 75. Leden 1946 až červen 1947 oproti červenci 1947 až prosinci 1952. · [Evidence · Doklady](http://localhost:3000/#archive/evidence-real-socialism)
+
+[Audit](http://localhost:3000/#claims/review/real-socialism) · [Debate · Debata](http://localhost:3000/#claims/real-socialism) · [Full reading · Celý rozbor](http://localhost:3000/#read/real-socialism) · [Index · Rejstřík](#index)
+
+<a id="audit-cuba-health"></a>
+
+## What protection does universal care buy?
+
+**1 + 1 = 2/4** · Important qualification · Důležitá výhrada · Indirect evidence · Nepřímé důkazy
+
+*Cuba’s health record vindicates socialism*
+
+**The objection** — Universal care can buy insurance against losing access when a family loses income. A national infant mortality series might barely move even if that protection improves sharply.
+
+**What the earlier reading missed** — The reading compares survival trends and training within clinics. Patients already diagnosed with hypertension reveal little about who missed diagnosis when work or transport failed.
+
+> **What would help decide?** Follow comparable households through income shocks and record missed diagnoses, treatment gaps and travel costs. Include patients who never reached a clinic in either system.
+
+**Earlier evidence**
+
+1. **Blood pressure control in Cuban family practices** — In repeated patient surveys, blood pressure control improved in the group whose providers received workshops alone. The usual care group showed little change. The intervention went to areas with worse initial control. All participants were treated within one health system, so the comparison cannot identify the effect of public ownership.
+
+### Před čím chrání všeobecná zdravotní péče?
+
+*Zdravotní výsledky Kuby potvrzují úspěch socialismu*
+
+**Námitka** — Všeobecná péče může rodinu chránit před ztrátou přístupu k lékaři při propadu příjmů. Celostátní kojenecká úmrtnost se přitom nemusí téměř změnit, i když se tato ochrana výrazně zlepší.
+
+**Co v původním rozboru chybělo** — Rozbor srovnává vývoj úmrtnosti i vzdělávání personálu ordinací. Z údajů o lidech s již zjištěným vysokým tlakem se mnoho nedozvíme o těch, kteří kvůli ztrátě práce či dopravy na vyšetření nedorazili.
+
+> **Co by pomohlo rozhodnout?** Sledujme srovnatelné domácnosti při výpadku příjmů a zjišťujme nezachycená onemocnění, přerušení léčby i jízdné. V obou systémech zahrňme i lidi, kteří se do ordinace vůbec nedostali.
+
+**Dosavadní důkazy**
+
+1. **Úspěšnost léčby vysokého tlaku v kubánských ordinacích** — V opakovaných šetřeních se zlepšily výsledky ve skupině, kde školením prošli pouze zdravotníci. Při běžné péči se výsledky téměř nezměnily. Do programu byly vybrány oblasti s horšími výchozími výsledky. Všichni účastníci patřili do téže zdravotní soustavy, takže z porovnání nezjistíme vliv veřejného vlastnictví.
+
+**Sources · Prameny**
+
+1. Esteban Londoño Agudelo et al. (2023). [Effectiveness of a provider and patient-focused intervention to improve hypertension management and control in the primary health care setting in Cuba: a controlled before-after study](<https://pmc.ncbi.nlm.nih.gov/articles/PMC9840256/>) · BMC Primary Care 24, 10. BMC Primary Care 24, 10. Figure 1 and Table 2, Cárdenas and Santiago, 2012–14. · BMC Primary Care 24, článek 10. Obrázek 1 a tabulka 2, Cárdenas a Santiago v letech 2012 až 2014. · [Evidence · Doklady](http://localhost:3000/#archive/evidence-cuba-health)
+
+[Audit](http://localhost:3000/#claims/review/cuba-health) · [Debate · Debata](http://localhost:3000/#claims/cuba-health) · [Full reading · Celý rozbor](http://localhost:3000/#read/cuba-health) · [Index · Rejstřík](#index)
+
+<a id="audit-lange-prices"></a>
+
+## Would a deposit make planners tell the truth?
+
+**1 + 1 = 2/4** · Important qualification · Důležitá výhrada · Indirect evidence · Nepřímé důkazy
+
+*A planning board can copy market prices*
+
+**The objection** — A public exchange could let workshops submit conditional bids for bundles and require a deposit when they reserve scarce parts. Managers would bear a cost for exaggerating demand even without private ownership.
+
+**What the earlier reading missed** — The repair shops illustrate how the size of a price adjustment affects convergence. Honest reports enter the example by assumption, so the example cannot assess a rule designed to elicit them.
+
+> **What would help decide?** Repeat the exercise with complementary parts, uncertain orders and deposits charged to a binding budget. Count idle stocks, unfinished repairs and attempts to shift losses to the next budget.
+
+**Earlier evidence**
+
+1. **Can decentralized prices move away from equilibrium?** — The experimenters report prices spiraling outward from interior equilibrium and links between excess demand in one market and price changes in another. A decentralized trading rule can leave a well-defined equilibrium unstable. The laboratory setting was chosen to challenge convergence. It gives no frequency of instability in ordinary markets and does not directly test Lange’s planning board or the two workshops in our example.
+
+### Přiměla by záloha plánovače k pravdivým hlášením?
+
+*Plánovací úřad může napodobit tržní ceny*
+
+**Námitka** — Veřejná burza by mohla přijímat podmíněné nabídky dílen na celé sady dílů a při rezervaci vybírat zálohu. I bez soukromého vlastnictví by vedoucí za nadsazenou poptávku něco zaplatili.
+
+**Co v původním rozboru chybělo** — Opravny ukazují, jak velikost cenového kroku ovlivňuje přibližování k rovnováze. Příklad předpokládá pravdivá hlášení, a tak nelze posoudit pravidlo, které má k pravdivosti motivovat.
+
+> **Co by pomohlo rozhodnout?** Zopakujme pokus se vzájemně se doplňujícími díly, nejistými zakázkami a zálohami hrazenými z pevného rozpočtu. Spočítejme ležící zásoby, nedokončené opravy a pokusy převést ztráty do dalšího rozpočtu.
+
+**Dosavadní důkazy**
+
+1. **Mohou se ceny na decentralizovaném trhu vzdalovat rovnováze?** — Výzkumníci zaznamenali ceny, které se po spirále vzdalovaly od vnitřní rovnováhy, i vazby mezi převisem poptávky na jednom trhu a změnami cen na druhém. Při decentralizovaném obchodování může i přesně určená rovnováha zůstat nestabilní. Laboratorní prostředí bylo zvoleno tak, aby přibližování k rovnováze ztížilo. Výsledky neudávají četnost nestability na běžných trzích a přímo netestují Langeho plánovací úřad ani dvě opravny v našem příkladu.
+
+**Sources · Prameny**
+
+1. Benjamin J. Gillen, Masayoshi Hirota, Ming Hsu, Charles R. Plott and Brian W. Rogers (2021). [Divergence and convergence in Scarf cycle environments: experiments and predictability in the dynamics of general equilibrium systems](<https://link.springer.com/article/10.1007/s00199-020-01265-1>) · Economic Theory · Springer Nature. Gillen and colleagues, Economic Theory 71, pp. 1033–1084. Abstract on continuous double auctions in environments based on Scarf and Hirota. · Gillen a kolektiv, Economic Theory 71, s. 1033–1084. Abstrakt o průběžných oboustranných aukcích v prostředích podle Scarfa a Hiroty. · [Evidence · Doklady](http://localhost:3000/#archive/lange-price-spirals)
+
+[Audit](http://localhost:3000/#claims/review/lange-prices) · [Debate · Debata](http://localhost:3000/#claims/lange-prices) · [Full reading · Celý rozbor](http://localhost:3000/#read/lange-prices) · [Index · Rejstřík](#index)
+
+<a id="audit-tito-enterprises"></a>
+
+## Can worker control insure jobs?
+
+**1 + 1 = 2/4** · Important qualification · Důležitá výhrada · Indirect evidence · Nepřímé důkazy
+
+*Workers can govern firms without outside owners*
+
+**The objection** — Worker control can act as insurance. Members might accept lower pay or shorter hours to keep jobs through a slump when households cannot buy comparable insurance elsewhere.
+
+**What the earlier reading missed** — The membership example explains reluctance to hire and the Yugoslav evidence tests firm behavior. The value of stability to households and the cost to applicants remain hard to see together.
+
+> **What would help decide?** After a similar demand shock compare hours, household earnings and job loss for members and outsiders. Include entry rates and the cost of any subsidized loans.
+
+**Earlier evidence**
+
+1. **Did Yugoslav firms cut jobs when their products fetched more?** — A model with management, workers and public authorities suggests firms cared about both wages and jobs. A direct test found no statistically significant employment response to output price changes, challenging the prediction of falling employment as prices rose. A noisy estimate is compatible with several responses. The firms operated under social ownership and political constraints that a voluntary cooperative need not share.
+
+### Může samospráva zaměstnanců ochránit pracovní místa?
+
+*Pracovníci mohou řídit podniky bez vnějších vlastníků*
+
+**Námitka** — Dělnická samospráva může sloužit jako pojištění. Členové mohou přijmout nižší odměnu či kratší úvazek, aby za propadu udrželi místa, pokud domácnosti jinde podobné pojištění neseženou.
+
+**Co v původním rozboru chybělo** — Příklad s členstvím vysvětluje neochotu nabírat a jugoslávské údaje zkoumají chování podniků. Hodnotu stability pro domácnosti a náklady pro uchazeče však těžko vyčteme současně.
+
+> **Co by pomohlo rozhodnout?** Po podobném poptávkovém šoku porovnejme hodiny, výdělky domácností a ztráty míst u členů i nečlenů. Započtěme přístup k členství a cenu případných zvýhodněných úvěrů.
+
+**Dosavadní důkazy**
+
+1. **Rušily jugoslávské podniky místa, když jejich výrobky zdražily?** — Model zahrnující vedení, pracovníky a úřady naznačuje, že podnikům záleželo na mzdách i pracovních místech. Přímý test nezjistil statisticky významnou reakci zaměstnanosti na změny cen výrobků. Tím zpochybnil předpověď, že při růstu cen bude zaměstnanost klesat. Nepřesný odhad připouští několik různých reakcí. Podniky fungovaly ve společenském vlastnictví a pod politickými omezeními, která se na dobrovolné družstvo nemusejí vztahovat.
+
+**Sources · Prameny**
+
+1. Janez Prašnikar, Jan Svejnar, Dubravko Mihaljek and Vesna Prašnikar (1994). [Behavior of Participatory Firms in Yugoslavia: Lessons for Transforming Economies](<https://ideas.repec.org/a/tpr/restat/v76y1994i4p728-41.html>) · Review of Economics and Statistics 76(4), 728–741 · IDEAS. Review of Economics and Statistics 76(4), pp. 728–741, abstract on enterprise data from the 1970s and 1980s. · Review of Economics and Statistics 76(4), s. 728–741, abstrakt k podnikovým údajům ze sedmdesátých a osmdesátých let. · [Evidence · Doklady](http://localhost:3000/#archive/yugoslav-firm-behavior)
+
+[Audit](http://localhost:3000/#claims/review/tito-enterprises) · [Debate · Debata](http://localhost:3000/#claims/tito-enterprises) · [Full reading · Celý rozbor](http://localhost:3000/#read/tito-enterprises) · [Index · Rejstřík](#index)
+
+<a id="audit-prague-reform"></a>
+
+## Could Czech councils stand up to ministries?
+
+**1 + 1 = 2/4** · Important qualification · Důležitá výhrada · Indirect evidence · Nepřímé důkazy
+
+*The Prague Spring offered a route to market socialism*
+
+**The objection** — Councils could curb ministerial patronage by contesting appointments and transfers. Such control could matter even while many prices remained regulated.
+
+**What the earlier reading missed** — The account separates Šik’s proposals from implementation and explains the short window for observation. Formal powers alone reveal little about who won a contested decision.
+
+> **What would help decide?** Match council minutes to ministerial correspondence, appointments and actual funding decisions. Look for reversals that survived political pressure and compare similar plants without councils.
+
+**Earlier evidence**
+
+1. **Fixed prices during Šik’s reform** — Nikodym reports that 87% of retail prices and over 94% of wholesale prices remained fixed. Enterprises could choose among several pricing regimes. The shares describe the reach of a rule. They measure neither the value of goods sold at these prices nor the performance of a fully implemented reform.
+
+### Dokázaly se podnikové rady postavit ministerstvům?
+
+*Pražské jaro otevřelo cestu k tržnímu socialismu*
+
+**Námitka** — Podnikové rady mohly omezit ministerský klientelismus tím, že by zpochybnily jmenování ředitelů a převody prostředků. Taková kontrola mohla mít význam i při regulaci řady cen.
+
+**Co v původním rozboru chybělo** — Výklad odlišuje Šikovy návrhy od praxe a vysvětluje krátké období, které lze sledovat. Formální pravomoci málo vypovídají o tom, kdo prosadil své při skutečném sporu.
+
+> **Co by pomohlo rozhodnout?** Spojme zápisy rad s korespondencí ministerstev, jmenováním ředitelů a skutečným přidělením peněz. Hledejme změny, které odolaly politickému tlaku, a porovnejme je s podobnými závody bez rad.
+
+**Dosavadní důkazy**
+
+1. **Pevné ceny během Šikovy reformy** — Podle Nikodyma zůstalo pevných 87 % maloobchodních a přes 94 % velkoobchodních cen. Podniky přitom mohly volit z více cenových režimů. Podíly udávají rozsah cenového režimu. Neměří hodnotu zboží prodaného za tyto ceny ani výkon hospodářství po případném dokončení reformy.
+
+**Sources · Prameny**
+
+1. Tomáš Nikodym (2013). [The failure of the Šik’s reform in Czechoslovakia in the 1960s](<https://cep.slu.cz/pdfs/cep/2013/01/05.pdf>) · Central European Papers 1(1). Page 47, paragraph ending at footnote 36 · Strana 47, odstavec s odkazem na poznámku 36 · [Evidence · Doklady](http://localhost:3000/#archive/evidence-prague-reform)
+
+[Audit](http://localhost:3000/#claims/review/prague-reform) · [Debate · Debata](http://localhost:3000/#claims/prague-reform) · [Full reading · Celý rozbor](http://localhost:3000/#read/prague-reform) · [Index · Rejstřík](#index)
+
+<a id="audit-warlords"></a>
+
+## Can competing police firms serve the same landlords?
+
+**1 + 1 = 2/4** · Important qualification · Důležitá výhrada · Indirect evidence · Nepřímé důkazy
+
+*Private protection can turn into territorial rule*
+
+**The objection** — Landlords could buy a perfectly competitive policing service that keeps tenants from organizing. A change of contractor would leave that power intact.
+
+**What the earlier reading missed** — The port example recognizes that workers lack the owner’s say. Medellín shows how rival centers of force can coexist, but tells us little about an appeal against the paying client.
+
+> **What would help decide?** Follow tenants who challenged a search ordered by the landlord. Could they secure an independent hearing, stay in their homes and collect damages against the client’s wishes?
+
+**Earlier evidence**
+
+1. **Why do gangs settle local disputes?** — A border change moved some blocks closer to state security services. Over time, gangs governed more in those blocks, especially where drug revenues were at stake. Interviewed leaders described maintaining order as a way to protect those revenues. A service can benefit residents and help an armed group protect its rents. The comparison concerns gangs operating alongside a state and leaves the behavior of competing contractual patrols open.
+
+### Mohou si bezpečnostní firmy konkurovat ve službách stejných pronajímatelů?
+
+*Soukromá ochrana může přerůst v územní nadvládu*
+
+**Námitka** — Majitelé domů si mohou na konkurenčním trhu objednat ostrahu, která bude nájemníkům bránit ve sdružování. Výměna firmy by na této moci nic nezměnila.
+
+**Co v původním rozboru chybělo** — Příklad přístavu ukazuje, že dělníci nemají stejné slovo jako vlastník. V Medellínu vedle sebe působí různé ozbrojené složky, o možnosti domoci se práva proti platícímu klientovi však víme málo.
+
+> **Co by pomohlo rozhodnout?** Sledujte nájemníky, kteří napadli prohlídku nařízenou majitelem domu. Mohli se i přes jeho odpor obrátit na nezávislý soud, zůstat v bytě a vymoci si odškodnění?
+
+**Dosavadní důkazy**
+
+1. **Proč gangy řeší místní spory?** — Hraniční změna posunula některé bloky blíže ke státním bezpečnostním službám. Postupem času gangy vládly více v těchto blocích, zejména tam, kde byly v sázce příjmy z drog. Dotazovaní lídři popsali udržování pořádku jako způsob, jak tyto příjmy chránit. Služba může být přínosem pro obyvatele a pomoci ozbrojené skupině chránit její nájemné. Srovnání se týká gangů působících po boku státu a ponechává otevřené chování konkurenčních smluvních hlídek.
+
+**Sources · Prameny**
+
+1. Christopher Blattman, Gustavo Duncan, Benjamin Lessing and Santiago Tobón (2025). [Gang Rule: Understanding and Countering Criminal Governance](<https://ideas.repec.org/a/oup/restud/v92y2025i3p1497-1531..html>). Gang Rule, Review of Economic Studies 92(3), pp. 1497–1531. Abstract on the change in administrative borders in Medellín. · Gang Rule, Review of Economic Studies 92(3), s. (přezkum ekonomických studií 92(3), s.) 1497–1531. Abstrakt ke změně administrativních hranic v Medellínu. · [Evidence · Doklady](http://localhost:3000/#archive/medellin-governance)
+
+[Audit](http://localhost:3000/#claims/review/warlords) · [Debate · Debata](http://localhost:3000/#claims/warlords) · [Full reading · Celý rozbor](http://localhost:3000/#read/warlords) · [Index · Rejstřík](#index)
+
+<a id="audit-swedish-funds"></a>
+
+## Can a minority fund win without a vote?
+
+**1 + 1 = 2/4** · Important qualification · Důležitá výhrada · Indirect evidence · Nepřímé důkazy
+
+*Worker funds can shift power in large companies*
+
+**The objection** — A minority labor fund can organize a pivotal coalition. Managers might make concessions in advance, leaving little trace in recorded votes.
+
+**What the earlier reading missed** — The market share and voting limits bound formal ownership. Acknowledging a possible swing vote leaves its actual use and indirect effects unresolved.
+
+> **What would help decide?** Reconstruct coalitions in contested takeovers from correspondence and minutes. Look for changes in terms before votes where a fund could tip the balance, compared with similar bids where it could not.
+
+**Earlier evidence**
+
+1. **What Sweden’s five funds owned** — Together the funds held 2.6% of Stockholm’s stock exchange value. Engineering accounted for 35% of their listed portfolio against 28% for the exchange. The chart compares portfolio weights. A 35% weight in engineering tells us nothing directly about the funds’ voting share at an engineering firm.
+
+### Může menšinový fond prosadit svou bez hlasování?
+
+*Zaměstnanecké fondy mohou změnit poměr sil ve velkých firmách*
+
+**Námitka** — I menšinový zaměstnanecký fond může sestavit rozhodující koalici. Vedení může ustoupit předem, takže se vliv v záznamech o hlasování téměř neprojeví.
+
+**Co v původním rozboru chybělo** — Podíl na trhu a limity hlasů vymezují formální vlastnictví. Připouštíme možnost rozhodujícího hlasu, ale jeho využití a nepřímý vliv zůstávají neprozkoumané.
+
+> **Co by pomohlo rozhodnout?** Z korespondence a zápisů rekonstruujme koalice při sporných převzetích. Porovnejme předhlasovací změny podmínek u podobných nabídek podle toho, zda fond mohl zvrátit výsledek.
+
+**Dosavadní důkazy**
+
+1. **Co vlastnilo pět švédských fondů** — Fondy dohromady vlastnily 2,6 % hodnoty stockholmské burzy. Strojírenství tvořilo 35 % jejich portfolia kótovaných akcií a 28 % celé burzy. Graf porovnává váhy v portfoliích. Z podílu strojírenství ve výši 35 % přímo nevyčteme, kolik hlasů měly fondy v konkrétní strojírně.
+
+**Sources · Prameny**
+
+1. Rikard Westerberg (2022). [From Marxist Venture to Venture Capitalists: The Swedish Wage-Earner Funds and the Market Turn, 1983–1994](<https://www.cambridge.org/core/services/aop-cambridge-core/content/view/A3EA6060B9A66F27C32D1CEDC065CC04/S1467222722000234a.pdf/div-class-title-from-marxist-venture-to-venture-capitalists-the-swedish-wage-earner-funds-and-the-market-turn-1983-1994-div.pdf>) · Enterprise & Society 24(4), 1014–1037 · online first. Page 1024 and table 2, 31 December 1991 · Strana 1024 a tabulka 2, 31. prosince 1991 · [Evidence · Doklady](http://localhost:3000/#archive/evidence-swedish-funds)
+
+[Audit](http://localhost:3000/#claims/review/swedish-funds) · [Debate · Debata](http://localhost:3000/#claims/swedish-funds) · [Full reading · Celý rozbor](http://localhost:3000/#read/swedish-funds) · [Index · Rejstřík](#index)
+
+<a id="audit-atlantic-slavery"></a>
+
+## How quickly could free labor have supplied cotton?
+
+**1 + 1 = 2/4** · Important qualification · Důležitá výhrada · Indirect evidence · Nepřímé důkazy
+
+*Britain’s industrial revolution depended on slavery*
+
+**The objection** — An input with a small share of total income can be a bottleneck. A shortage of suitable raw cotton during the first wave of mechanization could have delayed learning and investment in related trades.
+
+**What the earlier reading missed** — The evidence on wealth and substitution shows real links and possible alternatives. It leaves the time needed to arrange credit, transport and a reliable supply of the right fiber uncertain.
+
+> **What would help decide?** Match mill requirements to the costs and expansion rates of suppliers using free labor. When studying interruptions, separate cotton scarcity from wartime disruption to finance and shipping.
+
+**Earlier evidence**
+
+1. **Where did British industry turn as Caribbean trade shifted?** — Parron traces changing trade routes as British industrial demand expanded. Cuban sugar exports rose from 16,000 tons in 1790 to 500,000 in 1850 as slavery expanded beyond the British West Indies. These are Cuban exports to all destinations. They cannot establish how much British growth required slave labor.
+
+2. **Was sugar unusually important to other British industries?** — Including the British Caribbean in the domestic economy, Eltis and Engerman find no exceptionally large contribution from sugar cultivation or slave trading by value added or links to other industries. Industry shares cannot reveal what would happen to a town whose only source of new finance disappeared.
+
+### Jak rychle mohli bavlnu dodat svobodní pracovníci?
+
+*Britská průmyslová revoluce závisela na otroctví*
+
+**Námitka** — I vstup s malým podílem na celkovém důchodu může být úzkým místem. Nedostatek vhodné bavlny v první vlně mechanizace mohl zpozdit získávání zkušeností i investice v návazných oborech.
+
+**Co v původním rozboru chybělo** — Doklady o majetku a zastupitelnosti ukazují skutečné vazby i možné alternativy. Není jasné, jak dlouho by trvalo zajistit úvěr, přepravu a spolehlivý přísun vhodného vlákna.
+
+> **Co by pomohlo rozhodnout?** Porovnejme požadavky přádelen s náklady a tempem růstu dodavatelů se svobodnou pracovní silou. U výpadků dodávek oddělme nedostatek bavlny od válečného narušení úvěrů a přepravy.
+
+**Dosavadní důkazy**
+
+1. **Kam se britský průmysl obracel, když se měnil obchod v Karibiku?** — Parron sleduje proměny obchodních tras při růstu britské průmyslové poptávky. S rozšiřováním otroctví mimo britský Karibik vzrostl vývoz kubánského cukru z 16 tisíc tun v roce 1790 na 500 tisíc tun v roce 1850. Jde o vývoz Kuby do všech zemí. Nelze z něj určit, nakolik britský růst závisel na otrocké práci.
+
+2. **Měl cukr pro ostatní britská odvětví mimořádný význam?** — Eltis a Engerman počítají britský Karibik do domácí ekonomiky. Podle přidané hodnoty ani vazeb na další odvětví nezjistili mimořádně velký přínos pěstování cukrové třtiny či obchodu s otroky. Z podílů odvětví nevyčteme, co by se stalo s městem, které by přišlo o jediný zdroj nového kapitálu.
+
+**Sources · Prameny**
+
+1. Tâmis Parron (2025). [Bringing Capital Back In: The Industrial Revolution and the Crisis of Slavery in the British Empire](<https://doi.org/10.1017/S0165115325100053>) · Itinerario. Itinerario 49(2), 2025, pp. 316–335, discussion around note 41. · Itinerario 49(2), 2025, s. 316–335, výklad u poznámky 41. · [Evidence · Doklady](http://localhost:3000/#archive/evidence-atlantic-slavery)
+
+2. David Eltis and Stanley L. Engerman (2000). [The Importance of Slavery and the Slave Trade to Industrializing Britain](<https://doi.org/10.1017/S0022050700024670>) · Journal of Economic History. Journal of Economic History 60(1), 2000, pp. 123–144, abstract. · Journal of Economic History 60(1), 2000, s. 123–144, abstrakt. · [Evidence · Doklady](http://localhost:3000/#archive/contrast-atlantic-slavery)
+
+[Audit](http://localhost:3000/#claims/review/atlantic-slavery) · [Debate · Debata](http://localhost:3000/#claims/atlantic-slavery) · [Full reading · Celý rozbor](http://localhost:3000/#read/atlantic-slavery) · [Index · Rejstřík](#index)
+
+<a id="audit-congo-concessions"></a>
+
+## Did buyers reward violence in the Congo?
+
+**1 + 1 = 2/4** · Important qualification · Důležitá výhrada · Indirect evidence · Nepřímé důkazy
+
+*The Congo shows what happens when firms control force*
+
+**The objection** — European buyers could keep a supplier violent by setting demanding terms and accepting cheap rubber without asking how it was collected. Abolishing a territorial privilege might leave the commercial reward for coercion intact.
+
+**What the earlier reading missed** — Casement documents hostages and a commission on turnover. Harms follows falling output as vines ran out, which makes the end of one concession a poor test of whether a different buyer would have changed enforcement.
+
+> **What would help decide?** Match purchase terms and guard records across posts with similar access to vines. Did coercion ease when buyers had to document the supplier’s conduct, even where local officials kept their powers?
+
+**Earlier evidence**
+
+1. **Did old rubber boundaries leave lasting differences?** — A boundary study finds worse schooling, health and wealth inside former concessions. Separate survey and experimental evidence points to less accountable chiefs alongside greater trust and support for sharing. The comparison requires similar underlying conditions near the boundary. It cannot separate commercial ownership from the power to enforce quotas.
+
+2. **Why did compulsory rubber collection break down at Abir?** — Harms traces how depleted areas merged and production fell. He places the breakdown by 1906, before European pressure for reform could fully account for it. Timing at one concession does not establish how much reform campaigns changed enforcement elsewhere.
+
+### Odměňovali odběratelé násilí v Kongu?
+
+*Kongo ukazuje následky soukromé kontroly nad ozbrojenou mocí*
+
+**Námitka** — Evropští odběratelé mohli podporovat násilí přísnými podmínkami a nákupem levného kaučuku bez otázek po jeho původu. Obchodní odměna za donucení mohla přežít zrušení územní výsady.
+
+**Co v původním rozboru chybělo** — Casement dokládá braní rukojmí a provizi z obratu. Harms sleduje pokles produkce při vyčerpání lián, takže ze zániku jedné koncese těžko poznáme, zda by jiný odběratel změnil způsob vymáhání dodávek.
+
+> **Co by pomohlo rozhodnout?** Srovnejme kupní podmínky a záznamy stráží na stanicích s podobnou dostupností lián. Ubylo donucování tam, kde odběratelé museli dokládat postup dodavatele a místní úředníci přitom neztratili pravomoci?
+
+**Dosavadní důkazy**
+
+1. **Přetrvaly rozdíly podél hranic kaučukových koncesí?** — Srovnání podél hranic ukazuje, že na území bývalých koncesí dosahují lidé nižšího vzdělání, mají horší zdraví a méně majetku. Další šetření a pokusy ukazují slabší kontrolu náčelníků, ale i větší důvěru a ochotu dělit se. Srovnání předpokládá obdobné výchozí podmínky v okolí hranice. Neumožňuje oddělit vliv soukromého vlastnictví podniku od pravomoci vymáhat kvóty.
+
+2. **Proč se u společnosti Abir zhroutil povinný sběr kaučuku?** — Harms popisuje, jak se vyčerpané oblasti spojily a produkce klesla. Systém se podle něj rozpadl nejpozději roku 1906, příliš brzy na to, aby k vysvětlení stačil evropský tlak na reformu. Z časového průběhu v jedné koncesi nelze určit, nakolik reformní kampaně ovlivnily vymáhání povinností jinde.
+
+**Sources · Prameny**
+
+1. Sara Lowes and Eduardo Montero (2021). [Concessions, Violence, and Indirect Rule: Evidence from the Congo Free State](<https://ideas.repec.org/a/oup/qjecon/v136y2021i4p2047-2091..html>) · Quarterly Journal of Economics. Quarterly Journal of Economics 136(4), 2021, pp. 2047–2091, abstract. · Quarterly Journal of Economics 136(4), 2021, s. 2047–2091, abstrakt. · [Evidence · Doklady](http://localhost:3000/#archive/evidence-congo-concessions)
+
+2. Robert Harms (1975). [The end of red rubber: a reassessment](<https://doi.org/10.1017/S0021853700014110>) · Journal of African History. Journal of African History 16(1), 1975, pp. 73–88, published extract. · Journal of African History 16(1), 1975, s. 73–88, zveřejněný výňatek. · [Evidence · Doklady](http://localhost:3000/#archive/contrast-congo-concessions)
+
+[Audit](http://localhost:3000/#claims/review/congo-concessions) · [Debate · Debata](http://localhost:3000/#claims/congo-concessions) · [Full reading · Celý rozbor](http://localhost:3000/#read/congo-concessions) · [Index · Rejstřík](#index)
+
+<a id="audit-industrial-wages"></a>
+
+## Did landlords capture industrial wage gains?
+
+**1 + 1 = 2/4** · Important qualification · Důležitá výhrada · Indirect evidence · Nepřímé důkazy
+
+*Industrial growth left workers behind for decades*
+
+**The objection** — Owners can shift the cost of industrial growth onto workers through the rent on crowded housing. A stable national labor share can coexist with a local transfer to property owners.
+
+**What the earlier reading missed** — The family budgets and price indices capture some urban costs. They do not separate the rising cost of adding housing from the extra rent an owner can demand by blocking new homes.
+
+> **What would help decide?** Compare rents for similar rooms after mills hire at the same pace in towns with different access to building land. Check construction costs, crowding and which families moved away.
+
+**Earlier evidence**
+
+1. **How much more could working families buy?** — Feinstein estimates less than a 15% improvement for the average working-class family from the 1780s to the 1850s after adjusting for unemployment, dependants and urban costs. Family purchasing power cannot establish how national income was divided between labor and capital or what happened to any one occupation.
+
+2. **Did workers lose a share of national income?** — Crafts finds that the purchasing power of earnings rose more slowly than productivity. At output prices, wages broadly kept pace and labor’s share changed little. A stable aggregate share can coexist with longer working hours, costly housing and very different gains across households.
+
+### Připadlo zvýšení průmyslových mezd majitelům domů?
+
+*Průmyslový růst po desetiletí míjel dělníky*
+
+**Námitka** — Vlastníci mohou náklady průmyslového růstu přenést na dělníky nájemným za přelidněné byty. I při stálém podílu práce na národním důchodu se mohou v konkrétním městě přesouvat příjmy k majitelům domů.
+
+**Co v původním rozboru chybělo** — Rodinné rozpočty a cenové indexy zachycují část městských nákladů. Neodliší zdražení výstavby od přirážky k nájmu, kterou si může vynutit majitel bránící stavbě dalších domů.
+
+> **Co by pomohlo rozhodnout?** Porovnejte nájmy podobných pokojů ve městech, kde továrny nabíraly stejně rychle, ale pozemky pro stavbu byly různě dostupné. Zohledněte stavební náklady, přelidnění i to, které rodiny odešly.
+
+**Dosavadní důkazy**
+
+1. **O kolik víc si dělnické rodiny mohly koupit?** — Po zohlednění nezaměstnanosti, vyživovaných osob a městských nákladů odhaduje Feinstein zlepšení životní úrovně průměrné dělnické rodiny od osmdesátých let 18. století do padesátých let 19. století na méně než 15 %. Z kupní síly rodin nevyčteme, jak se národní důchod rozdělil mezi práci a kapitál ani jak se vedlo jedné konkrétní profesi.
+
+2. **Přišli pracovníci o část svého podílu na národním důchodu?** — Podle Craftse rostla kupní síla výdělků pomaleji než produktivita. Při přepočtu cenami produkce s ní mzdy zhruba držely krok a podíl práce na důchodu se změnil jen málo. Stálý celkový podíl práce se nevylučuje s delší pracovní dobou, drahým bydlením ani velmi rozdílným vývojem u jednotlivých domácností.
+
+**Sources · Prameny**
+
+1. Charles H. Feinstein (1998). [Pessimism Perpetuated: Real Wages and the Standard of Living in Britain during and after the Industrial Revolution](<https://doi.org/10.1017/S0022050700021100>) · The Journal of Economic History 58(3), 625–658. The Journal of Economic History 58(3), 1998, pp. 625–658. Abstract on adjusted real earnings. · The Journal of Economic History 58(3), 1998, s. 625–658. Abstrakt o upravených reálných výdělcích. · [Evidence · Doklady](http://localhost:3000/#archive/evidence-industrial-wages)
+
+2. Nicholas Crafts (2022). [Slow real wage growth during the Industrial Revolution: productivity paradox or pro-rich growth?](<https://ideas.repec.org/a/oup/oxecpp/v74y2022i1p1-13..html>) · Oxford Economic Papers 74(1), 1–13. Oxford Economic Papers 74(1), 2022, pp. 1–13. Abstract on consumption earnings and product wages. · Oxford Economic Papers 74(1), 2022, s. 1–13. Abstrakt o kupní síle výdělků a mzdách přepočtených cenami produkce. · [Evidence · Doklady](http://localhost:3000/#archive/contrast-industrial-wages)
+
+[Audit](http://localhost:3000/#claims/review/industrial-wages) · [Debate · Debata](http://localhost:3000/#claims/industrial-wages) · [Full reading · Celý rozbor](http://localhost:3000/#read/industrial-wages) · [Index · Rejstřík](#index)
+
+<a id="audit-bengal-famine"></a>
+
+## Did wartime priorities divert rice from villages?
+
+**1 + 1 = 2/4** · Important qualification · Důležitá výhrada · Indirect evidence · Nepřímé důkazy
+
+*Market prices rationed food away from starving Bengalis*
+
+**The objection** — Wartime authorities could protect urban workers vital to production and leave rural laborers to absorb the shortage. A village might lose rice even when transport was available.
+
+**What the earlier reading missed** — The account explains purchasing power and the loss of boats. Ministers’ statements on exports give only indirect evidence about priority deliveries within Bengal.
+
+> **What would help decide?** Match procurement orders and urban ration records to deliveries in nearby villages sharing the same harvest shock. Did a change in priority redirect rice while the route remained open?
+
+**Earlier evidence**
+
+1. **What was in Bengal’s rice stores?** — Bowbrick reexamines the supply comparison between 1941 and 1943. Uncertain opening stocks and errors in crop estimates could change which year had more food available. The critique cannot reconstruct all missing stocks or rule out a collapse in purchasing power among vulnerable occupations.
+
+2. **Was 1943 an agricultural drought?** — Using station data and simulated soil moisture, Mishra and colleagues link five of six major Indian famines to drought. The 1943 famine is the exception. A soil moisture test cannot measure cyclone damage, plant disease, rice inventories or a household’s ability to buy food.
+
+### Odčerpaly válečné priority rýži z vesnic?
+
+*Tržní ceny připravily hladovějící Bengálce o jídlo*
+
+**Námitka** — Válečné úřady mohly chránit městské pracovníky nezbytné pro výrobu a nechat nedostatek dolehnout na venkovské nádeníky. Vesnice mohla přijít o rýži i tam, kde doprava fungovala.
+
+**Co v původním rozboru chybělo** — Rozbor vysvětluje změny kupní síly i ztrátu člunů. Výpovědi ministrů o vývozu vypovídají o přednostních dodávkách uvnitř Bengálska jen nepřímo.
+
+> **Co by pomohlo rozhodnout?** Porovnejte příkazy k výkupu a městské přídělové záznamy s dodávkami do okolních vesnic se srovnatelnou neúrodou. Změnily nové priority směr dodávek rýže, přestože cesta zůstala průjezdná?
+
+**Dosavadní důkazy**
+
+1. **Kolik rýže leželo v bengálských sýpkách?** — Bowbrick znovu zkoumá srovnání let 1941 a 1943. Nejistota o počátečních zásobách a chyby v odhadech sklizně mohou změnit závěr o tom, ve kterém roce bylo více jídla. Kritika nedokáže zpětně zjistit všechny chybějící údaje o zásobách ani vyloučit propad kupní síly u ohrožených profesí.
+
+2. **Byl rok 1943 rokem zemědělského sucha?** — Mishra a kolegové podle dat ze stanic a modelované půdní vlhkosti spojují pět ze šesti velkých indických hladomorů se suchem. Výjimkou je hladomor z roku 1943. Rozbor půdní vlhkosti nezměří škody po cyklonu, choroby rostlin, zásoby rýže ani to, kolik jídla si rodina může koupit.
+
+**Sources · Prameny**
+
+1. Peter Bowbrick (1986). [The causes of famine: A refutation of Professor Sen’s theory](<https://www.bowbrick.org.uk/publications/Bowbrick%201986%20The%20Causes%20of%20Famine%20FP.pdf>) · Food Policy 11(2), 105–124. Food Policy 11(2), 1986, pp. 105–124. See pp. 111–114 on crop forecasts and stock carryover. · Food Policy 11(2), 1986, s. 105–124. Viz s. 111–114 o odhadech sklizně a převodu zásob do dalšího roku. · [Evidence · Doklady](http://localhost:3000/#archive/evidence-bengal-famine)
+
+2. Vimal Mishra et al. (2019). [Drought and Famine in India, 1870–2016](<https://doaj.org/api/articles/8f2d9a984ed14519b6991363533b5f42>) · Geophysical Research Letters 46(4), 2075–2083 · DOAJ. Geophysical Research Letters 46(4), 2019, pp. 2075–2083. Abstract in the DOAJ record. · Geophysical Research Letters 46(4), 2019, s. 2075–2083. Abstrakt v záznamu DOAJ. · [Evidence · Doklady](http://localhost:3000/#archive/contrast-bengal-famine)
+
+[Audit](http://localhost:3000/#claims/review/bengal-famine) · [Debate · Debata](http://localhost:3000/#claims/bengal-famine) · [Full reading · Celý rozbor](http://localhost:3000/#read/bengal-famine) · [Index · Rejstřík](#index)
+
+<a id="audit-unequal-exchange"></a>
+
+## Can exporters gain while workers lose bargaining power?
+
+**1 + 1 = 2/4** · Important qualification · Důležitá výhrada · Indirect evidence · Nepřímé důkazy
+
+*Rich countries live off the South’s underpaid labor*
+
+**The objection** — Exporters and foreign buyers can both gain while workers receive very little. Buyers may threaten to move orders when workers organize to claim a larger share.
+
+**What the earlier reading missed** — The Egyptian export experiment measures producers’ profits. Neither those profits nor the hours embodied in trade tell us how a contract changes hired workers’ bargaining power.
+
+> **What would help decide?** Link orders to payrolls before and after a bargaining reform. Compare wages, safety, hours and displaced jobs where a few buyers dominate and where suppliers can switch buyers.
+
+**Earlier evidence**
+
+1. **How much Southern work serves Northern demand?** — The authors estimate that in 2021 the North imported a net 826 billion hours of Southern labor through goods and services. Paying Northern wages by skill for those hours would cost €16.9 trillion. Later years use projections. The value at Northern wages cannot tell us what workers would earn with more bargaining power.
+
+2. **Did Egyptian rug makers benefit from export orders?** — Randomly offered access to foreign orders raised reported profits by 16–26 percent relative to controls. Producers made fewer units per hour overall but achieved higher quality on an identical task in similar time. Firm profits need not pass through to employees. The experiment compares access with no offer, leaving a bargain with more rival buyers untested.
+
+### Mohou vývozci vydělat, i když pracovníci ztratí vyjednávací sílu?
+
+*Bohaté země žijí z nedostatečně placené práce Jihu*
+
+**Námitka** — Vývozci i zahraniční odběratelé mohou vydělat, zatímco zaměstnancům připadne jen málo. Když se pracovníci spojí a žádají větší podíl, odběratelé mohou pohrozit přesunem zakázek.
+
+**Co v původním rozboru chybělo** — Egyptský vývozní experiment měří zisk výrobců. Ani zisk, ani práce obsažená ve vývozu neříkají, jak zakázka změní vyjednávací sílu zaměstnanců.
+
+> **Co by pomohlo rozhodnout?** Propojme objednávky se mzdovými záznamy před reformou vyjednávání a po ní. Porovnejme mzdy, bezpečnost, hodiny a zaniklá místa tam, kde dominuje pár odběratelů, i tam, kde je možné je změnit.
+
+**Dosavadní důkazy**
+
+1. **Kolik práce na Jihu slouží poptávce Severu?** — Autoři odhadují, že v roce 2021 dovezl Sever prostřednictvím zboží a služeb po odečtení opačného toku 826 miliard hodin práce z Jihu. Zaplatit za ně mzdy běžné na Severu podle kvalifikace by stálo 16,9 bilionu eur. Novější údaje se opírají o dopočty. Z ocenění mzdami na Severu nelze určit, kolik by si lidé vydělali, kdyby měli silnější vyjednávací pozici.
+
+2. **Pomohly vývozní zakázky egyptským výrobcům koberců?** — Výrobci, kterým náhodně připadla nabídka zahraničních zakázek, uváděli o 16 až 26 procent vyšší zisky než kontrolní skupina. Celkově vyráběli za hodinu méně, ale při stejném zadání dosáhli za podobnou dobu vyšší kvality. Vyšší zisk firmy se nemusí projevit v odměnách zaměstnanců. Pokus srovnává skupiny s nabídkou a bez ní. Neověřuje, co by výrobci vyjednali při širší konkurenci odběratelů.
+
+**Sources · Prameny**
+
+1. Jason Hickel, Morena Hanbury Lemos and Felix Barbour (2024). [Unequal exchange of labour in the world economy](<https://www.nature.com/articles/s41467-024-49687-y>) · Nature Communications. Nature Communications 15, 2024, article 6298, figures 3–4 and 6, methods on EXIOBASE. · Nature Communications 15, 2024, článek 6298, grafy 3–4 a 6, metodika práce s databází EXIOBASE. · [Evidence · Doklady](http://localhost:3000/#archive/evidence-unequal-exchange)
+
+2. David Atkin, Amit K. Khandelwal and Adam Osman (2017). [Exporting and Firm Performance: Evidence from a Randomized Experiment](<https://ideas.repec.org/a/oup/qjecon/v132y2017i2p551-615..html>) · Quarterly Journal of Economics. Quarterly Journal of Economics 132(2), 2017, pp. 551–615, abstract and standardized rug test. · Quarterly Journal of Economics 132(2), 2017, s. 551–615, abstrakt a zkouška s jednotným zadáním pro výrobu koberce. · [Evidence · Doklady](http://localhost:3000/#archive/contrast-unequal-exchange)
+
+[Audit](http://localhost:3000/#claims/review/unequal-exchange) · [Debate · Debata](http://localhost:3000/#claims/unequal-exchange) · [Full reading · Celý rozbor](http://localhost:3000/#read/unequal-exchange) · [Index · Rejstřík](#index)
+
+<a id="audit-poverty-counts"></a>
+
+## What does an income poverty line miss?
+
+**1 + 1 = 2/4** · Important qualification · Důležitá výhrada · Indirect evidence · Nepřímé důkazy
+
+*Capitalism created the poverty it claims to have cured*
+
+**The objection** — A family can cross a cash poverty line while losing access to clinics or schooling. Public provision could also account for part of a gain credited to market income.
+
+**What the earlier reading missed** — The reading compares long historical estimates and survey thresholds. Headcounts alone cannot separate market earnings, fiscal transfers and the actual services households receive.
+
+> **What would help decide?** Follow the same households across a service reform. Compare consumption after taxes and fees, treatment received, attendance and time in poverty, varying the value assigned to in-kind benefits.
+
+**Earlier evidence**
+
+1. **Could a historical daily wage support a family?** — Reviewing five regions, Sullivan and Hickel question the claim that 90 percent lived in extreme poverty before the nineteenth century. They report lower wages, shorter stature and higher premature mortality around integration into the capitalist world economy. The urban wage comparison assumes work for 250 days a year to support four people. It cannot recover every household’s actual income or separate market access from colonial seizure.
+
+2. **How much did survey-based poverty fall from 1981 to 2005?** — Combining nearly 700 household surveys with new prices and national poverty lines, Chen and Ravallion estimate a fall from 52 to 25 percent in the developing world. Regional progress varied widely. Both endpoints use the study’s own poverty standard. The estimates cannot identify which changes in markets, public services or technology caused the decline.
+
+### Co nezachytí příjmová hranice chudoby?
+
+*Kapitalismus vytvořil chudobu, jejíž odstranění si připisuje*
+
+**Námitka** — Rodina může překročit peněžní hranici chudoby a současně ztratit přístup k lékaři či škole. Část zlepšení připisovaného tržním příjmům mohou rovněž vysvětlovat veřejné služby.
+
+**Co v původním rozboru chybělo** — Text srovnává dlouhodobé historické odhady a hranice používané v šetřeních. Samotné počty chudých nerozliší pracovní příjmy, přerozdělení a skutečně dostupné služby.
+
+> **Co by pomohlo rozhodnout?** Sledujme stejné domácnosti při změně financování služeb. Porovnejme spotřebu po daních a poplatcích, poskytnutou léčbu, docházku a délku chudoby při různém ocenění nepeněžních plnění.
+
+**Dosavadní důkazy**
+
+1. **Uživila kdysi denní mzda celou rodinu?** — Sullivan a Hickel na základě údajů z pěti regionů zpochybňují tvrzení, že před devatenáctým stoletím žilo 90 procent lidí v extrémní chudobě. V období zapojování do světové kapitalistické ekonomiky uvádějí nižší mzdy, menší tělesnou výšku a vyšší předčasnou úmrtnost. Srovnání městských mezd počítá s tím, že pracovník živí čtyři osoby a má práci 250 dní v roce. Nezjistíme tak skutečný příjem každé domácnosti ani neoddělíme dopad přístupu na trh od koloniálního vyvlastňování.
+
+2. **O kolik klesla chudoba podle průzkumů mezi lety 1981 a 2005?** — Chenová a Ravallion spojili téměř 700 šetření v domácnostech s novými cenovými údaji a národními hranicemi chudoby. V rozvojovém světě odhadují pokles z 52 na 25 procent. Výsledky se mezi regiony značně lišily. Obě hodnoty vycházejí z definice chudoby použité ve studii. Z odhadů nelze určit, které změny trhů, veřejných služeb nebo technologií pokles vyvolaly.
+
+**Sources · Prameny**
+
+1. Dylan Sullivan and Jason Hickel (2023). [Capitalism and extreme poverty: A global analysis of real wages, human height, and mortality since the long 16th century](<https://ideas.repec.org/a/eee/wdevel/v161y2023ics0305750x22002169.html>) · World Development. World Development 161, 2023, article 106026, abstract, conclusions 1–3. · World Development 161, 2023, článek 106026, abstrakt, závěry 1–3. · [Evidence · Doklady](http://localhost:3000/#archive/evidence-poverty-counts)
+
+2. Shaohua Chen and Martin Ravallion (2010). [The Developing World is Poorer than We Thought, But No Less Successful in the Fight Against Poverty](<https://ideas.repec.org/a/oup/qjecon/v125y2010i4p1577-1625..html>) · Quarterly Journal of Economics. Quarterly Journal of Economics 125(4), 2010, pp. 1577–1625, abstract. · Quarterly Journal of Economics 125(4), 2010, s. 1577–1625, abstrakt. · [Evidence · Doklady](http://localhost:3000/#archive/contrast-poverty-counts)
+
+[Audit](http://localhost:3000/#claims/review/poverty-counts) · [Debate · Debata](http://localhost:3000/#claims/poverty-counts) · [Full reading · Celý rozbor](http://localhost:3000/#read/poverty-counts) · [Index · Rejstřík](#index)
+
+<a id="audit-carbon-growth"></a>
+
+## Who gets to emit when carbon is scarce?
+
+**1 + 1 = 2/4** · Important qualification · Důležitá výhrada · Indirect evidence · Nepřímé důkazy
+
+*Capitalism cannot grow within the carbon budget*
+
+**The objection** — A common carbon price can leave luxury emissions intact while poorer households ration heat. A planned phaseout of high-emission luxuries might preserve more essential services within the same budget.
+
+**What the earlier reading missed** — The country comparisons ask whether emissions fall fast enough and discuss liability. They leave the distribution of scarce emissions across uses open.
+
+> **What would help decide?** Compare targeted restrictions with a carbon price rebated to households under the same cumulative cap. Track heating, mobility, imported emissions and substitution across income groups.
+
+**Earlier evidence**
+
+1. **Why did emissions fall in 18 developed economies?** — Renewables displaced fossil fuels and energy use declined, partly because GDP growth slowed. Global fossil and industrial carbon dioxide emissions rose by an average of 2.2% per year. The authors selected economies with falling emissions. The sample cannot show how commonly growth and falling emissions coincide or isolate policy effects from correlations.
+
+2. **How far did green growth fall short of a carbon budget?** — Eleven high-income countries combined growth with lower consumption-based carbon dioxide emissions. Extending those rates implies more than 220 years on average for a 95% cut. Actual rates may change. The authors’ division of the remaining global budget reflects equity assumptions beyond the Paris Agreement’s numerical temperature goals.
+
+### Komu připadnou emise při omezeném uhlíkovém rozpočtu?
+
+*Kapitalismus nemůže růst v mezích uhlíkového rozpočtu*
+
+**Námitka** — Při jednotné ceně uhlíku si bohatí mohou dál dopřávat emisně náročný luxus, zatímco chudší omezují topení. Cílené ukončení luxusní spotřeby s vysokými emisemi by mohlo při stejném limitu zachovat více základních služeb.
+
+**Co v původním rozboru chybělo** — Srovnání zemí zkoumá rychlost poklesu emisí a rozebírá odpovědnost za škody. Otevřené zůstává rozdělení omezeného množství emisí mezi různé účely.
+
+> **Co by pomohlo rozhodnout?** Při stejném souhrnném stropu porovnejme cílená omezení se zpoplatněním emisí, jehož výnos se vrací domácnostem. Podle příjmů sledujme vytápění, mobilitu, emise z dovozu a přesun spotřeby.
+
+**Dosavadní důkazy**
+
+1. **Proč klesly emise v 18 vyspělých ekonomikách?** — Obnovitelné zdroje vytlačovaly fosilní paliva a spotřeba energie klesala, zčásti kvůli pomalejšímu růstu HDP. Celosvětové emise oxidu uhličitého z fosilních paliv a průmyslu rostly průměrně o 2,2 % za rok. Autoři zvolili ekonomiky s klesajícími emisemi. Ze vzorku neurčíme četnost souběhu růstu a poklesu emisí ani z pouhých korelací neodvodíme účinky politik.
+
+2. **O kolik by zelený růst překročil uhlíkový rozpočet?** — Jedenáct vysokopříjmových zemí při růstu ekonomiky snížilo emise oxidu uhličitého spojené se spotřebou. Při stejném tempu by pokles o 95 % trval v průměru přes 220 let. Skutečné tempo se může změnit. Rozdělení zbývajícího světového rozpočtu mezi země vychází z představ autorů o spravedlnosti, které jdou nad rámec číselných teplotních cílů Pařížské dohody.
+
+**Sources · Prameny**
+
+1. Corinne Le Quéré et al. (2019). [Drivers of declining CO2 emissions in 18 developed economies](<https://www.nature.com/articles/s41558-019-0419-7>) · Nature Climate Change 9, 213–217. Nature Climate Change 9, 2019, pp. 213–217. Abstract on emissions trends in 2005–15. · Nature Climate Change 9, 2019, s. 213–217. Abstrakt o vývoji emisí v letech 2005 až 2015. · [Evidence · Doklady](http://localhost:3000/#archive/evidence-carbon-growth)
+
+2. Jefim Vogel and Jason Hickel (2023). [Is green growth happening? An empirical analysis of achieved versus Paris-compliant CO2–GDP decoupling in high-income countries](<https://europepmc.org/article/MED/37673546>) · The Lancet Planetary Health 7(9), e759–e769. The Lancet Planetary Health 7(9), 2023, pp. e759–e769. Abstract, methods and findings for 2013–19. · The Lancet Planetary Health 7(9), 2023, s. e759–e769. Abstrakt, metody a výsledky pro období 2013 až 2019. · [Evidence · Doklady](http://localhost:3000/#archive/contrast-carbon-growth)
+
+[Audit](http://localhost:3000/#claims/review/carbon-growth) · [Debate · Debata](http://localhost:3000/#claims/carbon-growth) · [Full reading · Celý rozbor](http://localhost:3000/#read/carbon-growth) · [Index · Rejstřík](#index)
+
+<a id="audit-care-services"></a>
+
+## Can a nursery place make it easier to quit?
+
+**1 + 1 = 2/4** · Important qualification · Důležitá výhrada · Indirect evidence · Nepřímé důkazy
+
+*Public child care can free women from dependence*
+
+**The objection** — A guaranteed nursery place can let a parent refuse an employer’s terms even if total hours stay unchanged. A place tied to the job may disappear just when the parent wants to leave.
+
+**What the earlier reading missed** — The Norwegian and Quebec studies follow employment and family outcomes. They offer little evidence on keeping a place through a job change or on the terms of a replacement job.
+
+> **What would help decide?** Compare equally priced places with and without a condition of continued employment at one firm. Follow voluntary job changes, pay and interruptions in care.
+
+**Earlier evidence**
+
+1. **Norwegian preschool and later schooling** — Comparing changes across municipalities, the authors estimated gains in education and later employment participation. Girls and children of less educated mothers appeared to benefit most. The comparison relies on similar underlying trends. Results for Norway’s expansion do not guarantee benefits for every child or program.
+
+2. **Quebec’s child care expansion and family well-being** — Use of child care and maternal labor supply rose. Several measures of child and family well-being deteriorated, including aggression and illness among children. Concurrent policy changes and differences in earlier employment trends complicate attribution. The reform did not replace the same type of care in every household.
+
+### Může místo ve školce usnadnit odchod z práce?
+
+*Veřejná péče o děti může ženy zbavit závislosti*
+
+**Námitka** — Jisté místo v jeslích může rodiči umožnit odmítnout podmínky zaměstnavatele i beze změny celkové pracovní doby. O místo vázané na zaměstnání může rodič přijít právě ve chvíli, kdy chce odejít.
+
+**Co v původním rozboru chybělo** — Norské a québecké studie sledují zaměstnanost a situaci rodin. O udržení místa při změně zaměstnavatele nebo o podmínkách v nové práci toho říkají málo.
+
+> **Co by pomohlo rozhodnout?** Porovnejte stejně drahá místa v jeslích podle toho, zda je podmínkou práce pro určitou firmu. Sledujte dobrovolné změny zaměstnání, výdělky a výpadky péče.
+
+**Dosavadní důkazy**
+
+1. **Norská předškolní péče a pozdější vzdělání** — Ze srovnání změn mezi obcemi autoři odhadli příznivý vliv na vzdělání a pozdější zapojení do práce. Nejvíce zřejmě získaly dívky a děti matek s nižším vzděláním. Srovnání předpokládá podobný vývoj bez reformy. Výsledky norského rozšíření péče nezaručují přínos pro každé dítě a každý program.
+
+2. **Rozšíření péče o děti v Québecu a životní pohoda rodin** — Péči využívalo více rodin a vzrostla nabídka práce matek. Zhoršilo se několik ukazatelů životní pohody rodin a dětí včetně agresivity a nemocnosti dětí. Připsat změny reformě ztěžují souběžná opatření a rozdíly v dřívějším vývoji zaměstnanosti. Reforma nenahradila ve všech domácnostech stejný druh péče.
+
+**Sources · Prameny**
+
+1. Tarjei Havnes and Magne Mogstad (2011). [No Child Left Behind: Subsidized Child Care and Children's Long-Run Outcomes](<https://www.aeaweb.org/articles?id=10.1257/pol.3.2.97>) · American Economic Journal: Economic Policy 3(2), 97–129. American Economic Journal: Economic Policy 3(2), 2011, pp. 97–129. Publisher abstract on children’s long-run outcomes. · American Economic Journal: Economic Policy 3(2), 2011, s. 97–129. Abstrakt vydavatele o dlouhodobých výsledcích dětí. · [Evidence · Doklady](http://localhost:3000/#archive/evidence-care-services)
+
+2. Michael Baker, Jonathan Gruber and Kevin Milligan (2008). [Universal Child Care, Maternal Labor Supply, and Family Well-Being](<https://ideas.repec.org/a/ucp/jpolec/v116y2008i4p709-745.html>) · Journal of Political Economy 116(4), 709–745. Journal of Political Economy 116(4), 2008, pp. 709–745. Abstract on maternal labor supply and child outcomes. · Journal of Political Economy 116(4), 2008, s. 709–745. Abstrakt o nabídce práce matek a výsledcích dětí. · [Evidence · Doklady](http://localhost:3000/#archive/contrast-care-services)
+
+[Audit](http://localhost:3000/#claims/review/care-services) · [Debate · Debata](http://localhost:3000/#claims/care-services) · [Full reading · Celý rozbor](http://localhost:3000/#read/care-services) · [Index · Rejstřík](#index)
+
+<a id="audit-hut-tax"></a>
+
+## Who profited as the tax deadline approached?
+
+**1 + 1 = 2/4** · Important qualification · Důležitá výhrada · Indirect evidence · Nepřímé důkazy
+
+*Colonial taxes manufactured a labor market*
+
+**The objection** — When families sold crops to pay a levy, merchants could gain a rush of cheap produce as the deadline approached. The tax could help commercial buyers even where few farmers took plantation jobs.
+
+**What the earlier reading missed** — The Kenyan evidence shows that families with land could sell produce. It leaves the price of selling in a hurry largely out of the account of their alternatives.
+
+> **What would help decide?** Look for a change in the collection date without a change in harvest timing. If a local price discount moves with the deadline and disappears where farmers have credit, the argument gains force.
+
+**Earlier evidence**
+
+1. **Did colonial officials steer people toward particular jobs?** — In 1939 a provincial commissioner refused to cut a head tax from ten shillings to eight and recommended farm work in Uwemba. Earlier district records describe people moving to pay a lower rate. The correspondence shows official pressure. It gives no count of workers who accepted a job solely to pay the tax.
+
+2. **Could a family pay by expanding its own farm?** — Using early Kenyan administrative and labor commission evidence, Lonsdale and Berman trace both sales from household farms and wage work. Land, livestock and access to buyers shaped the response. The records distinguish several ways to raise money without identifying how many workers would have sought wages in the absence of the tax.
+
+### Kdo vydělal na blížící se splatnosti daně?
+
+*Koloniální daně vytvořily trh práce*
+
+**Námitka** — Když rodiny prodávaly úrodu na zaplacení daně, blížící se splatnost mohla obchodníkům přinést záplavu levného zboží. Daň tak mohla pomáhat výkupcům i tam, kde na plantáže nastoupilo málo zemědělců.
+
+**Co v původním rozboru chybělo** — Keňské doklady ukazují, že rodiny s půdou mohly prodávat úrodu. Při posuzování jejich možností ale zůstává stranou, o kolik je připravil spěch s prodejem.
+
+> **Co by pomohlo rozhodnout?** Hledejme změnu termínu výběru daně při stejném načasování sklizně. Pokud se propad místních výkupních cen přesune s termínem a zmizí tam, kde mají zemědělci přístup k úvěru, argument zesílí.
+
+**Dosavadní důkazy**
+
+1. **Směrovaly úřady poplatníky ke konkrétním zaměstnavatelům?** — V roce 1939 provinční komisař odmítl snížit daň z hlavy z deseti šilinků na osm a doporučil práci na farmách v Uwembě. Starší okresní záznamy popisují stěhování za nižší sazbou. Korespondence dokládá úřední tlak. Neuvádí počet lidí, kteří práci přijali jen proto, aby zaplatili daň.
+
+2. **Mohla rodina zaplatit daň rozšířením vlastního hospodářství?** — Na základě keňských úředních záznamů a podkladů pracovní komise sledují Lonsdale a Berman prodej z rodinných hospodářství i námezdní práci. Reakce závisela na půdě, dobytku a přístupu k odběratelům. Záznamy rozlišují několik způsobů, jak získat peníze. Neurčují, kolik pracovníků by hledalo placené zaměstnání i bez daně.
+
+**Sources · Prameny**
+
+1. Peter Chaula and Hezron Kangalawe (2024). [‘Evading the Tax Collector’: Native Responses to the Head Tax in Colonial Njombe, Tanzania, 1920–1960](<https://www.scienceopen.com/document_file/f57acf8b-5901-45d5-822f-4baa06de5f2e/ScienceOpen/RA+-+Chaula_Kangalawe+2024+I2.pdf>) · Zamani: A Journal of African Historical Studies. Zamani 1(2), 2024, pp. 268 and 282, notes 47 and 107. · Zamani 1(2), 2024, s. 268 a 282, poznámky 47 a 107. · [Evidence · Doklady](http://localhost:3000/#archive/evidence-hut-tax)
+
+2. John Lonsdale and Bruce Berman (1979). [Coping with the Contradictions: The Development of the Colonial State in Kenya, 1895–1914](<https://www.cambridge.org/core/services/aop-cambridge-core/content/view/0CDD1A5175A8455539DE02093930B0B7/S0021853700017503a.pdf/div-class-title-coping-with-the-contradictions-the-development-of-the-colonial-state-in-kenya-1895-1914-div.pdf>) · Journal of African History. Journal of African History 20(4), 1979, pp. 497 and 501–502. · Journal of African History 20(4), 1979, s. 497 a 501–502. · [Evidence · Doklady](http://localhost:3000/#archive/contrast-hut-tax)
+
+[Audit](http://localhost:3000/#claims/review/hut-tax) · [Debate · Debata](http://localhost:3000/#claims/hut-tax) · [Full reading · Celý rozbor](http://localhost:3000/#read/hut-tax) · [Index · Rejstřík](#index)
+
+<a id="audit-java-sugar"></a>
+
+## Did sugar mills drain investment from nearby districts?
+
+**1 + 1 = 2/4** · Important qualification · Důležitá výhrada · Indirect evidence · Nepřímé důkazy
+
+*Dutch sugar profits rested on forced cultivation*
+
+**The objection** — A mill can draw skilled workers and investment out of neighboring districts. Prosperity near a former factory may partly reflect displaced production that communities elsewhere lost.
+
+**What the earlier reading missed** — The simulated sites account for rivers and land suited to cane. Comparing local outcomes still leaves open how much manufacturing the wider region gained after workers and firms moved.
+
+> **What would help decide?** Trace where new firms and workers came from and measure output over progressively larger areas. A gain that vanishes as the comparison area expands would favor displacement.
+
+**Earlier evidence**
+
+1. **How did compulsory cultivation affect death rates?** — Using Amsterdam crop prices to predict labor demands, the authors estimate that keeping 1830s and 1840s pressure would have raised crude death rates by about 10–30 percent in the late 1870s. The comparison covers several crops. For a causal reading, price shocks must affect mortality only through the demands on workers.
+
+2. **What remained near the old sugar factories?** — Actual factory areas later had more industry and wealth than similar potential sites. Across supply boundaries, villages obliged to grow cane had more village land, more schools and higher educational attainment. A local advantage today cannot establish a net gain for the original workers or the necessity of coerced supply.
+
+### Odlákaly cukrovary investice z okolních okresů?
+
+*Zisky z jávského cukru stály na nuceném pěstování*
+
+**Námitka** — Cukrovar může odlákat kvalifikované pracovníky a investice ze sousedních okresů. Blahobyt v jeho okolí může zčásti odrážet přesun výroby, o kterou přišly obce jinde.
+
+**Co v původním rozboru chybělo** — Simulovaná stanoviště zohledňují řeky a půdu vhodnou pro třtinu. Z porovnání místních výsledků ale nepoznáme, kolik výroby po přesunech pracovníků a firem přibylo v širším regionu.
+
+> **Co by pomohlo rozhodnout?** Zjistěme, odkud přišli pracovníci a firmy, a měřme výrobu na postupně větším území. Pokud by přínos s rozšiřováním oblasti zmizel, svědčilo by to pro přesun výroby.
+
+**Dosavadní důkazy**
+
+1. **Jak povinné pěstování ovlivnilo úmrtnost?** — Autoři odhadují požadavky na práci z amsterdamských cen plodin. Kdyby zátěž zůstala na úrovni třicátých a čtyřicátých let devatenáctého století, byla by podle nich hrubá míra úmrtnosti koncem sedmdesátých let asi o 10 až 30 procent vyšší. Srovnání zahrnuje více plodin. Příčinný výklad předpokládá, že cenové šoky ovlivňují úmrtnost přes nároky na práci a nepůsobí na ni jinou nezávislou cestou.
+
+2. **Co zůstalo v okolí někdejších cukrovarů?** — Kolem skutečných cukrovarů se později soustředilo více průmyslu a bohatství než na podobných možných stanovištích. Vesnice s povinnými dodávkami třtiny měly oproti sousedům za hranicí více obecní půdy, více škol a vzdělanější obyvatele. Dnešní místní výhoda nedokládá čistý přínos pro původní pracovníky ani nezbytnost vynucených dodávek.
+
+**Sources · Prameny**
+
+1. Pim de Zwart, Daniel Gallardo-Albarrán and Auke Rijpma (2022). [The Demographic Effects of Colonialism: Forced Labor and Mortality in Java, 1834–1879](<https://doi.org/10.1017/S0022050721000577>) · Journal of Economic History. Journal of Economic History 82(1), 2022, pp. 211–249, Tables 5–6 and p. 245. · Journal of Economic History 82(1), 2022, s. 211–249, tabulky 5–6 a s. 245. · [Evidence · Doklady](http://localhost:3000/#archive/evidence-java-sugar)
+
+2. Melissa Dell and Benjamin A. Olken (2020). [The Development Effects of the Extractive Colonial Economy: The Dutch Cultivation System in Java](<https://ideas.repec.org/a/oup/restud/v87y2020i1p164-203..html>) · Review of Economic Studies. Review of Economic Studies 87(1), 2020, pp. 164–203, abstract on factory sites and village boundaries. · Review of Economic Studies 87(1), 2020, s. 164–203, abstrakt ke stanovištím cukrovarů a hranicím zásobovacích oblastí. · [Evidence · Doklady](http://localhost:3000/#archive/contrast-java-sugar)
+
+[Audit](http://localhost:3000/#claims/review/java-sugar) · [Debate · Debata](http://localhost:3000/#claims/java-sugar) · [Full reading · Celý rozbor](http://localhost:3000/#read/java-sugar) · [Index · Rejstřík](#index)
+
+<a id="audit-andean-mita"></a>
+
+## Did selling ore help finance forced labor?
+
+**1 + 1 = 2/4** · Important qualification · Důležitá výhrada · Indirect evidence · Nepřímé důkazy
+
+*Silver markets passed the cost of labor to villages*
+
+**The objection** — Workers could be independent ore sellers on some days and compulsory laborers on others. What looks like a competing market could help a household cover the cost of serving the draft.
+
+**What the earlier reading missed** — Barragán establishes connections among labor arrangements, and Dell traces harm in sending communities. The accounts leave open how much independent work was possible for a family that refused the draft.
+
+> **What would help decide?** Link draft rolls to ore sales and family accounts across rotations. Did households retain access to ore and independent earnings once compulsory service ended?
+
+**Earlier evidence**
+
+1. **What happened to the communities that supplied miners?** — Near the former draft boundary in Peru, Dell estimates about 25% lower household consumption and roughly six percentage points more stunting among schoolchildren on the obligated side. The estimate concerns places near the boundary and depends on how similar their trajectories otherwise would have been. The consumption sample is small. Neither outcome measures profits in Europe.
+
+2. **Who controlled ore and its processing?** — Barragán describes how independent miners and small mills challenged Spanish owners’ control over production. Women refined and traded ore. Hired and coerced labor operated alongside one another. Evidence that workers won control over part of production cannot tell us whether the original draft was voluntary or how much the sending villages lost.
+
+### Pomáhal prodej rudy financovat nucenou práci?
+
+*Trh se stříbrem přenesl cenu práce na vesnice*
+
+**Námitka** — Lidé mohli v některé dny samostatně prodávat rudu a jindy vykonávat nucenou práci. Zdánlivě konkurenční trh tak mohl domácnosti pomáhat nést náklady pracovní povinnosti.
+
+**Co v původním rozboru chybělo** — Barragánová dokládá vazby mezi formami práce a Dellová sleduje škody v obcích, které horníky vysílaly. Otevřená zůstává otázka, kolik samostatné práce mohla získat rodina odmítající pracovní povinnost.
+
+> **Co by pomohlo rozhodnout?** Propojme odvodní seznamy s prodeji rudy a rodinnými účty v jednotlivých obdobích povinné služby. Zachovaly si domácnosti přístup k rudě a vlastní výdělky i po skončení povinnosti?
+
+**Dosavadní důkazy**
+
+1. **Jak dopadly obce, které dodávaly horníky?** — V Peru na straně někdejší hranice s pracovní povinností, odhaduje Dellová asi o 25 % nižší spotřebu domácností a zhruba o šest procentních bodů vyšší výskyt růstové retardace u školáků. Odhad platí pro místa u hranice a závisí na tom, jak podobně by se bez povinnosti vyvíjela. Vzorek domácností pro měření spotřeby je malý. Ani jeden ukazatel neměří zisky v Evropě.
+
+2. **Kdo ovládal rudu a její zpracování?** — Barragánová popisuje, jak samostatní horníci a malé úpravny narušovali kontrolu španělských vlastníků nad výrobou. Ženy zpracovávaly rudu a obchodovaly s ní. Námezdní i nucená práce existovaly vedle sebe. Doklady o tom, že pracovníci získali kontrolu nad částí výroby, neurčují dobrovolnost původního odvodu ani velikost ztrát vysílajících obcí.
+
+**Sources · Prameny**
+
+1. Melissa Dell (2010). [The Persistent Effects of Peru’s Mining Mita](<https://dell.scholars.harvard.edu/sites/g/files/omnuum7696/files/dell/files/ecta8121_0.pdf>) · Econometrica 78(6), 1863–1903 · Harvard University. Econometrica 78 (2010), p. 1863 and the boundary estimates. Consumption comes from the 2001 survey. · Econometrica 78 (2010), s. 1863 a odhady podél hranice. Spotřeba vychází ze šetření v roce 2001. · [Evidence · Doklady](http://localhost:3000/#archive/evidence-andean-mita)
+
+2. Rossana Barragán (2017). [Working Silver for the World: Mining Labor and Popular Economy in Colonial Potosí](<https://doi.org/10.1215/00182168-3824041>) · Hispanic American Historical Review 97(2), 193–222. Hispanic American Historical Review 97 (2017), pp. 193–222, abstract on Potosí through the eighteenth century. · Hispanic American Historical Review 97 (2017), s. 193–222, abstrakt o Potosí do 18. století. · [Evidence · Doklady](http://localhost:3000/#archive/contrast-andean-mita)
+
+[Audit](http://localhost:3000/#claims/review/andean-mita) · [Debate · Debata](http://localhost:3000/#claims/andean-mita) · [Full reading · Celý rozbor](http://localhost:3000/#read/andean-mita) · [Index · Rejstřík](#index)
+
+<a id="audit-greek-bonds"></a>
+
+## Did creditors gain power even while losing money?
+
+**1 + 1 = 2/4** · Important qualification · Důležitá výhrada · Indirect evidence · Nepřímé důkazy
+
+*The Greek rescue shifted creditors’ losses onto the public*
+
+**The objection** — Creditor power can operate through conditions on refinancing even when banks take large losses. A government unable to refinance payroll has little room to reject demands about wages or pensions.
+
+**What the earlier reading missed** — The reading follows the bond exchange, bank capital and investors who exited. The distribution of influence over the accompanying budget choices receives less scrutiny.
+
+> **What would help decide?** Compare rejected and accepted plans with similar projected financing needs. Which terms changed at creditors’ insistence, and which groups lost income as a result?
+
+**Earlier evidence**
+
+1. **How much debt relief did Greece obtain?** — The authors estimate debt relief exceeding half of Greek GDP in 2012. They also conclude that the timing and design limited the relief and put European taxpayers at risk. GDP scales the authors’ estimate of relief. The 53.5% principal reduction uses a different denominator. Neither number gives the eventual cost to any household.
+
+2. **When did debt relief precede recovery?** — Across the episodes studied, outright debt write-offs were followed by improved conditions. Maturity extensions or lower interest rates generally lacked the same pattern for growth and credit ratings. The last sample ends before the Greek exchange. The papers share a coauthor. Recovery after a write-off tells us little about the distribution of losses within a country.
+
+### Získali věřitelé vliv, i když prodělali?
+
+*Záchrana Řecka přenesla ztráty věřitelů na veřejnost*
+
+**Námitka** — Moc věřitelů se může projevovat v podmínkách dalších půjček, i když banky utrpí velké ztráty. Vláda bez peněz na příští výplaty má malý prostor odmítnout požadavky na změny mezd či důchodů.
+
+**Co v původním rozboru chybělo** — Rozbor sleduje výměnu dluhopisů, kapitál bank a odchod některých investorů. Menší pozornost věnuje tomu, kdo měl jaký vliv na související rozpočtová rozhodnutí.
+
+> **Co by pomohlo rozhodnout?** Porovnejme odmítnuté a přijaté plány s podobnou předpokládanou potřebou financování. Které podmínky se změnily na naléhání věřitelů a které skupiny tím přišly o příjem?
+
+**Dosavadní důkazy**
+
+1. **Jak velkou dluhovou úlevu Řecko získalo?** — Autoři odhadují úlevu přesahující polovinu řeckého HDP v roce 2012. Zároveň usuzují, že načasování a podoba výměny omezily rozsah úlevy a vystavily evropské daňové poplatníky riziku. Odhad úlevy autoři vztahují k HDP. Snížení jistiny o 53,5 % má jiný jmenovatel. Ani jedno číslo neudává konečné náklady konkrétní domácnosti.
+
+2. **Kdy po dluhové úlevě přišlo oživení?** — Ve zkoumaných případech se po přímém odpisu dluhu podmínky zlepšovaly. Po prodloužení splatnosti či snížení sazeb se u růstu a ratingu obdobný vzorec zpravidla neobjevil. Poslední soubor končí před řeckou výměnou. Práce mají společného spoluautora. Oživení po odpisu nám o rozdělení ztrát uvnitř země mnoho neřekne.
+
+**Sources · Prameny**
+
+1. Jeromin Zettelmeyer, Christoph Trebesch and Mitu Gulati (2013). [The Greek Debt Restructuring: An Autopsy](<https://ideas.repec.org/a/oup/ecpoli/v28y2013i75p513-563..html>) · Economic Policy 28(75), 513–563 · IDEAS. Economic Policy 28 (2013), pp. 513–563, published abstract. See also working paper 13-8, p. 10. · Economic Policy 28 (2013), s. 513–563, publikovaný abstrakt. Viz také pracovní studie 13-8, s. 10. · [Evidence · Doklady](http://localhost:3000/#archive/evidence-greek-bonds)
+
+2. Carmen M. Reinhart and Christoph Trebesch (2016). [Sovereign Debt Relief and Its Aftermath](<https://ideas.repec.org/a/bla/jeurec/v14y2016i1p215-251.html>) · Journal of the European Economic Association 14(1), 215–251 · IDEAS. Journal of the European Economic Association 14 (2016), pp. 215–251, abstract. Samples cover 1920–1939 and 1978–2010. · Journal of the European Economic Association 14 (2016), s. 215–251, abstrakt. Soubory pokrývají léta 1920–1939 a 1978–2010. · [Evidence · Doklady](http://localhost:3000/#archive/contrast-greek-bonds)
+
+[Audit](http://localhost:3000/#claims/review/greek-bonds) · [Debate · Debata](http://localhost:3000/#claims/greek-bonds) · [Full reading · Celý rozbor](http://localhost:3000/#read/greek-bonds) · [Index · Rejstřík](#index)
+
+<a id="audit-grain-famine"></a>
+
+## Who got grain when transport was at risk?
+
+**1 + 0 = 1/4** · Important qualification · Důležitá výhrada · Direct test · Přímé ověření
+
+*A bad harvest explains the Soviet famine*
+
+**The objection** — A government might favor industrial districts to keep railways and food distribution running. That could shift hunger toward producing areas even without an ethnic objective.
+
+**What the earlier reading missed** — The reading already reports the ethnic gradient in grain retained beyond Ukraine. The unresolved issue is whether transport needs could explain the pattern alongside deliberate restrictions on escape.
+
+> **What would help decide?** Match districts on harvest damage, rail access and urban provisioning obligations. A persistent disparity in both grain retained and permission to leave would weaken the logistics defense.
+
+**Earlier evidence**
+
+1. **What happened to villagers who left to find bread?** — The 22 January 1933 order targeted mass departures from Ukraine and the North Caucasus. On 2 February Yagoda reported 24,961 detentions and 16,046 people returned to their places of residence for 22–30 January. These are reported administrative counts. The disposition subtotals in the English text do not add exactly to the stated total. The report does not trace later survival.
+
+### Kdo dostal obilí, když hrozilo ochromení dopravy?
+
+*Sovětský hladomor vysvětluje neúroda*
+
+**Námitka** — Vláda mohla přednostně zásobovat průmyslové oblasti, aby udržela v chodu železnice a rozvoz potravin. Hlad by tak mohl postihnout více zemědělské oblasti i bez záměru zasáhnout konkrétní etnikum.
+
+**Co v původním rozboru chybělo** — Rozbor už ukazuje, že i za hranicemi Ukrajiny souviselo množství ponechaného obilí s národnostním složením. Zbývá vysvětlit, zda tento vztah mohly vedle záměrného omezování útěku vyvolat i potřeby dopravy.
+
+> **Co by pomohlo rozhodnout?** Porovnejme okresy s obdobnými škodami na úrodě, přístupem k železnici i povinnostmi zásobovat města. Přetrvávající rozdíl v ponechaném obilí i povoleních k odjezdu by oslabil obhajobu založenou na potřebách dopravy.
+
+**Dosavadní důkazy**
+
+1. **Co se stalo s vesničany, kteří odešli hledat chléb?** — Nařízení z 22. ledna 1933 mířilo na hromadné odchody z Ukrajiny a severního Kavkazu. Jagoda 2. února za období od 22. do 30. ledna hlásil 24 961 zadržených a 16 046 osob vrácených do místa bydliště. Jde o čísla z úředního hlášení. Součet počtů podle dalšího osudu zadržených v anglickém znění přesně neodpovídá uvedenému celku. Zpráva nesleduje, kdo později přežil.
+
+**Sources · Prameny**
+
+1. Ruslan Pyrih (ed.) (2008). [Holodomor of 1932–33 in Ukraine: Documents and Materials](<https://education.holodomor.ca/wp-content/uploads/2017/09/Pyrih-Holodomor-Book_ENG_June2011.pdf>) · Kyiv Mohyla Academy · HREC Education, English selection. Pyrih, Documents and Materials, HREC translation, nos. 50 and 54, pp. 40–41 and 44–45. · Pyrih, Documents and Materials, překlad HREC, č. 50 a 54, s. 40–41 a 44–45. · [Evidence · Doklady](http://localhost:3000/#archive/flight-order)
+
+[Audit](http://localhost:3000/#claims/review/grain-famine) · [Debate · Debata](http://localhost:3000/#claims/grain-famine) · [Full reading · Celý rozbor](http://localhost:3000/#read/grain-famine) · [Index · Rejstřík](#index)
+
+<a id="audit-russian-privatization"></a>
+
+## Was alcohol part of the cost of privatization?
+
+**1 + 0 = 1/4** · Important qualification · Důležitá výhrada · Direct test · Přímé ověření
+
+*Shock privatization cost lives in Russia*
+
+**The objection** — A sudden loss of security can lead to heavier drinking. Controlling for alcohol could erase part of the damage a rapid sale caused.
+
+**What the earlier reading missed** — The reading already compares models with and without drinking and identifies the earlier campaign’s end. The missing link is the timing of individual job losses relative to changes in drinking.
+
+> **What would help decide?** Follow workers with similar prior consumption across fast and slow sales, including those who moved away. Did drinking diverge after layoffs or before the ownership decision?
+
+**Earlier evidence**
+
+1. **Did men face higher mortality in fast-privatizing towns?** — Family interviews in ten pairs of towns suggest 13% higher male mortality with rapid privatization after adjustment for measured differences including drinking and deprivation. The 95% confidence interval runs from 1% to 26% higher. Migration and retrospective reporting can affect the comparison. The study estimates a local association and cannot assign all excess Russian deaths to privatization.
+
+2. **Why did mortality rebound unevenly across Russia?** — Regions with higher prior alcohol consumption experienced larger mortality declines during the Soviet anti-alcohol campaign and larger increases in 1990–1994. The authors argue that the campaign’s end helps explain the reversal. Prior consumption is a proxy for exposure. Regional evidence cannot rule out harm from specific local sales, job losses or interruptions to services.
+
+### Bylo pití alkoholu součástí ceny za privatizaci?
+
+*Šoková privatizace v Rusku stála lidské životy*
+
+**Námitka** — Náhlá ztráta jistot může vést k větší spotřebě alkoholu. Statistické zohlednění pití by pak mohlo zakrýt část škod vyvolaných rychlým prodejem.
+
+**Co v původním rozboru chybělo** — Rozbor už srovnává modely s pitím i bez něj a zohledňuje konec dřívější kampaně. Chybí časová posloupnost ztráty práce a změn v pití u jednotlivých lidí.
+
+> **Co by pomohlo rozhodnout?** Sledujme pracovníky s podobnou předchozí spotřebou při rychlých i pomalých prodejích včetně těch, kteří se odstěhovali. Začalo se pití lišit až po propouštění, nebo už před rozhodnutím o prodeji?
+
+**Dosavadní důkazy**
+
+1. **Byla při rychlejší privatizaci ve městech vyšší úmrtnost mužů?** — Z rodinných rozhovorů v deseti dvojicích měst vychází při rychlé privatizaci o 13 % vyšší úmrtnost mužů po zohlednění měřených rozdílů včetně pití alkoholu a hmotné nouze. Podle 95% intervalu spolehlivosti je úmrtnost vyšší o 1 až 26 %. Srovnání může ovlivnit stěhování i zpětné výpovědi příbuzných. Studie odhaduje místní souvislost a nemůže přičíst všechna nadúmrtí v Rusku privatizaci.
+
+2. **Proč se úmrtnost v různých částech Ruska zvýšila různě?** — V regionech s dřívější vyšší spotřebou alkoholu úmrtnost za sovětské protialkoholní kampaně více klesla a v letech 1990 až 1994 více vzrostla. Obrat podle autorů pomáhá vysvětlit konec kampaně. Dřívější spotřeba slouží jako nepřímá míra dopadu kampaně. Regionální údaje nevylučují újmu z konkrétních prodejů podniků, ztráty zaměstnání či přerušení služeb.
+
+**Sources · Prameny**
+
+1. Aytalina Azarova and colleagues (2017). [The effect of rapid privatisation on mortality in mono-industrial towns in post-Soviet Russia: a retrospective cohort study](<https://pmc.ncbi.nlm.nih.gov/articles/PMC5459934/>) · The Lancet Public Health · PubMed Central. The Lancet Public Health 2(5), 2017, pp. e231–e238. Table 2, model 3, men aged 20–69 in 1992–1998. · The Lancet Public Health 2(5), 2017, s. e231–e238. Tabulka 2, model 3, muži ve věku 20 až 69 let v letech 1992 až 1998. · [Evidence · Doklady](http://localhost:3000/#archive/evidence-russian-privatization)
+
+2. Jay Bhattacharya, Christina Gathmann and Grant Miller (2013). [The Gorbachev Anti-Alcohol Campaign and Russia’s Mortality Crisis](<https://pmc.ncbi.nlm.nih.gov/articles/PMC3818525/>) · American Economic Journal: Applied Economics · PubMed Central. American Economic Journal: Applied Economics 5(2), 2013, pp. 232–260. Figure 2 and table 3 compare regions by drinking before the campaign. · American Economic Journal: Applied Economics 5(2), 2013, s. 232–260. Obrázek 2 a tabulka 3 srovnávají regiony podle spotřeby alkoholu před kampaní. · [Evidence · Doklady](http://localhost:3000/#archive/contrast-russian-privatization)
+
+[Audit](http://localhost:3000/#claims/review/russian-privatization) · [Debate · Debata](http://localhost:3000/#claims/russian-privatization) · [Full reading · Celý rozbor](http://localhost:3000/#read/russian-privatization) · [Index · Rejstřík](#index)
+
+<a id="audit-czech-leave"></a>
+
+## Would job protection change the cost of longer leave?
+
+**1 + 0 = 1/4** · Important qualification · Důležitá výhrada · Direct test · Přímé ověření
+
+*A longer allowance can lock mothers out of paid work*
+
+**The objection** — Parents can value a fourth year at home while facing an unnecessary choice between the allowance and a job. A longer payment may do less harm if a return to the same employer remains possible.
+
+**What the earlier reading missed** — The Czech studies directly test what happened when benefits outlasted job protection. That comparison leaves the effect of extending both together unknown.
+
+> **What would help decide?** Compare otherwise similar parents entitled to the same payment but different periods of job protection. Count returns to the original employer and check whether hiring changes before a first birth.
+
+**Earlier evidence**
+
+1. **Did mothers stay out of paid work permanently?** — Extending the allowance encouraged mothers to stay home past the third birthday. The difference in labor market attachment faded by school entry. Most had returned to the labor force by the time the youngest child was seven. Returning to the labor force includes looking for work. It does not show that mothers recovered their previous jobs, pay or prospects for promotion.
+
+2. **What changed for the children as adults?** — The authors estimate a six percentage point drop in university enrollment at ages 21–22 among affected children and an eight point drop in completion by age 27. The effects were concentrated among children of less educated mothers. The two studies share authors and a policy change. Families also delayed kindergarten entry. The estimate cannot isolate the value of an additional hour of parental attention.
+
+### Změnila by ochrana místa náklady delší rodičovské?
+
+*Delší příspěvek může matkám uzavřít cestu k výdělku*
+
+**Námitka** — Rodiče mohou o čtvrtý rok doma stát, a přitom zbytečně volit mezi příspěvkem a zaměstnáním. Delší výplata může mít menší nevýhody, pokud zůstává možnost vrátit se k témuž zaměstnavateli.
+
+**Co v původním rozboru chybělo** — České studie přímo zkoumají, co následovalo, když se příspěvek vyplácel déle, než trvala ochrana zaměstnání. Účinek souběžného prodloužení obojího z tohoto srovnání nevyčteme.
+
+> **Co by pomohlo rozhodnout?** Porovnejte jinak podobné rodiče se stejným příspěvkem, ale různě dlouhou ochranou zaměstnání. Sledujte návraty k původnímu zaměstnavateli i případnou změnu náboru před narozením prvního dítěte.
+
+**Dosavadní důkazy**
+
+1. **Zůstaly matky mimo placenou práci natrvalo?** — Prodloužení příspěvku podpořilo setrvání matek doma po třetích narozeninách dítěte. Rozdíl v zapojení na trhu práce do nástupu do školy vymizel. Většina se do sedmi let nejmladšího dítěte vrátila na trh práce. Do pracovní síly se počítají i ty, které práci hledají. Návrat tedy nedokládá, že matky získaly zpět původní místo, mzdu nebo vyhlídky na povýšení.
+
+2. **Co se u dětí změnilo v dospělosti?** — Autorky odhadují u dotčených dětí o šest procentních bodů nižší pravděpodobnost studia vysoké školy ve věku 21–22 let a o osm bodů nižší pravděpodobnost jejího dokončení do 27 let. Dopady se soustředily u dětí méně vzdělaných matek. Obě studie mají stejné autorky a zkoumají stejnou změnu pravidel. Rodiny také odkládaly nástup do školky. Odhad neodděluje hodnotu další hodiny rodičovské pozornosti.
+
+**Sources · Prameny**
+
+1. Alena Bičáková and Klára Kalíšková (2019). [(Un)intended effects of parental leave policies: Evidence from the Czech Republic](<https://ideas.repec.org/a/eee/labeco/v61y2019ics0927537119300739.html>) · Labour Economics 61, 101747 · IDEAS. Labour Economics 61 (2019), 101747. Result checked in the same authors’ 2024 article, introduction and §4.4, and their 2016 working paper. · Labour Economics 61 (2019), 101747. Zjištění ověřeno v úvodu a oddílu 4.4 článku stejných autorek z roku 2024 a v jejich pracovní studii z roku 2016. · [Evidence · Doklady](http://localhost:3000/#archive/evidence-czech-leave)
+
+2. Alena Bičáková and Klára Kalíšková (2024). [Is longer maternal care always beneficial? The impact of a 4-year paid parental leave](<https://link.springer.com/article/10.1007/s00148-024-01010-1>) · Journal of Population Economics 37, article 36. Journal of Population Economics 37 (2024), article 36, abstract and sections 4.2–4.3. The comparison is by eligibility. · Journal of Population Economics 37 (2024), článek 36, abstrakt a oddíly 4.2–4.3. Srovnání vychází z nároku na dávku. · [Evidence · Doklady](http://localhost:3000/#archive/contrast-czech-leave)
+
+[Audit](http://localhost:3000/#claims/review/czech-leave) · [Debate · Debata](http://localhost:3000/#claims/czech-leave) · [Full reading · Celý rozbor](http://localhost:3000/#read/czech-leave) · [Index · Rejstřík](#index)
+
+<a id="audit-mao-leap"></a>
+
+## Could local officials soften a disastrous plan?
+
+**0 + 0 = 0/4** · Further application · Další použití · Direct test · Přímé ověření
+
+*Natural disasters caused China’s great famine*
+
+**The objection** — Local officials could use discretion to soften a bad central rule. Neighboring communes facing similar drought might therefore have very different survival prospects under the same plan.
+
+**What the earlier reading covered** — The Sichuan comparison already finds substantial local variation and weighs weather. Unexplained differences do not identify which officials secured food or when it arrived.
+
+> **What would help decide?** Link dated appeals and grain releases to subsequent deaths among similarly exposed counties. Compare officials punished for reporting a shortfall with those granted relief.
+
+**Earlier evidence**
+
+1. **How grain deliveries could reverse a harvest advantage** — During the famine, rural areas with higher output per person tended to have higher mortality. The authors connect this reversal to inflexible deliveries based on expected productivity. The comparison does not assign individual deaths to particular decisions. Differences in local enforcement and access to stocks still matter.
+
+### Mohli místní úředníci zmírnit následky zhoubného plánu?
+
+*Čínský hladomor způsobily přírodní katastrofy*
+
+**Námitka** — Místní funkcionáři mohli využít svou volnost ke zmírnění špatného ústředního pravidla. I při stejném plánu a podobném suchu se proto vyhlídky na přežití v sousedních komunách mohly velmi lišit.
+
+**Co už původní rozbor pokrýval** — Srovnání v S’-čchuanu už ukazuje výrazné místní rozdíly a zvažuje vliv počasí. Nevysvětlené odchylky neurčí, kteří funkcionáři jídlo zajistili ani kdy přišlo.
+
+> **Co by pomohlo rozhodnout?** V podobně postižených okresech spojme data žádostí a uvolnění obilí s následnou úmrtností. Porovnejme funkcionáře potrestané za hlášení nedostatku s těmi, kteří získali pomoc.
+
+**Dosavadní důkazy**
+
+1. **Jak mohly povinné dodávky obrátit výhodu větší sklizně v nevýhodu** — V letech hladomoru vykazovaly venkovské oblasti s vyšší produkcí na obyvatele zpravidla vyšší úmrtnost. Autoři tento obrat spojují s nepružnými dodávkami podle očekávané produktivity. Srovnání nedovoluje připsat jednotlivá úmrtí konkrétním rozhodnutím. Záleží také na místním vymáhání dodávek a přístupu k zásobám.
+
+**Sources · Prameny**
+
+1. Xin Meng, Nancy Qian and Pierre Yared (2015). [The Institutional Causes of China's Great Famine, 1959–1961](<https://ideas.repec.org/a/oup/restud/v82y2015i4p1568-1611..html>) · Review of Economic Studies 82(4), 1568–1611. Review of Economic Studies 82(4), 1568–1611. Abstract on rural mortality and output per person, 1959–61. · Review of Economic Studies 82(4), 1568–1611. Abstrakt o venkovské úmrtnosti a produkci na obyvatele v letech 1959 až 1961. · [Evidence · Doklady](http://localhost:3000/#archive/evidence-mao-leap)
+
+[Audit](http://localhost:3000/#claims/review/mao-leap) · [Debate · Debata](http://localhost:3000/#claims/mao-leap) · [Full reading · Celý rozbor](http://localhost:3000/#read/mao-leap) · [Index · Rejstřík](#index)
+
+<a id="audit-wage-floor"></a>
+
+## Can a minimum wage help fill vacancies?
+
+**0 + 0 = 0/4** · Further application · Další použití · Direct test · Přímé ověření
+
+*A minimum wage can raise employment*
+
+**The objection** — Workers who cannot easily change employers may earn less than another hire would bring in. A common wage floor can make it profitable to fill vacancies.
+
+**What the earlier reading covered** — The two applicants already show how this can happen. The retail study tests whether employment responds more favorably where a few firms account for much of the market.
+
+> **What would help decide?** Repeat the comparison where a new bus route opens access to other employers. If the hiring gain shrinks as alternatives improve, the explanation based on employer power gains support.
+
+**Earlier evidence**
+
+1. **The Effect of Minimum Wages on Low-Wage Jobs** — For 138 US state minimum wage increases over 1979–2016, jobs near or above the new floor roughly offset the shortfall below it. Total low-wage employment changed little on average over the following five years. Some tradable sectors showed losses. A count of jobs cannot track every worker who lost a position, changed hours or missed a chance to enter.
+
+### Může minimální mzda pomoci obsadit volná místa?
+
+*Minimální mzda může zvýšit zaměstnanost*
+
+**Námitka** — Kdo těžko mění zaměstnavatele, může vydělávat méně, než kolik by firmě přinesl další pracovník. Při jednotné minimální mzdě se může vyplatit obsadit volná místa.
+
+**Co už původní rozbor pokrýval** — Příklad dvou uchazečů už ukazuje, jak k tomu může dojít. Studie maloobchodu zkoumá, zda si zaměstnanost vede lépe tam, kde značná část trhu připadá na několik firem.
+
+> **Co by pomohlo rozhodnout?** Zopakujte srovnání tam, kde nová autobusová linka zpřístupní další zaměstnavatele. Slábne-li s lepší dostupností jiné práce přírůstek míst po zvýšení minimální mzdy, svědčí to pro výklad založený na tržní síle zaměstnavatelů.
+
+**Dosavadní důkazy**
+
+1. **Vliv minimální mzdy na pracovní místa s nízkými mzdami** — U 138 zvýšení minimální mzdy v USA v letech 1979–2016 pracovní místa poblíž nebo nad novým podlažím zhruba kompenzovala výpadek pod ním. Celková zaměstnanost s nízkými mzdami se v následujících pěti letech v průměru změnila jen málo. Některé obchodovatelné sektory vykazovaly ztráty. Počet pracovních míst nemůže sledovat každého pracovníka, který ztratil pozici, změnil hodiny nebo propásl šanci vstoupit.
+
+**Sources · Prameny**
+
+1. Doruk Cengiz, Arindrajit Dube, Attila Lindner and Ben Zipperer (2019). [The Effect of Minimum Wages on Low-Wage Jobs](<https://ideas.repec.org/a/oup/qjecon/v134y2019i3p1405-1454..html>) · Quarterly Journal of Economics 134(3), 1405–1454. Quarterly Journal of Economics 134(3), pp. 1405–1454. Abstract and estimates by wage interval. · Čtvrtletník Journal of Economics 134(3), s. 1405–1454. Abstrakt a odhady podle mzdového intervalu. · [Evidence · Doklady](http://localhost:3000/#archive/wage-bins)
+
+[Audit](http://localhost:3000/#claims/review/wage-floor) · [Debate · Debata](http://localhost:3000/#claims/wage-floor) · [Full reading · Celý rozbor](http://localhost:3000/#read/wage-floor) · [Index · Rejstřík](#index)
+
+<a id="audit-convict-leasing"></a>
+
+## Could paying a fine buy control of a worker?
+
+**0 + 0 = 0/4** · Further application · Další použití · Direct test · Přímé ověření
+
+*Prison leasing restored control over Black labor*
+
+**The objection** — A planter who saves a worker from prison by paying a fine may acquire a dependent debtor. Employers can compete for control of labor while reinforcing the same racial order.
+
+**What the earlier reading covered** — The Georgia study already compares offenses with and without a fine option after the cotton shock. The contrast supports intervention by planters but leaves the terms of repayment obscure.
+
+> **What would help decide?** Match the person paying each fine to later wage deductions and evidence of a worker trying to leave. Unconditional payments followed by free movement would weaken the debt argument.
+
+**Earlier evidence**
+
+1. **Where did Georgia imprison more Black men?** — Comparing counties at the 90th and 10th percentiles of Black land value per person, Muller estimates over 50% higher probability of imprisonment for property crime among Black men in the higher group. This is a county association. It cannot show that the particular men imprisoned owned land, how many were innocent or which stage of enforcement produced the gap.
+
+2. **What changed when the cotton pest arrived?** — As the boll weevil spread across Georgia, the estimated rate of prison admissions of Black people for property crimes rose 36%. The authors find no statistically significant corresponding change for homicide. Leasing had ended. The pest changed livelihoods as well as employers’ demand for labor. Counts of admissions alone cannot distinguish changes in offenses from selective enforcement.
+
+### Šlo si zaplacením pokuty koupit moc nad pracovníkem?
+
+*Pronájem vězňů obnovil kontrolu nad prací černochů*
+
+**Námitka** — Plantážník, který zaplacením pokuty uchrání pracovníka před vězením, si může vytvořit závislého dlužníka. Zaměstnavatelé mohou soupeřit o pracovní sílu a zároveň upevňovat stejný rasový řád.
+
+**Co už původní rozbor pokrýval** — Studie z Georgie už po propadu sklizně bavlny srovnává trestné činy s možností pokuty i bez ní. Rozdíl podporuje vysvětlení zásahem plantážníků, neobjasňuje však podmínky splácení.
+
+> **Co by pomohlo rozhodnout?** Zjistěme, kdo pokutu zaplatil, a dohledávejme pozdější srážky ze mzdy a pokusy pracovníka odejít. Platby bez podmínek následované svobodnou změnou práce by vysvětlení dluhovou závislostí oslabily.
+
+**Dosavadní důkazy**
+
+1. **Kde v Georgii věznili více černochů?** — Při srovnání okresů na 90. a 10. percentilu hodnoty půdy v rukou černošského obyvatelstva na osobu odhaduje Muller u černochů v horní skupině o více než 50 % vyšší pravděpodobnost uvěznění za majetkový delikt. Jde o souvislost mezi údaji za okresy. Nezjistíme z ní, zda právě uvěznění muži vlastnili půdu, kolik jich bylo nevinných ani ve které fázi řízení rozdíl vznikl.
+
+2. **Co se změnilo s příchodem škůdce bavlníku?** — Při šíření nosatce Anthonomus grandis po Georgii stoupla podle odhadu míra nástupů černošských obyvatel do vězení za majetkové delikty o 36 %. U usmrcení autoři statisticky významnou změnu nezjistili. Pronájem vězňů už skončil. Škůdce zasáhl obživu rodin i poptávku po práci. Z počtu nástupů do vězení nelze oddělit změny v počtu deliktů od selektivního vymáhání práva.
+
+**Sources · Prameny**
+
+1. Christopher Muller (2018). [Freedom and Convict Leasing in the Postbellum South](<https://escholarship.org/content/qt0w11j3sq/qt0w11j3sq.pdf>) · American Journal of Sociology 124(2), 367–405 · UC Berkeley. American Journal of Sociology 124 (2018), Table 3, 1880 census and prison records. · American Journal of Sociology 124 (2018), tabulka 3, sčítání z roku 1880 a vězeňské záznamy. · [Evidence · Doklady](http://localhost:3000/#archive/evidence-convict-leasing)
+
+2. Christopher Muller and Daniel Schrage (2021). [The Political Economy of Incarceration in the Cotton South, 1910–1925](<https://escholarship.org/content/qt5jb7286v/qt5jb7286v.pdf?download=1>) · American Journal of Sociology 127(3), 828–866 · UC Berkeley. American Journal of Sociology 127 (2021), Figure 2, Georgia, 1910–1925. · American Journal of Sociology 127 (2021), obrázek 2, Georgie, 1910–1925. · [Evidence · Doklady](http://localhost:3000/#archive/contrast-convict-leasing)
+
+[Audit](http://localhost:3000/#claims/review/convict-leasing) · [Debate · Debata](http://localhost:3000/#claims/convict-leasing) · [Full reading · Celý rozbor](http://localhost:3000/#read/convict-leasing) · [Index · Rejstřík](#index)
+
+# Expanded readings · Rozšířené rozbory
+
+<a id="marx-value-en"></a>
+
+## If workers produce the surplus, who owns it?
+
+[Česky](#marx-value-cs) · [Sources](#marx-value-refs) · [Audit](#audit-marx-value) · [Contents](#index)
+
+A buyer can pay the full value of labor power and still obtain a surplus in Marx’s account. Calling the surplus stolen requires a further argument about who owns the mill, what the worker transferred and what alternatives the owner foreclosed.
+
+### What does the mill buy?
+
+Imagine a spinner who takes twice as long as a competent neighbor to make identical yarn. Marx gives no premium for the extra hours. The standard is the labor time socially necessary under normal conditions with average skill and intensity. Installing a power loom elsewhere can therefore change the value of cloth a hand weaver makes exactly as before. ([1](#marx-value-ref-1))
+
+The spinner sells the use of a capacity for a day. Marx calls this capacity labor power. Its value reflects the labor needed to reproduce it, including customary necessities whose scope has a history. A worker free to sell that capacity may also be separated from the tools and materials needed to work independently. This second sense of freedom does much of the critical work. ([2](#marx-value-ref-2), [4](#marx-value-ref-4))
+
+### Two fractions from one shift
+
+Count everything in hours of socially necessary labor. Cotton and spindle wear transfer four hours to the yarn. Eight hours of normal spinning add eight. Suppose the daily wage buys the customary bundle embodying five hours. The yarn embodies twelve hours against an advance equivalent to nine. The worker has reproduced the wage equivalent in five hours and supplied three more. Every input could have traded at its value. ([3](#marx-value-ref-3), [4](#marx-value-ref-4))
+
+Divide the three by five and Marx’s rate of surplus value is 60%. Divide by the whole nine and the return is about 33% for this single turnover, assuming all capital is used up and the yarn sells at value. Neither fraction measures how much the spinner enjoyed the shift or what a court would award in back pay. ([3](#marx-value-ref-3), [5](#marx-value-ref-5))
+
+### Can two industries earn the same rate?
+
+Give a spinning mill and a machine shop equal advances of 100. One spends 80 on wages, the other 20. At a common surplus rate of 50%, they generate 40 and 10 respectively. If both sell at labor values they earn markedly different returns. Böhm-Bawerk asks how this can fit competitive equalization of returns on comparable investments. ([6](#marx-value-ref-6))
+
+Marx’s third volume and Hilferding’s defense distinguish production from distribution. Spread the total 50 over both advances and each firm receives 25. Prices of production can redistribute surplus across industries. The arithmetic illustrates the reply. A complete account still has to price cotton bought from another industry consistently with that industry’s selling price. Marx explicitly flags the possible error in valuing inputs. ([5](#marx-value-ref-5), [7](#marx-value-ref-7))
+
+### What could prices tell us?
+
+Tsoulfidis reports favorable Greek evidence using deviations, correlations and comparisons with rival bases of value. Kliman challenges the interpretation of high correlations across industries. One reason for caution is scale. Multiply both labor and revenue per item by the number sold and a very large industry can rank high in both totals even when relative prices per item fit poorly. ([9](#marx-value-ref-9), [10](#marx-value-ref-10))
+
+More recent tests give the Marxian case real weight. Işıkara and Mokre report small, stable deviations in data covering 42 countries and 15 years. Using Chinese input-output tables, Cheng and Li find that labor-based direct prices differ from market prices across sectors by 17–18% on average. Their Marxian and Sraffian production prices come closer. The choice of how to calculate prices makes a difference even within this tradition. ([12](#marx-value-ref-12), [13](#marx-value-ref-13))
+
+Vaona finds no support in ten OECD countries for the particular Ricardian approximation he tests with panel methods. The studies ask different questions. A sharper contest would hold sector definitions fixed, publish the normalization and predict changes in relative prices on withheld years against competing cost models. Even a decisive forecasting win would leave ownership open. ([11](#marx-value-ref-11))
+
+### Change the history of the same contract
+
+Suppose the spinner owns a spinning wheel at home but prefers a guaranteed wage today. The mill owner buys cotton before learning whether fashion will favor the yarn. Mises distinguishes gains from anticipating demand better than rival bidders from interest on advanced funds. A bad forecast can wipe out the advance. Bearing that risk can explain why a spinner would trade a residual claim for a fixed payment. ([8](#marx-value-ref-8))
+
+A Marxist can grant all this and ask why one class routinely owns the equipment. Suppose the owner seized the household tools yesterday. The same wage can now beat starvation while the spinner retains a claim to the tools. Examine the chain of title, barriers to cooperative entry and whether a worker can take another offer without retaliation. A voluntary mill is conceivable. Defending an actual mill, even under private enforcement, takes evidence on all three points. ([2](#marx-value-ref-2))
+
+### Could the whole workshop leave?
+
+Give ten employees access to one spare set of tools. Each could take it and work independently if the other nine stayed. For every worker there is a feasible way out. Yet there is no way for all ten to leave separately today. G. A. Cohen’s argument about collective unfreedom survives the observation that any particular worker could become an owner. ([14](#marx-value-ref-14))
+
+Now let the ten share the tools in shifts. They might jointly own the shop and escape dependence on a boss while still depending on one another. The relevant option for a socialist is often control of investment together. Counting sole proprietors misses it. A defender of markets can reasonably ask which obstacle stops such a team from leasing equipment or raising funds against orders. A legal barrier to forming a cooperative, a lender who cannot verify a new team’s skill and a physical shortage of tools call for different remedies.
+
+### What buying the tools changed
+
+In northern Uganda young adults applied in groups for funding to enter skilled trades. Eligible groups were randomly selected for grants averaging $382 per member. Much of the money went into tools and materials. Four years later the funded groups had 57% more business assets and earned 38% more than the comparison groups. Some hired workers. Capital access changed real opportunities, including the opportunity to become an employer. ([15](#marx-value-ref-15))
+
+After nine years the comparison group had increased its earnings through business and casual work. The groups converged in earnings, employment and consumption. Differences in durable assets and skilled work remained. This later observation qualifies the same experiment. Earlier income can still pay for years of better living, and two jobs with equal earnings can confer different authority over a working day. ([16](#marx-value-ref-16))
+
+A village full of new carpenters might run out of customers or attract a furniture wholesaler. To distinguish these outcomes, vary the share of funded groups across villages and follow unfunded producers, wages and entry into collective ownership. Even a durable shortage of alternatives would leave an ethical question. Which powers over another person’s work require justification, and would shared ownership or easier exit actually remove them?
+
+<a id="marx-value-cs"></a>
+
+## Když nadhodnotu vytvářejí dělníci, komu patří?
+
+[English](#marx-value-en) · [Prameny](#marx-value-refs) · [Audit](#audit-marx-value) · [Obsah](#index)
+
+Podle Marxe může kupující zaplatit za pracovní sílu její plnou hodnotu, a přesto získat nadhodnotu. K obvinění z krádeže potřebujeme další argument. Záleží na tom, komu přádelna patří, jakých práv se dělník vzdal a které jiné možnosti mu majitel uzavřel.
+
+### Co vlastně přádelna kupuje?
+
+Představme si přadláka, kterému výroba stejné příze trvá dvakrát déle než zručnému sousedovi. Marx hodinám navíc žádnou hodnotu nepřipisuje. Měřítkem je společensky nutná pracovní doba za obvyklých podmínek při průměrné zručnosti a intenzitě práce. Zavedení mechanického stavu jinde tak může změnit hodnotu látky, kterou tkadlec dál vyrábí postaru. ([1](#marx-value-ref-1))
+
+Přadlák na den prodává možnost využít svou schopnost pracovat. Této schopnosti říká Marx pracovní síla. Její hodnota závisí na práci potřebné k její reprodukci, včetně zajištění obvyklých životních potřeb, které se historicky mění. Dělník smí svou pracovní sílu svobodně prodat a současně může postrádat nástroje a materiál, s nimiž by se uživil sám. Právě na tomto druhém smyslu svobody stojí podstatná část kritiky. ([2](#marx-value-ref-2), [4](#marx-value-ref-4))
+
+### Dva zlomky z jedné směny
+
+Počítejme vše v hodinách společensky nutné práce. Z bavlny a opotřebení vřeten přechází do příze hodnota čtyř hodin. Osm hodin běžného předení přidá dalších osm. Za denní mzdu lze podle našeho předpokladu pořídit obvyklý soubor statků, v němž je obsaženo pět hodin práce. Příze obsahuje dvanáct hodin, zatímco záloha odpovídala devíti. Za pět hodin dělník vytvořil protihodnotu mzdy a další tři hodiny pracoval navíc. Všechny vstupy se přitom mohly směnit za svou hodnotu. ([3](#marx-value-ref-3), [4](#marx-value-ref-4))
+
+Tři děleno pěti dává Marxovu míru nadhodnoty 60 %. V poměru k celé devítce vychází za tento jediný obrat výnos zhruba 33 %, pokud se celý kapitál spotřebuje a příze se prodá za svou hodnotu. Ani jeden zlomek neříká, nakolik přadláka směna těšila nebo kolik by mu soud přiznal na dlužné mzdě. ([3](#marx-value-ref-3), [5](#marx-value-ref-5))
+
+### Mohou dvě odvětví dosáhnout téže míry zisku?
+
+Přádelně a strojírně dejme stejný počáteční kapitál 100. Jedna utratí za mzdy 80, druhá 20. Při shodné míře nadhodnoty 50 % vytvoří první nadhodnotu 40 a druhá 10. Pokud obě prodávají za pracovní hodnoty, výnosnost se výrazně liší. Böhm-Bawerk se ptá, jak to jde dohromady s konkurenčním vyrovnáváním výnosnosti srovnatelných investic. ([6](#marx-value-ref-6))
+
+Třetí díl Kapitálu i Hilferdingova obhajoba rozlišují tvorbu a rozdělování nadhodnoty. Rozpočítáme-li celkových 50 podle vloženého kapitálu, připadne na každý podnik 25. Výrobní ceny mohou nadhodnotu mezi odvětvími přerozdělit. Výpočet ukazuje logiku odpovědi. Úplný výklad musí ještě ocenit nakoupenou bavlnu v souladu s cenou, za kterou ji dodavatelské odvětví prodává. Sám Marx upozorňuje na možnou chybu při ocenění vstupů. ([5](#marx-value-ref-5), [7](#marx-value-ref-7))
+
+### Co nám prozradí ceny?
+
+Tsoulfidis nachází ve prospěch pracovní teorie hodnoty řecká data. Zkoumá odchylky, korelace a srovnání s jinými základy hodnoty. Kliman zpochybňuje výklad vysokých korelací napříč odvětvími. K opatrnosti vybízí už rozdílná velikost odvětví. Vynásobíme-li práci i tržbu na kus počtem prodaných kusů, velké odvětví může mít obě souhrnné veličiny vysoké, i když vzájemné poměry jednotkových cen pracovním hodnotám příliš neodpovídají. ([9](#marx-value-ref-9), [10](#marx-value-ref-10))
+
+Novější testy dávají marxistické argumentaci značnou váhu. Işıkara a Mokre uvádějí malé a stálé odchylky v datech ze 42 zemí za 15 let. Cheng a Li podle čínských tabulek vstupů a výstupů zjišťují, že přímé ceny odvozené z pracovní hodnoty se napříč odvětvími liší od tržních cen v průměru o 17 až 18 %. Výrobní ceny podle Marxe i Sraffy se tržním cenám blíží více. I v rámci této tradice tedy záleží na tom, jak ceny počítáme. ([12](#marx-value-ref-12), [13](#marx-value-ref-13))
+
+Vaona v deseti zemích OECD nenachází oporu pro konkrétní ricardovskou aproximaci, kterou testuje pomocí panelových dat. Studie kladou různé otázky. Přesvědčivější srovnání by ponechalo stálé vymezení odvětví, zveřejnilo způsob normalizace a soupeřící nákladové modely nechalo předpovídat změny relativních cen v letech vynechaných při odhadu. Ani jasné vítězství v předpovědích by nerozhodlo o vlastnictví. ([11](#marx-value-ref-11))
+
+### Změňme minulost téže smlouvy
+
+Představme si, že přadlák má doma použitelný kolovrat, ale raději dostane jistou mzdu už dnes. Majitel přádelny nakoupí bavlnu dřív, než zjistí, zda bude příze v módě. Mises odlišuje výnos z lepšího odhadu poptávky oproti ostatním zájemcům od úroku z vložených prostředků. Špatný odhad může připravit majitele o celý vklad. Přenesení rizika pomáhá vysvětlit, proč se přadlák vzdá nároku na zbytek tržeb výměnou za pevnou odměnu. ([8](#marx-value-ref-8))
+
+Marxista může to vše uznat a ptát se, proč výrobní zařízení zpravidla vlastní jedna třída. Dejme tomu, že majitel včera domácnosti náčiní zabavil. Stejná mzda může být výhodnější než hlad, přesto má přadlák na náčiní dál nárok. Prozkoumejme, jak se vlastnictví převádělo, co brání vzniku družstev a zda může pracovník bez obav z odvety přijmout jinou nabídku. Dobrovolnou spolupráci v přádelně si představit lze. Obhajoba konkrétního podniku vyžaduje doklady o všech třech věcech, i kdyby právo vymáhaly soukromé subjekty. ([2](#marx-value-ref-2))
+
+### Mohla by se osamostatnit celá dílna?
+
+Deset zaměstnanců má k dispozici jednu volnou sadu nářadí. Každý by si ji mohl vzít a pracovat samostatně, kdyby ostatních devět zůstalo. Pro každého tedy existuje schůdná cesta ven. Všech deset se ale dnes samostatně živit nemůže. Námitku G. A. Cohena o kolektivní nesvobodě tak nevyvrací poukaz na to, že kterýkoli jednotlivý pracovník by se mohl stát vlastníkem. ([14](#marx-value-ref-14))
+
+Teď se o nářadí mohou dělit na směny. Dílna může být jejich a závislost na šéfovi zmizí, i když na sobě budou dál vzájemně závislí. Socialistovi často jde právě o společné rozhodování o investicích. Počet živnostníků to nezachytí. Zastánce trhu se může právem ptát, co skupině brání pronajmout si vybavení či získat úvěr krytý zakázkami. Právní překážka založení družstva, věřitel neschopný ověřit dovednosti nového týmu a fyzický nedostatek nářadí vyžadují různá řešení.
+
+### Co změnil nákup nářadí
+
+Na severu Ugandy žádali mladí dospělí ve skupinách o prostředky na zahájení řemeslné činnosti. Ze způsobilých skupin vybral los příjemce grantů v průměru 382 dolarů na člena. Velká část peněz šla na nářadí a materiál. Po čtyřech letech měly podpořené skupiny o 57 % více podnikatelského majetku a vydělávaly o 38 % více než srovnávací skupiny. Někteří začali nabírat zaměstnance. Přístup ke kapitálu změnil skutečné příležitosti, včetně možnosti stát se zaměstnavatelem. ([15](#marx-value-ref-15))
+
+Po devíti letech si srovnávací skupina zvýšila výdělky podnikáním a příležitostnou prací. Výdělky, zaměstnanost a spotřeba obou skupin se sblížily. Rozdíly v dlouhodobém majetku a kvalifikované práci zůstaly. Pozdější pozorování upřesňuje výklad téhož pokusu. Dřívější příjem mohl zaplatit několik let lepšího života a dvě stejně placené práce mohou dávat člověku různou míru kontroly nad pracovním dnem. ([16](#marx-value-ref-16))
+
+Vesnici plné nových truhlářů mohou dojít zákazníci, nebo naopak přiláká velkoobchodníka s nábytkem. Rozlišit tyto výsledky pomůže pokus s různým podílem podpořených skupin v jednotlivých obcích a sledování ostatních výrobců, mezd a vstupu do společného vlastnictví. I při trvalém nedostatku alternativ zbývá etická otázka. Které pravomoci nad prací druhých vyžadují ospravedlnění a odstranilo by je společné vlastnictví či snazší odchod?
+
+<a id="marx-value-refs"></a>
+
+### Sources · Prameny
+
+<a id="marx-value-ref-1"></a>
+
+**1.** Karl Marx (1867). [Capital, Volume I, Chapter 1. Commodities](<https://www.marxists.org/archive/marx/works/1867-c1/ch01.htm>)
+
+Section 1 defines socially necessary labor time and uses the power loom to distinguish it from hours actually spent. / První oddíl vymezuje společensky nutnou pracovní dobu a na příkladu mechanického stavu ji odlišuje od skutečně odpracovaných hodin.
+
+<a id="marx-value-ref-2"></a>
+
+**2.** Karl Marx (1867). [Capital, Volume I, Chapter 6. The Buying and Selling of Labour-Power](<https://www.marxists.org/archive/marx/works/1867-c1/ch06.htm>)
+
+Look for the worker’s two freedoms and the historical and moral element in the value of labor power. / Všimněte si dvojí svobody dělníka a historického a morálního prvku v hodnotě pracovní síly.
+
+[Kapitál, I. díl, kapitola 4, oddíl 3 – Koupě a prodej pracovní síly](<https://www.marxists.org/cestina/marx-engels/1867/kapital/ch04.htm>)
+
+<a id="marx-value-ref-3"></a>
+
+**3.** Karl Marx (1867). [Capital, Volume I, Chapter 7. The Labour-Process and the Process of Producing Surplus-Value](<https://www.marxists.org/archive/marx/works/1867-c1/ch07.htm>)
+
+Section 2 follows cotton and spindle wear through a working day. The numbers here are a separate illustration. / Druhý oddíl sleduje během pracovní doby spotřebu bavlny a opotřebení vřeten. Čísla v našem příkladu jsme zvolili sami.
+
+<a id="marx-value-ref-4"></a>
+
+**4.** Karel Marx (1954). [Kapitál. Kritika politické ekonomie. Díl první. Výrobní proces kapitálu](<https://www.marxists.org/cestina/marx-engels/1867/kapital/index.htm>)
+
+Theodor Šmeral’s Czech translation uses different chapter numbers. Compare chapters 1, 4 and 5. / Český překlad Theodora Šmerala člení text jinak než anglické vydání. Srovnejte kapitoly 1, 4 a 5.
+
+<a id="marx-value-ref-5"></a>
+
+**5.** Karl Marx (1894). [Capital, Volume III, Chapter 9. Formation of a General Rate of Profit (Average Rate of Profit) and Transformation of the Values of Commodities into Prices of Production](<https://www.marxists.org/archive/marx/works/1894-c3/ch09.htm>)
+
+The tables allocate average profit. Marx also flags the risk of equating input costs with input values. / Tabulky ukazují, jak se rozděluje průměrný zisk. Marx upozorňuje i na riziko ztotožnění nákladů na vstupy s jejich hodnotami.
+
+<a id="marx-value-ref-6"></a>
+
+**6.** Eugen von Böhm-Bawerk (1896). [Karl Marx and the Close of His System, Chapter III. The Question of the Contradiction](<https://www.marxists.org/subject/economy/authors/bohm/ch03.htm>)
+
+The opening dilemma concerns proportional exchange and equal rates of return on differently composed capitals. / Úvodní dilema se týká směny v poměru pracovních hodnot a stejné výnosnosti kapitálů různého složení.
+
+<a id="marx-value-ref-7"></a>
+
+**7.** Rudolf Hilferding (1904). [Böhm-Bawerk’s Criticism of Marx, Chapter II. Value and Average Profit](<https://www.marxists.org/archive/hilferding/1904/criticism/ch02.htm>)
+
+The five branches illustrate redistribution of total surplus through competition. English translation by Eden and Cedar Paul. / Pět odvětví ilustruje, jak konkurence přerozděluje celkovou nadhodnotu. Do angličtiny přeložili Eden a Cedar Paul.
+
+<a id="marx-value-ref-8"></a>
+
+**8.** Ludwig von Mises (1951). [Profit and Loss](<https://mises.org/mises-daily/profit-and-loss>)
+
+Part A, first two sections. Mises distinguishes entrepreneurial forecasting from other sources of business income. / Část A, první dva oddíly. Mises odlišuje podnikatelský odhad budoucnosti od jiných zdrojů příjmů podniku.
+
+<a id="marx-value-ref-9"></a>
+
+**9.** Lefteris Tsoulfidis (2002). [Values, prices of production and market prices: some more evidence from the Greek economy](<https://ideas.repec.org/a/oup/cambje/v26y2002i3p359-369.html>)
+
+Cambridge Journal of Economics 26, pp. 359–369. The abstract lists deviations, correlations and comparisons with other bases. / Cambridge Journal of Economics 26, s. 359–369. Abstrakt uvádí odchylky, korelace a srovnání s jinými základy hodnoty.
+
+<a id="marx-value-ref-10"></a>
+
+**10.** Andrew Kliman (2008). [What is spurious correlation? a reply to Díaz and Osuna](<https://ideas.repec.org/a/mes/postke/v31y2008i2p345-356.html>)
+
+Journal of Post Keynesian Economics 31, pp. 345–356. The abstract sets out a dispute about correlations across industries. / Journal of Post Keynesian Economics 31, s. 345–356. Abstrakt vymezuje spor o korelace mezi odvětvími.
+
+<a id="marx-value-ref-11"></a>
+
+**11.** Andrea Vaona (2014). [A panel data approach to price–value correlations](<https://link.springer.com/article/10.1007/s00181-013-0733-2>)
+
+Empirical Economics 47, pp. 21–34. The abstract specifies the Ricardian hypothesis and ten OECD economies. / Empirical Economics 47, s. 21–34. Abstrakt vymezuje ricardovskou hypotézu a soubor deseti ekonomik OECD.
+
+<a id="marx-value-ref-12"></a>
+
+**12.** Güney Işıkara and Patrick Mokre (2022). [Price-Value Deviations and the Labour Theory of Value: Evidence from 42 Countries, 2000–2017](<https://ideas.repec.org/a/taf/revpoe/v34y2022i1p165-180.html>)
+
+Review of Political Economy 34, pp. 165–180. The abstract specifies 42 countries and 15 years of observations within the period in the title. / Review of Political Economy 34, s. 165–180. Abstrakt uvádí 42 zemí a 15 let pozorování v rámci období uvedeného v názvu.
+
+<a id="marx-value-ref-13"></a>
+
+**13.** Han Cheng and Minqi Li (2020). [Do Labor Values Explain Chinese Prices? Evidence from China’s Input-Output Tables, 1990–2012](<https://ideas.repec.org/a/sae/reorpe/v52y2020i1p115-136.html>)
+
+Review of Radical Political Economics 52, pp. 115–136. The abstract separates deviations across sectors from changes in relative prices over time. / Review of Radical Political Economics 52, s. 115–136. Abstrakt rozlišuje odchylky napříč odvětvími a změny vzájemných poměrů cen v čase.
+
+<a id="marx-value-ref-14"></a>
+
+**14.** G. A. Cohen (1983). [The Structure of Proletarian Unfreedom](<https://philpapers.org/rec/COHTSO>)
+
+Cohen asks whether options open to individual proletarians can be exercised collectively. The workshop example here is our illustration. / Cohen se ptá, zda možnosti jednotlivých proletářů může využít celá třída současně. Příklad s dílnou je náš.
+
+<a id="marx-value-ref-15"></a>
+
+**15.** Christopher Blattman, Nathan Fiala and Sebastian Martinez (2014). [Generating Skilled Self-Employment in Developing Countries: Experimental Evidence from Uganda](<https://doi.org/10.1093/qje/qjt057>)
+
+The four-year estimates in the abstract compare eligible groups offered grants with eligible controls. The relevant margin is access to start-up capital. / Čtyřleté odhady v abstraktu srovnávají způsobilé skupiny, které dostaly nabídku grantu, s kontrolními. Jde o přístup k počátečnímu kapitálu.
+
+<a id="marx-value-ref-16"></a>
+
+**16.** Christopher Blattman, Nathan Fiala and Sebastian Martinez (2020). [The Long-Term Impacts of Grants on Poverty: Nine-Year Evidence from Uganda’s Youth Opportunities Program](<https://doi.org/10.1257/aeri.20190224>)
+
+The abstract revisits the same experiment after nine years. Compare differences in earnings with differences in assets and skilled work. / Abstrakt se vrací k témuž pokusu po devíti letech. Porovnejte rozdíly ve výdělcích s rozdíly v majetku a kvalifikované práci.
+
+[Audit](#audit-marx-value) · [Debate · Debata](http://localhost:3000/#claims/marx-value) · [Index · Rejstřík](#index)
+
+<a id="china-poverty-en"></a>
+
+## Who gets credit for China’s fall in poverty?
+
+[Česky](#china-poverty-cs) · [Sources](#china-poverty-refs) · [Audit](#audit-china-poverty) · [Contents](#index)
+
+Greater freedom for farm households was central to early gains. Later trade, industrial competition, infrastructure and targeted aid had different roles. China’s experience gives strong reasons to take incentives seriously and weak grounds for declaring any whole system the winner.
+
+### What fell by nearly 800 million?
+
+A joint study by the World Bank and Chinese institutions reported in 2022 that over four decades the number of people in China below the international extreme poverty line had fallen by close to 800 million. The threshold used then was $1.90 per person per day in purchasing power terms. Under the national line used in the report the decline was 770 million. The difference is a reminder to name the yardstick before comparing claims. ([1](#china-poverty-ref-1))
+
+The headline compares counts years apart. It does not follow the same 800 million people or tell us how far above the line anyone ended up. A household just over the threshold can still be one missed paycheck away from hunger. Nor does an aggregate count identify which decisions by the Communist Party helped, which hindered and which responded to changes already taking place.
+
+### An extra hour on the family plot
+
+Imagine ten households sharing the harvest equally. An extra hour spent clearing an irrigation ditch saves twenty kilos of grain. The family doing the work receives two kilos. Under a household contract with a fixed delivery obligation already met, the same family could keep the entire extra twenty. The physical return to the hour is unchanged. The reward to the person deciding whether to work has changed tenfold. This illustration assumes the ditch serves one plot. A shared canal still needs coordination across families.
+
+On 31 May 1980 Deng Xiaoping endorsed household quotas already used in Feixi and contracting in Fengyang, both in Anhui. He also reaffirmed the collective economy as the objective. Farmers and local teams were experimenting before the national leader offered that endorsement. One can give Deng credit for defending a change without treating him as its sole inventor or assuming farmers acquired unrestricted title to the land. ([2](#china-poverty-ref-2))
+
+Using provincial data over time, Justin Yifu Lin attributes about half of agricultural output growth in 1978–84 to decollectivization. Higher state procurement prices also helped, largely through changes in the inputs farmers used. The estimate concerns growth in farm output. Turning it into half the national decline in poverty over forty years would change both the outcome and the period. ([3](#china-poverty-ref-3))
+
+### The factory arrived on a different timetable
+
+Ravallion and Chen find that rural growth, especially agriculture, was particularly important for poverty reduction over 1980–2001. Rising rural inequality slowed progress. External trade appears to have had little short-run impact in their analysis. That makes sense if a poor family’s first gains came from its own crops long before anyone could commute to an export factory. ([4](#china-poverty-ref-4))
+
+Deng advocated opening more cities after visiting Shenzhen in 1984. China joined the World Trade Organization on 11 December 2001. Studying manufacturing firms around accession, Brandt and colleagues find that lower tariffs on competing final goods raised productivity and squeezed price markups. Cheaper imported inputs raised productivity too, while markups increased. A more productive factory can pass savings to buyers, retain them or pay workers more. Firm data alone cannot allocate those gains among poor families. ([5](#china-poverty-ref-5), [6](#china-poverty-ref-6), [7](#china-poverty-ref-7))
+
+### The strongest case for a mixed economy
+
+A contract is worth less where roads wash out and the buyer cannot reach the farm. A factory offering skilled work does little for a child who never learned to read. The joint report emphasizes education, public infrastructure, competition and targeted assistance for persistent poverty. These can be complements. The ability to keep a surplus matters more when a road connects the grower to several bidders. ([1](#china-poverty-ref-1))
+
+Aghion and coauthors studied medium and large Chinese enterprises over 1998–2007. They report stronger productivity growth when industrial policy reached competitive sectors or encouraged competition, for example by spreading support among firms. This challenges an automatic presumption that every intervention destroys rivalry. It also gives a minister little reason to protect one politically connected producer from entry. Productivity among recipients leaves the burden on taxpayers and excluded firms to be counted. ([8](#china-poverty-ref-8))
+
+### A test that both sides could lose
+
+Compare similar villages gaining household contracts at different dates, distinguish places already served by all-weather roads and follow consumption among families initially near the bottom. Check whether early adopters were improving faster already. Strong gains only where both reforms and roads were present would favor complementarity. Equal gains without the roads would weaken that particular public investment argument. Neither pattern by itself tells us whether a cooperative could have built the road more cheaply. China’s reforms reveal the value of changing particular rights and incentives inside a state-led economy. They leave the performance of anarcho-capitalism unobserved.
+
+### Who owned the workshop next door?
+
+Suppose the family that kept twenty kilos now has a daughter looking for winter work. A workshop making pumps has a buyer but needs credit for a lathe. The township guarantees the loan, exercises control over the workshop and takes some of its earnings to pay for a school. A socialist can accept every detail of the harvest example and still ask whether a collective institution made the daughter’s first factory job possible.
+
+Lynette Ong describes how township authorities guaranteed loans that local financial institutions would otherwise have withheld. Collective firms financed public goods and sent profits and taxes to the same authorities. Loan defaults left substantial local debts. On this account a lender needed someone powerful enough to stand behind the workshop. The arrangement also made residents answer for bets they might have declined if asked individually. ([9](#china-poverty-ref-9))
+
+### Two ways to judge the same lathe
+
+Go Yano and Maho Shiraishi compare technical efficiency across enterprise types in Wuxi shortly before large-scale privatization began in 1998. They allow for how much machinery firms actually put to work. Their results cast doubt on an influential diagnosis that vaguely defined property rights had become incompatible with efficient production. Managers could have substantial room to respond to buyers even when several parties shared control. ([10](#china-poverty-ref-10))
+
+Chun Chang, Brian McCall and Yijiang Wang follow 80 rural enterprises over ten years. First came contracts tying managers’ rewards to performance. Later, firms could change who controlled decisions and received income. Managerial incentives alone showed a positive but statistically uncertain improvement. Under clearer rights the authors report significantly better financial performance than under community ownership with those incentives. Their measures include returns on assets and equity. ([11](#china-poverty-ref-11))
+
+Both findings could hold. Imagine the lathe still makes parts for ten pumps a day after a sale. The firm stops paying for the school and reports a higher profit. The family now faces school fees. Alternatively, new management could discover a better buyer and raise wages while the school keeps every payment. Only the second example clearly improves the daughter’s position. The timing of sales might itself reflect the arrival of those buyers.
+
+### Who could refuse the guarantee?
+
+A libertarian can defend a jointly owned workshop that members choose to finance. The harder question is whether rival workshops could borrow on comparable terms without political sponsorship. Compare communities before and after independent lenders enter, including failed firms. Record loan losses, school fees and earnings of families initially below the poverty line. If collective firms keep creating better jobs on equal credit terms while covering their own defaults, advocates of compulsory privatization lose a central argument. If an outsider can offer the same security yet cannot obtain a loan, the success of the favored shop is weak evidence for its ownership form.
+
+<a id="china-poverty-cs"></a>
+
+## Komu patří zásluha za pokles chudoby v Číně?
+
+[English](#china-poverty-en) · [Prameny](#china-poverty-refs) · [Audit](#audit-china-poverty) · [Obsah](#index)
+
+Zpočátku měla zásadní význam větší volnost rolnických rodin. Později hrály různé role obchod, soutěž v průmyslu, infrastruktura a cílená pomoc. Čínská zkušenost dává pádné důvody brát vážně ekonomické pobídky. O převaze jednoho systému nad druhým však vypovídá jen málo.
+
+### Čeho ubylo téměř 800 milionů?
+
+Podle společné studie Světové banky a čínských institucí z roku 2022 klesl v Číně za čtyři desetiletí počet lidí pod mezinárodní hranicí extrémní chudoby téměř o 800 milionů. Tehdejší hranice činila 1,90 dolaru na osobu a den v přepočtu podle parity kupní síly. Při použití čínské hranice chudoby z téže zprávy činil pokles 770 milionů. Než začneme porovnávat výroky o chudobě, vyjasněme si proto měřítko. ([1](#china-poverty-ref-1))
+
+Titulní údaj porovnává počty ve dvou vzdálených letech. Nesleduje osudy týchž 800 milionů lidí ani neříká, jak vysoko nad hranici se kdo dostal. Rodině těsně nad ní může k hladu stačit jediná vynechaná výplata. Z celkového čísla se také nedozvíme, která rozhodnutí komunistické strany pomohla, která uškodila a která reagovala na již probíhající změny.
+
+### Hodina navíc na rodinném políčku
+
+Deset rodin se dělí o úrodu rovným dílem. Hodina práce navíc při čištění zavlažovací strouhy zachrání dvacet kilogramů obilí. Rodina, která práci vykonala, dostane dvě kila. Kdyby měla vlastní smlouvu s pevně stanovenou povinnou dodávkou, kterou už splnila, mohla by si nechat všech dvacet kilo navíc. Fyzický výnos hodiny práce se nezměnil. Odměna toho, kdo se rozhoduje, zda pracovat, vzrostla desetinásobně. Předpokládáme, že strouha slouží jednomu políčku. U společného kanálu se rodiny pořád musejí domluvit.
+
+Dne 31. května 1980 se Teng Siao-pching zastal kvót pro jednotlivé domácnosti, které se už používaly v okrese Fej-si, i smluvního hospodaření ve Feng-jangu. Oba okresy leží v provincii An-chuej. Zároveň potvrdil, že cílem zůstává kolektivní hospodářství. Rolníci a místní výrobní skupiny zkoušeli nové postupy dřív, než je podpořil vůdce země. Tengovi můžeme přiznat zásluhu za obhajobu změny, aniž bychom ho pokládali za jejího jediného původce nebo předpokládali, že rolníci získali neomezené vlastnictví půdy. ([2](#china-poverty-ref-2))
+
+Justin Yifu Lin na základě údajů za jednotlivé provincie v čase připisuje dekolektivizaci přibližně polovinu růstu zemědělské produkce v letech 1978 až 1984. Přispěly i vyšší státní výkupní ceny, především změnami v použití výrobních vstupů. Odhad se týká růstu zemědělské produkce. Kdybychom z něj udělali polovinu celostátního poklesu chudoby za čtyřicet let, zaměnili bychom sledovanou veličinu i období. ([3](#china-poverty-ref-3))
+
+### Továrny přicházely v jinou dobu
+
+Martin Ravallion a Shaohua Chen ve své studii zjišťují, že k poklesu chudoby v letech 1980 až 2001 přispěl zejména růst venkovského hospodářství, zvláště zemědělství. Rostoucí nerovnost na venkově pokrok brzdila. Zahraniční obchod měl podle jejich rozboru v krátkém období malý vliv. Dává to smysl, pokud si chudá rodina nejprve polepšila vlastní sklizní, dlouho předtím, než mohl někdo z ní dojíždět do továrny vyrábějící na vývoz. ([4](#china-poverty-ref-4))
+
+Po návštěvě Šen-čenu v roce 1984 Teng prosazoval otevření dalších měst světu. Do Světové obchodní organizace vstoupila Čína 11. prosince 2001. Brandt a kolegové zkoumali zpracovatelské podniky v období vstupu. Podle nich snížení cel na konkurenční hotové výrobky zvýšilo produktivitu a stlačilo cenové přirážky. Levnější dovážené vstupy také zvýšily produktivitu, ale přirážky vzrostly. Produktivnější továrna může úspory promítnout do cen, ponechat si je nebo lépe zaplatit zaměstnance. Jen z podnikových údajů nevyčteme, jak se o přínosy podělily chudé rodiny. ([5](#china-poverty-ref-5), [6](#china-poverty-ref-6), [7](#china-poverty-ref-7))
+
+### Nejsilnější argument pro smíšenou ekonomiku
+
+Smlouva má menší cenu tam, kde voda pravidelně strhává cesty a kupec se na statek nedostane. Továrna nabízející kvalifikovanou práci sotva pomůže dítěti, které se nikdy nenaučilo číst. Společná zpráva zdůrazňuje vzdělání, veřejnou infrastrukturu, konkurenci a cílenou pomoc lidem v přetrvávající chudobě. Jedno může zvyšovat užitek druhého. Právo ponechat si přebytek je cennější, když díky silnici může pěstitel prodávat několika zájemcům. ([1](#china-poverty-ref-1))
+
+Aghion a spoluautoři zkoumali čínské střední a velké podniky v letech 1998 až 2007. Zjistili rychlejší růst produktivity tam, kde průmyslová politika směřovala do odvětví se silnou konkurencí nebo soutěž podporovala, třeba rozložením pomoci mezi více podniků. To zpochybňuje představu, že každý zásah automaticky ničí soutěž. Ministrovi to zároveň dává pramálo důvodů chránit jediného politicky spřízněného výrobce před příchodem konkurence. Vedle produktivity příjemců je třeba započítat i náklady daňových poplatníků a opomenutých firem. ([8](#china-poverty-ref-8))
+
+### Zkouška, v níž mohou neuspět obě strany
+
+Porovnejme podobné vsi, kde domácnosti dostaly vlastní smlouvy v různou dobu. Rozlišme ty, které už měly celoročně sjízdnou cestu, a sledujme spotřebu původně nejchudších rodin. Ověřme, zda se vesnicím, které přijaly reformu brzy, nedařilo lépe už předtím. Výrazné zlepšení jen tam, kde se sešly reformy i silnice, by svědčilo pro vzájemné doplňování obou vlivů. Stejné zlepšení bez silnic by tento konkrétní argument pro veřejné investice oslabilo. Ani jeden výsledek sám neřekne, zda by cestu levněji postavilo družstvo. Čínské reformy odhalují přínos změn konkrétních práv a pobídek ve státem řízené ekonomice. Výsledky anarchokapitalismu na nich pozorovat nemůžeme.
+
+### Komu patřila sousední dílna?
+
+Rodina, které zůstalo dvacet kilo úrody navíc, má dceru a ta si na zimu hledá práci. Dílna vyrábějící čerpadla má odběratele, potřebuje však úvěr na soustruh. Místní samospráva za půjčku ručí, dílnu řídí a z části výnosů financuje školu. Socialista může přijmout celý předchozí příklad s úrodou a přesto se ptát, zda dceři první práci v průmyslu neumožnila právě kolektivní instituce.
+
+Lynette Ongová popisuje, jak místní samosprávy ručily za úvěry, které by jinak místní finanční instituce neposkytly. Kolektivní podniky hradily veřejné statky a odváděly zisky i daně týmž samosprávám. Nesplacené půjčky po sobě zanechaly značné místní dluhy. V tomto výkladu věřitel potřeboval někoho dostatečně silného, aby se za dílnu zaručil. Obyvatelé ale také nesli rizika, která by jednotlivě možná odmítli. ([9](#china-poverty-ref-9))
+
+### Dvě měřítka pro tentýž soustruh
+
+Go Yano a Maho Shiraishi srovnávají technickou efektivitu různých typů podniků ve Wu-si krátce před zahájením rozsáhlé privatizace v roce 1998. Zohledňují, nakolik firmy skutečně využívaly stroje. Výsledky zpochybňují rozšířený názor, že nejasně vymezená vlastnická práva už nebylo možné skloubit s efektivní výrobou. Vedení mohlo mít značný prostor reagovat na poptávku i tam, kde se o rozhodování dělilo více stran. ([10](#china-poverty-ref-10))
+
+Chun Chang, Brian McCall a Yijiang Wang sledují 80 venkovských podniků po deset let. Nejdříve přišly smlouvy vázající odměny vedení na výsledky. Později mohly firmy změnit, kdo rozhoduje a komu plynou příjmy. Samotné motivační smlouvy provázelo zlepšení, které bylo statisticky nejisté. Při jasnějším vymezení práv autoři uvádějí významně lepší finanční výsledky než při vlastnictví obcí s týmiž pobídkami. Sledují mimo jiné rentabilitu aktiv a vlastního kapitálu. ([11](#china-poverty-ref-11))
+
+Oba výsledky mohou platit zároveň. Představme si, že ze soustruhu dál vycházejí díly na deset čerpadel denně. Po prodeji firma přestane přispívat na školu a vykáže vyšší zisk. Rodina teď platí školné. V jiném případě může nové vedení najít lepšího odběratele a zvýšit mzdy, aniž by škola přišla o jediný příspěvek. Jen ve druhém příkladu se postavení dcery jednoznačně zlepšuje. Už samotné načasování prodeje přitom mohlo souviset s příchodem odběratelů.
+
+### Kdo mohl záruku odmítnout?
+
+Libertarián může hájit společně vlastněnou dílnu, kterou se členové sami rozhodnou financovat. Těžší otázkou je, zda si konkurenční dílny mohly půjčit za srovnatelných podmínek i bez politické záštity. Porovnejme obce před příchodem nezávislých věřitelů a po něm a zahrňme i zaniklé firmy. Sledujme úvěrové ztráty, školné i výdělky rodin původně pod hranicí chudoby. Budou-li kolektivní podniky i při stejných úvěrových podmínkách vytvářet lepší místa a samy krýt ztráty z nesplacených půjček, zastánci povinné privatizace přijdou o zásadní argument. Pokud jiný zájemce ani se stejným zajištěním půjčku nedostane, úspěch zvýhodněné dílny sotva doloží přednosti dané formy vlastnictví.
+
+<a id="china-poverty-refs"></a>
+
+### Sources · Prameny
+
+<a id="china-poverty-ref-1"></a>
+
+**1.** World Bank (2022). [Lifting 800 Million People Out of Poverty – New Report Looks at Lessons from China’s Experience](<https://www.worldbank.org/en/news/press-release/2022/04/01/lifting-800-million-people-out-of-poverty-new-report-looks-at-lessons-from-china-s-experience>)
+
+Release of 1 April summarizing the joint study with China’s Ministry of Finance and Development Research Center. See the two lines and two pillars. / Zpráva z 1. dubna shrnuje společnou studii s čínským ministerstvem financí a Výzkumným střediskem pro rozvoj. Viz dvě hranice chudoby a dva pilíře jejího snižování.
+
+<a id="china-poverty-ref-2"></a>
+
+**2.** Deng Xiaoping (1980). [On Questions of Rural Policy](<https://www.marxists.org/reference/archive/deng-xiaoping/1980/119.htm>)
+
+Talk dated 31 May, English text in the Deng archive. Opening examples from Feixi and Fengyang and discussion of the collective economy. / Projev z 31. května v anglickém znění z archivu Tengových textů. Úvodní příklady z okresů Fej-si a Feng-jang a výklad o kolektivním hospodářství.
+
+<a id="china-poverty-ref-3"></a>
+
+**3.** Justin Yifu Lin (1992). [Rural Reforms and Agricultural Growth in China](<https://ideas.repec.org/a/aea/aecrev/v82y1992i1p34-51.html>)
+
+American Economic Review 82(1), 34–51. Abstract on provincial panel estimates for output, productivity and procurement prices. / American Economic Review 82(1), 34–51. Abstrakt o odhadech produkce, produktivity a výkupních cen z panelových dat za provincie.
+
+<a id="china-poverty-ref-4"></a>
+
+**4.** Martin Ravallion and Shaohua Chen (2007). [China's (uneven) progress against poverty](<https://ideas.repec.org/a/eee/deveco/v82y2007i1p1-42.html>)
+
+Journal of Development Economics 82(1), 1–42. RePEc displays an abstract from another version covering 1980–2001. / Journal of Development Economics 82(1), 1–42. RePEc u článku uvádí abstrakt z jiné verze práce, který se týká období 1980 až 2001.
+
+<a id="china-poverty-ref-5"></a>
+
+**5.** Deng Xiaoping (1984). [Make a Success of Special Economic Zones and Open More Cities To the Outside World](<https://www.marxists.org/reference/archive/deng-xiaoping/1984/21.htm>)
+
+Talk dated 24 February, English text. See Deng’s account of visiting Shenzhen and his proposals for opening coastal cities. / Projev z 24. února v anglickém znění. Viz Tengovo líčení návštěvy Šen-čenu a návrhy na otevření pobřežních měst.
+
+<a id="china-poverty-ref-6"></a>
+
+**6.** World Trade Organization (2001). [China and the WTO](<https://www.wto.org/english/thewto_e/countries_e/china_e.htm>)
+
+WTO member profile. The date given is China’s accession, which the page records under member information. / Profil člena WTO. Uvedeným rokem je rok přistoupení Číny podle údajů o členství.
+
+<a id="china-poverty-ref-7"></a>
+
+**7.** Loren Brandt, Johannes Van Biesebroeck, Luhang Wang and Yifan Zhang (2017). [WTO Accession and Performance of Chinese Manufacturing Firms](<https://ideas.repec.org/a/aea/aecrev/v107y2017i9p2784-2820.html>)
+
+American Economic Review 107(9), 2784–2820. Abstract distinguishes changes in tariffs on inputs and outputs, markups and productivity. / American Economic Review 107(9), 2784–2820. Abstrakt rozlišuje změny cel na vstupy a výrobky, cenových přirážek a produktivity.
+
+<a id="china-poverty-ref-8"></a>
+
+**8.** Philippe Aghion et al. (2015). [Industrial Policy and Competition](<https://ideas.repec.org/a/aea/aejmac/v7y2015i4p1-32.html>)
+
+American Economic Journal: Macroeconomics 7(4), 1–32. Abstract on Chinese medium and large enterprises, 1998–2007. / American Economic Journal: Macroeconomics 7(4), 1–32. Abstrakt o čínských středních a velkých podnicích v letech 1998 až 2007.
+
+<a id="china-poverty-ref-9"></a>
+
+**9.** Lynette Ong (2006). [The Political Economy of Township Government Debt, Township Enterprises and Rural Financial Institutions in China](<https://doi.org/10.1017/S0305741006000208>)
+
+The China Quarterly 186, pp. 377–400. Journal abstract on loan guarantees, fiscal obligations and the destination of enterprise revenue. / The China Quarterly 186, s. 377–400. Abstrakt o úvěrových zárukách, rozpočtových závazcích a příjemcích výnosů podniků.
+
+<a id="china-poverty-ref-10"></a>
+
+**10.** Go Yano and Maho Shiraishi (2004). [Efficiency of Chinese Township and Village Enterprises and Property Rights in the 1990s: Case Study of Wuxi](<https://doi.org/10.1057/palgrave.ces.8100037>)
+
+Comparative Economic Studies 46, pp. 311–340. The published abstract explains the correction for equipment utilization and the timing of privatization. / Comparative Economic Studies 46, s. 311–340. Abstrakt vysvětluje, jak autoři zohlednili využití strojů a kdy začala privatizace.
+
+<a id="china-poverty-ref-11"></a>
+
+**11.** Chun Chang, Brian P. McCall and Yijiang Wang (2003). [Incentive contracting versus ownership reforms: evidence from China's township and village enterprises](<https://ideas.repec.org/a/eee/jcecon/v31y2003i3p414-428.html>)
+
+Journal of Comparative Economics 31(3), pp. 414–428. RePEc labels its abstract as borrowed from another version. Compare the two accounting returns. / Journal of Comparative Economics 31(3), s. 414–428. RePEc uvádí, že abstrakt převzal z jiné verze práce. Porovnejte oba ukazatele účetní rentability.
+
+[Audit](#audit-china-poverty) · [Debate · Debata](http://localhost:3000/#claims/china-poverty) · [Index · Rejstřík](#index)
+
+<a id="cybersyn-en"></a>
+
+## Did Cybersyn solve the calculation problem?
+
+[Česky](#cybersyn-cs) · [Sources](#cybersyn-refs) · [Audit](#audit-cybersyn) · [Contents](#index)
+
+Cybersyn showed how a public network could mobilize dispersed knowledge. Its use during a transport crisis offers little evidence about how to value rival capital investments without markets for production goods.
+
+### What would count as a solution?
+
+Imagine a government that can locate every spare truck by noon. By evening it can route essential supplies past a transport disruption. Has it also learned whether next year’s investment should go into trucks, railway sidings or cold storage?
+
+The economic calculation problem, as Mises posed it, concerns the second decision under common ownership of the means of production. He argued that independent exchange of production goods creates monetary prices against which competing uses can be appraised. Abolishing those exchanges removes that particular basis for calculation. A stronger proposition, that every alternative procedure must fail on any reasonable standard of performance, needs an additional argument. ([1](#cybersyn-ref-1))
+
+Hayek’s knowledge problem concerns who possesses the changing information needed to make decisions, how much of it can be communicated and how people can act on the rest. A public network might improve the use of dispersed knowledge even if its capital budgeting remained unchanged. This distinction matters for interpreting Chile’s experience. ([2](#cybersyn-ref-2))
+
+### The system and its historical setting
+
+In 1971 Fernando Flores, an engineer at Chile’s state development agency, invited British cybernetician Stafford Beer to help manage the growing nationalized sector under Salvador Allende. The design sought to preserve a degree of autonomy within enterprises while giving officials a timely view of problems spanning several plants. Historian Eden Medina reconstructs the political and technical tensions behind that aim. ([3](#cybersyn-ref-3))  ([4](#cybersyn-ref-4))
+
+Cybernet linked sites by telex. Cyberstride was designed to detect unusual movements in production indicators. CHECO was an economic simulation project. A prototype operations room presented information for discussion. These components reached different stages of development. A photograph of the operations room can give a misleading impression of how much of the proposed system was working at once. ([4](#cybersyn-ref-4))
+
+In October 1972 a strike by truck owners disrupted supplies. The government expanded its use of the telex network to respond to emergencies and help maintain distribution. Beer estimated traffic at 2,000 messages a day during the strike. Message volume documents the intensity of communication. It gives no direct measure of the additional goods delivered or the losses avoided. The military coup of September 1973 ended the experiment. ([4](#cybersyn-ref-4))
+
+### The strongest case for cybernetic planning
+
+A planner can leave decisions near the people who understand them. A plant can handle routine fluctuations locally and refer persistent disruptions to a coordinator with access to resources across plants. A sudden fall in output may warrant a phone call. The same change in an ordinary monthly report might arrive too late to matter.
+
+This design takes Hayek’s concern about local knowledge seriously. If a truck is stranded behind a damaged bridge, a dispatcher who knows the road may have more useful information than a buyer observing a higher freight rate. A network can also convey an urgent medical need from a community with little purchasing power. A public authority may reasonably give that need priority.
+
+The case grows stronger if a planning procedure can turn information into explicit comparisons. Cottrell and Cockshott propose calculating direct and indirect labor requirements with efficient algorithms and adjusting production in response to consumer choices. Their later proposal supplies a candidate rule for valuation. It should be evaluated on its own merits, separately from the Chilean project. ([5](#cybersyn-ref-5))
+
+### What a complete inventory leaves undecided
+
+Consider a deliberately small planning problem. One available truck can deliver either ten food packages or six medical kits today. Each trip takes the same labor and fuel. Let f and m represent the social weights on a delivered package and kit. If the aim is to maximize weighted deliveries, food wins when 10f exceeds 6m. The kits win when the inequality reverses.
+
+With both weights equal to one, food wins. If a clinic reports that the kits will prevent an outbreak and the weight on each kit rises to two, the kits win. Every physical quantity in the dispatch office can stay the same. A rule for updating priorities has changed the allocation.
+
+A planning authority can publicly choose weights, guarantee minimum deliveries or let local representatives negotiate. Once the objective and feasible options are specified, optimization can reveal the value of relaxing a constraint within that model. Economists call this a shadow price. Its usefulness depends on the objective, the constraints and which alternatives enter the model. Market bids likewise reflect an allocation of purchasing power and can omit harms to third parties.
+
+The more demanding Austrian objection concerns the options that never enter the comparison. Who can propose a new cold chain, obtain resources to try it, challenge the reported benefits and redirect investment after a failure? Answering those questions requires an account of authority, experiments and correction over time. ([1](#cybersyn-ref-1))  ([2](#cybersyn-ref-2))
+
+### A fair test of the historical claim
+
+For emergency distribution, compare delivery times, spoilage and unmet essential orders across similarly affected districts with different network access. Account for the possibility that the worst affected districts received better connections first. For investment, follow rival project proposals, forecasts, resources committed and subsequent revisions over several years.
+
+The strike supplies evidence for the first inquiry. The short life and limited scope of Cybersyn leave the second unresolved. Its violent termination also makes its disappearance poor evidence of economic failure. The defensible conclusion is that a public communication network helped coordinate a crisis response. The broader question of economic calculation remains open to competing institutional proposals.
+
+### What if residents set the priorities?
+
+Suppose the dispatch reports keep flagging the same clinic. A planner could invite residents to propose investments and let them allocate a fixed public budget. Mothers point to contaminated water. The clinic asks for refrigeration. A neighborhood upstream proposes drain repairs. This changes the alternatives on offer. A family that could never finance a drain can supply knowledge about where infection starts and cast the same vote as its landlord.
+
+A vote can authorize a sacrifice that no individual buyer could arrange. It can also conceal a cost borne by an unrepresented district. Ask the clinic to report expected illnesses prevented, have engineers publish the labor and parts displaced by each proposal and give residents a chance to revise the ranking. A list of priorities becomes more informative when people can see what must be given up at the margin.
+
+### Two ways to test public choice
+
+Brazilian municipalities using participatory budgeting in 1990–2004 devoted a larger budget share to health and sanitation. Infant mortality fell alongside this shift. A social return can thus be investigated through an outcome that matters to residents even when projects earn no sales revenue. A reforming mayor might also improve public health administration while introducing participation. The association alone cannot separate those channels. ([6](#cybersyn-ref-6))
+
+In Indonesia Olken randomly assigned 49 villages to select projects through meetings of representatives or direct votes. Direct voting substantially improved satisfaction and knowledge. Project choices changed much less, though some evidence suggests projects selected by women were located in poorer areas under direct voting. The comparison isolates a particular change in decision rights. The Brazilian comparison goes further toward final health outcomes but leaves more room for political selection. ([7](#cybersyn-ref-7))
+
+These later institutions illustrate a possible addition to Chile’s network. Neither study evaluates Cybersyn. The hardest next experiment would let several districts compete for the same engineers and steel, publish the projects each would cancel, and check whether disappointing results actually release resources. Choosing ends democratically has empirical support in a limited setting. Extending that judgment to the cost of producing the steel itself requires a further mechanism.
+
+<a id="cybersyn-cs"></a>
+
+## Vyřešil Cybersyn problém ekonomické kalkulace?
+
+[English](#cybersyn-en) · [Prameny](#cybersyn-refs) · [Audit](#audit-cybersyn) · [Obsah](#index)
+
+Cybersyn ukázal, jak může veřejná síť mobilizovat rozptýlené znalosti. Jeho použití během dopravní krize nabízí jen málo důkazů o tom, jak ocenit konkurenční kapitálové investice bez trhů pro výrobní zboží.
+
+### Co by se počítalo jako řešení?
+
+Představte si vládu, která dokáže do poledne lokalizovat každý náhradní náklaďák. Do večera může směrovat základní zásoby přes dopravní narušení. Dozvěděla se také, zda by investice v příštím roce měla jít do nákladních automobilů, železničních vleček nebo chladíren?
+
+Problém hospodářského výpočtu, jak to představoval Mises, se týká druhého rozhodnutí pod společným vlastnictvím výrobních prostředků. Tvrdil, že nezávislá výměna výrobního zboží vytváří peněžní ceny, proti nimž lze hodnotit konkurenční využití. Zrušení těchto výměn odstraňuje tento konkrétní základ pro výpočet. Silnější návrh, že každý alternativní postup musí selhat na jakémkoli rozumném standardu výkonnosti, potřebuje další argument. ([1](#cybersyn-ref-1))
+
+Hayekův problém se znalostmi se týká toho, kdo má měnící se informace potřebné k rozhodování, kolik z nich může být sděleno a jak lidé mohou jednat na zbytek. Veřejná síť by mohla zlepšit využívání rozptýlených znalostí, i kdyby její kapitálové rozpočtování zůstalo nezměněno. Toto rozlišení je důležité pro interpretaci zkušeností Chile. ([2](#cybersyn-ref-2))
+
+### Systém a jeho historické nastavení
+
+V roce 1971 Fernando Flores, inženýr v chilské státní rozvojové agentuře, pozval britského kybernetika Stafforda Beera, aby pomohl řídit rostoucí znárodněný sektor pod Salvadorem Allendem. Návrh se snažil zachovat určitý stupeň autonomie v podnicích a zároveň poskytnout úředníkům včasný pohled na problémy zahrnující několik závodů. Historik Eden Medina rekonstruuje politické a technické napětí, které za tímto cílem stojí. ([3](#cybersyn-ref-3))  ([4](#cybersyn-ref-4))
+
+Cybernet propojené stránky podle telex. Cyberstride byl navržen tak, aby detekoval neobvyklé pohyby výrobních ukazatelů. CHECO byl ekonomický simulační projekt. Prototypová operační místnost předložila informace k diskusi. Tyto komponenty dosáhly různých fází vývoje. Fotografie operační místnosti může vyvolat zavádějící dojem, jak velká část navrhovaného systému fungovala najednou. ([4](#cybersyn-ref-4))
+
+V říjnu 1972 stávka majitelů kamionů narušila dodávky. Vláda rozšířila své využívání telexové sítě, aby reagovala na mimořádné události a pomohla udržet distribuci. Pivo odhadovalo během stávky provoz na 2 000 zpráv denně. Volume zpráv dokumentuje intenzitu komunikace. Nedává přímou míru dodatečného dodaného zboží nebo ztráty, kterým se zabránilo. Vojenský převrat ze září 1973 experiment ukončil. ([4](#cybersyn-ref-4))
+
+### Nejsilnější případ pro kybernetické plánování
+
+Plánovač může nechat rozhodnutí v blízkosti lidí, kteří jim rozumí. Závod zvládne rutinní výkyvy lokálně a odkazuje na přetrvávající narušení koordinátora s přístupem ke zdrojům napříč rostlinami. Náhlý pokles výstupu může vyžadovat telefonát. Stejná změna v běžné měsíční zprávě by mohla přijít příliš pozdě na to, aby na ní záleželo.
+
+Tento návrh bere Hayekovy obavy o místní znalosti vážně. Pokud nákladní vozidlo uvízne za poškozeným mostem, dispečer, který zná silnici, může mít užitečnější informace než kupující, který pozoruje vyšší míru přepravy. Síť může také zprostředkovat naléhavou lékařskou potřebu od komunity s malou kupní silou. Veřejný orgán může tuto potřebu rozumně dát přednost.
+
+Případ se sílí, pokud plánovací postup může přeměnit informace na explicitní srovnání. Cottrell a Cockshott navrhují výpočet přímých a nepřímých požadavků na práci pomocí účinných algoritmů a úpravy výroby v reakci na volby spotřebitelů. Jejich pozdější návrh dodává kandidátské pravidlo pro ocenění. Měl by být hodnocen na základě vlastních zásluh, odděleně od chilského projektu. ([5](#cybersyn-ref-5))
+
+### Jaký kompletní inventář zanechá nerozhodnuté
+
+Zvažte záměrně malý plánovací problém. Jeden dostupný kamion může dnes doručit buď deset potravinových balíčků, nebo šest lékařských souprav. Každá cesta vyžaduje stejnou práci a palivo. Nechť f a m představují společenské váhy na dodaném balíčku a soupravě. Pokud je cílem maximalizovat vážené dodávky, jídlo vyhrává, když 10f přesahuje 6m. Stavebnice vyhrávají, když se nerovnost obrátí.
+
+S oběma váhami rovnými, jídlo vítězí. Pokud klinika hlásí, že soupravy zabrání epidemii a váha na každé soupravě stoupne na dvě, soupravy vyhrají. Každé fyzické množství v dispečinku může zůstat stejné. Pravidlo pro aktualizaci priorit změnilo přidělení.
+
+Plánovací orgán si může veřejně vybrat váhy, zaručit minimální dodávky nebo nechat místní zástupce vyjednávat. Jakmile jsou stanoveny objektivní a proveditelné možnosti, optimalizace může odhalit hodnotu uvolnění omezení v tomto modelu. Ekonomové tomu říkají stínová cena. Jeho užitečnost závisí na cíli, omezeních a na tom, které alternativy do modelu vstupují. Nabídky na trhu rovněž odrážejí rozdělení kupní síly a mohou třetím stranám vynechat škody.
+
+Náročnější rakouská námitka se týká možností, které nikdy nezačnou srovnání. Kdo může navrhnout nový chladící řetězec, získat zdroje, aby to zkusil, zpochybnit nahlášené výhody a přesměrovat investice po neúspěchu? Odpovědět na tyto otázky vyžaduje popis autority, experimentů a oprav v průběhu času. ([1](#cybersyn-ref-1))  ([2](#cybersyn-ref-2))
+
+### Spravedlivá zkouška historického tvrzení
+
+Pro nouzovou distribuci porovnejte dodací lhůty, zkažení a nenaplněné podstatné objednávky napříč podobně zasaženými okresy s různým přístupem k síti. Vysvětlit možnost, že nejhůře postižené okresy obdržely lepší spojení jako první. Pro investice se v průběhu několika let řiďte konkurenčními návrhy projektů, prognózami, zavázanými zdroji a následnými revizemi.
+
+Stávka poskytuje důkazy pro první vyšetřování. Krátký život a omezený rozsah Cybersynu ponechávají druhý nevyřešený. Její násilné ukončení také činí jeho zmizení špatným důkazem ekonomického selhání. Obhajitelným závěrem je, že veřejná komunikační síť pomohla koordinovat reakci na krizi. Širší otázka ekonomického výpočtu zůstává otevřená konkurenčním institucionálním návrhům.
+
+### Co když priority určí obyvatelé?
+
+Představme si, že se v hlášeních dispečinku stále opakuje stejná klinika. Plánovač může vyzvat obyvatele k předložení návrhů a nechat je rozdělit pevný veřejný rozpočet. Matky upozorní na znečištěnou vodu. Klinika žádá chladicí zařízení. Čtvrť výše proti proudu navrhne opravu kanalizace. Tím se mění i nabídka řešení. Rodina, která by sama kanalizaci nezaplatila, může vědět, odkud se nákaza šíří, a mít stejně silný hlas jako její domácí.
+
+Hlasováním lze schválit oběť, kterou by jediný kupující nedokázal dojednat. Může se v něm také ztratit náklad, který ponese nezastoupená čtvrť. Ať klinika odhadne počet případů nemoci, kterým lze předejít, technici zveřejní, kde budou chybět lidé a součástky u každé varianty, a obyvatelé dostanou možnost pořadí upravit. Seznam priorit řekne víc, když lidé vidí, čeho se vzdávají při poslední volbě.
+
+### Dva způsoby ověření veřejné volby
+
+Brazilské obce s participativním rozpočtem v letech 1990–2004 věnovaly větší podíl výdajů zdravotnictví a hygienické infrastruktuře. Současně klesala kojenecká úmrtnost. Společenský přínos tak lze zkoumat na výsledku důležitém pro obyvatele, i když projekty nemají tržby. Reformní starosta ale mohl současně se zapojením veřejnosti zlepšit i řízení zdravotnictví. Samotná souvislost tyto vlivy neoddělí. ([6](#cybersyn-ref-6))
+
+V Indonésii Olken náhodně rozdělil 49 vesnic mezi výběr projektů na schůzích zástupců a přímé hlasování. Přímá volba výrazně zvýšila spokojenost a informovanost. Výběr projektů se změnil mnohem méně, ačkoli některé výsledky naznačují, že projekty vybrané ženami při přímé volbě častěji připadly chudším oblastem. Pokus odděluje účinek konkrétní změny rozhodovacích práv. Brazilské srovnání jde dál ke zdravotním výsledkům, ale ponechává větší prostor pro politický výběr. ([7](#cybersyn-ref-7))
+
+Pozdější instituce ilustrují možné doplnění chilské sítě. Ani jedna studie nehodnotí samotný Cybersyn. Náročnější pokus by nechal několik okresů ucházet se o stejné techniky a ocel, zveřejnit projekty, které by každý zrušil, a ověřit, zda neuspokojivé výsledky skutečně uvolní zdroje. Demokratická volba cílů má v omezeném prostředí empirickou oporu. Ocenění nákladů na samotnou výrobu oceli vyžaduje další mechanismus.
+
+<a id="cybersyn-refs"></a>
+
+### Sources · Prameny
+
+<a id="cybersyn-ref-1"></a>
+
+**1.** Ludwig von Mises (1920). [Economic Calculation in the Socialist Commonwealth](<https://mises.org/online-book/economic-calculation-socialist-commonwealth/3-economic-calculation-socialist-commonwealth>)
+
+Section 3 gives the ownership and exchange argument. / Oddíl 3 uvádí argument vlastnictví a výměny.
+
+<a id="cybersyn-ref-2"></a>
+
+**2.** F. A. Hayek (1945). [The Use of Knowledge in Society](<https://www.econlib.org/library/Essays/hykKnw.html>)
+
+Sections III–VI discuss local knowledge and adjustment to change. / Oddíly III–VI diskutují o místních znalostech a přizpůsobení se změnám.
+
+<a id="cybersyn-ref-3"></a>
+
+**3.** Eden Medina (2006). [Designing Freedom, Regulating a Nation: Socialist Cybernetics in Allende’s Chile](<https://doi.org/10.1017/S0022216X06001179>)
+
+Journal of Latin American Studies 38(3), pp. 571–606. Historical analysis of the design and political context. / Časopis latinskoamerických studií 38(3), s. 571–606. Historická analýza návrhu a politického kontextu.
+
+<a id="cybersyn-ref-4"></a>
+
+**4.** Eden Medina (2023). [Project Cybersyn: Chile’s Radical Experiment in Cybernetic Socialism](<https://thereader.mitpress.mit.edu/project-cybersyn-chiles-radical-experiment-in-cybernetic-socialism/>)
+
+Open book excerpt. The section “Allende’s Last Year” documents the strike and Beer’s traffic estimate. / Otevřená kniha úryvek. Část „Allendův poslední rok“ dokumentuje stávku a odhad provozu piva.
+
+<a id="cybersyn-ref-5"></a>
+
+**5.** Allin Cottrell and W. Paul Cockshott (1993). [Calculation, Complexity and Planning: The Socialist Calculation Debate Once Again](<https://users.wfu.edu/cottrell/socialism_book/calculation_debate.pdf>)
+
+Sections 4.2.1–4.2.2 develop a computational alternative using labor time and consumer feedback. PDF. / Oddíly 4.2.1–4.2.2 vyvíjejí výpočetní alternativu s využitím pracovní doby a zpětné vazby od spotřebitelů. PDF.
+
+<a id="cybersyn-ref-6"></a>
+
+**6.** Sónia Gonçalves (2014). [The Effects of Participatory Budgeting on Municipal Expenditures and Infant Mortality in Brazil](<https://doi.org/10.1016/j.worlddev.2013.01.009>)
+
+The journal abstract links participatory budgeting to the composition of spending and infant mortality in Brazil. Municipal adoption was a political choice. / Abstrakt studie spojuje participativní rozpočtování se skladbou výdajů a kojeneckou úmrtností v Brazílii. O zavedení rozhodovaly obce politicky.
+
+<a id="cybersyn-ref-7"></a>
+
+**7.** Benjamin A. Olken (2010). [Direct Democracy and Local Public Goods: Evidence from a Field Experiment in Indonesia](<https://doi.org/10.1017/S0003055410000079>)
+
+The journal abstract separates village satisfaction from the types and locations of projects chosen by alternative voting procedures. / Abstrakt studie rozlišuje spokojenost obyvatel od druhů a umístění projektů vybraných různými hlasovacími postupy.
+
+[Audit](#audit-cybersyn) · [Debate · Debata](http://localhost:3000/#claims/cybersyn) · [Index · Rejstřík](#index)
+
+<a id="walmart-en"></a>
+
+## Could an economy plan like Walmart?
+
+[Česky](#walmart-cs) · [Sources](#walmart-refs) · [Audit](#audit-walmart) · [Contents](#index)
+
+Walmart demonstrates that large organizations can coordinate many activities internally. Its use of suppliers, outside carriers and consumer sales leaves open how well the same methods would work if one organization controlled all production.
+
+### Start with the trucks
+
+In its fiscal 2025 annual filing, Walmart reported 164 distribution facilities in its U.S. segment. Most purchases of store merchandise passed through them. Its own trucks carried most general merchandise and dry groceries. For most perishable groceries, Walmart contracted with outside carriers. The same retailer used two different ways to organize freight. ([1](#walmart-ref-1))
+
+Why should a company able to coordinate so many deliveries buy transport services from anyone else? That question cuts both ways. If markets are so good at coordination, why own trucks at all?
+
+### Take the planning argument seriously
+
+Leigh Phillips and Michal Rozworski argue that the scale of planning inside modern corporations gives democratic socialists a working example of coordination beyond spot markets. Their proposal is to put such capacities to social purposes under democratic control. They take issue with the claim that large, complex supply chains are intrinsically beyond the reach of deliberate organization. ([2](#walmart-ref-2))
+
+Consider a shipment of bottled water. A warehouse and the stores it serves could bargain over each pallet. Alternatively, a dispatcher could see deliveries in transit, store inventories and empty space on scheduled trucks. A single decision to redirect a load could avert a stockout at one store while costing another store very little. Requiring a fresh negotiation among departments for each change might make service worse.
+
+A public network could use similar methods to keep rural clinics supplied. Elected authorities might require delivery to every clinic within 24 hours, including routes that lose money. The existence of such a goal is a reason to examine what collective planning could accomplish. It also gives us a standard against which to judge it.
+
+### Coase asks where the firm should end
+
+Ronald Coase explained why a firm might replace a series of market contracts with instructions. Finding prices, negotiating terms, writing contracts and resolving disputes all use resources. Managers can sometimes coordinate the same activity more cheaply. Internal organization carries costs of its own, including supervision and mistakes. An organization deciding whether to expand should compare the extra costs of handling the next activity internally with the available alternatives. ([3](#walmart-ref-3))
+
+Suppose an outside carrier quotes $420 for a route. Arranging and checking the contract costs another $30. Using an available company truck would cost $320 in labor, fuel and wear. At first glance the private fleet saves $130. Now suppose taking the truck off another job forces the company to spend $180 covering that delivery. The full incremental cost of sending its own truck is $500. The carrier saves $50.
+
+These figures are illustrative. Walmart’s filing documents its mix of carriers without establishing what caused the difference between dry and perishable freight. A useful investigation would measure route density, refrigeration requirements, seasonal peaks and the cost of keeping spare capacity ready. Each could affect which arrangement is cheaper.
+
+### Where the calculation objection bites
+
+A dispatcher can act without asking stores to bid for every delivery. Meanwhile the company receives quotes from carriers, pays for fuel and observes which goods sell at the prices it sets. Those outside transactions supply some of the numbers used in internal comparisons.
+
+Mises argued that a manager running an existing operation performs only part of the work involved in allocating capital. Someone must also decide whether to build another distribution center, expand an independent refrigerated fleet or release the land and equipment for a different use. Rival investors make conflicting forecasts, commit resources and can lose control of those resources after persistent mistakes. ([4](#walmart-ref-4))
+
+If a single owner absorbed the carriers, the fuel producers and every competing user of the land, the outside quote in our example might disappear. It could assign an internal charge to truck time. The question is how that charge would respond to a new use for vehicles that the transport department has never considered.
+
+### Can an internal price do the job?
+
+A serious reply is that the opportunity cost of using a truck can sometimes be observed directly. If the vehicle is scarce, solve the dispatch problem with and without one extra truck. The difference in the best attainable outcome tells the planner what that truck is worth for the specified objective. Repeated trials can reveal better routes. Independent teams could propose new services and compete for experimental budgets.
+
+That reply weakens any claim that a missing market quote makes every comparison impossible. It still requires a process for identifying new options, setting priorities and stopping unsuccessful experiments. A private firm faces related hazards. Managers may hide mistakes, and profit can reward ignoring costs imposed on neighbors. An honest comparison has to count failures on both sides.
+
+A useful test would compare delivery reliability, total resources used, working conditions and adaptation to disruptions across public, private and mixed systems with similar obligations. Walmart gives powerful evidence that coordinated distribution can work at scale. Its own mixture of ownership and contracts gives little reason to assume that the most effective boundary of a firm must encompass the entire economy.
+
+### Can a head office invest well?
+
+Suppose a distant plant gains a direct flight to headquarters. Engineers can visit more often and a difficult upgrade becomes worth trying. If outside financing is expensive, headquarters might cancel a worthwhile upgrade elsewhere. A local manager who sees only the canceled order can reasonably complain. Judging the decision requires following both projects and asking how much the firm gains overall.
+
+Giroud and Mueller use new airline routes that shorten journeys between US plants and their headquarters. A local boom could attract both airlines and investment. The researchers compare plants within the same local economy and year whose headquarters lie in different places. They also check for different trends before the route opens. These checks reduce concern about a common local boom, though the routes were never randomly assigned. ([5](#walmart-ref-5))
+
+In firms facing financial constraints, investment rose by about $186,000 at the newly accessible plant and fell by about $179,000 across its siblings combined. The cutbacks fell especially on less productive plants, and firm productivity rose. The authors find no comparable drain on other plants in unconstrained firms. These are estimated changes relative to a comparison path. Subtracting the dollar amounts gives a change in investment spending, not a measure of the return earned. ([5](#walmart-ref-5))
+
+### Information or influence?
+
+Duchin and Sosyura find that division managers with social ties to the chief executive receive more capital. Where oversight is weak the authors find evidence consistent with favoritism and lower investment efficiency. Where headquarters knows little about local projects a trusted connection can convey useful information. Appointments and friendships are selective, so cutting every tie need not improve outcomes. ([6](#walmart-ref-6))
+
+These studies concern other firms. They give a socialist a stronger argument than counting Walmart shipments. People can redirect scarce investment productively without selling each plant to the highest bidder. A federation of public firms could try competing project teams, independent forecasts and published reviews of rejected proposals. A market advocate should ask what happens when the same body finances every alternative. Can a rejected team find another sponsor, and can outsiders withdraw resources from a persistently mistaken board? Those are concrete tests of the proposed federation.
+
+<a id="walmart-cs"></a>
+
+## Mohla by celá ekonomika plánovat jako Walmart?
+
+[English](#walmart-en) · [Prameny](#walmart-refs) · [Audit](#audit-walmart) · [Obsah](#index)
+
+Walmart prokazuje, že velké organizace mohou interně koordinovat mnoho aktivit. Jeho používání dodavatelů, externích dopravců a spotřebitelských prodejů ponechává otevřené, jak dobře by fungovaly stejné metody, kdyby jedna organizace kontrolovala veškerou výrobu.
+
+### Začněte s náklaďáky
+
+Ve svém fiskálním ročním podání 2025 Walmart oznámil 164 distribučních zařízení ve svém americkém segmentu. Většina nákupů zboží v obchodě prošla. Jeho vlastní nákladní automobily vezly nejmodernější zboží a suché potraviny. U většiny potravin, které lze zkazit, Walmart uzavřel smlouvu s externími nosiči. Stejný prodejce použil dva různé způsoby organizace nákladu. ([1](#walmart-ref-1))
+
+Proč by společnost schopná koordinovat tolik dodávek nakupovala dopravní služby od někoho jiného? Tato otázka škrtá oběma směry. Pokud jsou trhy tak dobré v koordinaci, proč vůbec vlastní kamiony?
+
+### Hádku o plánování berte vážně
+
+Leigh Phillips a Michal Rozworski tvrdí, že rozsah plánování uvnitř moderních korporací dává demokratickým socialistům pracovní příklad koordinace mimo spotové trhy. Jejich návrhem je dát takové kapacity do sociálních účelů pod demokratickou kontrolu. Mají problém s tvrzením, že velké, složité dodavatelské řetězce jsou vnitřně mimo dosah záměrné organizace. ([2](#walmart-ref-2))
+
+Zvažte zásilku balené vody. Skladiště a prodejny, které obsluhuje, by mohly vyjednávat o každé paletě. Případně mohl dispečer vidět dodávky v tranzitu, skladovat zásoby a prázdné místo na plánovaných nákladních vozidlech. Jediné rozhodnutí o přesměrování nákladu by mohlo odvrátit zásobu v jednom obchodě, zatímco stojí jiný obchod velmi málo. Vyžadování nového vyjednávání mezi odděleními pro každou změnu by mohlo zhoršit servis.
+
+Veřejná síť by mohla použít podobné metody k udržení venkovských klinik. Zvolené úřady mohou vyžadovat doručení na každou kliniku do 24 hodin, včetně tras, které přicházejí o peníze. Existence takového cíle je důvodem k prozkoumání toho, čeho by kolektivní plánování mohlo dosáhnout. Dává nám také standard, podle kterého ji posuzovat.
+
+### Coase se ptá, kde by firma měla skončit
+
+Ronald Coase vysvětlil, proč by firma mohla nahradit řadu tržních kontraktů pokyny. Hledání cen, vyjednávání podmínek, psaní smluv a řešení sporů všechny využívají zdroje. Manažeři mohou někdy koordinovat stejnou činnost levněji. Vnitřní organizace nese vlastní náklady, včetně dohledu a chyb. Organizace, která se rozhoduje, zda expandovat, by měla porovnat dodatečné náklady na interní vyřizování další činnosti s dostupnými alternativami. ([3](#walmart-ref-3))
+
+Předpokládejme, že externí dopravce uvádí $ 420 pro trasu. Sjednání a kontrola smlouvy stojí dalších $30. Použití dostupného firemního nákladního automobilu by stálo $320 v práci, palivu a opotřebení. Na první pohled soukromá flotila ušetří 130 $. Předpokládejme, že odvedení náklaďáku z jiné práce nutí společnost utratit $180 pokrývající tuto dodávku. Plné přírůstkové náklady na odeslání vlastního nákladního vozidla je $ 500. Nosič ušetří $50.
+
+Tato čísla jsou názorná. Podání společnosti Walmart dokumentuje jeho kombinaci dopravců, aniž by se zjistilo, co způsobilo rozdíl mezi suchou a přepravou podléhající zkáze. Užitečné šetření by změřilo hustotu tras, požadavky na chlazení, sezónní špičky a náklady na udržení volné kapacity připravené. Každý z nich by mohl ovlivnit, které uspořádání je levnější.
+
+### Kde námitka výpočtu kouše
+
+Dispečer může jednat, aniž by požádal obchody, aby se ucházely o každou dodávku. Mezitím společnost dostává nabídky od dopravců, platí za pohonné hmoty a dodržuje, které zboží prodává za ceny, které stanoví. Ty mimo transakce poskytují některá čísla použitá v interním srovnání.
+
+Mises tvrdil, že manažer provozující stávající operaci vykonává pouze část práce spojené s přidělováním kapitálu. Někdo se také musí rozhodnout, zda postaví další distribuční centrum, rozšíří nezávislou chlazenou flotilu nebo uvolní pozemky a vybavení pro jiné využití. Konkurenční investoři dělají protichůdné prognózy, zavazují zdroje a mohou ztratit kontrolu nad těmito zdroji po přetrvávajících chybách. ([4](#walmart-ref-4))
+
+Pokud by jeden vlastník absorboval dopravce, výrobce paliva a každého konkurenčního uživatele půdy, vnější citace v našem příkladu by mohla zmizet. Mohlo by to přiřadit vnitřní nabití času kamionu. Otázkou je, jak by tento poplatek reagoval na nové použití vozidel, o kterém oddělení dopravy nikdy neuvažovalo.
+
+### Může interní cena dělat práci?
+
+Závažnou odpovědí je, že náklady obětované příležitosti s použitím nákladního vozidla lze někdy pozorovat přímo. Pokud je vozidlo vzácné, vyřešte problém s dispečinkem s jedním nákladním vozidlem navíc a bez něj. Rozdíl v nejlepším dosažitelném výsledku říká plánovači, jakou cenu má tento náklad pro stanovený cíl. Opakované zkoušky mohou odhalit lepší trasy. Nezávislé týmy by mohly navrhnout nové služby a soutěžit o experimentální rozpočty.
+
+Tato odpověď oslabuje jakékoli tvrzení, že chybějící tržní nabídka znemožňuje každé srovnání. Stále vyžaduje proces pro identifikaci nových možností, stanovení priorit a zastavení neúspěšných experimentů. Soukromá firma čelí souvisejícím nebezpečím. Manažeři mohou skrývat chyby a zisk může odměnit ignorování nákladů uložených na sousedy. Poctivé srovnání musí počítat neúspěchy na obou stranách.
+
+Užitečný test by porovnal spolehlivost dodávek, celkové použité zdroje, pracovní podmínky a přizpůsobení se narušením veřejných, soukromých a smíšených systémů s podobnými povinnostmi. Walmart podává silný důkaz, že koordinovaná distribuce může fungovat v měřítku. Jeho vlastní směs vlastnictví a smluv nedává žádný důvod předpokládat, že nejúčinnější hranice firmy musí zahrnovat celou ekonomiku.
+
+### Dokáže ústředí dobře investovat?
+
+Představme si, že vzdálený závod získá přímé letecké spojení s ústředím. Technici mohou jezdit častěji a vyplatí se zkusit složitou modernizaci. Při drahém vnějším financování může ústředí zrušit užitečnou modernizaci jinde. Místní vedoucí, který vidí jen svou zrušenou objednávku, si může právem stěžovat. K posouzení rozhodnutí potřebujeme sledovat oba projekty i celkový přínos pro podnik.
+
+Giroud a Mueller využívají nové letecké spoje zkracující cesty mezi americkými závody a jejich ústředími. Místní rozmach by mohl přilákat aerolinky i investice. Výzkumníci srovnávají závody ve stejné oblasti a roce se sídly vedení v různých místech. Zkoumají také, zda se vývoj lišil už před otevřením linky. Tím snižují obavy z vlivu místního rozmachu, třebaže linky nikdo nepřiděloval náhodně. ([5](#walmart-ref-5))
+
+U finančně omezených firem vzrostly investice v dostupnějším závodě asi o 186 tisíc dolarů a ve všech ostatních závodech dohromady klesly asi o 179 tisíc. Škrty dopadaly zvláště na méně produktivní závody a produktivita celé firmy vzrostla. U finančně neomezených firem podobný odliv z ostatních závodů autoři nenašli. Jde o odhady změn vůči srovnávacímu vývoji. Rozdíl částek měří změnu investičních výdajů. Pro výpočet výnosu potřebujeme další údaje. ([5](#walmart-ref-5))
+
+### Informace, nebo protekce?
+
+Duchin a Sosyura zjišťují, že vedoucí divizí s osobními vazbami na generálního ředitele dostávají více kapitálu. Při slabém dohledu nacházejí výsledky odpovídající protekci a nižší efektivitě investic. Když ústředí o místních projektech ví málo, důvěrný vztah může předat užitečné informace. Výběr vedoucích i přátel má své důvody, takže přerušení všech vazeb nemusí výsledky zlepšit. ([6](#walmart-ref-6))
+
+Studie se týkají jiných firem. Socialistovi dávají silnější argument než počet zásilek Walmartu. Lidé dokážou produktivně přesměrovat vzácné investice i bez prodeje každého závodu nejvyšší nabídce. Federace veřejných podniků by mohla vyzkoušet soutěž projektových týmů, nezávislé prognózy a zveřejňování posudků zamítnutých návrhů. Zastánce trhu by se měl ptát, co se stane, když všechny varianty financuje jeden orgán. Může odmítnutý tým získat jiného investora a mohou lidé zvenčí odejmout zdroje radě, která se soustavně mýlí? Na tom lze navrhovanou federaci konkrétně prověřit.
+
+<a id="walmart-refs"></a>
+
+### Sources · Prameny
+
+<a id="walmart-ref-1"></a>
+
+**1.** Walmart Inc. (2025). [Form 10-K for the fiscal year ended January 31, 2025](<https://www.sec.gov/Archives/edgar/data/104169/000010416925000021/wmt-20250131.htm>)
+
+Item 1, Walmart U.S. Segment, Distribution. Describes facilities and the split between private and common carriers. / Bod 1, Walmart USA Segment, Distribuce. Popisuje zařízení a rozdělení mezi soukromé a společné dopravce.
+
+<a id="walmart-ref-2"></a>
+
+**2.** Leigh Phillips and Michal Rozworski (2019). [The People’s Republic of Walmart](<https://www.versobooks.com/products/636-the-people-s-republic-of-walmart>)
+
+The authors’ case for applying the planning capabilities of large corporations to democratic ends. / Důvod autorů pro uplatnění plánovacích schopností velkých korporací na demokratické cíle.
+
+<a id="walmart-ref-3"></a>
+
+**3.** Ronald H. Coase (1991). [The Institutional Structure of Production](<https://www.nobelprize.org/prizes/economic-sciences/1991/coase/lecture/>)
+
+Coase revisits his 1937 paper The Nature of the Firm and explains why markets and internal direction coexist. / Coase znovu navštěvuje svůj článek z roku 1937 The Nature of the Firm a vysvětluje, proč trhy a vnitřní směr koexistují.
+
+<a id="walmart-ref-4"></a>
+
+**4.** Ludwig von Mises (1949). [Human Action, Chapter XXVI, §5, Quasi-market](<https://mises.org/online-book/human-action/chapter-xxvi-impossibility-economic-calculation-under-socialism/5-quasi-market>)
+
+Pages 707–709 discuss corporate managers and decisions about the allocation of capital. / Stránky 707–709 diskutují o firemních manažerech a rozhodnutích o alokaci kapitálu.
+
+<a id="walmart-ref-5"></a>
+
+**5.** Xavier Giroud and Holger M. Mueller (2015). [Capital and Labor Reallocation within Firms](<https://doi.org/10.1111/jofi.12254>)
+
+Pages 1768–1770 explain the flight-time comparison and report changes at both the newly accessible plant and the firm’s other plants. / Na stranách 1768–1770 autoři vysvětlují srovnání podle délky cest a uvádějí změny v nově dostupnějším závodě i v ostatních závodech firmy.
+
+[Capital and Labor Reallocation within Firms](<https://www.columbia.edu/~xg2285/CL.pdf>)
+
+<a id="walmart-ref-6"></a>
+
+**6.** Ran Duchin and Denis Sosyura (2013). [Divisional Managers and Internal Capital Markets](<https://doi.org/10.1111/jofi.12003>)
+
+The abstract distinguishes favoritism under weak governance from useful information passed through managers’ ties to the chief executive. / Abstrakt rozlišuje protekci při slabé kontrole vedení od užitečných informací předávaných díky vazbám vedoucích divizí na generálního ředitele.
+
+[Audit](#audit-walmart) · [Debate · Debata](http://localhost:3000/#claims/walmart) · [Index · Rejstřík](#index)
+
+<a id="merchant-law-en"></a>
+
+## Must every contract have a sovereign behind it?
+
+[Česky](#merchant-law-cs) · [Sources](#merchant-law-refs) · [Audit](#audit-merchant-law) · [Contents](#index)
+
+A seller can keep a promise because default would cost more in future business than it saves today. That refutes a universal claim about every exchange. The hard case for stateless law is a powerful defaulter who can silence a judge, ignore a boycott or leave the victim outside the trading club.
+
+### Give Hobbes his strongest case
+
+Two strangers agree to exchange cloth for silver next month. The cloth must travel first. If the buyer can take it and renounce the debt, the seller may reasonably stay home. Each would gain from the deal. Both can know this and still lose it. Hobbes’s problem is the danger of performing first when there is reason to doubt the other side. Pointing to honest people misses the difficulty. ([1](#merchant-law-ref-1))
+
+A common authority can make payment credible by attaching assets. A claim of necessity goes further. It must show why other institutions cannot supply enough assurance and why whoever controls attachment will use it predictably. These are separate burdens. ([1](#merchant-law-ref-1), [4](#merchant-law-ref-4))
+
+### A debt worth breaking
+
+Imagine default saves 40 coins. A reliable report costs the buyer future business worth 100 coins today. With a one-half chance of an effective report, the expected loss is 50. For a risk-neutral buyer concerned only with money, payment wins. At a one-quarter chance the loss is 25 and default wins. These invented values expose what a reputation argument must explain.
+
+Milgrom, North and Weingast show how a judge who stores information can economize on gossip. A merchant inquires about a prospective partner instead of learning the history of every trader. The same two people need never meet again if others check the record. Bernstein documents a modern setting in which cotton merchants actually use private rules and arbitration within a wider legal system. ([2](#merchant-law-ref-2), [5](#merchant-law-ref-5))
+
+Now let the buyer offer the judge a cut. Guha models how a rival fair and organized groups of traders can deter collusion. An alternative venue matters when enough business can move together to punish a dishonest monitor. The existence of such an equilibrium does little for a lone complainant whose only alternative is ruin. ([3](#merchant-law-ref-3))
+
+### Who actually kept order in Champagne?
+
+Edwards and Ogilvie trace officials appointed by the counts. By 1247 wardens witnessed contracts with an official fair seal. By the 1260s they could fine, seize property and imprison. Multiple courts operated. Describing the fairs as a demonstration of enforcement by private reputation alone leaves out precisely the powers at issue. ([4](#merchant-law-ref-4))
+
+On 2 January 1297 at Lagny, French royal officials arrested Flemish merchants and confiscated goods. Merchants unable to pay after confiscation could then face a ban for unpaid debts. The Crown could make a previously reliable party appear unreliable. A perfectly accurate blacklist of defaults would compound the injustice if it ignored their cause. The earlier wardens and later royal officials were different actors. The history supplies both a reason to value enforcement and a reason to fear concentrated power. ([4](#merchant-law-ref-4))
+
+### The test neither camp gets to skip
+
+Follow a judgment against the largest customer of a private tribunal and another against the treasury that funds a public court. Can a stranger file a complaint, correct the record, collect compensation and survive retaliation? Include victims who never filed because the cost was prohibitive. A record of orderly trade tells us least about the people it kept out.
+
+### Who can afford to learn the judges?
+
+Suppose a merchant house and a weaver may each strike one name from a list of three. The weaver has never filed a claim. The house knows from dozens of disputes which judge interprets ambiguous delivery terms most favorably to buyers. If the house buys cloth, it can strike the judge most likely to credit the weaver’s complaint about late payment. The weaver has the same right on paper. What can she do with it?
+
+Now let judges earn a fee only when appointed. Those consistently struck by large clients get less work. Everyone could be honest and the available bench could still come to favor the regular customer. A union or claims cooperative could pool records to help occasional claimants. It would also have to change who finds it worthwhile to hear cases.
+
+### What a random list reveals
+
+Egan, Matvos and Seru can see something unusual in two decades of securities disputes. They observe the randomly generated lists offered to the parties as well as the arbitrators chosen and the awards. This lets them ask who gets passed over. The final appointment still reflects strategic choices. Random lists alone cannot tell us what would happen if the parties lost their say. ([6](#merchant-law-ref-6))
+
+In their calibrated model, taking selection out of both parties’ hands raises average consumer awards by $60,000. They attribute 40% of that change to competition for appointments reshaping the pool. Even a fully informed claimant faces the resulting pool. The estimate depends on how arbitrators respond to incentives. A bigger award by itself tells us nothing about the amount actually owed. ([6](#merchant-law-ref-6))
+
+### Would three judges protect the weaker party?
+
+A rule change in US securities arbitration assigned certain cases to one arbitrator instead of three. Gershoni finds that panels were more likely to award everything or nothing. The pattern persists when comparing the same arbitrators in different roles. One possibility is that a panel makes it harder to pin an unpopular decision on any individual. Either side might benefit from an extreme award. The study answers a different question from who gets selected. ([7](#merchant-law-ref-7))
+
+A private exchange could guarantee a fee for being on call and draw qualified judges by lot, with recorded challenges for conflicts of interest. Compare that rule with party selection at the same panel size. Have independent reviewers check blinded files against the contract, including rejected claims. If errors against newcomers persist and no rival forum can attract the large houses, competition among judges offers newcomers little protection. The same audit belongs in a public court.
+
+<a id="merchant-law-cs"></a>
+
+## Potřebuje každá smlouva záruku svrchovaného vládce?
+
+[English](#merchant-law-en) · [Prameny](#merchant-law-refs) · [Audit](#audit-merchant-law) · [Obsah](#index)
+
+Prodávající může dodržet slib, protože by porušením přišel o víc na budoucích obchodech, než dnes ušetří. Tím padá všeobecné tvrzení o každé směně. Těžkou zkouškou pro bezstátní právo je mocný dlužník, který může umlčet soudce, přečkat bojkot nebo nechat poškozeného za dveřmi obchodního klubu.
+
+### V čem je Hobbesův argument nejsilnější
+
+Dva cizí lidé si domluví směnu sukna za stříbro na příští měsíc. Sukno musí vyrazit první. Když je kupec může převzít a dluh zapřít, prodávající raději zůstane doma. Směna by oběma prospěla. Oba to mohou vědět a přesto o ni přijít. Hobbes řeší nebezpečí, kterému čelí ten, kdo má plnit první a má důvod druhé straně nedůvěřovat. Poukaz na existenci poctivých lidí tuto potíž míjí. ([1](#merchant-law-ref-1))
+
+Společná autorita může zajistit důvěryhodnost platby obstavením majetku. Tvrzení o nezbytnosti jde dál. Musí vysvětlit, proč dostatečnou jistotu nemohou zajistit jiné instituce a proč ten, kdo majetek obstavuje, bude svou moc užívat předvídatelně. Jde o dvě samostatné otázky. ([1](#merchant-law-ref-1), [4](#merchant-law-ref-4))
+
+### Kdy se vyplatí porušit závazek
+
+Představte si, že nezaplacením kupující ušetří 40 mincí. Spolehlivá zpráva o tom ho připraví o budoucí obchody v dnešní hodnotě 100 mincí. Při poloviční šanci, že zpráva zabere, je očekávaná ztráta 50. Kupující, který je neutrální vůči riziku a zajímají ho jen peníze, raději zaplatí. Při čtvrtinové šanci ztrácí v průměru 25 a raději nezaplatí. Smyšlené hodnoty ukazují, co musí vysvětlit argument založený na pověsti.
+
+Milgrom, North a Weingast ukazují, jak může soudce vedoucí evidenci omezit náklady na šíření zpráv. Obchodník se zeptá na budoucího partnera a nemusí znát minulost každého kupce. Stejná dvojice se už nemusí setkat, pokud do evidence nahlížejí ostatní. Bernstein popisuje současný případ, kdy obchodníci s bavlnou v širším právním systému skutečně používají soukromá pravidla a arbitráž. ([2](#merchant-law-ref-2), [5](#merchant-law-ref-5))
+
+Teď nechte kupujícího nabídnout soudci podíl. Guha modeluje, jak mohou tajné dohodě zabránit konkurenční trh a organizované skupiny obchodníků. Jiná možnost má cenu, když může společně odejít dost kupců, aby nepoctivého dohlížitele potrestali. Samotná existence takové rovnováhy mnoho nepomůže osamělému stěžovateli, jehož jedinou alternativou je krach. ([3](#merchant-law-ref-3))
+
+### Kdo skutečně udržoval pořádek v Champagne?
+
+Edwards a Ogilvie sledují činnost úředníků jmenovaných hrabaty. Roku 1247 už správci osvědčovali smlouvy úřední tržní pečetí. V šedesátých letech 13. století mohli pokutovat, zabavovat majetek a věznit. Působilo zde více soudů. Výklad trhů jako ukázky vymáhání výhradně pomocí soukromé pověsti vynechává právě ty pravomoci, o které se vede spor. ([4](#merchant-law-ref-4))
+
+Dne 2. ledna 1297 v Lagny francouzští královští úředníci zatkli vlámské kupce a zabavili jim zboží. Kupcům, kteří po konfiskaci nemohli platit, pak hrozil zákaz účasti na trzích za nesplacené dluhy. Koruna mohla z důvěryhodného obchodníka udělat zdánlivě nespolehlivého. I dokonale přesná evidence neplatičů by křivdu prohloubila, pokud by pomíjela příčinu. Dřívější správci a pozdější královští úředníci byli různí aktéři. Dějiny nabízejí důvod oceňovat vymáhání práva i důvod obávat se soustředěné moci. ([4](#merchant-law-ref-4))
+
+### Zkouška pro obě strany
+
+Sledujte rozsudek proti největšímu zákazníkovi soukromého soudu a druhý proti státu, který financuje veřejný soud. Může cizinec podat stížnost, opravit záznam, získat náhradu a přestát odvetu? Započítejte i poškozené, kteří kvůli nákladům podání vzdali. Záznam o spořádaném obchodu vypovídá nejméně o těch, kteří se ho nemohli účastnit.
+
+### Kdo má možnost poznat rozhodce?
+
+Obchodní dům i tkadlena smějí ze seznamu tří rozhodců po jednom jménu vyškrtnout. Tkadlena se ještě nikdy nesoudila. Obchodní dům z desítek sporů ví, který rozhodce vykládá nejasné dodací podmínky nejpříznivěji pro kupujícího. Jestliže dům kupuje látku, může vyškrtnout toho, kdo by nejspíš dal tkadleně za pravdu ve sporu o pozdní platbu. Tkadlena má na papíře stejné právo. Jak ho má využít?
+
+Představme si teď, že odměnu dostane jen vybraný rozhodce. Kdo se velkým klientům soustavně nehodí, dostane méně práce. I kdyby všichni jednali poctivě, mezi dostupnými rozhodci mohou časem převládnout ti, kteří vyhovují stálému zákazníkovi. Odbory nebo družstvo zastupující poškozené by mohly shromažďovat zkušenosti a radit lidem, kteří se soudí výjimečně. Musely by ale ovlivnit i to, komu se vůbec vyplatí spory rozhodovat.
+
+### Co ukáže náhodně sestavený seznam
+
+Egan, Matvos a Seru mají za dvě desetiletí sporů o cenné papíry k dispozici nezvykle podrobné údaje. Vedle jmen vybraných rozhodců a přiznaných částek znají i náhodně sestavené seznamy, ze kterých strany vybíraly. Mohou tak zkoumat, koho strany pomíjejí. Konečný výběr pořád závisí na strategii obou stran. Samotné seznamy neprozradí, jak by spory dopadly, kdyby do výběru nemluvila ani jedna strana. ([6](#merchant-law-ref-6))
+
+Když autoři v modelu nastaveném podle těchto dat odeberou oběma stranám možnost výběru, průměrná částka přiznaná spotřebiteli stoupne o 60 000 dolarů. Přisuzují 40 % tohoto nárůstu tomu, jak soutěž o případy mění složení sboru rozhodců. Z něj musí vybírat i dokonale informovaný žalobce. Odhad závisí na reakci rozhodců na pobídky. Ze samotné vyšší náhrady nepoznáme, kolik měl zákazník opravdu dostat. ([6](#merchant-law-ref-6))
+
+### Ochrání trojice rozhodců slabší stranu?
+
+Po změně pravidel začal v některých amerických sporech o cenné papíry rozhodovat místo tří rozhodců jediný. Gershoni zjistila, že tříčlenné senáty častěji přiznávaly celou požadovanou částku, nebo vůbec nic. Rozdíl přetrval i při srovnání stejných rozhodců v obou rolích. Jedním z vysvětlení je, že u společného rozhodnutí lze těžko přičíst nepopulární verdikt konkrétnímu člověku. Krajní výsledek může prospět kterékoli straně. Studie proto odpovídá na jinou otázku než výzkum výběru rozhodců. ([7](#merchant-law-ref-7))
+
+Soukromá burza by mohla platit za pohotovost, z kvalifikovaných rozhodců losovat a evidovat námitky podjatosti. Při stejném počtu rozhodců porovnejme losování s výběrem stranami. Nezávislí posuzovatelé by podle smlouvy prověřili anonymizované spisy včetně zamítnutých nároků. Pokud chyby dál poškozují nováčky a velké domy nepřejdou k žádné konkurenční instituci, soutěž mezi rozhodci nováčky příliš nechrání. Stejnou kontrolu si zaslouží i státní soud.
+
+<a id="merchant-law-refs"></a>
+
+### Sources · Prameny
+
+<a id="merchant-law-ref-1"></a>
+
+**1.** Thomas Hobbes (1651). [Leviathan](<https://www.gutenberg.org/ebooks/3207>)
+
+Chapters XIV–XV and XVII. Read the conditions for trust in a covenant alongside the argument for a common power that makes performance safe. / Kapitoly XIV–XV a XVII. Podmínky důvěry v dohodu čtěte spolu s argumentem pro společnou moc, která umožní bezpečně plnit závazky.
+
+<a id="merchant-law-ref-2"></a>
+
+**2.** Paul R. Milgrom, Douglass C. North and Barry R. Weingast (1990). [The Role of Institutions in the Revival of Trade: The Law Merchant, Private Judges, and the Champagne Fairs](<https://doi.org/10.1111/j.1468-0343.1990.tb00020.x>)
+
+The abstract explains how selective inquiries can make reputation valuable even when the same pair of merchants seldom meets. Compare the historical interpretation with Edwards and Ogilvie. / Abstrakt vysvětluje, proč má pověst cenu i u dvojice, která se málokdy setká, pokud se obchodníci mohou cíleně dotazovat. Historický výklad porovnejte s prací Edwardse a Ogilvie.
+
+<a id="merchant-law-ref-3"></a>
+
+**3.** Brishti Guha (2012). [Who will monitor the monitors? Informal law enforcement and collusion at Champagne](<https://ideas.repec.org/a/eee/jeborg/v83y2012i2p261-277.html>)
+
+The abstract introduces collusion between the monitor and a trader and explains the role of rival fairs and organized merchant groups in a model that can deter it. / Abstrakt zavádí možnost tajné dohody mezi dohlížitelem a obchodníkem a vysvětluje úlohu konkurenčních trhů a organizovaných kupců v modelu, kde lze takové dohodě zabránit.
+
+<a id="merchant-law-ref-4"></a>
+
+**4.** Jeremy Edwards and Sheilagh Ogilvie (2012). [What lessons for economic development can we draw from the Champagne fairs?](<https://sheilaghogilvie.com/wp-content/uploads/publications/Edwards-Ogilvie-2012-Champagne-Fairs.pdf>)
+
+Pages 133–134 reconstruct the public powers of fair wardens. Page 139 documents seizures from Flemish merchants and penalties for debts after confiscation. / Strany 133–134 rekonstruují veřejné pravomoci správců trhů. Strana 139 dokládá zabavování zboží vlámským kupcům a postihy za dluhy po konfiskaci.
+
+<a id="merchant-law-ref-5"></a>
+
+**5.** Lisa Bernstein (2001). [Private Commercial Law in the Cotton Industry: Creating Cooperation Through Rules, Norms, and Institutions](<https://chicagounbound.uchicago.edu/cgi/viewcontent.cgi?article=10107&context=journal_articles>)
+
+The introduction describes industry rules and private arbitration in cotton trading. Consider which protections still depend on the surrounding legal order. / Úvod popisuje oborová pravidla a soukromou arbitráž při obchodu s bavlnou. Zvažte, které záruky stále závisejí na okolním právním řádu.
+
+<a id="merchant-law-ref-6"></a>
+
+**6.** Mark Egan, Gregor Matvos and Amit Seru (2025). [Arbitration with Uninformed Consumers](<https://ideas.repec.org/a/oup/restud/v92y2025i6p3888-3923..html>)
+
+Review of Economic Studies 92(6), pp. 3888–3923. The abstract separates selection from changes in the pool of available arbitrators. / Review of Economic Studies 92(6), s. 3888–3923. Abstrakt rozlišuje výběr konkrétního rozhodce a změny ve složení celého sboru rozhodců.
+
+<a id="merchant-law-ref-7"></a>
+
+**7.** Naomi Gershoni (2021). [Individual vs. group decision-making: Evidence from a natural experiment in arbitration proceedings](<https://ideas.repec.org/a/eee/pubeco/v201y2021ics0047272721001158.html>)
+
+Journal of Public Economics 201. The abstract describes a change in panel size and comparisons of the same arbitrators across settings. / Journal of Public Economics 201. Abstrakt popisuje změnu počtu rozhodců a porovnává, jak titíž lidé rozhodovali v různých podmínkách.
+
+[Audit](#audit-merchant-law) · [Debate · Debata](http://localhost:3000/#claims/merchant-law) · [Index · Rejstřík](#index)
+
+<a id="ujamaa-villages-en"></a>
+
+## Was Tanzania’s Ujamaa built by consent?
+
+[Česky](#ujamaa-villages-cs) · [Sources](#ujamaa-villages-refs) · [Audit](#audit-ujamaa-villages) · [Contents](#index)
+
+Tanzanian villagers could and did organize common projects. The state also forced families to move. Counting the residents of a new village as willing members of a socialist cooperative conflates three decisions about where to live, what to own and how to work.
+
+### The best case for moving closer
+
+A nurse can reach more children in one place. A well serves more families within walking distance. Neighbors can share tools and decide together when a road needs repair. A settlement can have real benefits that each isolated household would struggle to finance alone. A family might decline to move until it knows others will come too. Even a village that everyone would prefer can fail to form.
+
+Julius Nyerere’s 1967 Arusha Declaration argued that dependence on outside finance blinded leaders to local resources. It pointed to schools, dispensaries and roads people had already built. It also proposed restrictions on leaders holding shares in companies. The attraction of this African socialism included an attempt to stop officeholders accumulating private claims on the economy they governed. ([1](#ujamaa-villages-ref-1))
+
+Note the date of the examples. Projects already completed when a declaration appears cannot be effects of a later resettlement campaign. They are evidence for the capacity to cooperate. The additional claim that compulsion was necessary requires a comparison. ([1](#ujamaa-villages-ref-1), [4](#ujamaa-villages-ref-4))
+
+### A village on paper
+
+One defense separates Nyerere’s ideal from excesses by local officials. Schneider’s research challenges a complete separation. He traces the president’s own role in a turn toward coercion that Nyerere had earlier opposed in public. Greco dates the main forced phase to 1973–75, with some pressure earlier. In 1975 legislation distinguished Ujamaa villages from those created by resettlement operations while bringing both under a common administrative structure. Residence alone is a poor measure of collective production. ([2](#ujamaa-villages-ref-2), [4](#ujamaa-villages-ref-4))
+
+Priya Lal’s history of Mtwara also questions the idea of a single household interest. Official expectations about men, women and the family fitted local arrangements poorly. Ask separately whose walk to water shortened, whose walk to fields lengthened and who could speak for a household. A stamp on a register answers none of these. ([3](#ujamaa-villages-ref-3))
+
+### The uncomfortable sequel for defenders of privatization
+
+In the sisal districts of Tanga, village institutions later organized claims to land occupied by plantations with colonial roots. Greco describes how some allocations after privatization in 1997 favored larger farmers and urban professionals over earlier claimants. A collective body could help residents press a claim against dispossession. A private deed could preserve its effects. Neither fact decides which particular family had the better title. ([4](#ujamaa-villages-ref-4))
+
+A consistent libertarian response protects a voluntary commons as well as a family that refuses to join. Examine boundaries, customary use, transfers under duress and opportunities to contest the record. A majority’s vote cannot retroactively supply the missing agreement of a displaced household. An auction by a state that took land unjustly has the same defect.
+
+### What would identify the gain from compulsion?
+
+Offer a binding move conditional on enough neighbors signing, with comparable access to clinics and credit. Compare voluntary and compulsory settlements on school attendance, time costs, crops and departures over several seasons. Account for the fact that officials may have selected better sites first. If voluntary sites perform worse, that strengthens a practical objection to relying on consent alone. An ethical defense of forcing the remaining households would still owe them a reason.
+
+### After the first school opens
+
+Suppose the school roof leaks ten years later. Parents from three language groups need to agree on materials, labor and who will keep accounts. A stronger defense of Ujamaa says that years of joint decisions can turn strangers into neighbors able to settle such questions. A family choosing where to live in 1974 might overlook what its children would gain from growing up in that community. Even a failed collective farm could leave a valuable institution behind.
+
+Edward Miguel compares Busia in Kenya with Meatu in Tanzania. He asks whether communities divided along ethnic lines find it harder to finance shared services. In Busia the estimated difference between an ethnically homogeneous community and one with average local diversity corresponds to about a quarter less local school funding per pupil. In Meatu the estimate runs the other way and is statistically uncertain. That is evidence worth taking seriously for anyone who thinks cooperation must stop at inherited group boundaries. ([5](#ujamaa-villages-ref-5))
+
+A narrower gap can coexist with poor services. The share of wells with normal water flow was 57% in Meatu and 56% in Busia. The countries differed in schooling, language policy and local administration. Miguel considers whether forced settlement increased contact, but also describes damage to the lives of seminomadic minorities. His comparison cannot tell a parent how much cooperation required moving house. ([5](#ujamaa-villages-ref-5))
+
+### Two households, one plot
+
+Consider the family assigned a plot after its former occupants were removed. Both families may have followed orders. Years later the second household has planted trees, the first wants its soil back and the official who made the assignment has gone. A village vote to keep the current boundaries counts the people who stayed. Who speaks for the family living elsewhere?
+
+Drawing on village records and interviews, Juma Marmo Paresso describes former holders in Mbulu district going to court in 1979–80. Some with money recovered land. Others abandoned claims because litigation cost too much. A libertarian proposal to replace administrative allocation with private adjudication faces the same test. A nominal right to appeal cannot protect the dispossessed if fees exhaust their savings before a hearing. ([6](#ujamaa-villages-ref-6))
+
+### What would count as a lasting gain?
+
+In a working paper Jule Beck relates district settlement patterns in 1978 to household surveys in 2019–20. Greater concentration in villages predicts a lower value of food consumed after adjusting for household size and composition. The adjusted analysis finds no clear difference in reported food insecurity. Decades of migration and differences between locations make this an uncertain guide to the fate of the original families. ([7](#ujamaa-villages-ref-7))
+
+Offer shared schools and water associations across settlements, with membership open to households that remain on their land. If these networks repeatedly fail where relocation sustains repairs, the practical case for concentration strengthens. To justify an order to move, its defenders would still have to explain why that gain permits overriding a particular family’s refusal.
+
+<a id="ujamaa-villages-cs"></a>
+
+## Vznikla tanzanská udžamá dobrovolně?
+
+[English](#ujamaa-villages-en) · [Prameny](#ujamaa-villages-refs) · [Audit](#audit-ujamaa-villages) · [Obsah](#index)
+
+Tanzanští vesničané dokázali organizovat společné projekty a také to dělali. Stát zároveň rodiny nutil ke stěhování. Kdo počítá obyvatele nové vesnice za dobrovolné členy socialistického družstva, směšuje tři rozhodnutí. Kde bydlet, co vlastnit a jak pracovat.
+
+### Proč bydlet blíž u sebe
+
+Zdravotní sestra na jednom místě ošetří víc dětí. Ke studni dojde pěšky víc rodin. Sousedé si mohou půjčovat nářadí a společně rozhodnout o opravě cesty. Osada může přinést skutečný prospěch, který by osamocená domácnost těžko zaplatila. Rodina ale třeba stěhování odmítne, dokud neví, zda přijdou i ostatní. Ani vesnice, které by všichni dali přednost, tak nemusí vzniknout.
+
+V Arušské deklaraci z roku 1967 Julius Nyerere tvrdil, že spoléhání na cizí finance brání vedoucím činitelům vidět místní zdroje. Připomněl školy, ošetřovny a cesty, které už lidé vybudovali. Deklarace také požadovala omezit držení akcií vedoucími činiteli. K přitažlivosti tohoto afrického socialismu patřila i snaha zabránit funkcionářům v hromadění soukromých podílů v hospodářství, které řídili. ([1](#ujamaa-villages-ref-1))
+
+Všimněte si data uvedených příkladů. Projekty hotové už při vydání deklarace nemohly být důsledkem pozdější přesídlovací kampaně. Dokládají schopnost spolupracovat. K dalšímu tvrzení, že bylo nutné donucení, potřebujeme srovnání. ([1](#ujamaa-villages-ref-1), [4](#ujamaa-villages-ref-4))
+
+### Vesnice na papíře
+
+Podle jedné obhajoby musíme oddělit Nyererův ideál od excesů místních úředníků. Schneiderův výzkum zpochybňuje, že je lze oddělit úplně. Sleduje podíl samotného prezidenta na příklonu k donucení, proti němuž dříve veřejně vystupoval. Greco klade hlavní fázi nuceného přesídlování do let 1973–1975, nátlak se objevoval už dříve. Zákon z roku 1975 rozlišil vesnice udžamá od osad vzniklých přesídlováním a zároveň je podřídil společné správní struktuře. Samotné bydliště o kolektivní výrobě mnoho nevypovídá. ([2](#ujamaa-villages-ref-2), [4](#ujamaa-villages-ref-4))
+
+Také historická práce Priyi Lal o oblasti Mtwara zpochybňuje představu jediného zájmu domácnosti. Úřední představy o mužích, ženách a rodině se s místní praxí míjely. Komu se zkrátila cesta pro vodu, komu se prodloužila cesta na pole a kdo mohl za rodinu mluvit? Razítko v evidenci na tyto otázky neodpoví. ([3](#ujamaa-villages-ref-3))
+
+### Nepříjemné pokračování pro zastánce privatizace
+
+V oblastech regionu Tanga, kde se pěstoval sisal, později vesnické instituce organizovaly nároky na půdu plantáží z koloniální doby. Greco popisuje, jak některé příděly po privatizaci v roce 1997 zvýhodnily velké zemědělce a městské odborníky před dřívějšími žadateli. Kolektivní instituce mohla pomoci obyvatelům bránit se proti odnětí půdy. Soukromá listina mohla jeho důsledky zachovat. Ani jedno neurčuje, která konkrétní rodina měla silnější nárok. ([4](#ujamaa-villages-ref-4))
+
+Důsledný libertarián chrání dobrovolnou společnou správu i rodinu, která se odmítá připojit. Zkoumá hranice, zvykové užívání, převody pod nátlakem a možnosti napadnout zápis. Většinové hlasování nemůže zpětně dodat chybějící souhlas vysídlené rodiny. Stejnou vadou trpí dražba, kterou pořádá stát po neoprávněném zabrání půdy.
+
+### Jak měřit přínos samotného donucení?
+
+Nabídněte závaznou dohodu o přestěhování podmíněnou podpisem dostatečného počtu sousedů a srovnatelný přístup ke klinikám i úvěrům. U dobrovolných a vynucených osad několik sezon sledujte školní docházku, časové náklady, úrodu a odchody. Zohledněte, že úředníci mohli nejdřív vybrat lepší místa. Horší výsledky dobrovolných osad by posílily praktickou námitku proti spoléhání na samotný souhlas. Kdo chce ostatní rodiny nutit, stále jim dluží morální zdůvodnění.
+
+### Po otevření první školy
+
+Představme si, že za deset let začne do školy zatékat. Rodiče ze tří jazykových skupin se musejí dohodnout na materiálu, práci a správě účtů. Silnější obhajoba udžamá říká, že léta společného rozhodování mohou z cizích lidí udělat sousedy schopné takové otázky vyřešit. Rodina, která si v roce 1974 vybírala bydliště, mohla podcenit, co její děti získají vyrůstáním v takové obci. I po neúspěšném společném hospodaření mohla zůstat cenná instituce.
+
+Edward Miguel porovnává keňský okres Busia s tanzanským okresem Meatu. Zkoumá, zda se etnicky rozmanitým obcím hůře financují společné služby. V okrese Busia vychází odhad místních příspěvků na školu na jednoho žáka v obci s průměrnou místní rozmanitostí asi o čtvrtinu nižší než v obci etnicky stejnorodé. V Meatu míří odhad opačným směrem a je statisticky nejistý. To stojí za pozornost každému, kdo považuje zděděné hranice mezi skupinami za nepřekonatelnou překážku spolupráce. ([5](#ujamaa-villages-ref-5))
+
+Menší rozdíly mohou provázet i špatné služby. V Meatu mělo normální průtok 57 % studní, v okrese Busia 56 %. Země se lišily školstvím, jazykovou politikou i místní správou. Miguel zvažuje, zda nucené přesídlení prohloubilo vzájemné kontakty, popisuje ale i újmu způsobenou polokočovným menšinám. Ze srovnání rodiče nevyčtou, nakolik spolupráce závisela právě na stěhování. ([5](#ujamaa-villages-ref-5))
+
+### Dvě domácnosti, jeden pozemek
+
+Uvažujme rodinu, které úřady přidělily pozemek po vystěhování původních obyvatel. Obě domácnosti možná jen plnily příkazy. Po letech už noví obyvatelé vysadili stromy, původní rodina žádá půdu zpět a úředník, který ji přidělil, odešel. Při hlasování o zachování dnešních hranic se počítají hlasy těch, kdo zůstali. Kdo mluví za rodinu, která žije jinde?
+
+Juma Marmo Paresso na základě obecních spisů a rozhovorů popisuje, jak se v letech 1979–1980 původní držitelé půdy v okrese Mbulu obrátili na soudy. Někteří zámožnější získali půdu zpět. Jiní se kvůli nákladům na řízení nároků vzdali. Stejné zkoušce čelí libertariánský návrh nahradit úřední přidělování soukromým rozhodčím řízením. Formální právo odvolat se nepomůže lidem zbaveným půdy, pokud jim poplatky vyčerpají úspory ještě před jednáním. ([6](#ujamaa-villages-ref-6))
+
+### Co by doložilo trvalý přínos?
+
+Jule Becková v pracovní studii propojuje údaje o osídlení okresů z roku 1978 s průzkumy domácností z let 2019–2020. Větší soustředění do vesnic souvisí po zohlednění velikosti a složení domácností s nižší hodnotou spotřebovaných potravin. Po zohlednění dalších vlivů se neukazuje jasný rozdíl v tom, zda lidé sami uvádějí nejistý přístup k jídlu. Kvůli desítkám let stěhování a rozdílům mezi lokalitami z toho osud původních rodin vyčteme jen obtížně. ([7](#ujamaa-villages-ref-7))
+
+Nabídněme sousedním osadám společné školy a spolky pro správu vody otevřené i rodinám, které zůstanou na svých pozemcích. Pokud taková spolupráce opakovaně selže tam, kde přesídlení umožňuje dlouhodobě zajišťovat opravy, zesílí praktický argument pro soustředěné osídlení. Obhájci příkazu k přestěhování by ale stále museli vysvětlit, proč tento přínos opravňuje přehlížet nesouhlas konkrétní rodiny.
+
+<a id="ujamaa-villages-refs"></a>
+
+### Sources · Prameny
+
+<a id="ujamaa-villages-ref-1"></a>
+
+**1.** Julius Nyerere for TANU (1967). [The Arusha Declaration](<https://www.marxists.org/subject/africa/nyerere/1967/arusha-declaration.htm>)
+
+Compare the examples of village projects in the discussion of self-reliance with the leadership rules on share ownership. This is a programme, with its own account of earlier achievements. / Příklady vesnických projektů v části o soběstačnosti porovnejte s pravidly pro držení akcií vedoucími činiteli. Jde o program s vlastním hodnocením předchozích úspěchů.
+
+<a id="ujamaa-villages-ref-2"></a>
+
+**2.** Leander Schneider (2004). [Freedom and Unfreedom in Rural Development: Julius Nyerere, Ujamaa Vijijini, and Villagization](<https://doi.org/10.1080/00083968.2004.10751289>)
+
+The author’s abstract attributes a leading role in the turn to coercion to Nyerere himself and contrasts it with his earlier public position. / Autor v abstraktu připisuje zásadní podíl na obratu k donucení samotnému Nyereremu a porovnává ho s jeho dřívějším veřejným postojem.
+
+<a id="ujamaa-villages-ref-3"></a>
+
+**3.** Priya Lal (2010). [Militants, Mothers, and the National Family: Ujamaa, Gender, and Rural Development in Postcolonial Tanzania](<https://doi.org/10.1017/S0021853710000010>)
+
+The abstract compares official expectations of household roles with practices in Mtwara between 1964 and 1975. Look for differences within the household as well as across villages. / Abstrakt srovnává oficiální představy o rolích v rodině s praxí v oblasti Mtwara v letech 1964 až 1975. Všímejte si rozdílů uvnitř domácností i mezi vesnicemi.
+
+<a id="ujamaa-villages-ref-4"></a>
+
+**4.** Elisa Greco (2016). [Village land politics and the legacy of ujamaa](<https://eprints.whiterose.ac.uk/id/eprint/108064/3/AAM%20Greco%20Village%20Politics.pdf>)
+
+Accepted manuscript. Compare the early chronology with “Collective land claims and village land politics” on the sisal districts of Tanga and the 1997 privatization. / Přijatý rukopis. Porovnejte úvodní chronologii s oddílem „Collective land claims and village land politics“ o sisalových oblastech regionu Tanga a privatizaci v roce 1997.
+
+<a id="ujamaa-villages-ref-5"></a>
+
+**5.** Edward Miguel (2004). [Tribe or Nation? Nation Building and Public Goods in Kenya versus Tanzania](<https://emiguel.econ.berkeley.edu/wordpress/wp-content/uploads/2021/03/Paper__Tribe_or_Nation_-_Nation_Building_and_Public_Goods_in_Kenya_versus_Tanzania.pdf>)
+
+World Politics 56(3), pp. 327–362. Author-hosted article. See pp. 346–347 on resettlement, tables 1–2 and the discussion on p. 353. / World Politics 56(3), s. 327–362. Článek na autorově webu. K přesídlení viz s. 346–347, dále tabulky 1–2 a rozbor na s. 353.
+
+<a id="ujamaa-villages-ref-6"></a>
+
+**6.** Juma Marmo Paresso (2018). [Operation Vijiji and its Aftermath: Land Nationalisation, Villagisation and Disputes in Mbulu District, North-Western Tanzania, 1961–2006](<https://journals.codesria.org/index.php/az/en/article/download/1773/1832>)
+
+Afrika Zamani 26, pp. 109–132. See p. 114 on competing claims and litigation costs and notes 37–40 on interviews and village files. Year of the printed issue. / Afrika Zamani 26, s. 109–132. Viz s. 114 o střetu nároků a nákladech na soudní spor a poznámky 37–40 o rozhovorech a obecních spisech. Uveden je rok tištěného čísla.
+
+<a id="ujamaa-villages-ref-7"></a>
+
+**7.** Jule Beck (Undated). [Persistent Effects of Villagization? Exploring the Long-Term Impact of Tanzania's Resettlement Program on Agriculture and Food Insecurity](<https://www.jule-beck.de/wp-content/uploads/2025/05/Persistent-Effects-of-Villagization.pdf>)
+
+Working paper, sections 6 and 10, table 3, column 4. Compare the value of food consumed with households’ reports of food insecurity. / Pracovní studie, oddíly 6 a 10, tabulka 3, sloupec 4. Porovnejte hodnotu spotřebovaných potravin s výpověďmi domácností o nejistotě zásobování jídlem.
+
+[Audit](#audit-ujamaa-villages) · [Debate · Debata](http://localhost:3000/#claims/ujamaa-villages) · [Index · Rejstřík](#index)
+
+<a id="science-funding-en"></a>
+
+## Who pays for a discovery that saves other labs from failing?
+
+[Česky](#science-funding-cs) · [Sources](#science-funding-refs) · [Audit](#audit-science-funding) · [Contents](#index)
+
+Markets can leave useful basic research unfunded when much of its value goes to people the sponsor cannot charge. A grant can close that gap. It can also replace other money or give a narrow winner an advantage for years. The most informative comparison follows what happens after a proposal just misses out.
+
+### An experiment worth publishing even if it fails
+
+A lab suspects a common dye distorts a widely used test. Checking will cost 600,000 crowns. Six firms each expect to avoid 80,000 crowns in wasted work if someone resolves the question. A hundred small teams elsewhere would each save another 3,000. On these assumptions the expected savings total 780,000. Even collecting every crown the six firms would pay leaves a gap of 120,000.
+
+These are assumed savings after allowing for the possibility that the dye is harmless. The calculation requires distinct savings, a credible test and a cost that includes the best alternative use of the lab. Counting a customer’s lower bill and the producer’s corresponding lost revenue as two gains would spoil the exercise.
+
+### What could the firms sell together?
+
+Urza points out that curiosity itself gives people a reason to finance science. The six firms could also buy priority access to calibration services, train staff together or endow a shared laboratory. If membership brings each firm another 25,000 in net benefits, all six can pay 100,000 apiece and still gain. A gift from one curious donor could do the same work as the missing contributions. ([1](#science-funding-ref-1))
+
+There is a catch. If the result becomes public whether or not a firm joins, staying outside might still earn it the original 80,000. The extra service alone is worth only 25,000. A subscription that takes effect only when all six sign can make each firm decisive. That solution weakens if everyone expects a foundation to pay after a holdout. The threat to walk away must be credible.
+
+### Would private money replace a public award?
+
+In 2025 businesses financed 98.7 billion crowns of research and development in Czechia. Businesses performed 100.7 billion crowns’ worth. A university can run a company’s experiment and a firm can spend a public grant. Neither total isolates basic research or predicts what would happen if a public fund closed. ([2](#science-funding-ref-2))
+
+A useful test looks for a funding change unrelated to the promise of a field. Pierre Azoulay and colleagues exploit features of US National Institutes of Health review rules that changed funding across research areas. They estimate that an extra $10 million generated 2.7 additional private patents on average. If private work had fully replaced the missing grants with identical results, that difference would be hard to explain. ([3](#science-funding-ref-3))
+
+Brian Jacob and Lars Lefgren ask what happens to individual applicants. Comparing US research grant applications, including unsuccessful ones, they estimate roughly one extra paper in five years for an award worth about $1.7 million. Losing applicants might find other sponsors. An investigator could also use a grant to improve a dataset that helps many other labs without adding much to her own publication count. The two studies can both be right. ([4](#science-funding-ref-4))
+
+### Could a patent pay for the test?
+
+A patent on a new instrument could support sales or licensing. A finding that a standard dye sometimes spoils measurements may offer no comparable product to license. Keeping the evidence behind a subscription protects revenue at the cost of leaving some laboratories unaware of the error. A grant can instead require immediate release, though someone must still choose which errors deserve investigation.
+
+Heidi Williams estimates that temporary restrictions on access to gene sequences from Celera reduced subsequent research and product development by roughly 20–30% relative to immediate public access. A separate study by Bhaven Sampat and Williams examined successful and unsuccessful US gene patent applications. Genes that attracted patents already looked more valuable. Two approaches to addressing selection found little average effect of those patents on follow-on innovation. ([5](#science-funding-ref-5), [6](#science-funding-ref-6))
+
+Access to data and permission to use a patented invention are different constraints. Both studies concern work that followed an initial discovery. Neither measures how many initial discoveries would disappear if exclusivity ended.
+
+### A grant can decide who tries again
+
+Among Dutch researchers just above and below an early career grant cutoff, 59% of narrow winners applied for a later award, compared with 40% of narrow losers. Their chances of winning the later award were 26% and 10% respectively, counting everyone in the original groups. Publication and citation measures showed no comparable jump at the cutoff. Losing once may deter another attempt. The result leaves room for real differences in work that citation counts miss. ([7](#science-funding-ref-7))
+
+A fund could draw lots among equally qualified proposals for open replication. Follow winners and losers, including teams that stop applying. Track replacement funding, errors corrected by other labs, access for small users and what sponsors gave up elsewhere. If losing teams publish the same checks just as quickly with other funds, the case for this grant weakens. If only funded teams expose costly mistakes, ask whether the gains cover the alternatives sacrificed and whether the method of collecting the money is defensible.
+
+### Whose illness makes a good investment?
+
+Give a company enough money for one clinical trial. Two treatments have the same chance of success and the same total cost of development and delivery. The first would save a hundred lives among people with generous health insurance. The second would save a thousand among people who can barely pay for a consultation. Suppose the first promises twice the revenue. Even if both patents stop every imitator, the first project offers the higher expected profit.
+
+This is a socialist objection to letting ownership decide the research agenda. In the dye example a lab could learn about the error without paying for the experiment. Here every dose can be sold separately. Giving equal weight to each life saved leads to a different choice from giving each potential customer influence in proportion to what they can spend. Better protection against copying could leave that conflict entirely intact.
+
+Daron Acemoglu and Joshua Linn used shifts in the age composition of the US population to study what happened as the potential market for different medicines changed. They found a strong response in the arrival of new drugs, including new molecular entities. A demographic shift helps separate growing demand from sales that rose because a scientist happened to find a better treatment. The comparison still needs to rule out easier scientific opportunities in the very fields where the patient population was growing. It gives no ranking of the diseases by suffering averted. ([8](#science-funding-ref-8))
+
+### A buyer can change the next trial
+
+Amy Finkelstein studied policies encouraging use of vaccines that already existed. She links these policies to a two-and-a-half-fold increase in the number of trials for new vaccines. In her welfare calculations the extra innovation cost more than it was worth for several diseases, though the estimated waste was small. In one case its benefits exceeded even the gains from greater use of the existing vaccine. Putting a buyer behind a need can change the direction of research, sometimes at the expense of better uses of the same resources. ([9](#science-funding-ref-9))
+
+A libertarian could propose that patient associations and donors deposit a purchase guarantee with an independent trustee. Pay for a treatment that reaches poor patients at a specified price and meets a clinical target. Rival labs can choose their own methods. The hard part is securing the money for a disease whose patients have few wealthy allies. The same weakness can surface in an elected committee whose voters live elsewhere.
+
+Ask a public fund and a donor coalition to publish their lists of eligible diseases before funding begins. Follow proposals that never attract a bid, time to delivery, patient access and the projects each team set aside. If only a public commitment repeatedly gets equally promising treatments to the poorest patients at comparable cost, a defense of voluntary finance owes those patients a workable alternative.
+
+<a id="science-funding-cs"></a>
+
+## Kdo zaplatí objev, který ostatní laboratoře ušetří nezdaru?
+
+[English](#science-funding-en) · [Prameny](#science-funding-refs) · [Audit](#audit-science-funding) · [Obsah](#index)
+
+Na trhu může užitečný základní výzkum zůstat bez peněz, pokud velká část přínosu připadne lidem, od nichž zadavatel nemůže vybírat platby. Grant může chybějící peníze dodat. Může ale také nahradit jiné zdroje nebo dát těsnému vítězi náskok na řadu let. Hodně napoví srovnání s tím, co se stane s návrhem, který těsně neuspěl.
+
+### Pokus, který stojí za zveřejnění i v případě nezdaru
+
+Laboratoř má podezření, že běžné barvivo zkresluje často používaný test. Ověření bude stát 600 000 korun. Každá ze šesti firem očekává, že po vyřešení otázky ušetří 80 000 korun za zbytečnou práci. Dalších sto malých týmů jinde by ušetřilo po 3 000 korunách. Očekávaná úspora za těchto předpokladů činí 780 000 korun. I kdybychom od šesti firem vybrali vše, co jsou ochotny zaplatit, stále chybí 120 000 korun.
+
+Uvedené odhady úspor už zohledňují možnost, že barvivo ničemu nevadí. Výpočet vyžaduje, aby se úspory nepřekrývaly, zkouška byla spolehlivá a náklady zahrnovaly hodnotu nejlepšího jiného využití laboratoře. Kdybychom nižší účet zákazníka a odpovídající výpadek příjmu výrobce počítali jako dva přínosy, výpočet bychom zkreslili.
+
+### Co mohou firmy společně prodávat?
+
+Urza připomíná, že už samotná zvídavost dává lidem důvod financovat vědu. Šest firem by si také mohlo koupit přednostní přístup ke kalibraci přístrojů, společně školit zaměstnance nebo založit fond pro společnou laboratoř. Pokud členství přinese každé firmě další čistý užitek 25 000 korun, může každá zaplatit 100 000 a stále na tom vydělat. Chybějící příspěvky by mohl nahradit i dar jediného zvídavého člověka. ([1](#science-funding-ref-1))
+
+Má to háček. Pokud se výsledek zveřejní bez ohledu na účast konkrétní firmy, může i nečlen ušetřit původních 80 000 korun. Samotná doplňková služba má hodnotu jen 25 000. Smlouva, která nabude účinnosti až po podpisu všech šesti firem, může z každé udělat rozhodujícího účastníka. Řešení ztrácí sílu, jestliže všichni čekají, že po odmítnutí jedné firmy účet doplatí nadace. Možnost, že se projekt neuskuteční, musí být věrohodná.
+
+### Nahradily by soukromé peníze veřejný grant?
+
+V roce 2025 financovaly podniky v Česku výzkum a vývoj za 98,7 miliardy korun. Samy prováděly výzkum a vývoj za 100,7 miliardy. Univerzita může dělat pokus pro firmu a firma může čerpat veřejný grant. Ani jeden součet nevyčleňuje základní výzkum ani neříká, co by se stalo po zrušení veřejného fondu. ([2](#science-funding-ref-2))
+
+Užitečné je hledat změnu financování, která nesouvisí s nadějností oboru. Pierre Azoulay a jeho kolegové využívají toho, jak pravidla hodnocení amerických Národních ústavů zdraví ovlivnila rozdělení peněz mezi obory. Odhadují, že dalších 10 milionů dolarů vedlo v průměru ke 2,7 soukromého patentu navíc. Kdyby soukromý výzkum chybějící granty plně nahradil se stejnými výsledky, takový rozdíl by se těžko vysvětloval. ([3](#science-funding-ref-3))
+
+Brian Jacob a Lars Lefgren sledují osudy jednotlivých žadatelů. Při srovnání amerických žádostí o výzkumné granty včetně těch neúspěšných odhadují, že grant v hodnotě zhruba 1,7 milionu dolarů přinesl za pět let přibližně jednu publikaci navíc. Neúspěšní žadatelé možná našli jiné sponzory. Výzkumnice ale také mohla využít grant ke zlepšení dat, která pomohou řadě dalších laboratoří, aniž jí samotné přibude mnoho publikací. Obě studie mohou mít pravdu. ([4](#science-funding-ref-4))
+
+### Mohl by zkoušku zaplatit patent?
+
+Patent na nový přístroj může přinést příjmy z prodeje nebo licencí. Zjištění, že běžné barvivo někdy kazí měření, nemusí nabídnout žádný srovnatelný produkt k licencování. Zpřístupnění důkazů jen předplatitelům chrání příjmy za cenu toho, že se některé laboratoře o chybě nedozvědí. Podmínkou grantu může být okamžité zveřejnění, někdo však stále musí vybrat, které chyby stojí za prozkoumání.
+
+Heidi Williamsová odhaduje, že dočasné omezení přístupu ke genovým sekvencím společnosti Celera snížilo objem navazujícího výzkumu a vývoje produktů zhruba o 20 až 30 % oproti okamžitému zveřejnění. V jiné studii zkoumali Bhaven Sampat a Williamsová úspěšné i neúspěšné americké patentové přihlášky na geny. Geny, na něž byl udělen patent, se už předtím jevily jako hodnotnější. Dvě metody zohledňující tento výběr ukázaly v průměru malý dopad těchto patentů na navazující inovace. ([5](#science-funding-ref-5), [6](#science-funding-ref-6))
+
+Přístup k datům a oprávnění používat patentovaný vynález představují dvě různá omezení. Obě studie se týkají práce, která následovala po prvotním objevu. Ani jedna neměří, kolik prvotních objevů by bez výhradních práv vůbec nevzniklo.
+
+### Grant může rozhodnout o tom, kdo to zkusí znovu
+
+Mezi nizozemskými vědci těsně kolem hranice pro udělení grantu na začátku kariéry požádalo o další grant 59 % těsně úspěšných a 40 % těsně neúspěšných. Pozdější grant získalo 26 % z první skupiny a 10 % ze druhé, počítáme-li všechny členy původních skupin. U počtu publikací a citací nebyl na hranici vidět srovnatelný skok. První neúspěch může odradit od dalšího pokusu. Skutečné rozdíly v práci, které citace nezachytí, tím ovšem nejsou vyloučeny. ([7](#science-funding-ref-7))
+
+Fond by mohl mezi stejně kvalitními návrhy na veřejně dostupné opakování pokusů losovat. Sledujme úspěšné i neúspěšné týmy včetně těch, které už další žádost nepodají. Zjišťujme, kdo získal náhradní financování, kolik chyb opravily jiné laboratoře, zda se k výsledkům dostali drobní uživatelé a čeho se sponzoři vzdali jinde. Pokud neúspěšné týmy s jinými penězi zveřejní stejné kontroly stejně rychle, důvody pro tento grant slábnou. Odhalí-li nákladné chyby pouze podpořené týmy, zbývá posoudit, zda přínos vyváží obětované příležitosti a zda lze obhájit způsob výběru peněz.
+
+### Čí nemoc se vyplatí zkoumat?
+
+Firma má peníze na jedinou klinickou studii. Dvě léčby mají stejnou naději na úspěch a jejich vývoj i poskytnutí pacientům by celkem stály stejně. První by zachránila sto životů mezi lidmi se štědrým zdravotním pojištěním. Druhá by zachránila tisíc životů mezi lidmi, kteří si sotva mohou dovolit návštěvu lékaře. Předpokládejme, že první léčba slibuje dvojnásobné tržby. I kdyby oba patenty zajistily dokonalou ochranu před napodobením, první projekt nabízí vyšší očekávaný zisk.
+
+Odtud vychází socialistická námitka proti tomu, aby o zaměření výzkumu rozhodovali vlastníci. V příkladu s barvivem se mohla laboratoř dozvědět o chybě, aniž na pokus přispěla. Zde se dá každá dávka prodat zvlášť. Přiznáme-li každému zachráněnému životu stejnou váhu, rozhodneme se jinak, než když vliv každého zájemce závisí na tom, kolik si může dovolit utratit. Sebelepší ochrana před napodobením nemusí na tomto rozporu nic změnit.
+
+Daron Acemoglu a Joshua Linn využili změn věkového složení obyvatel USA ke zkoumání toho, jak vývoj léčiv reagoval na změny velikosti potenciálního trhu. Zjistili výraznou odezvu v uvádění nových léků na trh, a to i u léků se zcela novými účinnými látkami. Demografická změna pomáhá odlišit růst poptávky od růstu prodeje díky objevu účinnější léčby. Stále je třeba vyloučit, že právě v oborech s rostoucím počtem pacientů bylo snazší něčeho dosáhnout i po vědecké stránce. Ze srovnání nezjistíme, u které nemoci by se podařilo předejít největšímu utrpení. ([8](#science-funding-ref-8))
+
+### Odběratel může ovlivnit, co se bude zkoušet příště
+
+Amy Finkelsteinová zkoumala opatření na podporu očkování již dostupnými vakcínami. Podle jejích zjištění s nimi souvisel nárůst počtu klinických studií nových vakcín na dvaapůlnásobek. V propočtech společenských nákladů a přínosů vyšly u několika nemocí dodatečné inovace dráž, než kolik přinesly, byť odhadované ztráty byly malé. V jednom případě jejich přínos předčil dokonce i užitek z většího využití stávající vakcíny. Když se pro potřebný lék najde odběratel, může to změnit směr výzkumu, někdy na úkor lepšího využití týchž zdrojů. ([9](#science-funding-ref-9))
+
+Libertarián může navrhnout, aby sdružení pacientů a dárci složili u nezávislého správce peníze na zaručený odběr. Zaplatí za léčbu, která splní stanovený klinický cíl a dostane se k chudým pacientům za dohodnutou cenu. Soutěžící laboratoře si samy zvolí postup. Těžké je sehnat peníze na nemoc, jejíž pacienti mají jen málo zámožných spojenců. Podobnou slabinu může mít i volená komise, jejíž voliči žijí jinde.
+
+Ať veřejný fond i sdružení dárců předem zveřejní seznam nemocí, na které se jejich podpora vztahuje. Sledujme výzvy, do nichž se nikdo nepřihlásil, dobu do první dodávky, dostupnost léčby pro pacienty i projekty, které jednotlivé týmy odložily. Jestliže se stejně nadějná léčba za srovnatelných nákladů opakovaně dostane k nejchudším jen díky veřejnému příslibu odběru, dluží jim zastánci dobrovolného financování použitelné řešení.
+
+<a id="science-funding-refs"></a>
+
+### Sources · Prameny
+
+<a id="science-funding-ref-1"></a>
+
+**1.** Urza (2018). [Anarchokapitalismus — Věda](<https://ankap.urza.cz/veda/>)
+
+Czech book, pp. 185–188. The linked chapter discusses the value of curiosity to those who pay for research. / České vydání, s. 185–188. Odkazovaná kapitola se zabývá tím, jakou cenu má uspokojení zvědavosti pro člověka, který výzkum platí.
+
+<a id="science-funding-ref-2"></a>
+
+**2.** Český statistický úřad (2026). [Výdaje na VaV](<https://csu.gov.cz/vydaje-na-vav>)
+
+Czech Statistical Office, research and development indicators for 2025, released on 27 October 2026. Compare financing sources with performing sectors. / Český statistický úřad, ukazatele výzkumu a vývoje za rok 2025, zveřejněné 27. října 2026. Porovnejte zdroje financování se sektory provádění výzkumu.
+
+<a id="science-funding-ref-3"></a>
+
+**3.** Pierre Azoulay, Joshua S. Graff Zivin, Danielle Li and Bhaven N. Sampat (2019). [Public R&D Investments and Private-sector Patenting: Evidence from NIH Funding Rules](<https://ideas.repec.org/a/oup/restud/v86y2019i1p117-152..html>)
+
+The Review of Economic Studies 86(1), pp. 117–152. Abstract on variation across research areas induced by peer review rules. / The Review of Economic Studies 86(1), s. 117–152. Abstrakt vysvětluje, jak pravidla odborného hodnocení vedla k rozdílům ve financování oborů.
+
+<a id="science-funding-ref-4"></a>
+
+**4.** Brian A. Jacob and Lars Lefgren (2011). [The impact of research grant funding on scientific productivity](<https://ideas.repec.org/a/eee/pubeco/v95y2011i9-10p1168-1177.html>)
+
+Journal of Public Economics 95(9–10), pp. 1168–1177. Abstract on US R01 applications from 1980 to 2000 and five-year publication counts. / Journal of Public Economics 95(9–10), s. 1168–1177. Abstrakt se věnuje žádostem o americké granty R01 z let 1980 až 2000 a počtu publikací za pět let.
+
+<a id="science-funding-ref-5"></a>
+
+**5.** Heidi L. Williams (2013). [Intellectual Property Rights and Innovation: Evidence from the Human Genome](<https://ideas.repec.org/a/ucp/jpolec/doi10.1086-669706.html>)
+
+Journal of Political Economy 121(1), pp. 1–27. Abstract comparing subsequent work on genes sequenced under different access arrangements. / Journal of Political Economy 121(1), s. 1–27. Abstrakt srovnává navazující výzkum genů, k jejichž sekvencím platily různé podmínky přístupu.
+
+<a id="science-funding-ref-6"></a>
+
+**6.** Bhaven Sampat and Heidi L. Williams (2019). [How Do Patents Affect Follow-On Innovation? Evidence from the Human Genome](<https://ideas.repec.org/a/aea/aecrev/v109y2019i1p203-36.html>)
+
+American Economic Review 109(1), pp. 203–236. Abstract on US patent applications, selection and two quasi-experimental estimates. / American Economic Review 109(1), s. 203–236. Abstrakt o amerických patentových přihláškách, výběru genů k patentování a dvou kvaziexperimentálních odhadech.
+
+<a id="science-funding-ref-7"></a>
+
+**7.** Thijs Bol, Mathijs de Vaan and Arnout van de Rijt (2018). [The Matthew effect in science funding](<https://pmc.ncbi.nlm.nih.gov/articles/PMC5948972/>)
+
+Proceedings of the National Academy of Sciences 115(19), pp. 4887–4890. Figures 1 and 2 compare Dutch applicants near a funding threshold. / Proceedings of the National Academy of Sciences 115(19), s. 4887–4890. Obrázky 1 a 2 porovnávají nizozemské žadatele těsně kolem hranice pro přidělení grantu.
+
+<a id="science-funding-ref-8"></a>
+
+**8.** Daron Acemoglu and Joshua Linn (2004). [Market Size in Innovation: Theory and Evidence from the Pharmaceutical Industry](<https://ideas.repec.org/a/oup/qjecon/v119y2004i3p1049-1090..html>)
+
+The Quarterly Journal of Economics 119(3), 1049–1090. Abstract on demographic trends and the entry of new medicines in the US. / The Quarterly Journal of Economics 119(3), 1049–1090. Abstrakt o demografickém vývoji a uvádění nových léků na trh v USA.
+
+<a id="science-funding-ref-9"></a>
+
+**9.** Amy Finkelstein (2004). [Static and Dynamic Effects of Health Policy: Evidence from the Vaccine Industry](<https://ideas.repec.org/a/oup/qjecon/v119y2004i2p527-564..html>)
+
+The Quarterly Journal of Economics 119(2), 527–564. Abstract on trials and estimated welfare effects of vaccine policies across diseases. / The Quarterly Journal of Economics 119(2), 527–564. Abstrakt o klinických studiích a odhadech společenských dopadů očkovací politiky u různých nemocí.
+
+[Audit](#audit-science-funding) · [Debate · Debata](http://localhost:3000/#claims/science-funding) · [Index · Rejstřík](#index)
+
+<a id="market-power-en"></a>
+
+## Can a price war buy a monopoly?
+
+[Česky](#market-power-cs) · [Sources](#market-power-refs) · [Audit](#audit-market-power) · [Contents](#index)
+
+A firm can lose money now to weaken a rival. For that strategy to pay, the firm must also keep customers paying extra long enough afterward. A cartel faces a different problem. Its members have to make the price cut unattractive to each other. ([1](#market-power-ref-1), [2](#market-power-ref-2))
+
+### First identify the decision maker
+
+An Economics Stack Exchange question objects that a cartel member might trade an immediate gain for a longer relationship. It also asks whether an argument about separate firms applies to a trust. Those are different tests. Two independent owners can secretly discount against each other. A single owner of both plants can internalize the lost sales at the other plant. A fall in total output also tells us little about the justice of the title under which those plants were acquired. ([2](#market-power-ref-2), [3](#market-power-ref-3))
+
+Rothbard puts two propositions together. Owners may combine their property voluntarily. Consumers and dissident producers may defeat their attempt to restrict supply. The first is a claim about what the owners may do. Even if we grant it, the second depends on the alternatives those other parties can actually use. ([3](#market-power-ref-3))
+
+### The incumbent’s ledger
+
+Imagine a ferry line cuts its fare as a second boat enters. Against the strategy it otherwise would have chosen, the incumbent gives up $120 in profit. If the entrant exits, the incumbent expects an extra $30 per quarter until the next boat arrives. Ignoring interest, failure risk and any benefit in other ports, four full quarters just recover the loss. Two leave it $60 short. An efficient fare cut that expands trade can pay even if the entrant stays.
+
+The US Supreme Court in Brooke Group asks for prices below an appropriate measure of the defendant’s costs and a sufficient prospect of recovering the sacrifice. A rival’s costs can exceed the incumbent’s. Using the rival’s costs could turn a genuine gain in efficiency into evidence against the firm that achieved it. The judicial standard also reflects a judgment about the cost of deterring price cuts. ([4](#market-power-ref-4))
+
+Urza’s resale reply works particularly well with storable, transferable goods. A rival can buy up discounted stock and resell it after prices rise. Yesterday’s empty ferry seat cannot be stored. A credible response there would be a forward contract with passengers, a lease on a spare boat or financing that survives one bad season. Each proposal identifies a party that bears a risk. ([1](#market-power-ref-1))
+
+### Why a deep pocket might matter
+
+A bank sees weak ticket receipts. It cannot cheaply tell a poorly run entrant from a capable entrant facing a temporary price war. A lender that renews every loss-making venture also keeps bad managers in business. A cutoff rule can therefore be rational and predictable. The incumbent may push a good entrant below that cutoff. A reputation for doing so may deter entry at other ports too. This is a strategic objection to the inference that all worthwhile projects can refinance. ([5](#market-power-ref-5))
+
+To test it, look for a binding credit condition, a price change concentrated where entry threatened, a plausible benefit from exit, and records of what happened when finance became available. A passing slump in demand could explain both the discounts and the exit. A falling price series over decades could also conceal prices that would have fallen faster with entry.
+
+### Wouldn’t someone undercut the cartel?
+
+Suppose a firm earns $6 each round if the agreement holds. A price cut earns $10 today. Detection is immediate and from tomorrow each earns $2 forever in ordinary competition. Assume that returning to competition is credible, firms can monitor prices, and no entrant changes the game.
+
+Let δ be the weight placed on the next period relative to this one, between zero and one with one excluded. The discounted streams are 6/(1−δ) and 10 + 2δ/(1−δ). Multiply by the positive factor 1−δ. Keeping the agreement pays at least as well exactly when 6 ≥ 10(1−δ) + 2δ, or δ ≥ ½. The linked Lean calculation checks this last comparison at every whole percentage point. At equality the firm is indifferent. The example grants the punishment path and compares two strategies. It leaves the formation of the agreement open.
+
+Urza and Rothbard are right to ask who will detect secret rebates, deter imports or prevent new production. With infrequent orders or hard-to-observe quality, retaliation may arrive too late. In the other direction, a cartel can endure a temptation to cheat without a licensing office enforcing its terms. A simple incentive to defect cannot settle the issue. ([1](#market-power-ref-1), [3](#market-power-ref-3))
+
+### What the evidence can decide
+
+Levenstein and Suslow report an average duration around five years across studies. Many cartels break up in less than a year, others last five to ten years, and some survive decades. Detected cartels in existing legal systems are a selected sample. Their duration cannot estimate the prevalence or durability of undetected agreements in a stateless economy. Nor does duration measure the overcharge. ([6](#market-power-ref-6))
+
+A serious comparison would measure prices, quality, entry and enforcement costs around changes in licensing, merger rules or enforcement, using comparable unaffected routes. Removing a protected franchise and prosecuting an ambiguous discount have different risks. The case for open entry is strongest where a removable barrier actually explains the bottleneck. A claim that entry always arrives in time needs much more evidence.
+
+### When losing a customer starts to pay
+
+Return to the ferry. A trip carries 50 passengers and each ticket brings in $5 above the cost of serving one more passenger. Raise the fare by $1 and ten passengers leave. The operator gains $40 on the remaining tickets and loses $50 on the lost trips. With the rival ferry separately owned, that is a bad deal.
+
+Now one company buys both ferries. Six of those ten passengers switch to the other boat, which has spare seats and the same $5 margin. The owner gains $30 there and loses $10 here. Raising just the first fare pays immediately. Both crews could keep working and both brands could keep advertising. Counting boats would miss the whole change in bargaining power.
+
+The socialist objection survives even if rivals keep breaking cartel promises. Owners who buy close substitutes can collect part of the gain from restricting choice. The practical question is how much they also save by combining operations and how much of that saving reaches customers.
+
+### Two ways to read the same beer prices
+
+Consider the MillerCoors joint venture. Where both brewers were strong, bringing them together would concentrate sales most. Elsewhere the big opportunity might be to supply stores more cheaply. Ashenfelter, Hosken and Weinberg use retail scanner data to compare markets with different predicted changes in costs and concentration. At the average predicted increase in concentration, their estimate implies a 2% price rise, holding other factors fixed. At the mean, the estimated efficiency gain offsets almost all of it. ([7](#market-power-ref-7))
+
+But a price rise common to every market would vanish from a comparison of differences across places. Miller and Weinberg document abrupt retail price increases for both MillerCoors and its major rival Anheuser-Busch. They ask what each firm would charge if it set prices to maximize its own profits taking the other firm’s prices as given. Their simulations put post-deal prices 6–8% above that benchmark. Even that benchmark allows one firm to own both Miller and Coors. ([8](#market-power-ref-8))
+
+### What would open entry have to deliver?
+
+These estimates share an episode and a coauthor. Adding their percentages would mix different comparisons. The second result makes softer rivalry plausible, though a mistaken model of demand or costs could also distort the benchmark. Parallel price increases alone establish no secret pact. ([7](#market-power-ref-7), [8](#market-power-ref-8))
+
+A libertarian can defend a purchase made with the owners’ consent while acknowledging a real loss for passengers. Test the promise of entry at docks where outsiders can actually lease a berth. Follow fares, sailing frequency and waiting times through the first renewal of berth contracts. If rivals can enter cheaply yet the combined owner sustains higher fares without better service, an appeal to freedom of contract needs an independent moral defense.
+
+<a id="market-power-cs"></a>
+
+## Dá se cenovou válkou získat monopol?
+
+[English](#market-power-en) · [Prameny](#market-power-refs) · [Audit](#audit-market-power) · [Obsah](#index)
+
+Firma teď může přijít o peníze, aby oslabila soupeře. Aby tato strategie zaplatila, musí firma také udržet zákazníky, kteří platí navíc dostatečně dlouho poté. Kartel čelí jinému problému. Její členové musí snížení ceny učinit neatraktivní vůči sobě navzájem. ([1](#market-power-ref-1), [2](#market-power-ref-2))
+
+### Nejprve identifikujte rozhodovací orgán
+
+Otázka Economics Stack Exchange naznačuje, že člen kartelu by mohl vyměnit okamžitý zisk za delší vztah. Ptá se také, zda se na svěřenský fond vztahuje argument o samostatných firmách. To jsou různé testy. Dva nezávislí majitelé mohou proti sobě tajně slevovat. Jediný vlastník obou závodů může internalizovat ztracené tržby v druhém závodě. Pokles celkové produkce nám také říká jen málo o spravedlnosti titulu, podle kterého byly tyto rostliny získány. ([2](#market-power-ref-2), [3](#market-power-ref-3))
+
+Rothbard dává dohromady dvě propozice. Majitelé mohou svůj majetek kombinovat dobrovolně. Spotřebitelé a disidentští výrobci mohou porazit jejich pokus o omezení dodávek. Prvním je tvrzení o tom, co mohou majitelé udělat. I když to udělíme, druhá závisí na alternativách, které mohou ostatní strany skutečně použít. ([3](#market-power-ref-3))
+
+### Úřadující účetní kniha
+
+Představte si, že trajektová linka přeruší své jízdné, když vstoupí druhá loď. Proti strategii, kterou by jinak zvolila, se úřadující vzdá 120 $ v zisku. Pokud účastník odejde, úřadující očekává dalších $30 za čtvrtletí, dokud nepřijede další loď. Ignorování zájmu, rizika selhání a jakéhokoli přínosu v jiných přístavech, čtyři celé čtvrtletí jen obnovují ztrátu. Dva, nechte to $60 krátké. Efektivní snížení jízdného, které rozšiřuje obchod, může zaplatit, i když účastník zůstane.
+
+Nejvyšší soud USA v Brooke Group žádá o ceny pod vhodným opatřením nákladů žalovaného a dostatečnou vyhlídku na navrácení oběti. Náklady soupeře mohou překročit náklady úřadujícího. Využití konkurenčních nákladů by mohlo změnit skutečný zisk efektivity na důkazy proti firmě, která ji dosáhla. Soudní norma také odráží rozsudek o nákladech na odstrašení snížení cen. ([4](#market-power-ref-4))
+
+Odpověď společnosti Urza na další prodej funguje obzvláště dobře s skladovatelným, přenosným zbožím. Konkurent může nakoupit zvýhodněné akcie a přeprodat je po růstu cen. Včerejší prázdné místo trajektu nelze skladovat. Důvěryhodná reakce by byla předsunutá smlouva s cestujícími, pronájem na náhradní lodi nebo financování, které přežije jednu špatnou sezónu. Každý návrh identifikuje stranu, která nese riziko. ([1](#market-power-ref-1))
+
+### Proč může záležet na hluboké kapse
+
+Banka vidí slabé účtenky za lístky. Nemůže levně rozeznat špatně vedeného účastníka schopného účastníka, který čelí dočasné cenové válce. Věřitel, který obnovuje každý ztrátový podnik, také udržuje špatné manažery v podnikání. Odříznutí pravidlo tedy může být racionální a předvídatelné. Úřadující může posunout dobrého účastníka pod tento odříznutí. Pověst, že tak učinila, může odradit od vstupu i do jiných přístavů. Jedná se o strategickou námitku proti odvození, že všechny užitečné projekty mohou refinancovat. ([5](#market-power-ref-5))
+
+Chcete-li ji otestovat, podívejte se na závaznou úvěrovou podmínku, změnu ceny soustředěnou tam, kde byl ohrožen vstup, věrohodný přínos z výstupu a záznamy o tom, co se stalo, když byly k dispozici finance. Ucházející propad poptávky by mohl vysvětlit slevy i odchod. Klesající cenové řady v průběhu desetiletí by také mohly zakrýt ceny, které by se vstupem klesly rychleji.
+
+### Nepodrazil by někdo kartel?
+
+Předpokládejme, že firma vydělává $ 6 každé kolo, pokud dohoda drží. Snížení ceny dnes vydělá $10. Detekce je okamžitá a od zítřka každý vydělá $ 2 navždy v běžné konkurenci. Předpokládejme, že návrat ke konkurenci je důvěryhodný, firmy mohou sledovat ceny a žádný účastník nemění hru.
+
+Buďme váha umístěna na další období vzhledem k tomuto, mezi nulou a jednou s jedním vyloučeným. Zlevněné toky jsou 6/(1−δ) a 10 + 2δ/(1−δ). Vynásobte pozitivním faktorem 1−δ. Dodržování dohody platí minimálně přesně tehdy, když 6 ≥ 10 (1−δ) + 2δ, nebo δ ≥ 1⁄2. Propojený Lean výpočet kontroluje toto poslední srovnání v každém jednotlivém procentním bodě. V rovnosti je firma lhostejná. Příklad uděluje cestu trestu a porovnává dvě strategie. Ponechává vznik dohody otevřené.
+
+Urza a Rothbard mají pravdu, když se ptají, kdo odhalí tajné slevy, odradí dovoz nebo zabrání nové výrobě. S zřídkavými objednávkami nebo těžko pozorovatelnou kvalitou může odveta přijít příliš pozdě. V opačném směru může kartel vydržet pokušení podvádět, aniž by licenční úřad prosazoval své podmínky. Jednoduchá pobídka k přeběhnutí nemůže problém vyřešit. ([1](#market-power-ref-1), [3](#market-power-ref-3))
+
+### Co mohou rozhodnout důkazy
+
+Levenstein a Suslow uvádějí průměrnou dobu trvání kolem pěti let napříč studiemi. Mnoho kartelů se rozpadne za méně než rok, jiné vydrží pět až deset let a některé přežijí desítky let. Zjištěné kartely ve stávajících právních systémech jsou vybraným vzorkem. Jejich trvání nemůže odhadnout prevalenci nebo trvanlivost nezjištěných dohod v ekonomice bez státní příslušnosti. Nepřebené přebíjení ani nemění. ([6](#market-power-ref-6))
+
+Závažné srovnání by měřilo ceny, náklady na kvalitu, vstup a vymáhání práva kolem změn v oblasti udělování licencí, pravidel pro fúze nebo vymáhání, a to za použití srovnatelných neovlivněných tras. Odstranění chráněné franšízy a stíhání nejednoznačné slevy mají různá rizika. Pouzdro pro otevřený vstup je nejsilnější, pokud odnímatelná bariéra skutečně vysvětluje úzké místo. Tvrzení, že vstup vždy dorazí včas, potřebuje mnohem více důkazů.
+
+### Kdy se vyplatí ztratit zákazníka
+
+Vraťme se k přívozu. Na jedné plavbě jede 50 cestujících. Jízdné za každého převyšuje náklady na přepravu dalšího člověka o 5 dolarů. Když jízdné stoupne o dolar, deset lidí odpadne. Provozovatel získá 40 dolarů za zbývající jízdenky a přijde o 50 dolarů za ty neprodané. Dokud konkurenční přívoz patří někomu jinému, zdražení se mu nevyplatí.
+
+Teď oba přívozy koupí jedna společnost. Šest z deseti cestujících přejde na druhou loď, která má volná místa a stejnou marži 5 dolarů. Majitel na druhé lodi získá 30 dolarů a na první ztratí 10. Zdražit jen první spoj se vyplatí hned. Obě posádky mohou dál pracovat a obě značky dál lákat zákazníky. Kdo spočítá lodě, změnu vyjednávací síly vůbec nepostřehne.
+
+Socialistická námitka obstojí, i kdyby konkurenti soustavně porušovali kartelové dohody. Kdo skoupí vzájemně zastupitelné služby, může sám vydělat na omezení volby. Záleží také na tom, kolik sloučením provozů ušetří a kolik z úspory připadne cestujícím.
+
+### Dva pohledy na stejné ceny piva
+
+Podívejme se na společný podnik MillerCoors. Tam, kde měly oba pivovary silné postavení, se měl prodej nejvíce soustředit do jedněch rukou. Jinde mohla být hlavní výhodou možnost levněji zásobovat obchody. Ashenfelter, Hosken a Weinberg podle údajů z pokladen srovnávají trhy s různě velkými očekávanými změnami nákladů a koncentrace. Při průměrném očekávaném nárůstu koncentrace jim za jinak stejných podmínek vychází zdražení o 2 %. Odhadované úspory ho v průměru téměř celé vyrovnají. ([7](#market-power-ref-7))
+
+Zdražení stejné na všech trzích by ale při porovnávání rozdílů mezi místy zůstalo skryté. Miller a Weinberg dokládají náhlý růst maloobchodních cen u MillerCoors i hlavního soupeře Anheuser-Busch. Ptají se, jak by každá firma nastavila ceny, kdyby maximalizovala vlastní zisk a ceny konkurenta brala jako dané. Podle jejich simulací převyšovaly ceny po spojení tuto úroveň o 6 až 8 %. Už v tomto srovnávacím scénáři mají Miller a Coors společného vlastníka. ([8](#market-power-ref-8))
+
+### Co by musela přinést možnost vstupu na trh?
+
+Obě práce zkoumají stejnou událost a mají společného spoluautora. Sčítáním procent bychom smíchali dvě různá srovnání. Druhá studie nasvědčuje oslabení soutěže, odhad srovnávací ceny ale může zkreslit i chybný model poptávky či nákladů. Souběžné zdražení samo o sobě tajnou dohodu nedokládá. ([7](#market-power-ref-7), [8](#market-power-ref-8))
+
+Libertarián může hájit koupi, s níž vlastníci souhlasili, a přitom uznat skutečnou újmu cestujících. Ověřme přínos vstupu konkurence tam, kde si nový dopravce skutečně může pronajmout místo u mola. Sledujme jízdné, četnost spojů a čekací doby až do prvního obnovení nájemních smluv. Pokud mohou soupeři vstoupit levně a společný majitel přesto udrží vyšší ceny bez zlepšení služeb, bude třeba hájit smluvní svobodu samostatným morálním argumentem.
+
+<a id="market-power-refs"></a>
+
+### Sources · Prameny
+
+<a id="market-power-ref-1"></a>
+
+**1.** Urza (2018). [Anarchokapitalismus](<https://kniha.urza.cz/>)
+
+Czech edition, appendix Často kladené námitky, pp. 195–196. Dumpingové ceny discusses resale and entry. Kartely discusses undercutting. Link to the author’s catalogue. / České vydání, appendix Častoké místo, pp. 195–196. Dumpingová escena pojednává o přeprodeji a vstupu. Kartely diskutuje o podřezání. Odkaz na katalog autora.
+
+<a id="market-power-ref-2"></a>
+
+**2.** Zhiltsoff Igor (2020). [The Dumping Argument and Trusts](<https://economics.stackexchange.com/questions/39131/the-dumping-argument-and-trusts>)
+
+Economics Stack Exchange, original question. Raises the time horizon of a cartel member and asks how the argument applies to a trust. A discussion prompt. / Ekonomika Stack Exchange, původní otázka. Zvedne časový horizont člena kartelu a zeptá se, jak argument platí pro důvěru. Diskusní výzva.
+
+<a id="market-power-ref-3"></a>
+
+**3.** Murray N. Rothbard, compiled by Edward W. Fuller and edited by David Gordon (2018). [Rothbard A to Z](<https://mises.org/library/book/rothbard-z>)
+
+Cartels entry, especially Making Economic Sense, pp. 281 and 386, and Man, Economy, and State with Power and Market, pp. 641–643. Monopoly discusses alternative definitions. / Vstup do kartelů, zejména Making Economic Sense, str. 281 a 386, a člověk, ekonomika a stát s mocí a trhem, str. 641–643. Monopolně se zabývá alternativními definicemi.
+
+<a id="market-power-ref-4"></a>
+
+**4.** Supreme Court of the United States (1993). [Brooke Group Ltd. v. Brown & Williamson Tobacco Corp.](<https://supreme.justia.com/cases/federal/us/509/209/>)
+
+509 U.S. 209, pp. 222–226. Majority’s account of below-cost pricing, recovery of losses and errors in enforcement. A US legal test. / 509 USA 209, s. 222–226. Většinový účet podnákladových cen, vymáhání ztrát a chyby při vymáhání. Americký právní test.
+
+<a id="market-power-ref-5"></a>
+
+**5.** Patrick Bolton, Joseph F. Brodley and Michael H. Riordan (2000). [Predatory Pricing: Strategic Theory and Legal Policy](<https://www.justice.gov/archives/atr/predatory-pricing-strategic-theory-and-legal-policy>)
+
+Georgetown Law Journal 88, pp. 2239–2330. See Financial Market Predation and the discussion of reputation effects. The DOJ archive hosts the authors’ proposal. / Georgetown Law Journal 88, s. 2239–2330. Viz Predace finančního trhu a diskuse o dopadech pověsti. Archiv ministerstva spravedlnosti hostí návrh autorů.
+
+<a id="market-power-ref-6"></a>
+
+**6.** Margaret C. Levenstein and Valerie Y. Suslow (2006). [What Determines Cartel Success?](<https://www.aeaweb.org/articles?id=10.1257/002205106776162681>)
+
+Journal of Economic Literature 44(1), pp. 43–95. The abstract summarizes duration, breakdown and heterogeneous price effects across studies. / Časopis ekonomické literatury 44(1), s. 43–95. Abstrakt shrnuje trvání, členění a heterogenní cenové efekty napříč studiemi.
+
+<a id="market-power-ref-7"></a>
+
+**7.** Orley C. Ashenfelter, Daniel S. Hosken and Matthew C. Weinberg (2015). [Efficiencies brewed: pricing and consolidation in the US beer industry](<https://ideas.repec.org/a/bla/randje/v46y2015i2p328-361.html>)
+
+RAND Journal of Economics 46(2), pp. 328–361. The abstract compares predicted cost savings and increases in concentration across markets. / RAND Journal of Economics 46(2), s. 328–361. Abstrakt srovnává očekávané úspory nákladů a růst koncentrace na různých trzích.
+
+<a id="market-power-ref-8"></a>
+
+**8.** Nathan H. Miller and Matthew C. Weinberg (2017). [Understanding the Price Effects of the MillerCoors Joint Venture](<https://ideas.repec.org/a/wly/emetrp/v85y2017i6p1763-1791.html>)
+
+Econometrica 85(6), pp. 1763–1791. The abstract distinguishes observed retail price movements from simulated prices under independent competition. / Econometrica 85(6), s. 1763–1791. Abstrakt odlišuje pozorované změny maloobchodních cen od modelových cen při nezávislém rozhodování konkurentů.
+
+[Audit](#audit-market-power) · [Debate · Debata](http://localhost:3000/#claims/market-power) · [Index · Rejstřík](#index)
+
+<a id="income-security-en"></a>
+
+## When does a safety net discourage work?
+
+[Česky](#income-security-cs) · [Sources](#income-security-refs) · [Audit](#audit-income-security) · [Contents](#index)
+
+A benefit that disappears when a worker takes a shift can make that shift a losing proposition. Cash can also buy the bus fare that makes a job possible. For pensions, fewer hours of paid work may be the very outcome contributors hoped to buy.
+
+### The bus fare and the lost benefit
+
+Suppose a parent earns $100 for an extra shift and pays $30 for travel and child care. If the household loses $80 of assistance as a result, working leaves it $10 poorer. With a gradual reduction of $20 the shift adds $50. An unconditional payment that arrives before the shift could make the initial $30 affordable. All three programs can send the same check to a family with no earnings.
+
+Rothbard predicts that subsidizing poverty increases it. The first example shows one mechanism. It requires a rule linking assistance to additional earnings, a worker able to choose hours and a shift close enough to the threshold. A guaranteed grant could also let someone afford more leisure, even if it stays unchanged when earnings rise. A gain in leisure and an increase in material deprivation are separate outcomes. ([1](#income-security-ref-1))
+
+Banerjee and colleagues reanalyzed seven randomized government transfer programs across six developing countries. They found no systematic evidence of reduced work. That finding counts against a general prediction of withdrawal. It leaves room for substantial effects at particular thresholds. Compare hours, disposable income and essential spending for households just above and below a threshold before and after the withdrawal rule changes. ([3](#income-security-ref-3))
+
+### Why would a job search take longer?
+
+Two machinists lose their jobs. One accepts a much lower wage tomorrow to cover rent. The other receives severance and spends three weeks looking. The severance is already in the bank and stays there even if the second worker takes a job immediately. Waiting has become affordable.
+
+Weekly unemployment benefits also give someone cash, but they often end upon reemployment. A claimant now gives up a check by taking a job. Rothbard emphasizes this second mechanism. Chetty studied both the response to benefits among households short of cash and the effect of lump-sum severance. He estimated that improved liquidity accounted for about 60 percent of the extra unemployment duration caused by benefits. The estimate concerns additional time, so it tells us nothing directly about the percentage of people who misuse a program. ([1](#income-security-ref-1), [4](#income-security-ref-4))
+
+Urza describes mutual societies that checked search efforts and paid for travel or retraining. The pairing matters. It responds both to the possibility of delay and to the cost of reaching a better vacancy. An employer closing an entire mine poses a harder problem. The same society can lose dues and face many claims at once. Regional pooling could help if the other mines remain open. ([2](#income-security-ref-2))
+
+A useful test would compare equal-cost severance, weekly insurance and travel grants. Follow missed rent, time to reemployment, later wages and job stability. A shorter search followed by another layoff may be a poor bargain for both worker and insurer.
+
+### Is Social Security a personal investment?
+
+Rothbard compares US Social Security with a Ponzi scheme and objects to compulsory financing. Urza favors diversified personal saving. Their concerns about dependence on future contributors are intelligible even if one rejects the fraud analogy. Most current payroll contributions help finance current benefits. The trust funds also hold interest-bearing Treasury securities. These are assets of the funds and obligations of the Treasury. Redeeming them requires cash. A worker owns no personal portfolio of those bonds. ([1](#income-security-ref-1), [2](#income-security-ref-2), [5](#income-security-ref-5))
+
+Imagine redirecting a worker’s whole contribution to a new personal account tomorrow. The retiree expecting a payment on Friday still has a claim. A transition requires some combination of other revenue, borrowing or reduced benefits. Comparing projected private returns with current benefits while omitting that bill would make the switch look deceptively cheap.
+
+Engelhardt and Gruber used changes in US benefits by birth cohort to estimate that cuts could substantially raise poverty among older families. Snyder and Evans found that a cohort receiving less worked more after retirement. They also estimated higher mortality in the higher-benefit group. Their proposed explanation involving the health effects of work remains uncertain. Income, work and health can move in different directions. ([6](#income-security-ref-6), [7](#income-security-ref-7))
+
+An assessment of private provision should include someone with a broken contribution history, someone who outlives savings and the first generation funding the switch. An assessment of public provision should say which cohort bears a shortfall. No earnings comparison alone settles whether anyone may compel participation.
+
+### One vacancy, two jobseekers
+
+Return to the machinists. A workshop offers a night shift. Both would take it on Friday, when rent falls due. An extension of unemployment insurance covers only the more experienced applicant. She decides to wait for daytime work. Her neighbor starts on Monday. If the owner would have hired her instead, the workshop fills exactly one vacancy either way. Following only the person who qualified would register a delay and miss someone else’s earlier start.
+
+Now suppose both can wait. The owner may raise the night premium, switch to daytime production or turn down the order. The strongest labor argument welcomes some refusals. A reserve of workers desperate for the next paycheck can discipline even people who have jobs. Insurance could give a whole crew more power to bargain. That prediction about pay requires a further step beyond showing that claimants take longer to accept work.
+
+### What do two types of Austrian reform tell us?
+
+Rafael Lalive, Camille Landais and Josef Zweimüller studied a program that extended benefit duration for a large group of workers in selected Austrian regions. They looked beyond those eligible. In the affected regions, ineligible workers found jobs more readily, spent less time unemployed and faced a lower risk of long-term unemployment. A lighter queue for the same vacancies could explain that pattern. A separate local hiring boom benefiting the ineligible group would complicate the inference. The result alone cannot count the extra jobs created. ([8](#income-security-ref-8))
+
+Simon Jäger and colleagues investigated four Austrian reforms changing the amount of the benefit. Take someone who still has a job. If a dollar more in prospective benefits makes losing that job less costly, how much more will the firm pay? The estimated wage response was less than one cent per dollar. The authors could rule out increases above three cents. Even workers on low pay showed little response. A wage scale fixed through collective bargaining could shield current pay from changes in an individual’s fallback income. ([9](#income-security-ref-9))
+
+### What could a union buy for its members?
+
+A voluntary union fund could insure a spell of search and collect vacancy information from its members. An applicant outside the union might also gain when a member waits. That gives the outsider a reason to keep the dues and hope others subscribe. The Austrian results make that difficulty worth taking seriously. They give little reason to promise a large raise to every contributor.
+
+Compare regions over a full hiring cycle. Count new vacancies, entrants’ starting pay, time without work for both groups and the dues or taxes needed to finance the extension. Fewer desperate acceptances alongside stable hiring would count in favor of insurance. Disappearing openings concentrated among new entrants would expose a cost that even satisfied members might never see.
+
+<a id="income-security-cs"></a>
+
+## Kdy sociální síť odrazuje od práce?
+
+[English](#income-security-en) · [Prameny](#income-security-refs) · [Audit](#audit-income-security) · [Obsah](#index)
+
+Dávka, která zmizí, když pracovník udělá směnu, může z tohoto posunu udělat prohraný návrh. Hotovost může také koupit autobusové jízdné, které umožňuje práci. U důchodů může být méně hodin placené práce samotným výsledkem, který přispěvatelé doufali, že koupí.
+
+### Autobusové jízdné a ztracený benefit
+
+Předpokládejme, že rodič vydělá $ 100 za další směnu a zaplatí $ 30 za cestování a péči o dítě. Pokud domácnost ztratí $ 80 pomoci v důsledku, práce ji nechá $ 10 chudší. S postupným snížením o $ 20 směna přidá $ 50. Bezpodmínečná platba, která dorazí před směnou, by mohla učinit počátečních $ 30 cenově dostupným. Všechny tři programy mohou poslat stejný šek rodině bez výdělku.
+
+Rothbard předpovídá, že dotování chudoby ji zvyšuje. První příklad ukazuje jeden mechanismus. Vyžaduje pravidlo spojující pomoc s dodatečným výdělkem, pracovníka schopného zvolit hodiny a posun dostatečně blízko prahové hodnoty. Zaručený grant by také mohl někomu umožnit více volného času, i když zůstane nezměněn, když výdělek roste. Zisk volného času a nárůst materiální deprivace jsou samostatné výsledky. ([1](#income-security-ref-1))
+
+Banerjee a jeho kolegové znovu analyzovali sedm randomizovaných vládních transferových programů v šesti rozvojových zemích. Nenašli žádné systematické důkazy o snížené práci. Toto zjištění se počítá proti obecné předpovědi stažení. Ponechává prostor pro podstatné účinky na konkrétních prahových hodnotách. Porovnat hodiny, disponibilní příjem a základní výdaje pro domácnosti těsně nad a pod hranicí před a po změně pravidla pro odstoupení od smlouvy. ([3](#income-security-ref-3))
+
+### Proč by hledání práce trvalo déle?
+
+Dva strojníci přicházejí o práci. Člověk zítra přijme mnohem nižší mzdu na pokrytí nájemného. Druhý dostává odstupné a tři týdny se dívá. Odstupné je již v bance a zůstává tam i v případě, že druhý pracovník okamžitě vezme práci. Čekání se stalo cenově dostupným.
+
+Týdenní podpora v nezaměstnanosti také někomu dává hotovost, ale často končí při opětovném zaměstnání. Nájemce se nyní vzdá šeku tím, že si vezme práci. Rothbard zdůrazňuje tento druhý mechanismus. Chetty studoval jak reakci na dávky mezi domácnostmi bez hotovosti, tak účinek paušálního odstupného. Odhadoval, že zlepšená likvidita představuje asi 60 procent trvání nezaměstnanosti navíc způsobené dávkami. Odhad se týká dodatečného času, takže nám neříká nic přímo o procentu lidí, kteří zneužívají program. ([1](#income-security-ref-1), [4](#income-security-ref-4))
+
+Urza popisuje vzájemné společnosti, které kontrolovaly úsilí o vyhledávání a zaplatily za cestování nebo rekvalifikaci. Na párování záleží. Reaguje jak na možnost zpoždění, tak na náklady na dosažení lepšího volného místa. Zaměstnavatel, který uzavírá celý důl, představuje těžší problém. Stejná společnost může přijít o závazky a čelit mnoha nárokům najednou. Regionální sdružování by mohlo pomoci, pokud ostatní doly zůstanou otevřené. ([2](#income-security-ref-2))
+
+Užitečný test by porovnal odstupné v rovných samocenných hodnotách, týdenní pojištění a cestovní granty. Sledujte zmeškaný nájem, čas na opětovné zaměstnání, pozdější mzdy a stabilitu zaměstnání. Kratší pátrání následované dalším propouštěním může být špatnou dohodou jak pro pracovníky, tak pro pojistitele.
+
+### Je sociální zabezpečení osobní investice?
+
+Rothbard porovnává americké sociální zabezpečení s Ponziho schématem a má námitky proti povinnému financování. Urza upřednostňuje diverzifikovanou osobní úsporu. Jejich obavy o závislost na budoucích přispěvatelích jsou srozumitelné, i když někdo analogii podvodů odmítá. Většina současných příspěvků na mzdy pomáhá financovat aktuální výhody. Svěřenské fondy také drží úročené cenné papíry státní pokladny. Jedná se o aktiva fondů a závazků státní pokladny. Jejich vykoupení vyžaduje hotovost. Pracovník nevlastní žádné osobní portfolio těchto dluhopisů. ([1](#income-security-ref-1), [2](#income-security-ref-2), [5](#income-security-ref-5))
+
+Představte si, že zítra přesměrujete celý příspěvek pracovníka na nový osobní účet. Důchodce, který očekává platbu v pátek, má ještě nárok. Přechod vyžaduje určitou kombinaci jiných příjmů, půjček nebo snížených výhod. Porovnání předpokládaných soukromých výnosů se současnými výhodami a zároveň vynechání tohoto návrhu zákona by způsobilo, že změna bude vypadat klamně levně.
+
+Engelhardt a Gruber použili změny v amerických dávkách podle porodní kohorty, aby odhadli, že škrty by mohly podstatně zvýšit chudobu mezi staršími rodinami. Snyder a Evans zjistili, že kohorta, která po odchodu do důchodu dostávala méně, více pracovala. Odhadovali také vyšší úmrtnost ve skupině s vyššími dávkami. Jejich navrhované vysvětlení zahrnující zdravotní účinky práce zůstává nejisté. Příjmy, práce a zdraví se mohou pohybovat různými směry. ([6](#income-security-ref-6), [7](#income-security-ref-7))
+
+Hodnocení soukromého poskytování by mělo zahrnovat někoho s historií rozbitého příspěvku, někoho, kdo přežije úspory a první generaci financování přepínače. Posouzení veřejného ustanovení by mělo říci, která kohorta má výpadek. Žádné srovnání výdělků samo o sobě nevyrovnává, zda někdo může nutit účast.
+
+### Jedno volné místo, dva uchazeči
+
+Vraťme se k obráběčům. Dílna nabízí práci na noční směně. V pátek, kdy je třeba zaplatit nájem, by ji přijali oba zájemci. Na delší podporu v nezaměstnanosti má nárok jen zkušenější uchazečka. Rozhodne se počkat na práci ve dne. Její soused v pondělí nastoupí. Jestliže by majitel jinak zaměstnal ji, obsadí dílna v obou případech právě jedno místo. Kdo sleduje jen příjemkyni podpory, zaznamená odklad a přehlédne, že někdo jiný nastoupil dřív.
+
+Teď předpokládejme, že počkat mohou oba. Majitel může zvýšit příplatek za noční směnu, přesunout výrobu na den nebo zakázku odmítnout. Z pohledu dělnického hnutí může být dobře, že lidé některé nabídky odmítnou. Zástup uchazečů, kteří se zoufale potřebují dostat k výplatě, může držet v šachu i ty, kdo práci mají. Pojištění by tak mohlo posílit vyjednávací pozici celé směny. K takovému závěru o mzdách ovšem nestačí zjistit, že příjemci podpory déle váhají s přijetím práce.
+
+### Co nám řeknou dva druhy rakouských reforem?
+
+Rafael Lalive, Camille Landais a Josef Zweimüller zkoumali program, který ve vybraných rakouských regionech prodloužil velké skupině pracovníků dobu pobírání podpory. Zaměřili se i na lidi, kterým nárok nevznikl. Ti v dotčených regionech snáze nacházeli práci, trávili méně času bez zaměstnání a méně jim hrozila dlouhodobá nezaměstnanost. To by odpovídalo kratší frontě na stejná místa. Výklad by zkomplikovalo, kdyby se v místě nezávisle na reformě rozběhl nábor výhodný právě pro tuto skupinu. Ze samotného výsledku nelze určit, kolik pracovních míst přibylo. ([8](#income-security-ref-8))
+
+Simon Jäger s kolegy zkoumal čtyři rakouské reformy, které měnily výši podpory. Vezměme člověka, který stále pracuje. Pokud by díky dolaru navíc na případné podpoře přišel při ztrátě práce o méně peněz, o kolik mu firma přidá? Odhadovaný růst mzdy nedosahoval ani centu na dolar. Autoři mohli vyloučit nárůst přes tři centy. Slabá odezva se projevila i u lidí s nízkou mzdou. Třeba tarif stanovený kolektivní smlouvou může způsobit, že se změna příjmu jednotlivce pro případ ztráty práce do jeho současné mzdy téměř nepromítne. ([9](#income-security-ref-9))
+
+### Co by mohly odbory pořídit svým členům?
+
+Dobrovolný odborový fond by mohl členům pojistit příjem po dobu hledání práce a shromažďovat od nich zprávy o volných místech. Když člen s přijetím nabídky počká, může na tom vydělat i uchazeč mimo odbory. Ten má proto důvod ušetřit na příspěvcích a doufat, že se přidají ostatní. Rakouské výsledky ukazují, že tento problém stojí za pozornost. Pro slib výrazného zvýšení mzdy každému přispěvateli naopak dávají jen malou oporu.
+
+Porovnejte regiony za celý náborový cyklus. Sledujte nově nabízená místa, nástupní mzdy, dobu bez práce v obou skupinách a výši příspěvků či daní nutných k prodloužení podpory. Kdyby lidé méně často přijímali nabídky z nouze a nábor se nezměnil, svědčilo by to ve prospěch pojištění. Pokud by ubývala hlavně místa pro začátečníky, vyšel by najevo náklad, kterého by si spokojení členové nemuseli nikdy všimnout.
+
+<a id="income-security-refs"></a>
+
+### Sources · Prameny
+
+<a id="income-security-ref-1"></a>
+
+**1.** Murray N. Rothbard (2018). [Rothbard A to Z](<https://mises.org/library/book/rothbard-z>)
+
+Edward W. Fuller, compiler, David Gordon, editor. Mises Institute. Poverty, Welfare, Unemployment Insurance and Social Security entries. See For a New Liberty, pp. 177 and 179–180, Man, Economy, and State with Power and Market, pp. 944, 1115 and 1258, and Making Economic Sense, pp. 68–69. / Edward W. Fuller, kompilátor, David Gordon, editor. Misesův institut. Chudoba, sociální péče, pojištění v nezaměstnanosti a položky sociálního zabezpečení. Viz Nová svoboda, str. 177 a 179–180, Člověk, ekonomika a stát s mocí a trhem, str. 944, 1115 a 1258, a dává ekonomický smysl, s. 68–69.
+
+<a id="income-security-ref-2"></a>
+
+**2.** Urza (2018). [Anarchokapitalismus — Stát je špatný sluha, ale zlý pán](<https://ankap.urza.cz/socialni-system/>)
+
+Tereza Sladkovská. Chapter 9, Sociální systém, pp. 105–110. The Czech text discusses mutual societies and retirement saving on pp. 106–107 and search expenses on p. 108. / Tereza Sladkovská. Kapitola 9, Sociální systém, str. 105–110. Český text pojednává o vzájemných společnostech a důchodovém spoření na pp. 106–107 a výdaje na vyhledávání na str. 108.
+
+<a id="income-security-ref-3"></a>
+
+**3.** Abhijit V. Banerjee, Rema Hanna, Gabriel E. Kreindler and Benjamin A. Olken (2017). [Debunking the Stereotype of the Lazy Welfare Recipient: Evidence from Cash Transfer Programs](<https://ideas.repec.org/a/oup/wbrobs/v32y2017i2p155-184..html>)
+
+World Bank Research Observer 32(2), pp. 155–184. Abstract, reanalysis of seven randomized government transfer programs in six developing countries. / Světová banka Research Observer 32(2), s. 155–184. Abstrakt, reanalýza sedmi randomizovaných vládních transferových programů v šesti rozvojových zemích.
+
+<a id="income-security-ref-4"></a>
+
+**4.** Raj Chetty (2008). [Moral Hazard versus Liquidity and Optimal Unemployment Insurance](<https://ideas.repec.org/a/ucp/jpolec/v116y2008i2p173-234.html>)
+
+Journal of Political Economy 116(2), pp. 173–234. Abstract, comparison of weekly benefits with lump-sum severance. / Časopis politické ekonomie 116(2), s. 173–234. Abstrakt, srovnání týdenních benefitů s paušálním odstupem.
+
+<a id="income-security-ref-5"></a>
+
+**5.** US Social Security Administration (n.d.). [Frequently Asked Questions about the Social Security Trust Funds](<https://www.ssa.gov/oact/progdata/fundFAQ.html>)
+
+Office of the Chief Actuary. See the discussion of special issues, interest and redemption of trust fund securities. / Kancelář vrchního pojistného akce. Viz diskuse o zvláštních otázkách, úrokech a splacení cenných papírů svěřenských fondů.
+
+<a id="income-security-ref-6"></a>
+
+**6.** Stephen E. Snyder and William N. Evans (2006). [The Effect of Income on Mortality: Evidence from the Social Security Notch](<https://ideas.repec.org/a/tpr/restat/v88y2006i3p482-495.html>)
+
+Review of Economics and Statistics 88(3), pp. 482–495. Abstract, statutory variation around the 1917 birth cohort in the US. / Přehled ekonomie a statistiky 88(3), s. 482–495. Abstraktní, zákonná variace kolem porodní kohorty 1917 v USA.
+
+<a id="income-security-ref-7"></a>
+
+**7.** Gary V. Engelhardt and Jonathan Gruber (2004). [Social Security and the Evolution of Elderly Poverty](<https://ideas.repec.org/p/nbr/nberwo/10466.html>)
+
+NBER Working Paper 10466, abstract. The analysis uses the March 1968–2001 Current Population Surveys and variation in benefits across birth cohorts. / NBER Pracovní papír 10466, abstraktní. Analýza využívá průzkumy současné populace z března 1968–2001 a rozdíly v přínosech napříč porodními kohortami.
+
+<a id="income-security-ref-8"></a>
+
+**8.** Rafael Lalive, Camille Landais and Josef Zweimüller (2015). [Market Externalities of Large Unemployment Insurance Extension Programs](<https://www.aeaweb.org/articles?id=10.1257/aer.20131273>)
+
+American Economic Review 105(12), 3564–3596. Publisher abstract on Austria’s regional extension and workers who did not qualify. / American Economic Review 105(12), 3564–3596. Abstrakt u vydavatele o prodloužení podpory ve vybraných rakouských regionech a pracovnících, kterých se netýkalo.
+
+<a id="income-security-ref-9"></a>
+
+**9.** Simon Jäger, Benjamin Schoefer, Samuel Young and Josef Zweimüller (2020). [Wages and the Value of Nonemployment](<https://ideas.repec.org/a/oup/qjecon/v135y2020i4p1905-1963..html>)
+
+The Quarterly Journal of Economics 135(4), 1905–1963. Abstract on wage responses to changes in the benefit level under four Austrian reforms. / The Quarterly Journal of Economics 135(4), 1905–1963. Abstrakt o reakci mezd na změny výše podpory při čtyřech rakouských reformách.
+
+[Audit](#audit-income-security) · [Debate · Debata](http://localhost:3000/#claims/income-security) · [Index · Rejstřík](#index)
+
+<a id="business-hitler-en"></a>
+
+## Did big business put Hitler in power?
+
+[Česky](#business-hitler-cs) · [Sources](#business-hitler-refs) · [Audit](#audit-business-hitler) · [Contents](#index)
+
+Nazi leaders sought campaign funds from prominent industrialists and investors expected connected companies to benefit. The best-known fundraising meeting took place after Hitler became chancellor. To explain the appointment itself, a class theory needs evidence about earlier decisions and the alternatives they displaced.
+
+### The argument from class power
+
+An owner who fears strikes or expropriation may value a movement that promises to destroy independent opposition. A few large employers can supply money and introductions while millions of people supply votes for reasons of their own. The argument survives the discovery of a small shopkeeper who voted Nazi or a banker who opposed Hitler.
+
+Georgi Dimitrov’s report to the Communist International in 1935 identified a particularly reactionary section of finance capital. Take that narrower claim seriously. Ask who paid, when they paid, what influence payment bought and whether the movement depended on them. A list of industrial beneficiaries answers only part of the question. ([1](#business-hitler-ref-1))
+
+### Put three dates in order
+
+Hitler became chancellor on 30 January 1933. On 20 February he met business leaders in Berlin ahead of the 5 March election. At Nuremberg the prosecution read from an affidavit by I.G. Farben executive Georg von Schnitzler. He recalled Hjalmar Schacht proposing a fund of about three million Reichsmarks for the electoral allies. A proposal recalled after the war is weak evidence of how much each party actually received. ([2](#business-hitler-ref-2))
+
+Moving the meeting to its correct place in time changes the accusation. A contribution then could help destroy the remaining obstacles to dictatorship. It could not travel backward in time to secure the appointment. Earlier financing remains a separate empirical question. The difference matters for identifying which opportunity to intervene a society missed. ([2](#business-hitler-ref-2), [4](#business-hitler-ref-4))
+
+### The price of a connection
+
+Ferguson and Voth reconstructed connections from company boards and contemporary sources. About one firm in seven in their sample had substantive links. Many of the biggest firms were connected. From January through March, shares of firms with connections outperformed the rest by 5–8%. The difference survived checks for industry composition. Investors had money riding on the proposition that a connection mattered. ([3](#business-hitler-ref-3))
+
+Imagine a firm that never financed a politician but whose director knows him personally. Its shares rise when he wins. Imagine another that funded his campaign but expects no special advantage over its rivals. Its shares might rise no more than theirs. A return premium and political leverage can come apart in either direction.
+
+### What could power buy?
+
+Adena and colleagues find that access to radio slowed Nazi gains when the news favored the Weimar government. The electoral effect reversed when the broadcasts favored the Nazis after the appointment. Control of a channel could change support. This mechanism complements a financing story and explains why control of the government could itself generate political strength. ([4](#business-hitler-ref-4))
+
+Nor can defenders of markets erase the industrialists’ agency by pointing to state direction. Buchheim and Scherner document substantial scope for industrial investment choices even in war production. The ability of an employer to negotiate with the regime gives no assurance that a worker could refuse its demands. ([5](#business-hitler-ref-5))
+
+The libertarian reply has to address the alliance itself. A property right in a factory gives its owner no claim to suppress a rival association. If the richest employers can buy exclusive enforcement or close channels of dissent, formally private guards and broadcasters reproduce the danger. Demand evidence that independent unions, witnesses and competitors can survive a coordinated attack.
+
+### The request that came before the appointment
+
+Put the strongest charge to a different witness. A banker need never buy a single vote to help a movement into office. He can persuade a conservative politician that other employers will accept an alliance, arrange a private meeting and give each side a discreet way to test an offer. Even if most employers do nothing, a few can change which coalitions seem possible.
+
+On 19 November 1932 a petition to President Paul von Hindenburg urged him to put the leader of the largest nationalist group at the head of a presidential cabinet. The signatories listed in the published text include former central bank president Hjalmar Schacht, industrialist Fritz Thyssen and Cologne banker Kurt von Schröder. Here is direct evidence of advocacy before the appointment. The text gives no count of firms that declined to sign. In December someone else became chancellor, General Kurt von Schleicher. ([6](#business-hitler-ref-6), [8](#business-hitler-ref-8))
+
+### Who asked for the meeting?
+
+Schröder later testified that Franz von Papen asked him in December to arrange contact with Hitler. The banker consulted businessmen and hosted the two men on 4 January 1933. In his account Papen suggested sharing leadership, Hitler outlined terms under which he would lead and both left room for further talks. The same testimony that shows a banker opening the door gives the initiative to a politician. ([7](#business-hitler-ref-7))
+
+Otto Meissner of the president’s office remembered Hindenburg hesitating until Papen argued that conservative ministers could constrain Hitler. Both witnesses spoke after defeat and had reasons to shift responsibility. Their accounts make brokerage credible while leaving a decisive question open. Could Papen have offered the same assurances through another intermediary if Schröder had refused? ([7](#business-hitler-ref-7), [8](#business-hitler-ref-8))
+
+### Why bargain with Hitler at all?
+
+Two studies examine how a mass movement acquired leverage. Doerr and colleagues use bank branches and company ties established before Germany’s 1931 banking crisis. Nazi votes rose more where the failing bank had greater reach, particularly in cities with a history of antisemitism. A financial system can help generate extremism through its breakdown even when nobody planned the result. ([9](#business-hitler-ref-9))
+
+Satyanath, Voigtländer and Voth find faster Nazi recruitment in towns with denser networks of associations. The link disappeared in German states with more stable governments. A voluntary club can help dangerous ideas travel. Local membership figures still cannot tell us why Hindenburg signed. Recruitment, negotiation and appointment each need their own evidence. ([10](#business-hitler-ref-10))
+
+A defensible libertarian position protects an employer’s right to advocate a coalition while denying any coalition the power to strip its opponents of equal protection. Its hardest test comes before the seizure of power. Can a dissident retain work, legal representation and a place to meet when the same small circle finances employers, newspapers and security? A promise of formal freedom rings hollow if every independent avenue is closed.
+
+<a id="business-hitler-cs"></a>
+
+## Dostal Hitlera k moci velký kapitál?
+
+[English](#business-hitler-en) · [Prameny](#business-hitler-refs) · [Audit](#audit-business-hitler) · [Obsah](#index)
+
+Nacističtí vůdci žádali přední průmyslníky o peníze na kampaň a investoři očekávali výhody pro spřízněné podniky. Nejznámější schůzka kvůli financování se konala až po Hitlerově jmenování kancléřem. Třídní výklad samotného jmenování potřebuje důkazy o dřívějších rozhodnutích a možnostech, které vyloučila.
+
+### Argument třídní mocí
+
+Majitel, který se obává stávek nebo vyvlastnění, může přivítat hnutí slibující likvidaci nezávislé opozice. Několik velkých zaměstnavatelů může dodat peníze a kontakty, zatímco miliony lidí odevzdají hlasy z vlastních důvodů. Nález drobného obchodníka, který volil nacisty, nebo bankéře odmítajícího Hitlera tento argument nevyvrací.
+
+Georgi Dimitrov ve zprávě Komunistické internacionále z roku 1935 označil zvlášť reakční část finančního kapitálu. Vezměme toto užší tvrzení vážně. Kdo a kdy platil, jaký vliv za to získal a nakolik na něm hnutí záviselo? Seznam průmyslníků, kteří z režimu těžili, odpoví jen zčásti. ([1](#business-hitler-ref-1))
+
+### Seřaďme tři data
+
+Hitler se stal kancléřem 30. ledna 1933. Před volbami plánovanými na 5. března se 20. února v Berlíně sešel s podnikateli. V Norimberku četla obžaloba z prohlášení člena vedení I.G. Farben Georga von Schnitzlera. Podle jeho vzpomínky navrhl Hjalmar Schacht fond asi tří milionů říšských marek pro volební spojence. Z návrhu zachyceného v poválečné výpovědi těžko zjistíme, kolik která strana skutečně dostala. ([2](#business-hitler-ref-2))
+
+Správné časové zařazení schůzky mění povahu obvinění. Tehdejší příspěvek mohl pomoci odstranit zbývající překážky diktatury. Nemohl zpětně zajistit jmenování. Dřívější financování zůstává samostatnou empirickou otázkou. Rozdíl je důležitý, chceme-li zjistit, jakou příležitost k zásahu společnost propásla. ([2](#business-hitler-ref-2), [4](#business-hitler-ref-4))
+
+### Cena známostí
+
+Ferguson a Voth rekonstruovali vazby podle složení orgánů firem a dobových pramenů. Významné kontakty měla přibližně každá sedmá firma ve vzorku včetně mnoha největších. Od ledna do března akcie spřízněných podniků vynesly o 5 až 8 % více než ostatní. Rozdíl přetrval po zohlednění odvětvové skladby. Investoři na význam známostí vsadili vlastní peníze. ([3](#business-hitler-ref-3))
+
+Představte si firmu, která politika nikdy nefinancovala, ale její ředitel ho osobně zná. Když politik vyhraje, akcie firmy stoupnou. Jiná firma kampaň financovala, avšak nečeká oproti soupeřům zvláštní výhodu. Její akcie možná nevzrostou víc než ostatní. Rozdíl ve výnosech a politický vliv se mohou rozcházet oběma směry.
+
+### Co umožnila získaná moc?
+
+Adena a kolegové zjistili, že přístup k rozhlasu brzdil úspěchy nacistů, když zpravodajství podporovalo výmarskou vládu. Po jmenování kancléře začalo vysílání stranit nacistům a volební účinek se obrátil. Ovládnutí sdělovacího prostředku mohlo měnit podporu. Tento mechanismus doplňuje výklad založený na financování a vysvětluje, jak samotné převzetí vlády mohlo vytvořit další politickou sílu. ([4](#business-hitler-ref-4))
+
+Ani zastánci trhů nemohou průmyslníky zbavit odpovědnosti poukazem na státní řízení. Buchheim a Scherner dokládají značný prostor pro investiční rozhodování podniků i ve válečné výrobě. Z možnosti zaměstnavatele vyjednávat s režimem nijak neplyne, že pracovník mohl jeho požadavky odmítnout. ([5](#business-hitler-ref-5))
+
+Libertariánská odpověď musí řešit samotné spojenectví. Vlastnictví továrny nedává právo potlačit konkurenční sdružení. Mohou-li nejbohatší zaměstnavatelé ovládnout vymáhání práva nebo umlčet nesouhlas, hrozí stejné nebezpečí i u soukromých stráží a vysílatelů. Žádejme důkazy, že nezávislé odbory, svědci a konkurenti mohou koordinovaný útok přestát.
+
+### Žádost podaná před jmenováním
+
+Zkusme nejsilnější obvinění předložit jinému svědkovi. Bankéř může pomoci hnutí k moci, aniž koupí jediný hlas. Může konzervativního politika přesvědčit, že další zaměstnavatelé spojenectví přijmou, zařídit soukromou schůzku a dát oběma stranám možnost diskrétně prověřit nabídku. I kdyby většina zaměstnavatelů zůstala stranou, pár jednotlivců může změnit představy o tom, jaké koalice připadají v úvahu.
+
+Dne 19. listopadu 1932 vyzvala petice prezidenta Paula von Hindenburga, aby do čela prezidentského kabinetu postavil vůdce největšího nacionalistického uskupení. Zveřejněný text uvádí mezi signatáři bývalého prezidenta centrální banky Hjalmara Schachta, průmyslníka Fritze Thyssena i kolínského bankéře Kurta von Schrödera. To je přímý doklad podpory před jmenováním. Kolik firem podpis odmítlo, text neuvádí. V prosinci se kancléřem stal někdo jiný, generál Kurt von Schleicher. ([6](#business-hitler-ref-6), [8](#business-hitler-ref-8))
+
+### Kdo požádal o schůzku?
+
+Schröder později vypověděl, že ho Franz von Papen v prosinci požádal o zprostředkování kontaktu s Hitlerem. Bankéř se poradil s podnikateli a 4. ledna 1933 oba muže přijal. Podle jeho líčení navrhoval Papen společné vedení, Hitler nastínil podmínky, za nichž by vládu vedl a oba ponechali prostor pro další jednání. Tatáž výpověď, která dokládá, jak bankéř otevřel dveře k jednání, připisuje iniciativu politikovi. ([7](#business-hitler-ref-7))
+
+Otto Meissner z prezidentské kanceláře vzpomínal, že Hindenburg váhal, dokud ho Papen nepřesvědčil, že konzervativní ministři dokážou Hitlera omezit. Oba svědci vypovídali po porážce a měli důvod přesouvat odpovědnost na druhé. Jejich líčení podporuje výklad o zprostředkování, ale ponechává rozhodující otázku otevřenou. Dokázal by Papen předložit stejná ujištění přes jiného prostředníka, kdyby Schröder odmítl? ([7](#business-hitler-ref-7), [8](#business-hitler-ref-8))
+
+### Proč vůbec jednat s Hitlerem?
+
+Dvě studie zkoumají, jak masové hnutí získalo vliv. Doerr a kolegové vycházejí z údajů o bankovních pobočkách a firemních vazbách z doby před německou bankovní krizí roku 1931. Nacistům přibylo více hlasů tam, kde měla krachující banka větší dosah, zejména ve městech s historií antisemitismu. Rozvrat finančního systému může napomoci extremismu, i když takový výsledek nikdo neplánoval. ([9](#business-hitler-ref-9))
+
+Satyanath, Voigtländer a Voth nacházejí rychlejší nábor nacistů ve městech s hustší sítí spolků. V německých zemích se stabilnějšími vládami tato souvislost mizí. I dobrovolný spolek může usnadnit šíření nebezpečných myšlenek. Místní údaje o členství přesto nevysvětlí, proč Hindenburg jmenování podepsal. Nábor, vyjednávání i jmenování vyžadují každý vlastní důkazy. ([10](#business-hitler-ref-10))
+
+Obhajitelné libertariánské stanovisko chrání právo zaměstnavatele prosazovat koalici a současně upírá jakékoli koalici pravomoc zbavit odpůrce rovné ochrany. Nejtěžší zkouška přichází před převzetím moci. Může si odpůrce udržet práci, právní zastoupení a místo pro schůzky, když tentýž úzký okruh financuje zaměstnavatele, noviny i bezpečnostní složky? Slib formální svobody zní naprázdno, pokud se uzavřou všechny nezávislé cesty.
+
+<a id="business-hitler-refs"></a>
+
+### Sources · Prameny
+
+<a id="business-hitler-ref-1"></a>
+
+**1.** Georgi Dimitrov (1935). [The Fascist Offensive and the Tasks of the Communist International in the Struggle of the Working Class against Fascism](<https://www.marxists.org/reference/archive/dimitrov/works/1935/08_02.htm>)
+
+In part I of his 2 August report, Dimitrov identifies particular elements of finance capital and discusses the movement’s appeal to other groups. / V první části zprávy z 2. srpna Dimitrov jmenuje určité složky finančního kapitálu a rozebírá přitažlivost hnutí pro další skupiny.
+
+<a id="business-hitler-ref-2"></a>
+
+**2.** International Military Tribunal (1945). [Trial of the Major War Criminals, 23 November 1945](<https://avalon.law.yale.edu/imt/11-23-45.asp>)
+
+Read the prosecution’s account and the excerpt from affidavit EC-439 through the presiding judge’s intervention. A witness recalled a proposed sum. / Přečtěte si výklad obžaloby a úryvek z místopřísežného prohlášení EC-439 až po zásah předsedy tribunálu. Svědek vzpomínal na navrženou částku.
+
+<a id="business-hitler-ref-3"></a>
+
+**3.** Thomas Ferguson and Hans-Joachim Voth (2008). [Betting on Hitler: The Value of Political Connections in Nazi Germany](<https://ideas.repec.org/a/oup/qjecon/v123y2008i1p101-137..html>)
+
+Published abstract. Compare the share of firms with connections with the size of the return premium. They have different denominators. / Abstrakt vydané studie. Porovnejte podíl firem s vazbami a velikost rozdílu ve výnosech. Každý údaj má jiný jmenovatel.
+
+<a id="business-hitler-ref-4"></a>
+
+**4.** Maja Adena, Ruben Enikolopov, Maria Petrova, Veronica Santarosa and Ekaterina Zhuravskaya (2015). [Radio and the Rise of the Nazis in Prewar Germany](<https://ideas.repec.org/a/oup/qjecon/v130y2015i4p1885-1939.html>)
+
+The abstract distinguishes the effects of pro-government broadcasts before the appointment, the election campaign and later recruitment. / Abstrakt rozlišuje vliv provládního vysílání před jmenováním kancléře, během volební kampaně a při pozdějším náboru členů.
+
+<a id="business-hitler-ref-5"></a>
+
+**5.** Christoph Buchheim and Jonas Scherner (2006). [The Role of Private Property in the Nazi Economy: The Case of Industry](<https://doi.org/10.1017/S0022050706000167>)
+
+The abstract describes investment discretion and contracts even in war production. The relevant freedom concerns industrial firms negotiating with the state. / Abstrakt popisuje prostor pro volbu investic a smluv i ve válečné výrobě. Zkoumaná volnost se týká průmyslových podniků při vyjednávání se státem.
+
+<a id="business-hitler-ref-6"></a>
+
+**6.** Hjalmar Schacht, Kurt von Schröder and other signatories (1932). [Eingabe führender Persönlichkeiten des Landes an Reichspräsident von Hindenburg für die Berufung Adolf Hitlers zum Kanzler](<https://www.ns-archiv.de/nsdap/foerderung/eingabe-hindenburg.php>)
+
+Petition of 19 November. See the final request and names in this German transcription. Its editors give the printed sources at the foot of the document. / Petice z 19. listopadu. Viz závěrečná žádost a jména v německém přepisu. Redakce na konci dokumentu uvádí tištěné zdroje.
+
+<a id="business-hitler-ref-7"></a>
+
+**7.** Kurt von Schröder (Postwar). [Banker Kurt Baron von Schröder’s Report on a Meeting between Hitler and Franz von Papen at Schroeder’s House in Cologne on January 4, 1933](<https://germanhistorydocs.org/en/weimar-germany-1918-1933/ghdi:document-3941>)
+
+German History in Documents and Images, document 3941. Sworn statement, translated excerpt, especially the final paragraph about the approach in December. / German History in Documents and Images, dokument 3941. Přeložený výňatek z přísežné výpovědi, zejména závěrečný odstavec o prosincové žádosti.
+
+<a id="business-hitler-ref-8"></a>
+
+**8.** Otto Meissner (1945). [Otto Meissner, State Secretary in the Office of the Reich President, on the Developments Leading to Hitler’s Appointment](<https://germanhistorydocs.org/en/weimar-germany-1918-1933/otto-meissner-state-secretary-in-the-office-of-the-reich-president-on-the-developments-leading-to-hitler-s-appointment-retrospective-account-november-28-1945>)
+
+Affidavit of 28 November. Compare the passages on Schleicher’s request for emergency powers and Papen’s assurances about a coalition. / Přísežná výpověď z 28. listopadu. Porovnejte pasáže o Schleicherově žádosti o mimořádné pravomoci a Papenově ujištění o koalici.
+
+<a id="business-hitler-ref-9"></a>
+
+**9.** Sebastian Doerr, Stefan Gissler, José-Luis Peydró and Hans-Joachim Voth (2022). [Financial Crises and Political Radicalization: How Failing Banks Paved Hitler's Path to Power](<https://ideas.repec.org/a/bla/jfinan/v77y2022i6p3339-3372.html>)
+
+Journal of Finance 77(6), pp. 3339–3372. Journal abstract via RePEc on precrisis bank ties, Nazi voting and local histories of antisemitism. / Journal of Finance 77(6), s. 3339–3372. Abstrakt na RePEc o předkrizových bankovních vazbách, hlasování pro nacisty a místních dějinách antisemitismu.
+
+<a id="business-hitler-ref-10"></a>
+
+**10.** Shanker Satyanath, Nico Voigtländer and Hans-Joachim Voth (2017). [Bowling for Fascism: Social Capital and the Rise of the Nazi Party](<https://ideas.repec.org/a/ucp/jpolec/doi10.1086-690949.html>)
+
+Journal of Political Economy 125(2), pp. 478–526. Published abstract via RePEc, distinguishing party entry, election results and regional political stability. / Journal of Political Economy 125(2), s. 478–526. Abstrakt na RePEc rozlišuje vstup do strany, volební výsledky a politickou stabilitu v jednotlivých zemích.
+
+[Audit](#audit-business-hitler) · [Debate · Debata](http://localhost:3000/#claims/business-hitler) · [Index · Rejstřík](#index)
+
+<a id="capital-coups-en"></a>
+
+## Did US corporations need coups to protect their investments?
+
+[Česky](#capital-coups-cs) · [Sources](#capital-coups-refs) · [Audit](#audit-capital-coups) · [Contents](#index)
+
+Washington used covert force against elected governments and US suppliers gained from political influence. That supports a serious charge against the way American business and foreign policy interacted. The harder claim is that the need to earn returns abroad explains which governments Washington chose to overthrow.
+
+### A theory that survives an honest official
+
+Lenin describes creditors making loans conditional on purchases from the lending country. Extend the argument to a firm with a plantation it cannot move. If its rivals obtain diplomatic protection while it bears every risk of expropriation, it faces pressure to obtain protection too. Officials might sincerely fear a strategic rival and still build a system in which political access becomes part of the return on capital. No suitcase full of cash needs to change hands. ([1](#capital-coups-ref-1))
+
+### What was at stake in Guatemala?
+
+On 17 June 1952 President Jacobo Árbenz signed Decree 900. The reform targeted uncultivated land on holdings subject to size and use criteria. Owners were to receive 25-year bonds paying 3%, with compensation based on values declared for tax purposes. Large tracts held by United Fruit were exposed. A low declared value that once reduced a tax bill could now reduce compensation. The valuation dispute alone settles neither a land title’s origin nor a tenant’s claim. ([2](#capital-coups-ref-2))
+
+A November 1953 CIA draft for PBSUCCESS explicitly sought covert removal of a government the agency described as Communist-controlled and installation of a pro-US successor. The operation helped bring down Árbenz in June 1954. Those records establish deliberate intervention. A security rationale in an agency document is evidence of how the authors justified the operation, with obvious limits as a test of their motives. ([3](#capital-coups-ref-3), [4](#capital-coups-ref-4))
+
+### What can a share price reveal?
+
+Imagine investors learn that a threatened concession might be restored. Its price rises whether the corporation demanded intervention or a president acted independently. Across clandestine operations Dube, Kaplan and Naidu find precisely timed gains around secret approvals. Their four-day estimate of 9% scales exposure to a fully nationalized firm. Attributing that figure to United Fruit alone would misread the estimate. ([6](#capital-coups-ref-6))
+
+Berger and colleagues look downstream. Increased US sales after CIA interventions were concentrated in industries where America was relatively ill placed to compete. Government purchases account for part of the pattern. This asymmetry makes a simple story of mutual trade liberalization less persuasive. It also suggests that beneficiaries can include suppliers with no plantation at risk. ([7](#capital-coups-ref-7))
+
+### Chile and the missing comparison
+
+Richard Helms’s notes of a meeting with Nixon on 15 September 1970 include an instruction to make the Chilean economy suffer. This is powerful evidence of US hostility before Allende took office. A 1970 instruction cannot by itself identify who directed the military action in September 1973 or how much of Chile’s economic deterioration was caused abroad. A fair assessment of Allende must allow for external pressure. ([5](#capital-coups-ref-5))
+
+A stronger test would include threatened investments where Washington did nothing and strategic interventions with few assets at risk. Compare prior lobbying, security assessments and rejected proposals. Selecting only successful coups practically guarantees finding someone who profited.
+
+### Who bears the cost of protection?
+
+A valid claim against an expropriator gives no warrant to depose a population’s government or bill unrelated taxpayers for an operation. A libertarian alternative would require proof of title before an independent forum, limit recovery to the wrong and make investors pay for political risk. Its credibility depends on whether residents can bring equally effective claims against the security providers those investors hire.
+
+### A company can help define the threat
+
+Suppose a foreign ministry asks whether a land reform is the start of a hostile takeover. A company with local offices can supply briefings, arrange interviews and choose which farms a visiting reporter sees. By the time a minister decides, the company’s interpretation may have become the common starting point. The minister could act on sincere security concerns while the company exercised considerable power.
+
+Étienne Dasso describes the press campaign Edward Bernays organized for United Fruit, including guided trips for journalists and publicity linking reform in Guatemala to communism. This gives the class argument a mechanism before the overthrow. It leaves another step to establish. Compare confidential assessments with the company’s briefings. Did officials change course on claims that independent sources had contradicted? ([8](#capital-coups-ref-8))
+
+### An offer refused and advice accepted
+
+A US Senate investigation reconstructs a revealing exchange in Chile. The American company ITT owned the telephone subsidiary threatened with nationalization. Before the September 1970 presidential election ITT offered the CIA a million dollars to support Jorge Alessandri against Salvador Allende. The agency refused the money. Stopping there would badly misrepresent the record. The committee also describes CIA advice on moving company funds to the opposition and reports that ITT passed at least $350,000 to the campaign. ([9](#capital-coups-ref-9))
+
+After the election the direction of pressure changed. On 29 September a CIA official sought more active corporate involvement in economic pressure on Chile. According to agency documents summarized by the committee, ITT took note but did not actively respond to that presentation. Cooperation was real and its limits were real. Neither exchange establishes who directed Chilean officers three years later. ([9](#capital-coups-ref-9))
+
+### Which way does investment run?
+
+Toke Aidt and Facundo Albornoz model a government with reasons to protect profitable investments abroad. In their model a government particularly responsive to investors is more likely to intervene where returns and inequality are high. Protection can also mean sustaining an existing dictatorship. Counting only overturned governments could miss a political service investors value. ([10](#capital-coups-ref-10))
+
+John Tuman and Craig Emmert reverse the question. Across 15 Latin American and Caribbean countries in 1979–96, US direct investment relative to GDP was higher following more attempted or successful coups, controlling for other factors. Riots pointed the other way. Investors may distinguish a military threat to nationalization from unrest threatening production. Those later data cannot explain the earlier overthrow of Árbenz or Allende. ([11](#capital-coups-ref-11))
+
+The strongest libertarian answer starts by asking whose property the investor claims to defend. Give tenants access to the land records, a way to challenge a concession and standing against the investor’s agents. If political risk insurance routinely pays for coercion against third parties, replacing a ministry with an insurer preserves precisely the privilege under dispute.
+
+<a id="capital-coups-cs"></a>
+
+## Potřebovaly americké firmy převraty k ochraně svých investic?
+
+[English](#capital-coups-en) · [Prameny](#capital-coups-refs) · [Audit](#audit-capital-coups) · [Obsah](#index)
+
+Washington použil tajné operace proti zvoleným vládám a američtí dodavatelé těžili z politického vlivu. Je to vážná výtka vůči propojení amerického podnikání a zahraniční politiky. Obtížnější je doložit, že nutnost zhodnotit kapitál v zahraničí vysvětluje výběr vlád, které se Washington rozhodl svrhnout.
+
+### Teorie, která počítá i s poctivým úředníkem
+
+Lenin popisuje věřitele, kteří podmiňují půjčky nákupem zboží ze země věřitele. Přenesme tuto úvahu na firmu s plantáží, kterou nelze přemístit. Jestliže konkurenti získají diplomatickou ochranu, zatímco firma sama nese veškeré riziko vyvlastnění, má důvod se o ochranu ucházet také. Úředníci se mohou upřímně obávat strategického soupeře a přitom vytvářet systém, v němž se politické kontakty stávají součástí výnosu z kapitálu. Nikdo nemusí předávat kufřík s penězi. ([1](#capital-coups-ref-1))
+
+### O co šlo v Guatemale?
+
+Prezident Jacobo Árbenz podepsal 17. června 1952 dekret č. 900. Reforma se vztahovala na neobdělávanou půdu podle velikosti a využití pozemků. Majitelé měli dostat dluhopisy se splatností 25 let a úrokem 3 %. Výše náhrady vycházela z hodnoty přiznané pro daňové účely. V sázce byly rozsáhlé pozemky United Fruit. Nízká přiznaná hodnota, která dříve snižovala daň, teď mohla snížit náhradu. Sám spor o ocenění neřeší původ vlastnického titulu ani nárok nájemce. ([2](#capital-coups-ref-2))
+
+Návrh CIA pro operaci PBSUCCESS z listopadu 1953 výslovně žádal skryté odstranění vlády, kterou služba označila za ovládanou komunisty, a dosazení proamerického nástupce. Operace přispěla k pádu Árbenze v červnu 1954. Záznamy dokládají úmyslný zásah. Bezpečnostní zdůvodnění v dokumentu služby vypovídá o tom, čím autoři akci obhajovali. Při zkoumání jejich motivů má zřejmé meze. ([3](#capital-coups-ref-3), [4](#capital-coups-ref-4))
+
+### Co prozradí cena akcie?
+
+Představte si, že se investoři dozvědí o možném obnovení ohrožené koncese. Cena stoupne jak v případě, že si zásah vyžádala firma, tak při samostatném rozhodnutí prezidenta. Dube, Kaplan a Naidu nacházejí napříč tajnými operacemi zisky časově spjaté s tajným souhlasem. Čtyřdenní odhad 9 % přepočítávají na případ plně znárodněné firmy. Připsat toto číslo samotné United Fruit by bylo chybným výkladem. ([6](#capital-coups-ref-6))
+
+Berger a kolegové sledují následky. Růst amerických prodejů po zásazích CIA se soustředil do odvětví, v nichž Spojené státy měly poměrně nevýhodné postavení. Část výsledku vysvětlují vládní nákupy. Tato asymetrie oslabuje jednoduché vysvětlení vzájemnou liberalizací obchodu. Mezi příjemci výhod tak mohou být i dodavatelé, kterým nehrozí ztráta žádné plantáže. ([7](#capital-coups-ref-7))
+
+### Chile a chybějící srovnání
+
+V poznámkách Richarda Helmse ze schůzky s Nixonem 15. září 1970 je pokyn způsobit chilské ekonomice těžkosti. To je silný doklad nepřátelství USA ještě před nástupem Allendeho do úřadu. Samotný pokyn z roku 1970 neurčí, kdo řídil vojenskou akci v září 1973 ani jak velkou část chilských hospodářských potíží způsobily zahraniční zásahy. Poctivé hodnocení Allendeho musí zahrnout vnější tlak. ([5](#capital-coups-ref-5))
+
+Přesvědčivější test by zahrnoval ohrožené investice, u nichž Washington nezasáhl, i strategické intervence s malým podílem ohroženého majetku. Porovnejme předchozí lobbování, bezpečnostní posudky a zamítnuté návrhy. Výběrem jen úspěšných převratů téměř jistě najdeme někoho, kdo vydělal.
+
+### Kdo nese náklady ochrany?
+
+Oprávněný nárok vůči vyvlastniteli nikoho neopravňuje svrhnout vládu obyvatel ani účtovat operaci nezúčastněným daňovým poplatníkům. Libertariánská alternativa by vyžadovala doložení titulu před nezávislým soudem, omezila by náhradu na způsobenou újmu a nechala investory platit za politické riziko. Její věrohodnost závisí na tom, zda mohou i místní lidé stejně účinně žalovat bezpečnostní služby najaté investory.
+
+### Firma může ovlivnit, co vláda považuje za hrozbu
+
+Představme si, že ministerstvo zahraničí zjišťuje, zda je pozemková reforma začátkem nepřátelského převzetí moci. Firma s místními kancelářemi může dodat podklady, zařídit rozhovory a vybrat statky, které navštíví zahraniční reportér. Než ministr rozhodne, může už být firemní výklad všeobecně přijímaným východiskem. Ministr může jednat z upřímných obav o bezpečnost a firma přitom uplatní značný vliv.
+
+Étienne Dasso popisuje tiskovou kampaň, kterou pro United Fruit uspořádal Edward Bernays. Patřily k ní organizované cesty novinářů i spojování guatemalské reformy s komunismem v médiích. Třídní výklad tak dostává konkrétní mechanismus působící už před převratem. Zbývá doložit další krok. Porovnejme důvěrná hodnocení s firemními podklady. Změnili úředníci postup kvůli tvrzením, která nezávislé zdroje vyvracely? ([8](#capital-coups-ref-8))
+
+### Odmítnutá nabídka a přijatá rada
+
+Vyšetřování amerického Senátu rekonstruuje výmluvnou výměnu v Chile. Americká společnost ITT vlastnila telefonní podnik, kterému hrozilo znárodnění. Před prezidentskými volbami v září 1970 nabídla CIA milion dolarů na podporu Jorgeho Alessandriho proti Salvadoru Allendemu. Agentura peníze odmítla. Tím však příběh nekončí. Výbor také popisuje rady CIA, jak dostat firemní prostředky k opozici, a uvádí, že ITT na kampaň předala nejméně 350 000 dolarů. ([9](#capital-coups-ref-9))
+
+Po volbách se směr nátlaku obrátil. Dne 29. září žádal představitel CIA aktivnější účast firmy na hospodářském nátlaku na Chile. Podle dokumentů CIA shrnutých výborem vzala ITT návrh na vědomí, ale aktivně na něj nereagovala. Spolupráce byla skutečná a měla své meze. Ani jedna z těchto výměn neprokazuje, kdo o tři roky později řídil chilské důstojníky. ([9](#capital-coups-ref-9))
+
+### Kterým směrem vede příčinná souvislost?
+
+Toke Aidt a Facundo Albornoz modelují vládu, která má důvod chránit výnosné investice v zahraničí. Vláda zvlášť vstřícná k investorům podle jejich modelu zasáhne spíše tam, kde jsou vysoké výnosy i nerovnost. Ochrana může znamenat také udržení stávající diktatury. Počítáním pouze svržených vlád bychom mohli přehlédnout politickou službu, které si investoři cení. ([10](#capital-coups-ref-10))
+
+John Tuman a Craig Emmert otázku obracejí. V 15 zemích Latinské Ameriky a Karibiku v letech 1979–1996 byly po zohlednění dalších vlivů přímé investice z USA v poměru k HDP vyšší po větším počtu pokusů o převrat či úspěšných převratů. U nepokojů vyšel opačný vztah. Investoři mohou rozlišovat mezi armádou odrazující vládu od znárodnění a nepokoji ohrožujícími výrobu. Těmito pozdějšími údaji nelze vysvětlit dřívější svržení Árbenze ani Allendeho. ([11](#capital-coups-ref-11))
+
+Nejsilnější libertariánská odpověď začíná u otázky, čí majetek vlastně investor hájí. Nájemci potřebují přístup k pozemkovým záznamům, možnost napadnout koncesi a právo žalovat investorovy zástupce. Pokud pojištění politických rizik běžně hradí nátlak na třetí osoby, výměna ministerstva za pojišťovnu zachovává právě tu výsadu, o kterou se spor vede.
+
+<a id="capital-coups-refs"></a>
+
+### Sources · Prameny
+
+<a id="capital-coups-ref-1"></a>
+
+**1.** V. I. Lenin (1916). [Imperialism, the Highest Stage of Capitalism, IV. Export of Capital](<https://www.marxists.org/archive/lenin/works/1916/imp-hsc/ch04.htm>)
+
+Chapter IV describes creditors tying orders for goods to loans. Look for an equivalent advantage after intervention. / Kapitola IV popisuje, jak věřitelé podmiňují úvěry objednávkami zboží. Hledejte podobné výhody po intervenci.
+
+<a id="capital-coups-ref-2"></a>
+
+**2.** Susan Holly (ed.) (2003). [Foreign Relations of the United States, 1952–1954, Guatemala, Introduction](<https://history.state.gov/historicaldocuments/frus1952-54Guat/intro>)
+
+Pages XXV–XXVI cover Decree 900, the tax basis of compensation and the land at stake for United Fruit. / Strany XXV–XXVI popisují dekret č. 900, daňový základ pro náhradu a dotčenou půdu společnosti United Fruit.
+
+<a id="capital-coups-ref-3"></a>
+
+**3.** Central Intelligence Agency (1953). [Draft Memorandum for the Record, Program for PBSUCCESS](<https://history.state.gov/historicaldocuments/frus1952-54Guat/d65>)
+
+Section A, page 136 gives the objective in the agency’s words. Its characterization of the government is a claim by an interested actor. / Oddíl A na straně 136 uvádí cíl slovy samotné služby. Vládu zde charakterizuje zainteresovaný aktér.
+
+<a id="capital-coups-ref-4"></a>
+
+**4.** Kate Doyle and Peter Kornbluh (eds.) (1997). [CIA and Assassinations: The Guatemala 1954 Documents](<https://nsarchive2.gwu.edu/NSAEBB/NSAEBB4/>)
+
+The introduction and declassified files place planning alongside the 1954 overthrow. Distinguish proposals from implemented orders. / Úvod a odtajněné spisy zasazují plány do dějin převratu roku 1954. Odlišujte návrhy od provedených rozkazů.
+
+<a id="capital-coups-ref-5"></a>
+
+**5.** Office of the Historian (1970). [Editorial Note, meeting of September 15, 1970](<https://history.state.gov/historicaldocuments/frus1969-76v21/d93>)
+
+Read the notes of Richard Helms on the meeting with Nixon on page 254. Check the date against Allende’s inauguration. / Na straně 254 čtěte poznámky Richarda Helmse ze schůzky s Nixonem. Porovnejte datum s nástupem Allendeho do úřadu.
+
+<a id="capital-coups-ref-6"></a>
+
+**6.** Arindrajit Dube, Ethan Kaplan and Suresh Naidu (2011). [Coups, Corporations, and Classified Information](<https://ideas.repec.org/a/oup/qjecon/v126y2011i3p1375-1409.html>)
+
+The abstract reports abnormal returns around secret authorizations. The full nationalization benchmark scales the estimates across firms. / Abstrakt uvádí mimořádné výnosy v době tajného schválení zásahů. Měřítko úplného znárodnění umožňuje srovnání mezi firmami.
+
+<a id="capital-coups-ref-7"></a>
+
+**7.** Daniel Berger, William Easterly, Nathan Nunn and Shanker Satyanath (2013). [Commercial Imperialism? Political Influence and Trade During the Cold War](<https://www.aeaweb.org/articles?id=10.1257/aer.103.2.863>)
+
+The abstract separates imports from exports and reports where US suppliers gained even with a comparative disadvantage. / Abstrakt rozlišuje dovoz a vývoz a uvádí, kde si američtí dodavatelé polepšili i přes komparativní nevýhodu.
+
+<a id="capital-coups-ref-8"></a>
+
+**8.** Étienne Dasso (2008). [Aux origines du coup d’État de 1954 au Guatemala : le rôle de la United Fruit Company dans la préparation du soulèvement contre Jacobo Arbenz](<https://doi.org/10.4000/orda.2667>)
+
+L’Ordinaire des Amériques 210, pp. 175–192, paragraphs 21–25 on public relations and Edward Bernays. Full article in French. / L’Ordinaire des Amériques 210, s. 175–192, odstavce 21–25 o práci s veřejností a Edwardu Bernaysovi. Celý článek ve francouzštině.
+
+<a id="capital-coups-ref-9"></a>
+
+**9.** United States Senate Select Committee to Study Governmental Operations with Respect to Intelligence Activities (1975). [Covert Action in Chile, 1963–1973](<https://www.intelligence.senate.gov/sites/default/files/94chile.pdf>)
+
+Staff report, part II.C, pp. 11–13. Compare the agency’s response to ITT before the election with its request on 29 September 1970. / Zpráva pracovníků výboru, část II.C, s. 11–13. Porovnejte reakci CIA na nabídku ITT před volbami s žádostí agentury z 29. září 1970.
+
+<a id="capital-coups-ref-10"></a>
+
+**10.** Toke S. Aidt and Facundo Albornoz (2011). [Political regimes and foreign intervention](<https://ideas.repec.org/a/eee/deveco/v94y2011i2p192-201.html>)
+
+Journal of Development Economics 94(2), pp. 192–201. Journal abstract via RePEc. These conditional predictions come from a theoretical model. / Journal of Development Economics 94(2), s. 192–201. Abstrakt na RePEc. Podmíněné předpovědi vycházejí z teoretického modelu.
+
+<a id="capital-coups-ref-11"></a>
+
+**11.** John P. Tuman and Craig F. Emmert (2004). [The Political Economy of U.S. Foreign Direct Investment in Latin America: A Reappraisal](<https://www.cambridge.org/core/services/aop-cambridge-core/content/view/DEE5BB683E0E544DF133E19B975A447E/S0023879100035913a.pdf/the-political-economy-of-us-foreign-direct-investment-in-latin-america-a-reappraisal.pdf>)
+
+Latin American Research Review 39(3), pp. 9–28. See the coup measure on p. 17 and table 2 on p. 19. The study treats investment as the outcome. / Latin American Research Review 39(3), s. 9–28. Viz ukazatel převratů na s. 17 a tabulka 2 na s. 19. Vysvětlovanou veličinou jsou investice.
+
+[Audit](#audit-capital-coups) · [Debate · Debata](http://localhost:3000/#claims/capital-coups) · [Index · Rejstřík](#index)
+
+<a id="redlining-en"></a>
+
+## Did housing markets create America’s racial wealth gap?
+
+[Česky](#redlining-cs) · [Sources](#redlining-refs) · [Audit](#audit-redlining) · [Contents](#index)
+
+Private exclusion and federal underwriting reinforced each other. A neighborhood grade could record earlier segregation and deepen it later. Evidence for that feedback is a serious problem for the claim that competition quickly erases discrimination. It does not tell us how much of today’s national wealth gap came from a particular map.
+
+### Why a lender might profit from exclusion
+
+A bank that rejects a sound borrower gives a rival a chance to earn interest. The strongest objection asks what happens when the collateral itself depends on other banks’ decisions. Suppose a household can meet every payment but most future buyers will be unable to get a mortgage on that street. A lender facing a forced sale expects fewer bids. Even a lender indifferent to race may discount the property, and the discount makes it harder to finance repairs.
+
+That is a plausible mechanism for persistence. It needs a history of who restricted entry, why alternative finance was expensive and whether the neighborhood changed after credit conditions diverged. A map of poor districts alone supplies none of those steps.
+
+### Three institutions, three decisions
+
+Private lenders practiced geographic exclusion before the federal maps. In the 1930s the Home Owners’ Loan Corporation (HOLC) graded neighborhoods from A through D. The Federal Housing Administration (FHA) insured mortgages and had its own appraisal system. Paragraph 937 of its 1938 manual associated stability with continued occupancy by the same social and racial groups. A federal rule could reward a private lender for following a convention that private actors had already developed. ([1](#redlining-ref-1), [2](#redlining-ref-2), [4](#redlining-ref-4))
+
+In Shelley v. Kraemer a willing seller had already transferred a home to Black buyers. Other owners sought to enforce a racial covenant. In 1948 the Supreme Court held that judicial enforcement violated equal protection. Calling every restriction a choice by the seller erases the seller’s actual choice in this transaction. ([3](#redlining-ref-3))
+
+### What went into the grade?
+
+Fishback and coauthors ask how many residents would have lived in D areas under different grading rules, holding earlier residential patterns in view. Much of the concentration was already predictable from local conditions. Treating those conditions as controls helps isolate a grading decision. It also removes from that calculation earlier discrimination that operated through wages or access to better homes. ([4](#redlining-ref-4))
+
+### What did the grade do?
+
+Aaronson, Hartley and Mazumder compare outcomes near boundaries and supplement that comparison with other methods, including a city population cutoff for mapping. Lower grades predict lasting adverse outcomes. A road might also mark an older divide in housing quality. Confidence depends on whether the sides would otherwise have developed similarly. Both papers can be right even if direct bias in grading explains only part of the observed concentration. ([5](#redlining-ref-5), [4](#redlining-ref-4))
+
+### Would private law fix the problem?
+
+Removing biased insurance criteria leaves the coordination problem intact. An anarcho-capitalist proposal has to explain why competing registries, lenders and arbitrators would accept challenges from excluded buyers and refuse to enforce a defective covenant when local incumbents pay their fees. A useful test follows comparable applicants where a new lender enters. Track approvals, terms, defaults and resale proceeds. Falling rejection rates alone could hide much more expensive loans.
+
+### The expensive way into homeownership
+
+Suppose every lender uses the same price list for every applicant with the same risk at that lender. One lender offers a cheap loan. Another charges considerably more. Out of 100 comparable borrowers in one neighborhood, 60 reach the expensive lender. In another neighborhood only 20 do. If the expensive loan costs $1,200 more in the first year, the average borrower in the first neighborhood pays $480 more. An audit confined to each lender’s price list clears everyone.
+
+The strongest objection concerns who controls the route to a quote. A broker paid for completed loans might direct clients to a lender that closes quickly at a high price. A household racing to meet a purchase deadline can rationally accept. A neighborhood long starved of cheaper alternatives can become a profitable place to sell expensive debt. We need evidence on both the route and the terms.
+
+### What changes when we compare the same lender?
+
+Bayer, Ferreira and Ross study home purchases across seven US metropolitan areas in 2004–07. After adjusting for credit scores and other risk factors, Black borrowers were 103% more likely and Hispanic borrowers 78% more likely than white borrowers to receive high-cost mortgages. A 103% increase on a hypothetical 10% probability would mean 20.3%. The percentage describes the likelihood of an expensive loan. The size of the interest premium is a separate question. ([6](#redlining-ref-6))
+
+Differences in which lenders served whom account for 55–65% of the disparity. Even the remaining gaps among customers of the same lender concentrate at lenders with high subsequent foreclosure risk. Holding the lender fixed removes an important part of the very process under investigation. The decomposition cannot tell us whether brokers steered customers or which other offers a borrower turned down. ([6](#redlining-ref-6))
+
+### Can an online rival reach those borrowers?
+
+Bartlett and colleagues compare interest rates among borrowers they classify as equally risky. Black and Latino borrowers paid higher rates in both federal housing insurance and government-sponsored mortgage securitization channels. For loans in the latter channel, online lenders showed similar disparities to conventional lenders. Online disparities were smaller in specific federally insured samples, including refinancings in 2018–19. The studies do not trace these borrowers back to a particular 1930s map. ([7](#redlining-ref-7))
+
+A credit union could randomly offer eligible buyers a binding second quote before the deadline. Compare total fees, rates, completed purchases and later defaults across everyone offered that option and everyone in the comparison group. Include buyers who walked away. If the gap shrinks without more defaults or failed purchases, a practical route to competition matters. If cheaper offers remain inaccessible despite equal measured risk, the claim that profit alone will undo exclusion owes us an explanation.
+
+<a id="redlining-cs"></a>
+
+## Vytvořily trhy s bydlením rasovou majetkovou propast v USA?
+
+[English](#redlining-en) · [Prameny](#redlining-refs) · [Audit](#audit-redlining) · [Obsah](#index)
+
+Soukromé vylučování zájemců a federální posuzování úvěrů se vzájemně posilovaly. Známka čtvrti mohla zachytit dřívější segregaci a později ji prohloubit. Doklady o této zpětné vazbě vážně zpochybňují tvrzení, že konkurence rychle odstraní diskriminaci. Neříkají nám, jak velkou část dnešní celostátní majetkové propasti způsobila konkrétní mapa.
+
+### Proč se může věřiteli vylučování zájemců vyplatit
+
+Banka, která odmítne spolehlivého žadatele, dává konkurenci šanci vydělat na úrocích. Nejsilnější námitka se ptá, co nastane, když sama hodnota zástavy závisí na rozhodnutí dalších bank. Domácnost třeba zvládne každou splátku, ale většina budoucích kupců v té ulici hypotéku nezíská. Věřitel při nuceném prodeji čeká méně nabídek. I věřitel lhostejný k rase může snížit ocenění domu, což ztíží financování oprav.
+
+To je věrohodný mechanismus přetrvávání rozdílů. Potřebujeme vědět, kdo omezoval přístup, proč byly jiné způsoby financování nákladné a zda se čtvrť změnila poté, co se úvěrové podmínky začaly lišit. Pouhá mapa chudých čtvrtí tyto kroky nedokládá.
+
+### Tři instituce a tři rozhodnutí
+
+Soukromí věřitelé odmítali zájemce podle polohy nemovitosti už před vznikem federálních map. Ve třicátých letech hodnotila Home Owners’ Loan Corporation (HOLC) čtvrti známkami A až D. Federal Housing Administration (FHA) pojišťovala hypotéky a měla vlastní systém hodnocení. Odstavec 937 příručky z roku 1938 spojoval stabilitu s tím, že v místě dál žijí stejné sociální a rasové skupiny. Federální pravidlo tak mohlo odměnit soukromého věřitele za dodržení zvyklosti, kterou už zavedli soukromí aktéři. ([1](#redlining-ref-1), [2](#redlining-ref-2), [4](#redlining-ref-4))
+
+V případu Shelley proti Kraemerovi prodávající dobrovolně převedl dům na černošské kupce. Jiní vlastníci se domáhali vynucení rasově omezující dohody. Nejvyšší soud v roce 1948 rozhodl, že by takové vymáhání soudem porušilo zásadu rovné ochrany. Kdo každé omezení označí za volbu prodávajícího, přehlédne skutečnou volbu prodávajícího v tomto obchodě. ([3](#redlining-ref-3))
+
+### Z čeho vznikla známka?
+
+Fishback a spoluautoři zkoumají, kolik lidí by při jiných pravidlech hodnocení žilo v oblastech D při daném předchozím rozmístění obyvatel. Velkou část koncentrace už bylo možné předvídat z místních podmínek. Zohlednění těchto podmínek pomáhá oddělit samotné rozhodnutí odhadce. Současně z výpočtu odstraňuje dřívější diskriminaci působící přes mzdy nebo přístup k lepším domům. ([4](#redlining-ref-4))
+
+### Co známka způsobila?
+
+Aaronson, Hartley a Mazumder srovnávají výsledky poblíž hranic a doplňují srovnání dalšími metodami včetně hranice počtu obyvatel pro mapování měst. Horší známky předpovídají dlouhodobé nepříznivé výsledky. Silnice ale mohla oddělovat různě kvalitní zástavbu už dříve. Důvěra v odhad závisí na tom, zda by se jinak obě strany vyvíjely podobně. Obě práce mohou mít pravdu, i kdyby přímá předpojatost při známkování vysvětlila jen část pozorované koncentrace. ([5](#redlining-ref-5), [4](#redlining-ref-4))
+
+### Vyřešilo by problém soukromé právo?
+
+Po odstranění předpojatých pojistných pravidel zbývá problém koordinace. Anarchokapitalistický návrh musí vysvětlit, proč by konkurenční registry, věřitelé a rozhodci přijali námitky vyloučených kupujících a odmítli vymoci vadnou dohodu, když jim platí místní vlastníci. Užitečný test by sledoval srovnatelné žadatele při vstupu nového věřitele. Sledujme schválení, podmínky, nesplácení i výnos z následného prodeje. Pouhý pokles počtu zamítnutí může skrývat mnohem dražší úvěry.
+
+### Drahá cesta k vlastnímu bydlení
+
+Představme si, že každý věřitel používá pro všechny stejně rizikové žadatele jeden ceník. Jeden půjčuje levně, druhý podstatně dráž. Ze sta srovnatelných klientů v první čtvrti se k dražšímu dostane šedesát, ve druhé jen dvacet. Jestliže dražší úvěr stojí v prvním roce o 1 200 dolarů víc, průměrný klient v první čtvrti zaplatí o 480 dolarů více než ve druhé. Kontrola omezená na ceníky jednotlivých věřitelů u všech dopadne dobře.
+
+Nejsilnější námitka míří na to, kdo rozhoduje, k jaké nabídce se klient dostane. Zprostředkovatel placený za uzavřené smlouvy může posílat klienty za věřitelem, který úvěr vyřídí rychle a draze. Pro domácnost, které se blíží lhůta ke koupi, může být rozumné přijmout. Ve čtvrti, kde dlouho chyběly levnější možnosti, se pak dobře vydělává na drahých půjčkách. Potřebujeme údaje o cestě k úvěru i o jeho podmínkách.
+
+### Co se změní při srovnání klientů téhož věřitele?
+
+Bayer, Ferreira a Ross zkoumají nákupy bydlení v sedmi amerických metropolitních oblastech v letech 2004 až 2007. Po zohlednění úvěrového skóre a dalších rizikových faktorů byla pravděpodobnost drahé hypotéky ve srovnání s bělošskými klienty u černošských klientů vyšší o 103 % a u hispánských o 78 %. Kdyby výchozí pravděpodobnost činila 10 %, nárůst o 103 % by znamenal výsledek 20,3 %. Čísla udávají pravděpodobnost, že klient získá drahý úvěr. Rozdíl mezi úrokovými sazbami z nich nevyčteme. ([6](#redlining-ref-6))
+
+Na rozdíly v tom, u kterých věřitelů si jednotlivé skupiny půjčovaly, připadá 55 až 65 % rozdílu. Dokonce i zbývající rozdíly mezi zákazníky téhož věřitele se soustřeďují u poskytovatelů, jejichž klientům později zvlášť často hrozil nucený prodej nemovitosti. Omezíme-li se na klienty téhož věřitele, vynecháme důležitou část zkoumaného procesu. Z tohoto rozkladu se nedozvíme, zda klienty někam směrovali zprostředkovatelé ani jaké jiné nabídky klienti odmítli. ([6](#redlining-ref-6))
+
+### Dostane se k těmto klientům internetová konkurence?
+
+Bartlett a jeho kolegové srovnávají sazby klientů, které podle použitých kritérií považují za stejně rizikové. Černošští a latinskoameričtí klienti platili vyšší sazby jak u hypoték s federálním pojištěním, tak u hypoték, které státem podporované společnosti převáděly do cenných papírů. V druhé skupině byly rozdíly u internetových poskytovatelů podobné jako u tradičních. U některých skupin federálně pojištěných úvěrů včetně refinancování v letech 2018 a 2019 byly na internetu rozdíly menší. Ani jedna studie nespojuje konkrétní klienty s konkrétní mapou ze třicátých let. ([7](#redlining-ref-7))
+
+Úvěrní družstvo by mohlo náhodně vybraným zájemcům splňujícím podmínky předložit před uplynutím lhůty druhou závaznou nabídku. Porovnejme celkové poplatky, sazby, uskutečněné koupě a pozdější potíže se splácením u všech oslovených a u celé srovnávací skupiny. Zahrňme i ty, kteří od koupě ustoupili. Zmenší-li se rozdíl, aniž přibude nesplácených úvěrů nebo zmařených koupí, záleží na skutečném přístupu ke konkurenci. Pokud levnější nabídky zůstanou při stejném měřeném riziku nedostupné, musí zastánci představy, že ziskový motiv sám odstraní vyloučení, vysvětlit proč.
+
+<a id="redlining-refs"></a>
+
+### Sources · Prameny
+
+<a id="redlining-ref-1"></a>
+
+**1.** Federal Housing Administration (1938). [Underwriting Manual: Underwriting and Valuation Procedure Under Title II of the National Housing Act](<https://www.huduser.gov/portal/sites/default/files/pdf/Federal-Housing-Administration-Underwriting-Manual.pdf>)
+
+In paragraph 937 on neighboring development, examine the racial and social continuity the agency associated with stability. / V odstavci 937 o okolní výstavbě sledujte, jak agentura spojovala stabilitu se stálostí rasového a sociálního složení.
+
+<a id="redlining-ref-2"></a>
+
+**2.** Federal Reserve History (2023). [Redlining](<https://www.federalreservehistory.org/essays/redlining>)
+
+Compare private lending practice before the maps with the respective roles of the federal loan and insurance agencies. / Porovnejte úvěrovou praxi soukromých institucí před vznikem map s úlohami federálních úvěrových a pojišťovacích agentur.
+
+<a id="redlining-ref-3"></a>
+
+**3.** US Supreme Court (1948). [Shelley v. Kraemer, 334 U.S. 1](<https://supreme.justia.com/cases/federal/us/334/1/>)
+
+Read the facts and the equal protection holding on judicial enforcement of restrictive private agreements. / Čtěte skutková zjištění a výrok o rovné ochraně práva při soudním vymáhání omezujících soukromých dohod.
+
+<a id="redlining-ref-4"></a>
+
+**4.** Price V. Fishback, Jessica LaVoice, Allison Shertzer and Randall P. Walsh (2023). [The HOLC Maps: How Race and Poverty Influenced Real Estate Professionals’ Evaluation of Lending Risk in the 1930s](<https://doi.org/10.1017/S0022050723000475>)
+
+Compare the counterfactual grading exercises with the discussion of preexisting discrimination and the separate FHA system. / Porovnejte alternativní výpočty známek s rozborem dřívější diskriminace a samostatného systému FHA.
+
+<a id="redlining-ref-5"></a>
+
+**5.** Daniel Aaronson, Daniel Hartley and Bhashkar Mazumder (2021). [The Effects of the 1930s HOLC “Redlining” Maps](<https://www.aeaweb.org/articles?id=10.1257/pol.20190414>)
+
+The abstract describes comparisons across boundaries, propensity scores and the population threshold for mapping cities. / Abstrakt popisuje srovnání přes hranice oblastí, párování podle pravděpodobnosti zařazení a populační práh pro mapování měst.
+
+<a id="redlining-ref-6"></a>
+
+**6.** Patrick Bayer, Fernando Ferreira and Stephen L. Ross (2018). [What Drives Racial and Ethnic Differences in High-Cost Mortgages? The Role of High-Risk Lenders](<https://ideas.repec.org/a/oup/rfinst/v31y2018i1p175-205..html>)
+
+Review of Financial Studies 31(1), pp. 175–205. The abstract distinguishes differences between lenders from differences among borrowers of the same lender. / Review of Financial Studies 31(1), s. 175–205. Abstrakt rozlišuje rozdíly mezi poskytovateli úvěrů a rozdíly mezi klienty téhož poskytovatele.
+
+<a id="redlining-ref-7"></a>
+
+**7.** Robert Bartlett, Adair Morse, Richard Stanton and Nancy Wallace (2022). [Consumer-lending discrimination in the FinTech Era](<https://ideas.repec.org/a/eee/jfinec/v143y2022i1p30-56.html>)
+
+Journal of Financial Economics 143(1), pp. 30–56. The published abstract separates results for two mortgage programs and for online lenders. / Journal of Financial Economics 143(1), s. 30–56. Abstrakt vydaného článku rozlišuje výsledky dvou hypotečních programů a zvlášť uvádí výsledky internetových poskytovatelů.
+
+[Audit](#audit-redlining) · [Debate · Debata](http://localhost:3000/#claims/redlining) · [Index · Rejstřík](#index)
+
+<a id="mortgage-crisis-en"></a>
+
+## Did selling mortgages cause the crash of 2008?
+
+[Česky](#mortgage-crisis-cs) · [Sources](#mortgage-crisis-refs) · [Audit](#audit-mortgage-crisis) · [Contents](#index)
+
+Selling loans can weaken incentives to check borrowers. The evidence from a famous credit score comparison is disputed. Explaining the scale of the crisis also requires a reason why losses spread through highly indebted households and financial firms.
+
+### A fee today, a loss years later
+
+Imagine a broker earning $2,000 when a mortgage closes. Verifying irregular income costs another $300. The lender plans to sell the mortgage to a pool whose payments back securities purchased by investors. If the check prevents a bad loan, the broker may lose a fee while distant investors collect the benefit. The commission investigating the US crisis described incentives along this chain and losses that returned to large financial institutions. ([1](#mortgage-crisis-ref-1))
+
+A buyer can demand warranties, audit a sample or leave the seller exposed to early defaults. Pooling can diversify the effect of one family losing a job. The same pool offers little protection against a national fall in collateral values if borrowers everywhere depend on refinancing. To test the incentive story we need mortgages alike in risk but differing in how easily lenders can sell them.
+
+### A test one point apart
+
+Suppose two applicants fall just below and just above a credit score threshold. A small score difference might cause a large jump in the ease of sale. Keys and colleagues compare securitized US subprime loans near such a cutoff. They report roughly 10–25% more defaults in the easier group for similar risk profiles. The result appears where information hard to put into a score matters. The percentage is relative, so a baseline of ten defaults per hundred would become about eleven to twelve and a half. ([2](#mortgage-crisis-ref-2))
+
+Bubb and Kaufman trace cutoff rules to the original lenders’ underwriting guidelines. In loan data they find changes in screening where the probability of securitization does not jump. A bank could independently require extra documents below the cutoff. The comparison would then mix the effect of internal rules with any effect of sale. This objection breaks the inference from that test while leaving the underlying incentive problem plausible. ([3](#mortgage-crisis-ref-3))
+
+### Which regulation changed?
+
+The inquiry majority faulted deregulation, gaps in oversight and powers left unused. Distinguish those claims. Section 101 of the 1999 Gramm-Leach-Bliley Act repealed sections 20 and 32 of the 1933 Banking Act, easing restrictions on ties between banks and securities firms. To blame that repeal for a particular loan one must show how the changed affiliation altered its funding or approval. A supervisor failing to act under existing powers poses a different problem. ([1](#mortgage-crisis-ref-1), [4](#mortgage-crisis-ref-4))
+
+Peter Wallison’s dissent makes federal housing policy indispensable to the crisis. Avery and Brevoort examine the Community Reinvestment Act and affordable housing goals for government-sponsored enterprises, including comparisons around geographic eligibility thresholds. They find little support for a major role for either program. This still leaves expectations of rescue and monetary policy to investigate. Bernanke defended low rates against a simple timing argument. As Fed chair he had a stake in that interpretation. ([1](#mortgage-crisis-ref-1), [5](#mortgage-crisis-ref-5), [6](#mortgage-crisis-ref-6))
+
+### Who absorbs a falling house price?
+
+A $200,000 home with $180,000 still owed loses its owner’s entire equity after a 10% price fall. The borrower may keep paying while cutting purchases. Comparing US ZIP codes over 2006–2009, Mian, Rao and Sufi estimate an average spending response of five to seven cents per dollar of housing wealth, larger in poorer and more indebted areas. This helps explain a slump even among businesses that never traded mortgage securities. ([7](#mortgage-crisis-ref-7))
+
+A defender of stateless finance can insist that shareholders and creditors bear losses. The difficult case is a firm financing long mortgages with borrowing renewed every morning. When lenders refuse renewal, who keeps customer payments moving during liquidation? Judge a proposed system by enforceable disclosure, funding committed before trouble and continuity of payments without shifting losses to strangers. A promise to let bad firms fail answers only the first question of who loses. ([1](#mortgage-crisis-ref-1))
+
+### The missing second claim on the house
+
+A lender finances $160,000 of a $200,000 purchase. The buyer appears to have $40,000 of equity. But suppose a second lender advances $30,000 against the same house at closing. The buyer has put in only $10,000. After a 10% fall in the house price, the buyer owes $10,000 more than the house is worth. An investor who saw only the first loan would still think the buyer had $20,000 at stake.
+
+The first creditor still has priority. The immediate change concerns the owner’s incentive to keep paying and ability to refinance. A credit score might be recorded perfectly while a crucial fact about the transaction goes missing. The sharper criticism of finance asks who gets paid to check that fact when each intermediary can finish a sale before the first payment comes due.
+
+### Did investors price in the errors?
+
+Piskorski, Seru and Witkin examine what intermediaries disclosed when selling mortgages. They report false information about the borrower’s equity on 7–14% of loans. The default rate on misrepresented loans was 70% higher than on similar loans. If comparable loans had a 10% default rate, a relative increase that large would imply 17%. The authors find no discount at issuance for pools containing misrepresentations. They place the likely source of these errors late in the chain. ([8](#mortgage-crisis-ref-8))
+
+An investor might suspect trouble across the entire market and demand a general discount while failing to identify the worst pools. Even then honest sellers would struggle to earn a premium for accuracy. That gives the critic a mechanism by which competition can erode verification. The default comparison alone cannot establish that correcting a disclosure would have saved a house.
+
+### Would keeping the mortgage fix it?
+
+Yavas and Zhu use nationwide mortgage servicing data to examine lenders’ own portfolios as well as privately securitized mortgages. More than 40% of second liens went unreported in the portfolio setting. The denominator here is second liens. It would be a mistake to compare that percentage directly with the earlier share of all loans. For loans with limited documentation, the misreporting rate was 47% lower in relative terms among securitized loans than among observably similar retained loans. ([9](#mortgage-crisis-ref-9))
+
+Some errors can arise early. An issuer can also catch some before purchase. Loans chosen for sale may differ in ways missing from the data, so forcing a bank to hold a loan need not reproduce either comparison. ([9](#mortgage-crisis-ref-9))
+
+A credible contractual remedy would timestamp both liens at closing, preserve each handoff and require the seller to post collateral for false warranties. Randomly audit retained and sold files against independent records. Where do omissions first appear, who could correct them, and do buyers actually recover from a failed seller? If verification costs swallow the savings or warranties vanish in insolvency, invoking a right to sue offers little protection.
+
+<a id="mortgage-crisis-cs"></a>
+
+## Způsobil krizi roku 2008 prodej hypoték?
+
+[English](#mortgage-crisis-en) · [Prameny](#mortgage-crisis-refs) · [Audit](#audit-mortgage-crisis) · [Obsah](#index)
+
+Prodej úvěrů může oslabit motivaci k prověřování dlužníků. O výkladu známého srovnání podle úvěrového skóre se ale vede spor. K vysvětlení rozsahu krize potřebujeme také pochopit, proč se ztráty šířily mezi silně zadluženými domácnostmi a finančními podniky.
+
+### Provize dnes, ztráta za několik let
+
+Představme si zprostředkovatele, který za uzavření hypotéky dostane 2 000 dolarů. Ověření nepravidelného příjmu stojí dalších 300 dolarů. Poskytovatel chce hypotéku prodat do souboru úvěrů, z jejichž splátek se vyplácejí výnosy investorům do cenných papírů. Zabrání-li kontrola poskytnutí špatného úvěru, zprostředkovatel může přijít o provizi, zatímco prospěch mají vzdálení investoři. Komise vyšetřující americkou krizi popsala pobídky v tomto řetězci i ztráty, které nakonec dopadly na velké finanční instituce. ([1](#mortgage-crisis-ref-1))
+
+Kupující si může vymínit záruky, namátkově kontrolovat dokumentaci nebo ponechat prodejci část ztrát z časného nesplácení. Rozložení rizika mezi mnoho úvěrů tlumí dopad ztráty zaměstnání v jedné rodině. Před celostátním poklesem hodnoty zástav však chrání málo, pokud dlužníci všude spoléhají na refinancování. K ověření výkladu založeného na pobídkách potřebujeme stejně rizikové hypotéky, které lze různě snadno prodat.
+
+### Rozdíl jediného bodu
+
+Dva žadatelé se podle úvěrového skóre ocitnou těsně pod hranicí a těsně nad ní. Malý bodový rozdíl by mohl výrazně usnadnit prodej úvěru. Keys a kolegové porovnávají sekuritizované americké hypotéky pro rizikovější žadatele kolem takové hranice. Při podobném rizikovém profilu nacházejí u snáze prodejné skupiny zhruba o 10 až 25 % více případů nesplácení. Výsledek se týká situací, kdy záleží na informacích, které se obtížně převádějí na body. Jde o relativní rozdíl, takže z výchozích deseti případů na sto úvěrů by se stalo přibližně jedenáct až dvanáct a půl. ([2](#mortgage-crisis-ref-2))
+
+Bubb a Kaufman vystopovali původ bodových hranic v pokynech samotných poskytovatelů úvěru. V datech o jednotlivých půjčkách nacházejí změny v prověřování žadatelů i tam, kde pravděpodobnost sekuritizace žádný skok nevykazuje. Banka mohla sama od žadatelů pod hranicí chtít další doklady. Srovnání by pak směšovalo účinek vnitřních pravidel s případným účinkem prodeje. Námitka podkopává závěr z tohoto testu, přesto popsaný problém s pobídkami může existovat. ([3](#mortgage-crisis-ref-3))
+
+### Které pravidlo se změnilo?
+
+Většina vyšetřovací komise kritizovala deregulaci, mezery v dohledu i nevyužité pravomoci. Rozlišujme tyto výtky. Paragraf 101 zákona Gramm-Leach-Bliley z roku 1999 zrušil paragrafy 20 a 32 bankovního zákona z roku 1933, čímž uvolnil omezení vazeb mezi bankami a obchodníky s cennými papíry. Chceme-li tím vysvětlit konkrétní úvěr, musíme ukázat, jak nově umožněné propojení změnilo jeho financování nebo schvalování. Nečinnost orgánu, který potřebné pravomoci měl, představuje jiný problém. ([1](#mortgage-crisis-ref-1), [4](#mortgage-crisis-ref-4))
+
+Peter Wallison ve svém odlišném stanovisku tvrdí, že bez federální bytové politiky by ke krizi nedošlo. Avery a Brevoort zkoumají zákon Community Reinvestment Act a cíle dostupného bydlení stanovené pro státem podporované společnosti. Srovnávají mimo jiné oblasti těsně kolem hranic působnosti obou opatření. Pro zásadní úlohu kteréhokoli z nich nacházejí jen málo opory. K prozkoumání zbývá očekávání záchrany i měnová politika. Bernanke hájil nízké sazby proti argumentu založenému na časové souvislosti. Jako předseda Fedu měl na tomto výkladu vlastní zájem. ([1](#mortgage-crisis-ref-1), [5](#mortgage-crisis-ref-5), [6](#mortgage-crisis-ref-6))
+
+### Na koho dopadne pokles ceny domu?
+
+Pokles ceny domu za 200 000 dolarů o 10 % vymaže při zbývajícím dluhu 180 000 dolarů celý čistý majetek vlastníka v domě. Dlužník může dál splácet, ale omezí nákupy. Mian, Rao a Sufi porovnali americké oblasti podle poštovních směrovacích čísel v letech 2006 až 2009. Na každý dolar změny hodnoty majetku v bydlení odhadují průměrnou změnu výdajů o pět až sedm centů, v chudších a zadluženějších oblastech větší. To pomáhá vysvětlit propad i u podniků, které s hypotečními cennými papíry nikdy neobchodovaly. ([7](#mortgage-crisis-ref-7))
+
+Zastánce financí bez státu může trvat na tom, aby ztráty nesli akcionáři a věřitelé. Obtížný je případ firmy financující dlouhodobé hypotéky půjčkami, které každé ráno obnovuje. Když věřitelé obnovu odmítnou, kdo během likvidace zajistí platební styk klientů? Návrh posuzujme podle vymahatelnosti informačních povinností, předem zajištěného financování a plynulosti plateb bez přenášení ztrát na cizí lidi. Slib nechat špatné firmy padnout odpovídá jen na úvodní otázku, kdo prodělá. ([1](#mortgage-crisis-ref-1))
+
+### Druhá zástava, která v údajích chybí
+
+Věřitel poskytne 160 000 dolarů na koupi domu za 200 000. Zdá se, že kupující vložil 40 000 dolarů ze svého. Představme si ale, že při koupi půjčí dalších 30 000 druhý věřitel proti zástavě téhož domu. Kupující vložil jen 10 000. Po desetiprocentním poklesu ceny dluží o 10 000 dolarů víc, než kolik dům stojí. Investor, který viděl jen první úvěr, by dál počítal s tím, že kupující má v domě vlastních 20 000 dolarů.
+
+První věřitel má při uspokojení pohledávky stále přednost. Bezprostředně se mění motivace vlastníka dál splácet i jeho možnost získat nový úvěr na splacení starého. Úvěrové skóre může být zapsáno zcela správně, a přesto podstatný údaj o obchodu chybí. Přesnější kritika finančního sektoru se ptá, kdo dostane zaplaceno za kontrolu této informace, když každý zprostředkovatel může prodej uzavřít ještě před první splátkou.
+
+### Promítli investoři chyby do ceny?
+
+Piskorski, Seru a Witkin zkoumají, jaké údaje předali zprostředkovatelé při prodeji hypoték. U 7 až 14 % úvěrů zjistili nepravdivé informace o vlastním podílu dlužníka na hodnotě nemovitosti. U úvěrů se zkreslenými údaji byla míra selhání o 70 % vyšší než u srovnatelných úvěrů. Kdyby u srovnatelných úvěrů selhalo 10 %, takový relativní nárůst by znamenal 17 %. U balíků obsahujících zkreslené údaje autoři při emisi nezjistili cenovou srážku. Za pravděpodobný zdroj těchto chyb považují pozdější fázi zprostředkování. ([8](#mortgage-crisis-ref-8))
+
+Investor mohl tušit problémy na celém trhu a požadovat plošnou slevu, i když nedokázal poznat nejhorší balíky. I v takovém případě by poctiví prodejci těžko získávali příplatek za přesné informace. Kritika tak ukazuje, jak může konkurence oslabit motivaci údaje ověřovat. Samotné srovnání četnosti selhání úvěrů nedokazuje, že by oprava údaje někomu zachránila dům.
+
+### Pomohlo by, kdyby si věřitel hypotéku ponechal?
+
+Yavas a Zhu na celostátních datech o správě hypoték zkoumají úvěry, které si věřitelé ponechali, i ty, které převedli do soukromých emisí cenných papírů. U ponechaných úvěrů nebylo vykázáno přes 40 % zástav v druhém pořadí. Základem výpočtu jsou zde právě tyto druhé zástavy. Srovnávat výsledek přímo s předchozím podílem ze všech úvěrů by byla chyba. U hypoték s omezenou dokumentací byl podíl chybně vykázaných případů po převodu do cenných papírů relativně o 47 % nižší než u ponechaných hypoték s podobnými pozorovatelnými vlastnostmi. ([9](#mortgage-crisis-ref-9))
+
+Část chyb může vznikat hned na začátku. Některé může před koupí zachytit i emitent. Úvěry vybrané k prodeji se mohou lišit také vlastnostmi, které v datech chybějí. Povinnost banky úvěr držet proto nemusí vést k výsledku, který by odpovídal některému z těchto srovnání. ([9](#mortgage-crisis-ref-9))
+
+Věrohodné smluvní řešení by při uzavření obchodu zaznamenalo čas vzniku obou zástav, uchovalo záznam o každém předání údajů a vyžadovalo od prodejce jistotu pro případ nepravdivých prohlášení. Prověřujme náhodně vybrané spisy k ponechaným i prodaným úvěrům podle nezávislých záznamů. Kde se údaj poprvé ztratil, kdo ho mohl opravit a vymohou kupující náhradu i po krachu prodejce? Jestliže ověřování spolkne úspory nebo záruky v úpadku ztratí cenu, samotné právo podat žalobu příliš nepomůže.
+
+<a id="mortgage-crisis-refs"></a>
+
+### Sources · Prameny
+
+<a id="mortgage-crisis-ref-1"></a>
+
+**1.** Financial Crisis Inquiry Commission (2011). [The Financial Crisis Inquiry Report](<https://www.govinfo.gov/content/pkg/GPO-FCIC/pdf/GPO-FCIC.pdf>)
+
+Conclusions, pp. xvii–xxv, on supervision, leverage and mortgage origination. Compare the three-member dissent, pp. 413–425, with Peter Wallison’s account on pp. 443–444. / Závěry na s. xvii–xxv o dohledu, zadlužení a poskytování hypoték. Srovnejte odlišné stanovisko tří členů na s. 413–425 s výkladem Petera Wallisona na s. 443–444.
+
+<a id="mortgage-crisis-ref-2"></a>
+
+**2.** Benjamin J. Keys, Tanmoy Mukherjee, Amit Seru and Vikrant Vig (2010). [Did Securitization Lead to Lax Screening? Evidence from Subprime Loans](<https://ideas.repec.org/a/oup/qjecon/v125y2010i1p307-362..html>)
+
+The Quarterly Journal of Economics 125(1), pp. 307–362. The abstract qualifies the estimated default difference by securitization status and borrower information. / The Quarterly Journal of Economics 125(1), s. 307–362. Abstrakt vymezuje rozdíl v nesplácení podle sekuritizace a dostupných informací o dlužnících.
+
+<a id="mortgage-crisis-ref-3"></a>
+
+**3.** Ryan Bubb and Alex Kaufman (2014). [Securitization and moral hazard: Evidence from credit score cutoff rules](<https://ideas.repec.org/a/eee/moneco/v63y2014icp1-18.html>)
+
+Journal of Monetary Economics 63, pp. 1–18. The abstract distinguishes originators’ screening rules from the probability of selling loans into pools. / Journal of Monetary Economics 63, s. 1–18. Abstrakt odlišuje pravidla prověřování žadatelů od pravděpodobnosti prodeje úvěru do souboru pohledávek.
+
+<a id="mortgage-crisis-ref-4"></a>
+
+**4.** United States Congress (1999). [Gramm-Leach-Bliley Act](<https://www.govinfo.gov/content/pkg/PLAW-106publ102/pdf/PLAW-106publ102.pdf>)
+
+Public Law 106-102, Title I, section 101. Check exactly which sections of the Banking Act of 1933 Congress repealed. / Public Law 106-102, hlava I, § 101. Zkontrolujte, která ustanovení bankovního zákona z roku 1933 Kongres skutečně zrušil.
+
+<a id="mortgage-crisis-ref-5"></a>
+
+**5.** Robert B. Avery and Kenneth P. Brevoort (2015). [The Subprime Crisis: Is Government Housing Policy to Blame?](<https://ideas.repec.org/a/tpr/restat/v97y2015i2p352-363.html>)
+
+The Review of Economics and Statistics 97(2), pp. 352–363. The abstract describes tests around the geographical thresholds of two housing policies. / The Review of Economics and Statistics 97(2), s. 352–363. Abstrakt popisuje testy na hranicích územní působnosti dvou nástrojů bytové politiky.
+
+<a id="mortgage-crisis-ref-6"></a>
+
+**6.** Ben S. Bernanke (2010). [Monetary Policy and the Housing Bubble](<https://www.federalreserve.gov/newsevents/speech/bernanke20100103a.htm>)
+
+Federal Reserve chair’s address, “Conclusions and Policy Implications”. Read his account of low rates as a defense by a policymaker. / Projev předsedy Fedu, oddíl „Conclusions and Policy Implications“. Výklad o nízkých sazbách čtěte jako obhajobu jednoho z tvůrců měnové politiky.
+
+<a id="mortgage-crisis-ref-7"></a>
+
+**7.** Atif Mian, Kamalesh Rao and Amir Sufi (2013). [Household Balance Sheets, Consumption, and the Economic Slump](<https://ideas.repec.org/a/oup/qjecon/v128y2013i4p1687-1726.html>)
+
+The Quarterly Journal of Economics 128(4), pp. 1687–1726. The abstract compares US housing wealth losses and consumption across ZIP codes from 2006 to 2009. / The Quarterly Journal of Economics 128(4), s. 1687–1726. Abstrakt porovnává ztráty hodnoty bydlení a spotřebu v oblastech USA podle poštovních směrovacích čísel v letech 2006 až 2009.
+
+<a id="mortgage-crisis-ref-8"></a>
+
+**8.** Tomasz Piskorski, Amit Seru and James Witkin (2015). [Asset Quality Misrepresentation by Financial Intermediaries: Evidence from the RMBS Market](<https://ideas.repec.org/a/bla/jfinan/v70y2015i6p2635-2678.html>)
+
+Journal of Finance 70(6), pp. 2635–2678. The abstract reports discrepancies in housing equity, defaults and pricing at issuance. / Journal of Finance 70(6), s. 2635–2678. Abstrakt uvádí nesrovnalosti v čisté hodnotě bydlení, selhávání úvěrů a ceny při emisi cenných papírů.
+
+<a id="mortgage-crisis-ref-9"></a>
+
+**9.** Abdullah Yavas and Shuang Zhu (2024). [Misreporting of second liens in portfolio mortgages and privately securitized mortgages](<https://ideas.repec.org/a/bla/reesec/v52y2024i1p73-109.html>)
+
+Real Estate Economics 52(1), pp. 73–109. The abstract compares missing second liens on mortgages held by lenders and those sold into private securities. / Real Estate Economics 52(1), s. 73–109. Abstrakt srovnává neuvedené zástavy v druhém pořadí u hypoték ponechaných v portfoliu věřitele a u hypoték převedených do soukromých emisí cenných papírů.
+
+[Audit](#audit-mortgage-crisis) · [Debate · Debata](http://localhost:3000/#claims/mortgage-crisis) · [Index · Rejstřík](#index)
+
+<a id="wealth-dynasties-en"></a>
+
+## Does a return above growth guarantee hereditary wealth?
+
+[Česky](#wealth-dynasties-cs) · [Sources](#wealth-dynasties-refs) · [Audit](#audit-wealth-dynasties) · [Contents](#index)
+
+Concentration in the United States rose even after researchers allowed for wealthy investors earning different returns. That is a real challenge to the claim that competition readily disperses fortunes. To infer a permanent hereditary class we also need to know how much income owners reinvest and whether their descendants keep their rank.
+
+### The best argument for cumulative advantage
+
+A family with a large portfolio can meet living expenses from a small fraction of its return. It can wait through losses, diversify and help its children start businesses without a bank. A worker saving for a deposit may have to sell during a recession. Even identical legal rights and open competition can leave these families with different abilities to compound their gains.
+
+Piketty’s mechanism concerns the gap between the return on existing wealth, r, and growth of income, g. A larger gap can magnify unequal starting positions. Piketty explicitly discusses institutional contingencies. This is distinct from Marx’s account of the production of surplus value. One can accept the accumulation mechanism without accepting a labor theory of value. ([3](#wealth-dynasties-ref-3))
+
+### Two households at the same rate
+
+Suppose real income grows 2% a year and both portfolios earn 5% after taxes and costs. One household reinvests a fifth of its return. Its wealth grows 1% and falls relative to national income. The other reinvests four fifths. Its wealth grows 4% and rises relative to income. Both face r greater than g. For an existing portfolio with no other inflows, reinvesting 40% of the return is just enough to keep pace.
+
+This example tests logical sufficiency. It strengthens the empirical objection if the rich consistently save more or obtain better yields. For a claim about their share of all wealth the denominator must also change. Compare their accumulation with everyone else’s, including new savings out of wages.
+
+### What came back after 1970?
+
+Piketty and Zucman reconstruct national balance sheets. Across eight developed economies wealth rose from roughly 200–300% to 400–600% of annual national income between 1970 and 2010. Revaluation matters. A city’s land can double in price without a single new apartment. That change benefits incumbents relative to would-be buyers while adding nothing to the number of dwellings. ([1](#wealth-dynasties-ref-1))
+
+Smith, Zidar and Zwick tackle ownership. A dollar of interest implies fifty dollars of assets at 2% but only twenty at 5%. Treating high-yield investors as average can exaggerate their inferred holdings. After allowing for heterogeneous returns, the authors still find a rise of 6.6 percentage points in the US top percentile’s share from 1989 to 2016. Dismissing concentration as a measurement mistake ignores this result. ([2](#wealth-dynasties-ref-2))
+
+### The missing family history
+
+Acemoglu and Robinson challenge a universal law using political history and tests involving top income shares. Weak prediction of annual income shares cannot dispose of a theory about wealth transmitted over generations. Conversely a rising share at the top could coexist with complete turnover among families. A critic concerned with the political power of the wealthy may reasonably care about the concentration of the position even if its occupants change. ([4](#wealth-dynasties-ref-4))
+
+A libertarian defense should separate gains from innovation, barriers to entry and inherited coercive privileges. Link estates to descendants, track returns after consumption and division among heirs, then test whether opening protected markets reduces persistence. If fortunes remain entrenched without legal privilege, an account built solely on state favoritism fails. A separate ethical argument is needed to justify any particular remedy.
+
+### Follow a family through the distribution
+
+Imagine that every child of the richest tenth ends up in the second richest tenth. No family keeps its exact place at the top. Yet every child in that group finishes ahead of most peers. A socialist concerned with unequal starting positions has a substantial case even with complete turnover at the summit. The relevant comparison is what prospects children face depending on where their parents started.
+
+Adermon, Lindahl and Waldenström link up to four generations in Swedish data centered on a school cohort in Malmö. The correlation between a parent’s and a child’s position in the wealth ranking is about 0.3 to 0.4. For grandparents and grandchildren it is 0.1 to 0.2. A positive correlation means that higher placement in one generation tends to go with higher placement in the next. To estimate the chance of remaining in the richest tenth one would need to count transitions across that particular boundary. ([5](#wealth-dynasties-ref-5))
+
+The authors attribute at least half the parent–child correlation to gifts and bequests in their decomposition. Removing transfers from an accounting exercise leaves behavior unchanged. A tax reform could induce parents to pay tuition sooner, spend more themselves or pass control of a firm through another arrangement. The decomposition cannot predict the net change. ([5](#wealth-dynasties-ref-5))
+
+### How early does an advantage appear?
+
+Black and colleagues link Swedish adoptees to biological and adoptive parents. The adoptive environment matters substantially even before inheritance. Including bequests strengthens the association with adoptive parents. This weakens a story in which inherited aptitudes explain almost everything. Placement practices, differences between families who adopt and other families, and the many things that change together in a household limit the interpretation. The evidence cannot single out a mortgage guarantee, habits learned at home or access to professional contacts. ([6](#wealth-dynasties-ref-6))
+
+The evidence puts pressure on a defense of markets based on equal chances. A defense based on the right to give has to address a different conflict. When does assisting a child also give that child power to exclude others? Compare a gift used to build a new workshop with one used to acquire the only permit to operate. Both can preserve wealth rank. Only the second example gives the recipient a legal veto on entry.
+
+<a id="wealth-dynasties-cs"></a>
+
+## Zaručí výnos vyšší než růst dědičnou koncentraci bohatství?
+
+[English](#wealth-dynasties-en) · [Prameny](#wealth-dynasties-refs) · [Audit](#audit-wealth-dynasties) · [Obsah](#index)
+
+Koncentrace majetku v USA rostla i poté, co výzkumníci zohlednili odlišné výnosy bohatých investorů. Je to vážná námitka proti tvrzení, že konkurence snadno rozptýlí velká jmění. K závěru o trvalé dědičné třídě potřebujeme vědět také to, kolik příjmu vlastníci reinvestují a zda si jejich potomci udrží své postavení.
+
+### Nejsilnější argument pro kumulaci výhod
+
+Rodina s velkým portfoliem může pokrýt životní náklady z malého zlomku výnosu. Může přečkat ztráty, rozložit riziko a pomoci dětem začít podnikat bez banky. Pracující člověk spořící na vlastní vklad při koupi domu možná bude muset prodávat v recesi. I při stejných zákonných právech a otevřené soutěži mohou mít tyto rodiny odlišné možnosti dál zhodnocovat zisky.
+
+Pikettyho mechanismus se týká rozdílu mezi výnosem z existujícího jmění r a růstem příjmu g. Větší rozdíl může zesílit nerovné výchozí postavení. Piketty výslovně probírá vliv institucí. Jde o odlišnou otázku než Marxův výklad vzniku nadhodnoty. Mechanismus akumulace lze přijmout i bez pracovní teorie hodnoty. ([3](#wealth-dynasties-ref-3))
+
+### Dvě domácnosti se stejnou mírou výnosu
+
+Nechť reálný příjem roste ročně o 2 % a obě portfolia vynášejí po odečtení daní a nákladů 5 %. Jedna domácnost reinvestuje pětinu výnosu. Její majetek roste o 1 % a v poměru k národnímu příjmu klesá. Druhá reinvestuje čtyři pětiny. Její majetek roste o 4 % a v poměru k příjmu stoupá. Pro obě platí r větší než g. U existujícího portfolia bez dalších vkladů stačí k udržení tempa reinvestovat přesně 40 % výnosu.
+
+Příklad zkoumá, zda podmínka logicky stačí. Jestliže bohatí soustavně více spoří nebo získávají vyšší výnosy, empirická námitka naopak sílí. Pro tvrzení o jejich podílu na celkovém majetku musíme navíc změnit jmenovatel. Srovnejme jejich akumulaci s akumulací všech ostatních včetně nových úspor ze mzdy.
+
+### Co se po roce 1970 vrátilo?
+
+Piketty a Zucman rekonstruují národní rozvahy. V osmi vyspělých ekonomikách vzrostl majetek mezi lety 1970 a 2010 přibližně z 200–300 % na 400–600 % ročního národního příjmu. Záleží na přecenění. Pozemky ve městě mohou zdvojnásobit cenu, aniž přibude jediný byt. Stávající vlastníci si proti zájemcům o koupi polepší, ačkoli se počet bytů nezměnil. ([1](#wealth-dynasties-ref-1))
+
+Smith, Zidar a Zwick zkoumají vlastnictví. Dolar úroku odpovídá při sazbě 2 % padesáti dolarům aktiv, při 5 % jen dvaceti. Použití průměrné sazby u investorů s vysokým výnosem může jejich odhadnutý majetek nadhodnotit. I po zohlednění různých výnosů autoři nacházejí mezi lety 1989 a 2016 růst podílu nejbohatšího procenta v USA o 6,6 procentního bodu. Kdo koncentraci odbude jako chybu měření, přehlíží tento výsledek. ([2](#wealth-dynasties-ref-2))
+
+### Chybějící rodinná historie
+
+Acemoglu a Robinson zpochybňují obecný zákon pomocí politických dějin a testů příjmových podílů nejbohatších. Slabá předpověď podílů na ročním příjmu nemůže rozhodnout o teorii mezigeneračního přenosu majetku. Rostoucí podíl horní vrstvy zase může doprovázet úplná obměna rodin. Kritikovi politické moci bohatých může důvodně vadit samotné soustředění moci, i když se jeho nositelé mění. ([4](#wealth-dynasties-ref-4))
+
+Libertariánská obhajoba by měla rozlišit zisky z inovací, překážek vstupu a zděděných mocenských výsad. Propojme pozůstalosti s potomky, sledujme výnosy po spotřebě a rozdělení mezi dědice a zkoumejme, zda otevření chráněných trhů oslabí přetrvávání výhod. Jestliže se jmění udrží i bez zákonných výsad, vysvětlení založené výhradně na protekci státu selže. Každé konkrétní opatření vyžaduje samostatné etické zdůvodnění.
+
+### Jak se rodina pohybuje v majetkovém žebříčku
+
+Představme si, že všechny děti nejbohatší desetiny skončí ve druhé nejbohatší desetině. Žádná rodina si neudrží místo na špičce. Přesto se každé dítě z této skupiny dostane před většinu vrstevníků. Socialista, kterému vadí nerovná výchozí pozice, má i při úplné obměně na vrcholu silný argument. Podstatné je porovnat vyhlídky dětí podle toho, odkud vyšli jejich rodiče.
+
+Adermon, Lindahl a Waldenström propojují až čtyři generace ve švédských datech vycházejících z jednoho ročníku školáků v Malmö. Korelace pořadí rodičů a dětí podle majetku činí asi 0,3 až 0,4. U prarodičů a vnoučat dosahuje 0,1 až 0,2. Kladná korelace znamená, že vyšší postavení v jedné generaci se zpravidla pojí s vyšším postavením v další. K odhadu šance na setrvání v nejbohatší desetině bychom museli spočítat přechody přes tuto konkrétní hranici. ([5](#wealth-dynasties-ref-5))
+
+V rozkladu autorů vysvětlují dary a dědictví alespoň polovinu korelace mezi rodiči a dětmi. Při účetním odečtení převodů zůstane chování stejné. Daňová reforma by mohla rodiče přimět hradit školné dříve, více utrácet za sebe nebo předat řízení podniku jinak. Čistou změnu z rozkladu nepředpovíme. ([5](#wealth-dynasties-ref-5))
+
+### Jak brzy se výhoda projeví?
+
+Blacková a spoluautoři propojují údaje o švédských osvojencích s údaji o biologických rodičích i osvojitelích. Prostředí v rodině osvojitelů má podstatný význam už před dědictvím. Jeho započtení souvislost s majetkem osvojitelů posiluje. Tím slábne vysvětlení, podle něhož téměř vše určují vrozené schopnosti. Výklad omezují postupy při umisťování dětí, rozdíly mezi osvojiteli a ostatními rodinami i četné okolnosti, které se v domácnosti mění společně. Nelze oddělit vliv ručení za hypotéku, návyků z domova či přístupu k profesním kontaktům. ([6](#wealth-dynasties-ref-6))
+
+Výsledky zpochybňují obhajobu trhu založenou na rovných šancích. Obhajoba založená na právu darovat musí řešit jiný spor. Kdy získá dítě díky pomoci také moc vyloučit ostatní? Porovnejme dar na stavbu nové dílny s darem na pořízení jediného povolení k provozu. Obojí může uchovat majetkové postavení. Pouze druhý příklad dává příjemci zákonnou moc zabránit vstupu konkurenta.
+
+<a id="wealth-dynasties-refs"></a>
+
+### Sources · Prameny
+
+<a id="wealth-dynasties-ref-1"></a>
+
+**1.** Thomas Piketty and Gabriel Zucman (2014). [Capital Is Back: Wealth-Income Ratios in Rich Countries 1700–2010](<https://gabriel-zucman.eu/files/PikettyZucman2014QJE.pdf>)
+
+See page 1255 and the decomposition of accumulation and valuation. National balance sheets measure a stock against a flow. / Viz strana 1255 a rozklad na akumulaci a přecenění. Národní rozvahy porovnávají stav majetku s tokem příjmů.
+
+<a id="wealth-dynasties-ref-2"></a>
+
+**2.** Matthew Smith, Owen Zidar and Eric Zwick (2023). [Top Wealth in America: New Estimates Under Heterogeneous Returns](<https://ideas.repec.org/a/oup/qjecon/v138y2023i1p515-573..html>)
+
+The abstract gives revised shares for three nested groups. Compare percentage point changes with final levels. / Abstrakt uvádí revidované podíly tří vnořených skupin. Porovnejte změny v procentních bodech s konečnými úrovněmi.
+
+<a id="wealth-dynasties-ref-3"></a>
+
+**3.** Thomas Piketty (2015). [Putting Distribution Back at the Center of Economics: Reflections on Capital in the Twenty-First Century](<https://www.aeaweb.org/articles?id=10.1257/jep.29.1.67>)
+
+Read Piketty’s own discussion of the gap between the rate of return and growth and the role of institutions. / Čtěte Pikettyho vlastní výklad rozdílu mezi mírou výnosu a růstem a úlohy institucí.
+
+<a id="wealth-dynasties-ref-4"></a>
+
+**4.** Daron Acemoglu and James A. Robinson (2015). [The Rise and Decline of General Laws of Capitalism](<https://www.aeaweb.org/articles?id=10.1257/jep.29.1.3>)
+
+Check the regression outcome in the abstract. A top income share answers a different question from the stock of inherited property. / V abstraktu si ověřte vysvětlovanou proměnnou regrese. Podíl na příjmech odpovídá na jinou otázku než stav zděděného jmění.
+
+<a id="wealth-dynasties-ref-5"></a>
+
+**5.** Adrian Adermon, Mikael Lindahl and Daniel Waldenström (2018). [Intergenerational Wealth Mobility and the Role of Inheritance: Evidence from Multiple Generations](<https://doi.org/10.1111/ecoj.12535>)
+
+The published abstract reports rank correlations. Section 1 of the earlier IZA discussion paper 10126 explains how the Malmö families enter the data. / Abstrakt vydaného článku uvádí korelace pořadí. První oddíl starší pracovní verze IZA 10126 vysvětluje výběr rodin z Malmö.
+
+<a id="wealth-dynasties-ref-6"></a>
+
+**6.** Sandra E. Black, Paul J. Devereux, Petter Lundborg and Kaveh Majlesi (2020). [Poor Little Rich Kids? The Role of Nature versus Nurture in Wealth and Other Economic Outcomes and Behaviours](<https://doi.org/10.1093/restud/rdz038>)
+
+The abstract compares net wealth of Swedish adoptees with wealth of both sets of parents, before and after including bequests. / Abstrakt porovnává čisté jmění švédských osvojenců s majetkem obou párů rodičů před započtením dědictví a po něm.
+
+[Audit](#audit-wealth-dynasties) · [Debate · Debata](http://localhost:3000/#claims/wealth-dynasties) · [Index · Rejstřík](#index)
+
+<a id="unpaid-care-en"></a>
+
+## Who owes a wage for unpaid care?
+
+[Česky](#unpaid-care-cs) · [Sources](#unpaid-care-refs) · [Audit](#audit-unpaid-care) · [Contents](#index)
+
+Unpaid care sustains paid work and has real economic value. Putting a price on a household’s services tells us something about their scale. To establish a debt we also need to know who assumed an obligation, who controlled the arrangement and what the caregiver could refuse.
+
+### Before the first shift
+
+At six in the morning a bus driver leaves for the depot. His partner has been up twice with their baby. She packs his lunch, takes an older child to school and stays available for a call from the pediatrician. The operator can offer a reliable early service partly because someone outside its payroll absorbs the family’s unpredictable hours. What exactly has the operator received, and from whom?
+
+Marx distinguished a day’s labor from the capacity to work. Maintaining that capacity requires food, shelter and the means to raise another generation. Feminists studying social reproduction pressed a further question. Who turns the groceries into meals, looks after sick people and brings up the children? Paying enough to buy ingredients still leaves someone to cook. ([1](#unpaid-care-ref-1), [2](#unpaid-care-ref-2))
+
+### Why ask for wages?
+
+In her 1975 pamphlet Wages Against Housework, Silvia Federici explained the demand for a wage as a way to challenge an assigned role. Where women are expected to serve out of love, a request to share the night shift can be treated as a personal failure. Calling it work makes its distribution open to dispute. A payment alone could leave the same person responsible for every night. ([2](#unpaid-care-ref-2))
+
+Consider a caregiver allowance paid directly into her account. It could finance occasional relief or make leaving an abusive partner possible. If it disappears when she takes a job, it also raises the cost of returning to paid work. A policy designed to strengthen her bargaining position could reinforce the division of labor she wanted to renegotiate. These are competing predictions about a possible policy.
+
+### The same lunch crosses an accounting boundary
+
+The United States counts ingredients sold to the household in GDP. It leaves out the family member’s unpaid preparation. A deli preparing the lunch for sale adds measured production. The Bureau of Economic Analysis also publishes separate estimates for household work. Those accounts help distinguish a change in what gets recorded from a change in how well people eat. ([3](#unpaid-care-ref-3))
+
+Landefeld, Fraumeni and Vojtech combined time diaries with wage estimates. Their estimate of nonmarket household services was equivalent to 31% of conventionally measured US GDP in 1965 and 19% in 2004. The comparison covers many activities beyond child care. A smaller ratio can reflect faster growth elsewhere. It cannot tell us whether children received less attention. ([4](#unpaid-care-ref-4))
+
+### How much is an hour worth?
+
+Hiring a substitute might cost $18 an hour. A parent declining an extra shift might forgo $30. One figure prices a replacement, the other a lost opportunity. Neither measures the comfort of having a familiar person at the bedside. A parent with no paid shift available could provide that comfort just as well.
+
+Using US time surveys from 2003 and 2004, Kimmel and Connelly modeled how mothers allocated their time. Higher wages went with more time caring for children even as other household work and leisure declined. Treating every home activity as a chore families replace as soon as they can afford to misses a revealing difference. These associations also leave open which mothers had flexible schedules. ([5](#unpaid-care-ref-5))
+
+### A benefit and an obligation
+
+A libertarian can acknowledge the benefits to the bus company and still ask why that company owes the wage. The next employer may benefit too. If the driver promised to share his earnings in return for care and kept them all, the caregiver would have a specific claim against him. Tracing who received some indirect benefit is a poor substitute for enforcing that promise.
+
+Compare otherwise similar households given equal support, paid either to the caregiver or to the main earner. Follow control over savings, sleep and the ability to turn down requests. If the recipient makes no difference, the case for changing who gets paid weakens. If control changes sharply, a defense resting on a single shared family interest needs revision.
+
+### When a shift disappears, who was on call?
+
+A restaurant tells a cook to keep Saturday evening free. Her brother turns down a paid delivery so he can collect his niece. At four, the manager sees an empty reservation book and cancels the shift. The cook works zero hours. Her brother spends zero hours caring for the child. Even a careful diary of childcare time could miss the lost delivery.
+
+The social reproduction argument becomes sharper here. A manager can wait for better information about demand because other people commit their time before the orders arrive. Compare a contract with a fixed Saturday shift to one giving the manager the right to cancel at four. The difference tells us which risk the firm wants the family to carry. It still matters whether the cook received extra pay for accepting that risk and what she promised her brother.
+
+### Who filled the gap at short notice?
+
+Kristen Harknett, Daniel Schneider and Sigrid Luhr surveyed 3,653 US retail and food service workers with children aged zero to nine. Compare parents reporting both on-call shifts and last-minute changes with those reporting neither. In the fitted model the probability of a child being left alone was about 4% in the first group and 2% in the second. The corresponding figures for care by siblings were 21% and 16%. ([6](#unpaid-care-ref-6))
+
+The researchers adjusted for observable differences between workers. A parent with an older child willing to help may be especially likely to take an unpredictable job in the first place. The survey captured neither the price of care nor the value of the plans a relative abandoned. We cannot calculate the restaurant’s savings from these percentages. ([6](#unpaid-care-ref-6))
+
+### What changed when cancellations had a price?
+
+In 2017 Seattle began requiring two weeks’ notice and extra pay for certain changes at large retail and food service employers. Harknett, Schneider and Véronique Irwin compared hourly workers before and after the rule with workers at the same companies in other cities. By the second year, the share reporting last-minute changes without extra pay fell by an estimated 13 percentage points relative to the comparison cities. Reports of good or very good sleep rose by 11 points on the same basis. A Seattle-specific improvement in working conditions could affect the comparison. The sleep result concerns workers, leaving relatives’ sleep unmeasured. ([7](#unpaid-care-ref-7))
+
+A competing restaurant could guarantee minimum pay for a reserved evening and offer a separate list for workers who actively want extra shifts. Let workers decline without losing future offers. If the guarantee attracts staff and survives a slow season, it offers a voluntary way to price uncertainty. If every local employer penalizes refusal and only an enforceable common rule restores predictable time, the claim that workers can readily bargain away this burden has failed.
+
+<a id="unpaid-care-cs"></a>
+
+## Kdo má platit za neplacenou péči?
+
+[English](#unpaid-care-en) · [Prameny](#unpaid-care-refs) · [Audit](#audit-unpaid-care) · [Obsah](#index)
+
+Neplacená péče umožňuje výdělečnou práci a má skutečnou ekonomickou hodnotu. Ocenění služeb domácnosti napoví, jak velký je jejich rozsah. Chceme-li prokázat dluh, musíme také vědět, kdo se k čemu zavázal, kdo o uspořádání rozhodoval a co mohl pečující člověk odmítnout.
+
+### Než začne první směna
+
+V šest ráno odchází řidič autobusu do vozovny. Jeho partnerka už v noci dvakrát vstávala k miminku. Připraví mu jídlo s sebou, odvede starší dítě do školy a čeká, kdy zavolá dětská lékařka. Dopravce dokáže zajistit spolehlivý ranní spoj i díky tomu, že někdo mimo jeho výplatní listinu přizpůsobuje svůj čas nepředvídatelným potřebám rodiny. Co přesně dopravce získal a od koho?
+
+Marx rozlišoval mezi prací vykonanou za den a samotnou schopností pracovat. K udržení pracovní síly je potřeba jídlo, bydlení a prostředky na výchovu další generace. Feministky zkoumající sociální reprodukci položily další otázku. Kdo z nákupu připraví jídlo, postará se o nemocné a vychová děti? I když výplata stačí na suroviny, někdo ještě musí uvařit. ([1](#unpaid-care-ref-1), [2](#unpaid-care-ref-2))
+
+### Proč žádat mzdu?
+
+Silvia Federiciová v brožuře Wages Against Housework z roku 1975 vysvětluje požadavek mzdy jako způsob, jak zpochybnit přidělenou roli. Tam, kde se od ženy očekává služba z lásky, může žádost o střídání u dítěte v noci vypadat jako osobní selhání. Jakmile péči pojmenujeme jako práci, můžeme se přít o její rozdělení. Sama platba by mohla nechat každou noc na stejné osobě. ([2](#unpaid-care-ref-2))
+
+Představme si příspěvek pro pečující, který chodí rovnou na její účet. Mohla by si z něj občas zaplatit výpomoc nebo díky němu odejít od násilného partnera. Kdyby o příspěvek přišla při nástupu do zaměstnání, prodražil by se jí návrat k výdělečné práci. Opatření zamýšlené k posílení její vyjednávací pozice by tak mohlo upevnit dělbu práce, kterou chtěla změnit. Jde o dvě možné předpovědi účinků takového opatření.
+
+### Tentýž oběd na obou stranách účetní hranice
+
+Do amerického HDP se započítávají suroviny prodané domácnosti. Neplacená příprava jídla členem rodiny se vynechává. Když stejný oběd připraví k prodeji lahůdkářství, započte se i jeho práce. Americký Úřad pro ekonomickou analýzu zveřejňuje také zvláštní odhady práce v domácnostech. Díky nim můžeme odlišit změnu v evidenci od změny v tom, jak dobře se lidé stravují. ([3](#unpaid-care-ref-3))
+
+Landefeld, Fraumeniová a Vojtechová spojili deníky o využití času s odhady mezd. Podle jejich výpočtu odpovídala hodnota netržních služeb domácností v roce 1965 zhruba 31 % běžně měřeného amerického HDP a v roce 2004 asi 19 %. Srovnání zahrnuje vedle péče o děti řadu dalších činností. Poměr může klesnout i kvůli rychlejšímu růstu jinde. Nevyčteme z něj, zda se dětem dostávalo méně pozornosti. ([4](#unpaid-care-ref-4))
+
+### Jakou cenu má hodina?
+
+Najmout někoho na výpomoc může stát 18 dolarů za hodinu. Rodič, který odmítne směnu navíc, může přijít o 30 dolarů za hodinu. Jedno číslo oceňuje náhradní službu, druhé ztracenou příležitost. Ani jedno neměří útěchu, kterou nemocnému přináší blízký člověk u postele. Tu může stejně dobře poskytnout rodič, jemuž placenou směnu nikdo nenabídl.
+
+Kimmelová a Connellyová na základě amerických šetření z let 2003 a 2004 modelovaly, jak matky rozdělují svůj čas. Vyšší mzdy souvisely s delší péčí o děti, zatímco času na ostatní domácí práce i odpočinek ubývalo. Představa, že každou domácí činnost rodina při první finanční příležitosti přenechá někomu jinému, tento podstatný rozdíl přehlíží. Z uvedených souvislostí také nepoznáme, které matky měly pružnou pracovní dobu. ([5](#unpaid-care-ref-5))
+
+### Prospěch a závazek
+
+Libertarián může uznat veškerý prospěch dopravce a přesto se ptát, proč má mzdu platit právě on. Užitek může mít i příští zaměstnavatel. Kdyby řidič výměnou za péči slíbil, že se o výdělek podělí, a všechno si nechal, měla by partnerka konkrétní nárok vůči němu. Pátrání po všech, kdo z péče nepřímo těžili, sotva nahradí vymáhání takového slibu.
+
+Porovnejme jinak podobné domácnosti se stejnou podporou, kterou dostane buď pečující osoba, nebo hlavní živitel. Sledujme, kdo rozhoduje o úsporách, kolik má kdo spánku a zda může odmítnout další požadavky. Pokud na příjemci nezáleží, argument pro změnu adresáta platby slábne. Pokud se rozhodování výrazně přesune, budeme muset přehodnotit obhajobu založenou na představě jediného společného zájmu rodiny.
+
+### Kdo držel pohotovost, když směna odpadla?
+
+Restaurace řekne kuchařce, aby si nechala volný sobotní večer. Její bratr odmítne placený rozvoz, aby mohl vyzvednout neteř. Ve čtyři se vedoucí podívá do prázdné knihy rezervací a směnu zruší. Kuchařka neodpracuje ani hodinu. Bratr nestráví hlídáním ani hodinu. I pečlivě vedený deník péče o dítě by mohl ztracený výdělek za rozvoz přehlédnout.
+
+Na tomto příkladu je dobře vidět, v čem spočívá námitka teorie sociální reprodukce. Vedoucí může počkat, až bude mít lepší představu o poptávce, protože jiní lidé si vyhradí čas ještě před příchodem objednávek. Porovnejte smlouvu s pevnou sobotní směnou a smlouvu, která vedoucímu dovoluje směnu ve čtyři zrušit. Rozdíl ukazuje, které riziko má podle firmy nést rodina. Stále záleží na tom, zda kuchařka za převzetí rizika dostala něco navíc a co slíbila bratrovi.
+
+### Kdo zaskočil na poslední chvíli?
+
+Kristen Harknettová, Daniel Schneider a Sigrid Luhrová vyhodnotili odpovědi 3 653 amerických rodičů zaměstnaných v maloobchodě a ve stravování. Každý měl alespoň jedno dítě ve věku do devíti let včetně. Porovnejme ty, kdo uváděli jak směny na zavolání, tak změny na poslední chvíli, s těmi, kdo nezažívali ani jedno. Podle modelu byla pravděpodobnost, že dítě zůstane samo, v první skupině přibližně 4 % a ve druhé 2 %. U hlídání sourozenci činily odpovídající odhady 21 % a 16 %. ([6](#unpaid-care-ref-6))
+
+Výzkumníci zohlednili pozorovatelné rozdíly mezi zaměstnanci. Práci s nepředvídatelnými směnami si ale může častěji zvolit už předem právě rodič, který má doma starší dítě ochotné pomoci. Šetření nezachytilo cenu hlídání ani hodnotu plánů, jichž se příbuzný vzdal. Z uvedených procent úsporu restaurace nespočítáme. ([6](#unpaid-care-ref-6))
+
+### Co se změnilo, když rušení směn začalo něco stát?
+
+Seattle v roce 2017 uložil velkým zaměstnavatelům v maloobchodě a ve stravování povinnost oznamovat směny dva týdny předem a některé změny kompenzovat příplatkem. Harknettová, Schneider a Véronique Irwinová porovnali vývoj před zavedením pravidla a po něm u hodinově placených zaměstnanců v Seattlu s vývojem u stejných firem v jiných městech. Podíl lidí, kteří uváděli změny na poslední chvíli bez příplatku, klesl do druhého roku oproti srovnávaným městům podle odhadu o 13 procentních bodů. Podíl lidí s dobrým či velmi dobrým spánkem se při stejném srovnání zvýšil o 11 bodů. Výsledek by mohlo ovlivnit i jiné zlepšení pracovních podmínek přímo v Seattlu. Studie zjišťovala, jak spí zaměstnanci. O spánku příbuzných nic nevíme. ([7](#unpaid-care-ref-7))
+
+Konkurenční restaurace by mohla zaručit minimální odměnu za vyhrazený večer a vést zvláštní seznam lidí, kteří o směny navíc sami stojí. Odmítnutím směny by nikdo nepřišel o budoucí nabídky. Pokud záruka přiláká personál a vydrží i slabou sezonu, lze nejistotu ocenit dobrovolnou dohodou. Jestliže však každý místní zaměstnavatel odmítnutí trestá a teprve vymahatelné společné pravidlo umožní lidem znovu plánovat čas, tvrzení, že se pracovníci této zátěže snadno zbaví vyjednáváním, neobstojí.
+
+<a id="unpaid-care-refs"></a>
+
+### Sources · Prameny
+
+<a id="unpaid-care-ref-1"></a>
+
+**1.** Karl Marx (1867). [Capital, Volume I — The Buying and Selling of Labour-Power](<https://www.marxists.org/archive/marx/works/1867-c1/ch06.htm>)
+
+English edition, chapter 6, on the maintenance and replacement of workers. The corresponding passage in the Czech edition is in chapter 4, section 3. / Anglické vydání, kapitola 6 o udržování a obnově pracovní síly. Odpovídající pasáž je v českém vydání ve 4. kapitole, oddílu 3.
+
+[Kapitál, I. díl, kapitola 4, oddíl 3 – Koupě a prodej pracovní síly](<https://www.marxists.org/cestina/marx-engels/1867/kapital/ch04.htm>)
+
+<a id="unpaid-care-ref-2"></a>
+
+**2.** Silvia Federici (1975). [Wages Against Housework](<https://caringlabor.wordpress.com/wp-content/uploads/2010/11/federici-wages-against-housework.pdf>)
+
+Power of Women Collective and Falling Wall Press, April. See the opening pages and the section The revolutionary perspective, pp. 4–5. / Power of Women Collective a Falling Wall Press, duben. Viz úvodní strany a oddíl The revolutionary perspective na s. 4–5.
+
+<a id="unpaid-care-ref-3"></a>
+
+**3.** US Bureau of Economic Analysis (1965–2024). [Household Production](<https://www.bea.gov/data/special-topics/household-production>)
+
+Official guide to the boundary of US GDP and links to supplementary accounts. The dates refer to the expanded indicators series. / Oficiální výklad toho, co se započítává do amerického HDP, a odkazy na doplňkové účty. Letopočty označují rozsah řady rozšířených ukazatelů.
+
+<a id="unpaid-care-ref-4"></a>
+
+**4.** J. Steven Landefeld, Barbara M. Fraumeni and Cindy M. Vojtech (2009). [Accounting for Household Production: A Prototype Satellite Account Using the American Time Use Survey](<https://www.roiw.org/2009/2009-9.pdf>)
+
+Review of Income and Wealth 55(2), 205–225. Full article, section 4.2 and p. 214 on nonmarket household services relative to conventional GDP. / Review of Income and Wealth 55(2), 205–225. Plný text, oddíl 4.2 a s. 214 o poměru netržních služeb domácností k běžně měřenému HDP.
+
+<a id="unpaid-care-ref-5"></a>
+
+**5.** Jean Kimmel and Rachel Connelly (2007). [Mothers’ Time Choices: Caregiving, Leisure, Home Production, and Paid Work](<https://ideas.repec.org/a/uwp/jhriss/v42y2007i3p643-681.html>)
+
+Journal of Human Resources 42(3), 643–681. Abstract describing a joint model of four uses of time in US surveys from 2003 and 2004. / Journal of Human Resources 42(3), 643–681. Abstrakt popisuje společný model čtyř způsobů využití času podle amerických šetření z let 2003 a 2004.
+
+<a id="unpaid-care-ref-6"></a>
+
+**6.** Kristen Harknett, Daniel Schneider and Sigrid Luhr (2022). [Who Cares if Parents have Unpredictable Work Schedules?: The Association between Just-in-Time Work Schedules and Child Care Arrangements](<https://pmc.ncbi.nlm.nih.gov/articles/PMC10634609/>)
+
+Social Problems 69(1), 164–183. Author manuscript, Figure 1 and Tables 2–3. The 2022 issue followed online publication in 2020. / Social Problems 69(1), 164–183. Autorská verze, obrázek 1 a tabulky 2–3. Článek vyšel na internetu v roce 2020 a v časopise v čísle z roku 2022.
+
+<a id="unpaid-care-ref-7"></a>
+
+**7.** Kristen Harknett, Daniel Schneider and Véronique Irwin (2021). [Improving health and economic security by reducing work schedule uncertainty](<https://pmc.ncbi.nlm.nih.gov/articles/PMC8545454/>)
+
+Proceedings of the National Academy of Sciences 118(42), e2107828118. Full text, Data and Methods and Figures 1B and 2 on Seattle’s ordinance. / Proceedings of the National Academy of Sciences 118(42), e2107828118. Plný text, oddíl o datech a metodách a obrázky 1B a 2 k vyhlášce v Seattlu.
+
+[Audit](#audit-unpaid-care) · [Debate · Debata](http://localhost:3000/#claims/unpaid-care) · [Index · Rejstřík](#index)
+
+<a id="austerity-health-en"></a>
+
+## When councils cut care, who picks up the work?
+
+[Česky](#austerity-health-cs) · [Sources](#austerity-health-refs) · [Audit](#audit-austerity-health) · [Contents](#index)
+
+Some work moves to relatives, some to emergency departments, and some may go undone. English evidence makes it hard to claim that cutting a council’s care bill releases an equal amount of resources. It also gives little support to the prediction that hospitals automatically swallow every pound saved.
+
+### The missing hour
+
+Suppose a council stops paying for an hour of help each evening. An older man’s daughter leaves her shop early to make him dinner and help him wash. If she welcomes the time with him, pricing every minute at a commercial rate exaggerates her sacrifice. If the shop loses customers, valuing her time at zero hides a real loss. Ask him too. He may prefer professional help with intimate tasks.
+
+Nancy Fraser’s Marxist feminist critique explains why this can recur across households. Paid production depends on people raising children, maintaining homes and caring for relatives. Competition to contain costs can exhaust the people who sustain that activity, historically often women. Calling the transfer voluntary requires asking which alternatives the daughter and father can actually afford. ([1](#austerity-health-ref-1))
+
+### What did England try?
+
+Britain’s 2010 Spending Review promised an additional £2 billion a year for social care by 2014–15. Ministers expected reform and efficiency savings alongside the money to let councils maintain eligibility. In England, councils commission care largely from independent providers. A private firm losing a public contract under this arrangement tells us little about the viability of voluntary insurance. The purchaser still controls the budget. ([2](#austerity-health-ref-2), [3](#austerity-health-ref-3))
+
+Crawford, Stoye and Zaranko report that mean long-term care spending per person fell 31% between 2009–10 and 2017–18. How can both numbers appear together? Additional funding in a plan covers particular streams of money. Spending per person reflects the whole budget in use, the population served and a longer period. Subtracting one figure from the other makes no sense. ([2](#austerity-health-ref-2), [4](#austerity-health-ref-4))
+
+### A visit need never become an admission
+
+The authors predict local spending from historical funding shares and national trends to isolate changes less responsive to current local need. They attribute between a quarter and half of the growth in emergency department visits by people aged 65 and over to care reductions. A larger share of patients returned within seven days. They find little impact on total hospital costs. The estimate could mislead if earlier funding shares also predict unrelated changes in health. ([4](#austerity-health-ref-4))
+
+Seamer and colleagues examined 132 English councils over 2005–16, adjusting for population, deprivation and health. They found no statistically significant association between changes in care spending and emergency hospital admissions among older people. Think of a patient assessed twice and sent home both times. She contributes two visits to the first study’s outcome and zero admissions to the second. ([5](#austerity-health-ref-5))
+
+Mortality warrants separate scrutiny. Alexiou and colleagues associate each £100 fall in annual central funding per resident with life expectancy at birth lower by 1.3 months for men and 1.2 for women across 147 English authorities in 2013–17. Those grants cover many services. Other local shocks could influence both funding and health. The study cannot identify a death caused by one missing visit. ([6](#austerity-health-ref-6))
+
+### What would a voluntary alternative owe this family?
+
+Mises argues that prosperity expands savings, insurance and the capacity to donate. A mutual society could promise home visits in advance and let members replace a provider who repeatedly misses them. The hardest case is someone already frail when the society opens. An affordable premium cannot cover a near-certain large claim without a transfer. Ask which donors have committed funds and who will honor a promise if a provider fails. ([7](#austerity-health-ref-7))
+
+Compare similar districts before and after a replacement service opens. Track unmet needs, lost paid hours, patient choice and repeat visits, including people refused membership. Stable care with less involuntary family work would weaken the cost-shifting account. A cheaper service that screens out the frailest would fail the very test its advocates need to pass.
+
+### Whose medical record would show the cost?
+
+The daughter who leaves her shop now helps her father out of the bath. She stops him from falling and spends the next month working through back pain. In a study of her father’s hospital use this could look like a success. Fraser’s criticism deserves a test that follows the person providing the care. A budget can balance for years if the cost appears as pain, broken sleep or a lost business in somebody else’s household. ([1](#austerity-health-ref-1))
+
+Japan’s 2006 long-term care insurance reform reduced coverage for older people at home with relatively low care needs. Atsushi Miyawaki and colleagues used repeated household surveys from 2001 to 2016. They compared changes for relatives living with and caring for people in the affected category with changes for those caring for people with greater needs whose home coverage was preserved. They matched caregivers on observed characteristics. ([8](#austerity-health-ref-8))
+
+Use of home help fell by an estimated 6.2 percentage points relative to the comparison group. The share of caregivers providing more than three hours a day rose by 7.4 points, with a wide 95% confidence interval from 0.2 to 14.5. The share reporting stiff shoulders, back pain or joint pain rose by 4.7 points. These surveys sampled households afresh. A shortage of nursing home beds could also change which families were still caring at home, particularly in the comparison group. ([8](#austerity-health-ref-8))
+
+### More helpers can mean less exhaustion
+
+Sarah Karlsberg Schaffer studied Scotland’s introduction of free personal care for older people. Using the British Household Panel Survey, she compared changes in Scotland with those elsewhere in Britain. She estimates that women became about six percentage points more likely to provide informal care. For both sexes, hours shifted away from the shortest and longest commitments toward the middle. Comparing trends assumes Scotland would otherwise have changed much like the rest of Britain. ([9](#austerity-health-ref-9))
+
+A professional who helps with bathing might make it possible for two siblings to share shopping and meals. More relatives would report helping even if the primary caregiver finally had a day off. This is one possible explanation. The Scottish estimates cannot tell us whether the English daughter would volunteer another hour if a visit returned. Adding a service in one country need not reverse the effects of withdrawing one elsewhere.
+
+A mutual insurer could pay for respite days out of its reserves and let a caregiver request them directly. Before counting a single pound saved, ask whether the caregiver can decline a task without leaving the patient unsafe. Compare missed visits, lifting injuries and days free of care among households with equally frail relatives, including those without a nearby daughter. A scheme that works only while she is available has made her its insurer of last resort.
+
+<a id="austerity-health-cs"></a>
+
+## Kdo převezme péči, když na ní samosprávy šetří?
+
+[English](#austerity-health-en) · [Prameny](#austerity-health-refs) · [Audit](#audit-austerity-health) · [Obsah](#index)
+
+Část práce převezmou příbuzní, část personál urgentního příjmu a něco se možná neudělá vůbec. Podle anglických studií lze těžko tvrdit, že se snížením výdajů samosprávy na péči uvolní zdroje ve stejné hodnotě. Slabou oporu má i předpověď, že nemocnice automaticky spolknou každou ušetřenou libru.
+
+### Kam zmizela hodina péče?
+
+Představme si, že samospráva přestane hradit hodinu večerní péče denně. Dcera staršího muže zavírá obchod dřív, aby otci připravila večeři a pomohla mu s mytím. Jestli je za čas s ním ráda, ocenění každé minuty tržní sazbou její oběť nadhodnotí. Pokud přijde o zákazníky, nulová cena jejího času zakryje skutečnou ztrátu. Ptejme se také otce. Při intimních úkonech možná dá přednost profesionální péči.
+
+Marxistická feministka Nancy Fraserová vysvětluje, proč se takový příběh může opakovat v mnoha rodinách. Placená práce závisí na tom, že někdo vychovává děti, obstarává domácnost a pečuje o příbuzné. Tlak konkurence na snižování nákladů může vyčerpat ty, kdo to všechno zajišťují. Historicky šlo často o ženy. Chceme-li přesun péče označit za dobrovolný, musíme se ptát, jaké jiné možnosti si dcera a otec skutečně mohou dovolit. ([1](#austerity-health-ref-1))
+
+### Jak postupovala Anglie?
+
+Britský vládní plán výdajů z roku 2010 přislíbil do rozpočtového roku 2014/15 na sociální péči další dvě miliardy liber ročně. Vláda očekávala, že díky těmto penězům, reformám a vyšší efektivitě nebudou samosprávy muset zpřísnit podmínky nároku na péči. V Anglii samosprávy nakupují péči převážně od nezávislých poskytovatelů. Ztráta veřejné zakázky soukromou firmou tu o životaschopnosti dobrovolného pojištění vypovídá jen málo. O rozpočtu stále rozhoduje objednatel. ([2](#austerity-health-ref-2), [3](#austerity-health-ref-3))
+
+Podle Crawfordové, Stoye a Zaranka klesly průměrné výdaje na dlouhodobou péči na osobu mezi rozpočtovými roky 2009/10 a 2017/18 o 31 %. Jak mohou obě čísla platit současně? Dodatečné finance v plánu se týkají konkrétních zdrojů peněz. Do výdajů na osobu se promítá celkové čerpání rozpočtu, velikost příslušné populace i delší sledované období. Odečítat jedno číslo od druhého nedává smysl. ([2](#austerity-health-ref-2), [4](#austerity-health-ref-4))
+
+### Po návštěvě urgentního příjmu nemusí následovat hospitalizace
+
+Aby autoři oddělili změny, které méně souvisejí se současnou místní potřebou péče, odhadují výdaje podle dřívějších podílů jednotlivých oblastí na financování a podle celostátního vývoje. Omezení péče připisují čtvrtinu až polovinu nárůstu návštěv urgentního příjmu u lidí ve věku 65 let a více. Větší podíl pacientů se do sedmi dnů vrátil. Dopad na celkové náklady nemocnic byl podle studie malý. Odhad by mohl zkreslit také vztah mezi dřívějšími podíly na financování a jinými změnami zdravotního stavu obyvatel. ([4](#austerity-health-ref-4))
+
+Seamer a kolegové zkoumali 132 anglických samospráv v letech 2005 až 2016. Zohlednili počet obyvatel, sociální znevýhodnění i zdravotní stav. Nezjistili statisticky významnou souvislost mezi změnami výdajů na péči a akutními hospitalizacemi seniorů. Představme si pacientku, kterou dvakrát vyšetří a pokaždé pošlou domů. První studie by zaznamenala dvě návštěvy, druhá žádnou hospitalizaci. ([5](#austerity-health-ref-5))
+
+Úmrtnost si zaslouží samostatný rozbor. Alexiou a kolegové sledovali v letech 2013 až 2017 celkem 147 anglických samospráv. Pokles ročních dotací od centrální vlády o 100 liber na obyvatele souvisel se střední délkou života při narození kratší o 1,3 měsíce u mužů a o 1,2 měsíce u žen. Tyto dotace pokrývají řadu služeb. Na financování i zdraví mohly působit další místní otřesy. Studie nedokáže určit, zda konkrétní člověk zemřel kvůli jedné vynechané návštěvě. ([6](#austerity-health-ref-6))
+
+### Co by rodině musela nabídnout dobrovolná alternativa?
+
+Podle Misese rostoucí blahobyt rozšiřuje možnosti spořit, pojistit se a přispívat na dobročinné účely. Svépomocný spolek by mohl předem zaručit domácí návštěvy a dát členům možnost vyměnit poskytovatele, který na ně opakovaně nedorazí. Nejtěžší je situace člověka, který potřebuje pomoc už při vzniku spolku. Dostupné pojistné bez příspěvku od někoho dalšího nepokryje téměř jistý vysoký výdaj. Kteří dárci se zavázali přispět a kdo slib dodrží, když poskytovatel selže? ([7](#austerity-health-ref-7))
+
+Porovnejme podobné oblasti před zavedením náhradní služby a po něm. Sledujme neuspokojené potřeby, ušlé hodiny placené práce, možnost volby i opakované návštěvy urgentního příjmu. Zahrňme také odmítnuté zájemce o členství. Pokud by péče zůstala zachována a rodinám ubylo práce, kterou dělají z donucení, tvrzení o přesunu nákladů by zesláblo. Levnější služba, která nejzranitelnější předem vyřadí, by právě v této zásadní zkoušce neobstála.
+
+### V čí zdravotní dokumentaci se náklad projeví?
+
+Dcera, která odchází dřív z obchodu, teď otci pomáhá z vany. Zachytí ho při pádu a další měsíc pracuje s bolavými zády. Ve studii otcových návštěv nemocnice by to mohlo vypadat jako úspěch. Námitku Nancy Fraserové prověříme lépe, když budeme sledovat i člověka, který péči poskytuje. Rozpočet může vycházet celé roky, pokud se náklady projeví jako bolest, přerušovaný spánek nebo ztráta živnosti v jiné domácnosti. ([1](#austerity-health-ref-1))
+
+Japonská reforma pojištění dlouhodobé péče z roku 2006 omezila úhradu služeb seniorům, kteří žili doma a potřebovali poměrně málo pomoci. Atsushi Miyawaki a jeho kolegové využili opakovaná šetření domácností z let 2001 až 2016. Sledovali příbuzné, kteří se seniory bydleli a pečovali o ně. Změny v dotčené skupině porovnali s vývojem u lidí pečujících o seniory s větší potřebou pomoci, jimž úhrada domácích služeb zůstala zachována. Do srovnání vybírali pečující s podobnými pozorovatelnými charakteristikami. ([8](#austerity-health-ref-8))
+
+Podíl lidí využívajících pečovatelskou službu doma oproti srovnávací skupině podle odhadu klesl o 6,2 procentního bodu. Podíl lidí pečujících déle než tři hodiny denně stoupl o 7,4 bodu. Odhad má široký 95% interval spolehlivosti od 0,2 do 14,5 bodu. Podíl pečujících se ztuhlými rameny, bolestí zad nebo kloubů vzrostl o 4,7 bodu. Při každém šetření se domácnosti vybíraly znovu. Také nedostatek lůžek v pobytových zařízeních mohl ovlivnit, které rodiny dál pečovaly doma, zejména ve srovnávací skupině. ([8](#austerity-health-ref-8))
+
+### Více pečujících může znamenat menší vyčerpání
+
+Sarah Karlsberg Schafferová zkoumala zavedení bezplatné osobní péče o seniory ve Skotsku. V panelovém šetření britských domácností porovnala změny ve Skotsku s vývojem v ostatních částech Británie. Podle jejího odhadu vzrostla u žen pravděpodobnost, že budou poskytovat neformální péči, přibližně o šest procentních bodů. U obou pohlaví se rozsah péče posunul od nejkratších a nejdelších časových závazků ke středu. Srovnání předpokládá, že by se bez reformy situace ve Skotsku vyvíjela podobně jako ve zbytku Británie. ([9](#austerity-health-ref-9))
+
+Když s koupáním pomůže profesionální pečovatel, mohou se třeba dva sourozenci podělit o nákupy a vaření. Pomoc by tak uvádělo více příbuzných, přestože člověk, který dosud nesl hlavní zátěž, by měl konečně den volna. Je to jedno z možných vysvětlení. Ze skotských odhadů nepoznáme, zda by dcera z anglického příkladu po obnovení návštěv dobrovolně pomáhala o hodinu déle. Přidání služby v jedné zemi nemusí mít přesně opačné účinky než její zrušení jinde.
+
+Vzájemná pojišťovna by mohla z rezerv hradit odlehčovací službu, o kterou by pečující mohl požádat sám. Než započítáme jedinou ušetřenou libru, zjistěme, zda může úkon odmítnout, aniž by tím člověka v péči ohrozil. U domácností se seniory v obdobném zdravotním stavu porovnejme vynechané návštěvy, úrazy při zvedání a dny volna od péče. Zahrňme i ty, které nemají nablízku dceru. Systém, který funguje jen díky její stálé dostupnosti, z ní udělal pojistku pro případ, že všechno ostatní selže.
+
+<a id="austerity-health-refs"></a>
+
+### Sources · Prameny
+
+<a id="austerity-health-ref-1"></a>
+
+**1.** Nancy Fraser (2016). [Contradictions of Capital and Care](<https://newleftreview.org/issues/ii100/articles/nancy-fraser-contradictions-of-capital-and-care>)
+
+New Left Review 100, opening argument in the public preview. Fraser describes the dependence of paid work on the social reproduction of households and communities. / New Left Review 100, úvodní argument ve veřejné ukázce. Fraserová vysvětluje, jak placená práce závisí na sociální reprodukci domácností a komunit.
+
+<a id="austerity-health-ref-2"></a>
+
+**2.** HM Treasury (2010). [Spending Review 2010](<https://assets.publishing.service.gov.uk/media/5a7f0a11e5274a2e8ab49c3e/Spending_review_2010.pdf>)
+
+Cm 7942, executive summary and paragraphs 1.63 and 2.10. Follow the planned funding and the assumption about eligibility for services. / Cm 7942, shrnutí a odstavce 1.63 a 2.10. Sledujte plánované financování i předpoklad, že nebude třeba zpřísnit podmínky nároku na služby.
+
+<a id="austerity-health-ref-3"></a>
+
+**3.** National Audit Office (2021). [The adult social care market in England](<https://www.nao.org.uk/reports/adult-social-care-markets/>)
+
+Background and report conclusions describe public commissioning, independent provision, unpaid care and gaps in oversight. / Úvod a závěry zprávy popisují zadávání zakázek samosprávami, nezávislé poskytovatele, neplacenou péči a nedostatky v dohledu.
+
+<a id="austerity-health-ref-4"></a>
+
+**4.** Rowena Crawford, George Stoye and Ben Zaranko (2021). [Long-term care spending and hospital use among the older population in England](<https://ifs.org.uk/journals/long-term-care-spending-and-hospital-use-among-older-population-england>)
+
+Journal of Health Economics 78, article 102477. Published abstract via the Institute for Fiscal Studies reports visits, seven-day returns and wider hospital use. / Journal of Health Economics 78, článek 102477. Abstrakt zveřejněný na webu Institute for Fiscal Studies shrnuje návštěvy urgentního příjmu, návraty do sedmi dnů i další nemocniční péči.
+
+<a id="austerity-health-ref-5"></a>
+
+**5.** Paul Seamer and colleagues (2019). [Did government spending cuts to social care for older people lead to an increase in emergency hospital admissions? An ecological study, England 2005–2016](<https://pmc.ncbi.nlm.nih.gov/articles/PMC6501965/>)
+
+BMJ Open 9, e024577. Methods and tables 2–3 separate changes within councils from differences between councils. / BMJ Open 9, e024577. Metodika a tabulky 2–3 odlišují změny v čase uvnitř jednotlivých samospráv od rozdílů mezi nimi.
+
+<a id="austerity-health-ref-6"></a>
+
+**6.** Alexandros Alexiou and colleagues (2021). [Local government funding and life expectancy in England: a longitudinal ecological study](<https://pmc.ncbi.nlm.nih.gov/articles/PMC8390384/>)
+
+The Lancet Public Health 6, pp. e641–e647. Summary and methods give the area-level associations and the scope of the funding measure. / The Lancet Public Health 6, s. e641–e647. Shrnutí a metodika popisují souvislosti na úrovni jednotlivých území a rozsah zahrnutých dotací.
+
+<a id="austerity-health-ref-7"></a>
+
+**7.** Ludwig von Mises (1949). [Human Action, Chapter XXXV, §2. Poverty](<https://mises.org/online-book/human-action/chapter-xxxv-welfare-principle-versus-market-principle/2-poverty>)
+
+See the discussion of voluntary institutions, saving, insurance and the adequacy of charity around p. 838 in the online text. / V elektronickém vydání kolem s. 838 se autor věnuje dobrovolným organizacím, úsporám, pojištění a otázce, zda dobročinnost stačí.
+
+<a id="austerity-health-ref-8"></a>
+
+**8.** Atsushi Miyawaki, Yasuki Kobayashi, Haruko Noguchi, Taeko Watanabe, Hideto Takahashi and Nanako Tamiya (2020). [Effect of reduced formal care availability on formal/informal care patterns and caregiver health: a quasi-experimental study using the Japanese long-term care insurance reform](<https://pmc.ncbi.nlm.nih.gov/articles/PMC7291452/>)
+
+BMC Geriatrics 20, article 207. Full text, Figure 1 on care categories and Tables 2–3 on services, time and caregiver health. / BMC Geriatrics 20, článek 207. Plný text, obrázek 1 o kategoriích potřebné péče a tabulky 2–3 o službách, čase a zdraví pečujících.
+
+<a id="austerity-health-ref-9"></a>
+
+**9.** Sarah Karlsberg Schaffer (2015). [The Effect of Free Personal Care for the Elderly on Informal Caregiving](<https://ideas.repec.org/a/wly/hlthec/v24y2015is1p104-117.html>)
+
+Health Economics 24(S1), 104–117. Published abstract on the British Household Panel Survey and Scotland’s free personal care reform. / Health Economics 24(S1), 104–117. Abstrakt článku o panelovém šetření britských domácností a zavedení bezplatné osobní péče ve Skotsku.
+
+[Audit](#audit-austerity-health) · [Debate · Debata](http://localhost:3000/#claims/austerity-health) · [Index · Rejstřík](#index)

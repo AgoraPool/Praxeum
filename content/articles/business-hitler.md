@@ -33,6 +33,31 @@ sources:
     year: "2006"
     url: "https://doi.org/10.1017/S0022050706000167"
     note: "The abstract describes investment discretion and contracts even in war production. The relevant freedom concerns industrial firms negotiating with the state."
+  - author: "Hjalmar Schacht, Kurt von Schröder and other signatories"
+    title: "Eingabe führender Persönlichkeiten des Landes an Reichspräsident von Hindenburg für die Berufung Adolf Hitlers zum Kanzler"
+    year: "1932"
+    url: "https://www.ns-archiv.de/nsdap/foerderung/eingabe-hindenburg.php"
+    note: "Petition of 19 November. See the final request and names in this German transcription. Its editors give the printed sources at the foot of the document."
+  - author: "Kurt von Schröder"
+    title: "Banker Kurt Baron von Schröder’s Report on a Meeting between Hitler and Franz von Papen at Schroeder’s House in Cologne on January 4, 1933"
+    year: "Postwar"
+    url: "https://germanhistorydocs.org/en/weimar-germany-1918-1933/ghdi:document-3941"
+    note: "German History in Documents and Images, document 3941. Sworn statement, translated excerpt, especially the final paragraph about the approach in December."
+  - author: "Otto Meissner"
+    title: "Otto Meissner, State Secretary in the Office of the Reich President, on the Developments Leading to Hitler’s Appointment"
+    year: "1945"
+    url: "https://germanhistorydocs.org/en/weimar-germany-1918-1933/otto-meissner-state-secretary-in-the-office-of-the-reich-president-on-the-developments-leading-to-hitler-s-appointment-retrospective-account-november-28-1945"
+    note: "Affidavit of 28 November. Compare the passages on Schleicher’s request for emergency powers and Papen’s assurances about a coalition."
+  - author: "Sebastian Doerr, Stefan Gissler, José-Luis Peydró and Hans-Joachim Voth"
+    title: "Financial Crises and Political Radicalization: How Failing Banks Paved Hitler's Path to Power"
+    year: "2022"
+    url: "https://ideas.repec.org/a/bla/jfinan/v77y2022i6p3339-3372.html"
+    note: "Journal of Finance 77(6), pp. 3339–3372. Journal abstract via RePEc on precrisis bank ties, Nazi voting and local histories of antisemitism."
+  - author: "Shanker Satyanath, Nico Voigtländer and Hans-Joachim Voth"
+    title: "Bowling for Fascism: Social Capital and the Rise of the Nazi Party"
+    year: "2017"
+    url: "https://ideas.repec.org/a/ucp/jpolec/doi10.1086-690949.html"
+    note: "Journal of Political Economy 125(2), pp. 478–526. Published abstract via RePEc, distinguishing party entry, election results and regional political stability."
 ---
 
 Nazi leaders sought campaign funds from prominent industrialists and investors expected connected companies to benefit. The best-known fundraising meeting took place after Hitler became chancellor. To explain the appointment itself, a class theory needs evidence about earlier decisions and the alternatives they displaced.
@@ -62,3 +87,23 @@ Adena and colleagues find that access to radio slowed Nazi gains when the news f
 Nor can defenders of markets erase the industrialists’ agency by pointing to state direction. Buchheim and Scherner document substantial scope for industrial investment choices even in war production. The ability of an employer to negotiate with the regime gives no assurance that a worker could refuse its demands. [5]
 
 The libertarian reply has to address the alliance itself. A property right in a factory gives its owner no claim to suppress a rival association. If the richest employers can buy exclusive enforcement or close channels of dissent, formally private guards and broadcasters reproduce the danger. Demand evidence that independent unions, witnesses and competitors can survive a coordinated attack.
+
+## The request that came before the appointment
+
+Put the strongest charge to a different witness. A banker need never buy a single vote to help a movement into office. He can persuade a conservative politician that other employers will accept an alliance, arrange a private meeting and give each side a discreet way to test an offer. Even if most employers do nothing, a few can change which coalitions seem possible.
+
+On 19 November 1932 a petition to President Paul von Hindenburg urged him to put the leader of the largest nationalist group at the head of a presidential cabinet. The signatories listed in the published text include former central bank president Hjalmar Schacht, industrialist Fritz Thyssen and Cologne banker Kurt von Schröder. Here is direct evidence of advocacy before the appointment. The text gives no count of firms that declined to sign. In December someone else became chancellor, General Kurt von Schleicher. [6, 8]
+
+## Who asked for the meeting?
+
+Schröder later testified that Franz von Papen asked him in December to arrange contact with Hitler. The banker consulted businessmen and hosted the two men on 4 January 1933. In his account Papen suggested sharing leadership, Hitler outlined terms under which he would lead and both left room for further talks. The same testimony that shows a banker opening the door gives the initiative to a politician. [7]
+
+Otto Meissner of the president’s office remembered Hindenburg hesitating until Papen argued that conservative ministers could constrain Hitler. Both witnesses spoke after defeat and had reasons to shift responsibility. Their accounts make brokerage credible while leaving a decisive question open. Could Papen have offered the same assurances through another intermediary if Schröder had refused? [7, 8]
+
+## Why bargain with Hitler at all?
+
+Two studies examine how a mass movement acquired leverage. Doerr and colleagues use bank branches and company ties established before Germany’s 1931 banking crisis. Nazi votes rose more where the failing bank had greater reach, particularly in cities with a history of antisemitism. A financial system can help generate extremism through its breakdown even when nobody planned the result. [9]
+
+Satyanath, Voigtländer and Voth find faster Nazi recruitment in towns with denser networks of associations. The link disappeared in German states with more stable governments. A voluntary club can help dangerous ideas travel. Local membership figures still cannot tell us why Hindenburg signed. Recruitment, negotiation and appointment each need their own evidence. [10]
+
+A defensible libertarian position protects an employer’s right to advocate a coalition while denying any coalition the power to strip its opponents of equal protection. Its hardest test comes before the seizure of power. Can a dissident retain work, legal representation and a place to meet when the same small circle finances employers, newspapers and security? A promise of formal freedom rings hollow if every independent avenue is closed.

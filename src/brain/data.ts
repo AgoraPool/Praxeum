@@ -1,3 +1,7 @@
+import { welfareEvidence } from './welfareEvidence.ts'
+import { structureEvidence } from './structureEvidence.ts'
+import { regimesEvidence } from './regimesEvidence.ts'
+import { allocationEvidence } from './allocationEvidence.ts'
 import { careEvidence } from './careEvidence.ts'
 import { leviesEvidence } from './leviesEvidence.ts'
 import { cutsEvidence } from './cutsEvidence.ts'
@@ -167,6 +171,10 @@ export const evidence = [
   ...marketCaseEvidence,
   ...laborEvidence,
   ...ethicsEvidence,
+  ...welfareEvidence,
+  ...structureEvidence,
+  ...regimesEvidence,
+  ...allocationEvidence,
   ...careEvidence,
   ...leviesEvidence,
   ...cutsEvidence,

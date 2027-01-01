@@ -28,6 +28,16 @@ sources:
     year: "2015"
     url: "https://www.aeaweb.org/articles?id=10.1257/jep.29.1.3"
     note: "Check the regression outcome in the abstract. A top income share answers a different question from the stock of inherited property."
+  - author: "Adrian Adermon, Mikael Lindahl and Daniel Waldenström"
+    title: "Intergenerational Wealth Mobility and the Role of Inheritance: Evidence from Multiple Generations"
+    year: "2018"
+    url: "https://doi.org/10.1111/ecoj.12535"
+    note: "The published abstract reports rank correlations. Section 1 of the earlier IZA discussion paper 10126 explains how the Malmö families enter the data."
+  - author: "Sandra E. Black, Paul J. Devereux, Petter Lundborg and Kaveh Majlesi"
+    title: "Poor Little Rich Kids? The Role of Nature versus Nurture in Wealth and Other Economic Outcomes and Behaviours"
+    year: "2020"
+    url: "https://doi.org/10.1093/restud/rdz038"
+    note: "The abstract compares net wealth of Swedish adoptees with wealth of both sets of parents, before and after including bequests."
 ---
 
 Concentration in the United States rose even after researchers allowed for wealthy investors earning different returns. That is a real challenge to the claim that competition readily disperses fortunes. To infer a permanent hereditary class we also need to know how much income owners reinvest and whether their descendants keep their rank.
@@ -55,3 +65,17 @@ Smith, Zidar and Zwick tackle ownership. A dollar of interest implies fifty doll
 Acemoglu and Robinson challenge a universal law using political history and tests involving top income shares. Weak prediction of annual income shares cannot dispose of a theory about wealth transmitted over generations. Conversely a rising share at the top could coexist with complete turnover among families. A critic concerned with the political power of the wealthy may reasonably care about the concentration of the position even if its occupants change. [4]
 
 A libertarian defense should separate gains from innovation, barriers to entry and inherited coercive privileges. Link estates to descendants, track returns after consumption and division among heirs, then test whether opening protected markets reduces persistence. If fortunes remain entrenched without legal privilege, an account built solely on state favoritism fails. A separate ethical argument is needed to justify any particular remedy.
+
+## Follow a family through the distribution
+
+Imagine that every child of the richest tenth ends up in the second richest tenth. No family keeps its exact place at the top. Yet every child in that group finishes ahead of most peers. A socialist concerned with unequal starting positions has a substantial case even with complete turnover at the summit. The relevant comparison is what prospects children face depending on where their parents started.
+
+Adermon, Lindahl and Waldenström link up to four generations in Swedish data centered on a school cohort in Malmö. The correlation between a parent’s and a child’s position in the wealth ranking is about 0.3 to 0.4. For grandparents and grandchildren it is 0.1 to 0.2. A positive correlation means that higher placement in one generation tends to go with higher placement in the next. To estimate the chance of remaining in the richest tenth one would need to count transitions across that particular boundary. [5]
+
+The authors attribute at least half the parent–child correlation to gifts and bequests in their decomposition. Removing transfers from an accounting exercise leaves behavior unchanged. A tax reform could induce parents to pay tuition sooner, spend more themselves or pass control of a firm through another arrangement. The decomposition cannot predict the net change. [5]
+
+## How early does an advantage appear?
+
+Black and colleagues link Swedish adoptees to biological and adoptive parents. The adoptive environment matters substantially even before inheritance. Including bequests strengthens the association with adoptive parents. This weakens a story in which inherited aptitudes explain almost everything. Placement practices, differences between families who adopt and other families, and the many things that change together in a household limit the interpretation. The evidence cannot single out a mortgage guarantee, habits learned at home or access to professional contacts. [6]
+
+The evidence puts pressure on a defense of markets based on equal chances. A defense based on the right to give has to address a different conflict. When does assisting a child also give that child power to exclude others? Compare a gift used to build a new workshop with one used to acquire the only permit to operate. Both can preserve wealth rank. Only the second example gives the recipient a legal veto on entry.

@@ -70,6 +70,24 @@ A libertarian can acknowledge the benefits to the bus company and still ask why 
 
 Compare otherwise similar households given equal support, paid either to the caregiver or to the main earner. Follow control over savings, sleep and the ability to turn down requests. If the recipient makes no difference, the case for changing who gets paid weakens. If control changes sharply, a defense resting on a single shared family interest needs revision.
 
+### When a shift disappears, who was on call?
+
+A restaurant tells a cook to keep Saturday evening free. Her brother turns down a paid delivery so he can collect his niece. At four, the manager sees an empty reservation book and cancels the shift. The cook works zero hours. Her brother spends zero hours caring for the child. Even a careful diary of childcare time could miss the lost delivery.
+
+The social reproduction argument becomes sharper here. A manager can wait for better information about demand because other people commit their time before the orders arrive. Compare a contract with a fixed Saturday shift to one giving the manager the right to cancel at four. The difference tells us which risk the firm wants the family to carry. It still matters whether the cook received extra pay for accepting that risk and what she promised her brother.
+
+### Who filled the gap at short notice?
+
+Kristen Harknett, Daniel Schneider and Sigrid Luhr surveyed 3,653 US retail and food service workers with children aged zero to nine. Compare parents reporting both on-call shifts and last-minute changes with those reporting neither. In the fitted model the probability of a child being left alone was about 4% in the first group and 2% in the second. The corresponding figures for care by siblings were 21% and 16%. ([6](#unpaid-care-ref-6))
+
+The researchers adjusted for observable differences between workers. A parent with an older child willing to help may be especially likely to take an unpredictable job in the first place. The survey captured neither the price of care nor the value of the plans a relative abandoned. We cannot calculate the restaurant’s savings from these percentages. ([6](#unpaid-care-ref-6))
+
+### What changed when cancellations had a price?
+
+In 2017 Seattle began requiring two weeks’ notice and extra pay for certain changes at large retail and food service employers. Harknett, Schneider and Véronique Irwin compared hourly workers before and after the rule with workers at the same companies in other cities. By the second year, the share reporting last-minute changes without extra pay fell by an estimated 13 percentage points relative to the comparison cities. Reports of good or very good sleep rose by 11 points on the same basis. A Seattle-specific improvement in working conditions could affect the comparison. The sleep result concerns workers, leaving relatives’ sleep unmeasured. ([7](#unpaid-care-ref-7))
+
+A competing restaurant could guarantee minimum pay for a reserved evening and offer a separate list for workers who actively want extra shifts. Let workers decline without losing future offers. If the guarantee attracts staff and survives a slow season, it offers a voluntary way to price uncertainty. If every local employer penalizes refusal and only an enforceable common rule restores predictable time, the claim that workers can readily bargain away this burden has failed.
+
 ### Compare two studies
 
 Household accounts estimate the price of replacing services. Time diaries reveal how care differs from other work at home.
@@ -134,6 +152,24 @@ Libertarián může uznat veškerý prospěch dopravce a přesto se ptát, proč
 
 Porovnejme jinak podobné domácnosti se stejnou podporou, kterou dostane buď pečující osoba, nebo hlavní živitel. Sledujme, kdo rozhoduje o úsporách, kolik má kdo spánku a zda může odmítnout další požadavky. Pokud na příjemci nezáleží, argument pro změnu adresáta platby slábne. Pokud se rozhodování výrazně přesune, budeme muset přehodnotit obhajobu založenou na představě jediného společného zájmu rodiny.
 
+### Kdo držel pohotovost, když směna odpadla?
+
+Restaurace řekne kuchařce, aby si nechala volný sobotní večer. Její bratr odmítne placený rozvoz, aby mohl vyzvednout neteř. Ve čtyři se vedoucí podívá do prázdné knihy rezervací a směnu zruší. Kuchařka neodpracuje ani hodinu. Bratr nestráví hlídáním ani hodinu. I pečlivě vedený deník péče o dítě by mohl ztracený výdělek za rozvoz přehlédnout.
+
+Na tomto příkladu je dobře vidět, v čem spočívá námitka teorie sociální reprodukce. Vedoucí může počkat, až bude mít lepší představu o poptávce, protože jiní lidé si vyhradí čas ještě před příchodem objednávek. Porovnejte smlouvu s pevnou sobotní směnou a smlouvu, která vedoucímu dovoluje směnu ve čtyři zrušit. Rozdíl ukazuje, které riziko má podle firmy nést rodina. Stále záleží na tom, zda kuchařka za převzetí rizika dostala něco navíc a co slíbila bratrovi.
+
+### Kdo zaskočil na poslední chvíli?
+
+Kristen Harknettová, Daniel Schneider a Sigrid Luhrová vyhodnotili odpovědi 3 653 amerických rodičů zaměstnaných v maloobchodě a ve stravování. Každý měl alespoň jedno dítě ve věku do devíti let včetně. Porovnejme ty, kdo uváděli jak směny na zavolání, tak změny na poslední chvíli, s těmi, kdo nezažívali ani jedno. Podle modelu byla pravděpodobnost, že dítě zůstane samo, v první skupině přibližně 4 % a ve druhé 2 %. U hlídání sourozenci činily odpovídající odhady 21 % a 16 %. ([6](#unpaid-care-ref-6))
+
+Výzkumníci zohlednili pozorovatelné rozdíly mezi zaměstnanci. Práci s nepředvídatelnými směnami si ale může častěji zvolit už předem právě rodič, který má doma starší dítě ochotné pomoci. Šetření nezachytilo cenu hlídání ani hodnotu plánů, jichž se příbuzný vzdal. Z uvedených procent úsporu restaurace nespočítáme. ([6](#unpaid-care-ref-6))
+
+### Co se změnilo, když rušení směn začalo něco stát?
+
+Seattle v roce 2017 uložil velkým zaměstnavatelům v maloobchodě a ve stravování povinnost oznamovat směny dva týdny předem a některé změny kompenzovat příplatkem. Harknettová, Schneider a Véronique Irwinová porovnali vývoj před zavedením pravidla a po něm u hodinově placených zaměstnanců v Seattlu s vývojem u stejných firem v jiných městech. Podíl lidí, kteří uváděli změny na poslední chvíli bez příplatku, klesl do druhého roku oproti srovnávaným městům podle odhadu o 13 procentních bodů. Podíl lidí s dobrým či velmi dobrým spánkem se při stejném srovnání zvýšil o 11 bodů. Výsledek by mohlo ovlivnit i jiné zlepšení pracovních podmínek přímo v Seattlu. Studie zjišťovala, jak spí zaměstnanci. O spánku příbuzných nic nevíme. ([7](#unpaid-care-ref-7))
+
+Konkurenční restaurace by mohla zaručit minimální odměnu za vyhrazený večer a vést zvláštní seznam lidí, kteří o směny navíc sami stojí. Odmítnutím směny by nikdo nepřišel o budoucí nabídky. Pokud záruka přiláká personál a vydrží i slabou sezonu, lze nejistotu ocenit dobrovolnou dohodou. Jestliže však každý místní zaměstnavatel odmítnutí trestá a teprve vymahatelné společné pravidlo umožní lidem znovu plánovat čas, tvrzení, že se pracovníci této zátěže snadno zbaví vyjednáváním, neobstojí.
+
 ### Porovnat dvě studie
 
 Účty domácností odhadují cenu náhrady služeb. Časové deníky ukazují, čím se péče liší od ostatní práce doma.
@@ -191,6 +227,18 @@ Review of Income and Wealth 55(2), 205–225. Full article, section 4.2 and p. 2
 **5.** Jean Kimmel and Rachel Connelly (2007). [Mothers’ Time Choices: Caregiving, Leisure, Home Production, and Paid Work](<https://ideas.repec.org/a/uwp/jhriss/v42y2007i3p643-681.html>)
 
 Journal of Human Resources 42(3), 643–681. Abstract describing a joint model of four uses of time in US surveys from 2003 and 2004. / Journal of Human Resources 42(3), 643–681. Abstrakt popisuje společný model čtyř způsobů využití času podle amerických šetření z let 2003 a 2004.
+
+<a id="unpaid-care-ref-6"></a>
+
+**6.** Kristen Harknett, Daniel Schneider and Sigrid Luhr (2022). [Who Cares if Parents have Unpredictable Work Schedules?: The Association between Just-in-Time Work Schedules and Child Care Arrangements](<https://pmc.ncbi.nlm.nih.gov/articles/PMC10634609/>)
+
+Social Problems 69(1), 164–183. Author manuscript, Figure 1 and Tables 2–3. The 2022 issue followed online publication in 2020. / Social Problems 69(1), 164–183. Autorská verze, obrázek 1 a tabulky 2–3. Článek vyšel na internetu v roce 2020 a v časopise v čísle z roku 2022.
+
+<a id="unpaid-care-ref-7"></a>
+
+**7.** Kristen Harknett, Daniel Schneider and Véronique Irwin (2021). [Improving health and economic security by reducing work schedule uncertainty](<https://pmc.ncbi.nlm.nih.gov/articles/PMC8545454/>)
+
+Proceedings of the National Academy of Sciences 118(42), e2107828118. Full text, Data and Methods and Figures 1B and 2 on Seattle’s ordinance. / Proceedings of the National Academy of Sciences 118(42), e2107828118. Plný text, oddíl o datech a metodách a obrázky 1B a 2 k vyhlášce v Seattlu.
 
 [Contents · Obsah](#index)
 
@@ -1822,6 +1870,22 @@ Mises argues that prosperity expands savings, insurance and the capacity to dona
 
 Compare similar districts before and after a replacement service opens. Track unmet needs, lost paid hours, patient choice and repeat visits, including people refused membership. Stable care with less involuntary family work would weaken the cost-shifting account. A cheaper service that screens out the frailest would fail the very test its advocates need to pass.
 
+### Whose medical record would show the cost?
+
+The daughter who leaves her shop now helps her father out of the bath. She stops him from falling and spends the next month working through back pain. In a study of her father’s hospital use this could look like a success. Fraser’s criticism deserves a test that follows the person providing the care. A budget can balance for years if the cost appears as pain, broken sleep or a lost business in somebody else’s household. ([1](#austerity-health-ref-1))
+
+Japan’s 2006 long-term care insurance reform reduced coverage for older people at home with relatively low care needs. Atsushi Miyawaki and colleagues used repeated household surveys from 2001 to 2016. They compared changes for relatives living with and caring for people in the affected category with changes for those caring for people with greater needs whose home coverage was preserved. They matched caregivers on observed characteristics. ([8](#austerity-health-ref-8))
+
+Use of home help fell by an estimated 6.2 percentage points relative to the comparison group. The share of caregivers providing more than three hours a day rose by 7.4 points, with a wide 95% confidence interval from 0.2 to 14.5. The share reporting stiff shoulders, back pain or joint pain rose by 4.7 points. These surveys sampled households afresh. A shortage of nursing home beds could also change which families were still caring at home, particularly in the comparison group. ([8](#austerity-health-ref-8))
+
+### More helpers can mean less exhaustion
+
+Sarah Karlsberg Schaffer studied Scotland’s introduction of free personal care for older people. Using the British Household Panel Survey, she compared changes in Scotland with those elsewhere in Britain. She estimates that women became about six percentage points more likely to provide informal care. For both sexes, hours shifted away from the shortest and longest commitments toward the middle. Comparing trends assumes Scotland would otherwise have changed much like the rest of Britain. ([9](#austerity-health-ref-9))
+
+A professional who helps with bathing might make it possible for two siblings to share shopping and meals. More relatives would report helping even if the primary caregiver finally had a day off. This is one possible explanation. The Scottish estimates cannot tell us whether the English daughter would volunteer another hour if a visit returned. Adding a service in one country need not reverse the effects of withdrawing one elsewhere.
+
+A mutual insurer could pay for respite days out of its reserves and let a caregiver request them directly. Before counting a single pound saved, ask whether the caregiver can decline a task without leaving the patient unsafe. Compare missed visits, lifting injuries and days free of care among households with equally frail relatives, including those without a nearby daughter. A scheme that works only while she is available has made her its insurer of last resort.
+
 ### Compare two studies
 
 One study counts visits to emergency departments. The other counts emergency admissions to hospital. Many visits end without admission.
@@ -1881,6 +1945,22 @@ Seamer a kolegové zkoumali 132 anglických samospráv v letech 2005 až 2016. Z
 Podle Misese rostoucí blahobyt rozšiřuje možnosti spořit, pojistit se a přispívat na dobročinné účely. Svépomocný spolek by mohl předem zaručit domácí návštěvy a dát členům možnost vyměnit poskytovatele, který na ně opakovaně nedorazí. Nejtěžší je situace člověka, který potřebuje pomoc už při vzniku spolku. Dostupné pojistné bez příspěvku od někoho dalšího nepokryje téměř jistý vysoký výdaj. Kteří dárci se zavázali přispět a kdo slib dodrží, když poskytovatel selže? ([7](#austerity-health-ref-7))
 
 Porovnejme podobné oblasti před zavedením náhradní služby a po něm. Sledujme neuspokojené potřeby, ušlé hodiny placené práce, možnost volby i opakované návštěvy urgentního příjmu. Zahrňme také odmítnuté zájemce o členství. Pokud by péče zůstala zachována a rodinám ubylo práce, kterou dělají z donucení, tvrzení o přesunu nákladů by zesláblo. Levnější služba, která nejzranitelnější předem vyřadí, by právě v této zásadní zkoušce neobstála.
+
+### V čí zdravotní dokumentaci se náklad projeví?
+
+Dcera, která odchází dřív z obchodu, teď otci pomáhá z vany. Zachytí ho při pádu a další měsíc pracuje s bolavými zády. Ve studii otcových návštěv nemocnice by to mohlo vypadat jako úspěch. Námitku Nancy Fraserové prověříme lépe, když budeme sledovat i člověka, který péči poskytuje. Rozpočet může vycházet celé roky, pokud se náklady projeví jako bolest, přerušovaný spánek nebo ztráta živnosti v jiné domácnosti. ([1](#austerity-health-ref-1))
+
+Japonská reforma pojištění dlouhodobé péče z roku 2006 omezila úhradu služeb seniorům, kteří žili doma a potřebovali poměrně málo pomoci. Atsushi Miyawaki a jeho kolegové využili opakovaná šetření domácností z let 2001 až 2016. Sledovali příbuzné, kteří se seniory bydleli a pečovali o ně. Změny v dotčené skupině porovnali s vývojem u lidí pečujících o seniory s větší potřebou pomoci, jimž úhrada domácích služeb zůstala zachována. Do srovnání vybírali pečující s podobnými pozorovatelnými charakteristikami. ([8](#austerity-health-ref-8))
+
+Podíl lidí využívajících pečovatelskou službu doma oproti srovnávací skupině podle odhadu klesl o 6,2 procentního bodu. Podíl lidí pečujících déle než tři hodiny denně stoupl o 7,4 bodu. Odhad má široký 95% interval spolehlivosti od 0,2 do 14,5 bodu. Podíl pečujících se ztuhlými rameny, bolestí zad nebo kloubů vzrostl o 4,7 bodu. Při každém šetření se domácnosti vybíraly znovu. Také nedostatek lůžek v pobytových zařízeních mohl ovlivnit, které rodiny dál pečovaly doma, zejména ve srovnávací skupině. ([8](#austerity-health-ref-8))
+
+### Více pečujících může znamenat menší vyčerpání
+
+Sarah Karlsberg Schafferová zkoumala zavedení bezplatné osobní péče o seniory ve Skotsku. V panelovém šetření britských domácností porovnala změny ve Skotsku s vývojem v ostatních částech Británie. Podle jejího odhadu vzrostla u žen pravděpodobnost, že budou poskytovat neformální péči, přibližně o šest procentních bodů. U obou pohlaví se rozsah péče posunul od nejkratších a nejdelších časových závazků ke středu. Srovnání předpokládá, že by se bez reformy situace ve Skotsku vyvíjela podobně jako ve zbytku Británie. ([9](#austerity-health-ref-9))
+
+Když s koupáním pomůže profesionální pečovatel, mohou se třeba dva sourozenci podělit o nákupy a vaření. Pomoc by tak uvádělo více příbuzných, přestože člověk, který dosud nesl hlavní zátěž, by měl konečně den volna. Je to jedno z možných vysvětlení. Ze skotských odhadů nepoznáme, zda by dcera z anglického příkladu po obnovení návštěv dobrovolně pomáhala o hodinu déle. Přidání služby v jedné zemi nemusí mít přesně opačné účinky než její zrušení jinde.
+
+Vzájemná pojišťovna by mohla z rezerv hradit odlehčovací službu, o kterou by pečující mohl požádat sám. Než započítáme jedinou ušetřenou libru, zjistěme, zda může úkon odmítnout, aniž by tím člověka v péči ohrozil. U domácností se seniory v obdobném zdravotním stavu porovnejme vynechané návštěvy, úrazy při zvedání a dny volna od péče. Zahrňme i ty, které nemají nablízku dceru. Systém, který funguje jen díky její stálé dostupnosti, z ní udělal pojistku pro případ, že všechno ostatní selže.
 
 ### Porovnat dvě studie
 
@@ -1949,6 +2029,18 @@ The Lancet Public Health 6, pp. e641–e647. Summary and methods give the area-l
 **7.** Ludwig von Mises (1949). [Human Action, Chapter XXXV, §2. Poverty](<https://mises.org/online-book/human-action/chapter-xxxv-welfare-principle-versus-market-principle/2-poverty>)
 
 See the discussion of voluntary institutions, saving, insurance and the adequacy of charity around p. 838 in the online text. / V elektronickém vydání kolem s. 838 se autor věnuje dobrovolným organizacím, úsporám, pojištění a otázce, zda dobročinnost stačí.
+
+<a id="austerity-health-ref-8"></a>
+
+**8.** Atsushi Miyawaki, Yasuki Kobayashi, Haruko Noguchi, Taeko Watanabe, Hideto Takahashi and Nanako Tamiya (2020). [Effect of reduced formal care availability on formal/informal care patterns and caregiver health: a quasi-experimental study using the Japanese long-term care insurance reform](<https://pmc.ncbi.nlm.nih.gov/articles/PMC7291452/>)
+
+BMC Geriatrics 20, article 207. Full text, Figure 1 on care categories and Tables 2–3 on services, time and caregiver health. / BMC Geriatrics 20, článek 207. Plný text, obrázek 1 o kategoriích potřebné péče a tabulky 2–3 o službách, čase a zdraví pečujících.
+
+<a id="austerity-health-ref-9"></a>
+
+**9.** Sarah Karlsberg Schaffer (2015). [The Effect of Free Personal Care for the Elderly on Informal Caregiving](<https://ideas.repec.org/a/wly/hlthec/v24y2015is1p104-117.html>)
+
+Health Economics 24(S1), 104–117. Published abstract on the British Household Panel Survey and Scotland’s free personal care reform. / Health Economics 24(S1), 104–117. Abstrakt článku o panelovém šetření britských domácností a zavedení bezplatné osobní péče ve Skotsku.
 
 [Contents · Obsah](#index)
 

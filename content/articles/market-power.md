@@ -38,6 +38,16 @@ sources:
     year: 2006
     url: https://www.aeaweb.org/articles?id=10.1257/002205106776162681
     note: "Journal of Economic Literature 44(1), pp. 43–95. The abstract summarizes duration, breakdown and heterogeneous price effects across studies."
+  - author: "Orley C. Ashenfelter, Daniel S. Hosken and Matthew C. Weinberg"
+    title: "Efficiencies brewed: pricing and consolidation in the US beer industry"
+    year: "2015"
+    url: https://ideas.repec.org/a/bla/randje/v46y2015i2p328-361.html
+    note: "RAND Journal of Economics 46(2), pp. 328–361. The abstract compares predicted cost savings and increases in concentration across markets."
+  - author: "Nathan H. Miller and Matthew C. Weinberg"
+    title: "Understanding the Price Effects of the MillerCoors Joint Venture"
+    year: "2017"
+    url: https://ideas.repec.org/a/wly/emetrp/v85y2017i6p1763-1791.html
+    note: "Econometrica 85(6), pp. 1763–1791. The abstract distinguishes observed retail price movements from simulated prices under independent competition."
 ---
 
 A firm can lose money now to weaken a rival. For that strategy to pay, the firm must also keep customers paying extra long enough afterward. A cartel faces a different problem. Its members have to make the price cut unattractive to each other. [1, 2]
@@ -75,3 +85,23 @@ Urza and Rothbard are right to ask who will detect secret rebates, deter imports
 Levenstein and Suslow report an average duration around five years across studies. Many cartels break up in less than a year, others last five to ten years, and some survive decades. Detected cartels in existing legal systems are a selected sample. Their duration cannot estimate the prevalence or durability of undetected agreements in a stateless economy. Nor does duration measure the overcharge. [6]
 
 A serious comparison would measure prices, quality, entry and enforcement costs around changes in licensing, merger rules or enforcement, using comparable unaffected routes. Removing a protected franchise and prosecuting an ambiguous discount have different risks. The case for open entry is strongest where a removable barrier actually explains the bottleneck. A claim that entry always arrives in time needs much more evidence.
+
+## When losing a customer starts to pay
+
+Return to the ferry. A trip carries 50 passengers and each ticket brings in $5 above the cost of serving one more passenger. Raise the fare by $1 and ten passengers leave. The operator gains $40 on the remaining tickets and loses $50 on the lost trips. With the rival ferry separately owned, that is a bad deal.
+
+Now one company buys both ferries. Six of those ten passengers switch to the other boat, which has spare seats and the same $5 margin. The owner gains $30 there and loses $10 here. Raising just the first fare pays immediately. Both crews could keep working and both brands could keep advertising. Counting boats would miss the whole change in bargaining power.
+
+The socialist objection survives even if rivals keep breaking cartel promises. Owners who buy close substitutes can collect part of the gain from restricting choice. The practical question is how much they also save by combining operations and how much of that saving reaches customers.
+
+## Two ways to read the same beer prices
+
+Consider the MillerCoors joint venture. Where both brewers were strong, bringing them together would concentrate sales most. Elsewhere the big opportunity might be to supply stores more cheaply. Ashenfelter, Hosken and Weinberg use retail scanner data to compare markets with different predicted changes in costs and concentration. At the average predicted increase in concentration, their estimate implies a 2% price rise, holding other factors fixed. At the mean, the estimated efficiency gain offsets almost all of it. [7]
+
+But a price rise common to every market would vanish from a comparison of differences across places. Miller and Weinberg document abrupt retail price increases for both MillerCoors and its major rival Anheuser-Busch. They ask what each firm would charge if it set prices to maximize its own profits taking the other firm’s prices as given. Their simulations put post-deal prices 6–8% above that benchmark. Even that benchmark allows one firm to own both Miller and Coors. [8]
+
+## What would open entry have to deliver?
+
+These estimates share an episode and a coauthor. Adding their percentages would mix different comparisons. The second result makes softer rivalry plausible, though a mistaken model of demand or costs could also distort the benchmark. Parallel price increases alone establish no secret pact. [7, 8]
+
+A libertarian can defend a purchase made with the owners’ consent while acknowledging a real loss for passengers. Test the promise of entry at docks where outsiders can actually lease a berth. Follow fares, sailing frequency and waiting times through the first renewal of berth contracts. If rivals can enter cheaply yet the combined owner sustains higher fares without better service, an appeal to freedom of contract needs an independent moral defense.

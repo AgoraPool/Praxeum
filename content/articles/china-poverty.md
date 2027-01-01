@@ -48,6 +48,21 @@ sources:
     year: "2015"
     url: https://ideas.repec.org/a/aea/aejmac/v7y2015i4p1-32.html
     note: "American Economic Journal: Macroeconomics 7(4), 1–32. Abstract on Chinese medium and large enterprises, 1998–2007."
+  - author: "Lynette Ong"
+    title: "The Political Economy of Township Government Debt, Township Enterprises and Rural Financial Institutions in China"
+    year: "2006"
+    url: "https://doi.org/10.1017/S0305741006000208"
+    note: "The China Quarterly 186, pp. 377–400. Journal abstract on loan guarantees, fiscal obligations and the destination of enterprise revenue."
+  - author: "Go Yano and Maho Shiraishi"
+    title: "Efficiency of Chinese Township and Village Enterprises and Property Rights in the 1990s: Case Study of Wuxi"
+    year: "2004"
+    url: "https://doi.org/10.1057/palgrave.ces.8100037"
+    note: "Comparative Economic Studies 46, pp. 311–340. The published abstract explains the correction for equipment utilization and the timing of privatization."
+  - author: "Chun Chang, Brian P. McCall and Yijiang Wang"
+    title: "Incentive contracting versus ownership reforms: evidence from China's township and village enterprises"
+    year: "2003"
+    url: "https://ideas.repec.org/a/eee/jcecon/v31y2003i3p414-428.html"
+    note: "Journal of Comparative Economics 31(3), pp. 414–428. RePEc labels its abstract as borrowed from another version. Compare the two accounting returns."
 ---
 
 Greater freedom for farm households was central to early gains. Later trade, industrial competition, infrastructure and targeted aid had different roles. China’s experience gives strong reasons to take incentives seriously and weak grounds for declaring any whole system the winner.
@@ -81,3 +96,21 @@ Aghion and coauthors studied medium and large Chinese enterprises over 1998–20
 ## A test that both sides could lose
 
 Compare similar villages gaining household contracts at different dates, distinguish places already served by all-weather roads and follow consumption among families initially near the bottom. Check whether early adopters were improving faster already. Strong gains only where both reforms and roads were present would favor complementarity. Equal gains without the roads would weaken that particular public investment argument. Neither pattern by itself tells us whether a cooperative could have built the road more cheaply. China’s reforms reveal the value of changing particular rights and incentives inside a state-led economy. They leave the performance of anarcho-capitalism unobserved.
+
+## Who owned the workshop next door?
+
+Suppose the family that kept twenty kilos now has a daughter looking for winter work. A workshop making pumps has a buyer but needs credit for a lathe. The township guarantees the loan, exercises control over the workshop and takes some of its earnings to pay for a school. A socialist can accept every detail of the harvest example and still ask whether a collective institution made the daughter’s first factory job possible.
+
+Lynette Ong describes how township authorities guaranteed loans that local financial institutions would otherwise have withheld. Collective firms financed public goods and sent profits and taxes to the same authorities. Loan defaults left substantial local debts. On this account a lender needed someone powerful enough to stand behind the workshop. The arrangement also made residents answer for bets they might have declined if asked individually. [9]
+
+## Two ways to judge the same lathe
+
+Go Yano and Maho Shiraishi compare technical efficiency across enterprise types in Wuxi shortly before large-scale privatization began in 1998. They allow for how much machinery firms actually put to work. Their results cast doubt on an influential diagnosis that vaguely defined property rights had become incompatible with efficient production. Managers could have substantial room to respond to buyers even when several parties shared control. [10]
+
+Chun Chang, Brian McCall and Yijiang Wang follow 80 rural enterprises over ten years. First came contracts tying managers’ rewards to performance. Later, firms could change who controlled decisions and received income. Managerial incentives alone showed a positive but statistically uncertain improvement. Under clearer rights the authors report significantly better financial performance than under community ownership with those incentives. Their measures include returns on assets and equity. [11]
+
+Both findings could hold. Imagine the lathe still makes parts for ten pumps a day after a sale. The firm stops paying for the school and reports a higher profit. The family now faces school fees. Alternatively, new management could discover a better buyer and raise wages while the school keeps every payment. Only the second example clearly improves the daughter’s position. The timing of sales might itself reflect the arrival of those buyers.
+
+## Who could refuse the guarantee?
+
+A libertarian can defend a jointly owned workshop that members choose to finance. The harder question is whether rival workshops could borrow on comparable terms without political sponsorship. Compare communities before and after independent lenders enter, including failed firms. Record loan losses, school fees and earnings of families initially below the poverty line. If collective firms keep creating better jobs on equal credit terms while covering their own defaults, advocates of compulsory privatization lose a central argument. If an outsider can offer the same security yet cannot obtain a loan, the success of the favored shop is weak evidence for its ownership form.

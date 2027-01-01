@@ -8,37 +8,39 @@ App links work with Praxeum running locally on port 3000. · Odkazy do aplikace 
 
 [Debate guide · Průvodce debatou](http://localhost:3000/#claims)
 
+[Counterarguments · Protiargumenty](http://localhost:3000/#claims/review)
+
 [Capitalism in history · Dějiny kapitalismu](http://localhost:3000/#claims/history)
 
 [Who pays? · Kdo platí?](http://localhost:3000/#claims/costs)
 
 [Care work · Péče](http://localhost:3000/#claims/care) · [Forced labor · Nucená práce](http://localhost:3000/#claims/forced-labor) · [Austerity · Škrty](http://localhost:3000/#claims/austerity)
 
-- 01 · [Profit is theft from workers / Zisk je krádež na pracujících](#case-marx-value)
+- 01 · [A fair wage can still leave workers exploited / I za férovou mzdu může být pracovník vykořisťován](#case-marx-value)
 - 02 · [Wage labor requires dispossession / Námezdní práce se neobejde bez vyvlastnění](#case-marx-history)
-- 03 · [Automation must drive profits to collapse / Automatizace musí vést ke zhroucení zisků](#case-marx-crisis)
+- 03 · [Automation can undermine profitability / Automatizace může snižovat ziskovost](#case-marx-crisis)
 - 04 · [Civil war left Lenin no choice / Občanská válka nedala Leninovi na výběr](#case-lenin-retreat)
 - 05 · [Only Stalin’s plan could defeat Hitler / Hitlera mohl porazit jen Stalinův plán](#case-stalin-industry)
 - 06 · [A bad harvest explains the Soviet famine / Sovětský hladomor vysvětluje neúroda](#case-grain-famine)
-- 07 · [Soviet history tells us nothing about real socialism / Sovětské dějiny o skutečném socialismu nic neříkají](#case-real-socialism)
+- 07 · [State ownership alone falls short of socialism / Samotné státní vlastnictví k socialismu nestačí](#case-real-socialism)
 - 08 · [Cuba’s health record vindicates socialism / Zdravotní výsledky Kuby potvrzují úspěch socialismu](#case-cuba-health)
-- 09 · [The embargo explains all of Cuba’s hardship / Za všechny potíže Kuby může embargo](#case-cuba-embargo)
+- 09 · [The embargo can distort Cuba’s entire economy / Embargo může narušit celé kubánské hospodářství](#case-cuba-embargo)
 - 10 · [Natural disasters caused China’s great famine / Čínský hladomor způsobily přírodní katastrofy](#case-mao-leap)
-- 11 · [Planning lifted China out of poverty / Čínu vyvedlo z chudoby plánování](#case-china-poverty)
+- 11 · [Public institutions helped China escape poverty / Veřejné instituce pomohly Číně z chudoby](#case-china-poverty)
 - 12 · [A planning board can copy market prices / Plánovací úřad může napodobit tržní ceny](#case-lange-prices)
-- 13 · [Worker councils solved the ownership problem / Dělnické rady vyřešily problém vlastnictví](#case-tito-enterprises)
-- 14 · [The Prague Spring solved calculation / Pražské jaro vyřešilo kalkulaci](#case-prague-reform)
-- 15 · [Cybersyn solved the calculation problem / Cybersyn vyřešil problém kalkulace](#case-cybersyn)
-- 16 · [Walmart proves a planned economy works / Walmart dokazuje funkčnost plánované ekonomiky](#case-walmart)
-- 17 · [Every contract needs a sovereign / Každá smlouva potřebuje svrchovaného vládce](#case-merchant-law)
-- 18 · [Ujamaa was voluntary cooperation / Udžamá byla dobrovolná spolupráce](#case-ujamaa-villages)
-- 19 · [Innovation depends on the state / Inovace závisejí na státu](#case-science-funding)
-- 20 · [Without the state, gangs always rule / Bez státu vždy vládnou gangy](#case-warlords)
+- 13 · [Workers can govern firms without outside owners / Pracovníci mohou řídit podniky bez vnějších vlastníků](#case-tito-enterprises)
+- 14 · [The Prague Spring offered a route to market socialism / Pražské jaro otevřelo cestu k tržnímu socialismu](#case-prague-reform)
+- 15 · [Cybersyn showed how planning could use local knowledge / Cybersyn ukázal, jak při plánování využít místní znalosti](#case-cybersyn)
+- 16 · [Walmart shows that planning can work at scale / Walmart ukazuje, že plánování může fungovat ve velkém](#case-walmart)
+- 17 · [Trade between strangers needs credible enforcement / Obchod mezi cizími lidmi vyžaduje věrohodné vymáhání dohod](#case-merchant-law)
+- 18 · [Ujamaa made shared services easier to provide / Udžamá usnadnila poskytování společných služeb](#case-ujamaa-villages)
+- 19 · [Public research fills gaps left by profit incentives / Veřejný výzkum vyplňuje mezery, které zanechává motiv zisku](#case-science-funding)
+- 20 · [Private protection can turn into territorial rule / Soukromá ochrana může přerůst v územní nadvládu](#case-warlords)
 - 21 · [Private charity cannot protect the poor / Soukromá dobročinnost nedokáže ochránit chudé](#case-safety-net)
-- 22 · [Sweden proves worker control works at scale / Švédsko prokázalo úspěch zaměstnanecké kontroly ve velkém](#case-swedish-funds)
-- 23 · [Competition inevitably ends in monopoly / Konkurence nevyhnutelně končí monopolem](#case-market-power)
-- 24 · [Raising the wage floor costs no jobs / Zvýšení minimální mzdy nestojí žádná místa](#case-wage-floor)
-- 25 · [Cash benefits never discourage work / Peněžní dávky nikdy nesnižují motivaci pracovat](#case-income-security)
+- 22 · [Worker funds can shift power in large companies / Zaměstnanecké fondy mohou změnit poměr sil ve velkých firmách](#case-swedish-funds)
+- 23 · [Competition can create lasting market power / Konkurence může vést k trvalé tržní síle](#case-market-power)
+- 24 · [A minimum wage can raise employment / Minimální mzda může zvýšit zaměstnanost](#case-wage-floor)
+- 25 · [Cash benefits can help workers find better jobs / Peněžní dávky mohou lidem pomoci najít lepší práci](#case-income-security)
 - 26 · [Britain’s industrial revolution depended on slavery / Britská průmyslová revoluce závisela na otroctví](#case-atlantic-slavery)
 - 27 · [The Congo shows what happens when firms control force / Kongo ukazuje následky soukromé kontroly nad ozbrojenou mocí](#case-congo-concessions)
 - 28 · [Britain destroyed Indian industry to sell its own cloth / Británie zničila indický průmysl, aby prodala vlastní látky](#case-india-industry)
@@ -46,8 +48,8 @@ App links work with Praxeum running locally on port 3000. · Odkazy do aplikace 
 - 30 · [Only regulation got children out of factories / Teprve regulace dostala děti z továren](#case-factory-childhood)
 - 31 · [Laissez-faire let Ireland starve while food left its ports / Laissez-faire nechalo Irsko hladovět při vývozu potravin](#case-irish-famine)
 - 32 · [Market prices rationed food away from starving Bengalis / Tržní ceny připravily hladovějící Bengálce o jídlo](#case-bengal-famine)
-- 33 · [Big business put Hitler in power / Velký kapitál dostal Hitlera k moci](#case-business-hitler)
-- 34 · [US corporations drove Cold War coups / Americké korporace stály za převraty studené války](#case-capital-coups)
+- 33 · [Business leaders helped open Hitler’s path to office / Podnikatelé pomohli Hitlerovi do kancléřského úřadu](#case-business-hitler)
+- 34 · [US firms helped shape covert intervention / Americké firmy ovlivňovaly tajné zásahy](#case-capital-coups)
 - 35 · [Housing markets reproduced racial inequality / Trhy s bydlením reprodukovaly rasovou nerovnost](#case-redlining)
 - 36 · [The Great Depression exposed a crisis of overproduction / Velká hospodářská krize odhalila krizi z nadvýroby](#case-depression-slump)
 - 37 · [Selling mortgages rewarded reckless lending / Prodej hypoték odměňoval nezodpovědné úvěrování](#case-mortgage-crisis)
@@ -55,7 +57,7 @@ App links work with Praxeum running locally on port 3000. · Odkazy do aplikace 
 - 39 · [Shock privatization cost lives in Russia / Šoková privatizace v Rusku stála lidské životy](#case-russian-privatization)
 - 40 · [Rich countries live off the South’s underpaid labor / Bohaté země žijí z nedostatečně placené práce Jihu](#case-unequal-exchange)
 - 41 · [Capitalism created the poverty it claims to have cured / Kapitalismus vytvořil chudobu, jejíž odstranění si připisuje](#case-poverty-counts)
-- 42 · [When returns beat growth, dynasties take over / Když výnosy předčí růst, převládnou majetkové dynastie](#case-wealth-dynasties)
+- 42 · [High returns can entrench inherited advantage / Vysoké výnosy mohou upevnit zděděnou výhodu](#case-wealth-dynasties)
 - 43 · [Capitalism cannot grow within the carbon budget / Kapitalismus nemůže růst v mezích uhlíkového rozpočtu](#case-carbon-growth)
 - 44 · [Employers depend on care they never pay for / Zaměstnavatelé závisejí na péči, za kterou neplatí](#case-unpaid-care)
 - 45 · [The price of raising children falls on mothers / Cenu za výchovu dětí platí matky](#case-care-penalty)
@@ -73,7 +75,7 @@ App links work with Praxeum running locally on port 3000. · Odkazy do aplikace 
 
 <a id="case-marx-value"></a>
 
-## 01 · Profit is theft from workers
+## 01 · A fair wage can still leave workers exploited
 
 *Marx’s theory · Karl Marx · 1867*
 
@@ -91,7 +93,7 @@ A buyer can pay the full value of labor power and still obtain a surplus in Marx
 
 **How close were Chinese prices to labor values?** · The authors report average cross-sectional deviations of 17–18% between direct and market prices. In a separate comparison over time they find that relative direct prices explain about 70% of variation in relative market prices. Production prices computed using Marxian or Sraffian methods show smaller deviations. A statistical fit is compatible with several cost mechanisms. The percentages describe different comparisons and cannot be added or interpreted as labor’s rightful share of sales. The link gives the published abstract.
 
-### Zisk je krádež na pracujících
+### I za férovou mzdu může být pracovník vykořisťován
 
 *Marxova teorie · Karl Marx · 1867*
 
@@ -116,6 +118,8 @@ Han Cheng and Minqi Li (2020). [Do Labor Values Explain Chinese Prices? Evidence
 Cheng and Li, Review of Radical Political Economics 52(1), pp. 115–136. Abstract on Chinese input-output tables covering 1990–2012. / Cheng a Li, Review of Radical Political Economics 52(1), s. 115–136. Abstrakt o čínských tabulkách vstupů a výstupů za období 1990 až 2012. · [Evidence · Doklady](http://localhost:3000/#archive/marx-chinese-sectors)
 
 [Debate · Debata](http://localhost:3000/#claims/marx-value) · [Full reading · Celý rozbor](http://localhost:3000/#read/marx-value)
+
+[Can workers leave wage labor together? · Mohou se zaměstnanci osamostatnit všichni najednou?](http://localhost:3000/#claims/review/marx-value)
 
 <a id="case-marx-history"></a>
 
@@ -163,9 +167,11 @@ Public Law 103-150, 107 Stat. 1512–1514. Recital concerning 1,800,000 acres, s
 
 [Debate · Debata](http://localhost:3000/#claims/marx-history) · [Full reading · Celý rozbor](http://localhost:3000/#read/marx-history)
 
+[Can a crop failure undo land reform? · Může neúroda zvrátit pozemkovou reformu?](http://localhost:3000/#claims/review/marx-history)
+
 <a id="case-marx-crisis"></a>
 
-## 03 · Automation must drive profits to collapse
+## 03 · Automation can undermine profitability
 
 *Marx’s theory · Karl Marx · 1894*
 
@@ -183,7 +189,7 @@ A fall in profitability is possible, including after an innovation that cuts cos
 
 **Did the US profit rate trend downward?** · The authors examine the time-series properties of the profit rate and explicitly model countertendencies. They report evidence suggesting nonstationarity and weak evidence for a long-run decline. Weak trend evidence is compatible with substantial uncertainty over the direction of long-run change. The abstract reports no date of collapse or universal result across countries, technologies and wage arrangements.
 
-### Automatizace musí vést ke zhroucení zisků
+### Automatizace může snižovat ziskovost
 
 *Marxova teorie · Karl Marx · 1894*
 
@@ -208,6 +214,8 @@ Deepankar Basu and Panayiotis T. Manolakos (2013). [Is There a Tendency for the 
 Basu and Manolakos, Review of Radical Political Economics 45(1), pp. 76–95. Published abstract, US general profit rate from 1948 through 2007. / Basu a Manolakos, Review of Radical Political Economics 45(1), s. 76–95. Abstrakt článku o všeobecné míře zisku v USA v letech 1948 až 2007. · [Evidence · Doklady](http://localhost:3000/#archive/marx-profit-trend)
 
 [Debate · Debata](http://localhost:3000/#claims/marx-crisis) · [Full reading · Celý rozbor](http://localhost:3000/#read/marx-crisis)
+
+[Can a recovery fit Marx’s theory of crisis? · Zapadá oživení do Marxovy teorie krizí?](http://localhost:3000/#claims/review/marx-crisis)
 
 <a id="case-lenin-retreat"></a>
 
@@ -255,6 +263,8 @@ Journal of Economic History 71(3), authors’ manuscript, Table 6, Soviet interw
 
 [Debate · Debata](http://localhost:3000/#claims/lenin-retreat) · [Full reading · Celý rozbor](http://localhost:3000/#read/lenin-retreat)
 
+[Could markets feed the poorest factory workers? · Dokázaly trhy uživit nejchudší dělníky?](http://localhost:3000/#claims/review/lenin-retreat)
+
 <a id="case-stalin-industry"></a>
 
 ## 05 · Only Stalin’s plan could defeat Hitler
@@ -300,6 +310,8 @@ Mark Harrison (2005). [The USSR and Total War: Why Didn’t the Soviet Economy C
 A World at Total War, author’s manuscript, Table 4, tank column, national production rows. / A World at Total War, autorská verze, tabulka 4, sloupec tanků a řádky celostátní výroby. · [Evidence · Doklady](http://localhost:3000/#archive/tank-production)
 
 [Debate · Debata](http://localhost:3000/#claims/stalin-industry) · [Full reading · Celý rozbor](http://localhost:3000/#read/stalin-industry)
+
+[Who would have paid for spare wartime capacity? · Kdo by zaplatil záložní kapacity pro případ války?](http://localhost:3000/#claims/review/stalin-industry)
 
 <a id="case-grain-famine"></a>
 
@@ -347,9 +359,11 @@ Pyrih, Documents and Materials, HREC translation, nos. 50 and 54, pp. 40–41 an
 
 [Debate · Debata](http://localhost:3000/#claims/grain-famine) · [Full reading · Celý rozbor](http://localhost:3000/#read/grain-famine)
 
+[Who got grain when transport was at risk? · Kdo dostal obilí, když hrozilo ochromení dopravy?](http://localhost:3000/#claims/review/grain-famine)
+
 <a id="case-real-socialism"></a>
 
-## 07 · Soviet history tells us nothing about real socialism
+## 07 · State ownership alone falls short of socialism
 
 *Soviet history · Pannekoek & Trotsky · 1936*
 
@@ -367,7 +381,7 @@ The Soviet economy is a case of state ownership and administrative planning. If 
 
 **Two classes of property under Stalin** · After the decrees of 4 June 1947 the average sentence for theft of socialist property rose from 3.2 to 8.7 years. For personal property it rose from 1.3 to 6.2 years. These are average sentences imposed. Changes in prosecutions can change which cases enter the average. The figures do not measure time served or worker control.
 
-### Sovětské dějiny o skutečném socialismu nic neříkají
+### Samotné státní vlastnictví k socialismu nestačí
 
 *Sovětské dějiny · Pannekoek a Trockij · 1936*
 
@@ -392,6 +406,8 @@ Yoram Gorlizki (2016). [Theft under Stalin: a property rights analysis](<https:/
 Accepted manuscript, p. 21, note 75. January 1946–June 1947 versus July 1947–December 1952. / Přijatý rukopis, s. 21, poznámka 75. Leden 1946 až červen 1947 oproti červenci 1947 až prosinci 1952. · [Evidence · Doklady](http://localhost:3000/#archive/evidence-real-socialism)
 
 [Debate · Debata](http://localhost:3000/#claims/real-socialism) · [Full reading · Celý rozbor](http://localhost:3000/#read/real-socialism)
+
+[Who speaks for workers outside the factory? · Kdo zastupuje pracovníky mimo podnik?](http://localhost:3000/#claims/review/real-socialism)
 
 <a id="case-cuba-health"></a>
 
@@ -439,9 +455,11 @@ BMC Primary Care 24, 10. Figure 1 and Table 2, Cárdenas and Santiago, 2012–14
 
 [Debate · Debata](http://localhost:3000/#claims/cuba-health) · [Full reading · Celý rozbor](http://localhost:3000/#read/cuba-health)
 
+[What protection does universal care buy? · Před čím chrání všeobecná zdravotní péče?](http://localhost:3000/#claims/review/cuba-health)
+
 <a id="case-cuba-embargo"></a>
 
-## 09 · The embargo explains all of Cuba’s hardship
+## 09 · The embargo can distort Cuba’s entire economy
 
 *Cuba & China · Cuba · US sanctions*
 
@@ -459,7 +477,7 @@ US restrictions made trade harder and more expensive. Cuban rules also limited w
 
 **Two trade barriers in one Cuban import model** · Average US exports to Cuba in the selected sectors were $312.8 million. The model projects $797.1 million after US restrictions are removed and $886.2 million with lower Cuban import barriers too. These are simulated trade flows including tourism effects. Substitution for other suppliers and spending by visitors complicate inference about Cuban household incomes.
 
-### Za všechny potíže Kuby může embargo
+### Embargo může narušit celé kubánské hospodářství
 
 *Kuba a Čína · Kuba · sankce USA*
 
@@ -484,6 +502,8 @@ United States International Trade Commission (2016). [Overview of Cuban Imports 
 USITC publication 4597, chapter 8, tables 8.3 and 8.5. Nine agricultural sectors, 2010–13 baseline. / Publikace USITC 4597, kapitola 8, tabulky 8.3 a 8.5. Devět zemědělských odvětví, výchozí období 2010 až 2013. · [Evidence · Doklady](http://localhost:3000/#archive/evidence-cuba-embargo)
 
 [Debate · Debata](http://localhost:3000/#claims/cuba-embargo) · [Full reading · Celý rozbor](http://localhost:3000/#read/cuba-embargo)
+
+[Did isolation help create Cuba’s controls? · Přispěla izolace Kuby k zavedení regulací?](http://localhost:3000/#claims/review/cuba-embargo)
 
 <a id="case-mao-leap"></a>
 
@@ -531,9 +551,11 @@ Review of Economic Studies 82(4), 1568–1611. Abstract on rural mortality and o
 
 [Debate · Debata](http://localhost:3000/#claims/mao-leap) · [Full reading · Celý rozbor](http://localhost:3000/#read/mao-leap)
 
+[Could local officials soften a disastrous plan? · Mohli místní úředníci zmírnit následky zhoubného plánu?](http://localhost:3000/#claims/review/mao-leap)
+
 <a id="case-china-poverty"></a>
 
-## 11 · Planning lifted China out of poverty
+## 11 · Public institutions helped China escape poverty
 
 *Cuba & China · Deng Xiaoping · China*
 
@@ -551,7 +573,7 @@ Greater freedom for farm households was central to early gains. Later trade, ind
 
 **Farm contracts and early agricultural growth in China** · Lin attributes about half of agricultural output growth in this period to decollectivization. Changes in procurement prices also stimulated output through the use of inputs. This is an estimate for one sector in an early reform period. It cannot divide the subsequent national decline in poverty between markets and government.
 
-### Čínu vyvedlo z chudoby plánování
+### Veřejné instituce pomohly Číně z chudoby
 
 *Kuba a Čína · Teng Siao-pching · Čína*
 
@@ -576,6 +598,8 @@ Justin Yifu Lin (1992). [Rural Reforms and Agricultural Growth in China](<https:
 American Economic Review 82(1), 34–51. Abstract on provincial panel data and agricultural output growth in 1978–84. / American Economic Review 82(1), 34–51. Abstrakt o panelových datech za provincie a růstu zemědělské produkce v letech 1978 až 1984. · [Evidence · Doklady](http://localhost:3000/#archive/evidence-china-poverty)
 
 [Debate · Debata](http://localhost:3000/#claims/china-poverty) · [Full reading · Celý rozbor](http://localhost:3000/#read/china-poverty)
+
+[Did collective firms help rural China prosper? · Pomohly kolektivní podniky čínskému venkovu k prosperitě?](http://localhost:3000/#claims/review/china-poverty)
 
 <a id="case-lange-prices"></a>
 
@@ -623,9 +647,11 @@ Gillen and colleagues, Economic Theory 71, pp. 1033–1084. Abstract on continuo
 
 [Debate · Debata](http://localhost:3000/#claims/lange-prices) · [Full reading · Celý rozbor](http://localhost:3000/#read/lange-prices)
 
+[Would a deposit make planners tell the truth? · Přiměla by záloha plánovače k pravdivým hlášením?](http://localhost:3000/#claims/review/lange-prices)
+
 <a id="case-tito-enterprises"></a>
 
-## 13 · Worker councils solved the ownership problem
+## 13 · Workers can govern firms without outside owners
 
 *Planning · Tito & Kardelj · Yugoslavia*
 
@@ -643,7 +669,7 @@ Yugoslav firms could use market prices and workers could influence real decision
 
 **Did Yugoslav firms cut jobs when their products fetched more?** · A model with management, workers and public authorities suggests firms cared about both wages and jobs. A direct test found no statistically significant employment response to output price changes, challenging the prediction of falling employment as prices rose. A noisy estimate is compatible with several responses. The firms operated under social ownership and political constraints that a voluntary cooperative need not share.
 
-### Dělnické rady vyřešily problém vlastnictví
+### Pracovníci mohou řídit podniky bez vnějších vlastníků
 
 *Plánování · Tito a Kardelj · Jugoslávie*
 
@@ -669,9 +695,11 @@ Review of Economics and Statistics 76(4), pp. 728–741, abstract on enterprise 
 
 [Debate · Debata](http://localhost:3000/#claims/tito-enterprises) · [Full reading · Celý rozbor](http://localhost:3000/#read/tito-enterprises)
 
+[Can worker control insure jobs? · Může samospráva zaměstnanců ochránit pracovní místa?](http://localhost:3000/#claims/review/tito-enterprises)
+
 <a id="case-prague-reform"></a>
 
-## 14 · The Prague Spring solved calculation
+## 14 · The Prague Spring offered a route to market socialism
 
 *Planning · Ota Šik · Prague, 1968*
 
@@ -689,7 +717,7 @@ The Prague Spring offered a serious answer to the problem of local knowledge. It
 
 **Fixed prices during Šik’s reform** · Nikodym reports that 87% of retail prices and over 94% of wholesale prices remained fixed. Enterprises could choose among several pricing regimes. The shares describe the reach of a rule. They measure neither the value of goods sold at these prices nor the performance of a fully implemented reform.
 
-### Pražské jaro vyřešilo kalkulaci
+### Pražské jaro otevřelo cestu k tržnímu socialismu
 
 *Plánování · Ota Šik · Praha 1968*
 
@@ -715,9 +743,11 @@ Page 47, paragraph ending at footnote 36 / Strana 47, odstavec s odkazem na pozn
 
 [Debate · Debata](http://localhost:3000/#claims/prague-reform) · [Full reading · Celý rozbor](http://localhost:3000/#read/prague-reform)
 
+[Could Czech councils stand up to ministries? · Dokázaly se podnikové rady postavit ministerstvům?](http://localhost:3000/#claims/review/prague-reform)
+
 <a id="case-cybersyn"></a>
 
-## 15 · Cybersyn solved the calculation problem
+## 15 · Cybersyn showed how planning could use local knowledge
 
 *Planning · Allende & Beer · Chile*
 
@@ -735,7 +765,7 @@ Cybersyn showed how a public network could mobilize dispersed knowledge. Its use
 
 **Project Cybersyn: Chile’s Radical Experiment in Cybernetic Socialism** · The government used telex reports to help direct scarce materials during a strike. Medina describes the network’s practical use and the political changes surrounding it. Emergency logistics demonstrate coordination under pressure. The episode offers no controlled comparison of long-run capital allocation, and the network was one component of the larger proposal.
 
-### Cybersyn vyřešil problém kalkulace
+### Cybersyn ukázal, jak při plánování využít místní znalosti
 
 *Plánování · Allende a Beer · Chile*
 
@@ -761,9 +791,11 @@ MIT Press Reader, “Allende’s Last Year,” on the October 1972 strike and th
 
 [Debate · Debata](http://localhost:3000/#claims/cybersyn) · [Full reading · Celý rozbor](http://localhost:3000/#read/cybersyn)
 
+[Could residents choose what to build? · Mohli by obyvatelé rozhodovat, co se postaví?](http://localhost:3000/#claims/review/cybersyn)
+
 <a id="case-walmart"></a>
 
-## 16 · Walmart proves a planned economy works
+## 16 · Walmart shows that planning can work at scale
 
 *Planning · Walmart · United States*
 
@@ -781,7 +813,7 @@ Walmart demonstrates that large organizations can coordinate many activities int
 
 **Who moves the merchandise at Walmart?** · Walmart reports using 164 US distribution facilities. Its own trucks transport much of its merchandise while contracted common carriers move most of its perishable groceries. This filing documents a mix of internal direction and contracting. It does not show that any given corporate boundary is optimal or that a national plan would succeed or fail.
 
-### Walmart dokazuje funkčnost plánované ekonomiky
+### Walmart ukazuje, že plánování může fungovat ve velkém
 
 *Plánování · Walmart · USA*
 
@@ -807,9 +839,11 @@ Form 10-K for the fiscal year ended January 31, 2025, Item 1, Walmart U.S. Segme
 
 [Debate · Debata](http://localhost:3000/#claims/walmart) · [Full reading · Celý rozbor](http://localhost:3000/#read/walmart)
 
+[Can a head office invest well without internal bids? · Umí ústředí dobře investovat bez vnitřní dražby?](http://localhost:3000/#claims/review/walmart)
+
 <a id="case-merchant-law"></a>
 
-## 17 · Every contract needs a sovereign
+## 17 · Trade between strangers needs credible enforcement
 
 *State power · Hobbes · The Champagne fairs*
 
@@ -827,7 +861,7 @@ A seller can keep a promise because default would cost more in future business t
 
 **Two uses of public force at the Champagne fairs** · By the 1260s fair wardens could fine and imprison. In 1297 French royal officials seized Flemish goods. Some merchants then faced exclusion for debts they could no longer pay. These were different authorities at different dates. The documents rule out a purely private history of the fairs. They cannot establish that a monopoly was indispensable.
 
-### Každá smlouva potřebuje svrchovaného vládce
+### Obchod mezi cizími lidmi vyžaduje věrohodné vymáhání dohod
 
 *Státní moc · Hobbes · Trhy v Champagne*
 
@@ -853,9 +887,11 @@ Pages 133–134 on wardens and p. 139 on Lagny, 2 January 1297 / Strany 133–13
 
 [Debate · Debata](http://localhost:3000/#claims/merchant-law) · [Full reading · Celý rozbor](http://localhost:3000/#read/merchant-law)
 
+[Can repeat customers steer private justice? · Mohou stálí klienti ovlivnit rozhodčí řízení?](http://localhost:3000/#claims/review/merchant-law)
+
 <a id="case-ujamaa-villages"></a>
 
-## 18 · Ujamaa was voluntary cooperation
+## 18 · Ujamaa made shared services easier to provide
 
 *State power · Julius Nyerere · Tanzania*
 
@@ -873,7 +909,7 @@ Tanzanian villagers could and did organize common projects. The state also force
 
 **From resettlement to land claims in Tanzania** · Greco dates the forced phase to 1973–75. By the 1980s village assemblies in Tanga were pursuing claims on plantation land. Her Tanga research included 123 interviews and 50 archival documents. The fieldwork traces institutions over time. It cannot establish the national income effect of relocation or validate every claim made by a village.
 
-### Udžamá byla dobrovolná spolupráce
+### Udžamá usnadnila poskytování společných služeb
 
 *Státní moc · Julius Nyerere · Tanzanie*
 
@@ -899,9 +935,11 @@ Accepted manuscript, opening chronology and section on collective land claims in
 
 [Debate · Debata](http://localhost:3000/#claims/ujamaa-villages) · [Full reading · Celý rozbor](http://localhost:3000/#read/ujamaa-villages)
 
+[Did forced resettlement leave a legacy of cooperation? · Vedlo nucené přesídlení k trvalejší spolupráci?](http://localhost:3000/#claims/review/ujamaa-villages)
+
 <a id="case-science-funding"></a>
 
-## 19 · Innovation depends on the state
+## 19 · Public research fills gaps left by profit incentives
 
 *State power · Public research · US patents*
 
@@ -919,7 +957,7 @@ US research grants appear to generate additional private patents. That is eviden
 
 **Public R&D Investments and Private-sector Patenting: Evidence from NIH Funding Rules** · A $10 million increase in NIH funding is estimated to generate a net 2.7 additional private patents in biotechnology and pharmaceuticals. An estimate of downstream inventions as measured by patents in a particular system. Patent value, alternative uses of funds and health effects are separate outcomes.
 
-### Inovace závisejí na státu
+### Veřejný výzkum vyplňuje mezery, které zanechává motiv zisku
 
 *Státní moc · Veřejný výzkum · Patenty v USA*
 
@@ -945,9 +983,11 @@ Review of Economic Studies 86(1), 117–152. Abstract, research-area variation f
 
 [Debate · Debata](http://localhost:3000/#claims/science-funding) · [Full reading · Celý rozbor](http://localhost:3000/#read/science-funding)
 
+[Whose illnesses attract research funding? · Na čí nemoci se najdou peníze na výzkum?](http://localhost:3000/#claims/review/science-funding)
+
 <a id="case-warlords"></a>
 
-## 20 · Without the state, gangs always rule
+## 20 · Private protection can turn into territorial rule
 
 *State power · Private security · Medellín*
 
@@ -965,7 +1005,7 @@ Predation is a genuine danger for stateless security. Yet in parts of Medellín,
 
 **Why do gangs settle local disputes?** · A border change moved some blocks closer to state security services. Over time, gangs governed more in those blocks, especially where drug revenues were at stake. Interviewed leaders described maintaining order as a way to protect those revenues. A service can benefit residents and help an armed group protect its rents. The comparison concerns gangs operating alongside a state and leaves the behavior of competing contractual patrols open.
 
-### Bez státu vždy vládnou gangy
+### Soukromá ochrana může přerůst v územní nadvládu
 
 *Státní moc · Soukromá bezpečnost · Medellín*
 
@@ -990,6 +1030,8 @@ Christopher Blattman, Gustavo Duncan, Benjamin Lessing and Santiago Tobón (2025
 Gang Rule, Review of Economic Studies 92(3), pp. 1497–1531. Abstract on the change in administrative borders in Medellín. / Gang Rule, Review of Economic Studies 92(3), s. (přezkum ekonomických studií 92(3), s.) 1497–1531. Abstrakt ke změně administrativních hranic v Medellínu. · [Evidence · Doklady](http://localhost:3000/#archive/medellin-governance)
 
 [Debate · Debata](http://localhost:3000/#claims/warlords) · [Full reading · Celý rozbor](http://localhost:3000/#read/warlords)
+
+[Can competing police firms serve the same landlords? · Mohou si bezpečnostní firmy konkurovat ve službách stejných pronajímatelů?](http://localhost:3000/#claims/review/warlords)
 
 <a id="case-safety-net"></a>
 
@@ -1037,9 +1079,11 @@ Faith-based charity and crowd-out during the Great Depression. Journal of Public
 
 [Debate · Debata](http://localhost:3000/#claims/safety-net) · [Full reading · Celý rozbor](http://localhost:3000/#read/safety-net)
 
+[Can a donor silence a striker? · Může dárce umlčet stávkujícího?](http://localhost:3000/#claims/review/safety-net)
+
 <a id="case-swedish-funds"></a>
 
-## 22 · Sweden proves worker control works at scale
+## 22 · Worker funds can shift power in large companies
 
 *Work & income · Rudolf Meidner · Sweden*
 
@@ -1057,7 +1101,7 @@ Sweden shows that high taxes, social insurance and profitable firms can coexist.
 
 **What Sweden’s five funds owned** · Together the funds held 2.6% of Stockholm’s stock exchange value. Engineering accounted for 35% of their listed portfolio against 28% for the exchange. The chart compares portfolio weights. A 35% weight in engineering tells us nothing directly about the funds’ voting share at an engineering firm.
 
-### Švédsko prokázalo úspěch zaměstnanecké kontroly ve velkém
+### Zaměstnanecké fondy mohou změnit poměr sil ve velkých firmách
 
 *Práce a příjmy · Rudolf Meidner · Švédsko*
 
@@ -1083,9 +1127,11 @@ Page 1024 and table 2, 31 December 1991 / Strana 1024 a tabulka 2, 31. prosince 
 
 [Debate · Debata](http://localhost:3000/#claims/swedish-funds) · [Full reading · Celý rozbor](http://localhost:3000/#read/swedish-funds)
 
+[Can a minority fund win without a vote? · Může menšinový fond prosadit svou bez hlasování?](http://localhost:3000/#claims/review/swedish-funds)
+
 <a id="case-market-power"></a>
 
-## 23 · Competition inevitably ends in monopoly
+## 23 · Competition can create lasting market power
 
 *Work & income · Market power · Cartels*
 
@@ -1103,7 +1149,7 @@ A price war is costly. Recouping that cost takes durable barriers to entry. Cart
 
 **What Determines Cartel Success?** · Across studies the average duration was about five years. Many agreements failed in under a year. Others survived five to ten years, and some for decades. Survival among studied cartels leaves undetected agreements out. Neither the size of an overcharge nor the effect of removing legal barriers follows from duration alone.
 
-### Konkurence nevyhnutelně končí monopolem
+### Konkurence může vést k trvalé tržní síle
 
 *Práce a příjmy · Tržní síla · Kartely*
 
@@ -1129,9 +1175,11 @@ Journal of Economic Literature 44(1), pp. 43–95. Abstract on duration and brea
 
 [Debate · Debata](http://localhost:3000/#claims/market-power) · [Full reading · Celý rozbor](http://localhost:3000/#read/market-power)
 
+[When does buying a rival make price hikes pay? · Kdy se po koupi konkurenta vyplatí zdražit?](http://localhost:3000/#claims/review/market-power)
+
 <a id="case-wage-floor"></a>
 
-## 24 · Raising the wage floor costs no jobs
+## 24 · A minimum wage can raise employment
 
 *Work & income · Minimum wages · US states*
 
@@ -1149,7 +1197,7 @@ The small average change after 138 increases challenges a prediction of large, u
 
 **The Effect of Minimum Wages on Low-Wage Jobs** · For 138 US state minimum wage increases over 1979–2016, jobs near or above the new floor roughly offset the shortfall below it. Total low-wage employment changed little on average over the following five years. Some tradable sectors showed losses. A count of jobs cannot track every worker who lost a position, changed hours or missed a chance to enter.
 
-### Zvýšení minimální mzdy nestojí žádná místa
+### Minimální mzda může zvýšit zaměstnanost
 
 *Práce a příjmy · Minimální mzdy · Státy USA*
 
@@ -1175,9 +1223,11 @@ Quarterly Journal of Economics 134(3), pp. 1405–1454. Abstract and estimates b
 
 [Debate · Debata](http://localhost:3000/#claims/wage-floor) · [Full reading · Celý rozbor](http://localhost:3000/#read/wage-floor)
 
+[Can a minimum wage help fill vacancies? · Může minimální mzda pomoci obsadit volná místa?](http://localhost:3000/#claims/review/wage-floor)
+
 <a id="case-income-security"></a>
 
-## 25 · Cash benefits never discourage work
+## 25 · Cash benefits can help workers find better jobs
 
 *Work & income · Cash transfers · Work incentives*
 
@@ -1195,7 +1245,7 @@ A transfer that covers bus fare can make a job feasible. A benefit withdrawn in 
 
 **Debunking the Stereotype of the Lazy Welfare Recipient: Evidence from Cash Transfer Programs** · The authors found no systematic evidence that cash transfers discouraged work across the programs studied. Specific eligibility thresholds can still deter extra hours. The results need not extend to other benefit schedules, public budgets or permanent programs.
 
-### Peněžní dávky nikdy nesnižují motivaci pracovat
+### Peněžní dávky mohou lidem pomoci najít lepší práci
 
 *Práce a příjmy · Peněžní dávky · Motivace k práci*
 
@@ -1220,6 +1270,8 @@ Abhijit V. Banerjee, Rema Hanna, Gabriel E. Kreindler and Benjamin A. Olken (201
 World Bank Research Observer 32(2), pp. 155–184. Abstract, reanalysis of seven randomized government transfer programs in six developing countries. / Světová banka Research Observer 32(2), s. 155–184. Abstrakt, reanalýza sedmi randomizovaných vládních transferových programů v šesti rozvojových zemích. · [Evidence · Doklady](http://localhost:3000/#archive/transfer-work)
 
 [Debate · Debata](http://localhost:3000/#claims/income-security) · [Full reading · Celý rozbor](http://localhost:3000/#read/income-security)
+
+[Does the power to refuse a job help other workers? · Pomáhá možnost odmítnout práci i ostatním?](http://localhost:3000/#claims/review/income-security)
 
 <a id="case-atlantic-slavery"></a>
 
@@ -1279,6 +1331,8 @@ Journal of Economic History 60(1), 2000, pp. 123–144, abstract. / Journal of E
 
 [Debate · Debata](http://localhost:3000/#claims/atlantic-slavery) · [Full reading · Celý rozbor](http://localhost:3000/#read/atlantic-slavery)
 
+[How quickly could free labor have supplied cotton? · Jak rychle mohli bavlnu dodat svobodní pracovníci?](http://localhost:3000/#claims/review/atlantic-slavery)
+
 <a id="case-congo-concessions"></a>
 
 ## 27 · The Congo shows what happens when firms control force
@@ -1336,6 +1390,8 @@ Robert Harms (1975). [The end of red rubber: a reassessment](<https://doi.org/10
 Journal of African History 16(1), 1975, pp. 73–88, published extract. / Journal of African History 16(1), 1975, s. 73–88, zveřejněný výňatek. · [Evidence · Doklady](http://localhost:3000/#archive/contrast-congo-concessions)
 
 [Debate · Debata](http://localhost:3000/#claims/congo-concessions) · [Full reading · Celý rozbor](http://localhost:3000/#read/congo-concessions)
+
+[Did buyers reward violence in the Congo? · Odměňovali odběratelé násilí v Kongu?](http://localhost:3000/#claims/review/congo-concessions)
 
 <a id="case-india-industry"></a>
 
@@ -1395,6 +1451,8 @@ Economic History Review 62(2), 2009, pp. 279–305, abstract. / Economic History
 
 [Debate · Debata](http://localhost:3000/#claims/india-industry) · [Full reading · Celý rozbor](http://localhost:3000/#read/india-industry)
 
+[Could colonial buyers dictate prices to weavers? · Mohli koloniální odběratelé diktovat tkalcům ceny?](http://localhost:3000/#claims/review/india-industry)
+
 <a id="case-industrial-wages"></a>
 
 ## 29 · Industrial growth left workers behind for decades
@@ -1452,6 +1510,8 @@ Nicholas Crafts (2022). [Slow real wage growth during the Industrial Revolution:
 Oxford Economic Papers 74(1), 2022, pp. 1–13. Abstract on consumption earnings and product wages. / Oxford Economic Papers 74(1), 2022, s. 1–13. Abstrakt o kupní síle výdělků a mzdách přepočtených cenami produkce. · [Evidence · Doklady](http://localhost:3000/#archive/contrast-industrial-wages)
 
 [Debate · Debata](http://localhost:3000/#claims/industrial-wages) · [Full reading · Celý rozbor](http://localhost:3000/#read/industrial-wages)
+
+[Did landlords capture industrial wage gains? · Připadlo zvýšení průmyslových mezd majitelům domů?](http://localhost:3000/#claims/review/industrial-wages)
 
 <a id="case-factory-childhood"></a>
 
@@ -1511,6 +1571,8 @@ Business History Review 66(4), 1992, pp. 723–770. Abstract on US fruit and veg
 
 [Debate · Debata](http://localhost:3000/#claims/factory-childhood) · [Full reading · Celý rozbor](http://localhost:3000/#read/factory-childhood)
 
+[Did cheap child labor keep adult wages low? · Držela levná dětská práce mzdy dospělých nízko?](http://localhost:3000/#claims/review/factory-childhood)
+
 <a id="case-irish-famine"></a>
 
 ## 31 · Laissez-faire let Ireland starve while food left its ports
@@ -1568,6 +1630,8 @@ Cormac Ó Gráda and Kevin H. O’Rourke (1997). [Migration as disaster relief: 
 European Review of Economic History 1(1), 1997, pp. 3–25. Abstract on cross-county migration and mortality. / European Review of Economic History 1(1), 1997, s. 3–25. Abstrakt o srovnání migrace a úmrtnosti mezi hrabstvími. · [Evidence · Doklady](http://localhost:3000/#archive/contrast-irish-famine)
 
 [Debate · Debata](http://localhost:3000/#claims/irish-famine) · [Full reading · Celý rozbor](http://localhost:3000/#read/irish-famine)
+
+[Did hunger help landlords take over farms? · Usnadnil hlad statkářům získávání půdy?](http://localhost:3000/#claims/review/irish-famine)
 
 <a id="case-bengal-famine"></a>
 
@@ -1627,9 +1691,11 @@ Geophysical Research Letters 46(4), 2019, pp. 2075–2083. Abstract in the DOAJ 
 
 [Debate · Debata](http://localhost:3000/#claims/bengal-famine) · [Full reading · Celý rozbor](http://localhost:3000/#read/bengal-famine)
 
+[Did wartime priorities divert rice from villages? · Odčerpaly válečné priority rýži z vesnic?](http://localhost:3000/#claims/review/bengal-famine)
+
 <a id="case-business-hitler"></a>
 
-## 33 · Big business put Hitler in power
+## 33 · Business leaders helped open Hitler’s path to office
 
 *Capitalism in history · Germany · 1933*
 
@@ -1651,7 +1717,7 @@ Share prices measure expected gains from political ties. Radio coverage offers a
 
 **What changed when the broadcasts changed?** · Where listeners could receive pro-government news under Weimar, Nazi popularity rose more slowly. When broadcasts switched sides after Hitler’s appointment, the electoral effect reversed. This tests persuasion through a particular medium. It cannot apportion responsibility for the appointment among donors, voters and political elites.
 
-### Velký kapitál dostal Hitlera k moci
+### Podnikatelé pomohli Hitlerovi do kancléřského úřadu
 
 *Dějiny kapitalismu · Německo · 1933*
 
@@ -1685,9 +1751,11 @@ Quarterly Journal of Economics 130 (2015), pp. 1885–1939, abstract on radio ac
 
 [Debate · Debata](http://localhost:3000/#claims/business-hitler) · [Full reading · Celý rozbor](http://localhost:3000/#read/business-hitler)
 
+[Who gave Hitler access to conservative leaders? · Kdo Hitlerovi otevřel dveře k vůdcům konzervativců?](http://localhost:3000/#claims/review/business-hitler)
+
 <a id="case-capital-coups"></a>
 
-## 34 · US corporations drove Cold War coups
+## 34 · US firms helped shape covert intervention
 
 *Capitalism in history · Guatemala & Chile · CIA*
 
@@ -1709,7 +1777,7 @@ Compare what investors expected at secret decisions with which suppliers actuall
 
 **Who won the orders after intervention?** · After CIA interventions affected countries imported more US goods, particularly where US producers had a comparative disadvantage. Exports to America showed no similar increase. Government purchasing helps explain the pattern. Evidence of preferential trade after intervention leaves open why a specific government was targeted.
 
-### Americké korporace stály za převraty studené války
+### Americké firmy ovlivňovaly tajné zásahy
 
 *Dějiny kapitalismu · Guatemala a Chile · CIA*
 
@@ -1742,6 +1810,8 @@ Daniel Berger, William Easterly, Nathan Nunn and Shanker Satyanath (2013). [Comm
 American Economic Review 103 (2013), pp. 863–896, abstract on bilateral trade and procurement. / American Economic Review 103 (2013), s. 863–896, abstrakt o bilaterálním obchodu a zakázkách. · [Evidence · Doklady](http://localhost:3000/#archive/contrast-capital-coups)
 
 [Debate · Debata](http://localhost:3000/#claims/capital-coups) · [Full reading · Celý rozbor](http://localhost:3000/#read/capital-coups)
+
+[How did firms influence covert intervention? · Jak firmy ovlivňovaly tajné zásahy?](http://localhost:3000/#claims/review/capital-coups)
 
 <a id="case-redlining"></a>
 
@@ -1801,6 +1871,8 @@ AEJ: Economic Policy 13 (2021), pp. 355–392, abstract on boundaries and city s
 
 [Debate · Debata](http://localhost:3000/#claims/redlining) · [Full reading · Celý rozbor](http://localhost:3000/#read/redlining)
 
+[Can wider access to mortgages deepen inequality? · Může snazší přístup k hypotékám prohloubit nerovnost?](http://localhost:3000/#claims/review/redlining)
+
 <a id="case-depression-slump"></a>
 
 ## 36 · The Great Depression exposed a crisis of overproduction
@@ -1858,6 +1930,8 @@ Gary Richardson and William Troost (2009). [Monetary Intervention Mitigated Bank
 Journal of Political Economy 117(6), 2009, pp. 1031–1073. Abstract comparing the two Federal Reserve districts in Mississippi during the 1930 panic. / Journal of Political Economy 117(6), 2009, s. 1031–1073. Abstrakt srovnávající dva obvody Fedu v Mississippi během paniky v roce 1930. · [Evidence · Doklady](http://localhost:3000/#archive/contrast-depression-slump)
 
 [Debate · Debata](http://localhost:3000/#claims/depression-slump) · [Full reading · Celý rozbor](http://localhost:3000/#read/depression-slump)
+
+[Could installment debt spread the Depression? · Mohly nákupy na splátky prohloubit velkou hospodářskou krizi?](http://localhost:3000/#claims/review/depression-slump)
 
 <a id="case-mortgage-crisis"></a>
 
@@ -1917,6 +1991,8 @@ Journal of Monetary Economics 63, 2014, pp. 1–18. Abstract on the origins of c
 
 [Debate · Debata](http://localhost:3000/#claims/mortgage-crisis) · [Full reading · Celý rozbor](http://localhost:3000/#read/mortgage-crisis)
 
+[Who hid the second mortgage? · Kdo zatajil druhou hypotéku?](http://localhost:3000/#claims/review/mortgage-crisis)
+
 <a id="case-chile-reforms"></a>
 
 ## 38 · Chile’s market reforms relied on dictatorship
@@ -1974,6 +2050,8 @@ Edwar E. Escalante (2022). [The Influence of Pinochet on the Chilean Miracle](<h
 Latin American Research Review 57(4), 2022, pp. 831–847. “Results analysis” and the expansion of the donor pool and pretreatment period. / Latin American Research Review 57(4), 2022, s. 831–847. Oddíl „Results analysis“ a rozšíření souboru srovnávacích zemí i výchozího období. · [Evidence · Doklady](http://localhost:3000/#archive/contrast-chile-reforms)
 
 [Debate · Debata](http://localhost:3000/#claims/chile-reforms) · [Full reading · Celý rozbor](http://localhost:3000/#read/chile-reforms)
+
+[Did repression decide who gained from reform? · Určily represe, kdo na reformě vydělal?](http://localhost:3000/#claims/review/chile-reforms)
 
 <a id="case-russian-privatization"></a>
 
@@ -2033,6 +2111,8 @@ American Economic Journal: Applied Economics 5(2), 2013, pp. 232–260. Figure 2
 
 [Debate · Debata](http://localhost:3000/#claims/russian-privatization) · [Full reading · Celý rozbor](http://localhost:3000/#read/russian-privatization)
 
+[Was alcohol part of the cost of privatization? · Bylo pití alkoholu součástí ceny za privatizaci?](http://localhost:3000/#claims/review/russian-privatization)
+
 <a id="case-unequal-exchange"></a>
 
 ## 40 · Rich countries live off the South’s underpaid labor
@@ -2090,6 +2170,8 @@ David Atkin, Amit K. Khandelwal and Adam Osman (2017). [Exporting and Firm Perfo
 Quarterly Journal of Economics 132(2), 2017, pp. 551–615, abstract and standardized rug test. / Quarterly Journal of Economics 132(2), 2017, s. 551–615, abstrakt a zkouška s jednotným zadáním pro výrobu koberce. · [Evidence · Doklady](http://localhost:3000/#archive/contrast-unequal-exchange)
 
 [Debate · Debata](http://localhost:3000/#claims/unequal-exchange) · [Full reading · Celý rozbor](http://localhost:3000/#read/unequal-exchange)
+
+[Can exporters gain while workers lose bargaining power? · Mohou vývozci vydělat, i když pracovníci ztratí vyjednávací sílu?](http://localhost:3000/#claims/review/unequal-exchange)
 
 <a id="case-poverty-counts"></a>
 
@@ -2149,9 +2231,11 @@ Quarterly Journal of Economics 125(4), 2010, pp. 1577–1625, abstract. / Quarte
 
 [Debate · Debata](http://localhost:3000/#claims/poverty-counts) · [Full reading · Celý rozbor](http://localhost:3000/#read/poverty-counts)
 
+[What does an income poverty line miss? · Co nezachytí příjmová hranice chudoby?](http://localhost:3000/#claims/review/poverty-counts)
+
 <a id="case-wealth-dynasties"></a>
 
-## 42 · When returns beat growth, dynasties take over
+## 42 · High returns can entrench inherited advantage
 
 *Capitalism in history · Piketty · Inheritance*
 
@@ -2173,7 +2257,7 @@ National balance sheets measure total wealth relative to income. Tax records hel
 
 **Who owned US wealth in 2016?** · Allowing for different investment yields, the authors estimate that the US top 1% share rose 6.6 percentage points to 33.7%. The share of the top 0.1% reached 15.7%. The groups overlap. Turning taxable flows into property values requires estimates of yields. The shares do not track which heirs retained their rank.
 
-### Když výnosy předčí růst, převládnou majetkové dynastie
+### Vysoké výnosy mohou upevnit zděděnou výhodu
 
 *Dějiny kapitalismu · Piketty · Dědictví*
 
@@ -2206,6 +2290,8 @@ Matthew Smith, Owen Zidar and Eric Zwick (2023). [Top Wealth in America: New Est
 Quarterly Journal of Economics 138 (2023), pp. 515–573, abstract on estimates for 1989–2016. / Quarterly Journal of Economics 138 (2023), s. 515–573, abstrakt k odhadům pro roky 1989–2016. · [Evidence · Doklady](http://localhost:3000/#archive/contrast-wealth-dynasties)
 
 [Debate · Debata](http://localhost:3000/#claims/wealth-dynasties) · [Full reading · Celý rozbor](http://localhost:3000/#read/wealth-dynasties)
+
+[Can wealth persist even as the richest families change? · Dědí se majetková výhoda i při obměně nejbohatších rodin?](http://localhost:3000/#claims/review/wealth-dynasties)
 
 <a id="case-carbon-growth"></a>
 
@@ -2265,6 +2351,8 @@ The Lancet Planetary Health 7(9), 2023, pp. e759–e769. Abstract, methods and f
 
 [Debate · Debata](http://localhost:3000/#claims/carbon-growth) · [Full reading · Celý rozbor](http://localhost:3000/#read/carbon-growth)
 
+[Who gets to emit when carbon is scarce? · Komu připadnou emise při omezeném uhlíkovém rozpočtu?](http://localhost:3000/#claims/review/carbon-growth)
+
 <a id="case-unpaid-care"></a>
 
 ## 44 · Employers depend on care they never pay for
@@ -2322,6 +2410,8 @@ Jean Kimmel and Rachel Connelly (2007). [Mothers’ Time Choices: Caregiving, Le
 Journal of Human Resources 42(3), 2007, pp. 643–681. Abstract on US time surveys in 2003 and 2004. / Journal of Human Resources 42(3), 2007, s. 643–681. Abstrakt o amerických šetřeních využití času z let 2003 a 2004. · [Evidence · Doklady](http://localhost:3000/#archive/contrast-unpaid-care)
 
 [Debate · Debata](http://localhost:3000/#claims/unpaid-care) · [Full reading · Celý rozbor](http://localhost:3000/#read/unpaid-care)
+
+[Who is on call when a shift changes? · Kdo drží pohotovost, když se změní směna?](http://localhost:3000/#claims/review/unpaid-care)
 
 <a id="case-care-penalty"></a>
 
@@ -2381,6 +2471,8 @@ Journal of Human Resources 32(3), 1997, pp. 463–480. Abstract on the UK Family
 
 [Debate · Debata](http://localhost:3000/#claims/care-penalty) · [Full reading · Celý rozbor](http://localhost:3000/#read/care-penalty)
 
+[What happens to the caregiver after a separation? · Co po rozchodu čeká toho, kdo pečoval?](http://localhost:3000/#claims/review/care-penalty)
+
 <a id="case-care-services"></a>
 
 ## 46 · Public child care can free women from dependence
@@ -2438,6 +2530,8 @@ Michael Baker, Jonathan Gruber and Kevin Milligan (2008). [Universal Child Care,
 Journal of Political Economy 116(4), 2008, pp. 709–745. Abstract on maternal labor supply and child outcomes. / Journal of Political Economy 116(4), 2008, s. 709–745. Abstrakt o nabídce práce matek a výsledcích dětí. · [Evidence · Doklady](http://localhost:3000/#archive/contrast-care-services)
 
 [Debate · Debata](http://localhost:3000/#claims/care-services) · [Full reading · Celý rozbor](http://localhost:3000/#read/care-services)
+
+[Can a nursery place make it easier to quit? · Může místo ve školce usnadnit odchod z práce?](http://localhost:3000/#claims/review/care-services)
 
 <a id="case-czech-leave"></a>
 
@@ -2497,6 +2591,8 @@ Journal of Population Economics 37 (2024), article 36, abstract and sections 4.2
 
 [Debate · Debata](http://localhost:3000/#claims/czech-leave) · [Full reading · Celý rozbor](http://localhost:3000/#read/czech-leave)
 
+[Would job protection change the cost of longer leave? · Změnila by ochrana místa náklady delší rodičovské?](http://localhost:3000/#claims/review/czech-leave)
+
 <a id="case-hut-tax"></a>
 
 ## 48 · Colonial taxes manufactured a labor market
@@ -2554,6 +2650,8 @@ John Lonsdale and Bruce Berman (1979). [Coping with the Contradictions: The Deve
 Journal of African History 20(4), 1979, pp. 497 and 501–502. / Journal of African History 20(4), 1979, s. 497 a 501–502. · [Evidence · Doklady](http://localhost:3000/#archive/contrast-hut-tax)
 
 [Debate · Debata](http://localhost:3000/#claims/hut-tax) · [Full reading · Celý rozbor](http://localhost:3000/#read/hut-tax)
+
+[Who profited as the tax deadline approached? · Kdo vydělal na blížící se splatnosti daně?](http://localhost:3000/#claims/review/hut-tax)
 
 <a id="case-labor-tax"></a>
 
@@ -2613,6 +2711,8 @@ American Economic Journal: Applied Economics 1(2), 2009, pp. 176–215, abstract
 
 [Debate · Debata](http://localhost:3000/#claims/labor-tax) · [Full reading · Celý rozbor](http://localhost:3000/#read/labor-tax)
 
+[Did tenants pay twice for a road? · Platili nájemci za cestu dvakrát?](http://localhost:3000/#claims/review/labor-tax)
+
 <a id="case-java-sugar"></a>
 
 ## 50 · Dutch sugar profits rested on forced cultivation
@@ -2670,6 +2770,8 @@ Melissa Dell and Benjamin A. Olken (2020). [The Development Effects of the Extra
 Review of Economic Studies 87(1), 2020, pp. 164–203, abstract on factory sites and village boundaries. / Review of Economic Studies 87(1), 2020, s. 164–203, abstrakt ke stanovištím cukrovarů a hranicím zásobovacích oblastí. · [Evidence · Doklady](http://localhost:3000/#archive/contrast-java-sugar)
 
 [Debate · Debata](http://localhost:3000/#claims/java-sugar) · [Full reading · Celý rozbor](http://localhost:3000/#read/java-sugar)
+
+[Did sugar mills drain investment from nearby districts? · Odlákaly cukrovary investice z okolních okresů?](http://localhost:3000/#claims/review/java-sugar)
 
 <a id="case-andean-mita"></a>
 
@@ -2729,6 +2831,8 @@ Hispanic American Historical Review 97 (2017), pp. 193–222, abstract on Potos�
 
 [Debate · Debata](http://localhost:3000/#claims/andean-mita) · [Full reading · Celý rozbor](http://localhost:3000/#read/andean-mita)
 
+[Did selling ore help finance forced labor? · Pomáhal prodej rudy financovat nucenou práci?](http://localhost:3000/#claims/review/andean-mita)
+
 <a id="case-convict-leasing"></a>
 
 ## 52 · Prison leasing restored control over Black labor
@@ -2786,6 +2890,8 @@ Christopher Muller and Daniel Schrage (2021). [The Political Economy of Incarcer
 American Journal of Sociology 127 (2021), Figure 2, Georgia, 1910–1925. / American Journal of Sociology 127 (2021), obrázek 2, Georgie, 1910–1925. · [Evidence · Doklady](http://localhost:3000/#archive/contrast-convict-leasing)
 
 [Debate · Debata](http://localhost:3000/#claims/convict-leasing) · [Full reading · Celý rozbor](http://localhost:3000/#read/convict-leasing)
+
+[Could paying a fine buy control of a worker? · Šlo si zaplacením pokuty koupit moc nad pracovníkem?](http://localhost:3000/#claims/review/convict-leasing)
 
 <a id="case-austerity-slump"></a>
 
@@ -2845,6 +2951,8 @@ Journal of International Economics 96, supplement 1, 2015, pp. S19–S42. Abstra
 
 [Debate · Debata](http://localhost:3000/#claims/austerity-slump) · [Full reading · Celý rozbor](http://localhost:3000/#read/austerity-slump)
 
+[Can every country export its way out of cuts? · Mohou všechny země překonat dopady škrtů vývozem?](http://localhost:3000/#claims/review/austerity-slump)
+
 <a id="case-austerity-inequality"></a>
 
 ## 54 · Austerity disciplines workers by weakening their alternatives
@@ -2902,6 +3010,8 @@ Jaejoon Woo, Elva Bova, Tidiane Kinda and Y. Sophia Zhang (2017). [Distributiona
 IMF Economic Review 65(2), 2017, pp. 273–307. Abstract on a panel of 17 OECD countries and selected cases. / IMF Economic Review 65(2), 2017, s. 273–307. Abstrakt o panelu 17 zemí OECD a vybraných případech. · [Evidence · Doklady](http://localhost:3000/#archive/contrast-austerity-inequality)
 
 [Debate · Debata](http://localhost:3000/#claims/austerity-inequality) · [Full reading · Celý rozbor](http://localhost:3000/#read/austerity-inequality)
+
+[What jobs do workers accept after benefits fall? · Jakou práci lidé přijímají po snížení dávek?](http://localhost:3000/#claims/review/austerity-inequality)
 
 <a id="case-austerity-health"></a>
 
@@ -2961,6 +3071,8 @@ BMJ Open 9, 2019, e024577. Methods and table 2, within-council estimates, April 
 
 [Debate · Debata](http://localhost:3000/#claims/austerity-health) · [Full reading · Celý rozbor](http://localhost:3000/#read/austerity-health)
 
+[Whose health suffers when care is cut? · Čí zdraví poškodí škrty v péči?](http://localhost:3000/#claims/review/austerity-health)
+
 <a id="case-greek-bonds"></a>
 
 ## 56 · The Greek rescue shifted creditors’ losses onto the public
@@ -3018,3 +3130,5 @@ Carmen M. Reinhart and Christoph Trebesch (2016). [Sovereign Debt Relief and Its
 Journal of the European Economic Association 14 (2016), pp. 215–251, abstract. Samples cover 1920–1939 and 1978–2010. / Journal of the European Economic Association 14 (2016), s. 215–251, abstrakt. Soubory pokrývají léta 1920–1939 a 1978–2010. · [Evidence · Doklady](http://localhost:3000/#archive/contrast-greek-bonds)
 
 [Debate · Debata](http://localhost:3000/#claims/greek-bonds) · [Full reading · Celý rozbor](http://localhost:3000/#read/greek-bonds)
+
+[Did creditors gain power even while losing money? · Získali věřitelé vliv, i když prodělali?](http://localhost:3000/#claims/review/greek-bonds)

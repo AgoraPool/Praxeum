@@ -33,6 +33,16 @@ sources:
     year: "2021"
     url: "https://www.aeaweb.org/articles?id=10.1257/pol.20190414"
     note: "The abstract describes comparisons across boundaries, propensity scores and the population threshold for mapping cities."
+  - author: "Patrick Bayer, Fernando Ferreira and Stephen L. Ross"
+    title: "What Drives Racial and Ethnic Differences in High-Cost Mortgages? The Role of High-Risk Lenders"
+    year: "2018"
+    url: https://ideas.repec.org/a/oup/rfinst/v31y2018i1p175-205..html
+    note: "Review of Financial Studies 31(1), pp. 175–205. The abstract distinguishes differences between lenders from differences among borrowers of the same lender."
+  - author: "Robert Bartlett, Adair Morse, Richard Stanton and Nancy Wallace"
+    title: "Consumer-lending discrimination in the FinTech Era"
+    year: "2022"
+    url: https://ideas.repec.org/a/eee/jfinec/v143y2022i1p30-56.html
+    note: "Journal of Financial Economics 143(1), pp. 30–56. The published abstract separates results for two mortgage programs and for online lenders."
 ---
 
 Private exclusion and federal underwriting reinforced each other. A neighborhood grade could record earlier segregation and deepen it later. Evidence for that feedback is a serious problem for the claim that competition quickly erases discrimination. It does not tell us how much of today’s national wealth gap came from a particular map.
@@ -60,3 +70,21 @@ Aaronson, Hartley and Mazumder compare outcomes near boundaries and supplement t
 ## Would private law fix the problem?
 
 Removing biased insurance criteria leaves the coordination problem intact. An anarcho-capitalist proposal has to explain why competing registries, lenders and arbitrators would accept challenges from excluded buyers and refuse to enforce a defective covenant when local incumbents pay their fees. A useful test follows comparable applicants where a new lender enters. Track approvals, terms, defaults and resale proceeds. Falling rejection rates alone could hide much more expensive loans.
+
+## The expensive way into homeownership
+
+Suppose every lender uses the same price list for every applicant with the same risk at that lender. One lender offers a cheap loan. Another charges considerably more. Out of 100 comparable borrowers in one neighborhood, 60 reach the expensive lender. In another neighborhood only 20 do. If the expensive loan costs $1,200 more in the first year, the average borrower in the first neighborhood pays $480 more. An audit confined to each lender’s price list clears everyone.
+
+The strongest objection concerns who controls the route to a quote. A broker paid for completed loans might direct clients to a lender that closes quickly at a high price. A household racing to meet a purchase deadline can rationally accept. A neighborhood long starved of cheaper alternatives can become a profitable place to sell expensive debt. We need evidence on both the route and the terms.
+
+## What changes when we compare the same lender?
+
+Bayer, Ferreira and Ross study home purchases across seven US metropolitan areas in 2004–07. After adjusting for credit scores and other risk factors, Black borrowers were 103% more likely and Hispanic borrowers 78% more likely than white borrowers to receive high-cost mortgages. A 103% increase on a hypothetical 10% probability would mean 20.3%. The percentage describes the likelihood of an expensive loan. The size of the interest premium is a separate question. [6]
+
+Differences in which lenders served whom account for 55–65% of the disparity. Even the remaining gaps among customers of the same lender concentrate at lenders with high subsequent foreclosure risk. Holding the lender fixed removes an important part of the very process under investigation. The decomposition cannot tell us whether brokers steered customers or which other offers a borrower turned down. [6]
+
+## Can an online rival reach those borrowers?
+
+Bartlett and colleagues compare interest rates among borrowers they classify as equally risky. Black and Latino borrowers paid higher rates in both federal housing insurance and government-sponsored mortgage securitization channels. For loans in the latter channel, online lenders showed similar disparities to conventional lenders. Online disparities were smaller in specific federally insured samples, including refinancings in 2018–19. The studies do not trace these borrowers back to a particular 1930s map. [7]
+
+A credit union could randomly offer eligible buyers a binding second quote before the deadline. Compare total fees, rates, completed purchases and later defaults across everyone offered that option and everyone in the comparison group. Include buyers who walked away. If the gap shrinks without more defaults or failed purchases, a practical route to competition matters. If cheaper offers remain inaccessible despite equal measured risk, the claim that profit alone will undo exclusion owes us an explanation.

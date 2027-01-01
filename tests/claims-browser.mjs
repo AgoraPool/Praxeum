@@ -11,6 +11,7 @@ import {
 import { evidence } from '../src/brain/data.ts'
 import { translateCzech } from '../src/translation/czech.ts'
 import { articles } from './repository.mjs'
+import { reviewById, rankedReviews, reviewModes } from '../src/brain/review.ts'
 
 const browser = await chromium.launch({
   executablePath: process.env.CHROMIUM || '/usr/bin/chromium',
@@ -85,6 +86,64 @@ try {
       await page.waitForSelector('#claim-detail [href="#read/mao-leap"]')
       assert.ok(!(await page.locator('#claim-list').isVisible()))
     }
+    await page.click('.review-index')
+    await page.waitForSelector('.review-tabs [href="#claims/review"][aria-current]')
+    assert.equal(await page.locator('.claim-row').count(), claims.length)
+    for (const mode of reviewModes.slice(1)) {
+      await page.click('.review-tabs [href="#claims/' + mode.id + '"]')
+      await page.waitForSelector('.review-tabs [href="#claims/' + mode.id + '"][aria-current]')
+      assert.equal(
+        await page.locator('.claim-row').count(),
+        rankedReviews.filter(mode.includes).length,
+      )
+    }
+    await open('#claims/expanded')
+    await page.waitForSelector('.review-tabs [href="#claims/expanded"][aria-current]')
+    await page.fill('#query', 'internal bids')
+    await page.press('#query', 'Enter')
+    await casePanel({ id: 'walmart' })
+    assert.equal(await page.locator('.claim-row').count(), 1)
+    await page.click('#copy-claim')
+    assert.equal(
+      await page.evaluate(() => navigator.clipboard.readText()),
+      start + '#claims/expanded/walmart',
+    )
+    await page.click('.review-method summary')
+    assert.equal(await page.locator('.review-method .rated').count(), 2)
+    await fits('priority rubric')
+    for (const r of rankedReviews) {
+      await open('#claims/review/' + r.id)
+      await page.waitForFunction(
+        (title) => document.querySelector('#claim-detail h2')?.textContent === title,
+        tr(r.title),
+      )
+      assert.deepEqual(
+        await page.locator('#claim-detail > p').allTextContents(),
+        [r.objection, r.diagnosis, ...(r.reply ? [r.reply] : [])].map(tr),
+        r.id,
+      )
+      assert.equal(await page.textContent('.claim-question p'), tr(r.test))
+      if (r.reply) {
+        await page.click('.claim-source:not(.review-method) summary')
+        for (const [index, prefix] of ['review-', 'reply-'].entries()) {
+          const record = evidence.find((e) => e.id === prefix + r.id)
+          const card = page.locator('.claim-study').nth(index)
+          assert.deepEqual(
+            await card.locator('p').allTextContents(),
+            [tr(record.finding), tr(record.limit)],
+            record.id,
+          )
+          assert.equal(await card.locator('a[target]').getAttribute('href'), record.url)
+          assert.equal(await card.locator('a[href="#archive/' + record.id + '"]').count(), 1)
+        }
+      }
+      await fits('audit ' + r.id)
+    }
+    console.log(
+      lang,
+      rankedReviews.length,
+      'counterarguments, rankings and paired findings passed.',
+    )
     const costs = claims.filter((c) => c.group === costGroup)
     await open('#claims/costs')
     await casePanel(costs[0])
@@ -151,6 +210,8 @@ try {
         c.id,
       )
       assert.equal(await page.textContent('.claim-question p'), tr(c.question))
+      const review = reviewById.get(c.id)
+      assert.equal(await page.textContent('.claim-objection span'), tr(review.title))
       const records = [e]
       if (c.comparison) {
         records.push(evidence.find((e) => e.id === c.comparison.record))
@@ -168,11 +229,26 @@ try {
         assert.equal(await page.locator('#claim-detail [href="#archive/' + r.id + '"]').count(), 1)
       }
       await fits(c.id)
-      if (!c.featured) continue
+      if (!c.featured && !review.reply) continue
       await page.click('.claim-primary')
       await page.waitForSelector('.reader [href="#claims/' + c.id + '"]')
       assert.equal(await page.textContent('.reader h1'), tr(a.title), c.id)
+      assert.equal(
+        (await page.textContent('.reader a[href="#claims/review/' + c.id + '"]')).trim(),
+        tr(review.title),
+      )
       assert.equal(await page.locator('.reader .citation').count(), a.sources.length)
+      if (review.reply) {
+        for (const prefix of ['review-', 'reply-'])
+          assert.ok(
+            await page.locator('.reader [href="#archive/' + prefix + c.id + '"]').count(),
+            c.id,
+          )
+        assert.equal(
+          await page.locator('article section[id^="part-"] h2').last().textContent(),
+          tr(a.sections.at(-1).heading),
+        )
+      }
       for (const r of records)
         assert.ok(await page.locator('.reader [href="#archive/' + r.id + '"]').count(), c.id)
       assert.deepEqual(

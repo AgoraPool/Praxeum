@@ -28,6 +28,21 @@ sources:
     year: "2016"
     url: "https://eprints.whiterose.ac.uk/id/eprint/108064/3/AAM%20Greco%20Village%20Politics.pdf"
     note: "Accepted manuscript. Compare the early chronology with “Collective land claims and village land politics” on the sisal districts of Tanga and the 1997 privatization."
+  - author: "Edward Miguel"
+    title: "Tribe or Nation? Nation Building and Public Goods in Kenya versus Tanzania"
+    year: "2004"
+    url: "https://emiguel.econ.berkeley.edu/wordpress/wp-content/uploads/2021/03/Paper__Tribe_or_Nation_-_Nation_Building_and_Public_Goods_in_Kenya_versus_Tanzania.pdf"
+    note: "World Politics 56(3), pp. 327–362. Author-hosted article. See pp. 346–347 on resettlement, tables 1–2 and the discussion on p. 353."
+  - author: "Juma Marmo Paresso"
+    title: "Operation Vijiji and its Aftermath: Land Nationalisation, Villagisation and Disputes in Mbulu District, North-Western Tanzania, 1961–2006"
+    year: "2018"
+    url: "https://journals.codesria.org/index.php/az/en/article/download/1773/1832"
+    note: "Afrika Zamani 26, pp. 109–132. See p. 114 on competing claims and litigation costs and notes 37–40 on interviews and village files. Year of the printed issue."
+  - author: "Jule Beck"
+    title: "Persistent Effects of Villagization? Exploring the Long-Term Impact of Tanzania's Resettlement Program on Agriculture and Food Insecurity"
+    year: "Undated"
+    url: "https://www.jule-beck.de/wp-content/uploads/2025/05/Persistent-Effects-of-Villagization.pdf"
+    note: "Working paper, sections 6 and 10, table 3, column 4. Compare the value of food consumed with households’ reports of food insecurity."
 ---
 
 Tanzanian villagers could and did organize common projects. The state also forced families to move. Counting the residents of a new village as willing members of a socialist cooperative conflates three decisions about where to live, what to own and how to work.
@@ -55,3 +70,23 @@ A consistent libertarian response protects a voluntary commons as well as a fami
 ## What would identify the gain from compulsion?
 
 Offer a binding move conditional on enough neighbors signing, with comparable access to clinics and credit. Compare voluntary and compulsory settlements on school attendance, time costs, crops and departures over several seasons. Account for the fact that officials may have selected better sites first. If voluntary sites perform worse, that strengthens a practical objection to relying on consent alone. An ethical defense of forcing the remaining households would still owe them a reason.
+
+## After the first school opens
+
+Suppose the school roof leaks ten years later. Parents from three language groups need to agree on materials, labor and who will keep accounts. A stronger defense of Ujamaa says that years of joint decisions can turn strangers into neighbors able to settle such questions. A family choosing where to live in 1974 might overlook what its children would gain from growing up in that community. Even a failed collective farm could leave a valuable institution behind.
+
+Edward Miguel compares Busia in Kenya with Meatu in Tanzania. He asks whether communities divided along ethnic lines find it harder to finance shared services. In Busia the estimated difference between an ethnically homogeneous community and one with average local diversity corresponds to about a quarter less local school funding per pupil. In Meatu the estimate runs the other way and is statistically uncertain. That is evidence worth taking seriously for anyone who thinks cooperation must stop at inherited group boundaries. [5]
+
+A narrower gap can coexist with poor services. The share of wells with normal water flow was 57% in Meatu and 56% in Busia. The countries differed in schooling, language policy and local administration. Miguel considers whether forced settlement increased contact, but also describes damage to the lives of seminomadic minorities. His comparison cannot tell a parent how much cooperation required moving house. [5]
+
+## Two households, one plot
+
+Consider the family assigned a plot after its former occupants were removed. Both families may have followed orders. Years later the second household has planted trees, the first wants its soil back and the official who made the assignment has gone. A village vote to keep the current boundaries counts the people who stayed. Who speaks for the family living elsewhere?
+
+Drawing on village records and interviews, Juma Marmo Paresso describes former holders in Mbulu district going to court in 1979–80. Some with money recovered land. Others abandoned claims because litigation cost too much. A libertarian proposal to replace administrative allocation with private adjudication faces the same test. A nominal right to appeal cannot protect the dispossessed if fees exhaust their savings before a hearing. [6]
+
+## What would count as a lasting gain?
+
+In a working paper Jule Beck relates district settlement patterns in 1978 to household surveys in 2019–20. Greater concentration in villages predicts a lower value of food consumed after adjusting for household size and composition. The adjusted analysis finds no clear difference in reported food insecurity. Decades of migration and differences between locations make this an uncertain guide to the fate of the original families. [7]
+
+Offer shared schools and water associations across settlements, with membership open to households that remain on their land. If these networks repeatedly fail where relocation sustains repairs, the practical case for concentration strengthens. To justify an order to move, its defenders would still have to explain why that gain permits overriding a particular family’s refusal.

@@ -33,6 +33,16 @@ sources:
     year: "2007"
     url: https://ideas.repec.org/a/uwp/jhriss/v42y2007i3p643-681.html
     note: Journal of Human Resources 42(3), 643–681. Abstract describing a joint model of four uses of time in US surveys from 2003 and 2004.
+  - author: "Kristen Harknett, Daniel Schneider and Sigrid Luhr"
+    title: "Who Cares if Parents have Unpredictable Work Schedules?: The Association between Just-in-Time Work Schedules and Child Care Arrangements"
+    year: "2022"
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC10634609/
+    note: "Social Problems 69(1), 164–183. Author manuscript, Figure 1 and Tables 2–3. The 2022 issue followed online publication in 2020."
+  - author: "Kristen Harknett, Daniel Schneider and Véronique Irwin"
+    title: "Improving health and economic security by reducing work schedule uncertainty"
+    year: "2021"
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8545454/
+    note: "Proceedings of the National Academy of Sciences 118(42), e2107828118. Full text, Data and Methods and Figures 1B and 2 on Seattle’s ordinance."
 ---
 
 Unpaid care sustains paid work and has real economic value. Putting a price on a household’s services tells us something about their scale. To establish a debt we also need to know who assumed an obligation, who controlled the arrangement and what the caregiver could refuse.
@@ -66,3 +76,21 @@ Using US time surveys from 2003 and 2004, Kimmel and Connelly modeled how mother
 A libertarian can acknowledge the benefits to the bus company and still ask why that company owes the wage. The next employer may benefit too. If the driver promised to share his earnings in return for care and kept them all, the caregiver would have a specific claim against him. Tracing who received some indirect benefit is a poor substitute for enforcing that promise.
 
 Compare otherwise similar households given equal support, paid either to the caregiver or to the main earner. Follow control over savings, sleep and the ability to turn down requests. If the recipient makes no difference, the case for changing who gets paid weakens. If control changes sharply, a defense resting on a single shared family interest needs revision.
+
+## When a shift disappears, who was on call?
+
+A restaurant tells a cook to keep Saturday evening free. Her brother turns down a paid delivery so he can collect his niece. At four, the manager sees an empty reservation book and cancels the shift. The cook works zero hours. Her brother spends zero hours caring for the child. Even a careful diary of childcare time could miss the lost delivery.
+
+The social reproduction argument becomes sharper here. A manager can wait for better information about demand because other people commit their time before the orders arrive. Compare a contract with a fixed Saturday shift to one giving the manager the right to cancel at four. The difference tells us which risk the firm wants the family to carry. It still matters whether the cook received extra pay for accepting that risk and what she promised her brother.
+
+## Who filled the gap at short notice?
+
+Kristen Harknett, Daniel Schneider and Sigrid Luhr surveyed 3,653 US retail and food service workers with children aged zero to nine. Compare parents reporting both on-call shifts and last-minute changes with those reporting neither. In the fitted model the probability of a child being left alone was about 4% in the first group and 2% in the second. The corresponding figures for care by siblings were 21% and 16%. [6]
+
+The researchers adjusted for observable differences between workers. A parent with an older child willing to help may be especially likely to take an unpredictable job in the first place. The survey captured neither the price of care nor the value of the plans a relative abandoned. We cannot calculate the restaurant’s savings from these percentages. [6]
+
+## What changed when cancellations had a price?
+
+In 2017 Seattle began requiring two weeks’ notice and extra pay for certain changes at large retail and food service employers. Harknett, Schneider and Véronique Irwin compared hourly workers before and after the rule with workers at the same companies in other cities. By the second year, the share reporting last-minute changes without extra pay fell by an estimated 13 percentage points relative to the comparison cities. Reports of good or very good sleep rose by 11 points on the same basis. A Seattle-specific improvement in working conditions could affect the comparison. The sleep result concerns workers, leaving relatives’ sleep unmeasured. [7]
+
+A competing restaurant could guarantee minimum pay for a reserved evening and offer a separate list for workers who actively want extra shifts. Let workers decline without losing future offers. If the guarantee attracts staff and survives a slow season, it offers a voluntary way to price uncertainty. If every local employer penalizes refusal and only an enforceable common rule restores predictable time, the claim that workers can readily bargain away this burden has failed.

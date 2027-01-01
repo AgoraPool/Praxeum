@@ -406,3 +406,116 @@
   margin: 3px 0 8px;
   letter-spacing: -0.02em;
 }
+
+.review-index,
+.claim-objection,
+.review-tabs a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--accent);
+  font: 550 14px/1.35 var(--sans);
+}
+.review-index {
+  width: fit-content;
+  margin-top: 10px;
+}
+.review-index:hover,
+.claim-objection:hover span {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.claim-objection {
+  margin: 0 0 20px;
+  border-block: 1px solid var(--line);
+  padding: 15px 0;
+}
+.claim-objection small {
+  font-weight: 600;
+  flex: none;
+}
+.claim-objection span {
+  font: 500 19px/1.25 var(--serif);
+  color: var(--ink);
+}
+.claim-objection svg {
+  margin-left: auto;
+  flex: none;
+}
+.review-tabs {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 4px 8px;
+  margin: 0 0 12px;
+}
+.review-tabs a {
+  gap: 4px;
+  justify-content: space-between;
+  font-size: 13px;
+  min-height: 36px;
+  color: var(--muted);
+  padding: 4px 6px;
+  border-bottom: 1px solid var(--line);
+}
+.review-tabs a[aria-current],
+.review-tabs a:hover {
+  color: var(--accent);
+  border-color: #b6893b;
+}
+.claim-row small,
+.review-method section {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+}
+.claim-row b,
+.review-tabs b,
+.review-method b {
+  font-weight: 550;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.review-method {
+  margin-top: 0;
+  border-top: none;
+}
+.review-method summary small {
+  font-size: 13px;
+  margin: 0 0 0 auto;
+  white-space: nowrap;
+}
+.review-method summary svg:last-child {
+  margin-left: 0;
+}
+.review-method section {
+  font: 425 14px/1.5 var(--sans);
+  color: var(--muted);
+  gap: 10px 24px;
+  flex-wrap: wrap;
+}
+.review-method section strong {
+  color: var(--ink);
+}
+.review-method section div {
+  display: grid;
+  flex: 1 1 200px;
+  gap: 3px;
+}
+.review-method b {
+  display: inline-block;
+  width: 20px;
+}
+.review-method .rated {
+  font-weight: 620;
+  color: var(--accent);
+}
+@media (max-width: 600px) {
+  .claim-objection {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 6px;
+  }
+  .claim-objection small {
+    grid-column: span 2;
+  }
+}

@@ -2,6 +2,9 @@ import test from 'node:test'
 import { readFileSync } from 'node:fs'
 import { claimReport } from '../scripts/claim-report.mjs'
 import { costReport } from '../scripts/cost-report.mjs'
+import { reviewReport } from '../scripts/review-report.mjs'
+import { reviews } from '../src/brain/reviewData.ts'
+import { priority, rankedReviews, reviewModes, reviewLabels } from '../src/brain/review.ts'
 import assert from 'node:assert/strict'
 import { articles } from './repository.mjs'
 import {
@@ -16,6 +19,86 @@ import {
 import { evidence } from '../src/brain/data.ts'
 import { collection } from '../src/collection/index.ts'
 import { translateCzech } from '../src/translation/czech.ts'
+
+test('one bilingual counterargument per debate with explicit and reproducible research priorities', () => {
+  assert.equal(reviews.length, 56)
+  assert.deepEqual(
+    reviews.map((r) => r.id),
+    claims.map((c) => c.id),
+  )
+  assert.equal(new Set(reviews.map((r) => r.title)).size, reviews.length)
+  assert.deepEqual(
+    reviewModes.map((m) => reviews.filter(m.includes).length),
+    [56, 16, 13, 27],
+  )
+  assert.deepEqual(
+    rankedReviews.map(priority),
+    reviews.map(priority).sort((a, b) => b - a),
+  )
+  for (const [en, cs] of Object.entries(reviewLabels)) assert.equal(translateCzech(en), cs, en)
+  const report = reviewReport()
+  assert.doesNotMatch(report, /undefined/)
+  const anchors = [...report.matchAll(/<a id="([^"]+)"><\/a>/g)].map((m) => m[1])
+  const targets = new Set(anchors)
+  assert.equal(anchors.length, targets.size)
+  for (const [, anchor] of report.matchAll(/\]\(#([^)]+)\)/g))
+    assert.ok(targets.has(anchor), anchor)
+  for (const r of reviews) {
+    assert.ok([r.gap, r.evidence].every((x) => [0, 1, 2].includes(x)))
+    assert.equal(!!r.reply, priority(r) === 4, r.id)
+    assert.equal(reviewModes.slice(1).filter((m) => m.includes(r)).length, 1)
+    assert.ok(report.includes('id="audit-' + r.id + '"'))
+    if (r.reply) {
+      const a = articles.find((a) => a.id === r.id)
+      for (const lang of ['en', 'cs']) {
+        const key = r.id + '-' + lang
+        assert.ok(targets.has(key))
+        const start = report.indexOf('<a id="' + key + '">')
+        const body = report.slice(start, report.indexOf('<a id=', start + 1))
+        for (const s of a.sections)
+          assert.ok(body.includes(lang === 'en' ? s.heading : translateCzech(s.heading)), s.heading)
+        for (const [i, s] of a.sources.entries())
+          assert.ok(body.includes('(#' + r.id + '-ref-' + (i + 1) + ')'), s.title)
+      }
+    }
+    for (const s of [r.title, r.objection, r.diagnosis, r.test, ...(r.reply ? [r.reply] : [])]) {
+      const cs = translateCzech(s)
+      assert.ok(cs && cs !== s && report.includes(s) && report.includes(cs), s)
+    }
+  }
+  assert.ok(filterClaims('', 'osamostatnit vsichni').some((c) => c.id === 'marx-value'))
+  assert.ok(filterClaims('', 'internal bids').some((c) => c.id === 'walmart'))
+  assert.ok(
+    readFileSync(new URL('../docs/REVIEW.md', import.meta.url), 'utf8') === report,
+    'Run node scripts/review-report.mjs',
+  )
+})
+
+test('each highest-priority revision cites two new journal records with Czech findings, limits and locators', () => {
+  const urls = new Set()
+  for (const r of reviews.filter((r) => r.reply)) {
+    const c = claimById.get(r.id)
+    const a = articles.find((a) => a.id === r.id)
+    const old = [c.record, c.comparison?.record].map((id) => evidence.find((e) => e.id === id)?.url)
+    const body = a.sections.flatMap((s) => s.paragraphs).join(' ')
+    const cited = new Set(
+      [...body.matchAll(/\[([\d, ]+)\]/g)].flatMap((m) => m[1].split(',').map(Number)),
+    )
+    for (const prefix of ['review-', 'reply-']) {
+      const e = evidence.find((e) => e.id === prefix + r.id)
+      assert.ok(e && !urls.has(e.url) && !old.includes(e.url), prefix + r.id)
+      urls.add(e.url)
+      const work = collection.find((w) => w.url === e.url)
+      assert.ok(work && ['study', 'paper'].includes(work.kind) && work.year === e.year, e.url)
+      const i = a.sources.findIndex((s) => s.url === e.url && s.year === e.year)
+      assert.ok(i >= 0 && cited.has(i + 1), e.id)
+      for (const s of [e.title, e.finding, e.limit, e.locator, a.sources[i].note])
+        assert.ok(translateCzech(s) && translateCzech(s) !== s, s)
+      assert.ok(work.notes.some((n) => e.notes.includes(n)))
+    }
+  }
+  assert.equal(urls.size, 32)
+})
 
 test('debate positions have distinct stable destinations and bilingual search terms', () => {
   assert.equal(claimById.size, claims.length)

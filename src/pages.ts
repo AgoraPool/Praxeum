@@ -61,7 +61,7 @@ export function show(currentPage: string, route: string, id: string, step: strin
   else if (route === 'studies') showStudies(id)
   else if (route === 'books') bookIndex(id)
   else if (route === 'critiques') critiqueIndex()
-  else if (route === 'claims') showClaims(id)
+  else if (route === 'claims') showClaims(id, step)
   else if (route === 'debates') guideIndex()
   else if (route === 'debate') showDebate(id, step)
   else if (node && route === 'note') showNote(node)

@@ -49,6 +49,16 @@ sources:
     year: "2004"
     url: https://ideas.repec.org/p/nbr/nberwo/10466.html
     note: "NBER Working Paper 10466, abstract. The analysis uses the March 1968–2001 Current Population Surveys and variation in benefits across birth cohorts."
+  - author: "Rafael Lalive, Camille Landais and Josef Zweimüller"
+    title: "Market Externalities of Large Unemployment Insurance Extension Programs"
+    year: "2015"
+    url: https://www.aeaweb.org/articles?id=10.1257/aer.20131273
+    note: "American Economic Review 105(12), 3564–3596. Publisher abstract on Austria’s regional extension and workers who did not qualify."
+  - author: "Simon Jäger, Benjamin Schoefer, Samuel Young and Josef Zweimüller"
+    title: "Wages and the Value of Nonemployment"
+    year: "2020"
+    url: https://ideas.repec.org/a/oup/qjecon/v135y2020i4p1905-1963..html
+    note: "The Quarterly Journal of Economics 135(4), 1905–1963. Abstract on wage responses to changes in the benefit level under four Austrian reforms."
 ---
 
 A benefit that disappears when a worker takes a shift can make that shift a losing proposition. Cash can also buy the bus fare that makes a job possible. For pensions, fewer hours of paid work may be the very outcome contributors hoped to buy.
@@ -80,3 +90,21 @@ Imagine redirecting a worker’s whole contribution to a new personal account to
 Engelhardt and Gruber used changes in US benefits by birth cohort to estimate that cuts could substantially raise poverty among older families. Snyder and Evans found that a cohort receiving less worked more after retirement. They also estimated higher mortality in the higher-benefit group. Their proposed explanation involving the health effects of work remains uncertain. Income, work and health can move in different directions. [6, 7]
 
 An assessment of private provision should include someone with a broken contribution history, someone who outlives savings and the first generation funding the switch. An assessment of public provision should say which cohort bears a shortfall. No earnings comparison alone settles whether anyone may compel participation.
+
+## One vacancy, two jobseekers
+
+Return to the machinists. A workshop offers a night shift. Both would take it on Friday, when rent falls due. An extension of unemployment insurance covers only the more experienced applicant. She decides to wait for daytime work. Her neighbor starts on Monday. If the owner would have hired her instead, the workshop fills exactly one vacancy either way. Following only the person who qualified would register a delay and miss someone else’s earlier start.
+
+Now suppose both can wait. The owner may raise the night premium, switch to daytime production or turn down the order. The strongest labor argument welcomes some refusals. A reserve of workers desperate for the next paycheck can discipline even people who have jobs. Insurance could give a whole crew more power to bargain. That prediction about pay requires a further step beyond showing that claimants take longer to accept work.
+
+## What do two types of Austrian reform tell us?
+
+Rafael Lalive, Camille Landais and Josef Zweimüller studied a program that extended benefit duration for a large group of workers in selected Austrian regions. They looked beyond those eligible. In the affected regions, ineligible workers found jobs more readily, spent less time unemployed and faced a lower risk of long-term unemployment. A lighter queue for the same vacancies could explain that pattern. A separate local hiring boom benefiting the ineligible group would complicate the inference. The result alone cannot count the extra jobs created. [8]
+
+Simon Jäger and colleagues investigated four Austrian reforms changing the amount of the benefit. Take someone who still has a job. If a dollar more in prospective benefits makes losing that job less costly, how much more will the firm pay? The estimated wage response was less than one cent per dollar. The authors could rule out increases above three cents. Even workers on low pay showed little response. A wage scale fixed through collective bargaining could shield current pay from changes in an individual’s fallback income. [9]
+
+## What could a union buy for its members?
+
+A voluntary union fund could insure a spell of search and collect vacancy information from its members. An applicant outside the union might also gain when a member waits. That gives the outsider a reason to keep the dues and hope others subscribe. The Austrian results make that difficulty worth taking seriously. They give little reason to promise a large raise to every contributor.
+
+Compare regions over a full hiring cycle. Count new vacancies, entrants’ starting pay, time without work for both groups and the dues or taxes needed to finance the extension. Fewer desperate acceptances alongside stable hiring would count in favor of insurance. Disappearing openings concentrated among new entrants would expose a cost that even satisfied members might never see.

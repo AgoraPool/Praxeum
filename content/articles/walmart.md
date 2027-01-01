@@ -40,6 +40,16 @@ sources:
     year: "1949"
     url: https://mises.org/online-book/human-action/chapter-xxvi-impossibility-economic-calculation-under-socialism/5-quasi-market
     note: Pages 707–709 discuss corporate managers and decisions about the allocation of capital.
+  - author: "Xavier Giroud and Holger M. Mueller"
+    title: "Capital and Labor Reallocation within Firms"
+    year: "2015"
+    url: "https://doi.org/10.1111/jofi.12254"
+    note: "Pages 1768–1770 explain the flight-time comparison and report changes at both the newly accessible plant and the firm’s other plants."
+  - author: "Ran Duchin and Denis Sosyura"
+    title: "Divisional Managers and Internal Capital Markets"
+    year: "2013"
+    url: "https://doi.org/10.1111/jofi.12003"
+    note: "The abstract distinguishes favoritism under weak governance from useful information passed through managers’ ties to the chief executive."
 ---
 
 Walmart demonstrates that large organizations can coordinate many activities internally. Its use of suppliers, outside carriers and consumer sales leaves open how well the same methods would work if one organization controlled all production.
@@ -81,3 +91,17 @@ A serious reply is that the opportunity cost of using a truck can sometimes be o
 That reply weakens any claim that a missing market quote makes every comparison impossible. It still requires a process for identifying new options, setting priorities and stopping unsuccessful experiments. A private firm faces related hazards. Managers may hide mistakes, and profit can reward ignoring costs imposed on neighbors. An honest comparison has to count failures on both sides.
 
 A useful test would compare delivery reliability, total resources used, working conditions and adaptation to disruptions across public, private and mixed systems with similar obligations. Walmart gives powerful evidence that coordinated distribution can work at scale. Its own mixture of ownership and contracts gives little reason to assume that the most effective boundary of a firm must encompass the entire economy.
+
+## Can a head office invest well?
+
+Suppose a distant plant gains a direct flight to headquarters. Engineers can visit more often and a difficult upgrade becomes worth trying. If outside financing is expensive, headquarters might cancel a worthwhile upgrade elsewhere. A local manager who sees only the canceled order can reasonably complain. Judging the decision requires following both projects and asking how much the firm gains overall.
+
+Giroud and Mueller use new airline routes that shorten journeys between US plants and their headquarters. A local boom could attract both airlines and investment. The researchers compare plants within the same local economy and year whose headquarters lie in different places. They also check for different trends before the route opens. These checks reduce concern about a common local boom, though the routes were never randomly assigned. [5]
+
+In firms facing financial constraints, investment rose by about $186,000 at the newly accessible plant and fell by about $179,000 across its siblings combined. The cutbacks fell especially on less productive plants, and firm productivity rose. The authors find no comparable drain on other plants in unconstrained firms. These are estimated changes relative to a comparison path. Subtracting the dollar amounts gives a change in investment spending, not a measure of the return earned. [5]
+
+## Information or influence?
+
+Duchin and Sosyura find that division managers with social ties to the chief executive receive more capital. Where oversight is weak the authors find evidence consistent with favoritism and lower investment efficiency. Where headquarters knows little about local projects a trusted connection can convey useful information. Appointments and friendships are selective, so cutting every tie need not improve outcomes. [6]
+
+These studies concern other firms. They give a socialist a stronger argument than counting Walmart shipments. People can redirect scarce investment productively without selling each plant to the highest bidder. A federation of public firms could try competing project teams, independent forecasts and published reviews of rejected proposals. A market advocate should ask what happens when the same body finances every alternative. Can a rejected team find another sponsor, and can outsiders withdraw resources from a persistently mistaken board? Those are concrete tests of the proposed federation.
