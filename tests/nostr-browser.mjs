@@ -155,6 +155,9 @@ kind: Argument
 tags: [materials, bids]
 notes: [roads]
 related: [roads]
+challenges:
+  question-roads: "A toll could block the only crossing."
+  question-holdout: "A neighbor could refuse to sell."
 brain:
   title: Can tolls pay for a bridge?
   claim: A toll can cover the cost if enough people cross.
@@ -188,6 +191,7 @@ The bridge needs two lots. [1]
   assert.equal(await page.inputValue('#editor-title'), 'Bids for a bridge')
   assert.ok(await page.isChecked('#editor-attach'))
   assert.equal(await page.inputValue('#editor-brain-title'), 'Can tolls pay for a bridge?')
+  assert.match(await page.inputValue('#editor-challenges'), /question-holdout \| A neighbor/)
   const [download] = await Promise.all([
     page.waitForEvent('download'),
     page.click('#editor-download'),
@@ -211,6 +215,7 @@ The bridge needs two lots. [1]
   assert.match(await page.innerText('#editor-status'), /restored/i)
   assert.equal(await page.inputValue('#editor-body'), edited)
   assert.equal(await page.inputValue('#editor-id'), 'bridge-bids')
+  assert.match(await page.inputValue('#editor-challenges'), /question-roads \| A toll/)
   assert.ok(await page.isVisible('#editor-brain-limit'))
   assert.equal(await page.inputValue('#editor-brain-limit'), 'Traffic forecasts can be wrong.')
   assert.equal(await page.inputValue('[data-ref="year"]'), '2020')
@@ -238,6 +243,10 @@ The bridge needs two lots. [1]
   }
   for (const [field, value] of Object.entries(question))
     await page.fill('#editor-brain-' + field, value)
+  await page.fill(
+    '#editor-challenges',
+    'question-calculation | Could a planner choose between projects?',
+  )
   await page.click('#editor-preview')
   assert.match(await page.innerText('#editor-status'), /at least one existing question/)
   await page.selectOption('#editor-question', 'calculation')
@@ -256,6 +265,10 @@ The bridge needs two lots. [1]
   await page.click('#editor-write')
   assert.equal(signerCalls, 0, 'Reading and drafting must not request the signer')
   const first = await submit(30023)
+  assert.deepEqual(
+    first.tags.find(([name]) => name === 'challenge'),
+    ['challenge', 'question-calculation', 'Could a planner choose between projects?'],
+  )
   assert.equal(tag(first, 'd'), slug)
   assert.equal(tag(first, 'title'), title)
   assert.deepEqual(

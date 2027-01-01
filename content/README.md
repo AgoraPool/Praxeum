@@ -24,9 +24,31 @@
 
 ### Edit the opening debate · Úpravy úvodní debaty
 
-The [six premises](https://agorapool.github.io/Praxeum/#debate) and conclusion are ordinary `premise-*.md` articles. Start with [the spring example](articles/premise-property.md) or search for `premise-property` in Studio. The `title` is the claim readers choose. Put the questions readers can challenge next in `notes`, in display order. For example, `notes: [ownership, commons, exclusion]` links first to [question-ownership.md](questions/question-ownership.md). That question’s `next` links continue the argument. Use the same ID in both languages. [The conclusion](articles/premise-conclusion.md) has its own “I agree so far” link.
+The [three paths](https://agorapool.github.io/Praxeum/#debate) use ordinary articles. Edit [a premise](articles/premise-property.md), [a reply](articles/challenge-ph-land.md) or [the conclusion](articles/premise-conclusion.md). The `title` is the claim readers choose. Each `challenges` key names a reading by filename without `.md` and its value is the objection shown to the reader. A short example from the property debate follows.
 
-[Šest východisek](https://agorapool.github.io/Praxeum/#debate) a závěr najdete v běžných článcích `premise-*.md`. Otevřete [příklad s pramenem](cs/articles/premise-property.md) nebo ve Studiu vyhledejte `premise-property`. Pole `title` určuje znění tvrzení. Do `notes` zapište navazující otázky v pořadí, v jakém se mají zobrazit. První položka v `notes: [ownership, commons, exclusion]` odkazuje na [question-ownership.md](cs/questions/question-ownership.md). Další průběh určují odkazy `next` u dané otázky. V obou jazycích zachovejte stejné identifikátory. Na [závěr](cs/articles/premise-conclusion.md) vede samostatný odkaz „Zatím souhlasím“.
+```yaml
+challenges:
+  question-ownership: "The first user made the pump, not the land."
+  question-commons: "The families could hold the spring in common."
+  challenge-ph-land: "We each deserve a share of the value nobody created."
+  challenge-ph-return: "A deed may trace back to a violent seizure."
+```
+
+Write the strongest version of each objection. Link to the reading that answers it directly. To go deeper, add an article in each language, give it its own objections and link it from the parent. Keep the same targets in the same order in both editions. A premise needs at least three choices, a focused reply at least two. The `notes` list still links the question index. Inside a [question](questions/question-ownership.md) the `next` links continue the argument. Only the order of the three paths and their starting claims is set in [path.ts](../src/library/path.ts).
+
+In [Studio](https://agorapool.github.io/Praxeum/#studio) enter one line per choice in **Debate choices**, for example `question-commons | The families could hold the spring in common.` Each choice is an optional application tag `["challenge", "question-commons", "The families could hold the spring in common."]` on the language’s NIP-23 article. The Markdown body remains readable in other clients.
+
+[Tři cesty](https://agorapool.github.io/Praxeum/#debate) tvoří běžné články. Otevřete [východisko](cs/articles/premise-property.md), [odpověď](cs/articles/challenge-ph-land.md) nebo [závěr](cs/articles/premise-conclusion.md). Pole `title` určuje znění tvrzení. V poli `challenges` zadejte název cílového souboru bez `.md` a přesnou námitku čtenáře. V obou jazycích zachovejte stejné cíle a jejich pořadí.
+
+```yaml
+challenges:
+  question-ownership: "První uživatel vyrobil čerpadlo. Půdu ale nevytvořil."
+  question-commons: "Rodiny by mohly pramen vlastnit společně."
+  challenge-ph-land: "Každému patří podíl na hodnotě, kterou nikdo nevytvořil."
+  challenge-ph-return: "Na počátku řady převodů mohlo být násilné zabrání majetku."
+```
+
+Pro další větev přidejte článek v obou jazycích, propojte ho s výchozím textem a uveďte další námitky. Ke každému východisku patří nejméně tři námitky, k podrobné odpovědi alespoň dvě. U [otázek](cs/questions/question-ownership.md) určují pokračování odkazy `next`. Ve Studiu zadejte v poli **Debate choices** každou volbu na samostatný řádek, například `question-commons | Rodiny by mohly pramen vlastnit společně.`
 
 ### Keep links intact · Zachování odkazů
 

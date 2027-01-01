@@ -23,7 +23,16 @@ import {
   updateStatus,
 } from './platform'
 
-const textFields = ['id', 'title', 'summary', 'tags', 'notes', 'related', 'body'] as const
+const textFields = [
+  'id',
+  'title',
+  'summary',
+  'tags',
+  'notes',
+  'related',
+  'challenges',
+  'body',
+] as const
 const fields = [...textFields, 'topic', 'level', 'kind'] as const
 type Field = (typeof fields)[number]
 type Draft = {
@@ -70,6 +79,18 @@ function numberSources() {
 function snapshot(): Draft['values'] {
   return Object.fromEntries(fields.map((key) => [key, el(key).value])) as Draft['values']
 }
+function parseChoices(input: string) {
+  const links = new Map<string, string>()
+  for (const line of input.split('\n')) {
+    if (!line.trim()) continue
+    const split = line.indexOf('|')
+    if (split < 1) throw Error('Use one article ID | objection per line.')
+    const id = line.slice(0, split).trim()
+    if (links.has(id)) throw Error('Use a different destination for each objection.')
+    links.set(id, line.slice(split + 1).trim())
+  }
+  return links.size ? Object.fromEntries(links) : undefined
+}
 function questionValues() {
   return Object.fromEntries(
     brainFields.map((key) => [key, el('brain-' + key).value]),
@@ -105,6 +126,9 @@ function fromArticle(lang: EditionLanguage, a?: Article): Draft {
         : (a?.tags.join(', ') ?? ''),
       notes: a?.notes?.join(', ') ?? '',
       related: a?.related.join(', ') ?? '',
+      challenges: Object.entries(a?.challenges ?? {})
+        .map(([target, text]) => target + ' | ' + text)
+        .join('\n'),
     },
     sources: a?.sources.map((s) => ({ ...s })) ?? [],
     brain: a?.brain,
@@ -114,7 +138,7 @@ function fromArticle(lang: EditionLanguage, a?: Article): Draft {
   }
 }
 function setDraft(draft: Draft) {
-  for (const key of fields) el(key).value = draft.values[key]
+  for (const key of fields) el(key).value = draft.values[key] ?? ''
   for (const key of brainFields) el('brain-' + key).value = draft.brain?.[key] ?? ''
   el('attach').checked = !!draft.attached
   const details = $('#editor-brain') as HTMLDetailsElement
@@ -147,6 +171,7 @@ function collect() {
       level: v.level,
       related: split(v.related),
       notes: split(v.notes),
+      challenges: parseChoices(v.challenges),
       brain: el('attach').checked ? questionValues() : undefined,
       sources: sourceValues() as unknown as Article['sources'],
     },
@@ -173,6 +198,13 @@ function preview(a: Article) {
    <p class="lead">${esc(a.answer)}</p>
    ${a.sections.map((s) => `<section><h2>${esc(s.heading)}</h2>${s.paragraphs.map((p) => `<p>${esc(p)}</p>`).join('')}</section>`).join('')}
    ${a.sources.length ? `<section><h2>Sources &amp; notes</h2><ol>${a.sources.map((s) => `<li>${esc(s.author)} · ${esc(s.title)} (${esc(s.year)}) — ${esc(s.note)}</li>`).join('')}</ol></section>` : ''}
+   ${
+     a.challenges
+       ? `<section><h2>Debate choices</h2><ol>${Object.entries(a.challenges)
+           .map(([id, label]) => `<li>${esc(label)} · <code>${esc(id)}</code></li>`)
+           .join('')}</ol></section>`
+       : ''
+   }
    ${previewQuestion(a)}</article>`
 }
 type Session = {
@@ -348,6 +380,7 @@ export function showStudio(slug?: string, selection?: string) {
         <label>Format<select id="editor-kind">${options(formats.filter((f) => f !== 'Simulator'))}</select></label></div>
         <label>Tags<input id="editor-tags" placeholder="Prices, markets, Mises"></label>
         <label>Related article IDs<input id="editor-related" placeholder="roads, calculation"></label>
+        <label>Debate choices · one article ID | objection per line<textarea id="editor-challenges" rows="3" placeholder="question-commons | We could share the spring."></textarea></label>
         <p>Separate entries with commas. Publishing sends a public NIP-23 event to the configured relay. Sign with the same account to update an article.</p>
         <button id="editor-publish" class="action">${icon('ArrowUp', 16)} <span>Sign and publish</span> <span translate="no">· ${lang === 'cs' ? 'CZ' : 'ENG'}</span></button>
         <div id="editor-status" role="status"></div>
@@ -374,7 +407,13 @@ export function showStudio(slug?: string, selection?: string) {
   el('language').onchange = () => {
     location.hash = url(paired(lang), session.slug)
   }
-  for (const name of ['title', 'summary', 'body', ...brainFields.map((f) => 'brain-' + f)])
+  for (const name of [
+    'title',
+    'summary',
+    'body',
+    'challenges',
+    ...brainFields.map((f) => 'brain-' + f),
+  ])
     el(name).lang = lang
   attachFilter(showList, (id) => (location.hash = url(lang, id)))
   showList()
@@ -390,6 +429,7 @@ export function showStudio(slug?: string, selection?: string) {
     if (previous) {
       const saved = JSON.parse(previous)
       if (saved.values && Array.isArray(saved.sources)) {
+        saved.values.challenges ??= draft.values.challenges
         draft = saved
         session.base = draft.base
         restored = true

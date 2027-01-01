@@ -2,7 +2,7 @@ import { $, icon } from '../shared/ui'
 import { keycaps } from '../shared/keys'
 import { openSearch } from './search'
 import { publications } from '../nostr/platform'
-import { conclusion, premises, readingUrl } from '../library/path'
+import { afterPath, conclusion, pathAt, paths, readingUrl } from '../library/path'
 import titles from '../art/web/premises.json'
 
 // Keep the entrance light enough to load separately from the article, search
@@ -23,35 +23,59 @@ export function brainHome() {
 
 // Incoming revisions and language changes must not interrupt keyboard selection.
 export function refreshPremises() {
-  if (location.hash !== '#debate') return
+  const path = pathAt(location.hash)
+  if (!path) return
   const lang = document.documentElement.lang === 'cs' ? 'cs' : 'en'
   const live = publications(lang)
   const names: Record<string, string> = titles[lang]
-  document.querySelectorAll('.premise-list strong').forEach((el, i) => {
-    const id = premises[i]
+  document.querySelectorAll('.premise-list [data-premise]').forEach((el) => {
+    const id = el.getAttribute('data-premise')!
     const title = live.get(id)?.article.title ?? names[id]
     if (el.textContent !== title) el.textContent = title
   })
 }
 
 export function premiseList() {
+  const path = pathAt(location.hash)
+  if (!path) {
+    $('#main').innerHTML = `<div class="premises paths wrap" data-no-definitions>
+      <div class="premises-head">
+        <div class="debate-caption">The case for anarcho-capitalism</div>
+        <h1>Where do we disagree?</h1>
+        <p>Start with first principles or choose the question closest to yours.</p>
+      </div>
+      <ol class="premise-list path-list">
+        ${paths
+          .map(
+            (p, i) => `<li><a href="${p.href}" class="premise-option">
+          <span aria-hidden="true" translate="no">${'I'.repeat(i + 1)}</span>
+          <div><strong>${p.title}</strong><small>${p.question}</small></div>
+          ${icon('ArrowRight', 21)}
+        </a></li>`,
+          )
+          .join('')}
+      </ol>
+      <a class="debate-conclusion premise-option" href="${readingUrl(conclusion)}"><span>What follows if I agree?</span> ${icon('ArrowRight', 18)}</a>
+    </div>`
+    return
+  }
   $('#main').innerHTML = `<div class="premises wrap" data-no-definitions>
     <div class="premises-head">
-      <div class="debate-caption">The case for anarcho-capitalism</div>
-      <h1>Where do we disagree?</h1>
+      <a class="debate-caption" href="#debate">${icon('ArrowLeft', 16)} All paths</a>
+      <h1>${path.title}</h1>
       <p>Choose the first claim you disagree with or want to question.</p>
     </div>
     <ol class="premise-list">
-      ${premises
+      ${path.steps
         .map(
           (id, i) => `<li><a href="${readingUrl(id)}" class="premise-option">
         <span aria-hidden="true">${String(i + 1).padStart(2, '0')}</span>
-        <strong translate="no"></strong>${icon('ArrowRight', 19)}
+        <strong data-premise="${id}" translate="no"></strong>${icon('ArrowRight', 19)}
       </a></li>`,
         )
         .join('')}
     </ol>
-    <a class="debate-conclusion premise-option" href="${readingUrl(conclusion)}"><span>I agree so far. What follows?</span> ${icon('ArrowRight', 18)}</a>
+    <a class="debate-conclusion premise-option" href="${afterPath(path)}"><span>${path.nextLabel}</span> ${icon('ArrowRight', 18)}</a>
   </div>`
   refreshPremises()
 }

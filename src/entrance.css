@@ -402,6 +402,16 @@ body.at-home {
   height: 1px;
   background: #a38345;
 }
+a.debate-caption {
+  width: fit-content;
+  gap: 9px;
+}
+a.debate-caption::before {
+  display: none;
+}
+a.debate-caption:hover {
+  color: var(--ivory);
+}
 .premises-head h1 {
   color: var(--ivory);
   margin: 17px 0 13px;
@@ -455,6 +465,26 @@ body.at-home {
   margin-left: 7px;
   font-size: 19px;
 }
+.premise-list.path-list a {
+  padding: clamp(17px, 2.8svh, 30px) 7px;
+  align-items: center;
+}
+.path-list a > span {
+  font: 470 19px / 1 var(--serif);
+  flex: 0 0 28px;
+  letter-spacing: 0.02em;
+  text-align: center;
+}
+.path-list strong {
+  font-size: clamp(24px, 3vw, 33px);
+  letter-spacing: -0.035em;
+}
+.path-list small {
+  display: block;
+  margin-top: 5px;
+  color: #c6bfae;
+  font: 400 15px / 1.5 var(--sans);
+}
 @media (max-width: 740px) {
   #site-header .bar {
     height: 64px;
@@ -480,6 +510,21 @@ body.at-home {
   }
   .premise-list strong {
     font-size: 18px;
+  }
+  .path-list a > span {
+    flex-basis: 21px;
+    font-size: 16px;
+  }
+  .path-list strong {
+    font-size: 25px;
+  }
+  .path-list small {
+    font-size: 14px;
+    line-height: 1.37;
+  }
+  .premise-list.path-list a {
+    padding-inline: 0;
+    gap: 13px;
   }
   .premise-list a {
     align-items: baseline;

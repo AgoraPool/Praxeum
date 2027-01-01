@@ -6,12 +6,17 @@ kind: Argument
 summary: If six households vote to charge all ten for a new pump, who may collect from the other four?
 tags: [Political authority, Majority rule, Consent, Taxation, Public goods]
 notes: [consent, taxation, free-rider]
+challenges:
+  challenge-ph-democracy: "Equal political voice can bind us even when we lose."
+  question-consent: "Voting means I accept the result."
+  challenge-ph-fairness: "I owe a fair share even if I never agreed."
+  question-free-rider: "If payment is optional, everyone can wait for others to pay."
 related: [consent, taxation, assurance-contracts]
 sources:
   - author: John Rawls
     title: "A Theory of Justice"
-    year: "1999 revised edition"
-    url: https://books.google.com/books/about/A_Theory_of_Justice.html?id=kvpby7HtAe0C
+    year: "1971"
+    url: https://doi.org/10.4159/9780674042605
     note: Sections 19 and 51 develop a duty to support just institutions that can apply without an individual promise.
   - author: Lysander Spooner
     title: "No Treason, No. VI. The Constitution of No Authority"
@@ -37,4 +42,4 @@ With the same vote, the six could charge the entire cost to the four. Why reject
 
 ## What follows for taxes?
 
-The first proposal might still be justified. Ask what the families had agreed to, whether everyone can afford a share and what happens if payment is voluntary. Rejecting majority rule as a sufficient reason leaves those arguments open.
+Suppose all ten joined a water cooperative and authorized majority decisions on repairs up to a stated price. That agreement helps justify the first bill within its limits. A town would need to show what plays the same role for residents who never joined. It might argue that everyone can afford a share and voluntary payment would leave the village without safe water. Both claims need evidence.

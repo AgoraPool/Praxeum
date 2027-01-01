@@ -42,6 +42,7 @@ export function searchableText(a: Article) {
       ...a.sections.flatMap((s) => [s.heading, ...s.paragraphs]),
       ...a.sources.map((s) => [s.author, s.year, s.title, s.note, s.url].join(' ')),
       ...Object.values(a.brain ?? {}),
+      ...Object.values(a.challenges ?? {}),
     ]
       .join(' ')
       .normalize('NFKD')

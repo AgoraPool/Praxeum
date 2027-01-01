@@ -9,6 +9,7 @@ import {
   refreshCatalog,
 } from '../library/catalog'
 import { repositoryMaps } from '../library/repository'
+import { paths } from '../library/path'
 import { publications } from '../nostr/platform'
 import { translateCzech } from '../translation/czech'
 import { bookBySlug } from './bookData'
@@ -40,6 +41,15 @@ export async function entries() {
       description: cs ? 'V čem se neshodneme?' : 'Where do we disagree?',
       tags: 'debate guided debate disagreement premises start debate základní předpoklady začít debatu debata nesouhlas',
     }),
+    ...paths.map((p) =>
+      prepare({
+        url: p.href,
+        title: cs ? (translateCzech(p.title) ?? p.title) : p.title,
+        otherTitle: cs ? p.title : translateCzech(p.title),
+        description: cs ? (translateCzech(p.question) ?? p.question) : p.question,
+        tags: 'debate path premises debata cesta východiska',
+      }),
+    ),
   ]
 
   let lastYield = performance.now()

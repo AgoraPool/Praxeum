@@ -20,6 +20,62 @@
   color: var(--accent);
   font: 500 14px/1.5 var(--sans);
 }
+.reader .debate-history {
+  margin-bottom: 20px;
+  color: var(--muted);
+  font: 500 14px/1.5 var(--sans);
+}
+.debate-history summary,
+.reader .other-objection {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  cursor: pointer;
+}
+.debate-history summary::-webkit-details-marker {
+  display: none;
+}
+.debate-history[open] svg {
+  transform: rotate(180deg);
+}
+.debate-history ol {
+  padding: 5px 0 7px 18px;
+  margin: 8px 0 0;
+  border-bottom: 1px solid var(--border);
+  max-height: 36vh;
+  overflow: auto;
+}
+.debate-history li::marker {
+  color: var(--accent);
+}
+.debate-history li a {
+  display: block;
+  color: var(--ink);
+  padding: 7px 5px;
+}
+.reader .selected-objection {
+  margin: 16px 0 22px;
+  padding-bottom: 17px;
+  border-bottom: 1px solid var(--border);
+}
+.selected-objection span {
+  display: block;
+  color: var(--muted);
+  font: 480 13px/1.6 var(--sans);
+  margin-bottom: 4px;
+}
+.selected-objection em {
+  color: var(--ink);
+  font: italic 450 clamp(19px, 1.8vw, 23px) / 1.35 var(--serif);
+}
+.reader .other-objection {
+  color: var(--muted);
+  padding: 13px 0;
+  font: 500 14px/1.45 var(--sans);
+}
+.reader :is(.other-objection, .debate-history a, .debate-history summary):hover {
+  color: var(--accent);
+}
 .reader article .fork {
   margin: 44px 0 18px;
   scroll-margin-top: 28px;
@@ -62,6 +118,9 @@
   align-items: center;
   flex-wrap: wrap;
   gap: 12px;
+}
+.other-objection + .next-step {
+  margin-top: 6px;
 }
 .fork .next-step a {
   font-weight: 550;
@@ -106,6 +165,14 @@
   font-weight: 550;
 }
 @media (max-width: 520px) {
+  .reader.discussing .crumb {
+    flex-wrap: wrap;
+  }
+  .reader.discussing .next-step .advance {
+    margin: 0;
+    justify-content: center;
+    width: 100%;
+  }
   .reader .crumb {
     gap: 6px;
     margin-bottom: 15px;

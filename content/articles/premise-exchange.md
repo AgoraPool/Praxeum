@@ -6,6 +6,12 @@ kind: Argument
 summary: How can a driver find out where a tanker is worth sending?
 tags: [Prices, Trade, Local knowledge, F. A. Hayek, Water conservation]
 notes: [knowledge, externalities, calculation]
+challenges:
+  challenge-th-bargain: "Both sides could gain and still fail to agree on a price."
+  question-knowledge: "A dispatcher with live data could find the same tanker."
+  question-monopoly: "The only driver who can get through can dictate the terms."
+  question-externalities: "The deal leaves out benefits to neighbors who never pay."
+  question-fraud: "Both signed, but the seller concealed a defect."
 related: [calculation, growth-and-scarcity, public-goods]
 sources:
   - author: F. A. Hayek
@@ -28,7 +34,7 @@ Yes. A regional water service could track trucks, check the urgency of each requ
 
 ## What the offer does
 
-The driver knows about an empty return trip. Her willingness to take the job brings that information into the decision. Hayek’s point is especially useful when circumstances change faster than a central list can be updated. A dispatcher can use bids too. [1]
+At €180 the driver expects to gain €60 over the cost of the trip. She knows about an empty return trip. Her willingness to take the job brings that information into the decision. Hayek’s point is especially useful when circumstances change faster than a central list can be updated. A dispatcher can use bids too. [1]
 
 ## What the offer misses
 

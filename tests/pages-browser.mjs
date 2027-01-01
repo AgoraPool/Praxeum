@@ -3,7 +3,7 @@ import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { gzipSync } from 'node:zlib'
 import { notes, syncArticleNotes } from '../src/brain/data.ts'
-import { conclusion, premises } from '../src/library/path.ts'
+import { conclusion, paths, readingUrl } from '../src/library/path.ts'
 import { definitions } from '../src/glossary/index.ts'
 import { collection } from '../src/collection/index.ts'
 import { articles, czechArticles, repositoryEditions } from './repository.mjs'
@@ -140,40 +140,70 @@ try {
   })
   assert.ok(target)
   await press(...target)
-  await shown('.premise-list')
+  await shown('.path-list')
   assert.equal(hash(), '#debate')
+  assert.deepEqual(
+    await page.locator('.path-list a').evaluateAll((rows) => rows.map((a) => a.hash)),
+    paths.map((p) => p.href),
+  )
+  assert.equal(await page.getAttribute('.debate-conclusion', 'href'), '#read/' + conclusion)
+  await press('j', 'Enter')
+  await shown('.premise-list [data-premise]')
+  const premises = paths[0].steps
+  assert.equal(hash(), '#debate/philosophy')
   assert.deepEqual(
     await page.locator('.premise-list a').evaluateAll((rows) => rows.map((a) => a.hash)),
     premises.map((id) => '#read/' + id),
   )
-  assert.equal(await page.getAttribute('.debate-conclusion', 'href'), '#read/' + conclusion)
-  await press('3', 'j')
+  assert.equal(await page.getAttribute('.debate-conclusion', 'href'), '#debate/theory')
+  await press('4', 'j')
   await page.evaluate(() =>
     window.dispatchEvent(new CustomEvent('nostr-content', { detail: true })),
   )
-  assert.equal(await active(), '#read/' + premises[2])
+  assert.equal(await active(), '#read/premise-property')
   await press('Enter')
-  const premise = premises[2]
+  const premise = 'premise-property'
   await shown('#comments[data-slug="' + premise + '"]')
   await page.click('.skip-argument')
   await shown('.fork:focus')
   const branch = await page.getAttribute('.fork-options a', 'href')
-  assert.match(branch, /^#read\/question-[a-z0-9-]+\/from-property$/)
-  await page.locator('.fork-options a').first().click()
+  const label = await page.locator('.fork-options a span').first().textContent()
+  assert.match(branch, /^#read\/[a-z0-9-]+\/from-property$/)
+  await press('j', 'l')
   await shown('.discussing .crumb [href="#read/premise-property"]')
   assert.equal(hash(), branch)
+  assert.equal(await page.textContent('.selected-objection em'), label)
+  const deeper = await page.getAttribute('.fork-options a', 'href')
+  assert.ok(deeper.endsWith('/from-property/via-' + branch.split('/')[1]))
+  await page.locator('.fork-options a').first().click()
+  await shown('.debate-history')
+  assert.equal(hash(), deeper)
   await page.reload()
   await shown('.discussing .fork-options a')
-  assert.equal(await page.locator('.fork-options a:not([href$="/from-property"])').count(), 0)
+  await page.click('.debate-history summary')
+  assert.deepEqual(
+    await page.locator('.debate-history a').evaluateAll((rows) => rows.map((a) => a.hash)),
+    ['#read/premise-property', branch],
+  )
+  await page.click('.other-objection')
+  await page.fill('#lookup', 'roads')
+  await shown('.lookup-items [href="' + readingUrl('roads', deeper) + '"]')
+  await press('Escape')
+  await page.click('.return-step')
+  await shown('#comments[data-slug="' + branch.split('/')[1] + '"]')
+  assert.equal(hash(), branch)
   await page.click('.next-step .advance')
-  await shown('#comments[data-slug="premise-exchange"]')
+  await shown('#comments[data-slug="premise-force"]')
   await press('g', 'd')
   await shown('.premise-list')
   await page.click('.debate-conclusion')
   await shown('#comments[data-slug="premise-conclusion"]')
   await page.click('.advance')
-  await shown('.premise-list')
+  await shown('.path-list')
   await press('t')
+  assert.equal(await page.textContent('.path-list li:first-child strong'), 'Filozofie')
+  await page.click('.path-list a')
+  await shown('.premise-list [data-premise]')
   assert.equal(
     await page.textContent('.premise-list li:first-child strong'),
     czechArticles.find((a) => a.id === premises[0]).title,
@@ -278,6 +308,8 @@ try {
     for (const [hash, selector] of [
       ['brain', '#brain-find'],
       ['debate', '.premise-list'],
+      ['debate/practice', '.premise-list [data-premise]'],
+      ['read/question-commons/from-property/via-question-ownership', '.reader .debate-history'],
       ['read/premise-law', '.reader .fork'],
       ['brain/questions', '.questions-head'],
       ['note/crime-displacement', '.node-page'],

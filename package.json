@@ -25,6 +25,7 @@
     "prepare:pages": "npm run build:pages && npm run test:pages && node scripts/prepare-pages.mjs",
     "test:cases": "node tests/investigations-browser.mjs",
     "test:pages": "node tests/pages-browser.mjs",
+    "test:tree": "node tests/tree-browser.mjs",
     "compile:content": "node scripts/compile.mjs",
     "precheck:content": "npm run compile:content && node scripts/reports.mjs",
     "pretest": "npm run precheck:content",

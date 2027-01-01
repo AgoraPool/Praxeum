@@ -14,6 +14,7 @@ export interface ArticleMetadata {
   related?: string[]
   sources?: Source[]
   notes?: string[]
+  challenges?: Article['challenges']
   brain?: Article['brain']
 }
 
@@ -159,6 +160,21 @@ function bodyParts(body: string, sourceCount: number): Pick<Article, 'answer' | 
   return { answer, sections }
 }
 
+// The same ordered links are used by Markdown, Studio and signed NIP-23 editions.
+// Each target is a reader ID, never a URL supplied by a publisher.
+function challenges(id: string, value: unknown): NonNullable<Article['challenges']> {
+  const entries = Object.entries(record(value, 'challenges'))
+  if (!entries.length || entries.length > 16) throw Error('Provide between 1 and 16 challenges.')
+  return Object.fromEntries(
+    entries.map(([target, raw]) => {
+      if (slug(target) === id) throw Error('A challenge cannot link to its own article.')
+      const text = plain(raw, 'challenge').replace(/\s+/gu, ' ')
+      if (text.length > 240) throw Error('Keep each challenge to 240 characters or fewer.')
+      return [target, text]
+    }),
+  )
+}
+
 export function parseBody(id: string, metadata: ArticleMetadata, body: string): Article {
   slug(id)
   const data = record(metadata, 'article metadata')
@@ -191,6 +207,7 @@ export function parseBody(id: string, metadata: ArticleMetadata, body: string): 
     related,
     sources,
     ...(data.notes === undefined ? {} : { notes }),
+    ...(data.challenges === undefined ? {} : { challenges: challenges(id, data.challenges) }),
     ...(data.brain === undefined ? {} : { brain: parseBrain(data.brain, notes) }),
     answer,
     sections,
@@ -226,8 +243,21 @@ export function articleBody(article: Article): string {
 }
 
 export function formatArticle(article: Article): string {
-  const { title, topic, level, kind, summary, tags, related, sources, notes, brain } = article
-  const metadata = { title, topic, level, kind, summary, tags, related, sources, notes, brain }
+  const { title, topic, level, kind, summary, tags, related, sources, notes, challenges, brain } =
+    article
+  const metadata = {
+    title,
+    topic,
+    level,
+    kind,
+    summary,
+    tags,
+    related,
+    sources,
+    notes,
+    challenges,
+    brain,
+  }
   return (
     '---\n' +
     stringify(metadata, { lineWidth: 0, aliasDuplicateObjects: false }) +

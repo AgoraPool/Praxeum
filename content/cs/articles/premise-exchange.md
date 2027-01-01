@@ -6,6 +6,12 @@ kind: Argument
 summary: Jak řidička zjistí, kam se vyplatí vypravit cisternu?
 tags: [Prices, Trade, Local knowledge, F. A. Hayek, Water conservation]
 notes: [knowledge, externalities, calculation]
+challenges:
+  challenge-th-bargain: "Obě strany mohou vydělat, a přesto se na ceně nedohodnou."
+  question-knowledge: "Dispečer s aktuálními údaji by našel stejnou cisternu."
+  question-monopoly: "Jediná řidička, která se sem dostane, může diktovat podmínky."
+  question-externalities: "Obchod přehlíží přínos pro sousedy, kteří nic nezaplatí."
+  question-fraud: "Podepsali oba, jenže prodávající zatajil závadu."
 related: [calculation, growth-and-scarcity, public-goods]
 sources:
   - author: F. A. Hayek
@@ -28,7 +34,7 @@ Ano. Krajský dispečink by mohl sledovat polohu cisteren, posoudit naléhavost 
 
 ## Co nabídka umožnila
 
-Řidička ví, že by se jinak vracela s prázdnou. Tím, že zakázku přijme, uplatní tuto znalost při rozhodování o dodávce. Hayekův postřeh je zvlášť důležitý tam, kde se situace mění rychleji, než ji dispečink stačí zaznamenávat. Nabídky dopravců může ostatně využít i dispečer. [1]
+Řidičce by po odečtení nákladů zůstalo 60 eur. Ví, že by se jinak vracela s prázdnou. Tím, že zakázku přijme, uplatní tuto znalost při rozhodování o dodávce. Hayekův postřeh je zvlášť důležitý tam, kde se situace mění rychleji, než ji dispečink stačí zaznamenávat. Nabídky dopravců může ostatně využít i dispečer. [1]
 
 ## Co se do nabídky nepromítlo
 

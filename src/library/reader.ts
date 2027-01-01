@@ -29,6 +29,7 @@ import {
 import { saveButton } from './saved'
 import { activePublication, origins, isCzechEdition } from './catalog'
 import { readingUrl } from './path'
+import { openSearch } from '../brain/search'
 import { follow } from './follow'
 import { termFor } from '../glossary/reading'
 import { definitionEvents } from '../glossary'
@@ -118,12 +119,14 @@ export function read(a: Article) {
     <div class="crumb">${path.trail} ${saveButton(a.id)}</div>
     <div class="reader-layout">
     <article>
+      ${path.history}
       <div class="byline">${path.byline}</div>
+      ${path.objection}
       <h1 ${original} ${term ? 'data-no-definitions' : ''}>${esc(a.title)}</h1>
       ${term && !term.only ? `<div class="translation-line" translate="no"><b>${other === 'en' ? 'EN' : 'CZ'}</b> ${esc(term[other][0])}</div>` : ''}
       ${provenance}
       <p class="lead${term ? ' term-meaning' : ''}" ${original}>${term ? esc(a.answer) : annotated(a.answer)}</p>
-      ${path.isStep ? `<a class="skip-argument" data-anchor="follow" href="#follow">${path.choiceTitle} ${icon('ChevronDown', 16)}</a>` : ''}
+      ${path.root ? `<a class="skip-argument" data-anchor="follow" href="#follow">${path.choiceTitle} ${icon('ChevronDown', 16)}</a>` : ''}
       ${claimById.has(a.id) ? `<a class="reading-link" href="${readingUrl('claim-' + a.id)}">The strongest case ${icon('ArrowRight', 16)}</a>` : ''}
       ${experiment ? `<a class="action" href="#simulator/${experiment.id}">Test the argument in a model →</a>` : ''}
       ${['roads', 'public-goods', 'assurance-contracts'].includes(a.id) ? '<a class="action" href="#simulator/road-funding">Try the road funding simulator →</a>' : ''}
@@ -162,6 +165,7 @@ export function read(a: Article) {
       <span data-nostr-status></span>
       <button data-up>${icon('ArrowUp', 15)} Back to top</button></aside>
     </div></div>`
+  if (path.root) $('.other-objection').onclick = () => openSearch()
   bindComments(a.id)
 }
 

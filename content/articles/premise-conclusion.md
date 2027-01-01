@@ -6,6 +6,12 @@ kind: Argument
 summary: A flooded shop tests the case for anarcho-capitalism. Who makes a powerful supplier pay?
 tags: [Anarcho-capitalism, Minimal state, Institutional comparison, Robert Nozick, Murray Rothbard]
 notes: [ancap, nonmembers, transition]
+challenges:
+  challenge-final-right: "Choosing my own insurer leaves me at the mercy of someone else’s guards."
+  challenge-final-process: "A minimal state may stop rival courts from putting innocent people at risk."
+  challenge-final-reform: "Private alternatives may work only because a state stands behind them."
+  question-nonmembers: "The shopkeeper may have no money and no one to speak for her."
+  question-transition: "Even if the destination works, getting there could destroy it."
 related: [ancap, warlords, state-origins]
 sources:
   - author: Murray N. Rothbard
@@ -21,7 +27,7 @@ sources:
   - author: Elinor Ostrom
     title: "Beyond Markets and States: Polycentric Governance of Complex Economic Systems"
     year: "2010"
-    url: https://doi.org/10.1257/aer.100.3.641
+    url: https://www.aeaweb.org/articles?id=10.1257/aer.100.3.641
     note: American Economic Review 100(3), pp. 641–672. Research on overlapping authorities offers alternatives to an all-or-nothing choice.
 ---
 
@@ -35,6 +41,12 @@ The supplier’s guards bar the door. A public court could order enforcement eve
 
 A supplier could post a bond before installing the pump. An independent tribunal could then pay injured outsiders from that fund. But who covers a loss larger than the bond? Now suppose the public water authority caused the flood. Can the shopkeeper afford to challenge it, win and collect? Compare actual costs, delays and unpaid awards on both sides.
 
-## Which conclusion can you defend?
+## What did the three arguments establish?
 
-You can accept all six premises and favor a public court of last resort or a mix of public and private institutions. [3] The case for anarcho-capitalism needs two further judgments. Is it wrong to exclude rival protectors by force? Can people without money or influence still obtain a remedy if nobody holds that monopoly? Your answers may differ.
+Philosophy asks the supplier and the government to justify the force each uses. Theory explains how a bond can protect someone outside the contract. Practice asks whether this shopkeeper actually collects. None of those answers settles the other two.
+
+Compare three offers. The town runs a court and bans rivals. The town lets people choose arbitrators but keeps a final power of review. Independent courts agree on appeals without giving anyone an exclusive territory. The last two arrangements can both benefit from competition. [3]
+
+## What makes the difference?
+
+If rivals can protect outsiders just as well and the town has no special entitlement to rule, what justifies banning them? That is the case for letting them compete. To extend it to abolishing the state, defend those conditions even for the toughest cases. A person who doubts either one can accept all three lines of argument and still favor a public court of last resort.

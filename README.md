@@ -14,7 +14,7 @@ Both languages are priorities for original works and translations. Readers shoul
 
 ## What’s available today
 
-Explore a question about Austrian economics, libertarian ethics, law or political philosophy. Follow an objection to the next argument, inspect its sources, run a simulation or read the underlying Lean proof. The bundled collection includes 122 linked questions in English and Czech, 683 bilingual catalog entries, 277 argument studies, 127 standalone articles, 56 debates with counterarguments, 324 evidence records, 28 simulations, six interactive examples and 203 checked theorems.
+Explore a question about Austrian economics, libertarian ethics, law or political philosophy. Follow an objection to the next argument, inspect its sources, run a simulation or read the underlying Lean proof. The bundled collection includes 122 linked questions in English and Czech, 683 bilingual catalog entries, 277 argument studies, 178 standalone articles, 56 debates with counterarguments, 324 evidence records, 28 simulations, six interactive examples and 203 checked theorems.
 
 [Books and sources](docs/COLLECTION.md) · [Translation · Překlad](docs/TRANSLATION.md) · [Argument studies](docs/STUDIES.md) · [Book index](docs/BOOKS.md) · [Critiques](docs/CRITIQUES.md) · [Guided debates](#guided-debates) · [Road funding](#voluntary-road-funding) · [Edit the articles](content/articles/) · [Authoring guide](content/README.md) · [Nostr protocol](docs/NOSTR.md) · [Lean sources](Economics/) · [Rebuild and verify](#rebuild-and-verify)
 
@@ -22,9 +22,9 @@ Explore a question about Austrian economics, libertarian ethics, law or politica
 
 [Definitions](http://localhost:3000/#definitions) opens with `g w`. Type a term in English or Czech, even without accents. In prose, hover over a dotted underline or focus the term with Tab. Escape closes the preview. Click or tap to see the other language, a related question and examples linked to their original passages. The same links appear in new articles and public comments. Existing links, controls, formulas, code and quoted source titles retain their own behavior.
 
-[All texts](https://agorapool.github.io/Praxeum/#library) opens the [Markdown collection](content/README.md) in one reader. Each language has 2,432 entries, including 180 definitions. You can follow a question to a study, a worked example or a source guide without changing readers. Some entries explain the same research from different angles. A guide may link to an external book or paper in its original language.
+[All texts](https://agorapool.github.io/Praxeum/#library) opens the [Markdown collection](content/README.md) in one reader. Each language has 2,483 entries, including 180 definitions. You can follow a question to a study, a worked example or a source guide without changing readers. Some entries explain the same research from different angles. A guide may link to an external book or paper in its original language.
 
-[Slovník](http://localhost:3000/#definitions) otevřete klávesami `g w`. Hledat můžete i bez diakritiky. Když na tečkovaně podtržený pojem najedete myší nebo na něj přejdete tabulátorem, uvidíte krátkou definici. Kliknutím otevřete celé heslo s příklady. [Všechny texty](https://agorapool.github.io/Praxeum/#library) zahrnují 2 432 položek v každém jazyce včetně 180 hesel. Otázky, studie, příklady i průvodce četbou se otevírají ve stejné čtečce. Odkazy na původní knihy a studie mohou vést k cizojazyčným zdrojům.
+[Slovník](http://localhost:3000/#definitions) otevřete klávesami `g w`. Hledat můžete i bez diakritiky. Když na tečkovaně podtržený pojem najedete myší nebo na něj přejdete tabulátorem, uvidíte krátkou definici. Kliknutím otevřete celé heslo s příklady. [Všechny texty](https://agorapool.github.io/Praxeum/#library) zahrnují 2 483 položek v každém jazyce včetně 180 hesel. Otázky, studie, příklady i průvodce četbou se otevírají ve stejné čtečce. Odkazy na původní knihy a studie mohou vést k cizojazyčným zdrojům.
 
 Edit a [definition in English](content/definitions/) or [česky](content/cs/definitions/) and keep its filename stable. The [definition guide](docs/DEFINITIONS.md) covers aliases, case forms and signed updates. Praxeum links the longest matching phrase when displaying a passage and leaves the signed text intact.
 
@@ -244,9 +244,19 @@ Read [Can a contract solve the free rider problem?](content/articles/assurance-c
 
 ## Start with an objection
 
-Search by question or topic, or [start the debate](https://agorapool.github.io/Praxeum/#debate). Six claims follow a village dispute over water. Pick the first one you question. For example, [does owning a pump give you a right to exclude others from a spring?](https://agorapool.github.io/Praxeum/#read/premise-property) Follow a challenge, return to that premise or advance. A link such as `#read/question-ownership/from-property` preserves the starting point when you share it. Praxeum does not record your agreement. If you accept all six, [the last reading](https://agorapool.github.io/Praxeum/#read/premise-conclusion) asks what it would still take for voluntary institutions to replace the state.
+[Start the debate](https://agorapool.github.io/Praxeum/#debate) and pick a path. Each starts with six claims about a village’s water supply. Choose the first one you question or work through them in order.
 
-Vyhledejte otázku nebo téma, případně [začněte debatu](https://agorapool.github.io/Praxeum/#debate). Šest tvrzení vychází ze sporu o vodu ve vesnici. Vyberte první, o kterém pochybujete. Prozkoumejte námitku a vraťte se k původnímu tvrzení nebo pokračujte k dalšímu. Pokud souhlasíte se všemi šesti, závěr zkoumá, za jakých podmínek by dobrovolné instituce mohly nahradit stát.
+| Path · Cesta | First question · První otázka |
+| --- | --- |
+| [Philosophy · Filozofie](https://agorapool.github.io/Praxeum/#debate/philosophy) | Who may compel the mechanic to fix the pump? · Kdo smí přinutit mechaničku opravit čerpadlo? |
+| [Theory · Teorie](https://agorapool.github.io/Praxeum/#debate/theory) | What else could we do with the same resources? · Jak jinak bychom mohli využít stejné zdroje? |
+| [Practice · Praxe](https://agorapool.github.io/Praxeum/#debate/practice) | Whose results count when we compare water systems? · Čí zkušenost se započítá při porovnání dvou způsobů zásobování vodou? |
+
+Choose the objection that best expresses your disagreement. Each answer gives you further choices. For example, [start with ownership](https://agorapool.github.io/Praxeum/#read/premise-property), challenge the first user’s claim, then [ask about common land](https://agorapool.github.io/Praxeum/#read/question-commons/from-property/via-question-ownership). Open **Your path** to return to a previous question. Choosing another premise starts a new trail. The address contains the reading IDs, so you can switch languages, reload or share the same branch. Praxeum does not score or store agreement.
+
+The [conclusion](https://agorapool.github.io/Praxeum/#read/premise-conclusion) tests what accepting the premises would establish. Readers can dispute each remaining inference, including whether private arbitration could work without a public court of last resort. The [editing guide](content/README.md#edit-the-opening-debate--úpravy-úvodní-debaty) explains how to add objections in Markdown or Studio.
+
+[Začněte debatu](https://agorapool.github.io/Praxeum/#debate) a zvolte jednu ze tří cest. Na každé najdete šest tvrzení o vodě v jedné vesnici. Vyberte první, o kterém pochybujete, a pak námitku, která nejlépe vystihuje váš nesouhlas. U každé odpovědi můžete pokračovat další námitkou. V nabídce **Vaše cesta** se vrátíte ke kterékoli předchozí otázce. V adrese jsou uloženy identifikátory textů, takže si můžete stejnou větev otevřít i v druhém jazyce nebo poslat odkaz dál. Praxeum nezaznamenává, s čím souhlasíte. [Závěr](https://agorapool.github.io/Praxeum/#read/premise-conclusion) zkoumá, které další předpoklady by bylo potřeba obhájit, aby bylo možné stát nahradit.
 
 The menu keeps the [question index](https://agorapool.github.io/Praxeum/#brain/questions), map, simulations, proofs and research tools available. Use **Ctrl K**, **⌘ K** or **/** for search. You can bookmark readings locally or copy a link with the chain icon.
 
@@ -350,6 +360,7 @@ npm run check
 - `npm run proofs` checks each module at trust level 0 with warnings as errors, checks the output of `#print axioms` for all 203 public theorems, and regenerates [the audit](src/verified/audit.json) and [the tables](src/verified/tables.json). Only Lean's standard foundations `propext`, `Quot.sound` and `Classical.choice` are permitted by the audit.
 - `npm run build` runs the proof step, type checks the interface and emits a single self-contained `dist/index.html`. This is the file distributed as `Praxeum.html`.
 - `npm test` independently checks 19,119 entries in the five original grids and 9,477 quarterly observations in 729 business cycle paths. The calculation tests enumerate 2,025 feasible allocations, 1,215 quote comparisons and 810 feedback paths across 405 scenarios. It also checks the Lean source digest, version, theorem audit, article citation mappings, and related links. Some grid rows are reserved for indexing.
+- `npm run test:tree` follows the authored objections in both languages against the output of `npm run build:pages`. It checks the selected wording, previous reading, next premise and mobile width.
 - `npm run test:claims` checks the debate guide’s search, sharing, keyboard controls, translations, 56 cases and links to the full readings and evidence in offline Chromium.
 - `npm run test:cases` opens all 17 simulator readings in both languages and checks 51 presets in each language, including proof dialogs, responsive layout and scenario links. The separate `npm test` suite recomputes all 16,330 rows without calling the renderer.
 - `node tests/collection-routes.mjs` checks every edition, Czech answer and question link at a 320-pixel width in the standalone file.

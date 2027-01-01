@@ -99,6 +99,11 @@ const rowSelectors = [
   '.open-node',
 ].join(',')
 function rows() {
+  const fork = document.activeElement?.closest('.discussing .fork')
+  if (fork)
+    return Array.from(fork.querySelectorAll<HTMLElement>('a,button,summary')).filter(
+      (el) => el.getClientRects().length,
+    )
   const list = Array.from(document.querySelectorAll<HTMLElement>(rowSelectors))
   if (list[0]?.matches('.claim-row') && !list[0].getClientRects().length) return []
   return list
@@ -385,7 +390,8 @@ export function installKeys() {
       if (depth > 0) history.back()
       else location.hash = 'brain'
     } else if (k === 'l' && !event.repeat) {
-      if (el.matches(rowSelectors)) el.click()
+      if (el.matches(rowSelectors) || el.matches('.discussing .fork :is(a,button,summary)'))
+        el.click()
     } else if (k === 'f' && !event.repeat) links()
     else if (k === 's' && !event.repeat) save()
     else if (k === 't' && !event.repeat) $('#translate [aria-pressed="false"]').click()

@@ -1,17 +1,23 @@
 ---
-title: Justice can come from more than one court system.
+title: Different courts can have the final say in different cases.
 topic: Law
 level: Beginner
 kind: Argument
 summary: If the village and its supplier trust different judges, who decides whether the new pump works?
 tags: [Justice, Courts, Arbitration, Private law, Appeals]
 notes: [courts, rich-clients, warlords]
+challenges:
+  challenge-th-enforcement: "Arbitration works only because state courts enforce awards."
+  challenge-th-selection: "Repeat customers can shape the pool of judges itself."
+  question-nonmembers: "The shopkeeper never joined and cannot afford a hearing."
+  question-protection-cartel: "A network of courts could forbid rivals to enforce decisions."
+  question-arbitration-blacklist: "An unjust ruling could shut me out of an entire industry."
 related: [courts, merchant-law, equal-justice]
 sources:
   - author: Murray N. Rothbard
     title: "For a New Liberty — Police, Law, and the Courts"
     year: "1978"
-    url: https://mises.org/online-book/new-liberty-libertarian-manifesto/chapter-12-public-sector-iii-police-law-and-courts
+    url: https://mises.org/online-book/new-liberty-libertarian-manifesto/chapter-12-public-sector-iii-police-law-and-courts/courts
     note: Chapter 12 describes how competing courts might agree on an appeals procedure.
   - author: Mark Egan, Gregor Matvos and Amit Seru
     title: "Arbitration with Uninformed Consumers"

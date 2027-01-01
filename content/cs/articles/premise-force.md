@@ -6,12 +6,17 @@ kind: Argument
 summary: Když šest domácností rozhodne, že nové čerpadlo zaplatí všech deset, kdo smí příspěvek od zbývajících čtyř vymáhat?
 tags: [Political authority, Majority rule, Consent, Taxation, Public goods]
 notes: [consent, taxation, free-rider]
+challenges:
+  challenge-ph-democracy: "Má-li každý hlas stejnou váhu, výsledek může zavazovat i přehlasované."
+  question-consent: "Účastí v hlasování přijímám jeho výsledek."
+  challenge-ph-fairness: "Spravedlivým dílem mám přispět i bez předchozího souhlasu."
+  question-free-rider: "Při dobrovolném placení mohou všichni čekat, až zaplatí druzí."
 related: [consent, taxation, assurance-contracts]
 sources:
   - author: John Rawls
     title: "A Theory of Justice"
-    year: "1999 revised edition"
-    url: https://books.google.com/books/about/A_Theory_of_Justice.html?id=kvpby7HtAe0C
+    year: "1971"
+    url: https://doi.org/10.4159/9780674042605
     note: Oddíly 19 a 51 rozvíjejí myšlenku povinnosti podporovat spravedlivé instituce i bez osobního slibu.
   - author: Lysander Spooner
     title: "No Treason, No. VI. The Constitution of No Authority"
@@ -37,4 +42,4 @@ Stejnou většinou by těch šest mohlo rozhodnout, že celý účet zaplatí zb
 
 ## Co z toho plyne pro daně?
 
-První návrh může přesto obstát. Záleží na tom, na čem se rodiny předem dohodly, zda si každá může svůj podíl dovolit a co by se stalo při dobrovolném placení. I když souhlas většiny sám o sobě nestačí, tato zdůvodnění zůstávají otevřená.
+Všech deset rodin mohlo vstoupit do vodárenského družstva a svěřit většině rozhodování o opravách do určité ceny. Taková dohoda pomáhá obhájit první účet v dohodnutých mezích. Obec by měla ukázat, co plní stejnou úlohu u obyvatel, kteří do družstva nikdy nevstoupili. Mohla by se odvolat třeba na to, že příspěvek je pro každého únosný a při dobrovolném placení by vesnice přišla o pitnou vodu. Obojí by musela doložit.

@@ -111,6 +111,9 @@ export function asArticle(event: Event): Article | undefined {
     .filter((t) => t[0] === 'source')
     .map(([, url, title, author, year, note]) => ({ url, title, author, year, note }))
   const notes = values(event, 'question')
+  const links = event.tags.filter(([key]) => key === 'challenge')
+  if (links.some((t) => t.length !== 3) || new Set(links.map((t) => t[1])).size !== links.length)
+    return
   const questions = event.tags.filter(([key]) => key === 'brain')
   if (questions.length > 1 || (questions.length && questions[0].length !== 6)) return
   const [, title, claim, objection, reply, limit] = questions[0] ?? []
@@ -126,6 +129,9 @@ export function asArticle(event: Event): Article | undefined {
       related: values(event, 'related'),
       sources,
       ...(notes.length ? { notes } : {}),
+      ...(links.length
+        ? { challenges: Object.fromEntries(links.map(([, target, text]) => [target, text])) }
+        : {}),
       ...(questions.length ? { brain: { title, claim, objection, reply, limit } } : {}),
     },
     event.content,
@@ -183,6 +189,11 @@ export function articleTemplate(
       ...[...new Set(parsed.tags)].filter((t) => t !== SITE).map((t) => ['t', t]),
       ...a.related.map((r) => ['related', r]),
       ...(a.notes ?? []).map((n) => ['question', n]),
+      ...Object.entries(parsed.challenges ?? {}).map(([target, text]) => [
+        'challenge',
+        target,
+        text,
+      ]),
       ...(brain ? [['brain', ...brainFields.map((field) => brain[field])]] : []),
       ...a.sources.map((s) => ['source', s.url, s.title, s.author, s.year, s.note]),
     ],

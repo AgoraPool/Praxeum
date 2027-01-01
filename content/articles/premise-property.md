@@ -6,6 +6,11 @@ kind: Argument
 summary: If Eva builds a pump, does she own the water too?
 tags: [Property, Appropriation, Commons, Water rights, John Locke]
 notes: [ownership, commons, exclusion]
+challenges:
+  question-ownership: "The first user made the pump, not the land."
+  question-commons: "The families could hold the spring in common."
+  challenge-ph-land: "We each deserve a share of the value nobody created."
+  challenge-ph-return: "A deed may trace back to a violent seizure."
 related: [ownership, exclusion, public-goods]
 sources:
   - author: John Locke
@@ -16,11 +21,15 @@ sources:
   - author: Elinor Ostrom
     title: "Beyond Markets and States: Polycentric Governance of Complex Economic Systems"
     year: "2010"
-    url: https://doi.org/10.1257/aer.100.3.641
+    url: https://www.aeaweb.org/articles?id=10.1257/aer.100.3.641
     note: American Economic Review 100(3), pp. 641–672. See the discussion of rules people devise to govern shared resources.
 ---
 
 Eva buys parts from their rightful owners and builds a portable pump in her workshop. Her neighbor wants to take it for his garden. A right to keep the pump gives Eva a way to plan its use, lend it or say no, even when the neighbor could put it to good use.
+
+## Why allow her to say no?
+
+A shared pump can work if the users decide how to allocate it. Here the neighbor proposes to set the terms alone after Eva has paid for the parts. If neighbors can do that whenever they have a use in mind, even lending a pump for a day gives Eva little assurance of getting it back.
 
 ## What about the spring?
 

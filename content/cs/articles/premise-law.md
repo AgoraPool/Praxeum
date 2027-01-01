@@ -1,17 +1,23 @@
 ---
-title: Spravedlnost mohou zajišťovat různé soudní soustavy.
+title: V různých sporech mohou mít poslední slovo různé soudy.
 topic: Law
 level: Beginner
 kind: Argument
 summary: Kdo rozhodne o vadě nového čerpadla, když obec a dodavatel důvěřují různým soudcům?
 tags: [Justice, Courts, Arbitration, Private law, Appeals]
 notes: [courts, rich-clients, warlords]
+challenges:
+  challenge-th-enforcement: "Rozhodčí řízení funguje jen proto, že nálezy vymáhají státní soudy."
+  challenge-th-selection: "Stálí zákazníci mohou ovlivnit už to, kdo se vůbec stane rozhodcem."
+  question-nonmembers: "Obchodnice se nikdy nepřidala a jednání si nemůže dovolit."
+  question-protection-cartel: "Síť soudů by mohla konkurenci zakázat vymáhat rozhodnutí."
+  question-arbitration-blacklist: "Nespravedlivý nález by mi mohl znemožnit práci v celém odvětví."
 related: [courts, merchant-law, equal-justice]
 sources:
   - author: Murray N. Rothbard
     title: "For a New Liberty — Police, Law, and the Courts"
     year: "1978"
-    url: https://mises.org/online-book/new-liberty-libertarian-manifesto/chapter-12-public-sector-iii-police-law-and-courts
+    url: https://mises.org/online-book/new-liberty-libertarian-manifesto/chapter-12-public-sector-iii-police-law-and-courts/courts
     note: Kapitola 12 popisuje, jak by se konkurenční soudy mohly dohodnout na odvolacím řízení.
   - author: Mark Egan, Gregor Matvos and Amit Seru
     title: "Arbitration with Uninformed Consumers"

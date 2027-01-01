@@ -40,7 +40,7 @@ export function matchingUrls(query: string) {
   return (
     cached &&
     ranked(cached.readings, query)
-      .filter((row) => row.url !== '#debate')
+      .filter((row) => !row.url.startsWith('#debate'))
       .map((row) => row.url)
   )
 }

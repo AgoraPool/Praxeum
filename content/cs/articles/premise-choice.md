@@ -6,6 +6,11 @@ kind: Argument
 summary: Když umí obecní čerpadlo opravit jediná žena ve vesnici, na kolik jejího času mají ostatní nárok?
 tags: [Labor, Self-ownership, Consent, Rescue, Duties, Coercion]
 notes: [self-ownership, work-or-starve]
+challenges:
+  challenge-ph-rescue: "Když je záchrana života snadná, smíme k ní člověka donutit."
+  challenge-ph-workplace: "I s právem na výpověď mohu být vydán zaměstnavateli napospas."
+  question-work-or-starve: "Nemohu svobodně odmítnout, když mi pak hrozí hlad."
+  question-voluntary-slavery: "Když mi můj čas patří, proč se nemohu navždy vzdát práva odmítnout práci?"
 related: [ownership, consent, moral-boundaries]
 sources:
   - author: Murray N. Rothbard
@@ -21,6 +26,10 @@ sources:
 ---
 
 Eva je jediná mechanička ve vesnici. Slíbila otci, že ho odveze do nemocnice. Sousedé ji prosí, aby místo toho opravila čerpadlo. Mají dobrý důvod ji požádat. Co jim ale dává právo rozhodnout za ni? Libertariáni vycházejí z toho, že o svém čase a těle rozhoduje Eva. [1]
+
+## Proč jí dát přednost?
+
+Pokud každá volná hodina připadne tomu, kdo ji využije nejlépe, může Eva splnit slib otci, jen když jeho potřeba převáží nad všemi ostatními. Má-li o svém čase rozhodovat sama, může na sebe brát závazky, na které se druzí mohou spolehnout. Kritik to může uznat a přesto žádat, aby si Eva vyhradila hodinu pro případ nouze.
 
 ## Co když jde o život?
 

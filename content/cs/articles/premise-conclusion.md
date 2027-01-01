@@ -6,6 +6,12 @@ kind: Argument
 summary: Vytopený obchod je pro anarchokapitalismus zatěžkávací zkouškou. Kdo přiměje mocného dodavatele k náhradě škody?
 tags: [Anarcho-capitalism, Minimal state, Institutional comparison, Robert Nozick, Murray Rothbard]
 notes: [ancap, nonmembers, transition]
+challenges:
+  challenge-final-right: "Mohu si vybrat pojišťovnu, a přesto jsem vydán napospas cizí ochrance."
+  challenge-final-process: "Minimální stát smí zakročit, když konkurenční soudy ohrožují nevinné."
+  challenge-final-reform: "Soukromá řešení možná fungují jen díky státním zárukám v pozadí."
+  question-nonmembers: "Obchodnice třeba nemá peníze ani nikoho, kdo by se jí zastal."
+  question-transition: "I kdyby nový řád fungoval, mohl by ztroskotat už při přechodu."
 related: [ancap, warlords, state-origins]
 sources:
   - author: Murray N. Rothbard
@@ -21,7 +27,7 @@ sources:
   - author: Elinor Ostrom
     title: "Beyond Markets and States: Polycentric Governance of Complex Economic Systems"
     year: "2010"
-    url: https://doi.org/10.1257/aer.100.3.641
+    url: https://www.aeaweb.org/articles?id=10.1257/aer.100.3.641
     note: American Economic Review 100(3), s. 641–672. Výzkum překrývajících se pravomocí ukazuje, že existují i smíšená uspořádání.
 ---
 
@@ -35,6 +41,12 @@ Dodavatelova ochranka zatarasí vchod. Státní soud by mohl nařídit výkon ro
 
 Dodavatel by mohl před montáží čerpadla složit kauci. Nezávislý soud by z ní mohl odškodnit i lidi mimo smlouvu. Kdo ale pokryje škodu, která výši kauce přesáhne? Teď si představme, že obchod vytopily obecní vodárny. Má majitelka dost peněz, aby je mohla žalovat, uspět a domoci se náhrady? U obou možností porovnejme skutečné náklady, délku řízení a přiznané částky, které poškození nikdy nedostali.
 
-## Jaký závěr dokážete obhájit?
+## Co jsme zjistili na každé ze tří cest?
 
-Můžete přijmout všech šest předpokladů a přesto dát přednost státnímu soudu poslední instance nebo kombinaci veřejných a soukromých institucí. [3] Při posuzování anarchokapitalismu zbývají dvě otázky. Je špatné bránit konkurenčním poskytovatelům ochrany ve vstupu na trh silou? Domohou se lidé bez peněz a vlivu nápravy i tehdy, když nikdo takový monopol nemá? Na každou otázku můžete odpovědět jinak.
+Filozofie žádá po dodavateli i po státu zdůvodnění, proč smějí použít sílu. Teorie vysvětluje, jak může kauce chránit i člověka mimo smlouvu. V praxi jde o to, zda obchodnice peníze skutečně dostane. Odpověď na jednu z otázek nerozhodne zbývající dvě.
+
+Porovnejte tři možnosti. Obec provozuje soud a zakazuje konkurenci. Obec nechá lidi vybrat si rozhodce, ale ponechá si právo konečného přezkumu. Nezávislé soudy se dohodnou na odvolacím řízení, aniž by měl kterýkoli z nich výhradní pravomoc na určitém území. V obou posledních případech může konkurence prospět. [3]
+
+## Na čem záleží?
+
+Dokážou-li konkurenti stejně dobře chránit i lidi mimo smlouvu a nemá-li obec zvláštní nárok vládnout, co ji opravňuje zakázat konkurenci? To je argument pro otevření soudnictví konkurenci. Chceme-li z něj odvodit zrušení státu, musíme obě podmínky obhájit i v nejtěžších případech. Kdo o některé z nich pochybuje, může přijmout všechny tři úvahy a přesto dát přednost státnímu soudu poslední instance.

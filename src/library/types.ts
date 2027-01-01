@@ -24,6 +24,7 @@ export interface Article extends CatalogEntry {
   sources: Source[]
   related: string[]
   notes?: string[]
+  challenges?: Record<string, string>
   brain?: {
     title: string
     claim: string

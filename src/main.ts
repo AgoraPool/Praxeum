@@ -15,6 +15,7 @@ import {
 } from './shared/keys'
 import { openSearch, loadIndex } from './brain/search'
 import { brainHome, premiseList, refreshPremises } from './brain/entrance'
+import { pathAt } from './library/path'
 import { installLanguage, languageSwitch, localize, loadCzech } from './translation/language'
 import { startPlatform, watchThread, updateStatus } from './nostr/platform'
 
@@ -73,7 +74,7 @@ function header(index: boolean) {
     <p>Hover over a dotted underline or focus the term with Tab for a short definition. Follow the link for examples and related arguments. Press G then W to open Definitions.</p>
     <p>Choose CZ or ENG at the top of any page. The language applies throughout Praxeum. Catalog filters still refer to the language of the original source.</p>
     <p>Some passages are machine translated. Check the original before quoting. New articles and comments can use a local language pack from Mozilla. External documents open in the original language.</p>
-    <h3>Follow an objection</h3><p data-cs="Zvolte Začít debatu a vyberte první tvrzení, o kterém pochybujete. Prozkoumejte námitku a vraťte se k danému východisku nebo pokračujte k dalšímu. Odkaz na námitku uchovává i výchozí tvrzení.">Choose Start the debate and pick the first claim you question. Explore an objection, then return to the premise or move on to the next one. Sharing a link to the objection preserves the starting premise.</p><h3>A library of arguments</h3><p>Praxeum explores Austrian economics and libertarian ideas, including anarcho-capitalism. Authors within these traditions disagree. Each reading separates its case from the evidence and objections a reader can use to test it.</p>
+    <h3>Follow an objection</h3><p data-cs="V debatě zvolte filozofii, teorii nebo praxi. Vyberte první tvrzení, o kterém pochybujete, a námitku, která nejlépe vyjadřuje váš nesouhlas. V nabídce Vaše cesta se vrátíte ke kterékoli předchozí otázce. Odkaz na námitku uchovává i cestu, která k ní vedla.">Start the debate with philosophy, theory or practice. Pick the first claim you question, then choose the objection that best expresses your disagreement. Open Your path to revisit an earlier question. Sharing the link preserves the route you took.</p><h3>A library of arguments</h3><p>Praxeum explores Austrian economics and libertarian ideas, including anarcho-capitalism. Authors within these traditions disagree. Each reading separates its case from the evidence and objections a reader can use to test it.</p>
     <h3>Read an argument study</h3><p>Choose Argument studies to find a passage in Urza or Rothbard and follow its challenge, reply and sources. Filter by subject or show only cases with a checked Lean theorem.</p>
     <h3>Examine a critique</h3><p>Choose Common critiques from the homepage menu to look up objections in everyday language. Each question offers a short answer, a stronger formulation, a way to test it and a reading with sources.</p><h3>Try a guided debate</h3><p>Choose Guided debates from the homepage menu. Test several answers and follow the evidence behind each one. The app remembers your choices locally when storage is available. A shared link includes only the case.</p>
     <h3>Find a question</h3><p data-cs="Klávesou / otevřete vyhledávání podle tématu, autora či otázky. Zkuste třeba „silnice“, „duševní vlastnictví“, „Walmart“ nebo „Cybersyn“. Záložky se ukládají do tohoto prohlížeče.">Press / to search by topic, author, or question. Try “roads”, “intellectual property”, “Walmart”, or “Cybersyn”. Save items with the bookmark icon. Your selections stay in this browser when local storage is available.</p>
@@ -87,7 +88,7 @@ function header(index: boolean) {
 let pages: typeof import('./pages') | undefined
 let generation = 0
 function home() {
-  if (location.hash === '#debate') premiseList()
+  if (location.hash === '#debate' || pathAt(location.hash)) premiseList()
   else brainHome()
 }
 function render() {
@@ -111,7 +112,7 @@ function render() {
             : 'brain'
   document.body.classList.toggle('in-brain', current === 'brain')
   const index = !route || (route === 'brain' && !id)
-  const debate = location.hash === '#debate'
+  const debate = location.hash === '#debate' || !!pathAt(location.hash)
   const questions = route === 'brain' && id === 'questions'
   document.body.classList.toggle('at-home', index || debate || questions)
   document.body.classList.toggle('at-entrance', index || debate)

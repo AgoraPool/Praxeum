@@ -6,6 +6,11 @@ kind: Argument
 summary: Co nám cena kbelíku vody prozradí o tom, kdo ho potřebuje nejvíc?
 tags: [Subjective value, Marginal utility, Basic needs, Carl Menger, Water, Drought]
 notes: [utility, welfare-comparisons, water]
+challenges:
+  challenge-th-need: "Lidé možná přestali žádat o vodu, protože už ztratili naději."
+  question-welfare-comparisons: "Drobná oběť bohatého může zachránit život. Takové ztráty přece porovnat umíme."
+  question-water: "Za sucha může zdražení připravit chudé rodiny i o nezbytné množství vody."
+  challenge-th-labor: "Vkus se liší, ale směnné poměry může přesto vysvětlit společensky nutná práce."
 related: [economic-knowledge, growth-and-scarcity, moral-boundaries]
 sources:
   - author: Carl Menger
@@ -20,7 +25,7 @@ sources:
     note: Pasáž o společenském blahobytu vysvětluje, jaké údaje potřebujeme k porovnání užitku různých lidí.
 ---
 
-Ve vesnici se porouchá čerpadlo. Jedna rodina má zásobu vody na týden. Druhé právě došla. První rodině kbelík vody navíc zachrání rajčata, druhá bude mít večer co pít. Podle Carla Mengera se hodnota kbelíku pro každou z rodin odvíjí od toho, o co by bez něj přišla. [1]
+Ve vesnici se porouchá čerpadlo. Jedna rodina má zásobu vody na týden. Druhé právě došla. První rodině kbelík vody navíc zachrání rajčata, druhá bude mít večer co pít. Podle Carla Mengera se hodnota kbelíku pro každou z rodin odvíjí od toho, o co by bez něj přišla. Na tom stojí pojem mezního užitku. Ptáme se, co změní jeden další kbelík. [1]
 
 ## Není snad žízeň objektivní potřeba?
 

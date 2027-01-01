@@ -6,6 +6,11 @@ kind: Argument
 summary: Když Eva sestrojí čerpadlo, patří jí i voda?
 tags: [Property, Appropriation, Commons, Water rights, John Locke]
 notes: [ownership, commons, exclusion]
+challenges:
+  question-ownership: "První uživatel vyrobil čerpadlo. Půdu ale nevytvořil."
+  question-commons: "Rodiny by mohly pramen vlastnit společně."
+  challenge-ph-land: "Každému patří podíl na hodnotě, kterou nikdo nevytvořil."
+  challenge-ph-return: "Na počátku řady převodů mohlo být násilné zabrání majetku."
 related: [ownership, exclusion, public-goods]
 sources:
   - author: John Locke
@@ -16,11 +21,15 @@ sources:
   - author: Elinor Ostrom
     title: "Beyond Markets and States: Polycentric Governance of Complex Economic Systems"
     year: "2010"
-    url: https://doi.org/10.1257/aer.100.3.641
+    url: https://www.aeaweb.org/articles?id=10.1257/aer.100.3.641
     note: American Economic Review 100(3), s. 641–672. Autorka zkoumá pravidla, která si uživatelé vytvářejí pro správu společných zdrojů.
 ---
 
 Eva koupí součástky od jejich právoplatných vlastníků a v dílně z nich sestaví přenosné čerpadlo. Soused si ho chce odnést na zahradu. Právo ponechat si čerpadlo Evě umožňuje plánovat, kdy ho využije, komu ho půjčí a koho odmítne, i když by se sousedovi opravdu hodilo.
+
+## Proč by směla souseda odmítnout?
+
+Společné čerpadlo může fungovat, pokud se uživatelé dohodnou na jeho využití. Tady chce soused určit podmínky sám až poté, co Eva zaplatila součástky. Kdyby tak směl postupovat každý, kdo pro čerpadlo najde využití, měla by Eva i při zápůjčce na jediný den pramalou jistotu, že se jí vrátí.
 
 ## A co pramen?
 
