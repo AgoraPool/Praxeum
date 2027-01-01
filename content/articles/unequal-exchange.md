@@ -43,6 +43,11 @@ sources:
     year: "2024"
     url: https://www.econometricsociety.org/publications/econometrica/2024/07/01/Multinational-Enforcement-of-Labor-Law-Experimental-Evidence-on-Strengthening-Occupational-Safety-and-Health-Committees
     note: "Econometrica 92(4), 1269–1308. Published abstract on randomized enforcement at Bangladeshi suppliers and variation by management quality."
+  - author: "Ruchira Tabassum Naved, Mahfuz Al Mamun, Kausar Parvin, Samantha Willan, Andrew Gibbs and Rachel Jewkes"
+    title: "Learnings from the evaluation of HERrespect: a factory-based intervention to prevent intimate partner and workplace violence against female garment workers in Bangladesh"
+    year: "2021"
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC7833044/"
+    note: "Sections on fidelity to the intervention design, questionnaire privacy and coerced participation, with Tables 1–2."
 ---
 
 Yes, by an important measure. Goods and services consumed in wealthy countries embody far more Southern labor than flows in reverse. Valuing those hours at Northern wages gives a striking replacement cost. To estimate what a worker has lost, we also need a realistic alternative to the terms that worker faced.
@@ -88,3 +93,13 @@ Laura Boudreau worked with 29 multinational clothing buyers in Bangladesh. In a 
 Neither study randomly assigned the number of buyers. A libertarian could propose independent worker associations, published purchasing terms and freedom for suppliers to sell to other brands. The Bangladesh experiment gives contractual pressure some credibility, although the committees had a statutory basis. If the nearest alternative buyer demands the same concessions, permission to switch has little value. [7]
 
 Link order histories to pay and injury records around a change in bargaining rights. Compare factories selling similar garments with one buyer or several, tracking orders that leave and the conditions where they land. If suppliers with more buyers keep orders and pass on gains while concentrated buyers move orders after organizing, the threat has economic force. Check delivery failures and quality changes before assigning a motive.
+
+## What if an order deadline makes the safety meeting impossible?
+
+Indonesian campaigns moved wages and coincided with more closures among smaller plants. In Bangladesh buyers randomly strengthened enforcement of safety committee rules. These interventions show that conditions can change under pressure. Neither traces the orders a factory risks losing when workers demand a voice. [6, 7]
+
+Naved and colleagues tried to evaluate a program against violence in eight garment factories around Dhaka. Buyers helped recruit factories. Managers in some plants cut the planned three-hour sessions to one or two hours. Production targets and holidays helped stretch six weeks of training over ten months. Managers worried about losing business obtained the questionnaire in advance. Some warned employees against damaging disclosures. The researchers judged the final reports too unreliable to establish whether violence fell. [8]
+
+Factories chose whether to join the intervention or comparison group. They differed from the start. The investigators documented how management could frustrate the evaluation. They could neither quantify concealed incidents nor show that a buyer actually withdrew an order. [8]
+
+A brand can demand safer work and still reward managers who leave no paid time to discuss it. A voluntary purchasing agreement could give workers confidential reporting and pay suppliers for time released from production. Check whether buyers extend delivery dates when workers meet. A factory with fewer complaints and fewer chances to speak deserves closer scrutiny.

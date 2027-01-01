@@ -106,3 +106,13 @@ Cosimo Avesani reports that Cuban dependence on imported cereals averaged 73.7% 
 Pavel Vidal reconstructs trade, travel and remittance flows. His time-series model allows changes in one variable to affect others later. He finds evidence of harm to households and private activity when sanctions tighten. The response of government consumption is statistically uncertain. That distinction cannot establish whether officials shielded politically connected buyers or protected services the poorest families needed. [8, 9]
 
 A libertarian proposal should keep the common buyer available while letting a cooperative challenge its price. When comparable goods regain credit at different dates, follow permission to import, the final delivered cost and missed deliveries to schools. If pooling keeps winning on equal terms, retain it. If equally financed rivals remain barred after delays disappear, the surviving restriction needs a justification beyond the embargo.
+
+## Who lends to whom while the farmer waits?
+
+Avesani tracks the agricultural supply squeeze. Vidal finds that tighter sanctions hurt household consumption even without a clear decline in government consumption. Neither estimates what a Cuban importer saves per order by combining purchases, or how much the resulting queue costs a grower. [7, 8]
+
+Avesani’s review describes delays of six to twelve months between delivery of produce and payment to Cuban growers, citing earlier research. The article also describes foreign exchange going first to sectors outside agriculture. These constraints interact. A farm waiting for last season’s receipts may struggle to pay for fertilizer even if a central agency secures a cheaper shipment. Pooling orders can economize on bank charges while shifting part of the financing burden onto suppliers. [7]
+
+The reported delay concerns domestic purchases of produce. It is neither a measured delay on US imports nor a current average for every grower. The review does not identify how much faster competing buyers could settle bills under identical sanctions. [7]
+
+A common buyer may be the only institution a foreign bank will serve during a crisis. That deserves weight. Give an independent cooperative access to the same payment channel when it reopens. Compare costs through the next planting date, including interest, late settlement and acreage left idle. Exclusive purchasing needs a benefit that survives that accounting.

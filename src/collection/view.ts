@@ -1,6 +1,7 @@
 import { $, icon, esc } from '../shared/ui'
 import { saveButton } from '../library/saved'
 import { findNote } from '../brain/data'
+import { textByWork, versionLabels } from '../brain/fullText'
 import { collection, byNote, editions, counterpart } from './index'
 import { labels, lookup, workLink, type Selection } from './search'
 import { questions } from '../translation/questions'
@@ -41,8 +42,10 @@ window.addEventListener('praxeum-language', () => {
 })
 
 const langName = (code: Language) => (code === 'en' ? 'English' : 'Czech')
-const access = (w: Edition) =>
-  w.access === 'pdf' ? 'PDF' : w.access === 'text' ? 'Full text' : 'Record'
+const access = (w: Work) => {
+  const format = textByWork.get(w.id)?.format ?? w.access
+  return format === 'pdf' ? 'PDF' : format === 'text' ? 'Full text' : 'Record'
+}
 const jump = (w: Work) =>
   `<a href="${workLink(w)}"><span translate="no" lang="${w.lang}">${esc(w.title)}</span>${right}</a>`
 const showEdition = (w: Edition, code: Language) =>
@@ -145,13 +148,13 @@ function list() {
   draw()
 }
 function detail(w: Work) {
+  const checked = textByWork.get(w.id)
   const other = counterpart(w)
   const alternate = other || w.alternate
   const second = w.lang === 'cs' ? 'en' : 'cs'
   const questionLinks = w.notes
     .map(
-      (id) =>
-        `<a href="#note/${id}">${bilingual(findNote(id)!.title, questions[id])}${right}</a>`,
+      (id) => `<a href="#note/${id}">${bilingual(findNote(id)!.title, questions[id])}${right}</a>`,
     )
     .join('')
   const lang = language()
@@ -166,7 +169,13 @@ function detail(w: Work) {
    <h1 translate="no" lang="${w.lang}">${esc(w.title)}</h1>
    <p class="writer" translate="no">${esc(w.author)}</p>
    <p class="edition" translate="no">${esc(w.publisher)}</p>
-   ${showEdition(w, w.lang)}
+   ${checked && checked.url !== w.url ? showEdition({ ...w, url: checked.url, access: checked.format }, w.lang) : showEdition(w, w.lang)}
+   ${
+     checked
+       ? `<p class="source-note"><span>${versionLabels[checked.version]}</span> · <span>${esc(checked.locator[0])}</span></p>
+   <a class="sections-link" href="#claims/review/${checked.id}">${esc(checked.heading[0])} ${right}</a>`
+       : ''
+   }
    <h2>Reading guide</h2>
    <p class="annotation">${bilingual(w.en, w.cs)}</p>
    ${w.id === 'cz-urza-anarchokapitalismus' || w.id === 'en-rothbard-az' ? `<a class="sections-link" href="#books/${w.id === 'en-rothbard-az' ? 'RPref' : 'U17'}">${icon('BookOpen', 17)} Explore individual sections ${right}</a>` : ''}
@@ -177,6 +186,7 @@ function detail(w: Work) {
     <div>${showEdition(alternate, second)}${other ? `<a href="${workLink(other)}">Edition details ${right}</a>` : ''}</div></section>`
        : ''
    }
+    ${checked && checked.url !== w.url ? showEdition(w, w.lang) : ''}
     <p class="source-note">${w.access === 'record' ? 'This link opens a catalog record or abstract. The full text may require a subscription.' : 'The text opens on the publisher’s or archive’s site.'}</p>
    </article>
    <aside><h2>In the Brain</h2><div class="edition-questions">${questionLinks}</div>

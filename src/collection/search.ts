@@ -1,6 +1,7 @@
 import { collection, counterpart } from './index.ts'
 import { normalize } from '../shared/normalize.ts'
 import { findNote } from '../brain/data.ts'
+import { textByWork } from '../brain/fullText.ts'
 import { questions } from '../translation/questions.ts'
 import type { Format, Work } from './types.ts'
 
@@ -16,6 +17,7 @@ export const workEntries = collection.map((w) => {
   const tags = [
     w.author,
     w.publisher,
+    textByWork.get(w.id)?.doi,
     w.year,
     w.lang,
     w.lang === 'cs' ? 'česky české Czech čeština' : 'anglicky English angličtina',
@@ -57,7 +59,8 @@ export function lookup({ q, kind = '', lang = '', open = false }: Partial<Select
   ]
   const matches = []
   for (const { w, title, author, other } of index) {
-    if ((kind && kind !== w.kind) || (open && w.access === 'record')) continue
+    if ((kind && kind !== w.kind) || (open && w.access === 'record' && !textByWork.has(w.id)))
+      continue
     if (
       lang === 'both'
         ? !counterpart(w) && !w.alternate

@@ -8,6 +8,7 @@ import { bookRows, bookName } from './bookData'
 import { debates } from './debates'
 import { claims, claimKeywords, costGroup, historyGroup } from './claimData'
 import { rankedReviews, reviewTerms } from './review'
+import { reviewIntro } from './fullText'
 
 export function entries() {
   refreshCatalog()
@@ -16,11 +17,11 @@ export function entries() {
       title: 'Counterarguments',
       url: '#claims/review',
       kind: 'Index',
-      tags: 'audit debates socialist Marxist objections new evidence protiargumenty audit námitky marxismus socialismus nové důkazy',
-      body: 'All 56 answers have been revised. Scores show gaps in the original readings.',
+      tags: 'full text studies audit debates socialist Marxist objections new evidence plné texty studií protiargumenty audit námitky marxismus socialismus nové důkazy',
+      body: reviewIntro,
     },
     {
-      title: 'Latest research',
+      title: 'Third round',
       url: '#claims/follow-up',
       kind: 'Index',
       tags: '27 questions Marxist socialist evidence counterarguments latest research priority námitky priority výzkumu nové rozbory',

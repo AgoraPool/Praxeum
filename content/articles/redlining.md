@@ -43,6 +43,11 @@ sources:
     year: "2022"
     url: https://ideas.repec.org/a/eee/jfinec/v143y2022i1p30-56.html
     note: "Journal of Financial Economics 143(1), pp. 30–56. The published abstract separates results for two mortgage programs and for online lenders."
+  - author: "Douglas S. Massey, Jacob S. Rugh, Justin P. Steil and Len Albright"
+    title: "Riding the Stagecoach to Hell: A Qualitative Analysis of Racial Discrimination in Mortgage Lending"
+    year: "2016"
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6335033/"
+    note: "Author manuscript, Data and Methods, Figure 1 and Table 2, examples 1–2 on commission incentives."
 ---
 
 Private exclusion and federal underwriting reinforced each other. A neighborhood grade could record earlier segregation and deepen it later. Evidence for that feedback is a serious problem for the claim that competition quickly erases discrimination. It does not tell us how much of today’s national wealth gap came from a particular map.
@@ -88,3 +93,13 @@ Differences in which lenders served whom account for 55–65% of the disparity. 
 Bartlett and colleagues compare interest rates among borrowers they classify as equally risky. Black and Latino borrowers paid higher rates in both federal housing insurance and government-sponsored mortgage securitization channels. For loans in the latter channel, online lenders showed similar disparities to conventional lenders. Online disparities were smaller in specific federally insured samples, including refinancings in 2018–19. The studies do not trace these borrowers back to a particular 1930s map. [7]
 
 A credit union could randomly offer eligible buyers a binding second quote before the deadline. Compare total fees, rates, completed purchases and later defaults across everyone offered that option and everyone in the comparison group. Include buyers who walked away. If the gap shrinks without more defaults or failed purchases, a practical route to competition matters. If cheaper offers remain inaccessible despite equal measured risk, the claim that profit alone will undo exclusion owes us an explanation.
+
+## Who earned more when the customer paid more?
+
+Bayer and colleagues separate differences across lenders from those among borrowers using the same lender. Bartlett and colleagues compare rates across lending technologies. Both find disparities after accounting for risk. A rate on a completed loan cannot reveal whether a salesperson kept a cheaper offer out of sight. [6, 7]
+
+Massey and colleagues drew 220 statements from four US fair lending lawsuits, sampling randomly within geographic groups. Two researchers coded them independently. At least one coder identified a structural source of discrimination in 76% of the transactions described. One account explained how an officer could earn more by referring a customer who qualified for a standard mortgage to a higher-cost subprime channel. Another described a personal gain from charging higher interest. [8]
+
+The researchers sampled testimony within disputes already selected for litigation. The percentage describes coded accounts in those cases. It cannot measure prevalence across lenders, establish each allegation in court or price the loan the customer would otherwise have received. [8]
+
+A sales incentive can turn unequal access to advice into profit without a manager ordering anyone to discriminate. Competition helps only if the cheaper alternative reaches the customer. Compare identical applications under flat fees and rate-linked commissions, giving some borrowers an independent quote. Record the offers disclosed as well as the loans signed.

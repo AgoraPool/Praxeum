@@ -14,6 +14,7 @@ import {
 import { translateCzech as cs } from '../src/translation/czech.ts'
 import { collection } from '../src/collection/index.ts'
 import { articles } from '../tests/repository.mjs'
+import { fitLabels, fullTexts, versionLabels } from '../src/brain/fullText.ts'
 import { paragraph, references } from './cost-report.mjs'
 
 const en = (s) => s
@@ -59,7 +60,7 @@ export function reviewReport(app = 'http://localhost:3000/', { latestOnly = fals
           '**Who influenced events before the outcome?** A later profit can motivate an investigation. It takes dated evidence of meetings, requests and refusals to reconstruct [access to German political leaders](#audit-business-hitler) or [a company’s role in US intervention](#audit-capital-coups). Even a documented meeting can leave the decisive alternative unknown.',
           '**Kdo zasahoval do dění před rozhodnutím?** Pozdější zisk může být podnětem k pátrání. K rekonstrukci [přístupu k německým politikům](#audit-business-hitler) či [úlohy firmy v americkém zásahu](#audit-capital-coups) potřebujeme datované záznamy o schůzkách, žádostech i odmítnutích. Ani doložené setkání nemusí odhalit, co by se stalo bez něj.',
         ]),
-    '[Latest research · Nové rozbory](' +
+    '[Third round · Třetí kolo](' +
       app +
       '#claims/' +
       latestReview.id +
@@ -96,6 +97,7 @@ export function reviewReport(app = 'http://localhost:3000/', { latestOnly = fals
     const c = claimById.get(r.id)
     const a = articles.find((a) => a.id === r.id)
     const studies = reviewRecords(r)
+    const checked = fullTexts[r.id]
     lines.push(
       `<a id="audit-${r.id}"></a>`,
       '## ' + r.title,
@@ -114,6 +116,8 @@ export function reviewReport(app = 'http://localhost:3000/', { latestOnly = fals
       lines.push(
         '**' + tr('Revised answer') + '** — ' + tr(r.reply),
         `[${tr('Jump to the new section')}](#${r.id}-new-${tr === en ? 'en' : 'cs'})`,
+        `**${tr('Full study')} · ${tr(fitLabels[checked.fit])}** — [${tr(checked.heading[0])}](${app}#read/${r.id}/evidence)`,
+        `[${tr(versionLabels[checked.version])}](<${checked.url}>) · ${tr(checked.locator[0])}`,
       )
       lines.push(
         '> **' + tr('What would help decide?') + '** ' + tr(r.test),

@@ -53,6 +53,11 @@ sources:
     year: "1943"
     url: "https://mronline.org/2010/05/22/political-aspects-of-full-employment/"
     note: "Section II, paragraph 4. Kalecki explains why the desire to discipline labor can conflict with the profits from full employment. The trade example here extends that argument."
+  - author: "Philipp Pfeiffer, Janos Varga and Jan in ’t Veld"
+    title: "Quantifying spillovers of coordinated investment stimulus in the EU"
+    year: "2023"
+    url: "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/FFCCAAA20BD98AC50A93A4F24562EAD4/S1365100522000487a.pdf/div-class-title-quantifying-spillovers-of-coordinated-investment-stimulus-in-the-eu-div.pdf"
+    note: "Pfeiffer, Varga and in ’t Veld, sections 5.2–5.3, Table 3 and Graph 7"
 ---
 
 A credible plan to reduce borrowing can encourage private investment. Historical evidence also shows that deficit cuts can depress demand, particularly when businesses have few reasons to expand. A plan that loses less output than a tax increase may still deepen a slump.
@@ -102,3 +107,13 @@ With euro interest rates stuck at the lower bound, average Greek GDP rises about
 No country can count on every trading partner running a deficit forever. Yet households can buy more from one another, private investment can expand and countries outside the group can absorb exports. The accounting constraint limits simultaneous gains in net exports. It places no such ceiling on gains from exchange. A credible market response should identify who can finance the new orders before suppliers dismiss trained crews.
 
 Compare simultaneous cuts with staggered project cancellations and voluntary extensions of debt maturities. Hold the present value of promised payments fixed, then price the risk that waiting increases default. Match firms borrowing from the same bank by industry and use their customer shares before the cuts to predict exposure. If sales and hours fall particularly at firms serving countries that cut first, the trade channel gains support. If losses instead follow the lender across unrelated markets, investigate credit first.
+
+## How much passes through the trading partner?
+
+Goujard relates trading partners’ cuts to domestic outcomes. House and colleagues simulate what might have happened with different spending paths. One more comparison is useful. How much does an estimate change if the same national plans operate together rather than in isolation? [7, 8]
+
+A model of European recovery investment puts EU output in 2026 more than 1.2% above its no-policy baseline. Add up the domestic effects of 27 separate plans while ignoring spillovers and the gain is around 0.8–0.9%. In a six-year simulation the Spanish plan alone raises Portuguese output by 0.15%. An order can travel through an intermediate supplier before reaching the final producer. [10]
+
+These are simulated gains from investment, conditional on productive public capital, financing and monetary policy. Reversing their signs would overlook the difference between canceling new orders, cutting transfers and raising taxes during a debt crisis. [10]
+
+The coordination argument gains a concrete prediction. Even a supplier selling only at home could lose orders if its domestic customer exports to a country making cuts. A market reply about resources moving to better uses needs to follow subsequent contracts and costs. Compare both direct and indirect exporters with similar bank exposure.

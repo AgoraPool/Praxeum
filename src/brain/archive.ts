@@ -2,6 +2,7 @@ import { searchCzech } from '../translation/language'
 import { citations } from '../studies/references'
 import { $, esc, icon } from '../shared/ui'
 import { evidence, notes } from './data'
+import { textBySource } from '../collection/index'
 import type { Evidence } from './archiveType'
 import './archive.css'
 
@@ -207,6 +208,7 @@ function seriesLink(record: Evidence) {
 
 function recordPage(record: Evidence) {
   const linkedStudies = citations.get(record.id) ?? []
+  const checked = textBySource.get(record.url)
   const related = record.notes.map((id) => byId.get(id)).filter((note) => note !== undefined)
   $('#main').innerHTML = `<article id="${record.id}" class="archive archive-record wrap">
     <div class="archive-heading">
@@ -233,6 +235,13 @@ function recordPage(record: Evidence) {
           <h2>Where to look</h2>
           <p>${esc(record.locator)}</p>
           ${sourceLink(record, 'Open source')}
+          ${
+            checked
+              ? `<h2>Full study</h2><p>${esc(checked.locator[0])}</p>
+            ${checked.url === record.url ? '' : sourceLink({ ...record, url: checked.url }, 'Full study')}
+            <a class="review-index" href="#claims/review/${checked.id}">${esc(checked.heading[0])} ${icon('ArrowRight', 16)}</a>`
+              : ''
+          }
         </div>
         <nav class="archive-related" aria-label="Related arguments">
           ${linkedStudies.length ? `<h2>Argument studies</h2>${linkedStudies.map(([id, title]) => `<a href="#studies/${id}">${esc(title)} ${icon('ArrowRight', 16)}</a>`).join('')}` : ''}

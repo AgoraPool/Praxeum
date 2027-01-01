@@ -98,3 +98,13 @@ Sarah Karlsberg Schaffer studied Scotland’s introduction of free personal care
 A professional who helps with bathing might make it possible for two siblings to share shopping and meals. More relatives would report helping even if the primary caregiver finally had a day off. This is one possible explanation. The Scottish estimates cannot tell us whether the English daughter would volunteer another hour if a visit returned. Adding a service in one country need not reverse the effects of withdrawing one elsewhere.
 
 A mutual insurer could pay for respite days out of its reserves and let a caregiver request them directly. Before counting a single pound saved, ask whether the caregiver can decline a task without leaving the patient unsafe. Compare missed visits, lifting injuries and days free of care among households with equally frail relatives, including those without a nearby daughter. A scheme that works only while she is available has made her its insurer of last resort.
+
+## Does the carer’s age change the health cost of a cut?
+
+Japan’s reform connects restricted services with long care days and carers’ health. Scotland’s expansion tells us who began helping and how hours shifted. Counting helpers in Scotland cannot establish whether an older spouse in Japan could safely take on the extra work. [8, 9]
+
+Miyawaki and colleagues repeated the Japanese comparison separately for younger and older people caring for a relative at home. They matched caregivers in households facing cuts with those looking after people whose higher needs preserved coverage. Among carers aged 65 or older the relative rise in reports of poor health was 4.4 percentage points, with a 95% confidence interval from 1.6 to 7.1 points. This deterioration was significantly larger than among younger carers. [8]
+
+The researchers found no clear age difference in the change in care intensity. That weakens a simple explanation involving more hours for older people. Tasks may differ in difficulty, and successive surveys can capture different households. [8]
+
+Two identical savings in a public budget can impose very different costs on two families. An insurer or mutual aid society should ask who can lift a patient safely before assuming that help at home is available. Compare injury and recovery after restoring a professional visit to households with similar tasks but carers of different ages.

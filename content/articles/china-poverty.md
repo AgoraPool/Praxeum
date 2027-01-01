@@ -63,6 +63,11 @@ sources:
     year: "2003"
     url: "https://ideas.repec.org/a/eee/jcecon/v31y2003i3p414-428.html"
     note: "Journal of Comparative Economics 31(3), pp. 414–428. RePEc labels its abstract as borrowed from another version. Compare the two accounting returns."
+  - author: "Maho Shiraishi and Go Yano"
+    title: "Efficiency of Chinese Township and Village Enterprises in the 1990s Based on Micro Data for Wuxi City, 1991–97"
+    year: "2004"
+    url: "https://www.ide.go.jp/library/English/Publish/Periodicals/De/pdf/04_03_05.pdf"
+    note: "Pages 447–449, table V, specifications (c) for 1996 and 1997 and the conclusion."
 ---
 
 Greater freedom for farm households was central to early gains. Later trade, industrial competition, infrastructure and targeted aid had different roles. China’s experience gives strong reasons to take incentives seriously and weak grounds for declaring any whole system the winner.
@@ -114,3 +119,13 @@ Both findings could hold. Imagine the lathe still makes parts for ten pumps a da
 ## Who could refuse the guarantee?
 
 A libertarian can defend a jointly owned workshop that members choose to finance. The harder question is whether rival workshops could borrow on comparable terms without political sponsorship. Compare communities before and after independent lenders enter, including failed firms. Record loan losses, school fees and earnings of families initially below the poverty line. If collective firms keep creating better jobs on equal credit terms while covering their own defaults, advocates of compulsory privatization lose a central argument. If an outsider can offer the same security yet cannot obtain a loan, the success of the favored shop is weak evidence for its ownership form.
+
+## Was the workshop short of ownership rights or cash for materials?
+
+Yano and Shiraishi measure how effectively Wuxi workshops used inputs. Chang and colleagues follow returns to owners as contracts and control changed. Neither comparison tells us whether an otherwise identical workshop would have obtained a loan without village backing, or whether the guarantors came out ahead. [10, 11]
+
+In a separate paper on the same city and overlapping period, Shiraishi and Yano ask which collective enterprises fell furthest behind. They estimate output given inputs, then relate the unexplained difference to working capital. With 127 observations in 1996 and 104 in 1997, firms with more working capital relative to fixed capital performed better in both years, even after allowing for industry and working capital per employee. A workshop can own a lathe and lack money to buy the metal. [12]
+
+Lenders may supply more funds to workshops already doing well. Unmeasured demand can raise both cash balances and output. Reusing the Wuxi setting adds a financial mechanism but gives little independent evidence about other regions. [12]
+
+A collective guarantee could unlock productive work that a new private owner could not finance. It could also divert scarce credit from an equally promising outsider. Compare guaranteed and independent borrowers around a change in bank access. Count defaults paid from village revenue alongside the extra wages before crediting the guarantee with reducing poverty.

@@ -53,6 +53,11 @@ sources:
     year: "2024"
     url: https://ideas.repec.org/a/bla/reesec/v52y2024i1p73-109.html
     note: "Real Estate Economics 52(1), pp. 73–109. The abstract compares missing second liens on mortgages held by lenders and those sold into private securities."
+  - author: "John M. Griffin and Gonzalo Maturana"
+    title: "Who Facilitated Misreporting in Securitized Loans?"
+    year: "2016"
+    url: "https://www.jgriffin.info/_files/ugd/87bb7a_d9418c4b4dd649c2b5f4a228211ffac6.pdf"
+    note: "Griffin and Maturana, pp. 402–403, Figure 3 and discussion of same-lender pairs"
 ---
 
 Selling loans can weaken incentives to check borrowers. The evidence from a famous credit score comparison is disputed. Explaining the scale of the crisis also requires a reason why losses spread through highly indebted households and financial firms.
@@ -100,3 +105,13 @@ Yavas and Zhu use nationwide mortgage servicing data to examine lenders’ own p
 Some errors can arise early. An issuer can also catch some before purchase. Loans chosen for sale may differ in ways missing from the data, so forcing a bank to hold a loan need not reproduce either comparison. [9]
 
 A credible contractual remedy would timestamp both liens at closing, preserve each handoff and require the seller to post collateral for false warranties. Randomly audit retained and sold files against independent records. Where do omissions first appear, who could correct them, and do buyers actually recover from a failed seller? If verification costs swallow the savings or warranties vanish in insolvency, invoking a right to sue offers little protection.
+
+## Did both loans come from one lender?
+
+The first comparison identifies undisclosed debt in securities. The second finds omissions even when lenders retain loans. That weakens a simple story about selling the risk onward. Neither headline tells us whether a lender already held evidence contradicting the description supplied to investors. [8, 9]
+
+Griffin and Maturana link loan disclosures to property records for privately securitized mortgages. An unreported second lien appeared on 10.2% of all loans in their sample. In 6.9% of all loans the omitted claim came from the very lender originating the first mortgage. Dividing those figures puts 67.6% of the omissions inside one lender’s own origination business. A borrower quietly visiting a second bank cannot explain that subset. [10]
+
+The institution possessed both records. Different desks may have handled them. The match cannot alone identify an employee’s intent or distinguish a faulty data transfer from a deliberate omission by a lender or securities underwriter. [10]
+
+A critique of fees for volume now has a specific checkpoint. Compare the lender’s dated files, the tape received by the arranger and the final disclosure. A contractual warranty helps only if someone can check those versions and recover losses from the party responsible after defaults arrive.

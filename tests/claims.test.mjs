@@ -3,11 +3,15 @@ import { readFileSync } from 'node:fs'
 import { claimReport } from '../scripts/claim-report.mjs'
 import { costReport } from '../scripts/cost-report.mjs'
 import { reviewReport } from '../scripts/review-report.mjs'
+import { fullTextReport, fullTextCsv } from '../scripts/fulltext-report.mjs'
+import { fullTexts, fitLabels, versionLabels } from '../src/brain/fullText.ts'
+import { studies } from '../src/brain/fullTextData.ts'
 import { reviews } from '../src/brain/reviewData.ts'
 import {
   priority,
   rankedReviews,
   reviewModes,
+  reviewRecords,
   reviewLabels,
   latestReview,
 } from '../src/brain/review.ts'
@@ -23,8 +27,80 @@ import {
   costTopics,
 } from '../src/brain/claimData.ts'
 import { evidence } from '../src/brain/data.ts'
-import { collection } from '../src/collection/index.ts'
+import { collection, editions, textBySource } from '../src/collection/index.ts'
+import { lookup } from '../src/collection/search.ts'
 import { translateCzech } from '../src/translation/czech.ts'
+
+test('all 56 objections have a traceable full-text check and matching bilingual passages', () => {
+  const report = fullTextReport()
+  const csv = fullTextCsv()
+  assert.ok(csv === readFileSync(new URL('../docs/fulltext.csv', import.meta.url), 'utf8'))
+  assert.equal(csv.trim().split('\n').length, 113)
+  assert.doesNotMatch(report + csv, /undefined/)
+  for (const e of reviews.flatMap(reviewRecords)) assert.ok(csv.includes(e.url))
+  assert.ok(
+    readFileSync(new URL('../docs/FULLTEXT.md', import.meta.url), 'utf8') === report,
+    'Run node scripts/fulltext-report.mjs',
+  )
+  assert.equal(studies.length, reviews.length)
+  assert.deepEqual(new Set(Object.keys(fullTexts)), new Set(reviews.map((r) => r.id)))
+  for (const key of ['doi', 'url'])
+    assert.equal(new Set(studies.map((s) => s[key])).size, reviews.length)
+  const open = new Set(lookup({ open: true }))
+  const reviewed = new Set()
+  for (const r of reviews) {
+    const s = fullTexts[r.id]
+    assert.ok(Object.hasOwn(fitLabels, s.fit) && Object.hasOwn(versionLabels, s.version))
+    assert.match(s.doi, /^10\.\d{4,9}\/[^\s"<>]+$/i)
+    assert.match(s.url, /^https:\/\/[^\s"'<>]+$/)
+    assert.ok(['text', 'pdf'].includes(s.format))
+    const a = articles.find((a) => a.id === r.id)
+    const cite = (url) => a.sources.findIndex((ref) => ref.url === url) + 1
+    const n = cite(s.url)
+    assert.ok(n > 0 && a.sources[n - 1].year === s.year, r.id)
+    const pair = reviewRecords(r)
+    const section = a.sections.find((part) => part.heading === s.heading[0])
+    assert.deepEqual(
+      section?.paragraphs,
+      [
+        `${s.gap[0]} [${pair.map((e) => cite(e.url)).join(', ')}]`,
+        `${s.finding[0]} [${n}]`,
+        `${s.limit[0]} [${n}]`,
+        s.verdict[0],
+      ],
+      r.id,
+    )
+    for (const [en, cs] of [s.heading, s.gap, s.locator, s.finding, s.limit, s.verdict]) {
+      assert.equal(translateCzech(en), cs, r.id)
+      assert.ok(cs && cs !== en && report.includes(en) && report.includes(cs), r.id)
+    }
+    for (const text of [
+      s.doi,
+      s.url,
+      s.journal,
+      s.title,
+      '#read/' + r.id + '/evidence',
+      '#claims/review/' + r.id,
+      ...pair.flatMap((e) => [e.url, e.locator, translateCzech(e.locator)]),
+    ])
+      assert.ok(report.includes(text), text)
+    if (s.lang === 'en' || s.lang === 'cs') {
+      const work = editions.get(s.work)
+      assert.ok(work && open.has(work) && work.lang === s.lang, r.id)
+      assert.equal(textBySource.get(work.url), s)
+      for (const e of pair) if (e.url === work.url) reviewed.add(e)
+    } else assert.ok(['fr', 'ru'].includes(s.lang) && !s.work)
+  }
+  const citedAbstract = (e) => /abstract/i.test(e.locator)
+  assert.equal(reviews.flatMap(reviewRecords).filter(citedAbstract).length, 83)
+  assert.equal(reviewed.size, 35)
+  assert.equal([...reviewed].filter(citedAbstract).length, 18)
+  assert.equal(studies.filter((s) => s.version === 'published').length, 43)
+  assert.deepEqual(
+    Object.keys(fitLabels).map((k) => studies.filter((s) => s.fit === k).length),
+    [7, 37, 12],
+  )
+})
 
 test('one bilingual counterargument per debate with explicit and reproducible research priorities', () => {
   assert.equal(reviews.length, 56)

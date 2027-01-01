@@ -48,6 +48,11 @@ sources:
     year: "2012"
     url: "https://ec.europa.eu/economy_finance/publications/occasional_paper/2012/pdf/ocp94_en.pdf"
     note: "Read the memorandum on specific economic policy conditionality, section 4.1 on page 147. It lists the wage measures required before disbursement."
+  - author: "Andreas Georgiadis, Ioannis Kaplanis and Vassilis Monastiriotis"
+    title: "Minimum wages and firm employment: Evidence from a minimum wage reduction in Greece"
+    year: "2020"
+    url: "https://eprints.whiterose.ac.uk/187127/1/1-s2.0-S0165176520301750-main.pdf"
+    note: "Georgiadis, Kaplanis and Monastiriotis, Table 1, columns 2–6 and note 6"
 ---
 
 Greece reduced what it owed participating bondholders. The rescue also let some creditors exit before the exchange, shifted risk onto public balance sheets and required action to stabilize banks. The claim that creditors escaped every loss fails. The objection that political choices shaped which creditors lost money survives.
@@ -91,3 +96,13 @@ Georgiadis and colleagues compare firms with different youth employment shares. 
 Earlier IMF programmes imposed milder labour conditions on democracies with politically stronger workers. Domestic bargaining can shape what looks like an external command. Recover dated Greek proposals with comparable cash needs, bank support and expected repayment. A rejected alternative protecting wage floors, followed by a documented threat to withhold funds over that clause, would identify leverage more sharply than the signed text alone. [6, 8]
 
 A libertarian can oppose a compulsory wage floor and still challenge a taxpayer-backed lender’s authority to rewrite collective terms. The document establishes a financing condition. Who insisted on it, who benefited overall and who had the right to decide are three further questions.
+
+## Which firms actually hired young workers?
+
+Earlier IMF agreements link bargaining power to labor conditions. The Greek employment study follows firms after a specific wage change. The two tell us more about plausible influence and the distribution of consequences than about which alternatives creditors rejected in negotiations. [6, 7]
+
+The authors compare changes between December 2011 and December 2012, adjusting for earlier trends. In the firm regressions with 22,392 observations, the estimated change in employment below age 25 becomes less favorable as the initial share of young employees increases. Note 6 shows how uncertain the sign is. Across a wide middle range, including firms with one-third young employees, a zero effect remains statistically plausible. [9]
+
+The comparison needs prior trends to remain informative through a severe recession. A collapse in demand concentrated in youth-intensive industries could alter the estimates. There was no otherwise identical Greece free of loan conditions against which to measure total employment. [9]
+
+The deeper cut to the youth minimum did not guarantee the strongest youth hiring where employers already relied on young workers. That puts pressure on the employment rationale for the clause. Proving a transfer orchestrated by creditors still requires dated loan proposals, evidence of vetoes and a comparison of actual incomes under feasible alternatives.

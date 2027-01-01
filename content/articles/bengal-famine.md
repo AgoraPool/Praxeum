@@ -95,3 +95,13 @@ The majority anticipated a second purchase. If the city received less through of
 Match changes in employer allocations to railway receipts, private purchases and village prices along routes that remained open. Compare districts with similar harvest damage. Sustained increases in rural supplies after an urban cut would favor the dissenters. A near equal rise in purchases back toward Calcutta would favor the majority’s mechanism. Neither finding would settle who deserved protection.
 
 Sarkar’s research on the Hindu Mahasabha documents caste and class bias in private relief. An anarcho-capitalist proposal needs more than generous donors. Could a rejected family redeem its claim through a second distributor without an employer’s or party official’s approval? Count refusals alongside meals served. Competition among kitchens offers little protection where every kitchen recognizes the same gatekeeper. [8]
+
+## Could a village family follow the rice into Calcutta?
+
+Mallik identifies protected urban jobs and channels of supply. Sarkar examines discrimination in private relief. Together they explain why reaching a city or finding a charity need not secure a meal. Neither study follows a specific consignment from a village to an employer’s shop. [7, 8]
+
+Mallik brings together accounts of subsidized food for workers in war industries and of rural families moving to Calcutta in search of relief. Reaching the same city gave these families no automatic access to an employer’s supplies. Her discussion of charitable kitchens identifies a further restriction. Several served food at the same hour. Someone relying on these kitchens could have a choice of queues and still be unable to collect a second meal. [7]
+
+The account illustrates a barrier to access. It cannot say how many people missed meals for this reason. Serving simultaneously might spread a fixed number of portions among more families, leaving each one with less. [7]
+
+The class objection survives evidence that rice reached the city and private kitchens opened. Compare actual daily intake among equally poor households with and without employer access. A critic of state privilege must also ask whether independent relief accepted all comers. To establish diversion, match these records to purchases and deliveries in the supplying villages.

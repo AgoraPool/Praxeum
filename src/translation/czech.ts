@@ -25,6 +25,7 @@ import { sovietResearchCs } from './sovietResearchCs.ts'
 import { claimCs } from '../brain/claimData.ts'
 import { reviewCs } from '../brain/reviewData.ts'
 import { reviewLabels } from '../brain/review.ts'
+import { fullTextCs } from '../brain/fullText.ts'
 import { marketsResearchCs } from './marketsResearchCs.ts'
 import { laborResearchCs } from './laborResearchCs.ts'
 import { ethicsResearchCs } from './ethicsResearchCs.ts'
@@ -98,6 +99,7 @@ const edited: Record<string, string> = Object.assign(
   claimCs,
   reviewLabels,
   reviewCs,
+  fullTextCs,
   tagsCs,
   studyTitles,
   coreCs,

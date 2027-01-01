@@ -118,3 +118,13 @@ A later study with several of the same authors examines a specific rival explana
 Compare districts with similar harvest damage, access to rail, freight duties and urban populations to supply. Look for actual dispatches after priority rations and record who received the cargo. A documented return flow to hungry districts would support the railway argument. A persistent ethnic disparity in grain retained and permission to leave after those comparisons would weaken it. Matching only by the amount taken ignores how much was there to begin with. [7, 11]
 
 The libertarian objection is strongest where families had relatives willing to feed them elsewhere. Giving freight priority on a crowded train could delay their trip. Intercepting people and sending them back to a hungry village requires another justification. Nor does an appeal to freedom of movement feed someone unable to travel. Reserve claims for dependants must survive even when no member of the household can work. [5]
+
+## Did similar grain collections imply similar losses?
+
+Wolowyna and colleagues compare the timing of rural relief. Levchuk and colleagues compare grain collections and excess deaths across regions. Several authors and demographic reconstructions overlap. Neither paper measures how many extra food trains ran because a particular crew received a priority ration. [10, 11]
+
+Levchuk and colleagues report almost identical amounts of grain collected in 1932 from collective and independent farms per thousand rural residents in two Soviet regions. The North Caucasus supplied 197.1 tons and the Central Volga 197.4. Yet reconstructed rural excess deaths over 1932–34 were 111.2 per thousand in the first region and 34.4 in the second. Even a close match on recorded deliveries can hide a threefold difference in losses. [11]
+
+These are regional totals divided by population. Neither the harvest remaining after collection nor rail obligations are held constant. The comparison cannot assign the gap to ethnicity, deliberate repression, disease or different access to other foods. [11]
+
+Supplying essential transport could explain why some grain moved. It leaves the treatment of those who tried to leave unresolved. Check district stocks after collection and relief, then compare travel permits among families facing similar shortages. A disparity in permits even where no scarce train seat was requested would be especially difficult to explain by freight needs.

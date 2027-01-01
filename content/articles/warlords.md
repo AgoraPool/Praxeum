@@ -65,6 +65,11 @@ sources:
     year: "2023"
     url: https://ideas.repec.org/a/eee/pubeco/v222y2023ics0047272723000269.html
     note: "Journal of Public Economics 222, article 104844. Abstract on free representation in New York City housing court and case outcomes."
+  - author: "Mike Cassidy and Janet Currie"
+    title: "The effects of legal representation on tenant outcomes in housing court: Evidence from New York City’s Universal Access program"
+    year: "2023"
+    url: "https://miketcassidy.com/files/cassidy-currie-2023-evictions-jpube.pdf"
+    note: "Page 14, Table 3, columns 2 and 4, and the discussion of the effect across all cases."
 ---
 
 An armed firm could become a government. Losing customers can deter misconduct while customers can still leave. Once the firm can collect from people who cancel, its incentives change. There is also a peaceful route to concentrated power. A network that settles disputes can acquire the last word over who may enforce a judgment.
@@ -124,3 +129,13 @@ Here a public authority supplied the incentive. Repealing the penalty could remo
 Mike Cassidy and Janet Currie used the rollout of free housing lawyers in New York City and court records by address from 2016 to 2019. Tenants who gained representation were less likely to face eviction warrants or actual eviction. The comparison depends on expanding access to counsel being separable from other changes in local eviction risk. Even a successful defense against eviction leaves the question of compensation for a search unanswered. [10]
 
 A libertarian can start from the tenant’s rights under the lease. Renting out a home gives up some control over it. A tenants’ association could buy legal cover independently and require the patrol to post a bond payable directly to residents after an adverse ruling. The decisive case is the resident whose landlord refuses those terms. Can she still prevent an unauthorized search, obtain a hearing before renewal and collect damages without her opponent’s permission? Count people who moved away after complaining. If only owners can enforce awards against guards, competitive bidding has protected the customer at the expense of the person being policed.
+
+## How many evictions could an independent lawyer prevent?
+
+In Milwaukee an official penalty encouraged landlords to deter calls for help. New York lawyers helped tenants defend possession. Both studies concern the risk of losing a home. Neither tests whether tenants can contest a search by the owner’s contractor without needing the owner’s consent. [9, 10]
+
+Cassidy and Currie analyzed 727,692 New York housing court cases. As the legal aid program reached each postal district, the share of cases with tenant counsel rose by an estimated 12.4 percentage points. The probability of an eviction warrant being executed fell by about one point across all cases. For tenants who gained counsel because of the rollout, the estimated reduction was 8.4 points. The estimates answer different questions about the reach and effectiveness of representation. [11]
+
+The larger estimate assumes that the program changed eviction through access to lawyers. Comparing repeated cases at the same address reduced the estimate to 5.8 points and made it statistically uncertain. That comparison also excludes many addresses. [11]
+
+A right on paper buys little if only a landlord can afford to invoke it. A tenant union could pool legal expenses independently of the patrol contract. The New York results give that proposal a reason to exist, while raising a question for its backers. Would the fund represent the person who could never afford to join?

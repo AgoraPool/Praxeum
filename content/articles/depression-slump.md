@@ -73,6 +73,11 @@ sources:
     year: "1956"
     url: "https://www.marxists.org/cestina/marx-engels/1894/kapital3/ch30.htm"
     note: "In the Czech text, search for the phrase “omezená spotřeba mas” and follow the subsequent distinction between credit problems and real purchases and sales."
+  - author: "Benjamin L. Collier, Cameron M. Ellis and Benjamin J. Keys"
+    title: "The Cost of Consumer Collateral: Evidence from Bunching"
+    year: "2025"
+    url: "https://www.econometricsociety.org/publications/econometrica/2025/05/01/The-Cost-of-Consumer-Collateral-Evidence-from-Bunching/file/ecta200790.pdf"
+    note: "Collier, Ellis and Keys, collateral thresholds and Table IV, column 4, pp. 802–803"
 ---
 
 Unsold goods and desperate need could coexist because orders depend on purchasing power and expectations. A fall in spending helps explain the onset. To explain why the slump deepened, follow the banks that financed orders and the rules that constrained their response.
@@ -118,3 +123,13 @@ A useful test looks at a payment that ends on schedule. A household able to borr
 A dollar repaid reaches a creditor. The aggregate argument needs a reason why creditors spend or lend less promptly than borrowers cut purchases. Bank losses, fear of further defaults and a shortage of creditworthy orders could all delay reuse. A fall in sales might then force shorter hours at the mill, confirming the fear that started the cuts. Redistribution toward indebted workers could sustain orders under those conditions. The later vehicle study cannot tell us the size of that effect in 1930. [7, 11]
 
 A lender could promise to sell repossessed furniture transparently and return the proceeds above the debt and agreed costs. Compare such contracts with forfeiture at similar dealers, holding prior earnings and local layoffs as constant as possible. Track grocery purchases, repossessions and the next buyers’ down payments. If protecting equity softens the spending cut but prices poor applicants out of credit, both effects belong in the verdict. If families without debt cut just as deeply, uncertainty deserves more weight.
+
+## How far will borrowers go to avoid a lien?
+
+Olney connects the 1930 contraction to the cost of default. The vehicle study tracks spending when scheduled payments end decades later. Neither comparison directly varies the risk of losing a pledged asset while holding the economic shock fixed. Disaster lending offers a separate test of that incentive. [10, 11]
+
+US federal disaster loans above a threshold required homeowners to pledge their home. The threshold rose from $10,000 to $14,000 and then $25,000 over 2005–18. Borrowing clustered at the limit. The researchers use changes in how close eligible amounts were to the limit to distinguish collateral from borrower selection. Their preferred estimate puts the default hazard about 36% lower with collateral. [14]
+
+The estimate is a relative change in the risk of default among loans still at risk. Households might pay by cutting purchases, drawing on savings or working longer. The study does not observe 1930 installment buyers or distinguish those responses for them. [14]
+
+The threat of loss can protect the lender even while distress grows. That gives the demand argument a plausible first step. It also explains why security can make lending possible. The historical dispute turns on how much spending borrowers sacrificed to stay current and whether others spent the funds creditors recovered.

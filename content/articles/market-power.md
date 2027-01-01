@@ -48,6 +48,11 @@ sources:
     year: "2017"
     url: https://ideas.repec.org/a/wly/emetrp/v85y2017i6p1763-1791.html
     note: "Econometrica 85(6), pp. 1763–1791. The abstract distinguishes observed retail price movements from simulated prices under independent competition."
+  - author: "Nathan H. Miller and Matthew C. Weinberg"
+    title: "Understanding the Price Effects of the MillerCoors Joint Venture"
+    year: "2017"
+    url: "https://www.nathanhmiller.org/mwbeer.pdf"
+    note: "Miller and Weinberg, Table X, columns i, iii and v, 2011 calculations"
 ---
 
 A firm can lose money now to weaken a rival. For that strategy to pay, the firm must also keep customers paying extra long enough afterward. A cartel faces a different problem. Its members have to make the price cut unattractive to each other. [1, 2]
@@ -105,3 +110,13 @@ But a price rise common to every market would vanish from a comparison of differ
 These estimates share an episode and a coauthor. Adding their percentages would mix different comparisons. The second result makes softer rivalry plausible, though a mistaken model of demand or costs could also distort the benchmark. Parallel price increases alone establish no secret pact. [7, 8]
 
 A libertarian can defend a purchase made with the owners’ consent while acknowledging a real loss for passengers. Test the promise of entry at docks where outsiders can actually lease a berth. Follow fares, sailing frequency and waiting times through the first renewal of berth contracts. If rivals can enter cheaply yet the combined owner sustains higher fares without better service, an appeal to freedom of contract needs an independent moral defense.
+
+## What would an independent rival have charged?
+
+Both papers study the same beer combination. The first uses differences in overlap and freight savings across markets. The second asks whether the largest remaining rival also priced less aggressively. Their separate estimates cannot be added as independent costs. [7, 8]
+
+The sales-weighted average price for twelve-packs of ABI’s flagship brands was $10.03. Miller and Weinberg estimate $9.43 without the merger and $9.38 with the merger and its cost savings if firms set prices independently. Across all products, their model puts the loss of consumer surplus at 3.7% relative to no merger. Keep the new ownership and efficiencies but remove coordinated pricing and the estimated loss shrinks to 0.2%. [9]
+
+Only the first price came from the checkout. The alternatives depend on estimated substitution between brands, costs and the pricing game. A pattern consistent with coordination cannot establish an explicit agreement or show how much a later entrant could undo. [9]
+
+Common ownership really can make a lost sale less costly. In this example the larger estimated harm depends on conduct beyond the merged firm. A market defense based on entry needs evidence on access to distributors and shelf space. Follow rival markups where new suppliers actually secure both.

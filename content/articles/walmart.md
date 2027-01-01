@@ -105,3 +105,13 @@ In firms facing financial constraints, investment rose by about $186,000 at the 
 Duchin and Sosyura find that division managers with social ties to the chief executive receive more capital. Where oversight is weak the authors find evidence consistent with favoritism and lower investment efficiency. Where headquarters knows little about local projects a trusted connection can convey useful information. Appointments and friendships are selective, so cutting every tie need not improve outcomes. [6]
 
 These studies concern other firms. They give a socialist a stronger argument than counting Walmart shipments. People can redirect scarce investment productively without selling each plant to the highest bidder. A federation of public firms could try competing project teams, independent forecasts and published reviews of rejected proposals. A market advocate should ask what happens when the same body finances every alternative. Can a rejected team find another sponsor, and can outsiders withdraw resources from a persistently mistaken board? Those are concrete tests of the proposed federation.
+
+## Did the whole firm gain when one plant won?
+
+The flight study tracks investment shifts and total productivity. The study of managers’ ties to executives shows that influence can help or hurt depending on governance. Their combination leaves a question about the same decision. Did personal access merely divert investment toward a favored plant? [5, 6]
+
+A new airline route shortened the journey from head office to a plant. Across 33,695 firm-year observations from 1977 to 2005, the authors estimated an increase in firm productivity under two different ways of identifying financing constraints. Even in constrained firms, the estimated effect on the firm’s return on capital was positive under both classifications. At the plants losing resources, the estimated productivity decline was small and statistically uncertain. [5]
+
+Better supervision and stronger lobbying can occur together. The aggregate gain weakens an explanation based entirely on favoritism. It does not show that the plant received the best possible budget or that the forgone projects had zero value. [5]
+
+The socialist has evidence that direction inside a firm can improve on leaving resources in place. The Austrian can ask which outside bid would have beaten the internal choice. These manufacturing firms faced external markets. To test the claim about Walmart itself we would need its rejected proposals and supplier offers.

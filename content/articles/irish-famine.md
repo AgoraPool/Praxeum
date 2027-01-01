@@ -63,6 +63,11 @@ sources:
     year: "2016"
     url: https://ideas.repec.org/a/eee/deveco/v121y2016icp258-277.html
     note: "Journal of Development Economics 121, pp. 258–277. The abstract compares blight, population and livestock across districts with different access to loan funds."
+  - author: "Wesley Hutchinson"
+    title: "‘And this in thriving and prosperous Antrim!’: An Anglo-Irish landlord’s perspective on the Famine"
+    year: "2014"
+    url: "https://journals.openedition.org/rfcb/pdf/263"
+    note: "Consolidation and colonization, pages 100–102, especially note 33"
 ---
 
 British reliance on trade and inadequate relief left people exposed to a lethal gap between harvests. Food exports were real. Counting ships alone misses both the imports that eventually arrived and the rules that kept families from getting food in time.
@@ -114,3 +119,13 @@ Solar warns that Irish counties shared much of the institutional history whose e
 Match estate maps made before the rule to relief files, rent arrears and the next lease. Compare plots just above and below the cutoff on the same estate before and after 1847. Check for paper subdivisions, deaths and departures. A new jump in uncompensated surrenders followed by combined leases would strengthen the charge. A jump only in recorded nonoccupation would leave it open.
 
 A libertarian relief association could pay for meals without taking an assignment of the lease and finance an independent defense of contested claims. Count how many families kept a viable plot through the next planting. Defending a landlord’s title while ignoring an equally valid tenant claim would beg the central question about whose rights count.
+
+## Why would a landlord welcome the loss of a rent payer?
+
+Solar explains why comparing counties can miss common land rules. Goodspeed compares local access to loan funds in districts hit by blight. Credit could cushion a shock under many tenure systems. Neither analysis follows a landlord deciding what to do with a newly vacant plot. [10, 11]
+
+Hutchinson reads Antrim landlord Alexander Shafto Adair’s appeal to Parliament alongside the rules financing poor relief. A provision dating to 1843 made landlords liable for the local levy on holdings valued at £4 or less. That gave them a reason to merge small farms even before the quarter-acre restriction on relief. Adair explicitly advocated absorbing undersized holdings into larger ones and sought government support for landlords who helped tenants emigrate. [12]
+
+A policy appeal documents a preference. It supplies neither the rents actually forgone nor the destination of surrendered plots. The £4 valuation rule and the quarter-acre occupancy rule applied to different decisions and need separate tests. [12]
+
+A class interest in consolidation is visible even where landlords lost income during the famine. Public rules could make clearing tenants cheaper while weakening their ability to stay. Compare plots of similar area just above and below £4 in valuation. If mergers jump at that threshold even without relief applications, part of the incentive preceded the hunger test.

@@ -11,6 +11,7 @@ import {
 import { evidence } from '../src/brain/data.ts'
 import { translateCzech } from '../src/translation/czech.ts'
 import { articles } from './repository.mjs'
+import { fullTexts, fitLabels, versionLabels } from '../src/brain/fullText.ts'
 import { reviewById, rankedReviews, reviewModes, latestReview } from '../src/brain/review.ts'
 
 const browser = await chromium.launch({
@@ -89,6 +90,16 @@ try {
     await page.click('.review-index')
     await page.waitForSelector('.review-tabs [href="#claims/review"][aria-current]')
     assert.equal(await page.locator('.claim-row').count(), claims.length)
+    for (const [value, count] of [
+      ['direct', 7],
+      ['partial', 37],
+      ['analogy', 12],
+      ['abstract', 48],
+      ['', 56],
+    ]) {
+      await page.selectOption('#study-fit', value)
+      assert.equal(await page.locator('.claim-row').count(), count, value)
+    }
     for (const mode of reviewModes.slice(1)) {
       await page.click('.review-tabs [href="#claims/' + mode.id + '"]')
       await page.waitForSelector('.review-tabs [href="#claims/' + mode.id + '"][aria-current]')
@@ -129,6 +140,19 @@ try {
         r.id,
       )
       assert.equal(await page.textContent('.claim-question p'), tr(r.test))
+      const s = fullTexts[r.id]
+      const full = page.locator('.full-study')
+      assert.equal(await full.locator('h4').textContent(), tr(s.heading[0]))
+      assert.equal(await full.locator('h3 span').last().textContent(), tr(fitLabels[s.fit]))
+      assert.equal(await full.locator('footer > a').getAttribute('href'), s.url)
+      assert.ok((await full.locator('footer').textContent()).includes(tr(versionLabels[s.version])))
+      assert.equal(await full.locator('footer small').last().textContent(), tr(s.locator[0]))
+      await full.locator('summary').click()
+      assert.deepEqual(
+        await full.locator('p').allTextContents(),
+        [s.verdict, s.gap, s.finding, s.limit].map((t) => t[cs ? 1 : 0]),
+        r.id,
+      )
       await page.click('.claim-source:not(.review-method) summary')
       for (const [index, prefix] of ['review-', 'reply-'].entries()) {
         const record = evidence.find((e) => e.id === prefix + r.id)
@@ -142,6 +166,15 @@ try {
         assert.equal(await card.locator('a[href="#archive/' + record.id + '"]').count(), 1)
       }
       await fits('audit ' + r.id)
+      if (['marx-value', 'capital-coups', 'czech-leave', 'lenin-retreat'].includes(r.id)) {
+        await full.locator('a[href="#read/' + r.id + '/evidence"]').click()
+        await page.waitForSelector('.reader [data-evidence-start] h2')
+        assert.equal(await page.textContent('.reader [data-evidence-start] h2'), tr(s.heading[0]))
+        if (latestReview.includes(r)) {
+          await open('#claims/review/' + r.id)
+          await casePanel(r)
+        }
+      }
       if (latestReview.includes(r)) {
         const jump = page.locator('#claim-detail [href="#read/' + r.id + '/review"]')
         assert.equal((await jump.textContent()).trim(), tr('Jump to the new section'))

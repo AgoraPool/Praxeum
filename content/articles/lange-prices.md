@@ -53,6 +53,11 @@ sources:
     year: "2005"
     url: "https://doi.org/10.1287/mnsc.1040.0334"
     note: "The experiments compare auction rules when items can be worth more together than apart. See also the earlier Caltech manuscript, section 7 and its discussion of exposure."
+  - author: "Eric Budish and Judd B. Kessler"
+    title: "Can Market Participants Report Their Preferences Accurately (Enough)?"
+    year: "2022"
+    url: "https://ericbudish.org/files/Can-Market-Participants-Report-Their-Preferences-Accurately-Enough.pdf"
+    note: "Budish and Kessler, sections 2.1, 2.5 and 3.1, Table 1B"
 ---
 
 Yes, for some well-defined allocation problems. Oskar Lange showed why a board might discover useful scarcity prices by observing orders. Success depends on how markets interact, whether orders are credible and who can change the productive assets themselves.
@@ -106,3 +111,13 @@ Kwasnica and colleagues tested auctions where a bundle could be especially valua
 Run the same sequence of breakdowns with separate bids, then package bids, then packages with randomized cancellation charges. Give the experimenter the customer probabilities and record managers’ forecasts before bidding. Count idle parts and delayed urgent repairs separately. Vary whether unused points carry over and whether headquarters restores losses. This isolates incentives that disappear under automatic reimbursement. [7]
 
 If public shops release parts promptly and serve more urgent jobs under a durable spending limit, the objection about costless orders loses force. The Austrian question moves upstream. When a new supplier proposes a different pump, who can redirect savings to its tooling, and what competing project does that decision displace? Keep the same question on the table for a protected private incumbent.
+
+## Would you choose what your own bid recommends?
+
+Course Match assigns combinations without cash. The auction experiment shows that package bidding can reduce losses on incomplete sets. Both mechanisms rely on bids expressing what people want. A workshop may sincerely misstate its requirements even if the deposit makes deliberately inflated orders costly. [8, 9]
+
+Wharton recruited 132 MBA students to allocate course schedules in a laboratory. Researchers used the submitted preferences to predict which of two schedules a student would choose separately. For the 126 participants with comparison data, 84.41% of 1,661 comparisons agreed with the prediction. Agreement rose to 92.11% for strongly preferred alternatives. These are shares of choices. The same person could answer several questions. [10]
+
+An inconsistency could reflect a difficult interface, a change of mind or a mistake in the separate comparison. Students faced no uncertain repair orders and no cancellation deposits. The experiment cannot turn the discrepancy into a rate of deliberate deception. [10]
+
+A market socialist can reasonably demand a chance to improve the reporting form. Let mechanics compare the proposed allocation with concrete alternatives before committing points. Then randomize the cancellation penalty. If the preview improves urgent repairs more than the penalty does, some supposed dishonesty was a problem of expressing local knowledge.

@@ -1,5 +1,6 @@
 import { $, esc, icon } from '../shared/ui'
 import { cover } from '../library/catalog'
+import { textBySource } from '../collection/index'
 import { repositoryArticles } from '../nostr/seed'
 import { evidence } from './data'
 import {
@@ -14,7 +15,8 @@ import {
 } from './claimData'
 import type { Evidence } from './archiveType'
 import { reviewPanel } from './claimReview'
-import { reviewModes, reviewById, priority, type ReviewMode } from './review'
+import { reviewModes, reviewById, reviewRecords, priority, type ReviewMode } from './review'
+import { fitLabels, fullTexts, reviewIntro } from './fullText'
 import './claims.css'
 
 const arrow = icon('ArrowRight', 16)
@@ -23,6 +25,7 @@ const href = (c: Claim, mode?: ReviewMode) =>
   (mode ? '#claims/' + mode.id + '/' : '#claims/') + c.id
 const narrow = matchMedia('(max-width: 760px)')
 let group = '',
+  fit = '',
   query = ''
 
 let topic: CostTopic | undefined
@@ -38,6 +41,7 @@ const costs = [{ id: 'costs', label: 'All' }, ...costTopics]
 function source(e: Evidence, paired: boolean) {
   return `<div class="claim-study">
       <strong>${esc(e.title)}</strong>
+      ${paired && /abstract/i.test(e.locator) ? `<span class="abstract-note">${textBySource.has(e.url) ? 'Abstract cited earlier, full text checked here' : 'Abstract cited earlier'}</span>` : ''}
       <a target="_blank" rel="noopener noreferrer" href="${esc(e.url).replaceAll('"', '&quot;')}" translate="no">${esc(e.author)} · ${esc(e.year)} ${icon('ExternalLink', 14)}</a>
       <small>${esc(e.locator)}</small>
       <p>${esc(e.finding)}</p><p>${esc(e.limit)}</p>
@@ -118,7 +122,14 @@ export function showClaims(id: string, step: string) {
     const list = filterClaims(group, query, topic)
     return mode
       ? list
-          .filter((c) => mode.includes(data(c)))
+          .filter(
+            (c) =>
+              mode.includes(data(c)) &&
+              (!fit ||
+                (fit === 'abstract'
+                  ? reviewRecords(data(c)).some((e) => /abstract/i.test(e.locator))
+                  : fullTexts[c.id].fit === fit)),
+          )
           .sort((a, b) => priority(data(b)) - priority(data(a)))
       : list
   }
@@ -126,14 +137,14 @@ export function showClaims(id: string, step: string) {
   if (mode !== currentMode || !selected || !results().includes(selected)) {
     topic = costTopics.find((t) => t.id === id)?.id
     group = id === 'history' ? historyGroup : id === 'costs' || topic ? costGroup : ''
-    query = ''
+    query = fit = ''
   }
   currentMode = mode
   $('#main').innerHTML = `<div class="cortex wrap claim-guide">
   <div class="claim-mast">
     <div><a class="up-link" href="${mode ? '#claims' : '#brain/questions'}">${icon('ArrowLeft', 15)} ${mode ? 'Debate guide' : 'All questions'}</a>
       <h1>${mode ? 'Counterarguments' : 'Socialism &amp; the state'}</h1>
-      <p>${mode ? 'All 56 answers have been revised. Scores show gaps in the original readings.' : 'Claims are paraphrases. Follow each argument to the original sources.'}</p>
+      <p>${mode ? reviewIntro : 'Claims are paraphrases. Follow each argument to the original sources.'}</p>
       ${mode ? '' : `<a class="review-index" href="#claims/review">Counterarguments ${arrow}</a>`}
     </div>
     <div class="claim-art" aria-hidden="true">${cover('courts')}</div>
@@ -148,6 +159,17 @@ export function showClaims(id: string, step: string) {
     <nav class="claim-topics" aria-label="Who pays?" hidden>
       ${costs.map((t) => `<a href="#claims/${t.id}">${esc(t.label)}</a>`).join('')}
     </nav>
+    ${
+      mode
+        ? `<select id="study-fit" aria-label="Relevance to the objection">
+      <option value="">All study types</option>
+      ${Object.entries(fitLabels)
+        .map(([key, label]) => `<option value="${key}">${label}</option>`)
+        .join('')}
+      <option value="abstract">Abstract cited earlier</option>
+    </select>`
+        : ''
+    }
     <div class="claim-search">
      ${icon('Search', 18)}
      <input id="query" type="search" aria-label="Find a claim" placeholder="Search claims or names…" autocomplete="off">
@@ -166,11 +188,19 @@ export function showClaims(id: string, step: string) {
   const buttons = document.querySelectorAll<HTMLButtonElement>('.claim-groups button')
   const select = $('.claim-groups select') as HTMLSelectElement
   const topics = $('.claim-topics')
+  const study = document.querySelector<HTMLSelectElement>('#study-fit')
+  if (study)
+    study.onchange = () => {
+      fit = study.value
+      expand(true)
+      update(true)
+    }
   const expand = (open: boolean) => {
     toggle.setAttribute('aria-expanded', String(open))
     list.classList.toggle('expanded', open)
   }
   function update(filtering = false) {
+    if (study) study.value = fit
     select.value = String(groups.indexOf(group))
     buttons.forEach((b) =>
       b.setAttribute('aria-pressed', String((groups[Number(b.dataset.group)] ?? '') === group)),
@@ -216,7 +246,7 @@ export function showClaims(id: string, step: string) {
       panel.innerHTML =
         '<div class="claim-empty"><p>No matching claims.</p><button>Clear filters</button></div>'
       $('.claim-empty button').onclick = () => {
-        group = query = field.value = ''
+        fit = group = query = field.value = ''
         topic = undefined
         expand(false)
         update(true)

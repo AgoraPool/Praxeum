@@ -56,6 +56,11 @@ sources:
     year: "2010"
     url: "https://doi.org/10.1017/S0003055410000079"
     note: "The journal abstract separates village satisfaction from the types and locations of projects chosen by alternative voting procedures."
+  - author: "Benjamin A. Olken"
+    title: "Direct Democracy and Local Public Goods: Evidence from a Field Experiment in Indonesia"
+    year: "2010"
+    url: "https://www.povertyactionlab.org/sites/default/files/research-paper/42%20-%20Direct%20Democracy%20MIT%20Openspace.pdf"
+    note: "Tables 7–8, pp. 259–260, pooled column and note 21 on the timing of the survey."
 ---
 
 Cybersyn showed how a public network could mobilize dispersed knowledge. Its use during a transport crisis offers little evidence about how to value rival capital investments without markets for production goods.
@@ -113,3 +118,13 @@ Brazilian municipalities using participatory budgeting in 1990–2004 devoted a 
 In Indonesia Olken randomly assigned 49 villages to select projects through meetings of representatives or direct votes. Direct voting substantially improved satisfaction and knowledge. Project choices changed much less, though some evidence suggests projects selected by women were located in poorer areas under direct voting. The comparison isolates a particular change in decision rights. The Brazilian comparison goes further toward final health outcomes but leaves more room for political selection. [7]
 
 These later institutions illustrate a possible addition to Chile’s network. Neither study evaluates Cybersyn. The hardest next experiment would let several districts compete for the same engineers and steel, publish the projects each would cancel, and check whether disappointing results actually release resources. Choosing ends democratically has empirical support in a limited setting. Extending that judgment to the cost of producing the steel itself requires a further mechanism.
+
+## Would people help build what they voted for?
+
+Gonçalves relates Brazilian budgeting reforms to spending and infant deaths. Olken changes the voting rule by lottery in Indonesia. These settings separate a possible health payoff from the effect of participation itself. Neither study of local decisions measures the alternatives displaced by a Chilean industrial plan. [6, 7]
+
+Olken randomly assigned 49 Indonesian villages to choose proposals through meetings or direct votes. Pooling responses about general proposals and proposals selected by women, direct voting raised the proportion saying they would contribute something by an estimated 16.8 percentage points. For labor alone the increase was 15.5 points. The estimate for money was negative and statistically uncertain. A resident without spare cash could offer time and might be more willing to do so after voting. [8]
+
+The survey recorded intentions before construction. An intervillage council determined actual funding. Comparing labor supplied only for winning proposals could select unusually popular or practical projects and undo the advantage of random assignment. [8]
+
+Democratic choice might mobilize resources a cash budget overlooks. That strengthens the case for letting residents shape a project even when the network already knows which pump failed. Price the time people actually give up, follow maintenance through a second year and compare service to households outside the winning coalition before declaring a gain in allocation.

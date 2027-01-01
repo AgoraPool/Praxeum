@@ -58,6 +58,11 @@ sources:
     year: "2017"
     url: "https://ideas.repec.org/a/ucp/jpolec/doi10.1086-690949.html"
     note: "Journal of Political Economy 125(2), pp. 478–526. Published abstract via RePEc, distinguishing party entry, election results and regional political stability."
+  - author: "Sebastian Doerr, Stefan Gissler, José-Luis Peydró and Hans-Joachim Voth"
+    title: "Financial Crises and Political Radicalization: How Failing Banks Paved Hitler's Path to Power"
+    year: "2022"
+    url: "https://www.econstor.eu/bitstream/10419/268939/1/Doerr_jf_fina.pdf"
+    note: "Accepted manuscript, section 4.1, Table 3, panel A, column 3 and Table 6, columns 2–4"
 ---
 
 Nazi leaders sought campaign funds from prominent industrialists and investors expected connected companies to benefit. The best-known fundraising meeting took place after Hitler became chancellor. To explain the appointment itself, a class theory needs evidence about earlier decisions and the alternatives they displaced.
@@ -107,3 +112,13 @@ Two studies examine how a mass movement acquired leverage. Doerr and colleagues 
 Satyanath, Voigtländer and Voth find faster Nazi recruitment in towns with denser networks of associations. The link disappeared in German states with more stable governments. A voluntary club can help dangerous ideas travel. Local membership figures still cannot tell us why Hindenburg signed. Recruitment, negotiation and appointment each need their own evidence. [10]
 
 A defensible libertarian position protects an employer’s right to advocate a coalition while denying any coalition the power to strip its opponents of equal protection. Its hardest test comes before the seizure of power. Can a dissident retain work, legal representation and a place to meet when the same small circle finances employers, newspapers and security? A promise of formal freedom rings hollow if every independent avenue is closed.
+
+## Did a banking collapse buy Hitler votes or access to office?
+
+Doerr and colleagues compare voting in cities with different bank connections. Satyanath and colleagues link civic associations to Nazi recruitment. Both investigate how Hitler acquired a mass following. Neither measures whether a financier put him in a room with someone who could deliver office. [9, 10]
+
+Across 196 German cities, the Nazi vote share rose 2.9 percentage points more between September 1930 and July 1932 in cities with a Danatbank branch or above-average corporate exposure to that bank before the crisis. The estimate adjusts for city characteristics and provincial differences. The revealing comparison is with another failing bank, Dresdner. Local incomes fell by similar amounts around the two banks. Yet when the authors include both connections together, only the Danat link clearly predicts the electoral swing. [11]
+
+Bank ties were uneven before the crash. The comparison weakens a simple income explanation but cannot isolate which features of the bank or its public image mattered. The election studied here also preceded the decisive cabinet negotiations. [11]
+
+A financial crisis could create a constituency that a handful of well-connected businessmen then helped turn into power. The first step needs no conspiracy. To establish the second, look for a change in Papen’s willingness to deal with Hitler after their meeting at banker Schröder’s home, against the alternatives Papen had already explored.

@@ -53,6 +53,11 @@ sources:
     year: "2016"
     url: https://ideas.repec.org/a/wly/econjl/v126y2016i591p358-405.html
     note: "The Economic Journal 126(591), 358–405. Abstract on planning constraints, land scarcity and local earnings."
+  - author: "Stephan Heblich, Stephen J. Redding and Daniel M. Sturm"
+    title: "The Making of the Modern Metropolis: Evidence from London"
+    year: "2020"
+    url: "https://researchonline.lse.ac.uk/id/eprint/104061/4/Making_of_the_modern_metropolis.pdf"
+    note: "Accepted manuscript, pp. 9 and 11, definition of rateable values and discussion of Figures II–III."
 ---
 
 Real wages broadly kept pace with productivity after the mid-nineteenth century in an influential reconstruction. Earlier gains in family purchasing power were slow and uneven. Scholars disagree on how much of that delay reflected a shift of income toward capital.
@@ -102,3 +107,13 @@ A faster train can free a worker from the mill landlord and raise what another l
 Christian Hilber and Wouter Vermeulen studied 353 English planning authorities from 1974 to 2008. Using variation from a policy reform, voting and historical density, they found that house prices responded more strongly to local earnings under tighter regulatory constraints. Scarce buildable land mattered mainly in highly urbanized areas. Political preferences could also reflect demand for attractive neighborhoods. These are modern sale prices, a considerable distance from Manchester rents in 1845. [9]
 
 A libertarian defense of open building should compare towns with similar hiring booms. Match rooms by size, sanitation and distance. Recover construction bills and map both legal restrictions and private covenants. Did rents jump where owners could block entry even on cheap, accessible land? Follow families forced out as well as those who stayed. If opening sites only enriches a new set of owners while workers still crowd together, the proposed remedy has missed its target.
+
+## How could the center gain rental value while losing residents?
+
+The London study reconstructs how rail changed access to work and the value of property. The later English comparison tests how building constraints affect sale prices. Neither tracks a spinner’s family paying for the same room as employment at a nearby mill expands. [8, 9]
+
+Heblich, Redding and Sturm compared census counts with assessed annual rental values. In the decades after 1851 the historic City of London lost residents as its daytime population grew. During part of that shift the City’s share of Greater London’s assessed rental value rose from about 9% to 11%. By 1921 the City had only 13,709 residents, down from roughly 130,000 at midcentury. This divergence appears in the historical records before any calculation of a city without trains. [10]
+
+The assessment covers shops and offices alongside homes. A workshop replacing bedrooms can increase the assessed total even at unchanged residential rents. The City’s share later fell again as the built area spread farther out. [10]
+
+An owner can profit by converting rooms to business use while a former tenant spends more getting to work. A defender of open construction should ask whether cheaper rooms appeared within reach of the new train. Match households to rent books and fares after a conversion. Comparing only the people still in the district would lose the very families in dispute.

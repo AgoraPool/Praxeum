@@ -43,6 +43,7 @@ import { classics } from './classics.ts'
 import { history } from './history.ts'
 import { research } from './research.ts'
 import type { Work } from './types.ts'
+import { textByWork } from '../brain/fullText.ts'
 
 // Separate edition records preserve translators, dates, locators and independent
 // annotations. A matching edition can include supplementary material.
@@ -86,7 +87,28 @@ const featured = [
   'en-roads',
 ]
 const rank = (id: string) => (featured.includes(id) ? featured.indexOf(id) : featured.length)
+// For journals already cataloged, attach the checked edition to the existing
+// record. Only add an entry when this is a new work in the EN/CS collection.
+const additionalStudies: Work[] = []
+for (const [id, s] of textByWork) {
+  if (!s.notes || (s.lang !== 'en' && s.lang !== 'cs')) continue
+  additionalStudies.push({
+    id,
+    title: s.title,
+    author: s.author,
+    year: s.year,
+    publisher: s.journal,
+    lang: s.lang,
+    kind: 'study',
+    url: s.url,
+    access: s.format,
+    notes: s.notes,
+    en: s.finding[0],
+    cs: s.finding[1],
+  })
+}
 export const collection: Work[] = [
+  ...additionalStudies,
   ...czech,
   ...classics,
   ...history,
@@ -138,6 +160,11 @@ export const collection: Work[] = [
     a.title.localeCompare(b.title, 'cs'),
 )
 export const editions = new Map(collection.map((w) => [w.id, w]))
+// Match by edition identity even when a repository hosts the accepted text
+// at a different URL from the original journal record.
+export const textBySource = new Map(
+  Array.from(textByWork, ([id, study]) => [editions.get(id)!.url, study]),
+)
 const parallel = new Map<string, Work>()
 for (const [cs, en] of pairs) {
   parallel.set(cs, editions.get(en)!)

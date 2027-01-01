@@ -131,3 +131,13 @@ Earlier union jobs might also bring training that raises pay in a new job. A Uni
 A consistent libertarian should defend the cutters’ right to combine with the machinists. Workers may know more about production bottlenecks than either employer. A joint offer can reveal that knowledge. Extending an agreement by law to a workshop that declined it requires a separate defense. A common rate could price a less productive newcomer out of the market.
 
 Compare plants facing similar tariff cuts and earlier wage trends but different bargaining coverage before the restrictions. Where collective bargaining recovered, did real hourly pay catch up with productivity? Follow displaced workers and closures too. A lasting pay gain without lost employment would strengthen the bargaining explanation. If the gap vanishes after tracing who changed jobs, the case for a large transfer weakens. The original ban still violated willing parties’ freedom to negotiate.
+
+## Could employers coordinate across industries more easily than employees?
+
+Pérez Ahumada documents resistance to changing bargaining rules. Landerretche and colleagues estimate the wage difference associated with membership among workers observed over time. One studies political power, the other individual pay. Neither follows the share of productivity gains reaching workers after similar tariff cuts. [12, 13]
+
+Using interviews and legislative records, Pérez Ahumada describes a revealing asymmetry in the reform debate. The employers’ confederation coordinated six sectoral associations through an executive committee. Chile’s principal union federation struggled to agree on a common strategy. For a small workplace the new membership rule could also matter. Applying the article’s account to a hypothetical firm of thirty, eight supporters would meet the numerical minimum but fifteen would be needed to reach half the staff. [12]
+
+That arithmetic illustrates a legal threshold. It does not count organizing drives that failed. The employers’ national lobbying body and a workplace union have different functions. Political unity could reflect shared interests as well as a regulatory advantage. [12]
+
+An inherited constraint on organizing could shape bargaining long after elections return. A defender of free association should question restrictions that prevent willing workers from acting together while leaving open whether they can bind dissenters. Compare newly organized plants with close failures near a membership threshold, tracking hourly pay, output and hiring as import pressure changes.

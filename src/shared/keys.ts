@@ -237,8 +237,9 @@ export function restorePosition() {
   if (state?.praxeum !== session || !state.fromLink) {
     if (location.hash === '#' + destinations.q.id) return showQuestions()
     // A relay revision may lack the bundled section. In that case open at the top.
-    if (location.hash.endsWith('/review')) {
-      const section = document.querySelector<HTMLElement>('.reader [data-review-start]')
+    const target = location.hash.match(/^#read\/[^/]+\/(review|evidence)$/)?.[1]
+    if (target) {
+      const section = document.querySelector<HTMLElement>(`.reader [data-${target}-start]`)
       if (section) {
         section.focus({ preventScroll: true })
         section.scrollIntoView({ block: 'start' })

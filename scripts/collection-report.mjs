@@ -4,6 +4,7 @@ import { fileURLToPath } from 'node:url'
 import { collection, byNote, counterpart, pairs } from '../src/collection/index.ts'
 import { questions } from '../src/translation/questions.ts'
 import { builtinNotes, findNote } from '../src/brain/data.ts'
+import { textByWork } from '../src/brain/fullText.ts'
 const kinds = {
   book: 'Books · Knihy',
   paper: 'Papers · Odborné články',
@@ -92,6 +93,14 @@ export function collectionReport() {
         '',
       )
       const other = counterpart(w)
+      const study = textByWork.get(w.id)
+      if (study)
+        lines.push(
+          `[Full study · Celá studie](<${study.url}>) · [DOI ${study.doi}](<https://doi.org/${study.doi}>) · [Counterarguments · Protiargumenty](http://localhost:3000/#claims/review/${study.id})`,
+          '',
+          study.locator.map(literal).join(' · '),
+          '',
+        )
       if (other)
         lines.push(
           '**' + other.lang.toUpperCase() + '** · ' + work(other) + ' · ' + link(other),
@@ -142,10 +151,16 @@ export function collectionCsv() {
       'guide_en',
       'guide_cs',
       'brain_routes',
+      'checked_full_text',
+      'checked_version',
+      'doi',
+      'locator_en',
+      'locator_cs',
     ],
   ]
   for (const w of collection) {
     const other = counterpart(w) ?? w.alternate
+    const study = textByWork.get(w.id)
     rows.push([
       w.id,
       w.title,
@@ -161,6 +176,11 @@ export function collectionCsv() {
       w.en,
       w.cs,
       w.notes.map((id) => '#note/' + id).join(' '),
+      study?.url ?? '',
+      study?.version ?? '',
+      study?.doi ?? '',
+      study?.locator[0] ?? '',
+      study?.locator[1] ?? '',
     ])
   }
   const cell = (value) => '"' + value.replaceAll('"', '""') + '"'

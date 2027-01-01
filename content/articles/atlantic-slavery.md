@@ -58,6 +58,11 @@ sources:
     year: "2015"
     url: https://www.walkerhanlon.com/papers/hanlon_persistence.pdf
     note: "Author’s draft of 25 September, pp. 1–2. The comparison includes towns specializing in wool, linen or silk."
+  - author: "Sandip Hazareesingh"
+    title: "Cotton, climate and colonialism in Dharwar, western India, 1840–1880"
+    year: "2012"
+    url: "https://oro.open.ac.uk/30685/12/Hazareesingh-final.pdf"
+    note: "Accepted manuscript, section on the decade of New Orleans cotton, notes 83–87"
 ---
 
 Britain drew industrial capital, raw materials and customers from economies built on slavery. There is good reason to think this accelerated growth in some places. The harder claim is that Britain could never have industrialized without slavery. To establish it we would have to know what investors, workers and suppliers would otherwise have done.
@@ -105,3 +110,13 @@ As machinery improved, the price of Indian cotton relative to American cotton re
 Hanlon also compares cotton towns with other English towns, including textile centers working wool, linen or silk. Cotton towns grew more slowly during the shock. The growth setback was temporary, yet their population remained below the comparison path. A worker who leaves to find another job need never come back. These two papers study the same disruption, so their results fit together without providing independent historical experiments. [8, 10]
 
 An Austrian reply can point to inventors responding to scarcity. By 1861 they inherited a mature industry. India under colonial rule also supplies no clean example of unrestricted free labor. For the earlier decades, find growers able to refuse contracts, price the required grade at British docks including credit and freight, and time the first repeat deliveries. If comparable supplies could expand before mills postponed investment, the bottleneck argument weakens. If expansion required years of learning, slavery may have accelerated industrialization even where alternatives eventually worked.
+
+## How much of India’s response was already under way in 1861?
+
+Hanlon’s two studies follow different British responses to the same American Civil War shock, invention in textile machinery and slower growth in cotton towns. The timing of both responses depends partly on how much alternative cotton farmers abroad could already supply when the war began. [7, 8]
+
+Hazareesingh traces experiments with an American cotton variety in Dharwar through colonial reports and local cultivation figures. Between 1851 and 1861 the area planted with New Orleans cotton rose from 31,668 to 191,026 acres. Local mechanics helped develop a gin suited to the fibre, patented in 1856. Larger cultivators in relatively moist southern districts led the expansion. Lancashire mills looking for substitutes in wartime inherited a decade of work on seeds, processing and transport. [11]
+
+Acreage measures planting, not fibre delivered at a specified price and quality. This district benefited from colonial investment and unusual growing conditions. Its experience cannot supply the cost of obtaining equivalent cotton from free producers during the first wave of mechanization. [11]
+
+Quick substitution in the 1860s is weak evidence against an earlier bottleneck. Much of the preparation had already happened. Yet the same history shows suppliers responding before an emergency. The stronger necessity claim depends on whether earlier price incentives could have financed comparable adaptation soon enough to keep the first mills expanding.

@@ -88,6 +88,16 @@ In 2017 Seattle began requiring two weeks’ notice and extra pay for certain ch
 
 A competing restaurant could guarantee minimum pay for a reserved evening and offer a separate list for workers who actively want extra shifts. Let workers decline without losing future offers. If the guarantee attracts staff and survives a slow season, it offers a voluntary way to price uncertainty. If every local employer penalizes refusal and only an enforceable common rule restores predictable time, the claim that workers can readily bargain away this burden has failed.
 
+### Can a grandparent safely make plans two weeks ahead?
+
+The parental survey connects unstable shifts with siblings helping or children staying alone. The Seattle comparison asks whether a rule changes work schedules and workers’ health. It samples a broader workforce. Neither follows the same relatives from a manager’s change of plan to a canceled evening. ([6](#unpaid-care-ref-6), [7](#unpaid-care-ref-7))
+
+Harknett, Schneider and Irwin separated advance notice from other changes at large retail and food service firms. In Seattle, 57% initially got less than two weeks’ notice. By the second year that share had fallen eleven percentage points. At the same employers in comparison cities the initial 55% barely moved. The estimated relative decline in cancellations without pay was only three points and too imprecise to rule out no change. ([7](#unpaid-care-ref-7))
+
+A worker may see a schedule two weeks ahead and still have to change plans the night before a shift. The surveys recruited workers online. Changes in who replied or which jobs survived could account for some of the improvement, even within a chain. ([7](#unpaid-care-ref-7))
+
+The household supplies something valuable when it keeps a second evening free in case the first shift moves. An employer could buy that flexibility explicitly through a standby payment. Compare guaranteed rosters with paid standby at the same weekly earnings. Ask the backup carers how many evenings they could use, including weeks when nobody called.
+
 ### Compare two studies
 
 Household accounts estimate the price of replacing services. Time diaries reveal how care differs from other work at home.
@@ -169,6 +179,16 @@ Výzkumníci zohlednili pozorovatelné rozdíly mezi zaměstnanci. Práci s nep�
 Seattle v roce 2017 uložil velkým zaměstnavatelům v maloobchodě a ve stravování povinnost oznamovat směny dva týdny předem a některé změny kompenzovat příplatkem. Harknettová, Schneider a Véronique Irwinová porovnali vývoj před zavedením pravidla a po něm u hodinově placených zaměstnanců v Seattlu s vývojem u stejných firem v jiných městech. Podíl lidí, kteří uváděli změny na poslední chvíli bez příplatku, klesl do druhého roku oproti srovnávaným městům podle odhadu o 13 procentních bodů. Podíl lidí s dobrým či velmi dobrým spánkem se při stejném srovnání zvýšil o 11 bodů. Výsledek by mohlo ovlivnit i jiné zlepšení pracovních podmínek přímo v Seattlu. Studie zjišťovala, jak spí zaměstnanci. O spánku příbuzných nic nevíme. ([7](#unpaid-care-ref-7))
 
 Konkurenční restaurace by mohla zaručit minimální odměnu za vyhrazený večer a vést zvláštní seznam lidí, kteří o směny navíc sami stojí. Odmítnutím směny by nikdo nepřišel o budoucí nabídky. Pokud záruka přiláká personál a vydrží i slabou sezonu, lze nejistotu ocenit dobrovolnou dohodou. Jestliže však každý místní zaměstnavatel odmítnutí trestá a teprve vymahatelné společné pravidlo umožní lidem znovu plánovat čas, tvrzení, že se pracovníci této zátěže snadno zbaví vyjednáváním, neobstojí.
+
+### Může si babička bez obav plánovat čas dva týdny dopředu?
+
+Šetření mezi rodiči spojuje nepravidelné směny s hlídáním sourozenci nebo tím, že děti zůstanou samy. Srovnání v Seattlu zjišťuje u širšího okruhu pracovníků, zda předpis mění rozvrh směn a zdraví zaměstnanců. Ani jedna studie nesleduje stejné příbuzné od rozhodnutí vedoucího změnit směnu po zrušený večerní program. ([6](#unpaid-care-ref-6), [7](#unpaid-care-ref-7))
+
+Harknettová, Schneider a Irwinová odlišili včasné oznámení směn od dalších změn ve velkých obchodních a stravovacích podnicích. V Seattlu se původně 57 % zaměstnanců dovídalo o směnách méně než dva týdny předem. Do druhého roku tento podíl klesl o jedenáct procentních bodů. U stejných zaměstnavatelů ve srovnávacích městech se původních 55 % téměř nezměnilo. Oproti těmto městům ubylo rušení směn bez náhrady mzdy odhadem jen o tři body a odhad byl příliš nepřesný, než aby vyloučil nulovou změnu. ([7](#unpaid-care-ref-7))
+
+Zaměstnanec může dostat rozpis dva týdny předem a přesto večer před směnou měnit plány. Do šetření se pracovníci hlásili přes internet. Část zlepšení i v rámci jednoho řetězce by mohla vysvětlit změna ve složení respondentů nebo v tom, která pracovní místa zůstala. ([7](#unpaid-care-ref-7))
+
+Domácnost poskytuje cennou službu i tím, že si nechá volný další večer pro případ přesunu směny. Zaměstnavatel by mohl za tuto pružnost přímo platit formou odměny za pohotovost. Porovnejme pevný rozpis a placenou pohotovost při stejném týdenním výdělku. Zeptejme se těch, kdo mají v záloze hlídat, kolik večerů mohli využít podle svého i v týdnech, kdy jim nikdo nezavolal.
 
 ### Porovnat dvě studie
 
@@ -302,6 +322,16 @@ A libertarian can defend the father’s control over his future work while insis
 
 Compare similar couples on either side of a pension reform, starting before the first birth. Follow individual savings, shifts worked, custody, rent arrears and access to retraining. If stronger pension claims change care arrangements even among couples who stay together, bargaining power was at stake long before the move.
 
+### What wage should a court assume a caregiver can earn tomorrow?
+
+The German panel follows actual incomes around separation but cannot attribute the loss to a particular pension rule. The Swiss lawyers face a specific division of pension rights in a fictional family. Their advice reveals competing standards of fairness without showing what a former spouse can collect. ([6](#care-penalty-ref-6), [7](#care-penalty-ref-7))
+
+Aeby and colleagues also asked Swiss divorce lawyers about a chef planning a gradual return to paid work after divorce. How much should she be expected to earn when maintenance is set? In this second scenario 86% chose a figure below her former pay. The reasons split almost evenly. Some 42% selected the answer emphasizing lost opportunities during marriage and 44% the answer emphasizing the difficulty of combining a chef’s hours with continued care. ([7](#care-penalty-ref-7))
+
+The chef and the computer science graduate in the pension example have different jobs, children and circumstances. The change in answers cannot isolate a preference for maintenance over pension transfers. The survey measured judgments about earning capacity, leaving actual job offers unknown. ([7](#care-penalty-ref-7))
+
+Treating yesterday’s wage as available today can make the caregiver pay twice for a family decision. Even a precisely written support agreement can miss that risk. Ask employers for actual offers, once with school pickup fixed and once with the other parent covering it. The difference helps separate a continuing care obligation from a skill that needs rebuilding.
+
 ### Compare two studies
 
 Compare the earnings paths of Danish parents with a British change in who received the money for children.
@@ -383,6 +413,16 @@ Gaëlle Aebyová a její kolegové zkoumali odpovědi 600 švýcarských právn�
 Libertarián může hájit otcovo právo rozhodovat o své budoucí práci a zároveň trvat na tom, že dohodnutý díl současných výdělků má pečujícímu rodiči patřit ihned. Ukládejme jej na účet matky dřív, než kterýkoli z manželů ví, kdo by mohl odejít. Zvlášť počítejme s náklady na péči po rozchodu. Pokud si jeden z partnerů takové podmínky nedokáže zajistit, samotná možnost vyjednávat ho příliš nechrání.
 
 Při změně pravidel dělení důchodových úspor srovnejme podobné páry, z nichž část ještě podléhá starým pravidlům a část už novým. Začněme před narozením prvního dítěte. Sledujme vlastní úspory partnerů, odpracované směny, péči o děti, dluhy na nájemném i dostupnost rekvalifikace. Jestliže silnější nárok na důchodové úspory změní rozdělení péče i u párů, které spolu zůstanou, šlo o vyjednávací sílu dávno před stěhováním.
+
+### S jakým výdělkem může soud u pečujícího rodiče počítat po rozvodu?
+
+Německá panelová studie sleduje skutečné příjmy kolem rozchodu, nedokáže však ztrátu připsat určitému pravidlu dělení důchodových nároků. Švýcarští právníci rozhodují o konkrétním rozdělení nároků ve smyšlené rodině. Z jejich rad poznáme rozdílné představy o spravedlnosti, nikoli částku, kterou se po rozvodu podaří vymoci. ([6](#care-penalty-ref-6), [7](#care-penalty-ref-7))
+
+Aebyová a její kolegové se švýcarských rozvodových právníků ptali také na kuchařku, která se po rozvodu plánuje postupně vrátit do zaměstnání. S jakým jejím výdělkem by měl soud počítat při stanovení výživného? V tomto druhém příkladu volilo 86 % nižší částku než dřívější mzdu. Důvody se rozdělily téměř rovnoměrně. Odpověď zdůrazňující ztracené příležitosti za manželství zvolilo 42 % právníků a obtížné sladění směn v kuchyni s další péčí zdůraznilo 44 %. ([7](#care-penalty-ref-7))
+
+Kuchařka a absolventka informatiky z příkladu s důchody mají různá povolání, děti i podmínky. Z rozdílných odpovědí nelze vyvodit, že právníci dávají přednost výživnému před převodem důchodových nároků. Posuzovali výdělečné možnosti. Skutečné nabídky práce neznáme. ([7](#care-penalty-ref-7))
+
+Kdo považuje včerejší mzdu za dosažitelnou i dnes, může pečujícího rodiče nechat za rodinné rozhodnutí zaplatit dvakrát. I přesně sepsaná dohoda o výživném může toto riziko přehlédnout. Zjistěme skutečné nabídky práce, jednou s pevnou hodinou vyzvednutí dítěte ze školy a podruhé s vyzvedáváním druhým rodičem. Rozdíl pomůže odlišit trvající povinnost pečovat od nutnosti obnovit kvalifikaci.
 
 ### Porovnat dvě studie
 
@@ -512,6 +552,16 @@ Illness itself can discourage a move. The comparison requires that this effect w
 
 A parent cooperative could hold the nursery contract while several hospitals contribute to it. A departing employee keeps the place at the same fee for six months. Someone must finance overlapping claims when a new hire needs care immediately. If every place is taken, a new contribution may pay a teacher’s salary long before a second room opens. Compare this arrangement with equally priced municipal and employer places. Track voluntary moves, pay offers, interruptions and families still waiting. If continuity helps parents leave but shuts newcomers out, publish both outcomes before calling it a gain in freedom.
 
+### How large a raise could a nursery outweigh?
+
+The survey of employees at three firms asks what a workplace center is worth. The US insurance study observes job changes when medical coverage is tied to work. A household that values a nursery highly could still change employers easily if nearby providers have spare places. ([8](#care-services-ref-8), [9](#care-services-ref-9))
+
+Oh, Hwang and Yoon gave 373 South Koreans in their twenties and thirties eight choices among hypothetical workplaces. The offers varied in pay, hours, parental leave, company size and the availability of child care at work. From those choices the authors estimated that a center was worth about 4.83 million won in annual pretax pay on average. The estimates for women and men differed by about 590,000 won, a statistically uncertain gap. ([10](#care-services-ref-10))
+
+The choices required no one to sign a contract or give up a place. A center can signal a sympathetic employer or offer future insurance to someone without children. The model cannot assign the whole amount to the difficulty of leaving. ([10](#care-services-ref-10))
+
+A valued benefit gives an employer bargaining power only to the extent that a worker would lose something hard to replace. Offer families in the same center a portable place by lottery while keeping fees fixed. If recipients turn down worse shifts more often without quitting, a study counting only job changes would miss a gain in freedom.
+
 ### Compare two studies
 
 Norway and Quebec expanded provision under different conditions. Compare which outcomes were measured and what care children would otherwise have received.
@@ -591,6 +641,16 @@ Nemoc může od změny práce odradit sama o sobě. Srovnání předpokládá, �
 ### Komu patří právo zůstat?
 
 Smlouvu s jeslemi by mohlo mít družstvo rodičů, na jehož provoz by přispívalo několik nemocnic. Odcházející zaměstnanec by si místo za stejný poplatek ponechal šest měsíců. Když nový zaměstnanec potřebuje péči hned, musí souběh nároků někdo zaplatit. Při plné kapacitě může nový příspěvek pokrýt mzdu pečovatelky dlouho předtím, než se podaří otevřít další třídu. Porovnejme toto uspořádání se stejně drahými místy v obecních a podnikových jeslích. Sledujme dobrovolné změny práce, mzdové nabídky, přerušení péče i rodiny čekající na místo. Pokud jistota péče usnadní rodičům odchod, ale zavře dveře nováčkům, zveřejněme oba výsledky, než prohlásíme, že přibylo svobody.
+
+### Jak velké přidání mohou převážit podnikové jesle?
+
+Šetření ve třech firmách se ptá na hodnotu podnikové péče o děti. Americká studie pojištění sleduje změny zaměstnání při zdravotním pojištění vázaném na práci. I rodina, která si jeslí velmi cení, může snadno změnit zaměstnavatele, mají-li okolní zařízení volná místa. ([8](#care-services-ref-8), [9](#care-services-ref-9))
+
+Oh, Hwang a Yoon nechali 373 Jihokorejců ve věku od dvaceti do devětatřiceti let osmkrát vybírat mezi smyšlenými pracovišti. Nabídky se lišily platem, pracovní dobou, rodičovskou dovolenou, velikostí firmy a dostupností podnikové péče o děti. Z voleb autoři odhadli, že zařízení pro děti mělo v průměru hodnotu odpovídající zhruba 4,83 milionu wonů ročního hrubého platu. Odhady pro ženy a muže se lišily asi o 590 000 wonů. Tento rozdíl byl statisticky nejistý. ([10](#care-services-ref-10))
+
+Nikdo nemusel podepsat smlouvu ani se vzdát místa v jeslích. Podnikové zařízení může signalizovat vstřícnost firmy nebo představovat budoucí jistotu pro někoho, kdo zatím děti nemá. Model nedovoluje připsat celou částku obtížnosti odchodu. ([10](#care-services-ref-10))
+
+Ceněná výhoda posiluje při vyjednávání zaměstnavatele jen do té míry, nakolik by zaměstnanec přišel o něco obtížně nahraditelného. Nabídněme losem části rodin ve stejných jeslích možnost ponechat si místo i při změně práce za stejný poplatek. Budou-li tyto rodiny častěji odmítat horší směny, aniž podají výpověď, studie sledující jen změny práce přehlédne přírůstek svobody.
 
 ### Porovnat dvě studie
 
@@ -672,6 +732,12 @@ Industrial Relations 43(4), 759–792. Published abstract on employees’ stated
 
 The Quarterly Journal of Economics 109(1), 27–54. Abstract on voluntary job changes and health insurance, used as an analogy for child care. / The Quarterly Journal of Economics 109(1), 27–54. Abstrakt o dobrovolných změnách práce a zdravotním pojištění. Slouží jako analogie k péči o děti.
 
+<a id="care-services-ref-10"></a>
+
+**10.** Inha Oh, Won-Sik Hwang and Hong Jun Yoon (2019). [The Role of Work-Family Balance Policy for Enhancing Social Sustainability: A Choice Experiment Analysis of Koreans in their Twenties and Thirties](<https://pmc.ncbi.nlm.nih.gov/articles/PMC6678399/>)
+
+Tables 1–3 on the job choices and sample, Table 6 on annual pay equivalents and Table 8 on gender differences. / Tabulky 1–3 o pracovních nabídkách a vzorku, tabulka 6 o přepočtu na roční plat a tabulka 8 o rozdílech mezi ženami a muži.
+
 [Contents · Obsah](#index)
 
 <a id="czech-leave-en"></a>
@@ -696,7 +762,7 @@ The distinction between pay and a benefit matters here. Recipients obtained an a
 
 On 1 October 1995 Czech parents gained the option of drawing the allowance until the child turned four. Job protection still ran to the third birthday. The extra year came with restrictions on paid work and institutional childcare. Compare two parents who both enjoy caring for a three-year-old. One has a flexible employer willing to wait, the other needs the earnings and a kindergarten place now. The two face different costs of using the identical entitlement. ([2](#czech-leave-ref-2), [3](#czech-leave-ref-3))
 
-In the 2024 study, estimates of the additional share of mothers of three-year-olds staying home range from zero in the narrowest cohort comparison to 27% in a wider one. The authors suggest mothers adjusted gradually. The labor force participation gap faded by school entry. In a separate Czech study they report unemployment rates among mothers of three-year-olds of 12% for those with at least a secondary school leaving certificate and 28% for those without one. That descriptive split includes many differences between the groups. Assigning all sixteen percentage points to the reform would be a mistake. ([2](#czech-leave-ref-2), [3](#czech-leave-ref-3), [4](#czech-leave-ref-4), [5](#czech-leave-ref-5))
+In the 2024 study, estimates of the additional share of mothers of three-year-olds staying home range from an imprecisely estimated 8.8 percentage points in the narrowest cohort comparison to 26.7 points in the widest. The authors suggest mothers adjusted gradually. The labor force participation gap faded by school entry. In a separate Czech study they report unemployment rates among mothers of three-year-olds of 12% for those with at least a secondary school leaving certificate and 28% for those without one. That descriptive split includes many differences between the groups. Assigning all sixteen percentage points to the reform would be a mistake. ([2](#czech-leave-ref-2), [3](#czech-leave-ref-3), [4](#czech-leave-ref-4), [5](#czech-leave-ref-5))
 
 ### Whose outcome counts?
 
@@ -727,6 +793,16 @@ Rafael Lalive and colleagues studied several Austrian reforms. Longer benefit pa
 A small workshop may struggle to hire a skilled replacement for a single year. A group of workshops could train a shared reserve and offer contractual return rights. A voluntary arrangement risks excluding the least experienced parents. A mandate could move the cost into starting pay or hiring decisions. Each prediction needs evidence. If new hires face a pay cut while experienced employees keep their jobs on better terms, reporting only the returning mothers’ wages misses part of the cost.
 
 Compare parents with equal payments on opposite sides of a change in job protection. Follow offers before childbirth, returns to the same firm, pay and advancement through school entry. Check whether comparable kindergarten places were available. Even a clear improvement in job continuity would leave open how children fare in home care instead of preschool between ages three and four. ([3](#czech-leave-ref-3))
+
+### Did Czech mothers stay home longer where jobs were scarce?
+
+Canada’s comparison links protected leave to continuity with an employer. Austria separates payments from protection across reforms, then uses a model to compare other combinations. Neither country supplies the missing Czech comparison between two mothers with identical allowances whose return rights expire a year apart. ([7](#czech-leave-ref-7), [8](#czech-leave-ref-8))
+
+Bičáková and Kalíšková used Czech Labour Force Survey data from 1994 to 1997. They compared changes in mothers’ economic inactivity around the eligibility cutoff for an extra year of payments. The narrowest comparison estimated an increase of 8.8 percentage points, with a standard error of 6.7 points. The broadest gave 26.7 points. Did mothers respond more in regions where unemployment had exceeded the median in 1994? None of the four comparisons detected such a difference. ([3](#czech-leave-ref-3))
+
+A regional unemployment rate says little about whether a particular workshop still exists three years after a birth. The statutory period of protection stayed fixed. The estimates can miss a sizeable difference between permanent employees and parents whose contracts expired. ([3](#czech-leave-ref-3))
+
+Scarce local jobs alone look less convincing as an explanation for taking the fourth year. A parent can still fear losing a particular skilled position. Compare mothers whose firms guarantee an extra year with others in the same occupation, including new applicants. More returns to the same firm alongside fewer hires would expose a tradeoff hidden by the regional average.
 
 ### Compare two studies
 
@@ -772,7 +848,7 @@ Zde záleží na rozdílu mezi odměnou za práci a dávkou. Příjemci dostali 
 
 Od 1. října 1995 mohli čeští rodiče pobírat příspěvek až do čtvrtých narozenin dítěte. Ochrana zaměstnání dál trvala do třetích narozenin. Další rok provázela omezení výdělečné činnosti a docházky do zařízení péče o děti. Porovnejme dva rodiče, kteří oba rádi pečují o tříleté dítě. Jeden má vstřícného zaměstnavatele ochotného počkat, druhý potřebuje výdělek a místo ve školce hned. Využití stejného nároku je pro každého jinak nákladné. ([2](#czech-leave-ref-2), [3](#czech-leave-ref-3))
 
-Podle studie z roku 2024 se odhad dodatečného podílu matek tříletých dětí, které zůstaly doma, pohybuje od nuly při nejužším srovnání ročníků až po 27 % při širším výběru. Podle autorek se matky patrně přizpůsobovaly postupně. Rozdíl v ekonomické aktivitě do nástupu dítěte do školy vymizel. V samostatné české studii uvádějí u matek tříletých dětí s maturitou či vyšším vzděláním nezaměstnanost 12 % a u matek bez maturity 28 %. V tomto popisném rozdílu se odráží řada odlišností obou skupin. Bylo by chybou připsat všech šestnáct procentních bodů reformě. ([2](#czech-leave-ref-2), [3](#czech-leave-ref-3), [4](#czech-leave-ref-4), [5](#czech-leave-ref-5))
+Podle studie z roku 2024 se odhad dodatečného podílu matek tříletých dětí, které zůstaly doma, pohybuje od nepřesně odhadnutých 8,8 procentního bodu při nejužším srovnání ročníků po 26,7 bodu při nejširším. Podle autorek se matky patrně přizpůsobovaly postupně. Rozdíl v ekonomické aktivitě do nástupu dítěte do školy vymizel. V samostatné české studii uvádějí u matek tříletých dětí s maturitou či vyšším vzděláním nezaměstnanost 12 % a u matek bez maturity 28 %. V tomto popisném rozdílu se odráží řada odlišností obou skupin. Bylo by chybou připsat všech šestnáct procentních bodů reformě. ([2](#czech-leave-ref-2), [3](#czech-leave-ref-3), [4](#czech-leave-ref-4), [5](#czech-leave-ref-5))
 
 ### Čí výsledek se počítá?
 
@@ -803,6 +879,16 @@ Rafael Lalive a jeho kolegové zkoumali několik rakouských reforem. Delší v�
 Malá dílna může obtížně shánět kvalifikovaný záskok na jediný rok. Několik dílen by mohlo společně vyškolit střídající pracovníky a smluvně zaručit návrat. Dobrovolná dohoda může ponechat stranou nejméně zkušené rodiče. Zákonná povinnost by se zase mohla promítnout do nástupních mezd nebo rozhodování o přijetí. Obojí je třeba ověřit. Pokud nově přijatí dostanou nižší mzdu a zkušení zaměstnanci si práci udrží za výhodnějších podmínek, z výdělků vracejících se matek část nákladů nevyčteme.
 
 Porovnejme rodiče se stejnou dávkou těsně před změnou ochrany zaměstnání a po ní. Sledujme pracovní nabídky před porodem, návraty ke stejné firmě, mzdy i postup až do nástupu dítěte do školy. Ověřme, zda měli rodiče k dispozici srovnatelná místa ve školkách. Ani jasné zlepšení návratů k původní firmě by nevyřešilo otázku, jak na dítě působí domácí péče místo školky ve čtvrtém roce života. ([3](#czech-leave-ref-3))
+
+### Zůstávaly české matky déle doma tam, kde chyběla práce?
+
+Kanadské srovnání spojuje ochranu místa při mateřské dovolené se setrváním u zaměstnavatele. Rakouská studie odlišuje na několika reformách dávky od ochrany a další kombinace srovnává v modelu. Ani jedna země neposkytuje chybějící české srovnání dvou matek se stejnou dávkou, kterým nárok na návrat končí s ročním odstupem. ([7](#czech-leave-ref-7), [8](#czech-leave-ref-8))
+
+Bičáková a Kalíšková využily údaje z českého výběrového šetření pracovních sil za roky 1994 až 1997. Porovnaly změny ekonomické neaktivity matek kolem hranice nároku na další rok příspěvku. Při nejužším vymezení byl odhad nárůstu 8,8 procentního bodu se směrodatnou chybou 6,7 bodu. Při nejširším vymezení činil 26,7 bodu. Reagovaly matky silněji v regionech, kde nezaměstnanost v roce 1994 přesahovala medián? Ani jedno ze čtyř srovnání takový rozdíl neprokázalo. ([3](#czech-leave-ref-3))
+
+Regionální míra nezaměstnanosti mnoho neříká o tom, zda konkrétní dílna tři roky po porodu ještě funguje. Zákonná doba ochrany se nezměnila. Odhady mohou přehlédnout značný rozdíl mezi zaměstnanci na dobu neurčitou a rodiči, jimž mezitím skončila smlouva. ([3](#czech-leave-ref-3))
+
+Samotný nedostatek míst v regionu se jako vysvětlení čerpání čtvrtého roku jeví méně přesvědčivě. Rodič se přesto může obávat ztráty konkrétní kvalifikované práce. Porovnejme matky, kterým podnik zaručuje místo o rok déle, s ostatními ve stejné profesi a zahrňme i nové uchazečky. Častější návraty při menším náboru by odhalily střet zájmů, který regionální průměr zakrývá.
 
 ### Porovnat dvě studie
 
@@ -936,6 +1022,16 @@ Look for a district where administrative rescheduling moved collection and a nei
 
 A libertarian could defend payment for storage while demanding freedom to pool grain and borrow against warehouse receipts. Check who controlled the warehouse, whose receipts lenders accepted and what interest cost. If the same buyers controlled credit and storage, legal permission to wait might have been worth very little.
 
+### Could the way we pick the cheapest month manufacture a discount?
+
+Gilbert and colleagues estimate the seasonal spread in market prices. Negede and colleagues test whether better storage helps Ethiopian households postpone sales. Neither varies a colonial tax deadline. Both leave open whether the observed low price was the one a particular taxpayer actually received. ([5](#hut-tax-ref-5), [6](#hut-tax-ref-6))
+
+Gilbert and colleagues simulate prices with no annual pattern, then estimate a separate effect for each month and select the highest and lowest. Across 100,000 repetitions the five-year samples produce an average upward bias of 0.213 log points in the gap. Even ten years leave a bias of 0.150. Searching a short price record for its most dramatic spread can make random fluctuations look like a recurring bargain for merchants. ([7](#hut-tax-ref-7))
+
+This exercise tests an estimator under assumed random price changes. It says nothing about the exact bias in a colonial archive. A tax date established independently from collection records avoids the particular problem of choosing dates after seeing prices. ([7](#hut-tax-ref-7))
+
+A levy could supply traders with desperate sellers. Fix the test window from notices issued before each harvest and compare farm receipts with resale prices net of transport and storage. A widening margin confined to places where the due date moved would make the case for merchant gains much stronger.
+
 ### Compare two studies
 
 Compare an official’s instructions about plantation jobs with the ways households found cash in a neighboring colony.
@@ -1014,6 +1110,16 @@ Hledejme okres, kde úřady posunuly výběr daně, a sousední okres, kde term�
 
 Libertarián může hájit odměnu za skladování a zároveň žádat svobodu spojit zásoby a půjčit si proti skladištním listům. Zjistěme, kdo ovládal sklad, čí potvrzení věřitelé uznávali a kolik stál úrok. Pokud úvěr i skladování ovládali stejní výkupci, zákonná možnost počkat mohla mít nepatrnou cenu.
 
+### Může zdánlivá sleva vzniknout už výběrem nejlevnějšího měsíce?
+
+Gilbert a jeho kolegové odhadují sezónní rozpětí tržních cen. Druhá studie zkoumá, zda lepší skladování umožní etiopským domácnostem odložit prodej. Ani jedna studie nepracuje se změnou splatnosti koloniální daně. Zůstává otevřené, zda konkrétní poplatník skutečně dostal zjištěnou nízkou cenu. ([5](#hut-tax-ref-5), [6](#hut-tax-ref-6))
+
+Gilbert a jeho kolegové simulují ceny bez pravidelného ročního cyklu, pak odhadnou vliv každého měsíce zvlášť a vyberou nejvyšší a nejnižší hodnotu. Při 100 000 opakováních vychází u pětiletých řad rozpětí v průměru nadhodnocené o 0,213 logaritmického bodu. I u desetiletých řad zbývá zkreslení 0,150 bodu. Hledáme-li v krátkém záznamu co největší cenový rozdíl, mohou náhodné výkyvy vypadat jako pravidelná příležitost k levnému výkupu. ([7](#hut-tax-ref-7))
+
+Simulace prověřuje metodu odhadu při předpokládaných náhodných změnách cen. Velikost zkreslení v konkrétním koloniálním archivu neurčuje. Pokud datum splatnosti zjistíme nezávisle z daňových záznamů, vyhneme se alespoň výběru termínu podle už známých cen. ([7](#hut-tax-ref-7))
+
+Daň mohla obchodníkům přivést prodávající v tísni. Období pro srovnání určeme z vyhlášek vydaných před jednotlivými sklizněmi. Porovnejme částky vyplacené pěstitelům s cenami při dalším prodeji po odečtení dopravy a skladování. Kdyby marže rostla jen tam, kde se posunul termín splatnosti, byl by to mnohem silnější doklad zisku obchodníků.
+
 ### Porovnat dvě studie
 
 Srovnejte úřední pokyny k práci na plantážích se způsoby, jak domácnosti získávaly peníze v sousední kolonii.
@@ -1076,6 +1182,12 @@ Food Policy 67, 2017, pp. 119–132, abstract. Comparing estimates of seasonal p
 
 Journal of Agricultural Economics 75(1), 2024, pp. 137–152, abstract. A randomized test of improved maize storage. / Journal of Agricultural Economics 75(1), 2024, s. 137–152, abstrakt. Náhodné přidělení lepších obalů pro skladování kukuřice.
 
+<a id="hut-tax-ref-7"></a>
+
+**7.** Christopher L. Gilbert, Luc Christiaensen and Jonathan Kaminski (2017). [Food price seasonality in Africa: Measurement and extent](<https://pmc.ncbi.nlm.nih.gov/articles/PMC5384441/>)
+
+Table 1, simulations with no seasonality, and the gap definition at equation 2 / Tabulka 1, simulace bez sezónních vlivů a definice rozpětí u rovnice 2
+
 [Contents · Obsah](#index)
 
 <a id="labor-tax-en"></a>
@@ -1137,6 +1249,16 @@ The Mexican experiment shows how a street improvement can reach a landlord’s p
 Match work rolls to preexisting leases along completed and postponed routes. Compare rents at renewal, freight bills, sale prices and displacement. Follow families who moved. Where workers held secure rights and kept the savings, the double payment claim weakens. Higher land prices alone cannot settle it.
 
 A voluntary road association could seek pledges from owners before construction and offer workers wages or enforceable rent credits. An owner who can wait for neighbors to pay may refuse. Count stalled projects alongside completed ones, and ask who honors the credit if the land is sold.
+
+### Does the comparison follow the tenant or the house?
+
+The Mexican paving experiment measures how property values and rents respond to a road. Jedwab and Moradi track how African railways reshaped the location of towns. Neither connects individual households’ compulsory workdays to their subsequent rent bills in French colonies. ([7](#labor-tax-ref-7), [8](#labor-tax-ref-8))
+
+Of 56 eligible street projects in Mexico, 28 won the lottery and 17 of those were finished before follow-up. The published paper estimates 0.18 log points higher rent from assignment and 0.31 from completed paving using assignment as an instrument. Both use 56 rental observations. Crucially, the baseline rent belongs to whoever occupied the same dwelling in 2006. A tenant priced out before the second survey could disappear from this comparison. ([10](#labor-tax-ref-10))
+
+Random assignment strengthens the comparison between streets. The estimate for completed paving additionally requires that winning the lottery affected rent only through paving. Neither estimate values the time saved by tenants or the burden of forced construction elsewhere. ([10](#labor-tax-ref-10))
+
+A landlord could collect part of an improvement made by tenants who had no right to refuse the work. Higher rent alone still leaves their net loss uncertain. Trace original workers, including movers, to their next leases and jobs. Compare travel savings and earnings against compulsory days, moving costs and extra rent.
 
 ### Compare two studies
 
@@ -1220,6 +1342,16 @@ Propojme seznamy pracovníků s původními nájemními smlouvami podél dokonč
 
 Dobrovolné sdružení pro stavbu silnice by si mohlo předem zajistit přísliby příspěvků od vlastníků a pracovníkům nabídnout mzdu nebo vymahatelnou slevu z nájmu. Majitel, který si může počkat, až zaplatí sousedé, může odmítnout. Započítejme vedle dokončených staveb i ty, které uvázly, a ptejme se, kdo slevu uzná při prodeji pozemku.
 
+### Sleduje srovnání nájemníka, nebo dům?
+
+Mexický experiment měří, jak se po zpevnění ulice změní ceny nemovitostí a nájemné. Jedwab a Moradi sledují, jak africké železnice ovlivnily rozmístění měst. Ani jedna studie nepropojuje dny povinné práce jednotlivých domácností ve francouzských koloniích s jejich pozdějším nájemným. ([7](#labor-tax-ref-7), [8](#labor-tax-ref-8))
+
+Z 56 způsobilých projektů úpravy ulic v Mexiku vybrali losem 28 a z nich do dalšího šetření dokončili 17. Podle publikované studie zvedlo vylosování ulice logaritmus nájemného o 0,18. U dokončené úpravy činí odhad 0,31, když autoři používají výsledek losování jako instrumentální proměnnou. Oba výpočty vycházejí z 56 pozorování nájemného. Podstatné je, že výchozí nájem platil ten, kdo v daném bytě bydlel roku 2006. Nájemník, který se kvůli zdražení odstěhoval před druhým šetřením, se tak ze srovnání mohl vytratit. ([10](#labor-tax-ref-10))
+
+Náhodný výběr posiluje věrohodnost srovnání ulic. Odhad pro dokončené úpravy navíc vyžaduje, aby výsledek losování ovlivnil nájemné pouze přes zpevnění ulice. Ani jeden odhad neoceňuje čas, který nájemníci ušetřili, ani břemeno nucené práce na stavbách jinde. ([10](#labor-tax-ref-10))
+
+Majitel mohl získat část výnosu z práce nájemníků, kteří ji nemohli odmítnout. Samotné zdražení nájmu ale ještě nedokládá jejich čistou ztrátu. Dohledávejme další nájemní smlouvy a zaměstnání původních pracovníků včetně těch, kteří se odstěhovali. Úsporu na cestách a změnu výdělků poměřme s povinně odpracovanými dny, výdaji na stěhování a zvýšeným nájmem.
+
 ### Porovnat dvě studie
 
 Dopočet chybějících daňových příjmů a měření trvalých účinků veřejných investic odpovídají na různé části otázky o nákladech.
@@ -1300,6 +1432,12 @@ Review of Economics and Statistics 98(2), pp. 268–284. The abstract follows Af
 
 Oxford discussion paper 757, pp. 5–6 and 17–18, Table 5 on p. 36. This version supplies the project counts and the separate estimates for assignment and completed paving. / Oxfordská pracovní studie 757, s. 5–6 a 17–18, tabulka 5 na s. 36. Z této verze pocházejí počty projektů a oddělené odhady účinku zařazení do programu a dokončení asfaltování.
 
+<a id="labor-tax-ref-10"></a>
+
+**10.** Marco Gonzalez-Navarro and Climent Quintana-Domeque (2016). [Paving Streets for the Poor: Experimental Analysis of Infrastructure Effects](<https://ora.ox.ac.uk/objects/uuid:619295fc-5e73-4ad7-ab54-3754572b38d6/files/md902eceffbc606170b89ea82b0277965>)
+
+Table 5, log rent row and baseline controls in the table note, plus note 25 / Tabulka 5, řádek s logaritmem nájemného a výchozí hodnoty v poznámce pod tabulkou, dále poznámka 25
+
 [Contents · Obsah](#index)
 
 <a id="java-sugar-en"></a>
@@ -1361,6 +1499,16 @@ Kline and Moretti compare the Tennessee Valley Authority with other proposed US 
 Trace business addresses and workers’ origins. Sum production after subtracting purchased inputs across progressively wider areas, including the places people left. A vanishing gain would favor displacement. A durable rise per hour across both destinations and origins would favor learning or lower transport costs.
 
 A libertarian mill proposal could invite repair shops and growers to subscribe jointly to a shared depot. Its advocates must price the risk that too few join. Defenders of compulsory cultivation owe a separate comparison with a mill paying willing suppliers. A genuine regional gain would still leave the first growers’ claim for lost harvests outstanding.
+
+### Could workers follow the mills across colonial boundaries?
+
+Widodo and colleagues link industrial specialization to productivity growth in modern Indonesia. Kline and Moretti model what happens outside the Tennessee Valley when activity clusters inside it. Neither measures how freely workers in colonial Java could move across districts when the mills first opened. ([6](#java-sugar-ref-6), [7](#java-sugar-ref-7))
+
+De Zwart and colleagues compare annual forced labour demands and deaths across 16 administrative regions of Java in 1834–1879. They use Amsterdam coffee and sugar prices to isolate shifts in labour demands. Their models suggest mortality could have been roughly 10–30% higher by the late 1870s had the system continued. In checking whether migration distorted the comparison, they document restrictions on crossing even smaller administrative boundaries, alongside accounts of villagers fleeing compulsory work. ([3](#java-sugar-ref-3))
+
+Annual migration counts are missing. Restrictions cannot rule out moves within a district or later relocation. Export prices might also affect health through earnings. Regional mortality tells us little about where a particular mill’s mechanics came from. ([3](#java-sugar-ref-3))
+
+A prosperous factory district could have drawn scarce skills from elsewhere and imposed severe costs locally. Travel controls weaken one specific story of immediate long-distance recruitment. Look first for losses in workshops within the same district, then for more distant losses as controls eased. Count deaths alongside any gains in output.
 
 ### Compare two studies
 
@@ -1443,6 +1591,16 @@ Kline a Moretti srovnávají americký program rozvoje údolí Tennessee s návr
 Dohledávejme adresy podniků i původ pracovníků. Sčítejme hodnotu výroby po odečtení nakoupených vstupů na stále širším území včetně míst, odkud lidé odešli. Mizející přírůstek by svědčil o přesunu výroby. Trvalý růst hodnoty na odpracovanou hodinu v cílových i výchozích místech by svědčil pro získávání zkušeností či nižší náklady na dopravu.
 
 Libertariánský návrh může nabídnout opravnám a pěstitelům společný podíl na překladišti. Musí počítat s rizikem, že se jich přihlásí příliš málo. Obhájci povinného pěstování zase dluží srovnání s cukrovarem, který platí dobrovolným dodavatelům. Ani skutečný přínos pro celý kraj by nevyřídil nároky prvních pěstitelů na náhradu za ztracené sklizně.
+
+### Mohli pracovníci překračovat správní hranice a stěhovat se za prací v cukrovarech?
+
+Widodo a jeho kolegové zkoumají vztah mezi odvětvovou specializací a růstem produktivity v dnešní Indonésii. Kline a Moretti modelují, co se stane mimo údolí Tennessee, když se v něm soustředí výroba. Ani jedna studie neměří, jak snadno se dělníci na koloniální Jávě mohli stěhovat mezi oblastmi v době vzniku cukrovarů. ([6](#java-sugar-ref-6), [7](#java-sugar-ref-7))
+
+De Zwart a jeho kolegové porovnávají roční požadavky na nucenou práci a úmrtnost v 16 správních oblastech Jávy v letech 1834–1879. Pomocí amsterodamských cen kávy a cukru se snaží oddělit změny v požadavcích na práci od ostatních vlivů. Podle jejich modelů mohla být koncem sedmdesátých let 19. století úmrtnost zhruba o 10 až 30 % vyšší, kdyby systém pokračoval. Při zkoumání možného zkreslení migrací dokládají omezení pohybu i přes hranice menších správních celků a zároveň útěky vesničanů před nucenou prací. ([3](#java-sugar-ref-3))
+
+Roční počty migrantů chybějí. Omezení nevylučují přesuny uvnitř okresu ani pozdější stěhování. Vývozní ceny mohly zdraví ovlivnit i přes výdělky. Z regionální úmrtnosti stěží zjistíme, odkud přišli mechanici konkrétního cukrovaru. ([3](#java-sugar-ref-3))
+
+Prosperující oblast kolem cukrovaru mohla odčerpat vzácné odborníky odjinud a přitom těžce poškodit vlastní obyvatele. Omezení pohybu oslabuje konkrétní představu okamžitého náboru pracovníků zdaleka. Hledejme úbytek výroby nejprve v dílnách téhož okresu a po uvolnění pravidel i ve vzdálenějších místech. Vedle případného růstu výroby započítejme i ztráty na životech.
 
 ### Porovnat dvě studie
 
@@ -1568,6 +1726,16 @@ Gil Montero examines San Antonio del Nuevo Mundo, a mining center without the Po
 
 A libertarian remedy would protect both refusal of the draft and independently established rights to work ore. Link named families across draft lists, mill accounts and bank sales. Compare earnings before and after release where access remained open. If former conscripts kept trading and demanded higher pay to take shifts, independent work gave them leverage. If sales dried up as soon as a quota was filled, investigate who controlled entry and who had borne the cost of recruitment.
 
+### Could a miner take his share of ore to a rival buyer?
+
+Barragán documents overlapping roles for conscripts and ore sellers at Potosí. Gil Montero follows migrants seeking cash for subsistence and tribute at another mining centre. Neither comparison establishes whether a worker who refused the draft could keep selling ore on the same terms. ([5](#andean-mita-ref-5), [6](#andean-mita-ref-6))
+
+Barragán compares petitions by mine and mill owners with colonial regulations and customary practice. In 1714 owners sought to cut the interval between compulsory turns from two weeks to one, reducing the time they would have to hire the same miners on paid terms outside the draft. Earlier rules under Viceroy Toledo reserved a quarter of the mines for workers on condition that they sell the resulting metal back to mine and refinery owners. ([5](#andean-mita-ref-5))
+
+A petition describes the owners’ desired change. An older rule describes a legal entitlement. Neither records how often miners sold elsewhere, whether officials enforced the condition or how much silver a family kept after processing costs. ([5](#andean-mita-ref-5))
+
+A customary share could keep conscript households solvent while preserving a captive supply of metal. It also gave workers a claim against owners who sought exclusive control. The decisive comparison is what independent mills actually paid, after fees, when workers could bypass the designated buyer without losing access on their next shift.
+
 ### Compare two studies
 
 One paper follows the villages that sent workers. The other reconstructs bargaining and trade at the mines.
@@ -1643,6 +1811,16 @@ Představme si mzdu čtyři mince za povinnou službu a sedm mincí nákladů na
 Gil Montero zkoumá hornické středisko San Antonio del Nuevo Mundo, kde neplatil systém povinných směn jako v Potosí. Královské inspekce z let 1683 a 1689 zachycují přistěhovalce a jejich rodiny. Pracovníci popisovali, jak si vydělávají na oděv, jídlo a povinné platby včetně tributu. I důl najímající lidi na trhu tak mohl přitahovat pracovníky pod tlakem výběrčích jinde. Obě střediska se navíc lišila polohou i osídlením. ([6](#andean-mita-ref-6))
 
 Libertariánská náprava by chránila právo odmítnout povolání i samostatně doložená práva k těžbě rudy. Dohledávejme stejné rodiny v odvodních seznamech, účtech úpraven a prodejích bance. Porovnejme výdělky před ukončením služby a po něm tam, kde přístup zůstal otevřený. Pokud bývalí povolanci dále obchodovali a za směny žádali vyšší mzdu, samostatná práce jim dodávala vyjednávací sílu. Pokud prodej ustal hned po splnění kvóty, zjistěme, kdo rozhodoval o vstupu do dolu a kdo nesl náklady na získání pracovníků.
+
+### Mohl horník prodat svůj podíl rudy jinému kupci?
+
+Barragánová dokládá, že v Potosí mohli být titíž lidé povoláni k nucené práci a zároveň prodávat rudu. Raquel Gil Montero sleduje migranty, kteří si v jiném hornickém středisku vydělávali na živobytí a odvádění tributu. Ani jedna práce nedokládá, zda ten, kdo odmítl pracovní povinnost, mohl dál prodávat rudu za stejných podmínek. ([5](#andean-mita-ref-5), [6](#andean-mita-ref-6))
+
+Barragánová porovnává žádosti vlastníků dolů a úpraven s koloniálními předpisy a místními zvyklostmi. V roce 1714 vlastníci požadovali zkrácení přestávky mezi povinnými turnusy ze dvou týdnů na jeden. Zkrátila by se tak doba, po kterou museli tytéž horníky najímat za mzdu mimo povinnou službu. Dřívější předpisy místokrále Toleda vyhrazovaly pracovníkům čtvrtinu dolů pod podmínkou, že získaný kov prodají zpět vlastníkům dolů a hutí. ([5](#andean-mita-ref-5))
+
+Žádost popisuje změnu, kterou si vlastníci přáli. Starší předpis zachycuje právní nárok. Ani jeden pramen neříká, jak často horníci prodávali jinam, zda úřady podmínku vymáhaly ani kolik stříbra rodině zůstalo po úhradě zpracování. ([5](#andean-mita-ref-5))
+
+Tradiční podíl mohl rodinám povolaných horníků umožnit platit účty a přitom vlastníkům zaručit přísun kovu. Horníkům zároveň dával do ruky nárok vůči majitelům usilujícím o výlučnou kontrolu. Rozhodující je, kolik po odečtení poplatků skutečně platily nezávislé úpravny tam, kde horníci mohli obejít určeného kupce a nepřijít při další směně o přístup k rudě.
 
 ### Porovnat dvě studie
 
@@ -1762,6 +1940,16 @@ Naidu and Yuchtman find that in industrial Britain stronger labor demand brought
 
 A defensible private lender could seek repayment from earnings at a new job. Match Georgia fine receipts to wage books, attempted moves and arrest warrants. Workers switching employers freely while paying down balances would weaken the debt-control account. New fees and arrests triggered by quitting would strengthen it even if prison admissions fell.
 
+### What happened to the option of a fine when cotton yields fell?
+
+Schwarz explains how Georgia’s prison finances encouraged leasing. Naidu and Yuchtman connect British employers’ labour demand to criminal prosecutions for breach of contract. Neither directly measures how a Southern planter might use a payment to keep someone out of prison and under his control. ([7](#convict-leasing-ref-7), [8](#convict-leasing-ref-8))
+
+Muller and Schrage examined sentencing in Georgia’s Hancock County around the arrival of the cotton boll weevil. For property offences that ever drew prison in the records, the option to pay a fine went from the most common sentence in the five years before infestation to the least common in the five years after. Prison sentences moved the other way. A 1921 newspaper account also describes planters becoming less willing to pay defendants’ fines as demand for workers fell. ([6](#convict-leasing-ref-6))
+
+These records capture sentences in one county after Georgia ended convict leasing. They do not name every payer or show what a debtor owed in return. Changes in charges, judges or defendants could also alter the mix of sentences. ([6](#convict-leasing-ref-6))
+
+A low imprisonment rate can coexist with severe private domination when employers have an incentive to pay fines. Abolishing a prison contract may leave this route open. To distinguish an advance from forced service, check what happened when workers tried to repay a new employer’s loan with wages earned elsewhere.
+
 ### Compare two studies
 
 The 1880 records describe leasing. A later cotton shock tests labor discipline after the state ended those contracts.
@@ -1837,6 +2025,16 @@ Při pronájmu dostal podnikatel k dispozici práci vězně. Dohoda s ručitelem
 Naidu a Yuchtman zjistili, že v průmyslové Británii s poptávkou po práci přibývalo trestních stíhání za porušení pracovní smlouvy. Po zrušení trestních postihů v roce 1875 vzrostly mzdy relativně víc v hrabstvích, kde bylo dříve více stíhání. Citlivěji také reagovaly na poptávku. Pracovník může dobrovolně přijmout menší výdělek za větší jistotu. Trestní postih však umožnil zaměstnavatelům udržet lidi právě ve chvíli, kdy se nabídky jinde zlepšily. ([8](#convict-leasing-ref-8))
 
 Soukromý věřitel by mohl oprávněně požadovat splátky z výdělku v novém zaměstnání. Propojme v Georgii stvrzenky o zaplacení pokuty s mzdovými knihami, pokusy o odchod a zatýkacími rozkazy. Svobodná změna zaměstnavatele při pokračujícím splácení by oslabila vysvětlení dluhovou závislostí. Nové poplatky a zatýkání vyvolané odchodem by je posílily i při poklesu počtu nově uvězněných.
+
+### Co se stalo s možností zaplatit pokutu, když klesly výnosy bavlny?
+
+Schwarzová vysvětluje, jak financování věznic v Georgii podporovalo pronájem vězňů. Naidu a Yuchtman spojují poptávku britských zaměstnavatelů po práci s trestním stíháním za porušení smlouvy. Ani jedna práce přímo neměří, jak mohl jižanský plantážník platbou uchránit člověka před vězením a zároveň ho udržet ve své moci. ([7](#convict-leasing-ref-7), [8](#convict-leasing-ref-8))
+
+Muller a Schrage zkoumali rozsudky v okrese Hancock v Georgii před příchodem květopasa bavlníkového a po něm. Vybrali majetkové delikty, za které v záznamech alespoň jednou padl trest vězení. V pěti letech před napadením bavlníků byla nejčastějším výsledkem možnost zaplatit pokutu. V následujících pěti letech byla nejvzácnější. U vězení se pořadí obrátilo. Také dobový tisk roku 1921 popisoval, že s poklesem poptávky po pracovnících klesá ochota plantážníků platit pokuty za obžalované. ([6](#convict-leasing-ref-6))
+
+Záznamy zachycují rozsudky jediného okresu z doby, kdy už Georgia pronájem vězňů zrušila. Neuvádějí všechny plátce ani to, co od dlužníků požadovali na oplátku. Skladbu trestů mohly měnit i změny v obžalobách, osobách soudců či složení obžalovaných. ([6](#convict-leasing-ref-6))
+
+Nízký podíl vězněných se může slučovat s tvrdou nadvládou soukromých zaměstnavatelů, pokud se jim vyplácí hradit pokuty. Zrušení pronájmu vězňů může tuto cestu ponechat otevřenou. Zálohu od nucené služby odlišíme podle toho, co následovalo, když se pracovník pokusil půjčku novému zaměstnavateli splatit ze mzdy vydělané jinde.
 
 ### Porovnat dvě studie
 
@@ -1978,6 +2176,16 @@ No country can count on every trading partner running a deficit forever. Yet hou
 
 Compare simultaneous cuts with staggered project cancellations and voluntary extensions of debt maturities. Hold the present value of promised payments fixed, then price the risk that waiting increases default. Match firms borrowing from the same bank by industry and use their customer shares before the cuts to predict exposure. If sales and hours fall particularly at firms serving countries that cut first, the trade channel gains support. If losses instead follow the lender across unrelated markets, investigate credit first.
 
+### How much passes through the trading partner?
+
+Goujard relates trading partners’ cuts to domestic outcomes. House and colleagues simulate what might have happened with different spending paths. One more comparison is useful. How much does an estimate change if the same national plans operate together rather than in isolation? ([7](#austerity-slump-ref-7), [8](#austerity-slump-ref-8))
+
+A model of European recovery investment puts EU output in 2026 more than 1.2% above its no-policy baseline. Add up the domestic effects of 27 separate plans while ignoring spillovers and the gain is around 0.8–0.9%. In a six-year simulation the Spanish plan alone raises Portuguese output by 0.15%. An order can travel through an intermediate supplier before reaching the final producer. ([10](#austerity-slump-ref-10))
+
+These are simulated gains from investment, conditional on productive public capital, financing and monetary policy. Reversing their signs would overlook the difference between canceling new orders, cutting transfers and raising taxes during a debt crisis. ([10](#austerity-slump-ref-10))
+
+The coordination argument gains a concrete prediction. Even a supplier selling only at home could lose orders if its domestic customer exports to a country making cuts. A market reply about resources moving to better uses needs to follow subsequent contracts and costs. Compare both direct and indirect exporters with similar bank exposure.
+
 ### Compare two studies
 
 Compare the average response to deliberate deficit cuts with the different effects of spending cuts and tax increases in multiyear plans.
@@ -2057,6 +2265,16 @@ Při sazbách eurozóny uvázlých na dolní mezi vychází řecký HDP v prům�
 Žádná země nemůže spoléhat na věčné schodky všech obchodních partnerů. Domácnosti ale mohou více nakupovat jedna od druhé, soukromé investice mohou růst a země mimo skupinu mohou odebírat vývoz. Účetní omezení platí pro současné zlepšení čistého vývozu. Takový strop pro přínosy ze směny neexistuje. Věrohodná tržní odpověď by měla ukázat, kdo dokáže financovat nové zakázky dříve, než dodavatelé propustí vyškolené pracovníky.
 
 Porovnejme souběžné škrty s postupným rušením projektů a dobrovolným prodloužením splatnosti dluhů. Zachovejme současnou hodnotu slíbených plateb a pak oceňme riziko, že čekání zvýší pravděpodobnost nesplacení. Srovnejme podniky téhož odvětví financované stejnou bankou a podle původní skladby odběratelů odhadněme jejich vystavení škrtům. Klesnou-li tržby a odpracované hodiny hlavně u firem dodávajících do zemí, které škrtaly nejdříve, získá obchodní vysvětlení oporu. Pokud ztráty naopak kopírují vazby na věřitele napříč nesouvisejícími trhy, prověřme nejprve úvěr.
+
+### Kolik se přenese přes obchodního partnera?
+
+Goujard spojuje škrty obchodních partnerů s domácími výsledky. House a kolegové simulují jiné dráhy výdajů. Pomůže další srovnání. O kolik se odhad změní, pokud se stejné národní plány uskuteční společně místo odděleně? ([7](#austerity-slump-ref-7), [8](#austerity-slump-ref-8))
+
+Model evropských investic na podporu oživení odhaduje pro rok 2026 produkt EU o více než 1,2 % nad scénářem bez zásahu. Sečteme-li domácí dopady 27 samostatných plánů bez přeshraničních účinků, vychází přírůstek kolem 0,8 až 0,9 %. V šestileté simulaci zvyšuje samotný španělský plán portugalský produkt o 0,15 %. Zakázka se může před dosažením konečného výrobce přenést přes další dodavatele. ([10](#austerity-slump-ref-10))
+
+Jde o simulované přínosy investic podmíněné produktivitou veřejného kapitálu, financováním a měnovou politikou. Pouhým obrácením znamének bychom přehlédli rozdíl mezi rušením nových objednávek, krácením transferů a zvyšováním daní v dluhové krizi. ([10](#austerity-slump-ref-10))
+
+Argument pro koordinaci dává konkrétní předpověď. I dodavatel prodávající jen doma může přijít o zakázky, pokud jeho domácí odběratel vyváží do země provádějící škrty. Tržní odpověď o přesunu zdrojů k lepšímu využití vyžaduje sledovat další smlouvy a náklady. Srovnejme přímé i nepřímé vývozce podobně závislé na bankovním financování.
 
 ### Porovnat dvě studie
 
@@ -2138,6 +2356,12 @@ The EPFL manuscript, pp. 20 and 38, Figure 7, changes spending in other countrie
 
 Section II, paragraph 4. Kalecki explains why the desire to discipline labor can conflict with the profits from full employment. The trade example here extends that argument. / Oddíl II, odstavec 4. Kalecki vysvětluje, proč může být snaha udržet kázeň pracovníků v rozporu se zisky z plné zaměstnanosti. Příklad s obchodem tuto úvahu rozvíjí.
 
+<a id="austerity-slump-ref-10"></a>
+
+**10.** Philipp Pfeiffer, Janos Varga and Jan in ’t Veld (2023). [Quantifying spillovers of coordinated investment stimulus in the EU](<https://www.cambridge.org/core/services/aop-cambridge-core/content/view/FFCCAAA20BD98AC50A93A4F24562EAD4/S1365100522000487a.pdf/div-class-title-quantifying-spillovers-of-coordinated-investment-stimulus-in-the-eu-div.pdf>)
+
+Pfeiffer, Varga and in ’t Veld, sections 5.2–5.3, Table 3 and Graph 7 / Pfeiffer, Varga a in ’t Veld, oddíly 5.2–5.3, tabulka 3 a graf 7
+
 [Contents · Obsah](#index)
 
 <a id="austerity-inequality-en"></a>
@@ -2195,6 +2419,16 @@ These comparisons rely on other determinants of pay changing smoothly with age a
 A worker-run placement service could combine a cash reserve with introductions to employers before skills go stale. That addresses both forces. The Austrian result challenges anyone who thinks urgent need always improves a search. The German result challenges a union promising better jobs merely by financing more time away.
 
 Follow everyone near a British eligibility cutoff for a year, including people who never find work. Record offers refused, guaranteed and actual hours, travel costs, pay and repeated layoffs. If faster starts yield equally stable jobs and higher annual take-home income, the cost of waiting deserves more weight. If similar workers take worse terms and firms keep more of the value produced, a rise in employment can conceal a transfer of bargaining power.
+
+### How many tests of a benefit penalty follow the quality of the next job?
+
+The Austrian and German studies compare eligibility durations at age cutoffs. The opposite wage responses make a universal claim about search time hard to defend. Neither measures what a claimant loses by refusing an unsuitable offer under threat of a sanction or how reliably the next job supplies hours. ([9](#austerity-inequality-ref-9), [10](#austerity-inequality-ref-10))
+
+Pattaro and colleagues classified the outcomes reported in 103 studies of benefit sanctions. Their table counts 44 results for employment and only eleven for job quality. Of those eleven, six linked sanctions to worse quality, four found no effect and one found better quality. The contrast in methods matters. Seven experimental employment results pointed upward. None of the job quality results came from an experiment. ([11](#austerity-inequality-ref-11))
+
+Those counts combine different programs and can include several outcomes from one study. They give no average penalty in wages. Workers facing sanctions may already have worse prospects, and a penalty for breaking a rule differs from shortening everyone’s entitlement. ([11](#austerity-inequality-ref-11))
+
+A claimant who must accept the first shift gives an employer room to offer fewer guarantees. The evidence makes that risk credible without showing the employer pocketed a saving. Where enforcement changes, compare a year of payrolls, canceled shifts and employer margins. Steady hours and rising annual pay would give the case for faster entry real force.
 
 ### Compare two studies
 
@@ -2273,6 +2507,16 @@ Obě srovnání předpokládají, že se ostatní vlivy na mzdu s věkem mění 
 Zprostředkovatelna práce spravovaná samotnými pracovníky by mohla spojit peněžní rezervu se zajištěním kontaktů na zaměstnavatele dřív, než lidé vyjdou ze cviku. Řešila by tak oba problémy. Rakouský výsledek zpochybňuje představu, že tíseň hledání práce vždy prospívá. Německý výsledek zase ukazuje, že ani odbory nemohou zaručit lepší místa pouhým financováním delší přestávky.
 
 Sledujme po celý rok všechny lidi poblíž britské hranice nároku včetně těch, kteří práci nenajdou. Zaznamenejme odmítnuté nabídky, zaručené i skutečně odpracované hodiny, náklady na cestování, mzdu a opakovaná propuštění. Pokud si lidé při rychlejším nástupu najdou stejně stálá místa a za rok si odnesou víc čistého, zaslouží náklady čekání větší váhu. Jestliže podobní pracovníci přijmou horší podmínky a firmám zůstane víc z vytvořené hodnoty, může růst zaměstnanosti skrývat přesun vyjednávací síly.
+
+### Kolik studií sankcí u dávek sleduje kvalitu dalšího zaměstnání?
+
+Rakouská a německá studie porovnávají délku nároku na podporu kolem věkových hranic. Opačné reakce mezd ztěžují obhajobu obecného závěru o délce hledání práce. Ani jedna neměří, co uchazeč ztratí odmítnutím nevhodné nabídky pod hrozbou sankce ani s kolika hodinami práce může v dalším zaměstnání počítat. ([9](#austerity-inequality-ref-9), [10](#austerity-inequality-ref-10))
+
+Pattaro a kolektiv roztřídili výsledky 103 studií o sankcích při pobírání dávek. Jejich tabulka uvádí 44 výsledků pro zaměstnanost a jen jedenáct pro kvalitu práce. Z těchto jedenácti spojovalo šest sankce s horší kvalitou, čtyři nezjistily žádný vliv a jeden ukázal lepší kvalitu. Důležitý je rozdíl v metodách. Sedm experimentálních výsledků ukazovalo růst zaměstnanosti. U kvality práce nepocházel z experimentu ani jediný výsledek. ([11](#austerity-inequality-ref-11))
+
+Počty zahrnují různé programy a mohou obsahovat několik výsledků jediné studie. Nezjistíme z nich průměrnou mzdovou ztrátu. Lidé vystavení sankcím mohli mít horší vyhlídky už dříve a postih za porušení pravidla se liší od zkrácení podpůrčí doby pro všechny. ([11](#austerity-inequality-ref-11))
+
+Musí-li uchazeč přijmout první směnu, zaměstnavatel si může dovolit nabídnout méně záruk. Výsledky takové riziko podporují, ale nedokládají, že úspora skončila v kapse zaměstnavatele. Tam, kde se změní vymáhání podmínek, porovnejme za rok vyplacené mzdy, zrušené směny a marže firem. Pravidelné hodiny a růst ročního výdělku by výrazně podpořily argument pro rychlejší nástup.
 
 ### Porovnat dvě studie
 
@@ -2360,6 +2604,12 @@ American Economic Review 107(2), 527–561. Publisher abstract on Austria’s ag
 
 American Economic Review 106(3), 739–777. Publisher abstract on German eligibility thresholds, wage offers and time without employment. / American Economic Review 106(3), 739–777. Abstrakt u vydavatele o německých hranicích nároku na podporu, nabízených mzdách a době bez zaměstnání.
 
+<a id="austerity-inequality-ref-11"></a>
+
+**11.** Serena Pattaro, Nick Bailey, Evan Williams, Marcia Gibson, Valerie Wells, Mark Tranmer and Chris Dibben (2022). [The Impacts of Benefit Sanctions: A Scoping Review of the Quantitative Research Evidence](<https://pmc.ncbi.nlm.nih.gov/articles/PMC7613403/>)
+
+Author manuscript, Table 4, panel a, and the section on job stability and quality. / Autorský rukopis, tabulka 4, část a, a oddíl o stabilitě a kvalitě zaměstnání.
+
 [Contents · Obsah](#index)
 
 <a id="austerity-health-en"></a>
@@ -2415,6 +2665,16 @@ Sarah Karlsberg Schaffer studied Scotland’s introduction of free personal care
 A professional who helps with bathing might make it possible for two siblings to share shopping and meals. More relatives would report helping even if the primary caregiver finally had a day off. This is one possible explanation. The Scottish estimates cannot tell us whether the English daughter would volunteer another hour if a visit returned. Adding a service in one country need not reverse the effects of withdrawing one elsewhere.
 
 A mutual insurer could pay for respite days out of its reserves and let a caregiver request them directly. Before counting a single pound saved, ask whether the caregiver can decline a task without leaving the patient unsafe. Compare missed visits, lifting injuries and days free of care among households with equally frail relatives, including those without a nearby daughter. A scheme that works only while she is available has made her its insurer of last resort.
+
+### Does the carer’s age change the health cost of a cut?
+
+Japan’s reform connects restricted services with long care days and carers’ health. Scotland’s expansion tells us who began helping and how hours shifted. Counting helpers in Scotland cannot establish whether an older spouse in Japan could safely take on the extra work. ([8](#austerity-health-ref-8), [9](#austerity-health-ref-9))
+
+Miyawaki and colleagues repeated the Japanese comparison separately for younger and older people caring for a relative at home. They matched caregivers in households facing cuts with those looking after people whose higher needs preserved coverage. Among carers aged 65 or older the relative rise in reports of poor health was 4.4 percentage points, with a 95% confidence interval from 1.6 to 7.1 points. This deterioration was significantly larger than among younger carers. ([8](#austerity-health-ref-8))
+
+The researchers found no clear age difference in the change in care intensity. That weakens a simple explanation involving more hours for older people. Tasks may differ in difficulty, and successive surveys can capture different households. ([8](#austerity-health-ref-8))
+
+Two identical savings in a public budget can impose very different costs on two families. An insurer or mutual aid society should ask who can lift a patient safely before assuming that help at home is available. Compare injury and recovery after restoring a professional visit to households with similar tasks but carers of different ages.
 
 ### Compare two studies
 
@@ -2491,6 +2751,16 @@ Sarah Karlsberg Schafferová zkoumala zavedení bezplatné osobní péče o seni
 Když s koupáním pomůže profesionální pečovatel, mohou se třeba dva sourozenci podělit o nákupy a vaření. Pomoc by tak uvádělo více příbuzných, přestože člověk, který dosud nesl hlavní zátěž, by měl konečně den volna. Je to jedno z možných vysvětlení. Ze skotských odhadů nepoznáme, zda by dcera z anglického příkladu po obnovení návštěv dobrovolně pomáhala o hodinu déle. Přidání služby v jedné zemi nemusí mít přesně opačné účinky než její zrušení jinde.
 
 Vzájemná pojišťovna by mohla z rezerv hradit odlehčovací službu, o kterou by pečující mohl požádat sám. Než započítáme jedinou ušetřenou libru, zjistěme, zda může úkon odmítnout, aniž by tím člověka v péči ohrozil. U domácností se seniory v obdobném zdravotním stavu porovnejme vynechané návštěvy, úrazy při zvedání a dny volna od péče. Zahrňme i ty, které nemají nablízku dceru. Systém, který funguje jen díky její stálé dostupnosti, z ní udělal pojistku pro případ, že všechno ostatní selže.
+
+### Závisí zdravotní dopady škrtů na věku pečujícího?
+
+Japonská reforma spojuje omezení služeb s dlouhými hodinami péče a zdravím pečujících. Skotské rozšíření služeb ukazuje, kdo začal pomáhat a jak se změnilo rozložení hodin. Z počtu pomocníků ve Skotsku nezjistíme, zda starší manžel v Japonsku zvládl práci navíc bez zdravotního rizika. ([8](#austerity-health-ref-8), [9](#austerity-health-ref-9))
+
+Miyawaki a jeho kolegové zopakovali japonské srovnání zvlášť pro mladší a starší lidi pečující doma o příbuzného. K pečujícím z domácností zasažených škrty přiřadili podobné lidi, kteří pečovali o osoby s vyšší potřebou pomoci, jimž krytí zůstalo. U pečujících od 65 let se oproti srovnávací skupině zvýšil podíl těch, kteří hodnotili své zdraví jako špatné, o 4,4 procentního bodu. Pětadevadesátiprocentní interval spolehlivosti sahal od 1,6 do 7,1 bodu. Zhoršení bylo statisticky významně větší než u mladších pečujících. ([8](#austerity-health-ref-8))
+
+Autoři nezjistili jasný rozdíl mezi věkovými skupinami ve změně intenzity péče. To oslabuje jednoduché vysvětlení, že starším přibylo více hodin. Úkony se mohou lišit náročností a jednotlivá šetření mohou zachytit jiné domácnosti. ([8](#austerity-health-ref-8))
+
+Stejná úspora ve veřejném rozpočtu může dvěma rodinám přinést velmi rozdílné náklady. Pojišťovna či svépomocný spolek by si měly ověřit, kdo dokáže pacienta bezpečně zvednout, než začnou spoléhat na domácí pomoc. Po obnovení odborné návštěvy porovnejme úrazy a zotavení v domácnostech s podobnými úkony, ale různě starými pečujícími.
 
 ### Porovnat dvě studie
 
@@ -2626,6 +2896,16 @@ Earlier IMF programmes imposed milder labour conditions on democracies with poli
 
 A libertarian can oppose a compulsory wage floor and still challenge a taxpayer-backed lender’s authority to rewrite collective terms. The document establishes a financing condition. Who insisted on it, who benefited overall and who had the right to decide are three further questions.
 
+### Which firms actually hired young workers?
+
+Earlier IMF agreements link bargaining power to labor conditions. The Greek employment study follows firms after a specific wage change. The two tell us more about plausible influence and the distribution of consequences than about which alternatives creditors rejected in negotiations. ([6](#greek-bonds-ref-6), [7](#greek-bonds-ref-7))
+
+The authors compare changes between December 2011 and December 2012, adjusting for earlier trends. In the firm regressions with 22,392 observations, the estimated change in employment below age 25 becomes less favorable as the initial share of young employees increases. Note 6 shows how uncertain the sign is. Across a wide middle range, including firms with one-third young employees, a zero effect remains statistically plausible. ([9](#greek-bonds-ref-9))
+
+The comparison needs prior trends to remain informative through a severe recession. A collapse in demand concentrated in youth-intensive industries could alter the estimates. There was no otherwise identical Greece free of loan conditions against which to measure total employment. ([9](#greek-bonds-ref-9))
+
+The deeper cut to the youth minimum did not guarantee the strongest youth hiring where employers already relied on young workers. That puts pressure on the employment rationale for the clause. Proving a transfer orchestrated by creditors still requires dated loan proposals, evidence of vetoes and a comparison of actual incomes under feasible alternatives.
+
 ### Compare two studies
 
 First reconstruct the Greek bond exchange. Then ask what earlier debt crises tell us about the difference between writing off debt and postponing payments.
@@ -2699,6 +2979,16 @@ Georgiadis a kolegové porovnávají firmy podle podílu mladých pracovníků. 
 Dřívější programy MMF ukládaly demokraciím s politicky silnějšími pracovníky mírnější podmínky na trhu práce. Domácí vyjednávání může utvářet zdánlivý vnější diktát. Hledejme datované řecké návrhy se srovnatelnou potřebou hotovosti, podporou bank a očekávanými splátkami. Odmítnutá alternativa zachovávající mzdová minima a doložená hrozba zadržení peněz právě kvůli této podmínce by vyjednávací moc ukázaly přesněji než samotný podpis. ([6](#greek-bonds-ref-6), [8](#greek-bonds-ref-8))
 
 Libertarián může odmítat povinnou minimální mzdu a přesto zpochybnit oprávnění věřitele jištěného daňovými poplatníky měnit podmínky kolektivní smlouvy. Dokument dokládá podmínku financování. Kdo na ní trval, kdo v souhrnu získal a kdo měl právo rozhodovat, jsou tři další otázky.
+
+### Které firmy skutečně přijímaly mladé lidi?
+
+Starší dohody s MMF spojují vyjednávací sílu s podmínkami na trhu práce. Řecká studie zaměstnanosti sleduje firmy po konkrétní změně mezd. Obě říkají více o možném vlivu a rozložení následků než o alternativách, které věřitelé odmítli při jednání. ([6](#greek-bonds-ref-6), [7](#greek-bonds-ref-7))
+
+Autoři porovnávají změny od prosince 2011 do prosince 2012 s korekcí o dřívější trendy. V podnikových regresích s 22 392 pozorováními vychází změna zaměstnanosti osob mladších 25 let tím méně příznivě, čím vyšší je původní podíl mladých zaměstnanců. Poznámka 6 ukazuje nejistotu znaménka. V širokém středním pásmu včetně firem s třetinou mladých zůstává statisticky možný nulový účinek. ([9](#greek-bonds-ref-9))
+
+Srovnání vyžaduje, aby dřívější trendy měly vypovídací hodnotu i během hluboké recese. Propad poptávky soustředěný v odvětvích s vysokým podílem mladých může odhady změnit. K měření celkové zaměstnanosti chybí jinak totožné Řecko bez podmínek úvěru. ([9](#greek-bonds-ref-9))
+
+Hlubší snížení minima pro mladé nezaručilo jejich nejsilnější nábor tam, kde na nich už zaměstnavatelé záviseli. To oslabuje zdůvodnění podmínky tvorbou pracovních míst. Důkaz přerozdělení řízeného věřiteli dále vyžaduje datované návrhy úvěrů, doklady o vetech a srovnání skutečných příjmů při uskutečnitelných alternativách.
 
 ### Porovnat dvě studie
 
@@ -2775,5 +3065,11 @@ The journal abstract compares changes in hiring and wages in firms with differen
 **8.** European Commission (2012). [The Second Economic Adjustment Programme for Greece](<https://ec.europa.eu/economy_finance/publications/occasional_paper/2012/pdf/ocp94_en.pdf>)
 
 Read the memorandum on specific economic policy conditionality, section 4.1 on page 147. It lists the wage measures required before disbursement. / V memorandu o konkrétních hospodářskopolitických podmínkách viz oddíl 4.1 na straně 147. Vyjmenovává mzdová opatření požadovaná před uvolněním peněz.
+
+<a id="greek-bonds-ref-9"></a>
+
+**9.** Andreas Georgiadis, Ioannis Kaplanis and Vassilis Monastiriotis (2020). [Minimum wages and firm employment: Evidence from a minimum wage reduction in Greece](<https://eprints.whiterose.ac.uk/187127/1/1-s2.0-S0165176520301750-main.pdf>)
+
+Georgiadis, Kaplanis and Monastiriotis, Table 1, columns 2–6 and note 6 / Georgiadis, Kaplanis a Monastiriotis, tabulka 1, sloupce 2–6 a poznámka 6
 
 [Contents · Obsah](#index)

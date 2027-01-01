@@ -58,6 +58,11 @@ sources:
     year: "1918"
     url: "https://www.marxists.org/archive/lenin/works/1918/jan/14.htm"
     note: "14 January (27 January), Collected Works, vol. 26, pp. 501–502. See the discussion of bread cards and searches. Minutes first published in 1924."
+  - author: "Евгения Николаевна Старовойтова"
+    title: "Организация работы по продналогу в Петроградской губернии в 1921 г."
+    year: "2020"
+    url: "https://www.gramota.net/articles/issn_2618-9690_2020_10_13.pdf"
+    note: "Russian full text, pp. 70–71, provincial food committee returns and the inspectorate’s staffing assessment."
 ---
 
 The war explains why the Bolsheviks urgently needed grain and had so little to offer in exchange. Lenin also treated state distribution as a step toward communism. In 1921 he defended the wartime effort and acknowledged a mistaken expectation about the transition. Recovery under changed rules cannot show that the rules he abandoned had worked.
@@ -105,3 +110,13 @@ Ryu Han-su describes workers demanding equal rations because they saw food as so
 Take one hundred farms each paying the two-sack levy above. If a fifth is lost on the way, 160 sacks arrive. At one sack per household for the period, a promise to 200 households leaves forty uncovered. A fixed levy protects the incentive to grow more. It needs reserves, purchases or a smaller promise to cover this shortfall. Seizing additional grain risks taking next year’s seed.
 
 Compare nearby factories with similar rail access when only one moves up the ration list. Record actual distributions, days without bread among low-paid workers, attendance and food left in supplying villages. A reduction in hunger deserves credit. A libertarian should then ask whether a cooperative could guarantee the same deliveries through advance purchases while allowing private sales. Establishing that workers needed food security cannot establish that they needed a ban on other suppliers.
+
+## How much of the new levy did Petrograd collect?
+
+Khodyakov documents shortfalls against ration norms. Ryu shows why workers outside priority factories contested the rules. Both address distribution after procurement. To judge whether a predictable tax could support the same workers, first check whether local collectors raised what the food committee expected. [8, 9]
+
+Starovoitova reconstructs the Petrograd province food committee’s transition to a tax in kind in 1921. Grain collections reached 84% of the target, the only levy she reports above half. Egg collections reached 43.4% even after officials roughly halved the target. Staff needed to explain the legal basis of each demand. The inspectorate judged 35–40% of inspectors inadequately trained for tax work. A levy fixed on paper still required local knowledge and trained staff. [11]
+
+The denominator is the provincial target. It gives neither the share of the harvest taken nor the share of calories supplied to the city. Eggs and grain had different collection problems. The study does not reconstruct household meals. [11]
+
+An emergency planner has a real objection to promising bread against the entire assessment. A fixed levy still leaves a farmer a reason to produce the next sack. Compare actual receipts after transport losses with the minimum ration bill, then check whether allowing extra purchases closed the gap without stripping farms of seed.
