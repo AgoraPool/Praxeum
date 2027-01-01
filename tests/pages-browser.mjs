@@ -120,6 +120,7 @@ try {
   assert.equal(await page.evaluate(() => document.activeElement.id), 'brain-find')
   await checkEntrance()
   await press('f')
+  await page.evaluate(() => document.dispatchEvent(new Event('scroll')))
   await shown('.link-hint')
   await press('Escape')
   assert.equal(await page.locator('.link-hint').count(), 0)

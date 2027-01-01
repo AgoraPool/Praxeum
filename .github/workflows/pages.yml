@@ -33,6 +33,8 @@ jobs:
         env:
           CHROMIUM: /usr/bin/google-chrome
         run: npm run test:pages
+      - name: Record the published commit
+        run: printf '%s\n' "$GITHUB_SHA" > dist/site/revision.txt
       - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:
           path: dist/site

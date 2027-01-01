@@ -132,6 +132,7 @@ function move(step: number) {
 let sequence = '',
   timeout = 0
 let hints: { target: HTMLElement; tag: HTMLElement; code: string }[] = []
+let hintScroll = 0
 let prefix = ''
 function clear() {
   window.clearTimeout(timeout)
@@ -170,6 +171,7 @@ function navigateMenu(event: KeyboardEvent) {
 }
 function links() {
   clear()
+  hintScroll = window.scrollY
   const letters = 'asdfghjklqwertyuiopzxcvbnm'
   const targets = Array.from(
     document.querySelectorAll<HTMLElement>(
@@ -291,8 +293,10 @@ export function installKeys() {
   // Only screen-positioned link hints go stale on scroll.
   window.addEventListener(
     'scroll',
-    () => {
-      if (hints.length) clear()
+    (event) => {
+      // The jump to the top can emit a scroll event after the hints were
+      // positioned. Only dismiss them if the viewport actually moved.
+      if (hints.length && (event.target !== document || window.scrollY !== hintScroll)) clear()
     },
     { passive: true, capture: true },
   )
