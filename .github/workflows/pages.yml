@@ -44,12 +44,75 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 12
     permissions:
+      actions: read
+      contents: read
       pages: write
       id-token: write
+    outputs:
+      mirror: ${{ steps.target.outputs.mirror }}
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
+      - name: Coordinate with branch publishing and skip superseded commits
+        id: target
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          repo="repos/$GITHUB_REPOSITORY"
+          branch_site=$(gh api "$repo/pages" --jq '.build_type == "legacy" and .source.branch == "main" and .source.path == "/"')
+          if [[ "$branch_site" == true ]]; then
+            # A push to the Pages source branch schedules GitHub's built-in
+            # publisher too. Let it finish before deploying the new artifact.
+            if [[ "$GITHUB_EVENT_NAME" == push ]]; then
+              for attempt in {1..60}; do
+                status=$(gh api "$repo/actions/runs?event=dynamic&head_sha=$GITHUB_SHA" \
+                  --jq '[.workflow_runs[] | select(.path == "dynamic/pages/pages-build-deployment")][0].status // "missing"')
+                if [[ "$status" == completed || ("$status" == missing && "$attempt" -ge 5) ]]; then break; fi
+                sleep 5
+              done
+              if [[ "$status" != completed && "$status" != missing ]]; then
+                echo "::error::The branch publisher did not finish in time."
+                exit 1
+              fi
+            fi
+          fi
+          if [[ "$(gh api "$repo/git/ref/heads/main" --jq .object.sha)" != "$GITHUB_SHA" ]]; then
+            echo "A newer push is already on main."
+            exit 0
+          fi
+          echo "current=true" >> "$GITHUB_OUTPUT"
+          echo "mirror=$branch_site" >> "$GITHUB_OUTPUT"
       - name: Deploy to GitHub Pages
         id: deployment
+        if: steps.target.outputs.current == 'true'
         uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
+
+  # Only for Pages configured to serve main:/. Keep the last working build
+  # available to GitHub's branch publisher while the next run is building.
+  mirror:
+    needs: deploy
+    if: needs.deploy.outputs.mirror == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: github-pages
+          path: ${{ runner.temp }}/published
+      - name: Keep the branch copy at the last successful release
+        run: |
+          mkdir -p dist/site
+          tar -xf "$RUNNER_TEMP/published/artifact.tar" -C dist/site
+          node scripts/prepare-pages.mjs
+          git add -- index.html assets/
+          if git diff --cached --quiet; then exit 0; fi
+          if [[ "$(git ls-remote origin refs/heads/main | cut -f1)" != "$GITHUB_SHA" ]]; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update Pages assets for ${GITHUB_SHA:0:7}"
+          # The built-in GITHUB_TOKEN does not start another push workflow.
+          git push origin HEAD:main

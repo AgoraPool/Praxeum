@@ -2,17 +2,21 @@
 
 ## Publishing to GitHub Pages
 
-[Praxeum](https://agorapool.github.io/Praxeum/) publishes from `main`, `/ (root)`. The browser needs the compiled JavaScript and CSS. Edit the HTML template in `src/index.html`. The root `index.html` and `assets/` are generated files.
+[Edit or add an article on GitHub](../content/README.md#edit-in-github) and commit to `main`. GitHub builds and deploys [Praxeum](https://agorapool.github.io/Praxeum/) automatically. You need no local tools, signing key or Nostr account. All bundled articles are public. A signed Nostr edition takes precedence over a bundled article with the same slug.
 
-With Node.js 24 and Chromium installed, run the following from the repository root.
+The [Publish Praxeum workflow](../.github/workflows/pages.yml) runs on every push to `main`, including changes made in GitHub's editor and merged pull requests. It installs the locked dependencies, validates articles, checks types, builds the site and tests it in Chrome at the `/Praxeum/` path. Only a passing build can deploy `dist/site/`. When edits arrive rapidly, GitHub can replace a queued run with the newest one. The workflow checks that the commit is still current before deploying.
 
-```sh
-npm ci
-npm run prepare:pages
-git add index.html assets/
-```
+### Check a deployment
 
-Commit those files together with the source edits and push to `main`. Keep `.nojekyll` in the root. The preparation command builds the application, runs the browser tests under `/Praxeum/` and copies the tested files into the publishing directory. Set `CHROMIUM` to your browser executable if necessary. After the Pages deployment finishes, verify that the module URL in the live HTML starts with `./assets/` and matches the local `index.html`.
+- Open [Actions → Publish Praxeum](https://github.com/AgoraPool/Praxeum/actions/workflows/pages.yml) and select the run for your commit. The live [revision.txt](https://agorapool.github.io/Praxeum/revision.txt) identifies the source commit deployed by this workflow.
+- If validation fails, open the failed step, fix the file and commit again. To retry the current version without editing anything, choose **Run workflow** on `main`.
+- Leave the generated `index.html` and `assets/` alone. The HTML template lives in `src/index.html`.
+
+### Pages settings
+
+The workflow supports **Settings → Pages → Build and deployment → Source → GitHub Actions**. With this setting, only the workflow publishes the site.
+
+If Pages is configured to serve the root of `main`, GitHub also runs a branch publisher on each push. The workflow waits for that publisher before deploying. It then uses GitHub's built-in token to commit changed copies of `index.html` and `assets/` to `main`. This keeps the previous working build available while the next edit is checked. These bot commits do not trigger another workflow run. Keep `.nojekyll` in the root in this mode. Switching the source to **GitHub Actions** automatically disables this extra step.
 
 ## Other static hosting
 
@@ -25,8 +29,6 @@ npm run test:pages
 ```
 
 Serve the **contents of `dist/site/`**. Keep the hashed files in `assets/` next to `index.html`. The app uses relative paths and fragment links, so it works on a custom domain and on GitHub Pages at `/Praxeum/`. For a local check, run `python3 -m http.server 3000 --directory dist/site` and open [the homepage](http://localhost:3000/#brain) or [the question index](http://localhost:3000/#brain/questions). Any static host with HTTPS works. Hash routes require no rewrite rules or custom 404 page.
-
-The optional [workflow template](pages.yml) runs only on manual dispatch. To enable it in GitHub, put it at `.github/workflows/pages.yml` in the default branch. Select **GitHub Actions** in **Settings → Pages → Build and deployment**. From **Actions → Publish Praxeum**, run the workflow for the desired revision. It tests and uploads only the static site. Publishing makes everything in that artifact public, including the bundled texts. No signing key or Nostr account is needed.
 
 After publishing, check a direct link such as `https://agorapool.github.io/Praxeum/#note/crime-displacement` in a fresh tab. Switch to **CZ** in the header and refresh. Check that the Czech text and the same question return when browser storage is enabled. Press `t` to switch back to English, then `g l` to search the catalog. The relay can be unavailable while the bundled readings remain accessible. The studio is unlisted and publishing still depends on the relay and a browser signer.
 

@@ -29,7 +29,11 @@ A question inherits its article’s level, topic and tags. An article called `ti
 
 ## Edit in GitHub
 
-Open [articles](articles/) and choose an existing file or create a new `.md` file. The filename without the extension is the slug. Use lowercase letters, digits and single hyphens, with at most 80 characters. All [simulator IDs](../src/nostr/events.ts) are reserved, including `rental-access`, `uncertain-choice` and `exit-ledger`. Keep published filenames stable so bookmarks and discussions keep working.
+1. Open [articles](articles/) and select a file, then click the pencil to edit it. For a new article, choose **Add file → Create new file** and enter a name such as `tin-prices.md`.
+2. Edit the text or copy the example below. Choose **Commit changes** and commit to `main`, or merge a pull request into `main`.
+3. Check [Publish Praxeum](https://github.com/AgoraPool/Praxeum/actions/workflows/pages.yml). Once it succeeds, open `https://agorapool.github.io/Praxeum/#read/tin-prices` with your own filename in place of `tin-prices`, omitting `.md`.
+
+The filename without the extension is the slug. Use lowercase letters, digits and single hyphens, with at most 80 characters. All [simulator IDs](../src/nostr/events.ts) are reserved, including `rental-access`, `uncertain-choice` and `exit-ledger`. Keep published filenames stable so bookmarks and discussions keep working.
 
 For a new file named `tin-prices.md`, the following sample is ready to copy.
 
@@ -78,7 +82,7 @@ Only `title` and a lead paragraph are required. The summary defaults to the firs
 
 The reader supports lead text, headings, paragraphs and numeric citations. Embedded HTML is rejected. Other Markdown formatting stays literal. Quote YAML strings that contain a colon followed by a space. For an academic paper, separate premises, derivations, evidence, objections and limitations, then link the relevant primary sources.
 
-Run `npm run check:content` after installing dependencies. For [GitHub Pages](../docs/PAGES.md), run `npm run prepare:pages` and commit the updated `index.html` and `assets/` alongside the article. Run `npm run build:ui` for a standalone edition. The build picks up new files automatically and supplies default cover art.
+[GitHub Pages](../docs/PAGES.md) automatically picks up new articles and supplies default cover art. You only need to commit the Markdown file. If a check fails, open the failed step in the workflow log, correct the article and commit again.
 
 **Which version do readers see?** A signed edition takes precedence over a file with the same slug. A Git commit never signs or broadcasts an event. To publish a file change live, load the rebuilt app, select that article, choose **Load repository version**, review the text and sign. Alternatively, use **Import .md** directly in the current studio. Download and commit the Markdown after signing if you want the offline edition to match.
 

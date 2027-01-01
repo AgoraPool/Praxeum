@@ -144,7 +144,7 @@ Press **?** or open the top-right menu on the homepage and choose **Keyboard sho
 
 ## Static hosting
 
-GitHub Pages serves the root of `main`. Run `npm run prepare:pages` after changing the source or bundled readings. Commit the generated `index.html` and `assets/` with those changes. The [hosting guide](docs/PAGES.md) covers the browser checks and other hosting options.
+Every push to `main` triggers [Publish Praxeum](https://github.com/AgoraPool/Praxeum/actions/workflows/pages.yml). GitHub validates the articles, builds the site, runs browser checks and deploys to [GitHub Pages](https://agorapool.github.io/Praxeum/). No local build is required. The [hosting guide](docs/PAGES.md) covers deployment and troubleshooting.
 
 ## Publish an article
 
@@ -152,7 +152,7 @@ GitHub Pages serves the root of `main`. Run `npm run prepare:pages` after changi
 | --- | --- |
 | Write or edit a live article | Open the unlisted `#studio` route in the running app. Choose an article or start a draft. Preview, then sign with a NIP-07 browser extension. |
 | Publish a question | Expand **Brain questions** in the studio, choose a linked question and add a claim, objection, reply and limit. The question and article share one signed revision. |
-| Edit from GitHub | Add or edit [a Markdown file](content/articles/) and rebuild. The [authoring guide](content/README.md) includes a ready-to-copy example. |
+| Edit from GitHub | Add or edit [a Markdown file](content/articles/) and commit to `main`. The [authoring guide](content/README.md#edit-in-github) includes a ready-to-copy example. |
 | Keep a backup | Use **Download .md** in the studio and commit the file under `content/articles/`. |
 | Discuss a claim | Open a reading such as `#read/roads`. Public comments use NIP-22 kind `1111`. Older kind `1088` comments remain readable. |
 | Prepare unsigned events | Download a NIP-23 article (`30023`) or NIP-54 glossary (`30818`) in the studio. Use `npm run export:nostr -- ../praxeum-unsigned` for the entire local edition. |
