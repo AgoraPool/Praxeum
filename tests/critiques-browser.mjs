@@ -63,7 +63,9 @@ export async function testCritiques(page) {
     assert.equal(await refs.count(), n.sourceNumbers.length)
     const reading = articles.find((a) => a.id === n.readings[0])
     assert.deepEqual(
-      await refs.locator('a').evaluateAll((nodes) => nodes.map((el) => el.getAttribute('href'))),
+      await refs
+        .locator('a[href^="https://"]')
+        .evaluateAll((nodes) => nodes.map((el) => el.getAttribute('href'))),
       n.sourceNumbers.map((i) => reading.sources[i - 1].url),
     )
     assert.ok(await refs.first().locator('summary').evaluate(hasContrast))

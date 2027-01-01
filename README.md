@@ -16,6 +16,16 @@ Explore a question about Austrian economics, libertarian ethics, law or politica
 
 [Books and sources](docs/COLLECTION.md) · [Translation · Překlad](docs/TRANSLATION.md) · [Argument studies](docs/STUDIES.md) · [Book index](docs/BOOKS.md) · [Critiques](docs/CRITIQUES.md) · [Guided debates](#guided-debates) · [Road funding](#voluntary-road-funding) · [Edit the articles](content/articles/) · [Authoring guide](content/README.md) · [Nostr protocol](docs/NOSTR.md) · [Lean sources](Economics/) · [Rebuild and verify](#rebuild-and-verify)
 
+## Definitions and articles · Slovník a články
+
+[Definitions](http://localhost:3000/#definitions) opens with `g w`. Type a term in English or Czech, even without accents. In prose, hover over a dotted underline or focus the term with Tab. Escape closes the preview. Click or tap to see the other language, a related question and examples linked to their original passages. The same links appear in new articles and public comments. Existing links, controls, formulas, code and quoted source titles retain their own behavior.
+
+[All articles](http://localhost:3000/#library/articles) brings together 899 readings. Alongside the 120 Markdown originals, Praxeum generates article editions of 122 questions, 277 studies, 324 evidence records and 56 debate reviews. Each edition links back to the original view for its controls, evidence or proof. The editions reuse the underlying material, so they add no duplicate studies to the research counts.
+
+[Slovník](http://localhost:3000/#definitions) otevřete klávesami `g w`. Hledat můžete i bez diakritiky. Když na tečkovaně podtržený pojem najedete myší nebo na něj přejdete tabulátorem, uvidíte krátkou definici. Kliknutím otevřete celé heslo s příklady. [Všechny články](http://localhost:3000/#library/articles) si můžete číst česky i anglicky. Z článku se dostanete přímo k původní otázce, studii, dokladu nebo rozboru námitky.
+
+To add a definition, edit the appropriate list under [src/glossary](src/glossary/). Give it a stable ID, subject, related question ID and two arrays `en` and `cs`. Each array starts with a headword and definition, followed by any alternative spellings, plurals or case forms. Keep ambiguous abbreviations uppercase. The matcher uses whole words and prefers the longest phrase. Run `node --test tests/glossary.test.mjs tests/export-nostr.test.mjs` to check every alias, link and event address. Glossary links are added during display and never change signed text.
+
 ## Socialism & the state · Socialismus a stát
 
 Open the [debate guide](http://localhost:3000/#claims) or press `g x`. Search for a claim or a name in either language, select a subject, or use `j`, `k` and Enter to follow a case. Each link can be shared directly. The [bilingual companion](docs/CLAIMS.md) collects all 56 cases and their source notes.
@@ -142,11 +152,14 @@ Use `npm run build:pages` to generate the lightweight hosted app in `dist/site`.
 | Publish a question | Expand **Brain questions** in the studio, choose a linked question and add a claim, objection, reply and limit. The question and article share one signed revision. |
 | Edit from GitHub | Add or edit [a Markdown file](content/articles/) and rebuild. The [authoring guide](content/README.md) includes a ready-to-copy example. |
 | Keep a backup | Use **Download .md** in the studio and commit the file under `content/articles/`. |
-| Discuss a claim | Open a reading such as `#read/roads`. A Nostr signer can post a public kind 1088 comment under it. |
+| Discuss a claim | Open a reading such as `#read/roads`. Public comments use NIP-22 kind `1111`. Older kind `1088` comments remain readable. |
+| Prepare unsigned events | Download a NIP-23 article (`30023`) or NIP-54 glossary (`30818`) in the studio. Use `npm run export:nostr -- ../praxeum-unsigned` for the entire local edition. |
 
 **The relay controls publishing permissions.** The app connects to `wss://mosaic-relay.eu1.netbird.services/` by default, using [nostr.json](nostr.json). The public interface has no editor link. Anyone who knows the studio address can open it. There is no client-side key allowlist. Keep signing keys in your extension.
 
-Signed NIP-23 articles update the reader, search index and linked questions without a rebuild. A signed revision takes precedence over a repository article with the same slug. Git commits and Nostr publication are separate operations. Reading, local search and simulations work offline.
+Allow public writes for kind `1111`. Reserve article and wiki writes for your publisher keys. Leave `1088` readable for legacy discussions. See [comment compatibility](docs/NOSTR.md#comment-compatibility) for the temporary legacy write setting and web thread URLs.
+
+Signed NIP-23 articles update the reader, search index and linked questions without a rebuild. A signed revision takes precedence over a local article with the same slug. Definitions are bundled and may be exported as unsigned wiki entries. Git commits and Nostr publication are separate operations. Reading, local search and simulations work offline.
 
 ## Run locally
 

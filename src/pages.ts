@@ -25,6 +25,9 @@ import { bookIndex } from './brain/books'
 import { critiqueIndex } from './brain/critiques'
 import { findNote } from './brain/data'
 import { showArchive } from './brain/archive'
+import { showDefinitions } from './glossary/view'
+import './glossary/links'
+import './library/reading.css'
 
 const main = $('#main')
 let current = ''
@@ -57,6 +60,7 @@ export function show(currentPage: string, route: string, id: string, step: strin
   const cycle = route === 'simulator' && id === 'cycle'
   const node = (route === 'note' || route === 'map') && findNote(id)
   if (route === 'studio') showStudio(id)
+  else if (route === 'definitions') showDefinitions(id)
   else if (route === 'collection') showCollection(id, step)
   else if (route === 'studies') showStudies(id)
   else if (route === 'books') bookIndex(id)
@@ -86,7 +90,7 @@ export function show(currentPage: string, route: string, id: string, step: strin
   else if (route === 'simulator' && id === 'ecp') startEcp()
   else if (current === 'sources') bibliography()
   else if (current === 'proofs') showProofs()
-  else showCatalog(current)
+  else showCatalog(current, id)
 }
 window.addEventListener('nostr-content', (event) => {
   const [route, id] = location.hash.slice(1).split('/')
@@ -111,7 +115,7 @@ window.addEventListener('nostr-content', (event) => {
       search.value = input.value
       search.dispatchEvent(new Event('input'))
     }
-  } else if (route === 'library' || route === 'saved') showCatalog(route)
+  } else if (route === 'library' || route === 'saved') showCatalog(route, id)
   else if (route === 'note' || route === 'map') {
     const node = findNote(id)
     stopMap()

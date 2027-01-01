@@ -9,6 +9,7 @@ import { debates } from './debates'
 import { claims, claimKeywords, costGroup, historyGroup } from './claimData'
 import { rankedReviews, reviewTerms } from './review'
 import { reviewIntro } from './fullText'
+import { definitionEntries } from '../glossary/view'
 
 export function entries() {
   refreshCatalog()
@@ -76,6 +77,20 @@ export function entries() {
       tags: 'Czech English bilingual library knihovna česky knihy prameny',
       body: 'Browse the collection',
     },
+    {
+      title: 'Definitions',
+      url: '#definitions',
+      kind: 'Index',
+      tags: 'glossary definition dictionary terms slovník definice pojmy',
+      body: 'Find a term',
+    },
+    {
+      title: 'All articles',
+      url: '#library/articles',
+      kind: 'Index',
+      tags: 'long form articles readings clanky články',
+      body: 'Reading library',
+    },
     ...notes.map((n) => ({
       title: n.title,
       url: '#note/' + n.id,
@@ -83,6 +98,7 @@ export function entries() {
       tags: [n.id, questions[n.id], ...n.tags, n.topic, critiqueById.get(n.id)?.prompt].join(' '),
       body: [...noteFields(n), answers[n.id]].join(' '),
     })),
+    ...definitionEntries(),
     ...debates.map((d) => ({
       title: d.title,
       url: '#debate/' + d.id,

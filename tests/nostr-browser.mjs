@@ -47,6 +47,7 @@ try {
 
   // Never connect to a server. Track broad subscriptions separately from per-thread ones.
   const subscriptions = new Map()
+  const scoped = new Map()
   const writes = []
   let relay
   await page.routeWebSocket(/.*/, (socket) => {
@@ -55,15 +56,24 @@ try {
     socket.onMessage((line) => {
       const [type, arg, filter] = JSON.parse(line)
       if (type === 'REQ') {
-        if (!filter['#a']) subscriptions.set(filter.kinds[0], arg)
+        if (filter.kinds[0] === 1111) {
+          const root = ['A', 'E', 'I'].find((k) => filter['#' + k])
+          assert.ok(root, 'NIP-22 reads must be scoped')
+          scoped.set(root + filter['#' + root][0], arg)
+        } else if (!filter['#a']) subscriptions.set(filter.kinds[0], arg)
         socket.send(JSON.stringify(['EOSE', arg]))
       } else if (type === 'EVENT') {
         writes.push(arg)
-      } else if (type !== 'CLOSE') errors.push('Unexpected frame: ' + type)
+      } else if (type === 'CLOSE') {
+        for (const [k, id] of scoped) if (id === arg) scoped.delete(k)
+      } else errors.push('Unexpected frame: ' + type)
     })
   })
   const incoming = (event) => {
-    const sub = subscriptions.get(event.kind)
+    const sub =
+      event.kind === 1111
+        ? event.tags.map(([k, v]) => scoped.get(k + v)).find(Boolean)
+        : subscriptions.get(event.kind)
     assert.ok(sub, 'Missing subscription for ' + event.kind)
     relay.send(JSON.stringify(['EVENT', sub, event]))
   }
@@ -104,8 +114,8 @@ try {
     await noEditor()
   }
   async function submit(kind, accepted = true) {
-    const status = kind === 1088 ? '#comment-status' : '#editor-status'
-    const button = { 1088: '#comment-submit', 30023: '#editor-publish', 5: '#editor-delete' }[kind]
+    const status = kind === 1111 ? '#comment-status' : '#editor-status'
+    const button = { 1111: '#comment-submit', 30023: '#editor-publish', 5: '#editor-delete' }[kind]
     const before = writes.length
     if (kind === 5) page.once('dialog', (dialog) => dialog.accept())
     await page.click(button)
@@ -317,12 +327,17 @@ The bridge needs two lots. [1]
   await page.fill('#comment-body', '😀'.repeat(2000))
   assert.ok(await page.isEnabled('#comment-submit'))
   await page.fill('#comment-body', comment)
-  const reply = await submit(1088)
+  const reply = await submit(1111)
   assert.equal(reply.content, comment)
   assert.notEqual(reply.pubkey, update.pubkey)
   assert.equal(tag(reply, 'a'), `30023:${update.pubkey}:${slug}`)
   assert.equal(tag(reply, 'e'), update.id)
   assert.equal(tag(reply, 'p'), update.pubkey)
+  assert.equal(tag(reply, 'A'), tag(reply, 'a'))
+  assert.equal(tag(reply, 'K'), '30023')
+  assert.equal(tag(reply, 'k'), '30023')
+  assert.equal(tag(reply, 'P'), update.pubkey)
+  assert.ok(scoped.has('E' + update.id))
   assert.equal(await page.innerText('.comment-text'), comment)
   await page.click('.comment-author')
   assert.equal(await page.innerText('.author-npub'), npubEncode(reply.pubkey))
@@ -332,14 +347,18 @@ The bridge needs two lots. [1]
     {
       kind: 1088,
       created_at: reply.created_at + 1,
-      tags: reply.tags,
+      tags: [
+        ['a', tag(reply, 'a'), '', 'root'],
+        ['e', update.id, '', 'root', update.pubkey],
+        ['p', update.pubkey],
+      ],
       content: markup,
     },
     author,
   )
   const forged = signed(
     {
-      kind: 1088,
+      kind: 1111,
       created_at: reply.created_at + 2,
       tags: reply.tags,
       content: 'Original',
@@ -384,14 +403,38 @@ The bridge needs two lots. [1]
   await read('roads')
   assert.equal(await page.inputValue('#comment-body'), '')
   await page.fill('#comment-body', 'How could neighbors share maintenance costs?')
-  const seed = await submit(1088)
+  const seed = await submit(1111)
   assert.equal(
-    tag(seed, 'r'),
+    tag(seed, 'I'),
     'https://github.com/AgoraPool/AncapBrain/blob/main/content/articles/roads.md',
   )
+  assert.equal(tag(seed, 'i'), tag(seed, 'I'))
+  assert.equal(tag(seed, 'K'), 'web')
+  assert.equal(tag(seed, 'k'), 'web')
+  assert.equal(tag(seed, 'r'), undefined)
   assert.equal(tag(seed, 'a'), undefined)
   assert.equal(tag(seed, 'e'), undefined)
   assert.equal(await page.locator('.comment-text').count(), 1)
+
+  await read('question-calculation')
+  await page.fill('#comment-body', 'How does the comparison work?')
+  const edition = await submit(1111)
+  assert.equal(
+    tag(edition, 'I'),
+    'https://agorapool.github.io/AncapBrain/?article=question-calculation',
+  )
+  const other = signed(
+    {
+      kind: 1111,
+      created_at: edition.created_at + 1,
+      tags: edition.tags,
+      content: 'Compare the two prices.',
+    },
+    author,
+  )
+  incoming(other)
+  await page.waitForSelector(`[data-event-id="${other.id}"]`)
+  assert.equal(await page.locator('.comment-text').count(), 2)
 
   // Discard the rejected local edit. The deletion must address the latest signed revision.
   await navigate('studio/' + slug)

@@ -8,9 +8,10 @@ const ACK_MS = 12_000
 const encoder = new TextEncoder()
 type Timer = ReturnType<typeof setTimeout>
 
+type Scope = ['a' | 'A' | 'E' | 'I', string]
 interface Stream {
   kind: number
-  address?: string
+  scope?: Scope
   cap: number
   pages: number
   seen: Set<string>
@@ -20,6 +21,7 @@ interface Subscription {
   stream: Stream
   until?: number
   limit: number
+  overlap: number
   timer?: Timer
   count: number
   oldest: number
@@ -64,7 +66,7 @@ export class NostrRelay {
   private retry?: Timer
   private opening?: Timer
   private nextId = 0
-  private address?: string
+  private thread: Scope[] = []
   private restricted = false
   private readonly subscriptions = new Map<string, Subscription>()
   private readonly writes = new Map<string, Pending>()
@@ -96,17 +98,35 @@ export class NostrRelay {
     this.onStatus('stopped')
   }
 
-  /** Opt-in only. This sends the requested article address to the configured relay. */
-  watchComments(address: string | null) {
-    const next = address || undefined
-    if (this.address === next) return
-    this.address = next
+  /** Keep the web thread open when a signed edition arrives or changes. */
+  watchComments(address: string | null, revision?: string, web?: string) {
+    const next: Scope[] = []
+    if (web) next.push(['I', web])
+    if (address) {
+      next.push(['a', address])
+      if (revision) next.push(['A', address], ['E', revision])
+    }
+    const includes = (scopes: Scope[], [tag, value]: Scope) =>
+      scopes.some(([t, v]) => t === tag && v === value)
+    const added = next.filter((scope) => !includes(this.thread, scope))
+    if (!added.length && next.length === this.thread.length) return
+    this.thread = next
     if (this.socket?.readyState !== 1) return
     for (const [id, sub] of this.subscriptions) {
-      if (sub.stream.address) this.closeSubscription(id)
+      const { scope } = sub.stream
+      if (scope && !includes(next, scope)) this.closeSubscription(id)
     }
-    if (next) this.subscribe(1088, 2_000, next)
-    else this.checkReady()
+    this.subscribeThread(added)
+    if (!added.length) this.checkReady()
+  }
+
+  private subscribeThread(scopes: Scope[]) {
+    // Independent subscriptions keep legacy and standard threads usable when
+    // a relay restricts one kind. A URL here is an identifier, never fetched.
+    for (const scope of scopes) {
+      if (scope[0] === 'a') this.subscribe(1088, 2_000, scope)
+      else this.subscribe(1111, 1_000, scope)
+    }
   }
 
   async publish(event: NostrEvent): Promise<void> {
@@ -148,10 +168,10 @@ export class NostrRelay {
       if (this.socket !== socket) return
       clearTimeout(this.opening)
       this.restricted = false
-      this.subscribe(30023, 500)
+      this.subscribe(30023, 2_000)
       this.subscribe(5, 2_000)
       this.subscribe(1088, 2_000)
-      if (this.address) this.subscribe(1088, 2_000, this.address)
+      this.subscribeThread(this.thread)
       if (this.socket === socket) this.onStatus('connected')
     }
     socket.onerror = socket.onclose = () => {
@@ -193,19 +213,19 @@ export class NostrRelay {
     }
   }
 
-  private subscribe(kind: number, cap: number, address?: string) {
-    this.request({ kind, cap, address, pages: 0, seen: new Set() })
+  private subscribe(kind: number, cap: number, scope?: Stream['scope']) {
+    this.request({ kind, cap, scope, pages: 0, seen: new Set() })
   }
 
   private request(stream: Stream, until?: number, overlap = 0) {
     if (this.socket?.readyState !== 1) return
     const id = 'read-' + ++this.nextId
-    const limit = Math.min(PAGE, stream.cap - stream.seen.size) + overlap
+    const limit = Math.min(stream.cap, Math.min(PAGE, stream.cap - stream.seen.size) + overlap)
     const filter = {
       kinds: [stream.kind],
       limit,
       until,
-      ...(stream.address ? { '#a': [stream.address] } : {}),
+      ...(stream.scope ? { ['#' + stream.scope[0]]: [stream.scope[1]] } : {}),
     }
     stream.pages++
     const timer = setTimeout(() => {
@@ -222,6 +242,7 @@ export class NostrRelay {
       stream,
       until,
       limit,
+      overlap,
       timer,
       count: 0,
       oldest: Infinity,
@@ -283,11 +304,12 @@ export class NostrRelay {
       )
         return
       if (sub.until !== undefined && time > sub.until) return
+      const { scope } = sub.stream
       if (
-        sub.stream.address &&
+        scope &&
         (!Array.isArray(value.tags) ||
           !value.tags.some(
-            (tag: unknown) => Array.isArray(tag) && tag[0] === 'a' && tag[1] === sub.stream.address,
+            (tag: unknown) => Array.isArray(tag) && tag[0] === scope[0] && tag[1] === scope[1],
           ))
       )
         return
@@ -319,7 +341,9 @@ export class NostrRelay {
       // for ties, unless the relay keeps enforcing a smaller fixed limit.
       if (stream.pages >= 50) this.markRestricted()
       else if (oldest === until && count < limit) {
-        this.markRestricted()
+        // A short final page of tied items can simply mean the end of history.
+        // Flag a relay cap only when increasing the limit made no progress.
+        if (count <= sub.overlap) this.markRestricted()
         this.request(stream, oldest - 1)
       } else this.request(stream, oldest, atOldest)
     } else {

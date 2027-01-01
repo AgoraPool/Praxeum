@@ -1,10 +1,19 @@
 import './studio.css'
 import { $, esc, icon } from '../shared/ui'
 import { builtinNotes } from '../brain/data'
-import { articles, articleById, refreshCatalog } from '../library/catalog'
+import {
+  articles,
+  articleById,
+  refreshCatalog,
+  compiledArticles,
+  origins,
+} from '../library/catalog'
+import { shelves } from '../library/editions'
 import { topics, levels, formats, type Article } from '../library/types'
 import { articleBody, brainFields, parseArticle, parseBody, formatArticle } from './article'
-import { validSlug } from './events'
+import { validSlug, articleTemplate } from './events'
+import { wikiTemplates } from './wiki'
+import { definitions } from '../glossary/index'
 import { repositoryArticles } from './seed'
 import { endpoint, publication, publishArticle, withdraw, updateStatus } from './platform'
 
@@ -169,9 +178,20 @@ function showStatus(text: string, state = 'info') {
 function showList() {
   const select = pick()
   const slug = view?.slug
+  const assigned = new Set(articles.map((a) => a.id))
   select.innerHTML =
     '<option value="">New article</option>' +
-    articles.map((a) => `<option value="${a.id}">${esc(a.title)}</option>`).join('')
+    articles.map((a) => `<option value="${a.id}">${esc(a.title)}</option>`).join('') +
+    Object.entries(shelves)
+      .filter(([key]) => key !== 'reading')
+      .map(
+        ([key, label]) =>
+          `<optgroup label="${label}">${Array.from(compiledArticles.values())
+            .filter((a) => origins.get(a.id)?.shelf === key && !assigned.has(a.id))
+            .map((a) => `<option value="${a.id}">${esc(a.title)}</option>`)
+            .join('')}</optgroup>`,
+      )
+      .join('')
   select.value = slug ?? ''
 }
 export function refreshStudio() {
@@ -193,7 +213,7 @@ export function refreshStudio() {
 export function showStudio(slug?: string) {
   if (slug && !validSlug(slug)) slug = undefined
   const initial = slug ? articleById(slug) : undefined
-  const original = repositoryArticles.find((a) => a.id === slug)
+  const original = repositoryArticles.find((a) => a.id === slug) ?? compiledArticles.get(slug ?? '')
   const live = slug ? publication(slug)?.event : undefined
   const session: Session = { slug, dirty: false, busy: false, base: live?.id }
   view = session
@@ -250,6 +270,8 @@ export function showStudio(slug?: string) {
         <button id="editor-publish" class="action">${icon('ArrowUp', 16)} Sign and publish</button>
         <div id="editor-status" role="status"></div>
         <div class="studio-tools">
+        <button id="editor-event">Download unsigned article · NIP-23</button>
+        <button id="editor-wiki">Download unsigned definitions · NIP-54</button>
         <a id="editor-read" ${initial ? `href="#read/${initial.id}"` : 'hidden'}>Open article ${icon('ArrowRight', 15)}</a>
         <button id="editor-reset">Discard local draft</button>
         ${original ? `<button id="editor-restore">Load repository version</button>` : ''}
@@ -380,16 +402,35 @@ export function showStudio(slug?: string) {
       showStatus(message(err), 'error')
     }
   }
+  function download(name: string, data: string, type: string) {
+    const link = document.createElement('a')
+    link.download = name
+    link.href = URL.createObjectURL(new Blob([data], { type: type + ';charset=utf-8' }))
+    link.click()
+    setTimeout(() => URL.revokeObjectURL(link.href), 1000)
+  }
+  $('#editor-wiki').onclick = () => {
+    const rows = wikiTemplates(definitions)
+    download(
+      'definitions.jsonl',
+      rows.map((row) => JSON.stringify(row)).join('\n') + '\n',
+      'application/x-ndjson',
+    )
+  }
+  $('#editor-event').onclick = () => {
+    try {
+      const a = collect()
+      const previous = publication(a.id)?.event
+      const event = articleTemplate(a, previous?.id === session.base ? previous : undefined)
+      download(a.id + '.json', JSON.stringify(event, null, 2) + '\n', 'application/json')
+    } catch (e) {
+      showStatus(message(e), 'error')
+    }
+  }
   $('#editor-download').onclick = () => {
     try {
       const a = collect()
-      const link = document.createElement('a')
-      link.download = a.id + '.md'
-      link.href = URL.createObjectURL(
-        new Blob([formatArticle(a)], { type: 'text/markdown;charset=utf-8' }),
-      )
-      link.click()
-      setTimeout(() => URL.revokeObjectURL(link.href), 1000)
+      download(a.id + '.md', formatArticle(a), 'text/markdown')
     } catch (e) {
       showStatus(message(e), 'error')
     }

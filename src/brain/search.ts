@@ -121,7 +121,7 @@ export function openSearch(map = false, initial = '') {
       matches(input.value, map, results ?? [])
         .map(
           ({ e }) =>
-            `<a href="${map ? e.url.replace('#note/', '#map/') : e.url}"><small>${e.kind}</small>${e.url.startsWith('#collection/') ? '<span translate="no">' + esc(e.title) + '</span>' : esc(e.title)}${icon('ArrowUpRight', 15)}</a>`,
+            `<a href="${map ? e.url.replace('#note/', '#map/') : e.url}"><small>${e.kind}</small>${e.url.startsWith('#collection/') || e.kind === 'Definition' ? '<span translate="no">' + esc(e.title) + '</span>' : esc(e.title)}${icon('ArrowUpRight', 15)}</a>`,
         )
         .join('') || '<p>No matches. Try a topic like “markets” or “courts”.</p>'
     index = 0

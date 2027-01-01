@@ -1,0 +1,42 @@
+[data-defined] {
+  display: contents;
+}
+#main [data-defined] > a.definition-link,
+.manual [data-defined] > a.definition-link {
+  display: inline;
+  font: inherit;
+  color: inherit;
+  background: transparent;
+  padding: 0;
+  margin: 0;
+  border: 0;
+  text-decoration: underline dotted #ac863d9c;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+}
+#main [data-defined] > a.definition-link:is(:hover, :focus-visible) {
+  color: var(--accent);
+  text-decoration: underline solid #bc9139;
+  background: #e7cd872b;
+}
+#definition-tip {
+  z-index: 1000;
+  position: fixed;
+  inset: auto;
+  width: min(335px, calc(100vw - 24px));
+  max-height: calc(100dvh - 24px);
+  overflow: auto;
+  padding: 16px 19px 18px;
+  border: 1px solid #695536;
+  border-radius: 6px;
+  box-shadow: 0 7px 24px #25190529;
+  background: #211f1a;
+  color: #f9f6ec;
+  font: 400 14px/1.53 var(--sans);
+}
+#definition-tip strong {
+  display: block;
+  color: #e6c473;
+  margin-bottom: 5px;
+  font: 500 21px/1.17 var(--serif);
+}

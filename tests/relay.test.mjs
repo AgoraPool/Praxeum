@@ -115,7 +115,7 @@ test('drops oversized UTF-8 frames, binary data, malformed and unrelated respons
 test('backfill keeps timestamp ties, closes temporary reads and bounds the distinct history', (t) => {
   const { socket, events, statuses } = setup(t)
   for (const [kind, cap] of [
-    [30023, 500],
+    [30023, 2_000],
     [5, 2_000],
     [1088, 2_000],
   ]) {
@@ -282,4 +282,105 @@ test('a send exception releases every pending write and schedules a single retry
   assert.equal(statuses.at(-1), 'reconnecting')
   clock.tick(1_501)
   assert.equal(sockets.length, 2)
+})
+
+test('NIP-22 reads are scoped to signed articles, reconnect, and cannot block legacy threads', async (t) => {
+  const { relay, sockets, socket, events, statuses, clock } = setup(t)
+  assert.equal(socket.requests(1111).length, 0)
+  const addr = '30023:' + 'b'.repeat(64) + ':essay'
+  const revision = 'a'.repeat(64)
+  relay.watchComments(addr, revision)
+  relay.watchComments(addr, revision)
+  const first = socket.requests(1111)
+  assert.deepEqual(
+    first.map(([, , filter]) => filter),
+    [
+      { kinds: [1111], limit: 100, '#A': [addr] },
+      { kinds: [1111], limit: 100, '#E': [revision] },
+    ],
+  )
+  const [[, byAddress], [, byId]] = first
+  const comment = { ...event(1, 1111), tags: [['A', addr, 'wss://other.invalid']] }
+  const exact = { ...event(2, 1111), tags: [['E', revision]] }
+  const old = { ...event(3, 1088), tags: [['a', addr]] }
+  socket.frame('EVENT', byAddress, exact)
+  socket.frame('EVENT', byId, comment)
+  socket.frame('EVENT', byAddress, comment)
+  socket.frame('EVENT', byId, exact)
+  socket.frame('CLOSED', byAddress, 'restricted: no')
+  socket.frame('EVENT', byAddress, comment)
+  socket.frame('EVENT', socket.requests(1088)[1][1], old)
+  assert.deepEqual(events, [comment, exact, old])
+  assert.equal(statuses.at(-1), 'restricted')
+  const refused = relay.publish(comment)
+  socket.frame('OK', comment.id, false, 'restricted: no')
+  await assert.rejects(refused, /restricted/)
+  assert.deepEqual(
+    socket.sent.filter(([op]) => op === 'EVENT'),
+    [['EVENT', comment]],
+  )
+  assert.equal(sockets.length, 1)
+  socket.close()
+  clock.tick(1501)
+  const next = sockets[1]
+  next.open()
+  assert.deepEqual(
+    next.requests(1111).map(([, , f]) => f),
+    first.map(([, , f]) => f),
+  )
+  relay.watchComments(addr, event(5).id)
+  assert.equal(next.requests(1111).at(-1)[2]['#E'][0], event(5).id)
+  relay.watchComments(null)
+  for (const [, id] of next.requests(1111)) {
+    assert.ok(next.sent.some(([op, key]) => op === 'CLOSE' && key === id))
+    next.frame('EVENT', id, comment)
+  }
+  assert.deepEqual(events, [comment, exact, old])
+  assert.equal(next.sent.filter(([op]) => op === 'EVENT').length, 0)
+})
+
+test('a web root subscription remains active through signing, revisions and withdrawal', (t) => {
+  const { relay, socket, events } = setup(t)
+  const web = 'https://agorapool.github.io/AncapBrain/?article=study-r1'
+  relay.watchComments(null, undefined, web)
+  const [[, id, filter]] = socket.requests(1111)
+  assert.deepEqual(filter, { kinds: [1111], limit: 100, '#I': [web] })
+  const reply = { ...event(1, 1111), tags: [['I', web]] }
+  socket.frame('EVENT', id, { ...reply, tags: [['i', web]] })
+  socket.frame('EVENT', id, { ...reply, tags: [['I', web + '-other']] })
+  const address = '30023:' + event(1).id + ':study-r1'
+  relay.watchComments(address, event(2).id, web)
+  assert.equal(socket.requests(1111).length, 3)
+  relay.watchComments(address, event(3).id, web)
+  assert.equal(socket.requests(1111).length, 4)
+  relay.watchComments(null, undefined, web)
+  assert.equal(
+    socket.sent.some(([op, key]) => op === 'CLOSE' && key === id),
+    false,
+  )
+  socket.frame('EVENT', id, reply)
+  relay.watchComments(null, undefined, web + '2')
+  assert.ok(socket.sent.some(([op, key]) => op === 'CLOSE' && key === id))
+  socket.frame('EVENT', id, reply)
+  assert.deepEqual(events, [reply])
+  relay.watchComments(null)
+  assert.equal(socket.sent.filter(([op]) => op === 'EVENT').length, 0)
+})
+
+test('all 899 simultaneous articles fit in backfill on a relay honoring limits', (t) => {
+  const { socket, events, statuses } = setup(t)
+  for (const kind of [5, 1088]) socket.frame('EOSE', socket.requests(kind)[0][1])
+  const stored = Array.from({ length: 899 }, (_, i) => event(i, 30023, 42))
+  for (let page = 0; page < socket.requests(30023).length; page++) {
+    assert.ok(page < 15)
+    const [, id, filter] = socket.requests(30023)[page]
+    for (const row of stored
+      .filter((e) => e.created_at <= (filter.until ?? Infinity))
+      .slice(0, filter.limit)) {
+      socket.frame('EVENT', id, row)
+    }
+    socket.frame('EOSE', id)
+  }
+  assert.equal(new Set(events.map((e) => e.id)).size, stored.length)
+  assert.equal(statuses.at(-1), 'live')
 })

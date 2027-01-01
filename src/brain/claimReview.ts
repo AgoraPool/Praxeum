@@ -42,6 +42,7 @@ export function reviewPanel(c: Claim, source: (e: Evidence, paired: boolean) => 
  ${fullStudy(c.id)}
  <div class="claim-question"><h3>What would help decide?</h3><p>${esc(r.test)}</p></div>
  <nav class="claim-links">
+ <a href="#read/debate-${c.id}">${icon('BookOpen', 16)} Read as article</a>
  <a class="claim-primary" href="#read/${c.id}">Read the full argument ${icon('ArrowRight', 16)}</a>
  <a href="#claims/${c.id}">${icon('ArrowLeft', 16)} ${esc(c.title)}</a>
  </nav>

@@ -26,6 +26,9 @@ import { claimCs } from '../brain/claimData.ts'
 import { reviewCs } from '../brain/reviewData.ts'
 import { reviewLabels } from '../brain/review.ts'
 import { fullTextCs } from '../brain/fullText.ts'
+import { articleLocators } from './articleLocators.ts'
+import { articleMarkets } from './articleMarkets.ts'
+import { articleArguments } from './articleArguments.ts'
 import { marketsResearchCs } from './marketsResearchCs.ts'
 import { laborResearchCs } from './laborResearchCs.ts'
 import { ethicsResearchCs } from './ethicsResearchCs.ts'
@@ -100,6 +103,34 @@ const edited: Record<string, string> = Object.assign(
   reviewLabels,
   reviewCs,
   fullTextCs,
+  articleLocators,
+  articleArguments,
+  articleMarkets,
+  {
+    'Read as article': 'Číst jako článek',
+    'Hover over a dotted underline or focus the term with Tab for a short definition. Follow the link for examples and related arguments. Press G then W to open Definitions.':
+      'Najeďte na tečkovaně podtržený pojem nebo na něj přejděte tabulátorem a zobrazí se krátká definice. Po kliknutí najdete příklady a související argumenty. Slovník otevřete klávesami G a poté W.',
+    'Download unsigned article · NIP-23': 'Stáhnout nepodepsaný článek · NIP-23',
+    'Download unsigned definitions · NIP-54': 'Stáhnout nepodepsaná hesla · NIP-54',
+    Readings: 'Články',
+    Featured: 'Výběr',
+    'Show more articles': 'Zobrazit další články',
+    'Article collections': 'Sbírky článků',
+    'All articles': 'Všechny články',
+    'Definitions →': 'Slovník →',
+    'All definitions': 'Všechna hesla',
+    Definition: 'Definice',
+    Subject: 'Téma',
+    Alphabet: 'Abeceda',
+    'Find a term': 'Vyhledat pojem',
+    'Find a term in English or Czech…': 'Vyhledat pojem česky nebo anglicky…',
+    'No matching terms.': 'Žádné odpovídající pojmy.',
+    'In the articles': 'V článcích',
+    'Related definitions': 'Související pojmy',
+    'Terms in this article': 'Pojmy v článku',
+    'Open study': 'Otevřít rozbor',
+    'Open question': 'Otevřít otázku',
+  },
   tagsCs,
   studyTitles,
   coreCs,

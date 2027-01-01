@@ -218,6 +218,7 @@ function recordPage(record: Evidence) {
     <div class="archive-label">${icon(categories[record.kind][1], 17)} ${record.kind} <span>·</span> ${esc(record.year)}</div>
     <h1>${esc(record.title)}</h1>
     <p class="archive-author">${esc(record.author)}</p>
+    <a class="reading-link" href="#read/evidence-${record.id}">${icon('BookOpen', 16)} Read as article</a>
     <div class="archive-body">
       <div>
         <section>

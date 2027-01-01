@@ -1,3 +1,5 @@
+import { makeEditions } from '../src/library/editions.ts'
+import { articles } from './repository.mjs'
 import { caseIds } from '../src/simulators/caseIndex.ts'
 import assert from 'node:assert/strict'
 import { readdirSync, readFileSync } from 'node:fs'
@@ -248,8 +250,8 @@ test('address requests cover earlier revisions and equal timestamps, ID requests
 
 test('kind 1088 comments keep separate authors, deduplicate, and respect author-only deletion', () => {
   const root = post()
-  const a = sign(commentTemplate(slug, 'A response.', root, time + 1), bob)
-  const b = sign(commentTemplate(slug, 'A response.', root, time + 1), carol)
+  const a = sign(commentTemplate(slug, 'A response.', root, time + 1, 1088), bob)
+  const b = sign(commentTemplate(slug, 'A response.', root, time + 1, 1088), carol)
   assertSigned(a, bob)
   assertSigned(b, carol)
   assert.equal(a.kind, 1088)
@@ -273,7 +275,7 @@ test('address roots survive edits, event roots stay on one version, and unrelate
   const root = post()
   const other = post({ ...essay, id: 'other-essay' })
   const next = post({ ...essay, answer: 'Revised.' }, time + 1)
-  const response = sign(commentTemplate(slug, 'About the essay.', root, time + 2), bob)
+  const response = sign(commentTemplate(slug, 'About the essay.', root, time + 2, 1088), bob)
   const exact = sign(
     event(
       1088,
@@ -285,7 +287,10 @@ test('address roots survive edits, event roots stay on one version, and unrelate
     ),
     bob,
   )
-  const separate = sign(commentTemplate('other-essay', 'Different essay.', other, time), carol)
+  const separate = sign(
+    commentTemplate('other-essay', 'Different essay.', other, time, 1088),
+    carol,
+  )
   const feed = replay([response, exact, separate, other, root])
   assert.deepEqual(messages(feed), [response.id, exact.id])
   assert.deepEqual(messages(feed, 'other-essay'), [separate.id])
@@ -305,7 +310,10 @@ test('GitHub-only threads match exact article links without a published Nostr ro
   const url = 'https://github.com/AgoraPool/AncapBrain/blob/main/content/articles/' + slug + '.md'
   assert.equal(permalink(slug), url)
   const bare = sign(event(1088, [['r', url]], 'About the GitHub version.'), bob)
-  const local = sign(commentTemplate(slug, '  A second thought.  ', undefined, time + 1), carol)
+  const local = sign(
+    commentTemplate(slug, '  A second thought.  ', undefined, time + 1, 1088),
+    carol,
+  )
   assert.equal(local.content, 'A second thought.')
   assert.equal(tag(local, 'r'), url)
   assert.equal(tag(local, 'a'), undefined)
@@ -347,4 +355,263 @@ test('reissuing immediately after withdrawal creates a visible newer revision', 
   assert.ok(newer.created_at > deletion.created_at)
   feed.accept(newer)
   assert.equal(current(feed), newer.id)
+})
+
+test('NIP-23 exports unwrap prose without flattening headings, reject HTML, and keep topic tags', () => {
+  const draft = parseBody(
+    slug,
+    { title: 'Wrapped text', tags: ['markets', 'value', 'markets', 'ancap-brain'] },
+    'A lead  \n  on two lines.\n\n## An example\n\nOne\nparagraph.\n\nAnother.',
+  )
+  const template = articleTemplate(draft)
+  assert.equal(
+    template.content,
+    'A lead on two lines.\n\n## An example\n\nOne paragraph.\n\nAnother.',
+  )
+  assert.deepEqual(
+    template.tags.filter(([k]) => k === 't').map(([, v]) => v),
+    ['ancap-brain', 'markets', 'value'],
+  )
+  assert.throws(() => articleTemplate({ ...essay, answer: '<b>HTML</b>' }), /HTML/)
+  assert.throws(() => articleTemplate({ ...essay, title: '<script>no</script>' }), /HTML/)
+  assert.equal(draft.answer, 'A lead  \n  on two lines.')
+})
+
+test('only a revision at the same author address inherits its original publication time', () => {
+  const first = post()
+  const namesake = post(essay, time + 3, bob)
+  const feed = replay([first, namesake])
+  assert.equal(current(feed), namesake.id)
+  assert.equal(feed.previousEdition(slug, first.pubkey).id, first.id)
+  assert.equal(feed.previousEdition(slug, getPublicKey(carol)), undefined)
+  const later = time + 10
+  assert.equal(
+    tag(articleTemplate(essay, first, later, first.pubkey), 'published_at'),
+    String(time),
+  )
+  assert.equal(
+    tag(articleTemplate(essay, first, later, namesake.pubkey), 'published_at'),
+    String(later),
+  )
+  assert.equal(
+    tag(articleTemplate({ ...essay, id: 'another' }, first, later), 'published_at'),
+    String(later),
+  )
+  const future = sign(
+    event(
+      30023,
+      [
+        ['d', slug],
+        ['published_at', String(later)],
+      ],
+      'Body',
+      time,
+    ),
+  )
+  assert.equal(tag(articleTemplate(essay, future, later), 'published_at'), String(time))
+  feed.accept(remove(bob, [['a', address(namesake)]], later))
+  assert.equal(feed.previousEdition(slug, namesake.pubkey), undefined)
+  assert.equal(feed.nextPublicationTime(slug, later, first.pubkey), later)
+  assert.equal(feed.nextPublicationTime(slug, later, namesake.pubkey), later + 1)
+})
+
+test('NIP-22 writes default to the signed address or web page and coexist with legacy comments', () => {
+  const root = post()
+  const standard = sign(commentTemplate(slug, '  A reply. ', root, time + 3), bob)
+  const legacy = sign(commentTemplate(slug, 'Legacy', root, time + 2, 1088), carol)
+  const local = sign(commentTemplate(slug, 'Local', undefined, time + 1), carol)
+  assertSigned(standard, bob)
+  assert.equal(standard.kind, 1111)
+  assert.equal(standard.content, 'A reply.')
+  assert.deepEqual(standard.tags, [
+    ['A', address(root)],
+    ['K', '30023'],
+    ['P', root.pubkey],
+    ['a', address(root)],
+    ['e', root.id, '', root.pubkey],
+    ['k', '30023'],
+    ['p', root.pubkey],
+    ['t', 'ancap-brain'],
+  ])
+  assert.equal(legacy.kind, 1088)
+  assert.equal(local.kind, 1111)
+  assertSigned(local, carol)
+  assert.deepEqual(local.tags, [
+    ['I', permalink(slug)],
+    ['K', 'web'],
+    ['i', permalink(slug)],
+    ['k', 'web'],
+    ['t', 'ancap-brain'],
+  ])
+  assert.throws(() => commentTemplate('different', 'x', root, time, 1111))
+  assert.throws(() => commentTemplate(slug, 'x', { ...root, content: 'edited' }, time, 1111))
+  assert.throws(() => commentTemplate(slug, 'x'.repeat(2001), root, time, 1111))
+  const feed = replay([standard, legacy, local, standard])
+  assert.deepEqual(messages(feed), [local.id])
+  feed.accept(root)
+  assert.deepEqual(messages(feed), [standard.id, legacy.id, local.id])
+  feed.accept(post({ ...essay, answer: 'Updated.' }, time + 4))
+  assert.deepEqual(messages(feed), [standard.id, legacy.id, local.id])
+  const other = post(essay, time + 5, carol)
+  feed.accept(other)
+  assert.deepEqual(messages(feed), [local.id])
+  feed.accept(remove(carol, [['a', address(other)]], time + 6))
+  feed.accept(remove(carol, [['e', standard.id]], time + 6))
+  assert.deepEqual(messages(replay(feed.snapshot())), [standard.id, legacy.id, local.id])
+  feed.accept(remove(bob, [['e', standard.id]], time + 7))
+  assert.deepEqual(messages(replay(feed.snapshot())), [legacy.id, local.id])
+})
+
+test('NIP-22 accepts external tags and exact revision roots without trusting hints, mentions or links', () => {
+  const root = post()
+  const remote = 'wss://untrusted.invalid'
+  const metadata = [
+    ['K', '30023'],
+    ['P', root.pubkey, remote],
+    ['k', '30023'],
+    ['p', getPublicKey(carol)],
+    ['p', root.pubkey, remote],
+  ]
+  const exact = sign(
+    event(
+      1111,
+      [
+        ['E', root.id, remote, root.pubkey],
+        ['e', root.id, remote, root.pubkey],
+        ...metadata,
+        ['q', 'unrelated'],
+        ['r', permalink('elsewhere')],
+      ],
+      'This edition.',
+      time + 1,
+    ),
+    bob,
+  )
+  const article = sign(
+    event(
+      1111,
+      [
+        ['A', address(root), remote],
+        ['a', address(root), remote],
+        ['e', root.id, remote],
+        ...metadata,
+      ],
+      'Article.',
+      time + 2,
+    ),
+    bob,
+  )
+  const feed = replay([exact, article, root])
+  assert.deepEqual(messages(feed), [article.id, exact.id])
+  assert.deepEqual(messages(feed, 'elsewhere'), [])
+  feed.accept(post(essay, time + 3))
+  assert.deepEqual(messages(feed), [article.id])
+})
+
+test('NIP-22 rejects unrelated, nested, ambiguous, malformed and forged replies', () => {
+  const root = post()
+  const feed = replay([root])
+  const template = commentTemplate(slug, 'A response', root, time, 1111)
+  const tags = template.tags
+  const other = post({ ...essay, id: 'other' })
+  const omit = (...keys) => tags.filter(([k]) => !keys.includes(k))
+  const nested = [
+    ['k', '1111'],
+    ['e', other.id],
+    ['p', getPublicKey(bob)],
+  ]
+  for (const list of [
+    ...['A', 'P', 'K', 'k', 'p'].map((key) => omit(key)),
+    omit('a', 'e'),
+    [...omit('A'), ['r', permalink(slug)]],
+    [...omit('k', 'a', 'e', 'p'), ...nested],
+    [...omit('a'), ['a', address(other)]],
+    [...omit('P'), ['P', getPublicKey(bob)]],
+    [...omit('p'), ['p', getPublicKey(bob)]],
+    [...omit('K'), ['K', '1']],
+    [...omit('k'), ['k', '1111']],
+    [...tags, ['I', 'https://other.invalid']],
+    [...tags, ['A', address(other)]],
+    [...tags, ['E', other.id]],
+    [...omit('e'), ['e', root.id, '', getPublicKey(bob)]],
+    [...omit('e'), ['e', 'bad']],
+  ]) {
+    assert.equal(feed.accept(sign({ ...template, tags: list }, bob)), undefined)
+  }
+  for (const content of [' ', 'x'.repeat(2001)]) {
+    assert.equal(feed.accept(sign({ ...template, content }, bob)), undefined)
+  }
+  assert.equal(feed.accept({ ...sign(template, bob), content: 'forged' }), undefined)
+  assert.deepEqual(messages(feed), [])
+})
+
+test('NIP-73 canonical links cover every local edition without fragments or address collisions', () => {
+  const { editions } = makeEditions(articles)
+  const links = new Set()
+  for (const { id } of [...articles, ...editions.values()]) {
+    const url = permalink(id)
+    assert.equal(
+      url,
+      editions.has(id)
+        ? 'https://agorapool.github.io/AncapBrain/?article=' + id
+        : 'https://github.com/AgoraPool/AncapBrain/blob/main/content/articles/' + id + '.md',
+    )
+    assert.equal(new URL(url).href, url)
+    assert.equal(new URL(url).hash, '')
+    assert.ok(!links.has(url))
+    links.add(url)
+    assert.equal(tag(commentTemplate(id, 'Check'), 'I'), url)
+  }
+  const id = 'question-ancap'
+  const web = sign(commentTemplate(id, 'Web', undefined, time), bob)
+  const old = sign(
+    event(
+      1088,
+      [['r', 'https://github.com/AgoraPool/AncapBrain/blob/main/content/articles/' + id + '.md']],
+      'Old URL',
+      time + 1,
+    ),
+    bob,
+  )
+  const legacy = sign(commentTemplate(id, 'Legacy', undefined, time + 2, 1088), bob)
+  const feed = replay([web, old, legacy, web])
+  assert.deepEqual(messages(feed, id), [legacy.id, old.id, web.id])
+  assert.deepEqual(messages(feed, 'question-ancap-extra'), [])
+  feed.accept(post({ ...essay, id }, time + 3))
+  assert.deepEqual(messages(replay(feed.snapshot()), id), [legacy.id, old.id, web.id])
+  feed.accept(remove(bob, [['e', web.id]], time + 4))
+  assert.deepEqual(messages(feed, id), [legacy.id, old.id])
+})
+
+test('NIP-73 accepts external web replies and rejects nested, mixed or ambiguous scopes', () => {
+  const link = permalink(slug)
+  const feed = new Feed()
+  const tags = [
+    ['I', link],
+    ['K', 'web'],
+    ['i', link],
+    ['k', 'web'],
+  ]
+  const announcement = sign(event(1111, [...tags, ['p', getPublicKey(carol)]], 'A mention'), bob)
+  assert.equal(feed.accept(announcement), 'comments')
+  for (const entries of [
+    ...tags.map(([omit]) => tags.filter(([name]) => name !== omit)),
+    ...tags.map((tag) => [...tags, tag]),
+    ...['I', 'i'].map((name) => tags.map((t) => (t[0] === name ? [name, permalink('other')] : t))),
+    ...['K', 'k'].map((name) => tags.map((t) => (t[0] === name ? [name, '1111'] : t))),
+    [...tags, ['A', address(post())]],
+    [...tags, ['e', announcement.id]],
+    [...tags, ['P', getPublicKey(carol)]],
+    ...[link + '#section', link + '?extra=1', link + '/other', 'https://unrelated.example/'].map(
+      (url) => [
+        ['I', url],
+        ['K', 'web'],
+        ['i', url],
+        ['k', 'web'],
+        ['r', link],
+      ],
+    ),
+  ])
+    assert.equal(feed.accept(sign(event(1111, entries, 'Wrong scope'), bob)), undefined)
+  assert.deepEqual(messages(feed), [announcement.id])
 })

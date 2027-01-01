@@ -8,10 +8,14 @@ import {
   articleTemplate,
   checked,
   commentTemplate,
+  permalink,
   seconds,
   tag,
+  validSlug,
   DELETE,
   ARTICLE,
+  COMMENT,
+  LEGACY_COMMENT,
 } from './events'
 import { NostrRelay } from './relay'
 
@@ -20,6 +24,8 @@ interface Signer {
   signEvent(event: EventTemplate): Promise<Event>
 }
 export const endpoint = config.relay
+const commentKind =
+  'commentKind' in config && config.commentKind === LEGACY_COMMENT ? LEGACY_COMMENT : COMMENT
 if (new URL(endpoint).protocol !== 'wss:') throw new Error('Use a secure Nostr relay URL.')
 const cacheKey = 'ancap-brain.events.v1:' + endpoint
 const feed = new Feed()
@@ -122,10 +128,15 @@ export function startPlatform() {
   })
 }
 export function watchThread(slug?: string) {
-  const current = slug ? publication(slug) : undefined
-  relay.watchComments(current ? address(current.event) : null)
+  if (!slug || !validSlug(slug)) return relay.watchComments(null)
+  const root = publication(slug)?.event
+  relay.watchComments(root ? address(root) : null, root?.id, permalink(slug))
 }
-async function send(template: EventTemplate, owner?: string, guard?: () => boolean) {
+async function send(
+  request: EventTemplate | ((pubkey: string) => EventTemplate),
+  owner?: string,
+  guard?: () => boolean,
+) {
   const ext = (window as Window & { nostr?: Signer }).nostr
   if (!ext?.getPublicKey || !ext.signEvent)
     throw new Error(
@@ -142,6 +153,7 @@ async function send(template: EventTemplate, owner?: string, guard?: () => boole
   }
   if (owner && pubkey !== owner)
     throw new Error('Only the original author can request this deletion.')
+  const template = typeof request === 'function' ? request(pubkey) : request
   try {
     signed = await ext.signEvent(structuredClone(template))
   } catch {
@@ -173,24 +185,36 @@ async function send(template: EventTemplate, owner?: string, guard?: () => boole
 }
 export async function postComment(slug: string, content: string): Promise<void> {
   const root = publication(slug)?.event
-  await send(
-    commentTemplate(slug, content, root),
-    undefined,
-    () => publication(slug)?.event.pubkey === root?.pubkey,
+  await send(commentTemplate(slug, content, root, seconds(), commentKind), undefined, () =>
+    commentKind === COMMENT
+      ? publication(slug)?.event.id === root?.id
+      : publication(slug)?.event.pubkey === root?.pubkey,
   )
 }
 export async function publishArticle(article: Article, base?: string) {
   const previous = publication(article.id)?.event
   if (previous?.id !== base)
     throw new Error('This slug has a newer published article. Load it first or choose a new slug.')
-  const template = articleTemplate(article, previous, feed.nextPublicationTime(article.id))
-  if (
-    template.content.length > 128000 ||
-    template.tags.length > 512 ||
-    JSON.stringify(template).length > 250000
+  return send(
+    (pubkey) => {
+      const now = feed.nextPublicationTime(article.id, seconds(), pubkey)
+      const template = articleTemplate(
+        article,
+        feed.previousEdition(article.id, pubkey),
+        now,
+        pubkey,
+      )
+      if (
+        template.content.length > 128000 ||
+        template.tags.length > 512 ||
+        JSON.stringify(template).length > 250000
+      )
+        throw new Error('Article is too large to publish.')
+      return template
+    },
+    undefined,
+    () => publication(article.id)?.event.id === base,
   )
-    throw new Error('Article is too large to publish.')
-  return send(template, undefined, () => publication(article.id)?.event.id === base)
 }
 export async function withdraw(event: Event) {
   await send(

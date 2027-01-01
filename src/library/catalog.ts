@@ -12,13 +12,21 @@ import { studies } from '../studies/index'
 import { notes, syncArticleNotes } from '../brain/data'
 import { models } from '../simulators/models'
 import { repositoryArticles } from '../nostr/seed'
+import { makeEditions, shelves } from './editions'
 import { publications } from '../nostr/platform'
 import { type Article, type CatalogEntry, levels, formats, topics } from './types'
 import { $, esc, icon } from '../shared/ui'
 import { saveButton, saved } from './saved'
 
 export const articles: Article[] = []
-export const articleById = (id: string) => articles.find((a) => a.id === id)
+export const { editions: compiledArticles, origins } = makeEditions(repositoryArticles)
+const readingsById = new Map<string, Article>()
+export const articleById = (id: string) => readingsById.get(id) ?? compiledArticles.get(id)
+export const allArticles = () => [
+  ...articles,
+  ...Array.from(compiledArticles.values()).filter((a) => !publicationIds.has(a.id)),
+]
+let publicationIds = new Set<string>()
 const simulations: CatalogEntry[] = [
   {
     id: 'ecp',
@@ -237,12 +245,15 @@ const order = [
 export const catalog: CatalogEntry[] = []
 export function refreshCatalog() {
   const live = publications()
+  publicationIds = new Set(live.keys())
   articles.splice(
     0,
     articles.length,
     ...[...live.values()].map((item) => item.article),
     ...repositoryArticles.filter((a) => !live.has(a.id)),
   )
+  readingsById.clear()
+  for (const a of articles) readingsById.set(a.id, a)
   syncArticleNotes(articles)
   catalog.splice(
     0,
@@ -406,8 +417,8 @@ const aliases: Record<string, string> = {
   cycle:
     'austrian business cycle theory artificial low interest credit boom or bust ABCT economic crisis',
 }
-function buildIndex() {
-  return catalog.map((e) => {
+function buildIndex(entries: CatalogEntry[]) {
+  return entries.map((e) => {
     const a = articleById(e.id)
     const main = normalize(
       [e.id, e.title, e.topic, e.kind, e.level, ...e.tags, aliases[e.id] || ''].join(' '),
@@ -430,7 +441,8 @@ function score(keywords: string[], main: string, rest: string, e: CatalogEntry) 
   const term = keywords.join(' ')
   let rank = normalize(e.id) === term ? 32 : normalize(e.title).includes(term) ? 15 : 0
   // Prefer an exact editorial alias to an incidental tag on a narrower reading.
-  if (normalize(aliases[e.id] || '') === term) rank += 16
+  const alias = normalize(aliases[e.id] || '')
+  if (alias === term || (keywords.length > 1 && alias.startsWith(term + ' '))) rank += 16
   if (keywords.includes(e.id)) rank += 6
   let hits = 0
   for (const s of keywords) {
@@ -449,7 +461,8 @@ const filters = defaults()
 export function resetFilters() {
   Object.assign(filters, defaults())
 }
-export function showCatalog(section: string) {
+export function showCatalog(section: string, shelf = '') {
+  if (shelf !== 'articles' && !Object.hasOwn(shelves, shelf)) shelf = ''
   const savedWorks = collection.filter((w) => saved.has('collection/' + w.id))
   const savedStudies = studies.filter(([id]) => saved.has('studies/' + id))
   const savedNotes = [...saved]
@@ -458,6 +471,9 @@ export function showCatalog(section: string) {
     .filter((n) => !!n)
   const library = section === 'library',
     folder = section === 'saved'
+  const readings = library ? allArticles() : []
+  const category = (a: Article) => origins.get(a.id)?.shelf ?? 'reading'
+  const tabs = [['', 'Featured'], ['articles', 'All articles'], ...Object.entries(shelves)]
   const top = library
     ? hero(
         'The Liberty Library',
@@ -473,7 +489,13 @@ export function showCatalog(section: string) {
   $('#main').innerHTML =
     top +
     `<div class="wrap results">
-    ${library ? '<div id="library-panel"></div><div class="shelf-links"><a href="#studies">Argument studies →</a><a href="#sources">Browse all sources →</a><a href="#archive">Evidence archive →</a><span data-nostr-status></span></div>' : ''}
+    ${
+      library
+        ? `<nav class="reading-shelves" aria-label="Article collections">${tabs.map(([key, label]) => `<a href="#library${key ? '/' + key : ''}" ${key === shelf ? 'aria-current="page"' : ''}><span>${label}</span>${key ? `<small translate="no">${key === 'articles' ? readings.length : readings.filter((a) => category(a) === key).length}</small>` : ''}</a>`).join('')}
+    <select id="mobile-shelf" aria-label="Article collections">${tabs.map(([key, label]) => `<option value="${key}" ${key === shelf ? 'selected' : ''}>${label}</option>`).join('')}</select></nav>
+    <div id="library-panel"></div><div class="shelf-links"><a href="#definitions">Definitions →</a><a href="#studies">Argument studies →</a><a href="#sources">Browse all sources →</a><a href="#archive">Evidence archive →</a><span data-nostr-status></span></div>`
+        : ''
+    }
     ${folder && savedWorks.length ? `<section class="saved-notes"><h2>Saved sources</h2>${savedWorks.map((w) => `<div><a href="${workLink(w)}" lang="${w.lang}">${esc(w.title)}</a>${saveButton('collection/' + w.id)}</div>`).join('')}</section>` : ''}
     ${folder && savedStudies.length ? `<section class="saved-notes"><h2>Saved studies</h2>${savedStudies.map(([id, title]) => `<div><a href="#studies/${id}">${esc(title)}</a>${saveButton('studies/' + id)}</div>`).join('')}</section>` : ''}
     ${folder && savedNotes.length ? `<section class="saved-notes"><h2>Saved questions</h2>${savedNotes.map((n) => `<div><a href="#note/${n.id}">${esc(n.title)}</a>${saveButton('note/' + n.id)}</div>`).join('')}</section>` : ''}
@@ -486,17 +508,29 @@ export function showCatalog(section: string) {
         : ''
     }
     <div id="results-label" aria-live="polite"></div><div class="catalog ${library || folder ? 'reading-rows' : ''}" id="grid"></div></div>`
-  const index = buildIndex()
-  const render = () => {
+  const index = library
+    ? buildIndex(
+        shelf ? readings.filter((a) => shelf === 'articles' || category(a) === shelf) : catalog,
+      )
+    : []
+  let extra: ReturnType<typeof buildIndex> | undefined
+  const render = (limit = 48) => {
     const active = library && !!(filters.topic || filters.q || filters.level || filters.kind)
     const words = tokens(filters.q)
     const rows = folder
       ? [...saved]
           .reverse()
-          .map((id) => catalog.find((e) => e.id === id))
+          .map((id) => catalog.find((e) => e.id === id) ?? compiledArticles.get(id))
           .filter((e): e is CatalogEntry => !!e)
       : library
-        ? index
+        ? (words.length && !shelf
+            ? index.concat(
+                (extra ??= buildIndex(
+                  readings.filter((a) => origins.has(a.id) && !publicationIds.has(a.id)),
+                )),
+              )
+            : index
+          )
             .filter(
               ({ e }) =>
                 (!filters.topic || filters.topic === e.topic) &&
@@ -511,30 +545,45 @@ export function showCatalog(section: string) {
     document
       .querySelectorAll<HTMLElement>('[data-topic]')
       .forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.topic === filters.topic)))
-    const showSources = library && !filters.topic && !filters.kind && !filters.level
+    const showSources = library && !shelf && !filters.topic && !filters.kind && !filters.level
     const sources = showSources ? libraryPanel(filters.q) : ''
     if (library) {
       syncSearch(filters.q)
       $('#library-panel').innerHTML = sources
     }
+    const page = library && (shelf || words.length) ? rows.slice(0, limit) : rows
     $('#grid').innerHTML = rows.length
-      ? cards(rows, library || folder)
+      ? cards(page, library || folder)
       : (folder && (savedNotes.length || savedStudies.length || savedWorks.length)) || sources
         ? ''
         : `<div class="empty">${icon(folder ? 'Bookmark' : 'SearchX', 32)}
       <h2>${folder ? 'Your reading list is empty' : 'No matching items'}</h2><p>${folder ? 'Use the bookmark button to keep an article or simulator here.' : 'Try a shorter query or clear the filters.'}</p>
       ${folder ? '<a class="action" href="#library">Browse the library</a>' : ''}</div>`
+    if (page.length < rows.length) {
+      $('#grid').insertAdjacentHTML(
+        'beforeend',
+        `<button class="more-readings"><span>Show more articles</span> <small translate="no">${page.length} / ${rows.length}</small></button>`,
+      )
+      $('.more-readings').onclick = () => {
+        render(limit + 48)
+        document.querySelectorAll<HTMLElement>('#grid .card-link')[limit]?.focus()
+      }
+    }
     $('#results-label').innerHTML = active
       ? `<div class="count">${rows.length} ${rows.length === 1 ? 'result' : 'results'}${sources ? ' in articles and simulators' : ''} <button id="clear-filters">Clear all ${icon('X', 14)}</button></div>`
       : ''
     if (active)
       $('#clear-filters').onclick = () => {
         resetFilters()
-        showCatalog('library')
+        showCatalog('library', shelf)
         $('#query').focus({ preventScroll: true })
       }
   }
   if (library) {
+    const mobile = $('#mobile-shelf') as HTMLSelectElement
+    mobile.onchange = () => {
+      location.hash = 'library' + (mobile.value ? '/' + mobile.value : '')
+    }
     initSearch(filters.q, (q) => {
       filters.q = q
       render()

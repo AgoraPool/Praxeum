@@ -118,7 +118,7 @@ function indexList() {
 function explore() {
   const continuing = debates.filter((d) => count(d) && count(d) < d.cases.length)
   return `<div class="hero-links guide-feature">
-    ${['m', 'c', 'x', 'd', 'a', 'b', 'l'].map(destinationLink).join('')}
+    ${['m', 'w', 'c', 'x', 'd', 'a', 'b', 'l'].map(destinationLink).join('')}
     </div>
     ${continuing.length ? `<h3>Continue a debate</h3>${continuing.map((d) => `<a href="${resume(d)}" class="debate-row">${esc(d.title)} ${icon('ArrowRight', 16)}</a>`).join('')}` : ''}
     <button class="home-shortcuts">${icon('Keyboard', 18)} Keyboard shortcuts ${keycaps('?')}</button>`
@@ -128,7 +128,7 @@ export function brainHome() {
   $('#main').innerHTML = `<div class="home wrap">
     <section class="frontispiece" aria-labelledby="brain-title">
       <div class="front-art" aria-hidden="true"></div>
-      <h1 id="brain-title">The Ancap <em data-cs="ankapu">Brain</em></h1>
+      <h1 id="brain-title" data-no-definitions>The Ancap <em data-cs="ankapu">Brain</em></h1>
       <button id="brain-find" aria-label="Search the Brain" aria-haspopup="dialog">${icon('Search', 21)}<span>Search the Brain…</span>${keycaps('/')}</button>
       <nav class="entry-links" aria-label="Explore">
         <a href="#${destinations.q.id}">Questions</a>

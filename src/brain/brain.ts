@@ -99,6 +99,7 @@ export function showNote(n: Note) {
       <section><h2>Where it stops</h2><p ${original}>${showLinks(n.limit, n)}</p></section>
       ${critique ? critiqueTest(critique) : ''}
       <div class="node-actions">
+        ${n.article ? '' : `<a href="#read/question-${n.id}">${icon('BookOpen', 16)} Read as article</a>`}
         ${sim ? `<a class="run" href="${entryUrl(sim)}">${icon('ChartSpline', 17)} Run the simulator</a>` : ''}
         ${n.proof && !n.proof.startsWith('Debate.') ? `<button data-theorem-id="${n.proof}">${icon('ShieldCheck', 17)} View Lean proof</button>` : ''}
         <a href="#map/${n.id}">${icon('Network', 16)} Map connections</a>

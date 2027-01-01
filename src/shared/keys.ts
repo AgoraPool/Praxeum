@@ -15,6 +15,7 @@ export const destinations: Record<
   b: { id: 'books', label: 'Book index', symbol: 'BookOpen' },
   l: { id: 'collection', label: 'Books & sources', symbol: 'LibraryBig' },
   r: { id: 'library', label: 'Reading library', symbol: 'ScrollText' },
+  w: { id: 'definitions', label: 'Definitions', symbol: 'BookOpen' },
   s: { id: 'simulators', label: 'Simulators', symbol: 'ChartSpline' },
   p: { id: 'proofs', label: 'Lean proofs', symbol: 'CodeXml' },
   e: { id: 'archive', label: 'Evidence', symbol: 'Landmark' },
@@ -78,6 +79,7 @@ export function showKeys() {
 
 const rowSelectors = [
   '#question-list .question',
+  '#term-list .term-item',
   '.tag-index .question',
   '#work-list .work-row > a',
   '.study-result',
@@ -237,10 +239,13 @@ export function restorePosition() {
   if (state?.praxeum !== session || !state.fromLink) {
     if (location.hash === '#' + destinations.q.id) return showQuestions()
     // A relay revision may lack the bundled section. In that case open at the top.
-    const target = location.hash.match(/^#read\/[^/]+\/(review|evidence)$/)?.[1]
+    const target = location.hash.match(/^#read\/[^/]+\/(review|evidence|part-\d+)$/)?.[1]
     if (target) {
-      const section = document.querySelector<HTMLElement>(`.reader [data-${target}-start]`)
+      const section = document.querySelector<HTMLElement>(
+        target.startsWith('part-') ? `.reader section#${target}` : `.reader [data-${target}-start]`,
+      )
       if (section) {
+        section.tabIndex = -1
         section.focus({ preventScroll: true })
         section.scrollIntoView({ block: 'start' })
         return

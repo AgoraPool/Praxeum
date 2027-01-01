@@ -192,6 +192,7 @@ function studyPage(study: Study) {
     <article>
       <a class="study-origin" href="#books/${id}">${icon('BookOpen', 16)} <span>${shortBook(id)} · ${esc(row.title)} · ${row.locator}</span> ${icon('ArrowUpRight', 14)}</a>
       <h1>${esc(title)}</h1>
+      <a class="reading-link" href="#read/study-${id.toLowerCase()}">${icon('BookOpen', 16)} Read as article</a>
       <p class="study-intro">${esc(reasoning)}</p>
       <section class="study-challenge"><h2>The strongest objection</h2><p>${esc(challenge)}</p></section>
       <section><h2>The reply</h2><p>${esc(reply)}</p></section>

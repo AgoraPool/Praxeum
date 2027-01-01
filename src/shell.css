@@ -25,7 +25,12 @@
   height: 30px;
 }
 #site-header nav {
-  gap: clamp(18px, 2.4vw, 36px);
+  gap: clamp(13px, 2vw, 30px);
+}
+#site-header .short-nav { display:none }
+@media(max-width:365px),(min-width:741px) and (max-width:925px) {
+  #site-header nav a[href="#proofs"] span:first-child { display:none }
+  #site-header .short-nav {display:inline}
 }
 #site-header nav a {
   font-size: 14px;

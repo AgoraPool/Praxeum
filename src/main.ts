@@ -22,8 +22,8 @@ import questions from './art/web/questions.json'
 import type { Article } from './library/types'
 
 const main = $('#main')
-const nav = ['brain', 'simulators', 'proofs', 'archive', 'library'] as const
-const labels = ['Brain', 'Simulators', 'Lean proofs', 'Evidence', 'Library']
+const nav = ['brain', 'library', 'definitions', 'simulators', 'proofs', 'archive'] as const
+const labels = ['Brain', 'Library', 'Definitions', 'Simulators', 'Lean proofs', 'Evidence']
 let current = ''
 function navigation() {
   const links = Object.keys(destinations).map(destinationLink).join('')
@@ -44,7 +44,7 @@ function navigation() {
   }
 }
 function header(index: boolean) {
-  const sections = `<nav aria-label="Main">${nav.map((s, i) => `<a ${current === s ? 'aria-current="page"' : ''} href="#${s}">${labels[i]}</a>`).join('')}</nav>`
+  const sections = `<nav aria-label="Main">${nav.map((s, i) => `<a ${current === s ? 'aria-current="page"' : ''} href="#${s}">${s === 'proofs' ? '<span>Lean proofs</span><span class="short-nav">Lean</span>' : labels[i]}</a>`).join('')}</nav>`
   $('#site-header').innerHTML = `<div class="wrap bar">
     <a class="wordmark" href="#brain" aria-label="Praxeum home">${brand}</a>
     ${index ? '' : sections}
@@ -64,7 +64,8 @@ function header(index: boolean) {
     $('#shortcuts').onclick = showKeys
     $('#quick-find').onclick = () => openSearch()
   }
-  $('#about').onclick = () =>
+  $('#about').onclick = () => {
+    if (!pages) void import('./glossary/links').then(() => localize())
     modal(
       'help',
       'About Praxeum',
@@ -72,6 +73,7 @@ function header(index: boolean) {
     <h3>Our mission</h3>
     <p>We want anyone with a question about anarcho-capitalism to find a clear, well-sourced answer in one place. Our second goal is to build the largest publicly accessible collection of libertarian and anarcho-capitalist books, original texts, historical sources and research studies in Czech and English.</p>
     <h3>Reading in Czech and English</h3>
+    <p>Hover over a dotted underline or focus the term with Tab for a short definition. Follow the link for examples and related arguments. Press G then W to open Definitions.</p>
     <p>Choose CZ or ENG at the top of any page. The language applies throughout Praxeum. Catalog filters still refer to the language of the original source.</p>
     <p>Some passages are machine translated. Check the original before quoting. New articles and comments can use a local language pack from Mozilla. External documents open in the original language.</p>
     <h3>Follow an objection</h3><p>Open a note, choose a follow-up question or explore the map. A backlink shows where a question came up elsewhere. Use Ctrl K or ⌘ K for search. The Evidence archive connects historical records and research to specific arguments.</p><h3>A library of arguments</h3><p>Praxeum explores Austrian economics and libertarian ideas, including anarcho-capitalism. Authors within these traditions disagree. Each reading separates its case from the evidence and objections a reader can use to test it.</p>
@@ -82,6 +84,7 @@ function header(index: boolean) {
     <h3>Read and comment on Nostr</h3><p>The library checks its configured relay for signed articles and public comments. Open a signed article’s byline to inspect its author and address. A NIP-07 browser extension can sign a comment with your account. The bundled readings and models work offline.</p>
     <h3>Test a model</h3><p>Interactive charts use tables computed by Lean 4. Each proof establishes a mathematical implication under stated assumptions. Real-world applicability and ethical premises both need separate arguments.</p></article>`,
     )
+  }
 }
 
 let pages: typeof import('./pages') | undefined
@@ -150,6 +153,15 @@ window.addEventListener('nostr-content', (event) => {
 $('.skip').onclick = (event) => {
   event.preventDefault()
   main.focus()
+}
+// NIP-73 strips fragments from URL identifiers. Resolve a stable web
+// identifier to the ordinary reader route before recording keyboard history.
+const landing = new URL(location.href)
+const article = landing.searchParams.get('article')
+if (!landing.hash && article && /^[a-z0-9][a-z0-9-]{0,79}$/.test(article)) {
+  landing.searchParams.delete('article')
+  landing.hash = 'read/' + article
+  history.replaceState(history.state, '', landing)
 }
 installLanguage()
 installKeys()

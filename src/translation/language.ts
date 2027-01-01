@@ -62,6 +62,7 @@ export function searchCzech(s: string) {
 
 const skip = [
   '[translate="no"]',
+  '[data-defined]',
   'script',
   'style',
   '[contenteditable]',
@@ -125,6 +126,15 @@ let worker: typeof import('./engine') | undefined
 let revision = 0
 let working = false
 const queue = new Map<Text, string>()
+// Enrich the finished text while the translation observer is paused.
+// The original Text objects must survive a language change, including their
+// source strings and the worker's references to untranslated passages.
+let enrichment:
+  | { reset(): void; visit(node: Node, pending: ReadonlyMap<Text, string>): void }
+  | undefined
+export function enrichText(hooks: NonNullable<typeof enrichment>) {
+  enrichment = hooks
+}
 function cancel() {
   revision++
   queue.clear()
@@ -138,10 +148,13 @@ async function processQueue() {
   if (working || !queue.size) return
   working = true
   const run = revision
+  let batch: [Text, string][] = []
   try {
     worker ??= await import('./engine')
     while (run === revision && queue.size) {
-      const tasks = [...queue].filter(([node, source]) => node.isConnected && node.data === source)
+      const tasks = (batch = [...queue].filter(
+        ([node, source]) => node.isConnected && node.data === source,
+      ))
       queue.clear()
       if (!tasks.length) break
       const lines = tasks.map(([, source]) => source.trim())
@@ -172,13 +185,19 @@ async function processQueue() {
       )
     }
   } catch {
-    if (run === revision)
+    if (run === revision) {
+      // The on-device pack may be unavailable offline. Link the original prose too.
+      const fallback = [...batch, ...queue]
+      queue.clear()
+      for (const [node, source] of fallback)
+        if (node.isConnected && node.data === source) enrichment?.visit(node, queue)
       message(
         language === 'cs'
           ? 'Překlad není dostupný. Zobrazen je originál.'
           : 'Translation unavailable. Showing the original.',
         localize,
       )
+    }
   } finally {
     if (run === revision) working = false
   }
@@ -254,9 +273,11 @@ const observer = new MutationObserver((records) => {
             if (node.matches('[data-written="cs"]')) visit(node)
             else node.querySelectorAll('[data-written="cs"]').forEach(visit)
           } else if (node.parentElement?.matches('[data-written="cs"]')) visit(node)
+          enrichment?.visit(node, queue)
           continue
         }
         visit(node)
+        enrichment?.visit(node, queue)
         if (
           node.parentElement?.closest('h1,#model-title') ||
           (node instanceof Element &&
@@ -280,8 +301,10 @@ const observer = new MutationObserver((records) => {
 export function localize() {
   observer.disconnect()
   try {
+    enrichment?.reset()
     if (language === 'cs' && !czech && document.querySelector('[data-written]')) void loadCzech()
     visit(document.body)
+    enrichment?.visit(document.body, queue)
     title()
   } finally {
     observe()
