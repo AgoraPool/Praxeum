@@ -339,9 +339,28 @@ test('NIP-22 reads are scoped to signed articles, reconnect, and cannot block le
   assert.equal(next.sent.filter(([op]) => op === 'EVENT').length, 0)
 })
 
+test('one scoped filter reads current and former web identifiers on the same thread', (t) => {
+  const { relay, socket, events } = setup(t)
+  const web = 'https://agorapool.github.io/Praxeum/?article=study-r1'
+  const former = 'https://agorapool.github.io/AncapBrain/?article=study-r1'
+  relay.watchComments(null, undefined, web, former)
+  relay.watchComments(null, undefined, web, former)
+  assert.equal(socket.requests(1111).length, 1)
+  const [[, id, filter]] = socket.requests(1111)
+  assert.deepEqual(filter['#I'], [web, former])
+  const reply = { ...event(1, 1111), tags: [['I', former]] }
+  const recent = { ...event(2, 1111), tags: [['I', web]] }
+  socket.frame('EVENT', id, { ...event(3, 1111), tags: [['I', former + '2']] })
+  socket.frame('EVENT', id, reply)
+  socket.frame('EVENT', id, recent)
+  assert.deepEqual(events, [reply, recent])
+  relay.watchComments(null, undefined, web)
+  assert.ok(socket.sent.some(([op, key]) => op === 'CLOSE' && key === id))
+})
+
 test('a web root subscription remains active through signing, revisions and withdrawal', (t) => {
   const { relay, socket, events } = setup(t)
-  const web = 'https://agorapool.github.io/AncapBrain/?article=study-r1'
+  const web = 'https://agorapool.github.io/Praxeum/?article=study-r1'
   relay.watchComments(null, undefined, web)
   const [[, id, filter]] = socket.requests(1111)
   assert.deepEqual(filter, { kinds: [1111], limit: 100, '#I': [web] })

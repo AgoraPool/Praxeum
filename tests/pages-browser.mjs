@@ -5,9 +5,9 @@ import { gzipSync } from 'node:zlib'
 import { builtinNotes } from '../src/brain/data.ts'
 import { collection } from '../src/collection/index.ts'
 
-// Reproduce a project site, including the case-sensitive /AncapBrain/ prefix.
+// Reproduce a project site, including the case-sensitive /Praxeum/ prefix.
 // Intercept only URLs present in the artifact. No SPA fallback or CDN.
-const base = 'https://agorapool.github.io/AncapBrain/'
+const base = 'https://agorapool.github.io/Praxeum/'
 const browser = await chromium.launch({
   executablePath: process.env.CHROMIUM || '/usr/bin/chromium',
 })

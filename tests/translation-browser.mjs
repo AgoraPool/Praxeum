@@ -29,7 +29,7 @@ try {
         if (k === 'REQ') ws.send(JSON.stringify(['EOSE', id]))
       }),
     )
-    const base = pages ? 'https://praxeum.test/AncapBrain/' : 'https://praxeum.test/'
+    const base = pages ? 'https://praxeum.test/Praxeum/' : 'https://praxeum.test/'
     const calls = []
     await page.route('https://**/*', (route) => {
       const url = route.request().url()

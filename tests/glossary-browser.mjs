@@ -12,7 +12,7 @@ const html =
 const browser = await chromium.launch({
   executablePath: process.env.CHROMIUM || '/usr/bin/chromium',
 })
-const start = 'https://praxeum.test/AncapBrain/'
+const start = 'https://praxeum.test/Praxeum/'
 try {
   const page = await browser.newPage({ offline: true, serviceWorkers: 'block' })
   const errors = []

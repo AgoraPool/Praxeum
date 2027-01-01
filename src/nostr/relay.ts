@@ -8,7 +8,7 @@ const ACK_MS = 12_000
 const encoder = new TextEncoder()
 type Timer = ReturnType<typeof setTimeout>
 
-type Scope = ['a' | 'A' | 'E' | 'I', string]
+type Scope = ['a' | 'A' | 'E' | 'I', string[]]
 interface Stream {
   kind: number
   scope?: Scope
@@ -99,15 +99,18 @@ export class NostrRelay {
   }
 
   /** Keep the web thread open when a signed edition arrives or changes. */
-  watchComments(address: string | null, revision?: string, web?: string) {
+  watchComments(address: string | null, revision?: string, ...web: string[]) {
     const next: Scope[] = []
-    if (web) next.push(['I', web])
+    if (web.length) next.push(['I', web])
     if (address) {
-      next.push(['a', address])
-      if (revision) next.push(['A', address], ['E', revision])
+      next.push(['a', [address]])
+      if (revision) next.push(['A', [address]], ['E', [revision]])
     }
     const includes = (scopes: Scope[], [tag, value]: Scope) =>
-      scopes.some(([t, v]) => t === tag && v === value)
+      scopes.some(
+        ([t, v]) =>
+          t === tag && v.length === value.length && v.every((item, i) => item === value[i]),
+      )
     const added = next.filter((scope) => !includes(this.thread, scope))
     if (!added.length && next.length === this.thread.length) return
     this.thread = next
@@ -225,7 +228,7 @@ export class NostrRelay {
       kinds: [stream.kind],
       limit,
       until,
-      ...(stream.scope ? { ['#' + stream.scope[0]]: [stream.scope[1]] } : {}),
+      ...(stream.scope ? { ['#' + stream.scope[0]]: stream.scope[1] } : {}),
     }
     stream.pages++
     const timer = setTimeout(() => {
@@ -309,7 +312,8 @@ export class NostrRelay {
         scope &&
         (!Array.isArray(value.tags) ||
           !value.tags.some(
-            (tag: unknown) => Array.isArray(tag) && tag[0] === scope[0] && tag[1] === scope[1],
+            (tag: unknown) =>
+              Array.isArray(tag) && tag[0] === scope[0] && scope[1].includes(tag[1]),
           ))
       )
         return

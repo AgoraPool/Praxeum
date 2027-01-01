@@ -31,21 +31,32 @@ export const tag = (event: Event, name: string) => event.tags.find((t) => t[0] =
 const values = (event: Event, name: string) =>
   event.tags.filter((t) => t[0] === name && t[1]).map((t) => t[1])
 export const address = (event: Event) => ARTICLE + ':' + event.pubkey + ':' + tag(event, 'd')
-const REPO_PREFIX = 'https://github.com/AgoraPool/AncapBrain/blob/main/content/articles/'
-const EDITION_PREFIX = 'https://agorapool.github.io/AncapBrain/?article='
-const fileLink = (slug: string) => REPO_PREFIX + slug + '.md'
+// Signed URL tags cannot be renamed. Write the current name and read both.
+const roots = ['Praxeum', 'AncapBrain'].map((name) => ({
+  file: `https://github.com/AgoraPool/${name}/blob/main/content/articles/`,
+  page: `https://agorapool.github.io/${name}/?article=`,
+}))
 // Edition IDs come from makeEditions. NIP-73 strips fragments, so using
 // #read/<id> for these would merge every generated article into one thread.
-export const permalink = (slug: string) =>
-  /^(?:question|study|evidence|debate)-/.test(slug) ? EDITION_PREFIX + slug : fileLink(slug)
+function articleLink(slug: string, root: (typeof roots)[number]) {
+  return /^(?:question|study|evidence|debate)-/.test(slug)
+    ? root.page + slug
+    : root.file + slug + '.md'
+}
+export const permalink = (slug: string) => articleLink(slug, roots[0])
+export const threadUrls = (slug: string) => roots.map((root) => articleLink(slug, root))
 
-function isArticleUrl(url: string) {
-  const slug = url.startsWith(EDITION_PREFIX)
-    ? url.slice(EDITION_PREFIX.length)
-    : url.startsWith(REPO_PREFIX) && url.endsWith('.md')
-      ? url.slice(REPO_PREFIX.length, -3)
-      : ''
-  return validSlug(slug) && url === permalink(slug)
+function isArticleUrl(url: string, legacy = false) {
+  return roots.some((root) => {
+    if (url.startsWith(root.page)) {
+      const slug = url.slice(root.page.length)
+      return validSlug(slug) && url === articleLink(slug, root)
+    }
+    if (!url.startsWith(root.file) || !url.endsWith('.md')) return false
+    const slug = url.slice(root.file.length, -3)
+    // Older kind 1088 clients also used file URLs for generated editions.
+    return validSlug(slug) && (legacy || url === articleLink(slug, root))
+  })
 }
 export type Publication = { event: Event; article: Article }
 
@@ -322,7 +333,7 @@ export class Feed {
                 v &&
                 ((k === 'a' && addressKey(v)) ||
                   (k === 'e' && /^[a-f0-9]{64}$/.test(v)) ||
-                  (k === 'r' && (v.startsWith(REPO_PREFIX) || isArticleUrl(v)))),
+                  (k === 'r' && isArticleUrl(v, true))),
             )
       )
         return
@@ -372,20 +383,21 @@ export class Feed {
   }
   comments(slug: string) {
     const root = this.publications().get(slug)?.event
-    const url = permalink(slug)
+    const urls = threadUrls(slug)
+    const files = roots.map((root) => root.file + slug + '.md')
     return [...this.messages.values()]
       .filter((e) => {
         if (this.deleted(e)) return false
         if (e.kind === COMMENT) {
           const web = tag(e, 'I')
-          return web ? web === url : !!root && matchesReply(e, root)
+          return web ? urls.includes(web) : !!root && matchesReply(e, root)
         }
         const a = e.tags.find((t) => t[0] === 'a' && t[3] === 'root')?.[1] ?? tag(e, 'a')
         if (a) return !!root && a === address(root)
         const id = e.tags.find((t) => t[0] === 'e' && t[3] === 'root')?.[1] ?? tag(e, 'e')
         if (id) return !!root && id === root.id
         const link = tag(e, 'r')
-        return link === url || link === fileLink(slug)
+        return !!link && (urls.includes(link) || files.includes(link))
       })
       .sort(compareEvents)
   }

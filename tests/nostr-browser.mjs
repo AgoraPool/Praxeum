@@ -59,7 +59,7 @@ try {
         if (filter.kinds[0] === 1111) {
           const root = ['A', 'E', 'I'].find((k) => filter['#' + k])
           assert.ok(root, 'NIP-22 reads must be scoped')
-          scoped.set(root + filter['#' + root][0], arg)
+          for (const value of filter['#' + root]) scoped.set(root + value, arg)
         } else if (!filter['#a']) subscriptions.set(filter.kinds[0], arg)
         socket.send(JSON.stringify(['EOSE', arg]))
       } else if (type === 'EVENT') {
@@ -406,7 +406,10 @@ The bridge needs two lots. [1]
   const seed = await submit(1111)
   assert.equal(
     tag(seed, 'I'),
-    'https://github.com/AgoraPool/AncapBrain/blob/main/content/articles/roads.md',
+    'https://github.com/AgoraPool/Praxeum/blob/main/content/articles/roads.md',
+  )
+  assert.ok(
+    scoped.has('Ihttps://github.com/AgoraPool/AncapBrain/blob/main/content/articles/roads.md'),
   )
   assert.equal(tag(seed, 'i'), tag(seed, 'I'))
   assert.equal(tag(seed, 'K'), 'web')
@@ -421,13 +424,14 @@ The bridge needs two lots. [1]
   const edition = await submit(1111)
   assert.equal(
     tag(edition, 'I'),
-    'https://agorapool.github.io/AncapBrain/?article=question-calculation',
+    'https://agorapool.github.io/Praxeum/?article=question-calculation',
   )
   const other = signed(
     {
       kind: 1111,
       created_at: edition.created_at + 1,
-      tags: edition.tags,
+      // An earlier client may have commented before the repository rename.
+      tags: edition.tags.map(([k, v]) => [k, v.replace('/Praxeum/', '/AncapBrain/')]),
       content: 'Compare the two prices.',
     },
     author,

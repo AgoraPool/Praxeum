@@ -22,6 +22,7 @@
     "offline": "node scripts/offline.mjs",
     "prebuild:pages": "npm run check:content && npm run assets",
     "build:pages": "npm run typecheck && vite build --mode pages",
+    "prepare:pages": "npm run build:pages && npm run test:pages && node scripts/prepare-pages.mjs",
     "test:cases": "node tests/investigations-browser.mjs",
     "test:pages": "node tests/pages-browser.mjs"
   },

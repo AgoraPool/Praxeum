@@ -78,7 +78,7 @@ Only `title` and a lead paragraph are required. The summary defaults to the firs
 
 The reader supports lead text, headings, paragraphs and numeric citations. Embedded HTML is rejected. Other Markdown formatting stays literal. Quote YAML strings that contain a colon followed by a space. For an academic paper, separate premises, derivations, evidence, objections and limitations, then link the relevant primary sources.
 
-Run `npm run check:content` after installing dependencies. Commit the file and rebuild with `npm run build:ui` for an updated standalone edition. The build picks up new files automatically and supplies default cover art.
+Run `npm run check:content` after installing dependencies. For [GitHub Pages](../docs/PAGES.md), run `npm run prepare:pages` and commit the updated `index.html` and `assets/` alongside the article. Run `npm run build:ui` for a standalone edition. The build picks up new files automatically and supplies default cover art.
 
 **Which version do readers see?** A signed edition takes precedence over a file with the same slug. A Git commit never signs or broadcasts an event. To publish a file change live, load the rebuilt app, select that article, choose **Load repository version**, review the text and sign. Alternatively, use **Import .md** directly in the current studio. Download and commit the Markdown after signing if you want the offline edition to match.
 

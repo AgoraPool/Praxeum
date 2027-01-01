@@ -20,6 +20,7 @@ import {
   checked,
   commentTemplate,
   permalink,
+  threadUrls,
   tag,
 } from '../src/nostr/events.ts'
 
@@ -307,7 +308,7 @@ test('address roots survive edits, event roots stay on one version, and unrelate
 })
 
 test('GitHub-only threads match exact article links without a published Nostr root', () => {
-  const url = 'https://github.com/AgoraPool/AncapBrain/blob/main/content/articles/' + slug + '.md'
+  const url = 'https://github.com/AgoraPool/Praxeum/blob/main/content/articles/' + slug + '.md'
   assert.equal(permalink(slug), url)
   const bare = sign(event(1088, [['r', url]], 'About the GitHub version.'), bob)
   const local = sign(
@@ -553,8 +554,8 @@ test('NIP-73 canonical links cover every local edition without fragments or addr
     assert.equal(
       url,
       editions.has(id)
-        ? 'https://agorapool.github.io/AncapBrain/?article=' + id
-        : 'https://github.com/AgoraPool/AncapBrain/blob/main/content/articles/' + id + '.md',
+        ? 'https://agorapool.github.io/Praxeum/?article=' + id
+        : 'https://github.com/AgoraPool/Praxeum/blob/main/content/articles/' + id + '.md',
     )
     assert.equal(new URL(url).href, url)
     assert.equal(new URL(url).hash, '')
@@ -581,6 +582,37 @@ test('NIP-73 canonical links cover every local edition without fragments or addr
   assert.deepEqual(messages(replay(feed.snapshot()), id), [legacy.id, old.id, web.id])
   feed.accept(remove(bob, [['e', web.id]], time + 4))
   assert.deepEqual(messages(feed, id), [legacy.id, old.id])
+})
+
+test('Praxeum URLs keep pre-rename comments without merging other threads', () => {
+  for (const id of [slug, 'study-r1']) {
+    const current = permalink(id)
+    const former = current.replace('/Praxeum/', '/AncapBrain/')
+    assert.deepEqual(threadUrls(id), [current, former])
+    const reply = (root, parent = root) =>
+      sign(
+        event(
+          1111,
+          [
+            ['I', root],
+            ['K', 'web'],
+            ['i', parent],
+            ['k', 'web'],
+          ],
+          'Reply',
+        ),
+        bob,
+      )
+    const old = reply(former)
+    const legacy = sign(event(1088, [['r', former]], 'Legacy', time + 1), bob)
+    const fresh = sign(commentTemplate(id, 'New', undefined, time + 2), carol)
+    const feed = replay([old, legacy, fresh, old])
+    assert.equal(feed.accept(reply(current, former)), undefined)
+    assert.equal(feed.accept(reply(former.replace('/AncapBrain/', '/Another/'))), undefined)
+    assert.equal(feed.accept(reply(former + '#extra')), undefined)
+    assert.deepEqual(messages(feed, id), [fresh.id, legacy.id, old.id])
+    assert.deepEqual(messages(feed, id + '-other'), [])
+  }
 })
 
 test('NIP-73 accepts external web replies and rejects nested, mixed or ambiguous scopes', () => {

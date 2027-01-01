@@ -8,7 +8,7 @@ import {
   articleTemplate,
   checked,
   commentTemplate,
-  permalink,
+  threadUrls,
   seconds,
   tag,
   validSlug,
@@ -130,7 +130,7 @@ export function startPlatform() {
 export function watchThread(slug?: string) {
   if (!slug || !validSlug(slug)) return relay.watchComments(null)
   const root = publication(slug)?.event
-  relay.watchComments(root ? address(root) : null, root?.id, permalink(slug))
+  relay.watchComments(root ? address(root) : null, root?.id, ...threadUrls(slug))
 }
 async function send(
   request: EventTemplate | ((pubkey: string) => EventTemplate),

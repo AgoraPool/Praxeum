@@ -1,5 +1,7 @@
 # Ancap Brain · Praxeum
 
+[Open Praxeum](https://agorapool.github.io/Praxeum/) · [All articles](https://agorapool.github.io/Praxeum/#library/articles) · [Definitions](https://agorapool.github.io/Praxeum/#definitions)
+
 ## Mission
 
 We want anyone with a question about anarcho-capitalism to find a clear, well-sourced answer in one place. Our second goal is to build the largest publicly accessible collection of libertarian and anarcho-capitalist books, original texts, historical sources and research studies in Czech and English.
@@ -142,7 +144,7 @@ Press **?** or open the top-right menu on the homepage and choose **Keyboard sho
 
 ## Static hosting
 
-Use `npm run build:pages` to generate the lightweight hosted app in `dist/site`. The [GitHub Pages guide](docs/PAGES.md) covers relative paths, the optional manual workflow and browser checks. The site can also run on another static host.
+GitHub Pages serves the root of `main`. Run `npm run prepare:pages` after changing the source or bundled readings. Commit the generated `index.html` and `assets/` with those changes. The [hosting guide](docs/PAGES.md) covers the browser checks and other hosting options.
 
 ## Publish an article
 

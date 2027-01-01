@@ -1,0 +1,3 @@
+# Built with npm run prepare:pages. Review application code under src/.
+/assets/* linguist-generated=true -text -diff
+/index.html linguist-generated=true

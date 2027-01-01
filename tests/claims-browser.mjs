@@ -17,7 +17,7 @@ import { reviewById, rankedReviews, reviewModes, latestReview } from '../src/bra
 const browser = await chromium.launch({
   executablePath: process.env.CHROMIUM || '/usr/bin/chromium',
 })
-const start = 'https://praxeum.test/AncapBrain/'
+const start = 'https://praxeum.test/Praxeum/'
 try {
   const page = await browser.newPage({
     viewport: { width: 1280, height: 840 },
