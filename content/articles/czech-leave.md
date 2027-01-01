@@ -38,6 +38,16 @@ sources:
     year: "2018"
     url: "https://idea.cerge-ei.cz/files/IDEA_Studie_8_2018_Dopady_reformy_rodicovskych_prispevku/files/basic-html/page3.html"
     note: "The Czech summary compares months until return before and after the 2008 reform and examines subsequent occupations."
+  - author: "Michael Baker and Kevin Milligan"
+    title: "How Does Job-Protected Maternity Leave Affect Mothers' Employment?"
+    year: "2008"
+    url: https://ideas.repec.org/a/ucp/jlabec/v26y2008i4p655-691.html
+    note: "Journal of Labor Economics 26(4), 655–691. Abstract on short and long leave entitlements and continuity with the original employer in Canada."
+  - author: "Rafael Lalive, Analía Schlosser, Andreas Steinhauer and Josef Zweimüller"
+    title: "Parental Leave and Mothers' Careers: The Relative Importance of Job Protection and Cash Benefits"
+    year: "2014"
+    url: https://ideas.repec.org/a/oup/restud/v81y2014i1p219-265.html
+    note: "The Review of Economic Studies 81(1), 219–265. Abstract on Austrian leave reforms and simulations of combinations of cash and job protection."
 ---
 
 The Czech extension bought some families more time together. It also encouraged mothers to stay home beyond the period of employment protection. The children later had lower rates of university completion on average. A cash transfer, a right to return to work and access to kindergarten are three different resources.
@@ -65,3 +75,21 @@ The design compares eligibility across cohorts. A coincident change affecting ju
 The 2008 reform let eligible parents choose a two-, three- or four-year schedule. A Czech analysis reports a drop from 40 to 34 months between the youngest child’s birth and the mother’s return to the labor market. That comparison alone cannot isolate the effect of flexibility from changing jobs and childcare availability. [4, 6]
 
 A libertarian case for flexible contracts should compare families offered a real choice of hours, childcare and return terms with otherwise similar families facing one fixed arrangement. Measure retained earnings, control of the money and children’s outcomes as well as participation. The case weakens if flexibility reaches only workers already able to pay for substitutes. The welfare evidence alone cannot decide who may compel others to finance a benefit.
+
+## What expires on the third birthday?
+
+Two machinists have the same pay, training and parental allowance. A firm promises the first a return after four years. The second can count on a job only through the third year. She returns at three because her old machine takes months to learn and a new employer would start her on a trainee’s rate. Her colleague stays home another year and then returns at full pay. A survey at three would record the protected worker as the one outside paid employment.
+
+That possibility matters for a socialist defense of leave. The firm benefits when an experienced worker returns. A parent who bears the entire risk of losing a skilled position may take less time for care than either employer or worker would have chosen with a reliable guarantee. Czechia’s 1995 change left the duration of protection fixed. It cannot settle this comparison. [3]
+
+## Separate the right to return from the payment
+
+Michael Baker and Kevin Milligan studied the introduction and extension of statutory maternity leave protections in Canada. Short entitlements of seventeen to eighteen weeks made little difference to time away from paid work. Longer entitlements increased it. Every entitlement they examined increased continuity with the employer a mother had worked for before giving birth. Keeping a job and spending more time away from it can happen together. [7]
+
+Rafael Lalive and colleagues studied several Austrian reforms. Longer benefit payments delayed mothers’ return especially during protected periods. They found little evidence of harm to medium-term employment outcomes. A job search model fitted to return patterns, including returns to the same employer, favored combining the two instruments to allow early care while preserving later attachment to work. That last comparison comes from simulated alternatives. It depends on how mothers search and what employers offer. [8]
+
+## Would the firm still hire her?
+
+A small workshop may struggle to hire a skilled replacement for a single year. A group of workshops could train a shared reserve and offer contractual return rights. A voluntary arrangement risks excluding the least experienced parents. A mandate could move the cost into starting pay or hiring decisions. Each prediction needs evidence. If new hires face a pay cut while experienced employees keep their jobs on better terms, reporting only the returning mothers’ wages misses part of the cost.
+
+Compare parents with equal payments on opposite sides of a change in job protection. Follow offers before childbirth, returns to the same firm, pay and advancement through school entry. Check whether comparable kindergarten places were available. Even a clear improvement in job continuity would leave open how children fare in home care instead of preschool between ages three and four. [3]

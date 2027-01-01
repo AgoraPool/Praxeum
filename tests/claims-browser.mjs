@@ -97,6 +97,12 @@ try {
         rankedReviews.filter(mode.includes).length,
       )
     }
+    await open('#claims/follow-up')
+    await page.waitForSelector('.review-tabs [href="#claims/follow-up"][aria-current]')
+    await page.fill('#query', 'Slouf')
+    await page.press('#query', 'Enter')
+    await casePanel({ id: 'prague-reform' })
+    assert.equal(await page.locator('.claim-row').count(), 1)
     await open('#claims/expanded')
     await page.waitForSelector('.review-tabs [href="#claims/expanded"][aria-current]')
     await page.fill('#query', 'internal bids')
@@ -119,23 +125,21 @@ try {
       )
       assert.deepEqual(
         await page.locator('#claim-detail > p').allTextContents(),
-        [r.objection, r.diagnosis, ...(r.reply ? [r.reply] : [])].map(tr),
+        [r.objection, r.diagnosis, r.reply].map(tr),
         r.id,
       )
       assert.equal(await page.textContent('.claim-question p'), tr(r.test))
-      if (r.reply) {
-        await page.click('.claim-source:not(.review-method) summary')
-        for (const [index, prefix] of ['review-', 'reply-'].entries()) {
-          const record = evidence.find((e) => e.id === prefix + r.id)
-          const card = page.locator('.claim-study').nth(index)
-          assert.deepEqual(
-            await card.locator('p').allTextContents(),
-            [tr(record.finding), tr(record.limit)],
-            record.id,
-          )
-          assert.equal(await card.locator('a[target]').getAttribute('href'), record.url)
-          assert.equal(await card.locator('a[href="#archive/' + record.id + '"]').count(), 1)
-        }
+      await page.click('.claim-source:not(.review-method) summary')
+      for (const [index, prefix] of ['review-', 'reply-'].entries()) {
+        const record = evidence.find((e) => e.id === prefix + r.id)
+        const card = page.locator('.claim-study').nth(index)
+        assert.deepEqual(
+          await card.locator('p').allTextContents(),
+          [tr(record.finding), tr(record.limit)],
+          record.id,
+        )
+        assert.equal(await card.locator('a[target]').getAttribute('href'), record.url)
+        assert.equal(await card.locator('a[href="#archive/' + record.id + '"]').count(), 1)
       }
       await fits('audit ' + r.id)
       if (latestReview.includes(r)) {

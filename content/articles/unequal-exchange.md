@@ -33,6 +33,16 @@ sources:
     year: "2014"
     url: https://www.nber.org/system/files/working_papers/w20690/w20690.pdf
     note: "NBER Working Paper 20690, pp. 1–2. Earlier account of the order offers and recruitment in Fowa, Egypt."
+  - author: "Ann Harrison and Jason Scorse"
+    title: "Multinationals and Anti-sweatshop Activism"
+    year: "2010"
+    url: https://www.aeaweb.org/articles?id=10.1257/aer.100.1.247
+    note: "American Economic Review 100(1), 247–273. Abstract on campaigns in Indonesia, real wages and plant closure."
+  - author: "Laura Boudreau"
+    title: "Multinational Enforcement of Labor Law: Experimental Evidence on Strengthening Occupational Safety and Health Committees"
+    year: "2024"
+    url: https://www.econometricsociety.org/publications/econometrica/2024/07/01/Multinational-Enforcement-of-Labor-Law-Experimental-Evidence-on-Strengthening-Occupational-Safety-and-Health-Committees
+    note: "Econometrica 92(4), 1269–1308. Published abstract on randomized enforcement at Bangladeshi suppliers and variation by management quality."
 ---
 
 Yes, by an important measure. Goods and services consumed in wealthy countries embody far more Southern labor than flows in reverse. Valuing those hours at Northern wages gives a striking replacement cost. To estimate what a worker has lost, we also need a realistic alternative to the terms that worker faced.
@@ -60,3 +70,21 @@ Even the €5 option might reflect exclusion from better markets. A convincing e
 In Fowa, Egypt, researchers randomly offered some small rug producers access to export orders. The firms offered access reported 16–26 percent higher profits than controls. Their output per hour fell as quality improved. When producers were asked to make the same domestic rug with the same equipment and inputs, those offered export opportunities achieved better quality in similar time. The researchers also traced feedback from buyers. [4, 5]
 
 A rug can add Southern hours to the measured imbalance while improving its maker’s prospects. The experiment leaves open how profits were shared with employees and how much more producers might have earned with competing buyers. An anarcho-capitalist proposal should specify whether workers can leave without losing housing, challenge an exclusive contract and recover damages for polluted water. A cheaper rug is a poor defense if the savings come from silencing those claims.
+
+## Follow the order into the payroll
+
+A garment supplier earns one dollar per shirt after wages and materials. A new export order doubles the volume at the same margin. Workers earn the same hourly rate and work longer days. Now the sewing team asks for another twenty cents per shirt to share among its members. The owner could pay it and retain eighty cents. The buyer can threaten to move production unless the next batch costs twenty cents less. Who can afford to lose the order?
+
+A worker may prefer this job to farm work and still have a claim against retaliation for organizing. A large buyer can amplify that threat if it rewards factories that suppress complaints. A buyer with a reputation to lose could also pay to make a complaint effective. The distinction matters for anyone proposing a consumer boycott.
+
+## Two forms of pressure on factories
+
+Ann Harrison and Jason Scorse studied campaigns against sweatshops in Indonesia in the 1990s. They compared wage growth around the campaigns in foreign-owned and exporting plants across targeted regions or industries. Real wages rose substantially in targeted enterprises. The authors found no statistically significant employment effect overall, alongside lower profits, reduced investment and a higher risk of closure for smaller plants. A surviving worker’s raise can coexist with a lost job down the road. Different export demand trends in targeted industries could complicate the comparison. [6]
+
+Laura Boudreau worked with 29 multinational clothing buyers in Bangladesh. In a field experiment the buyers enforced an existing requirement for workplace safety committees at a randomly selected half of 84 supplier factories. Compliance increased. Stronger committees produced small improvements in objective safety measures without detected costs in wages, employment or labor productivity. Gains were concentrated in better managed plants. At poorly managed plants safety failed to improve and workers reported less satisfaction. An instruction from a buyer still needs someone able to act on it. [7]
+
+## Did the buyer move the work?
+
+Neither study randomly assigned the number of buyers. A libertarian could propose independent worker associations, published purchasing terms and freedom for suppliers to sell to other brands. The Bangladesh experiment gives contractual pressure some credibility, although the committees had a statutory basis. If the nearest alternative buyer demands the same concessions, permission to switch has little value. [7]
+
+Link order histories to pay and injury records around a change in bargaining rights. Compare factories selling similar garments with one buyer or several, tracking orders that leave and the conditions where they land. If suppliers with more buyers keep orders and pass on gains while concentrated buyers move orders after organizing, the threat has economic force. Check delivery failures and quality changes before assigning a motive.

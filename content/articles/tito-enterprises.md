@@ -53,6 +53,16 @@ sources:
     year: "1990"
     url: https://documents1.worldbank.org/curated/en/474941468781182681/pdf/multi-page.pdf
     note: "World Bank Policy Research Working Paper 438. Section 4 and appendix 2 report the model interpretation and the sample of Slovenian manufacturing units."
+  - author: "John Pencavel, Luigi Pistaferri and Fabiano Schivardi"
+    title: "Wages, Employment, and Capital in Capitalist and Worker-Owned Firms"
+    year: "2006"
+    url: "https://ideas.repec.org/a/sae/ilrrev/v60y2006i1p23-44.html"
+    note: "Matched Italian records reveal different patterns of wage and employment stability. The authors also describe the position of nonmembers in IZA Discussion Paper 2188."
+  - author: "Andrés Dean"
+    title: "Worker takeovers: a comparative analysis of employee buyouts, other worker-managed firms, and conventional firms in Uruguay"
+    year: "2024"
+    url: "https://doi.org/10.1017/S1744137424000080"
+    note: "The published abstract distinguishes survival of firms rescued by workers from the incomes those workers subsequently earned in Uruguay."
 ---
 
 Yugoslav firms could use market prices and workers could influence real decisions. That answers a serious objection to running everything from a ministry. It leaves another question open. When two factories wanted the same savings, who decided which one got the loan and who absorbed the loss if the investment failed?
@@ -86,3 +96,21 @@ Laura Tyson describes a banking structure in which major borrowers could influen
 Milan Vodopivec used 403 Slovenian manufacturing units in 1986 to estimate output losses associated with redistribution within and between firms. His interpretation depends on a model of incentives. A struggling firm may receive aid precisely because its productivity has already fallen. One republic in one year cannot settle the productivity of worker ownership everywhere. [9]
 
 Estrin contrasts the system’s apparent success through much of the 1970s with later stagnation, debt and inflation. Neither period isolates the effect of council elections. The defensible conclusion is narrower. Workplace democracy can use markets and challenge managerial authority. A viable investment system still needs competing proposals, an honest account of losses and a credible way to move funds elsewhere. That test applies equally to proposals for private banks in a stateless society. [5]
+
+## A vote on the next pay packet
+
+Ten machinists normally earn 100 each. A temporary drop in orders leaves 800 for wages. Two can go without work or all ten can take 80. Assume the same output either way, equal chances of dismissal, no benefits and a rent bill of 70. Before anyone knows the names, both rules offer an expected wage of 80. Only one guarantees the rent. A worker unable to borrow can rationally prefer sharing the loss even if running shorter shifts costs a little extra.
+
+A socialist defense of workplace control goes further. An owner who can dismiss two people after they spend years learning this shop’s machines may have little reason to honor an informal promise. A binding vote gives those with skills specific to the plant some protection. An enforceable work-sharing contract can do that too. The vote has particular value when no contract anticipated the shock. [3, 4]
+
+## The price of staying together
+
+Italian records linking employers to workers show a pattern consistent with insurance. Cooperative employment varied less, wages varied more and pay averaged 14 percent below conventional firms. Calling the entire difference an insurance premium would assume the same people had identical outside offers. Workers valuing stability may sort into cooperatives and firms in declining sectors may adopt them more readily. [10]
+
+In Uruguay, Dean reports that failing firms taken over by employees survived longer than other worker-managed and conventional firms. Their workers earned less. Rescue may still beat the realistic alternative of months without work. Neither comparison estimates what a Yugoslav council achieved. Both show why counting surviving enterprises alone can give a misleading impression of security. [10, 11]
+
+## Follow the eleventh applicant
+
+Change the vote so only eight permanent members participate. If they retain 100 each by releasing two temporary hands, members have insured themselves at someone else’s expense. Even unanimous consent among members tells us little about the eleventh machinist waiting outside. A libertarian defense of voluntary cooperatives permits members to choose security. It also asks whether outsiders remain free to start a rival shop on comparable credit terms. [8]
+
+Track comparable plants losing the same export customer. Start with everyone on their books before the loss and nearby applicants. Record hours, household income after transfers, arrears, admissions and dismissals through recovery, including people who move. Price guarantees at the cost of equivalent risky loans. Fewer households missing rent without worse outcomes for outsiders would strengthen the insurance case. Persistent queues alongside cheap refinancing would instead locate a cost that members can vote to ignore. [7, 9]

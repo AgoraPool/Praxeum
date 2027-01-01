@@ -43,6 +43,16 @@ sources:
     year: "2018"
     url: https://ideas.repec.org/a/eee/ecoedu/v66y2018icp206-222.html
     note: Economics of Education Review 66, 206–222. Abstract comparing 250 estimates from 30 studies, including differences by quality and family background.
+  - author: "Rachel Connelly, Deborah S. DeGraff and Rachel A. Willis"
+    title: "The Value of Employer-Sponsored Child Care to Employees"
+    year: "2004"
+    url: https://openalex.org/works/W2083393684
+    note: "Industrial Relations 43(4), 759–792. Published abstract on employees’ stated willingness to pay, checked through Crossref. OpenAlex links to the journal."
+  - author: "Brigitte C. Madrian"
+    title: "Employment-Based Health Insurance and Job Mobility: Is there Evidence of Job-Lock?"
+    year: "1994"
+    url: https://ideas.repec.org/a/oup/qjecon/v109y1994i1p27-54..html
+    note: "The Quarterly Journal of Economics 109(1), 27–54. Abstract on voluntary job changes and health insurance, used as an analogy for child care."
 ---
 
 A subsidized place can free a relative’s time or improve a child’s prospects without adding a single paid job. It can also put a child in worse care. The crucial comparison is with the arrangement that family would otherwise have used.
@@ -74,3 +84,21 @@ A synthesis of 250 estimates from 30 studies found mixed effects overall. Result
 A libertarian proposal might combine parent cooperatives, independent inspections and scholarships usable at several providers. Let families choose hours and leave a bad match. Then ask what happens in a village with one provider, no vacancies and a donor who can withdraw next year. A statutory entitlement also needs staff and premises to become a real place.
 
 Where places are rationed by lottery, follow successful and unsuccessful applicants, including the grandparents. Record the care displaced, household expenses, staff turnover and children’s development. If low-income families consistently gain more from guaranteed provision at similar cost, the voluntary case weakens. If flexible alternatives offer equal access and better care, a single public model becomes harder to defend.
+
+## The nursery key goes back with the uniform
+
+The nurse gets an offer at another hospital. Same hours, a shorter commute and eighty euros more a month. Her current hospital runs a nursery. The place ends on her last working day. A temporary arrangement until the next vacancy would cost an extra three hundred euros a month for four months. The raise takes fifteen months to cover that cost, ignoring the shorter commute. A parent without savings may never reach month two.
+
+An employer can be generous and gain leverage at the same time. A socialist defense of shared care can grant that the hospital runs an excellent nursery. It asks why a nurse should have to surrender a place that fits her child in order to challenge the conditions of her own employment. No increase in total hours is necessary for an independent place to improve her bargaining position. [1]
+
+## What workers value and what they would leave
+
+Rachel Connelly, Deborah DeGraff and Rachel Willis asked employees at three firms about paying to establish or retain a workplace center. Two firms already had one. Even employees without young children appeared to value its existence. Recent hires valued it more than longer-serving staff. The survey asked what employees would pay. Workers attracted by the center may have selected those firms, and stated preferences need never face an actual bill. [8]
+
+A different benefit gives us a test of the cost of leaving. Brigitte Madrian compared voluntary job changes among US workers with high and low medical expenses, with and without employer health insurance. Using 1987 survey data she estimated that the risk of losing coverage when preexisting conditions could be excluded reduced annual voluntary turnover from 16% to 12% among covered workers. [9]
+
+Illness itself can discourage a move. The comparison requires that this effect would otherwise be similar across insurance groups. A nursery has a different waiting list and a child eventually outgrows it. Applying those four percentage points to the nurse would be unjustified. [9]
+
+## Who owns the right to stay?
+
+A parent cooperative could hold the nursery contract while several hospitals contribute to it. A departing employee keeps the place at the same fee for six months. Someone must finance overlapping claims when a new hire needs care immediately. If every place is taken, a new contribution may pay a teacher’s salary long before a second room opens. Compare this arrangement with equally priced municipal and employer places. Track voluntary moves, pay offers, interruptions and families still waiting. If continuity helps parents leave but shuts newcomers out, publish both outcomes before calling it a gain in freedom.

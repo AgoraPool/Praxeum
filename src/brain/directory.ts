@@ -17,13 +17,13 @@ export function entries() {
       url: '#claims/review',
       kind: 'Index',
       tags: 'audit debates socialist Marxist objections new evidence protiargumenty audit námitky marxismus socialismus nové důkazy',
-      body: 'What could change the answer? Explore the questions in order of research priority.',
+      body: 'All 56 answers have been revised. Scores show gaps in the original readings.',
     },
     {
       title: 'Latest research',
-      url: '#claims/next',
+      url: '#claims/follow-up',
       kind: 'Index',
-      tags: '13 priorities Marxist socialist evidence counterarguments latest research priority námitky priority výzkumu nové rozbory',
+      tags: '27 questions Marxist socialist evidence counterarguments latest research priority námitky priority výzkumu nové rozbory',
       body: 'Counterarguments',
     },
     {

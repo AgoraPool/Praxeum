@@ -1,6 +1,6 @@
 # Books and sources · Knihy a prameny
 
-The catalog contains 613 entries, including 109 in Czech and 504 in English. 29 works have links to editions in both languages. Counts include separate editions. A paired edition can have different supplementary material.
+The catalog contains 668 entries, including 110 in Czech and 558 in English. 29 works have links to editions in both languages. Counts include separate editions. A paired edition can have different supplementary material.
 
 Read the sources alongside the competing arguments. The guides are editorial summaries. A record link may lead to an abstract or a restricted publication. Dates refer to the work or the linked edition. Links to the Brain open a [local copy of Praxeum](../README.md#run-locally).
 
@@ -24,11 +24,11 @@ Vycházeli jsme z otázek v sekci Brain. K textům o svobodě a trhu jsme hledal
 
 **[Can we plan without market prices?](http://localhost:3000/#note/calculation)**  Dá se plánovat bez tržních cen?
 
-[Human Action: A Treatise on Economics](#en-human-action) · [The Use of Knowledge in Society](#en-use-knowledge) · [Economic Calculation in the Socialist Commonwealth](#en-calculation) · [Proprietární komunity a soukromé poskytování veřejných statků](#cz-tetek-komunity) · [Quality, Experience, and Monopoly: the Soviet Market for Weapons Under Stalin](#mobilization-acceptance) · [The Industrialization and Economic Development of Russia through the Lens of a Neoclassical Growth Model](#soviet-industrial-transition) · [Direct Democracy and Local Public Goods: Evidence from a Field Experiment in Indonesia](#allocation-villages) · [Divergence and convergence in Scarf cycle environments: experiments and predictability in the dynamics of general equilibrium systems](#lange-auction-instability) · [The Action Programme of the Communist Party of Czechoslovakia](#state-action) · [Project Cybersyn: Chile’s Radical Experiment in Cybernetic Socialism](#inst-cybersyn-strike) · [Competition as a Discovery Procedure](#en-competition-discovery) · [Renesance české ekonomie. Pražské jaro 1968 a Ekonomický ústav ČSAV](#state-renesance) · [Understanding the Soft Budget Constraint](#lange-soft-budget) · [The Yugoslav Firm: Theory and Reality. Investment Decision-Making in the Yugoslav Self-Managed Enterprise](#soviet-tyson-banks) · [Capital and Its Structure](#en-capital-structure) · [Bureaucracy](#en-bureaucracy) · [Lidské jednání: Pojednání o ekonomii](#cz-mises-jednani) · [Socialism: An Economic and Sociological Analysis](#en-socialism) · [Communes Are Better](#reform-mao-communes) · [The idea of economic democracy in Czechoslovakia in the 1960s: Its proponents, predecessors, and critique](#state-councils) · [Active and Passive Waste in Government Spending: Evidence from a Policy Experiment](#emp-italy-procurement) · [On the Economic Theory of Socialism, Part One](#lange-market-socialism) · [The Conquest of Bread](#en-conquest-bread) · [Divisional Managers and Internal Capital Markets](#allocation-executives) · [Capital accumulation, the soft budget constraint and Soviet industrialisation](#soviet-allen-industry) · [Yugoslavia: The Case of Self-Managing Market Socialism](#soviet-estrin-review) · [The Effects of Participatory Budgeting on Municipal Expenditures and Infant Mortality in Brazil](#allocation-budget) · [The failure of the Šik’s reform in Czechoslovakia in the 1960s](#state-nikodym) · [Z knihovničky utopického socialismu](#cz-nikodym-utopie) · [Economics and Politics in the Era of the Dictatorship of the Proletariat](#soviet-lenin-distribution) · [The New Economic Policy and the Tasks of the Political Education Departments](#soviet-october-retreat) · [Form 10-K for the Fiscal Year Ended January 31, 2025](#inst-walmart-distribution) · [Capital and Labor Reallocation within Firms](#allocation-capital) · [The Institutional Causes of China's Great Famine, 1959–1961](#reform-china-grain)
+[Human Action: A Treatise on Economics](#en-human-action) · [The Use of Knowledge in Society](#en-use-knowledge) · [Economic Calculation in the Socialist Commonwealth](#en-calculation) · [Proprietární komunity a soukromé poskytování veřejných statků](#cz-tetek-komunity) · [Workers Participation in Czechoslovakia, 1968–69](#institutions-pravda-councils) · [Quality, Experience, and Monopoly: the Soviet Market for Weapons Under Stalin](#mobilization-acceptance) · [A New and Improved Design for Multiobject Iterative Auctions](#institutions-package-bids) · [The Industrialization and Economic Development of Russia through the Lens of a Neoclassical Growth Model](#soviet-industrial-transition) · [Direct Democracy and Local Public Goods: Evidence from a Field Experiment in Indonesia](#allocation-villages) · [Divergence and convergence in Scarf cycle environments: experiments and predictability in the dynamics of general equilibrium systems](#lange-auction-instability) · [The Action Programme of the Communist Party of Czechoslovakia](#state-action) · [Project Cybersyn: Chile’s Radical Experiment in Cybernetic Socialism](#inst-cybersyn-strike) · [Course Match: A Large-Scale Implementation of Approximate Competitive Equilibrium from Equal Incomes for Combinatorial Allocation](#institutions-course-match) · [Competition as a Discovery Procedure](#en-competition-discovery) · [Samosprávný socialismus v československém průmyslu, 1968–1969](#institutions-slouf-skoda) · [Political elites and hometown favoritism in famine-stricken China](#transitions-hometown) · [Renesance české ekonomie. Pražské jaro 1968 a Ekonomický ústav ČSAV](#state-renesance) · [Understanding the Soft Budget Constraint](#lange-soft-budget) · [The Yugoslav Firm: Theory and Reality. Investment Decision-Making in the Yugoslav Self-Managed Enterprise](#soviet-tyson-banks) · [Capital and Its Structure](#en-capital-structure) · [Bureaucracy](#en-bureaucracy) · [Lidské jednání: Pojednání o ekonomii](#cz-mises-jednani) · [Socialism: An Economic and Sociological Analysis](#en-socialism) · [Communes Are Better](#reform-mao-communes) · [The idea of economic democracy in Czechoslovakia in the 1960s: Its proponents, predecessors, and critique](#state-councils) · [Active and Passive Waste in Government Spending: Evidence from a Policy Experiment](#emp-italy-procurement) · [On the Economic Theory of Socialism, Part One](#lange-market-socialism) · [The Conquest of Bread](#en-conquest-bread) · [Divisional Managers and Internal Capital Markets](#allocation-executives) · [Capital accumulation, the soft budget constraint and Soviet industrialisation](#soviet-allen-industry) · [Efficiency in Employee-Owned Enterprises: An Econometric Case Study of Mondragon](#transitions-eroski) · [Yugoslavia: The Case of Self-Managing Market Socialism](#soviet-estrin-review) · [The Effects of Participatory Budgeting on Municipal Expenditures and Infant Mortality in Brazil](#allocation-budget) · [The failure of the Šik’s reform in Czechoslovakia in the 1960s](#state-nikodym) · [Z knihovničky utopického socialismu](#cz-nikodym-utopie) · [Economics and Politics in the Era of the Dictatorship of the Proletariat](#soviet-lenin-distribution) · [The New Economic Policy and the Tasks of the Political Education Departments](#soviet-october-retreat) · [Form 10-K for the Fiscal Year Ended January 31, 2025](#inst-walmart-distribution) · [Capital and Labor Reallocation within Firms](#allocation-capital) · [The Institutional Causes of China's Great Famine, 1959–1961](#reform-china-grain)
 
 **[Is wage labor exploitation?](http://localhost:3000/#note/exploitation)**  Je námezdní práce vykořisťováním?
 
-[A panel data approach to price–value correlations](#marx-vaona-panel) · [State Socialism and Anarchism: How Far They Agree, and Wherein They Differ](#en-state-socialism) · [Exporting and Firm Performance: Evidence from a Randomized Experiment](#empire-rug-exporters) · [The Importance of Slavery and the Slave Trade to Industrializing Britain](#empire-industrial-linkages) · [Technical change, constant rate of exploitation and falling rate of profit in linear production economies](#marx-constant-exploitation) · [Capitalism and Slavery](#empire-williams) · [Capital and Interest: A Critical History of Economical Theory](#en-capital-interest) · [Karl Marx and the Close of His System](#en-marx-and-value) · [The Positive Theory of Capital](#en-positive-theory) · [Narrative of the Life of Frederick Douglass, an American Slave](#hist-douglass-wages) · [The Origin of the Family, Private Property and the State — The Monogamous Family](#care-engels) · [The Structure of Proletarian Unfreedom](#allocation-collective) · [Gender (in)equality in divorce in Switzerland: Lawyers’ formal-egalitarian vs. compensatory interpretations](#bargaining-swiss-pension-division) · [Price-Value Deviations and the Labour Theory of Value: Evidence from 42 Countries, 2000–2017](#marx-price-deviations) · [Do Labor Values Explain Chinese Prices? Evidence from China’s Input-Output Tables, 1990–2012](#marx-china-prices) · [Global patterns of ecologically unequal exchange: Implications for sustainability in the 21st century](#empire-resource-flows) · [Generating Skilled Self-Employment in Developing Countries: Experimental Evidence from Uganda](#allocation-uganda) · [The Long-Term Impacts of Grants on Poverty: Nine-Year Evidence from Uganda’s Youth Opportunities Program](#allocation-uganda-followup) · [Freedom and Convict Leasing in the Postbellum South](#incidence-muller) · [The Political Economy of Incarceration in the Cotton South, 1910–1925](#incidence-weevil) · [Accounting for Household Production: A Prototype Satellite Account Using the American Time Use Survey](#care-household-accounts) · [Unequal exchange of labour in the world economy](#empire-labor-balance) · [Mothers’ Time Choices: Caregiving, Leisure, Home Production, and Paid Work](#care-time-use) · [Seven Interpretive Essays on Peruvian Reality, III. The Problem of Land](#incidence-land) · [Komunismus](#cz-havlicek-komunismus) · [Kapitál. Kritika politické ekonomie. Díl první. Výrobní proces kapitálu](#marx-czech-volume-one) · [Kapitál. Kritika politické ekonomie. Díl třetí. Celkový proces kapitalistické výroby](#marx-czech-volume-three) · [Capital, Volume I — The Buying and Selling of Labour-Power](#care-labor-power) · [Capital, Volume I, Chapter 28. Bloody Legislation against the Expropriated](#incidence-vagrancy) · [Capital, Volume I, Chapter 31. Genesis of the Industrial Capitalist](#incidence-metals) · [Capital: A Critique of Political Economy, Volume One](#en-capital-volume-one) · [Who Cares if Parents have Unpredictable Work Schedules?: The Association between Just-in-Time Work Schedules and Child Care Arrangements](#welfare-shift-childcare) · [Values, prices of production and market prices: some more evidence from the Greek economy](#marx-greek-prices) · [Socialism: An Economic and Sociological Analysis](#en-socialism) · [The Persistent Effects of Peru’s Mining Mita](#incidence-draft) · [Max Havelaar; or, the Coffee Auctions of the Dutch Trading Company](#levies-multatuli) · [Rothbard A to Z](#en-rothbard-az) · [Slow real wage growth during the Industrial Revolution: productivity paradox or pro-rich growth?](#hunger-crafts) · [The Interesting Narrative of the Life of Olaudah Equiano, or Gustavus Vassa, the African](#empire-equiano) · [‘Evading the Tax Collector’: Native Responses to the Head Tax in Colonial Njombe, Tanzania, 1920–1960](#levies-njombe-tax) · [What is Property? An Inquiry into the Principle of Right and of Government](#en-what-is-property) · [The Demographic Effects of Colonialism: Forced Labor and Mortality in Java, 1834–1879](#levies-java-mortality) · [The Economic Development of Latin America and Its Principal Problems](#empire-prebisch) · [Working Silver for the World: Mining Labor and Popular Economy in Colonial Potosí](#incidence-silver) · [Böhm-Bawerk’s Criticism of Marx, Chapter II. Value and Average Profit](#marx-hilferding-profit) · [Wages Against Housework](#care-federici) · [The Slave Trade and British Capital Formation in the Eighteenth Century: A Comment on the Williams Thesis](#empire-capital-formation) · [Slavery and the British Industrial Revolution](#empire-slavery-wealth) · [Bringing Capital Back In: The Industrial Revolution and the Crisis of Slavery in the British Empire](#empire-trade-circuits) · [13th Amendment to the U.S. Constitution: Abolition of Slavery](#incidence-penal) · [The Souls of Black Folk](#incidence-belt) · [Convict Lease System](#incidence-fort)
+[A panel data approach to price–value correlations](#marx-vaona-panel) · [Multinationals and Anti-sweatshop Activism](#livelihoods-indonesian-campaigns) · [State Socialism and Anarchism: How Far They Agree, and Wherein They Differ](#en-state-socialism) · [Exporting and Firm Performance: Evidence from a Randomized Experiment](#empire-rug-exporters) · [The Importance of Slavery and the Slave Trade to Industrializing Britain](#empire-industrial-linkages) · [Technical change, constant rate of exploitation and falling rate of profit in linear production economies](#marx-constant-exploitation) · [Capitalism and Slavery](#empire-williams) · [Capital and Interest: A Critical History of Economical Theory](#en-capital-interest) · [Karl Marx and the Close of His System](#en-marx-and-value) · [The Positive Theory of Capital](#en-positive-theory) · [Narrative of the Life of Frederick Douglass, an American Slave](#hist-douglass-wages) · [The Origin of the Family, Private Property and the State — The Monogamous Family](#care-engels) · [The Structure of Proletarian Unfreedom](#allocation-collective) · [Gender (in)equality in divorce in Switzerland: Lawyers’ formal-egalitarian vs. compensatory interpretations](#bargaining-swiss-pension-division) · [Price-Value Deviations and the Labour Theory of Value: Evidence from 42 Countries, 2000–2017](#marx-price-deviations) · [Do Labor Values Explain Chinese Prices? Evidence from China’s Input-Output Tables, 1990–2012](#marx-china-prices) · [Global patterns of ecologically unequal exchange: Implications for sustainability in the 21st century](#empire-resource-flows) · [Generating Skilled Self-Employment in Developing Countries: Experimental Evidence from Uganda](#allocation-uganda) · [The Long-Term Impacts of Grants on Poverty: Nine-Year Evidence from Uganda’s Youth Opportunities Program](#allocation-uganda-followup) · [Freedom and Convict Leasing in the Postbellum South](#incidence-muller) · [The Political Economy of Incarceration in the Cotton South, 1910–1925](#incidence-weevil) · [Accounting for Household Production: A Prototype Satellite Account Using the American Time Use Survey](#care-household-accounts) · [Unequal exchange of labour in the world economy](#empire-labor-balance) · [Mothers’ Time Choices: Caregiving, Leisure, Home Production, and Paid Work](#care-time-use) · [Seven Interpretive Essays on Peruvian Reality, III. The Problem of Land](#incidence-land) · [Komunismus](#cz-havlicek-komunismus) · [Kapitál. Kritika politické ekonomie. Díl první. Výrobní proces kapitálu](#marx-czech-volume-one) · [Kapitál. Kritika politické ekonomie. Díl třetí. Celkový proces kapitalistické výroby](#marx-czech-volume-three) · [Capital, Volume I — The Buying and Selling of Labour-Power](#care-labor-power) · [Capital, Volume I, Chapter 28. Bloody Legislation against the Expropriated](#incidence-vagrancy) · [Capital, Volume I, Chapter 31. Genesis of the Industrial Capitalist](#incidence-metals) · [Capital: A Critique of Political Economy, Volume One](#en-capital-volume-one) · [Who Cares if Parents have Unpredictable Work Schedules?: The Association between Just-in-Time Work Schedules and Child Care Arrangements](#welfare-shift-childcare) · [Multinational Enforcement of Labor Law: Experimental Evidence on Strengthening Occupational Safety and Health Committees](#livelihoods-supplier-safety) · [Values, prices of production and market prices: some more evidence from the Greek economy](#marx-greek-prices) · [Socialism: An Economic and Sociological Analysis](#en-socialism) · [The Persistent Effects of Peru’s Mining Mita](#incidence-draft) · [Max Havelaar; or, the Coffee Auctions of the Dutch Trading Company](#levies-multatuli) · [Rothbard A to Z](#en-rothbard-az) · [Slow real wage growth during the Industrial Revolution: productivity paradox or pro-rich growth?](#hunger-crafts) · [The Interesting Narrative of the Life of Olaudah Equiano, or Gustavus Vassa, the African](#empire-equiano) · [Local Economic Development, Agglomeration Economies, and the Big Push: 100 Years of Evidence from the Tennessee Valley Authority](#extraction-tennessee-region) · [‘Evading the Tax Collector’: Native Responses to the Head Tax in Colonial Njombe, Tanzania, 1920–1960](#levies-njombe-tax) · [What is Property? An Inquiry into the Principle of Right and of Government](#en-what-is-property) · [The Demographic Effects of Colonialism: Forced Labor and Mortality in Java, 1834–1879](#levies-java-mortality) · [Free and Unfree Labour in the Colonial Andes in the Sixteenth and Seventeenth Centuries](#extraction-andean-migration) · [The Economic Development of Latin America and Its Principal Problems](#empire-prebisch) · [Working Silver for the World: Mining Labor and Popular Economy in Colonial Potosí](#incidence-silver) · [Dynamics of Continuity and Change: Shifts in Labour Relations in the Potosí Mines (1680–1812)](#extraction-potosi-ledger) · [Böhm-Bawerk’s Criticism of Marx, Chapter II. Value and Average Profit](#marx-hilferding-profit) · [Wages Against Housework](#care-federici) · [The Slave Trade and British Capital Formation in the Eighteenth Century: A Comment on the Williams Thesis](#empire-capital-formation) · [The Making of the Modern Metropolis: Evidence from London](#livelihoods-london-rail) · [Slavery and the British Industrial Revolution](#empire-slavery-wealth) · [Coercive Contract Enforcement: Law and the Labor Market in Nineteenth Century Industrial Britain](#extraction-british-breach) · [“The Spawn of Slavery”? Race, State Capacity, and the Development of Carceral Institutions in the Postbellum South](#extraction-georgia-capacity) · [Bringing Capital Back In: The Industrial Revolution and the Crisis of Slavery in the British Empire](#empire-trade-circuits) · [13th Amendment to the U.S. Constitution: Abolition of Slavery](#incidence-penal) · [The Souls of Black Folk](#incidence-belt) · [Necessity Is the Mother of Invention: Input Supplies and Directed Technical Change](#extraction-cotton-patents) · [Temporary Shocks and Persistent Effects in Urban Economies: Evidence from British Cities after the U.S. Civil War](#extraction-cotton-towns) · [Agglomeration Economies and Productivity Growth in Manufacturing Industry: Empirical Evidence from Indonesia](#extraction-indonesia-plants) · [Convict Lease System](#incidence-fort)
 
 **[Who would build the roads?](http://localhost:3000/#note/roads)**  Kdo by stavěl silnice?
 
@@ -52,7 +52,7 @@ Vycházeli jsme z otázek v sekci Brain. K textům o svobodě a trhu jsme hledal
 
 **[Why can’t public firms use market prices?](http://localhost:3000/#note/market-socialism)**  Proč by státní podniky nemohly využívat tržní ceny?
 
-[The Use of Knowledge in Society](#en-use-knowledge) · [Economic Calculation in the Socialist Commonwealth](#en-calculation) · [Divergence and convergence in Scarf cycle environments: experiments and predictability in the dynamics of general equilibrium systems](#lange-auction-instability) · [State Socialism and Anarchism: How Far They Agree, and Wherein They Differ](#en-state-socialism) · [The Action Programme of the Communist Party of Czechoslovakia](#state-action) · [On Questions of Rural Policy](#reform-deng-farms) · [Karl Marx and the Close of His System](#en-marx-and-value) · [Excerpt from the Basic Law on Management of State Economic Enterprises and Higher Economic Associations by the Workers’ Collective](#soviet-factory-law) · [Constitution of the Socialist Federal Republic of Yugoslavia](#soviet-yugoslav-constitution) · [Efficiency of Chinese Township and Village Enterprises and Property Rights in the 1990s: Case Study of Wuxi](#regimes-wuxi) · [Call Market Experiments: Efficiency and Price Discovery through Multiple Calls and Emergent Newton Adjustments](#lange-call-markets) · [Incentive contracting versus ownership reforms: evidence from China's township and village enterprises](#regimes-village-returns) · [Renesance české ekonomie. Pražské jaro 1968 a Ekonomický ústav ČSAV](#state-renesance) · [Behavior of Participatory Firms in Yugoslavia: Lessons for Transforming Economies](#soviet-participatory-firms) · [Understanding the Soft Budget Constraint](#lange-soft-budget) · [Workers Manage Factories in Yugoslavia](#soviet-tito-address) · [Rural Reforms and Agricultural Growth in China](#reform-china-farms) · [The Yugoslav Firm: Theory and Reality. Investment Decision-Making in the Yugoslav Self-Managed Enterprise](#soviet-tyson-banks) · [Economic Policy: Thoughts for Today and Tomorrow](#en-economic-policy) · [Hospodářská politika: Myšlenky pro dnešek a zítřek](#cz-mises-politika) · [Socialism: An Economic and Sociological Analysis](#en-socialism) · [The idea of economic democracy in Czechoslovakia in the 1960s: Its proponents, predecessors, and critique](#state-councils) · [How Redistribution Hurts Productivity in a Socialist Economy (Yugoslavia)](#soviet-slovenian-firms) · [On the Economic Theory of Socialism, Part One](#lange-market-socialism) · [Yugoslavia: The Case of Self-Managing Market Socialism](#soviet-estrin-review) · [The failure of the Šik’s reform in Czechoslovakia in the 1960s](#state-nikodym) · [Z knihovničky utopického socialismu](#cz-nikodym-utopie)
+[The Use of Knowledge in Society](#en-use-knowledge) · [Economic Calculation in the Socialist Commonwealth](#en-calculation) · [Workers Participation in Czechoslovakia, 1968–69](#institutions-pravda-councils) · [Worker takeovers: a comparative analysis of employee buyouts, other worker-managed firms, and conventional firms in Uruguay](#institutions-recovered-firms) · [A New and Improved Design for Multiobject Iterative Auctions](#institutions-package-bids) · [Divergence and convergence in Scarf cycle environments: experiments and predictability in the dynamics of general equilibrium systems](#lange-auction-instability) · [State Socialism and Anarchism: How Far They Agree, and Wherein They Differ](#en-state-socialism) · [Multi-stakeholder Governance in Cooperative Organizations: Toward a New Framework for Research?](#transitions-quebec) · [The Action Programme of the Communist Party of Czechoslovakia](#state-action) · [On Questions of Rural Policy](#reform-deng-farms) · [Course Match: A Large-Scale Implementation of Approximate Competitive Equilibrium from Equal Incomes for Combinatorial Allocation](#institutions-course-match) · [Karl Marx and the Close of His System](#en-marx-and-value) · [Excerpt from the Basic Law on Management of State Economic Enterprises and Higher Economic Associations by the Workers’ Collective](#soviet-factory-law) · [Constitution of the Socialist Federal Republic of Yugoslavia](#soviet-yugoslav-constitution) · [Efficiency of Chinese Township and Village Enterprises and Property Rights in the 1990s: Case Study of Wuxi](#regimes-wuxi) · [Call Market Experiments: Efficiency and Price Discovery through Multiple Calls and Emergent Newton Adjustments](#lange-call-markets) · [Incentive contracting versus ownership reforms: evidence from China's township and village enterprises](#regimes-village-returns) · [Samosprávný socialismus v československém průmyslu, 1968–1969](#institutions-slouf-skoda) · [Renesance české ekonomie. Pražské jaro 1968 a Ekonomický ústav ČSAV](#state-renesance) · [Behavior of Participatory Firms in Yugoslavia: Lessons for Transforming Economies](#soviet-participatory-firms) · [Understanding the Soft Budget Constraint](#lange-soft-budget) · [Wages, Employment, and Capital in Capitalist and Worker-Owned Firms](#institutions-job-stability) · [Workers Manage Factories in Yugoslavia](#soviet-tito-address) · [Rural Reforms and Agricultural Growth in China](#reform-china-farms) · [The Yugoslav Firm: Theory and Reality. Investment Decision-Making in the Yugoslav Self-Managed Enterprise](#soviet-tyson-banks) · [Economic Policy: Thoughts for Today and Tomorrow](#en-economic-policy) · [Hospodářská politika: Myšlenky pro dnešek a zítřek](#cz-mises-politika) · [Socialism: An Economic and Sociological Analysis](#en-socialism) · [The idea of economic democracy in Czechoslovakia in the 1960s: Its proponents, predecessors, and critique](#state-councils) · [How Redistribution Hurts Productivity in a Socialist Economy (Yugoslavia)](#soviet-slovenian-firms) · [On the Economic Theory of Socialism, Part One](#lange-market-socialism) · [Efficiency in Employee-Owned Enterprises: An Econometric Case Study of Mondragon](#transitions-eroski) · [Yugoslavia: The Case of Self-Managing Market Socialism](#soviet-estrin-review) · [The failure of the Šik’s reform in Czechoslovakia in the 1960s](#state-nikodym) · [Z knihovničky utopického socialismu](#cz-nikodym-utopie)
 
 **[Why can a corporation own an idea?](http://localhost:3000/#note/ip)**  Jak může firma vlastnit myšlenku?
 
@@ -72,7 +72,7 @@ Vycházeli jsme z otázek v sekci Brain. K textům o svobodě a trhu jsme hledal
 
 **[Couldn’t we put all that knowledge online?](http://localhost:3000/#note/knowledge)**  Nemohli bychom všechny ty znalosti dát na internet?
 
-[The Use of Knowledge in Society](#en-use-knowledge) · [The Abolition of Immigration Restrictions and the Performance of Firms and Workers: Evidence from Switzerland](#labor-swiss-border) · [Právo a svoboda](#cz-leoni-svoboda) · [Project Cybersyn: Chile’s Radical Experiment in Cybernetic Socialism](#inst-cybersyn-strike) · [Competition as a Discovery Procedure](#en-competition-discovery) · [Intellectual Property Rights and Innovation: Evidence from the Human Genome](#study-celera-access) · [Grain exports and the causes of China's Great Famine, 1959–1961: County-level evidence](#reform-china-exports) · [Call Market Experiments: Efficiency and Price Discovery through Multiple Calls and Emergent Newton Adjustments](#lange-call-markets) · [Agency and Famine in China's Sichuan Province, 1958–1962](#reform-china-sichuan) · [Entrepreneurial Discovery and the Competitive Market Process: An Austrian Approach](#en-entrepreneurial-discovery) · [How Markets Work: Disequilibrium, Entrepreneurship and Discovery](#en-how-markets-work) · [Jak fungují trhy](#cz-kirzner-trhy) · [Komplexní systémy v teoriích F. A. Hayeka a H. A. Simona](#cz-chytilova-reichlova) · [Co jest byrokratie?](#cz-havlicek-byrokratie) · [Podnikání a ekonomický rozvoj: jaký je rozdíl mezi neorakouskou a novou institucionální ekonomií?](#cz-grochova-otahal) · [The Bolshevik Sowing Committees of 1920: Apotheosis of War Communism?](#soviet-sowing-committees) · [What Drives Taxi Drivers? A Field Experiment on Fraud in a Market for Credence Goods](#ethics-taxi-information) · [Comment On A Report On Secretary Chang Kai-fan Of Secretariat Of CPC Anhwei Provincial Committee Giving Order To Abolish Mess-Halls In Wu-Wei County](#reform-mao-dining) · [Communes Are Better](#reform-mao-communes) · [Natural Disaster and Human Actions in the Soviet Famine of 1931–1933](#soviet-crop-failure) · [Podnikatelství a konkurenční tržní proces v Rakouské škole a v díle J. A. Schumpetera](#cz-rikovsky-podnikatelstvi) · [Local Elites as State Capacity: How City Chiefs Use Local Information to Increase Tax Compliance in the Democratic Republic of the Congo](#emp-congo-local-chiefs) · [Letter from Vlas Chubar to Molotov and Stalin on agricultural affairs in the Ukrainian SSR](#soviet-chubar-letter) · [Form 10-K for the Fiscal Year Ended January 31, 2025](#inst-walmart-distribution) · [The Institutional Causes of China's Great Famine, 1959–1961](#reform-china-grain)
+[The Use of Knowledge in Society](#en-use-knowledge) · [The Abolition of Immigration Restrictions and the Performance of Firms and Workers: Evidence from Switzerland](#labor-swiss-border) · [Právo a svoboda](#cz-leoni-svoboda) · [Project Cybersyn: Chile’s Radical Experiment in Cybernetic Socialism](#inst-cybersyn-strike) · [Competition as a Discovery Procedure](#en-competition-discovery) · [Intellectual Property Rights and Innovation: Evidence from the Human Genome](#study-celera-access) · [Grain exports and the causes of China's Great Famine, 1959–1961: County-level evidence](#reform-china-exports) · [Call Market Experiments: Efficiency and Price Discovery through Multiple Calls and Emergent Newton Adjustments](#lange-call-markets) · [Agency and Famine in China's Sichuan Province, 1958–1962](#reform-china-sichuan) · [Entrepreneurial Discovery and the Competitive Market Process: An Austrian Approach](#en-entrepreneurial-discovery) · [How Markets Work: Disequilibrium, Entrepreneurship and Discovery](#en-how-markets-work) · [Jak fungují trhy](#cz-kirzner-trhy) · [Political elites and hometown favoritism in famine-stricken China](#transitions-hometown) · [Komplexní systémy v teoriích F. A. Hayeka a H. A. Simona](#cz-chytilova-reichlova) · [Co jest byrokratie?](#cz-havlicek-byrokratie) · [Podnikání a ekonomický rozvoj: jaký je rozdíl mezi neorakouskou a novou institucionální ekonomií?](#cz-grochova-otahal) · [The Bolshevik Sowing Committees of 1920: Apotheosis of War Communism?](#soviet-sowing-committees) · [What Drives Taxi Drivers? A Field Experiment on Fraud in a Market for Credence Goods](#ethics-taxi-information) · [Comment On A Report On Secretary Chang Kai-fan Of Secretariat Of CPC Anhwei Provincial Committee Giving Order To Abolish Mess-Halls In Wu-Wei County](#reform-mao-dining) · [Communes Are Better](#reform-mao-communes) · [Natural Disaster and Human Actions in the Soviet Famine of 1931–1933](#soviet-crop-failure) · [Podnikatelství a konkurenční tržní proces v Rakouské škole a v díle J. A. Schumpetera](#cz-rikovsky-podnikatelstvi) · [Revolution, State Building, and the Great Famine in China](#transitions-province) · [Regional 1932–1933 Famine Losses: A Comparative Analysis of Ukraine and Russia](#transitions-regional-losses) · [Local Elites as State Capacity: How City Chiefs Use Local Information to Increase Tax Compliance in the Democratic Republic of the Congo](#emp-congo-local-chiefs) · [Letter from Vlas Chubar to Molotov and Stalin on agricultural affairs in the Ukrainian SSR](#soviet-chubar-letter) · [Form 10-K for the Fiscal Year Ended January 31, 2025](#inst-walmart-distribution) · [The Institutional Causes of China's Great Famine, 1959–1961](#reform-china-grain)
 
 **[Can’t an optimizer discover prices?](http://localhost:3000/#note/shadow-prices)**  Nedokáže ceny najít optimalizační algoritmus?
 
@@ -88,11 +88,11 @@ Vycházeli jsme z otázek v sekci Brain. K textům o svobodě a trhu jsme hledal
 
 **[What if a project benefits people who never pay?](http://localhost:3000/#note/externalities)**  Co když z projektu těží i lidé, kteří za něj nikdy nezaplatí?
 
-[Local Effects of Large New Apartment Buildings in Low-Income Areas](#research-apartment-rents) · [Drivers of declining CO2 emissions in 18 developed economies](#hunger-emissions-drivers) · [Housing Market Spillovers: Evidence from the End of Rent Control in Cambridge, Massachusetts](#rent-cambridge) · [Do Firms Underinvest in Long-Term Research? Evidence from Cancer Clinical Trials](#markets-research-time) · [Global patterns of ecologically unequal exchange: Implications for sustainability in the 21st century](#empire-resource-flows) · [Place-Based Interventions at Scale: The Direct and Spillover Effects of Policing and City Services on Crime](#emp-bogota-patrols) · [Climate Change 2022: Mitigation of Climate Change — Summary for Policymakers](#hunger-ipcc-mitigation) · [Is green growth happening? An empirical analysis of achieved versus Paris-compliant CO2–GDP decoupling in high-income countries](#hunger-carbon-budgets) · [Capital, Volume I — Machinery and Modern Industry](#hunger-marx-soil) · [Ekonomie a životní prostředí: Nepřátelé, či spojenci?](#cz-camrova-prostredi) · [When and how should infant industries be protected?](#markets-learning-model) · [Law, Property Rights, and Air Pollution](#en-air-pollution) · [Paris Agreement](#hunger-paris-agreement) · [Ekonomie, stát a drogy](#cz-pisar-drogy) · [Public R&D Investments and Private-sector Patenting: Evidence from NIH Funding Rules](#study-nih-patenting)
+[Local Effects of Large New Apartment Buildings in Low-Income Areas](#research-apartment-rents) · [Drivers of declining CO2 emissions in 18 developed economies](#hunger-emissions-drivers) · [Housing Market Spillovers: Evidence from the End of Rent Control in Cambridge, Massachusetts](#rent-cambridge) · [Do Firms Underinvest in Long-Term Research? Evidence from Cancer Clinical Trials](#markets-research-time) · [Global patterns of ecologically unequal exchange: Implications for sustainability in the 21st century](#empire-resource-flows) · [Place-Based Interventions at Scale: The Direct and Spillover Effects of Policing and City Services on Crime](#emp-bogota-patrols) · [Climate Change 2022: Mitigation of Climate Change — Summary for Policymakers](#hunger-ipcc-mitigation) · [Is green growth happening? An empirical analysis of achieved versus Paris-compliant CO2–GDP decoupling in high-income countries](#hunger-carbon-budgets) · [Carbon Taxes and CO2 Emissions: Sweden as a Case Study](#institutions-swedish-fuel) · [Capital, Volume I — Machinery and Modern Industry](#hunger-marx-soil) · [Ekonomie a životní prostředí: Nepřátelé, či spojenci?](#cz-camrova-prostredi) · [When and how should infant industries be protected?](#markets-learning-model) · [Law, Property Rights, and Air Pollution](#en-air-pollution) · [Paris Agreement](#hunger-paris-agreement) · [Ekonomie, stát a drogy](#cz-pisar-drogy) · [Public R&D Investments and Private-sector Patenting: Evidence from NIH Funding Rules](#study-nih-patenting) · [Luxury-focused carbon taxation improves fairness of climate policy](#institutions-luxury-emissions)
 
 **[Why should the first settler get the land?](http://localhost:3000/#note/ownership)**  Proč má půda připadnout prvnímu osadníkovi?
 
-[K bytové krisi](#cz-rasin-bytova-krise) · [Instead of a Book, by a Man Too Busy to Write One: A Fragmentary Exposition of Philosophical Anarchism](#en-instead-of-a-book) · [Ceny nemovitostí - za období 2022–2024](#cz-prices-flats) · [“Loans for Shares” Revisited](#russia-loans-shares) · [Housing Market Spillovers: Evidence from the End of Rent Control in Cambridge, Massachusetts](#rent-cambridge) · [Constitution of the Socialist Federal Republic of Yugoslavia](#soviet-yugoslav-constitution) · [Large-Scale Institutional Changes: Land Demarcation in the British Empire](#marx-colonial-surveys) · [The Economics and Ethics of Private Property: Studies in Political Economy and Philosophy](#en-private-property) · [Poor Relief (Ireland) Bill](#hunger-gregory) · [Second Treatise of Government](#hist-locke-labour) · [Intelektuální vlastnictví jako překážka na cestě k prosperitě](#cz-sima-vlastnictvi) · [Komunismus](#cz-havlicek-komunismus) · [Analýza teorie vlastnických práv](#cz-zeman-vlastnictvi) · [Liberalism: In the Classical Tradition](#en-liberalism) · [Max Havelaar; or, the Coffee Auctions of the Dutch Trading Company](#levies-multatuli) · [How and How Not to Desocialize](#exit-privatization) · [Property Rights and the Theory of Contracts](#en-title-transfer) · [Against Intellectual Property](#en-kinsella-ip) · [Obžaloba duševního vlastnictví](#cz-kinsella-vlastnictvi) · [What Drives Racial and Ethnic Differences in High-Cost Mortgages? The Role of High-Risk Lenders](#structure-costly-mortgages) · [Kde domov můj? O nedostupnosti bydlení a problémech při výstavbě](#cz-kde-domov) · [What is Property? An Inquiry into the Principle of Right and of Government](#en-what-is-property) · [The Demographic Effects of Colonialism: Forced Labor and Mortality in Java, 1834–1879](#levies-java-mortality) · [Listina základních práv a svobod](#hist-charter-rights) · [The Effects of Rent Control Expansion on Tenants, Landlords, and Inequality: Evidence from San Francisco](#research-rent) · [Consumer-lending discrimination in the FinTech Era](#structure-mortgage-rates) · [Property rights for the poor: Effects of land titling](#research-land-titles) · [Hawaii v. Office of Hawaiian Affairs, 556 U.S. 163](#marx-hawaii-lands) · [Property Rights and Investment Incentives: Theory and Evidence from Ghana](#research-ghana) · [Z knihovničky utopického socialismu](#cz-nikodym-utopie) · [Public Law 103-150. Joint Resolution to acknowledge the 100th anniversary of the January 17, 1893 overthrow of the Kingdom of Hawaii, and to offer an apology to Native Hawaiians on behalf of the United States for the overthrow of the Kingdom of Hawaii](#marx-hawaii-apology) · [Anarchokapitalismus — Zbraně](#ethics-urza-arms)
+[K bytové krisi](#cz-rasin-bytova-krise) · [Instead of a Book, by a Man Too Busy to Write One: A Fragmentary Exposition of Philosophical Anarchism](#en-instead-of-a-book) · [Ceny nemovitostí - za období 2022–2024](#cz-prices-flats) · [“Loans for Shares” Revisited](#russia-loans-shares) · [Housing Market Spillovers: Evidence from the End of Rent Control in Cambridge, Massachusetts](#rent-cambridge) · [Constitution of the Socialist Federal Republic of Yugoslavia](#soviet-yugoslav-constitution) · [Large-Scale Institutional Changes: Land Demarcation in the British Empire](#marx-colonial-surveys) · [The Economics and Ethics of Private Property: Studies in Political Economy and Philosophy](#en-private-property) · [Poor Relief (Ireland) Bill](#hunger-gregory) · [Second Treatise of Government](#hist-locke-labour) · [Intelektuální vlastnictví jako překážka na cestě k prosperitě](#cz-sima-vlastnictvi) · [Komunismus](#cz-havlicek-komunismus) · [Analýza teorie vlastnických práv](#cz-zeman-vlastnictvi) · [Determinants and Consequences of Land Sales Market Participation: Panel Evidence from India](#extraction-rainfall-sales) · [Liberalism: In the Classical Tradition](#en-liberalism) · [Getting Institutions “Right” for Whom? Credit Constraints and the Impact of Property Rights on the Quantity and Composition of Investment](#extraction-farm-investment) · [Max Havelaar; or, the Coffee Auctions of the Dutch Trading Company](#levies-multatuli) · [How and How Not to Desocialize](#exit-privatization) · [Property Rights and the Theory of Contracts](#en-title-transfer) · [Against Intellectual Property](#en-kinsella-ip) · [Obžaloba duševního vlastnictví](#cz-kinsella-vlastnictvi) · [What Drives Racial and Ethnic Differences in High-Cost Mortgages? The Role of High-Risk Lenders](#structure-costly-mortgages) · [Kde domov můj? O nedostupnosti bydlení a problémech při výstavbě](#cz-kde-domov) · [What is Property? An Inquiry into the Principle of Right and of Government](#en-what-is-property) · [The Demographic Effects of Colonialism: Forced Labor and Mortality in Java, 1834–1879](#levies-java-mortality) · [Listina základních práv a svobod](#hist-charter-rights) · [The Effects of Rent Control Expansion on Tenants, Landlords, and Inequality: Evidence from San Francisco](#research-rent) · [Consumer-lending discrimination in the FinTech Era](#structure-mortgage-rates) · [Property rights for the poor: Effects of land titling](#research-land-titles) · [Hawaii v. Office of Hawaiian Affairs, 556 U.S. 163](#marx-hawaii-lands) · [Property Rights and Investment Incentives: Theory and Evidence from Ghana](#research-ghana) · [Z knihovničky utopického socialismu](#cz-nikodym-utopie) · [Public Law 103-150. Joint Resolution to acknowledge the 100th anniversary of the January 17, 1893 overthrow of the Kingdom of Hawaii, and to offer an apology to Native Hawaiians on behalf of the United States for the overthrow of the Kingdom of Hawaii](#marx-hawaii-apology) · [Anarchokapitalismus — Zbraně](#ethics-urza-arms)
 
 **[Isn’t eviction an act of aggression?](http://localhost:3000/#note/nap)**  Není vystěhování projevem agrese?
 
@@ -104,7 +104,7 @@ Vycházeli jsme z otázek v sekci Brain. K textům o svobodě a trhu jsme hledal
 
 **[Why call taxes theft when society makes earnings possible?](http://localhost:3000/#note/taxation)**  Proč říkat daním krádež, když nám společnost umožňuje vydělávat?
 
-[Tax Farming Redux: Experimental Evidence on Performance Pay for Tax Collectors](#emp-collector-pay) · [The State Capacity Ceiling on Tax Rates: Evidence from Randomized Tax Abatements in the DRC](#emp-congo-tax-rates) · [Daň z příjmů právnických osob — Obecné informace](#cz-fs-dan-firem) · [The Law](#en-the-law) · [On the Duty of Civil Disobedience](#hist-thoreau-tax) · [Social Statics (1851)](#hist-spencer-exit) · [Convention concerning Forced or Compulsory Labour (No. 29)](#levies-ilo-labor) · [A History of the Direct Taxation of the African People of Kenya, 1895–1973](#levies-kenya-hut) · [Coping with the Contradictions: The Development of the Colonial State in Kenya, 1895–1914](#levies-kenya-tax) · [The Participation Dividend of Taxation: How Citizens in Congo Engage More with the State When it Tries to Tax Them](#emp-tax-participation) · [Kdo platí největší daně?](#cz-havlicek-dane) · [Komunismus](#cz-havlicek-komunismus) · [No Treason](#en-no-treason) · [Paving Streets for the Poor: Experimental Analysis of Infrastructure Effects](#tenure-street-paving) · [Financing the African Colonial State: The Revenue Imperative and Forced Labor](#levies-corvee) · [Anatomie Státu](#cz-rothbard-anatomie) · [Anatomy of the State](#en-anatomy) · [Ekonomie státních zásahů](#cz-rothbard-zasahy) · [Man, Economy, and State with Power and Market](#en-man-economy) · [Power and Market: Government and the Economy](#en-power-market) · [Rothbard A to Z](#en-rothbard-az) · [Local Elites as State Capacity: How City Chiefs Use Local Information to Increase Tax Compliance in the Democratic Republic of the Congo](#emp-congo-local-chiefs) · [‘Evading the Tax Collector’: Native Responses to the Head Tax in Colonial Njombe, Tanzania, 1920–1960](#levies-njombe-tax) · [Listina základních práv a svobod](#hist-charter-rights) · [The Permanent Effects of Transportation Revolutions in Poor Countries: Evidence from Africa](#tenure-african-railways) · [The Accumulation of Capital, Chapter 30: International Loans](#levies-luxemburg-loans) · [Holodomor of 1932–33 in Ukraine: Documents and Materials](#soviet-ukraine-documents) · [The Origins of State Capacity: Property Rights, Taxation, and Politics](#emp-legal-fiscal-capacity) · [The Tax in Kind (The Significance of the New Policy and Its Conditions)](#soviet-tax-in-kind)
+[Tax Farming Redux: Experimental Evidence on Performance Pay for Tax Collectors](#emp-collector-pay) · [The State Capacity Ceiling on Tax Rates: Evidence from Randomized Tax Abatements in the DRC](#emp-congo-tax-rates) · [Does access to improved grain storage technology increase farmers' welfare? Experimental evidence from maize farming in Ethiopia](#extraction-maize-bags) · [Daň z příjmů právnických osob — Obecné informace](#cz-fs-dan-firem) · [The Law](#en-the-law) · [On the Duty of Civil Disobedience](#hist-thoreau-tax) · [Social Statics (1851)](#hist-spencer-exit) · [Food price seasonality in Africa: Measurement and extent](#extraction-price-seasons) · [Convention concerning Forced or Compulsory Labour (No. 29)](#levies-ilo-labor) · [A History of the Direct Taxation of the African People of Kenya, 1895–1973](#levies-kenya-hut) · [Coping with the Contradictions: The Development of the Colonial State in Kenya, 1895–1914](#levies-kenya-tax) · [The Participation Dividend of Taxation: How Citizens in Congo Engage More with the State When it Tries to Tax Them](#emp-tax-participation) · [Kdo platí největší daně?](#cz-havlicek-dane) · [Komunismus](#cz-havlicek-komunismus) · [No Treason](#en-no-treason) · [Paving Streets for the Poor: Experimental Analysis of Infrastructure Effects](#tenure-street-paving) · [Financing the African Colonial State: The Revenue Imperative and Forced Labor](#levies-corvee) · [Anatomie Státu](#cz-rothbard-anatomie) · [Anatomy of the State](#en-anatomy) · [Ekonomie státních zásahů](#cz-rothbard-zasahy) · [Man, Economy, and State with Power and Market](#en-man-economy) · [Power and Market: Government and the Economy](#en-power-market) · [Rothbard A to Z](#en-rothbard-az) · [Regional 1932–1933 Famine Losses: A Comparative Analysis of Ukraine and Russia](#transitions-regional-losses) · [Local Elites as State Capacity: How City Chiefs Use Local Information to Increase Tax Compliance in the Democratic Republic of the Congo](#emp-congo-local-chiefs) · [‘Evading the Tax Collector’: Native Responses to the Head Tax in Colonial Njombe, Tanzania, 1920–1960](#levies-njombe-tax) · [Listina základních práv a svobod](#hist-charter-rights) · [The Permanent Effects of Transportation Revolutions in Poor Countries: Evidence from Africa](#tenure-african-railways) · [The Accumulation of Capital, Chapter 30: International Loans](#levies-luxemburg-loans) · [Holodomor of 1932–33 in Ukraine: Documents and Materials](#soviet-ukraine-documents) · [The Origins of State Capacity: Property Rights, Taxation, and Politics](#emp-legal-fiscal-capacity) · [The Tax in Kind (The Significance of the New Policy and Its Conditions)](#soviet-tax-in-kind)
 
 **[Do I concede capitalism just by debating you?](http://localhost:3000/#note/argumentation)**  Uznávám kapitalismus už tím, že s vámi debatuji?
 
@@ -112,7 +112,7 @@ Vycházeli jsme z otázek v sekci Brain. K textům o svobodě a trhu jsme hledal
 
 **[Could the rich just pay to hurt people?](http://localhost:3000/#note/restitution)**  Mohli by bohatí ubližovat druhým, pokud by za to zaplatili?
 
-[The Story of Burnt Njal: From the Icelandic of the Njals Saga](#hist-njal-arbitration) · [Criminalizing Poverty: The Consequences of Court Fees in a Randomized Experiment](#ethics-court-fees) · [Protocol Additional to the Geneva Conventions of 12 August 1949, and relating to the Protection of Victims of International Armed Conflicts (Protocol I)](#rights-protocol-one) · [Village land politics and the legacy of ujamaa](#state-greco) · [Capitalism and Slavery](#empire-williams) · [The Deterrent Effects of Prison: Evidence from a Natural Experiment](#ethics-italian-clemency) · [The Law](#en-the-law) · [How to Promote Order and Property Rights under Weak Rule of Law? An Experiment in Changing Dispute Resolution Behavior through Community Education](#emp-liberia-mediation) · [The Arusha Declaration](#state-arusha) · [Operation Vijiji and its Aftermath: Land Nationalisation, Villagisation and Disputes in Mbulu District, North-Western Tanzania, 1961–2006](#regimes-mbulu) · [Freedom and Unfreedom in Rural Development: Julius Nyerere, Ujamaa Vijijini, and Villagization](#state-schneider) · [The Market for Liberty](#en-market-liberty) · [Law, Property Rights, and Air Pollution](#en-air-pollution) · [Právo, vlastnická práva a znečištění ovzduší](#cz-rothbard-ovzdusi) · [The Ethics of Liberty](#en-ethics-liberty) · [The Interesting Narrative of the Life of Olaudah Equiano, or Gustavus Vassa, the African](#empire-equiano) · [The Laws of Lawlessness](#emp-border-restitution) · [Militants, Mothers, and the National Family: Ujamaa, Gender, and Rural Development in Postcolonial Tanzania](#state-lal) · [Mediace](#ethics-czech-mediation) · [Property rights for the poor: Effects of land titling](#research-land-titles) · [Slavery and the British Industrial Revolution](#empire-slavery-wealth) · [Hawaii v. Office of Hawaiian Affairs, 556 U.S. 163](#marx-hawaii-lands) · [Property Rights and Investment Incentives: Theory and Evidence from Ghana](#research-ghana) · [Public Law 103-150. Joint Resolution to acknowledge the 100th anniversary of the January 17, 1893 overthrow of the Kingdom of Hawaii, and to offer an apology to Native Hawaiians on behalf of the United States for the overthrow of the Kingdom of Hawaii](#marx-hawaii-apology)
+[The Story of Burnt Njal: From the Icelandic of the Njals Saga](#hist-njal-arbitration) · [Criminalizing Poverty: The Consequences of Court Fees in a Randomized Experiment](#ethics-court-fees) · [Protocol Additional to the Geneva Conventions of 12 August 1949, and relating to the Protection of Victims of International Armed Conflicts (Protocol I)](#rights-protocol-one) · [Village land politics and the legacy of ujamaa](#state-greco) · [Capitalism and Slavery](#empire-williams) · [The Deterrent Effects of Prison: Evidence from a Natural Experiment](#ethics-italian-clemency) · [The Law](#en-the-law) · [How to Promote Order and Property Rights under Weak Rule of Law? An Experiment in Changing Dispute Resolution Behavior through Community Education](#emp-liberia-mediation) · [The Arusha Declaration](#state-arusha) · [Operation Vijiji and its Aftermath: Land Nationalisation, Villagisation and Disputes in Mbulu District, North-Western Tanzania, 1961–2006](#regimes-mbulu) · [Freedom and Unfreedom in Rural Development: Julius Nyerere, Ujamaa Vijijini, and Villagization](#state-schneider) · [The Market for Liberty](#en-market-liberty) · [Law, Property Rights, and Air Pollution](#en-air-pollution) · [Právo, vlastnická práva a znečištění ovzduší](#cz-rothbard-ovzdusi) · [The Ethics of Liberty](#en-ethics-liberty) · [The Interesting Narrative of the Life of Olaudah Equiano, or Gustavus Vassa, the African](#empire-equiano) · [The Laws of Lawlessness](#emp-border-restitution) · [Militants, Mothers, and the National Family: Ujamaa, Gender, and Rural Development in Postcolonial Tanzania](#state-lal) · [Mediace](#ethics-czech-mediation) · [Free and Unfree Labour in the Colonial Andes in the Sixteenth and Seventeenth Centuries](#extraction-andean-migration) · [Dynamics of Continuity and Change: Shifts in Labour Relations in the Potosí Mines (1680–1812)](#extraction-potosi-ledger) · [Property rights for the poor: Effects of land titling](#research-land-titles) · [Slavery and the British Industrial Revolution](#empire-slavery-wealth) · [Hawaii v. Office of Hawaiian Affairs, 556 U.S. 163](#marx-hawaii-lands) · [Property Rights and Investment Incentives: Theory and Evidence from Ghana](#research-ghana) · [Public Law 103-150. Joint Resolution to acknowledge the 100th anniversary of the January 17, 1893 overthrow of the Kingdom of Hawaii, and to offer an apology to Native Hawaiians on behalf of the United States for the overthrow of the Kingdom of Hawaii](#marx-hawaii-apology) · [Necessity Is the Mother of Invention: Input Supplies and Directed Technical Change](#extraction-cotton-patents) · [Temporary Shocks and Persistent Effects in Urban Economies: Evidence from British Cities after the U.S. Civil War](#extraction-cotton-towns)
 
 **[Why describe my body as property?](http://localhost:3000/#note/self-ownership)**  Proč o svém těle mluvit jako o majetku?
 
@@ -120,7 +120,7 @@ Vycházeli jsme z otázek v sekci Brain. K textům o svobodě a trhu jsme hledal
 
 **[Why can’t we own things together?](http://localhost:3000/#note/commons)**  Proč bychom nemohli věci vlastnit společně?
 
-[Catch shares slow the race to fish](#markets-season-length) · [Tribe or Nation? Nation Building and Public Goods in Kenya versus Tanzania](#regimes-meatu) · [Village land politics and the legacy of ujamaa](#state-greco) · [Nařízení Evropského parlamentu a Rady (EU) č. 1380/2013 ze dne 11. prosince 2013 o společné rybářské politice, o změně nařízení Rady (ES) č. 1954/2003 a (ES) č. 1224/2009 a o zrušení nařízení Rady (ES) č. 2371/2002 a (ES) č. 639/2004 a rozhodnutí Rady 2004/585/ES](#markets-fishing-rights) · [Enclosures, Common Rights, and Women: The Proletarianization of Families in the Late Eighteenth and Early Nineteenth Centuries](#marx-household-rights) · [The Arusha Declaration](#state-arusha) · [Operation Vijiji and its Aftermath: Land Nationalisation, Villagisation and Disputes in Mbulu District, North-Western Tanzania, 1961–2006](#regimes-mbulu) · [Freedom and Unfreedom in Rural Development: Julius Nyerere, Ujamaa Vijijini, and Villagization](#state-schneider) · [Ekonomie a životní prostředí: Nepřátelé, či spojenci?](#cz-camrova-prostredi) · [Mutual Aid: A Factor of Evolution](#hist-kropotkin-mutual-aid) · [The Conquest of Bread](#en-conquest-bread) · [Militants, Mothers, and the National Family: Ujamaa, Gender, and Rural Development in Postcolonial Tanzania](#state-lal) · [Tržní přístup k ochraně životního prostředí](#cz-urbanova-priroda) · [Ecological indicators display reduced variation in North American catch share fisheries](#markets-stock-indicators)
+[Catch shares slow the race to fish](#markets-season-length) · [Tribe or Nation? Nation Building and Public Goods in Kenya versus Tanzania](#regimes-meatu) · [Village land politics and the legacy of ujamaa](#state-greco) · [Nařízení Evropského parlamentu a Rady (EU) č. 1380/2013 ze dne 11. prosince 2013 o společné rybářské politice, o změně nařízení Rady (ES) č. 1954/2003 a (ES) č. 1224/2009 a o zrušení nařízení Rady (ES) č. 2371/2002 a (ES) č. 639/2004 a rozhodnutí Rady 2004/585/ES](#markets-fishing-rights) · [Enclosures, Common Rights, and Women: The Proletarianization of Families in the Late Eighteenth and Early Nineteenth Centuries](#marx-household-rights) · [The Arusha Declaration](#state-arusha) · [Operation Vijiji and its Aftermath: Land Nationalisation, Villagisation and Disputes in Mbulu District, North-Western Tanzania, 1961–2006](#regimes-mbulu) · [Determinants and Consequences of Land Sales Market Participation: Panel Evidence from India](#extraction-rainfall-sales) · [Freedom and Unfreedom in Rural Development: Julius Nyerere, Ujamaa Vijijini, and Villagization](#state-schneider) · [Ekonomie a životní prostředí: Nepřátelé, či spojenci?](#cz-camrova-prostredi) · [Getting Institutions “Right” for Whom? Credit Constraints and the Impact of Property Rights on the Quantity and Composition of Investment](#extraction-farm-investment) · [Mutual Aid: A Factor of Evolution](#hist-kropotkin-mutual-aid) · [The Conquest of Bread](#en-conquest-bread) · [Militants, Mothers, and the National Family: Ujamaa, Gender, and Rural Development in Postcolonial Tanzania](#state-lal) · [Tržní přístup k ochraně životního prostředí](#cz-urbanova-priroda) · [Ecological indicators display reduced variation in North American catch share fisheries](#markets-stock-indicators)
 
 **[What stops a monopoly from raising prices forever?](http://localhost:3000/#note/monopoly)**  Co brání monopolu zvyšovat ceny donekonečna?
 
@@ -128,7 +128,7 @@ Vycházeli jsme z otázek v sekci Brain. K textům o svobodě a trhu jsme hledal
 
 **[What bargaining power would workers have?](http://localhost:3000/#note/workers)**  Jakou vyjednávací sílu by měli zaměstnanci?
 
-[Effects of Union Certification on Workplace-Safety Enforcement: Regression-Discontinuity Evidence](#labor-union-safety) · [Od mateřství k nezaměstnanosti: Postavení žen s malými dětmi na trhu práce](#incidence-returns) · [(Un)intended effects of parental leave policies: Evidence from the Czech Republic](#incidence-leave) · [Career Breaks after Childbirth: The Impact of Family Leave Reforms in the Czech Republic](#incidence-breaks) · [Is longer maternal care always beneficial? The impact of a 4-year paid parental leave](#incidence-ages) · [The Abolition of Immigration Restrictions and the Performance of Firms and Workers: Evidence from Switzerland](#labor-swiss-border) · [State Capitalism and Dictatorship](#state-pannekoek) · [Does Extending Unemployment Benefits Improve Job Quality?](#bargaining-austria-next-job) · [Fairness and Frictions: The Impact of Unequal Raises on Quit Behavior](#labor-peer-pay) · [Dopady reformy rodičovských příspěvků v roce 2008 na pracovní zařazení matek](#incidence-speed) · [Ekonomická aktivita cizinců](#cz-csu-prace-cizincu) · [Government Old-Age Support and Labor Supply: Evidence from the Old Age Assistance Program](#labor-old-age-assistance) · [Capital Tax Reform and the Real Economy: The Effects of the 2003 Dividend Tax Cut](#labor-dividend-reform) · [The Impact of the Mariel Boatlift on the Miami Labor Market](#research-mariel) · [Vývoj genderové mzdové nerovnosti v České republice za posledních 20 let](#cz-bilkova-mzdy) · [Is There Monopsony in the Labor Market? Evidence from a Natural Experiment](#labor-va-nurses) · [The Lure of Authority: Motivation and Incentive Effects of Power](#ethics-authority-game) · [Excerpt from the Basic Law on Management of State Economic Enterprises and Higher Economic Associations by the Workers’ Collective](#soviet-factory-law) · [Constitution of the Socialist Federal Republic of Yugoslavia](#soviet-yugoslav-constitution) · [Socialism: Utopian and Scientific](#state-utopian) · [The Structure of Proletarian Unfreedom](#allocation-collective) · [The Wage Impact of the Marielitos: A Reappraisal](#research-mariel-revisited) · [Time and Work in Eighteenth-Century London](#hunger-voth) · [How Can Scandinavians Tax So Much?](#state-nordic) · [Unions and Inequality over the Twentieth Century: New Evidence from Survey Data](#labor-union-inequality) · [Generating Skilled Self-Employment in Developing Countries: Experimental Evidence from Uganda](#allocation-uganda) · [The Long-Term Impacts of Grants on Poverty: Nine-Year Evidence from Uganda’s Youth Opportunities Program](#allocation-uganda-followup) · [Distributional Consequences of Fiscal Adjustments: What Do the Data Say?](#cuts-adjustments) · [The distributional effect of tax and benefit reforms to be introduced between June 2010 and April 2014: a revised assessment](#cuts-british-deciles) · [Behavior of Participatory Firms in Yugoslavia: Lessons for Transforming Economies](#soviet-participatory-firms) · [The Effect of Unemployment Benefits and Nonemployment Durations on Wages](#bargaining-germany-next-job) · [Workers Manage Factories in Yugoslavia](#soviet-tito-address) · [Kapitál. Kritika politické ekonomie. Díl první. Výrobní proces kapitálu](#marx-czech-volume-one) · [Capital, Volume I — The Buying and Selling of Labour-Power](#care-labor-power) · [Capital, Volume I, Chapter 23. Simple Reproduction](#incidence-reproduction) · [Capital: A Critique of Political Economy, Volume One](#en-capital-volume-one) · [Improving health and economic security by reducing work schedule uncertainty](#welfare-seattle-shift-notice) · [The Yugoslav Firm: Theory and Reality. Investment Decision-Making in the Yugoslav Self-Managed Enterprise](#soviet-tyson-banks) · [The Distributional Effects of Fiscal Consolidation](#cuts-wage-shares) · [The Revolution Betrayed](#state-trotsky) · [How Does Fiscal Consolidation Impact on Income Inequality?](#cuts-income-distribution) · [Work, Justice, and Collective Capital Institutions: Revisiting Rudolf Meidner and the Case for Wage-Earner Funds](#state-meidner) · [Immigration Restrictions as Active Labor Market Policy: Evidence from the Mexican Bracero Exclusion](#labor-bracero) · [Political Aspects of Full Employment](#cuts-kalecki) · [How Redistribution Hurts Productivity in a Socialist Economy (Yugoslavia)](#soviet-slovenian-firms) · [XIV.8.1 Kolektivní smlouva](#cz-kolektivni-smlouva) · [Contradictions of Capital and Care](#cuts-fraser-care) · [Allocation under Dictatorship: Research in Stalin’s Archives](#state-allocation) · [An Analysis of Wage-Earner Funds in Sweden: Distinguishing Myth from Reality](#state-whyman) · [What is Property? An Inquiry into the Principle of Right and of Government](#en-what-is-property) · [From Marxist Venture to Venture Capitalists: The Swedish Wage-Earner Funds and the Market Turn, 1983–1994](#state-westerberg) · [Anarchokapitalismus — Práce](#cz-urza-prace) · [Constitution (Fundamental Law) of the Union of Soviet Socialist Republics](#state-foundations) · [The direct incidence of corporate income tax on wages](#labor-europe-tax-bargain) · [Theft under Stalin: a property rights analysis](#state-gorlizki)
+[Effects of Union Certification on Workplace-Safety Enforcement: Regression-Discontinuity Evidence](#labor-union-safety) · [Od mateřství k nezaměstnanosti: Postavení žen s malými dětmi na trhu práce](#incidence-returns) · [(Un)intended effects of parental leave policies: Evidence from the Czech Republic](#incidence-leave) · [Career Breaks after Childbirth: The Impact of Family Leave Reforms in the Czech Republic](#incidence-breaks) · [Is longer maternal care always beneficial? The impact of a 4-year paid parental leave](#incidence-ages) · [The Abolition of Immigration Restrictions and the Performance of Firms and Workers: Evidence from Switzerland](#labor-swiss-border) · [Worker takeovers: a comparative analysis of employee buyouts, other worker-managed firms, and conventional firms in Uruguay](#institutions-recovered-firms) · [State Capitalism and Dictatorship](#state-pannekoek) · [Does Extending Unemployment Benefits Improve Job Quality?](#bargaining-austria-next-job) · [Fairness and Frictions: The Impact of Unequal Raises on Quit Behavior](#labor-peer-pay) · [Dopady reformy rodičovských příspěvků v roce 2008 na pracovní zařazení matek](#incidence-speed) · [Multi-stakeholder Governance in Cooperative Organizations: Toward a New Framework for Research?](#transitions-quebec) · [Ekonomická aktivita cizinců](#cz-csu-prace-cizincu) · [Government Old-Age Support and Labor Supply: Evidence from the Old Age Assistance Program](#labor-old-age-assistance) · [Capital Tax Reform and the Real Economy: The Effects of the 2003 Dividend Tax Cut](#labor-dividend-reform) · [The Impact of the Mariel Boatlift on the Miami Labor Market](#research-mariel) · [Vývoj genderové mzdové nerovnosti v České republice za posledních 20 let](#cz-bilkova-mzdy) · [Is There Monopsony in the Labor Market? Evidence from a Natural Experiment](#labor-va-nurses) · [The Lure of Authority: Motivation and Incentive Effects of Power](#ethics-authority-game) · [Excerpt from the Basic Law on Management of State Economic Enterprises and Higher Economic Associations by the Workers’ Collective](#soviet-factory-law) · [Constitution of the Socialist Federal Republic of Yugoslavia](#soviet-yugoslav-constitution) · [Socialism: Utopian and Scientific](#state-utopian) · [The Structure of Proletarian Unfreedom](#allocation-collective) · [The Wage Impact of the Marielitos: A Reappraisal](#research-mariel-revisited) · [Time and Work in Eighteenth-Century London](#hunger-voth) · [How Can Scandinavians Tax So Much?](#state-nordic) · [Unions and Inequality over the Twentieth Century: New Evidence from Survey Data](#labor-union-inequality) · [Generating Skilled Self-Employment in Developing Countries: Experimental Evidence from Uganda](#allocation-uganda) · [The Long-Term Impacts of Grants on Poverty: Nine-Year Evidence from Uganda’s Youth Opportunities Program](#allocation-uganda-followup) · [Distributional Consequences of Fiscal Adjustments: What Do the Data Say?](#cuts-adjustments) · [The distributional effect of tax and benefit reforms to be introduced between June 2010 and April 2014: a revised assessment](#cuts-british-deciles) · [Behavior of Participatory Firms in Yugoslavia: Lessons for Transforming Economies](#soviet-participatory-firms) · [The Effect of Unemployment Benefits and Nonemployment Durations on Wages](#bargaining-germany-next-job) · [Wages, Employment, and Capital in Capitalist and Worker-Owned Firms](#institutions-job-stability) · [Workers Manage Factories in Yugoslavia](#soviet-tito-address) · [Kapitál. Kritika politické ekonomie. Díl první. Výrobní proces kapitálu](#marx-czech-volume-one) · [Capital, Volume I — The Buying and Selling of Labour-Power](#care-labor-power) · [Capital, Volume I, Chapter 23. Simple Reproduction](#incidence-reproduction) · [Capital: A Critique of Political Economy, Volume One](#en-capital-volume-one) · [Improving health and economic security by reducing work schedule uncertainty](#welfare-seattle-shift-notice) · [The Yugoslav Firm: Theory and Reality. Investment Decision-Making in the Yugoslav Self-Managed Enterprise](#soviet-tyson-banks) · [The Distributional Effects of Fiscal Consolidation](#cuts-wage-shares) · [The Revolution Betrayed](#state-trotsky) · [How Does Fiscal Consolidation Impact on Income Inequality?](#cuts-income-distribution) · [Returns to Shareholder Activism: Evidence from a Clinical Study of the Hermes UK Focus Fund](#institutions-private-engagement) · [Work, Justice, and Collective Capital Institutions: Revisiting Rudolf Meidner and the Case for Wage-Earner Funds](#state-meidner) · [Immigration Restrictions as Active Labor Market Policy: Evidence from the Mexican Bracero Exclusion](#labor-bracero) · [How Does Job-Protected Maternity Leave Affect Mothers' Employment?](#livelihoods-canadian-return) · [Political Aspects of Full Employment](#cuts-kalecki) · [How Redistribution Hurts Productivity in a Socialist Economy (Yugoslavia)](#soviet-slovenian-firms) · [XIV.8.1 Kolektivní smlouva](#cz-kolektivni-smlouva) · [Contradictions of Capital and Care](#cuts-fraser-care) · [Allocation under Dictatorship: Research in Stalin’s Archives](#state-allocation) · [An Analysis of Wage-Earner Funds in Sweden: Distinguishing Myth from Reality](#state-whyman) · [What is Property? An Inquiry into the Principle of Right and of Government](#en-what-is-property) · [Parental Leave and Mothers' Careers: The Relative Importance of Job Protection and Cash Benefits](#livelihoods-austrian-leave) · [From Marxist Venture to Venture Capitalists: The Swedish Wage-Earner Funds and the Market Turn, 1983–1994](#state-westerberg) · [Efficiency in Employee-Owned Enterprises: An Econometric Case Study of Mondragon](#transitions-eroski) · [Coercive Contract Enforcement: Law and the Labor Market in Nineteenth Century Industrial Britain](#extraction-british-breach) · [“The Spawn of Slavery”? Race, State Capacity, and the Development of Carceral Institutions in the Postbellum South](#extraction-georgia-capacity) · [Voting Power and Shareholder Activism: A Study of Swedish Shareholder Meetings](#institutions-swedish-votes) · [Anarchokapitalismus — Práce](#cz-urza-prace) · [Constitution (Fundamental Law) of the Union of Soviet Socialist Republics](#state-foundations) · [The direct incidence of corporate income tax on wages](#labor-europe-tax-bargain) · [Theft under Stalin: a property rights analysis](#state-gorlizki)
 
 **[Why should owners keep the profit?](http://localhost:3000/#note/profits)**  Proč by si zisk měli nechat vlastníci?
 
@@ -136,7 +136,7 @@ Vycházeli jsme z otázek v sekci Brain. K textům o svobodě a trhu jsme hledal
 
 **[Why tolerate inherited inequality?](http://localhost:3000/#note/inequality)**  Proč tolerovat nerovnost, která se dědí?
 
-[Intergenerational Wealth Mobility and the Role of Inheritance: Evidence from Multiple Generations](#allocation-malmo) · [Does Extending Unemployment Benefits Improve Job Quality?](#bargaining-austria-next-job) · [Fairness and Frictions: The Impact of Unequal Raises on Quit Behavior](#labor-peer-pay) · [Household Balance Sheets, Consumption, and the Economic Slump](#mortgages-balance-sheets) · [The Capital Order: How Economists Invented Austerity and Paved the Way to Fascism](#cuts-capital-order) · [City-wide effects of new housing supply: Evidence from moving chains](#research-helsinki-chains) · [Peněžní reforma](#hist-currency-reform-1953) · [The Rise and Decline of General Laws of Capitalism](#history-laws) · [Exporting and Firm Performance: Evidence from a Randomized Experiment](#empire-rug-exporters) · [Vývoj genderové mzdové nerovnosti v České republice za posledních 20 let](#cz-bilkova-mzdy) · [The Influence of Pinochet on the Chilean Miracle](#chile-synthetic) · [The Privatization Origins of Political Corporations: Evidence from the Pinochet Regime](#chile-connected-buyers) · [Inequality Among World Citizens: 1820–1992](#empire-world-inequality) · [How Can Scandinavians Tax So Much?](#state-nordic) · [Unions and Inequality over the Twentieth Century: New Evidence from Survey Data](#labor-union-inequality) · [Pessimism Perpetuated: Real Wages and the Standard of Living in Britain during and after the Industrial Revolution](#hunger-feinstein) · [Vnímání příjmových nerovností a preference ohledně rozdělení příjmů v České republice](#cz-petrusek-nerovnosti) · [Distributional Consequences of Fiscal Adjustments: What Do the Data Say?](#cuts-adjustments) · [The distributional effect of tax and benefit reforms to be introduced between June 2010 and April 2014: a revised assessment](#cuts-british-deciles) · [Unequal exchange of labour in the world economy](#empire-labor-balance) · [The Distributional Effects of Fiscal Consolidation](#cuts-wage-shares) · [Vývoj cen a dostupnosti potravin v Česku 2010–2025](#cz-ceny-potravin) · [How Does Fiscal Consolidation Impact on Income Inequality?](#cuts-income-distribution) · [Matematický model Giniho koeficientu a zhodnocení redistribuční funkce daňového systému České republiky](#cz-gencev-gini) · [Tax-Exempt Lobbying: Corporate Philanthropy as a Tool for Political Influence](#bargaining-corporate-grants) · [Work, Justice, and Collective Capital Institutions: Revisiting Rudolf Meidner and the Case for Wage-Earner Funds](#state-meidner) · [Top Wealth in America: New Estimates Under Heterogeneous Returns](#history-top) · [Political Aspects of Full Employment](#cuts-kalecki) · [Slow real wage growth during the Industrial Revolution: productivity paradox or pro-rich growth?](#hunger-crafts) · [The Union Effect on Wages in Chile: A Two-Stage Approach Using Panel Data](#mobilization-union-premium) · [Why Is It So Difficult to Reform Collective Labour Law? Associational Power and Policy Continuity in Chile in Comparative Perspective](#mobilization-labor-law) · [An Analysis of Wage-Earner Funds in Sweden: Distinguishing Myth from Reality](#state-whyman) · [The Economic Development of Latin America and Its Principal Problems](#empire-prebisch) · [The Effects of Rent Control Expansion on Tenants, Landlords, and Inequality: Evidence from San Francisco](#research-rent) · [From Marxist Venture to Venture Capitalists: The Swedish Wage-Earner Funds and the Market Turn, 1983–1994](#state-westerberg) · [Poor Little Rich Kids? The Role of Nature versus Nurture in Wealth and Other Economic Outcomes and Behaviours](#allocation-adoption) · [The Matthew effect in science funding](#study-dutch-grants) · [Putting Distribution Back at the Center of Economics: Reflections on Capital in the Twenty-First Century](#history-piketty) · [Capital Is Back: Wealth-Income Ratios in Rich Countries 1700–2010](#history-wealth)
+[Intergenerational Wealth Mobility and the Role of Inheritance: Evidence from Multiple Generations](#allocation-malmo) · [Multinationals and Anti-sweatshop Activism](#livelihoods-indonesian-campaigns) · [Does Extending Unemployment Benefits Improve Job Quality?](#bargaining-austria-next-job) · [Fairness and Frictions: The Impact of Unequal Raises on Quit Behavior](#labor-peer-pay) · [Household Balance Sheets, Consumption, and the Economic Slump](#mortgages-balance-sheets) · [The Capital Order: How Economists Invented Austerity and Paved the Way to Fascism](#cuts-capital-order) · [City-wide effects of new housing supply: Evidence from moving chains](#research-helsinki-chains) · [Peněžní reforma](#hist-currency-reform-1953) · [The Rise and Decline of General Laws of Capitalism](#history-laws) · [Exporting and Firm Performance: Evidence from a Randomized Experiment](#empire-rug-exporters) · [Vývoj genderové mzdové nerovnosti v České republice za posledních 20 let](#cz-bilkova-mzdy) · [The Influence of Pinochet on the Chilean Miracle](#chile-synthetic) · [The Privatization Origins of Political Corporations: Evidence from the Pinochet Regime](#chile-connected-buyers) · [Inequality Among World Citizens: 1820–1992](#empire-world-inequality) · [How Can Scandinavians Tax So Much?](#state-nordic) · [Unions and Inequality over the Twentieth Century: New Evidence from Survey Data](#labor-union-inequality) · [Pessimism Perpetuated: Real Wages and the Standard of Living in Britain during and after the Industrial Revolution](#hunger-feinstein) · [The Impact of Supply Constraints on House Prices in England](#livelihoods-building-earnings) · [Vnímání příjmových nerovností a preference ohledně rozdělení příjmů v České republice](#cz-petrusek-nerovnosti) · [Distributional Consequences of Fiscal Adjustments: What Do the Data Say?](#cuts-adjustments) · [The distributional effect of tax and benefit reforms to be introduced between June 2010 and April 2014: a revised assessment](#cuts-british-deciles) · [Unequal exchange of labour in the world economy](#empire-labor-balance) · [The Distributional Effects of Fiscal Consolidation](#cuts-wage-shares) · [Vývoj cen a dostupnosti potravin v Česku 2010–2025](#cz-ceny-potravin) · [How Does Fiscal Consolidation Impact on Income Inequality?](#cuts-income-distribution) · [Returns to Shareholder Activism: Evidence from a Clinical Study of the Hermes UK Focus Fund](#institutions-private-engagement) · [Matematický model Giniho koeficientu a zhodnocení redistribuční funkce daňového systému České republiky](#cz-gencev-gini) · [Tax-Exempt Lobbying: Corporate Philanthropy as a Tool for Political Influence](#bargaining-corporate-grants) · [Work, Justice, and Collective Capital Institutions: Revisiting Rudolf Meidner and the Case for Wage-Earner Funds](#state-meidner) · [Top Wealth in America: New Estimates Under Heterogeneous Returns](#history-top) · [How Does Job-Protected Maternity Leave Affect Mothers' Employment?](#livelihoods-canadian-return) · [Political Aspects of Full Employment](#cuts-kalecki) · [Slow real wage growth during the Industrial Revolution: productivity paradox or pro-rich growth?](#hunger-crafts) · [The Union Effect on Wages in Chile: A Two-Stage Approach Using Panel Data](#mobilization-union-premium) · [Why Is It So Difficult to Reform Collective Labour Law? Associational Power and Policy Continuity in Chile in Comparative Perspective](#mobilization-labor-law) · [An Analysis of Wage-Earner Funds in Sweden: Distinguishing Myth from Reality](#state-whyman) · [Parental Leave and Mothers' Careers: The Relative Importance of Job Protection and Cash Benefits](#livelihoods-austrian-leave) · [The Economic Development of Latin America and Its Principal Problems](#empire-prebisch) · [The Effects of Rent Control Expansion on Tenants, Landlords, and Inequality: Evidence from San Francisco](#research-rent) · [From Marxist Venture to Venture Capitalists: The Swedish Wage-Earner Funds and the Market Turn, 1983–1994](#state-westerberg) · [Poor Little Rich Kids? The Role of Nature versus Nurture in Wealth and Other Economic Outcomes and Behaviours](#allocation-adoption) · [The Making of the Modern Metropolis: Evidence from London](#livelihoods-london-rail) · [The Matthew effect in science funding](#study-dutch-grants) · [Putting Distribution Back at the Center of Economics: Reflections on Capital in the Twenty-First Century](#history-piketty) · [Capital Is Back: Wealth-Income Ratios in Rich Countries 1700–2010](#history-wealth) · [Voting Power and Shareholder Activism: A Study of Swedish Shareholder Meetings](#institutions-swedish-votes)
 
 **[Why would anyone pay if everyone benefits?](http://localhost:3000/#note/public-goods)**  Proč by někdo platil za něco, z čeho mají užitek všichni?
 
@@ -144,7 +144,7 @@ Vycházeli jsme z otázek v sekci Brain. K textům o svobodě a trhu jsme hledal
 
 **[Who stops a factory from poisoning my water?](http://localhost:3000/#note/pollution)**  Kdo zabrání továrně, aby mi otrávila vodu?
 
-[Drivers of declining CO2 emissions in 18 developed economies](#hunger-emissions-drivers) · [The Condition of the Working Class in England — The Great Towns](#hunger-engels) · [Climate Change 2022: Mitigation of Climate Change — Summary for Policymakers](#hunger-ipcc-mitigation) · [Is green growth happening? An empirical analysis of achieved versus Paris-compliant CO2–GDP decoupling in high-income countries](#hunger-carbon-budgets) · [Capital, Volume I — Machinery and Modern Industry](#hunger-marx-soil) · [Ekonomie a životní prostředí: Nepřátelé, či spojenci?](#cz-camrova-prostredi) · [Law, Property Rights, and Air Pollution](#en-air-pollution) · [Právo, vlastnická práva a znečištění ovzduší](#cz-rothbard-ovzdusi) · [Paris Agreement](#hunger-paris-agreement) · [Urbanization and mortality in Britain, c. 1800–50](#hunger-davenport) · [Tržní přístup k ochraně životního prostředí](#cz-urbanova-priroda)
+[Drivers of declining CO2 emissions in 18 developed economies](#hunger-emissions-drivers) · [The Condition of the Working Class in England — The Great Towns](#hunger-engels) · [Climate Change 2022: Mitigation of Climate Change — Summary for Policymakers](#hunger-ipcc-mitigation) · [Is green growth happening? An empirical analysis of achieved versus Paris-compliant CO2–GDP decoupling in high-income countries](#hunger-carbon-budgets) · [Carbon Taxes and CO2 Emissions: Sweden as a Case Study](#institutions-swedish-fuel) · [Capital, Volume I — Machinery and Modern Industry](#hunger-marx-soil) · [Ekonomie a životní prostředí: Nepřátelé, či spojenci?](#cz-camrova-prostredi) · [Law, Property Rights, and Air Pollution](#en-air-pollution) · [Právo, vlastnická práva a znečištění ovzduší](#cz-rothbard-ovzdusi) · [Paris Agreement](#hunger-paris-agreement) · [Urbanization and mortality in Britain, c. 1800–50](#hunger-davenport) · [Tržní přístup k ochraně životního prostředí](#cz-urbanova-priroda) · [Luxury-focused carbon taxation improves fairness of climate policy](#institutions-luxury-emissions)
 
 **[Who defends everyone without a state?](http://localhost:3000/#note/defense)**  Kdo nás všechny ubrání bez státu?
 
@@ -176,11 +176,11 @@ Vycházeli jsme z otázek v sekci Brain. K textům o svobodě a trhu jsme hledal
 
 **[What stops a security firm from becoming a warlord?](http://localhost:3000/#note/warlords)**  Co zabrání bezpečnostní agentuře, aby se chopila moci silou?
 
-[Somalia after state collapse: Chaos or improvement?](#research-somalia) · [Anarchie](#cz-rieger-anarchie) · [The Market for Liberty](#en-market-liberty) · [An-arrgh-chy: The Law and Economics of Pirate Organization](#emp-pirate-governance) · [Trading with Bandits](#emp-trade-with-raiders) · [The end of red rubber: a reassessment](#empire-red-rubber) · [Chaos Theory: Two Essays on Market Anarchy](#en-chaos-theory) · [Libertarian Anarchism: Responses to Ten Objections](#en-long-objections) · [Correspondence and Report from His Majesty’s Consul at Boma Respecting the Administration of the Independent State of the Congo](#empire-casement) · [Concessions, Violence, and Indirect Rule: Evidence from the Congo Free State](#empire-concession-borders) · [General Act of the Berlin Conference on West Africa](#empire-berlin) · [Leviathan](#en-leviathan)
+[Somalia after state collapse: Chaos or improvement?](#research-somalia) · [Resource Cursed or Policy Cursed? US Regulation of Conflict Minerals and Violence in the Congo](#extraction-mineral-sourcing) · [Anarchie](#cz-rieger-anarchie) · [Unpolicing the Urban Poor: Consequences of Third-Party Policing for Inner-City Women](#livelihoods-emergency-tenancies) · [The effects of legal representation on tenant outcomes in housing court: Evidence from New York City’s Universal Access program](#livelihoods-tenant-lawyers) · [The Market for Liberty](#en-market-liberty) · [This Mine Is Mine! How Minerals Fuel Conflicts in Africa](#extraction-minerals-conflict) · [An-arrgh-chy: The Law and Economics of Pirate Organization](#emp-pirate-governance) · [Trading with Bandits](#emp-trade-with-raiders) · [The end of red rubber: a reassessment](#empire-red-rubber) · [Chaos Theory: Two Essays on Market Anarchy](#en-chaos-theory) · [Libertarian Anarchism: Responses to Ten Objections](#en-long-objections) · [Correspondence and Report from His Majesty’s Consul at Boma Respecting the Administration of the Independent State of the Congo](#empire-casement) · [Concessions, Violence, and Indirect Rule: Evidence from the Congo Free State](#empire-concession-borders) · [General Act of the Berlin Conference on West Africa](#empire-berlin) · [Leviathan](#en-leviathan)
 
 **[Would competing protection agencies recreate the state?](http://localhost:3000/#note/protection-cartel)**  Nevytvořily by si konkurenční bezpečnostní agentury zase stát?
 
-[Právo a obrana jako zboží na trhu](#cz-sima-pravo) · [Land Reform, the Market for Protection, and the Origins of the Sicilian Mafia: Theory and Evidence](#research-mafia) · [Governmental Order in Early Medieval Iceland](#hist-iceland-affiliation) · [Anatomy of the State](#en-anatomy) · [An-arrgh-chy: The Law and Economics of Pirate Organization](#emp-pirate-governance) · [Libertarian Anarchism: Responses to Ten Objections](#en-long-objections) · [Libertariánský anarchismus: Odpověd na deset námitek](#cz-long-namitky) · [Correspondence and Report from His Majesty’s Consul at Boma Respecting the Administration of the Independent State of the Congo](#empire-casement) · [Concessions, Violence, and Indirect Rule: Evidence from the Congo Free State](#empire-concession-borders) · [General Act of the Berlin Conference on West Africa](#empire-berlin) · [Leviathan](#en-leviathan)
+[Právo a obrana jako zboží na trhu](#cz-sima-pravo) · [Land Reform, the Market for Protection, and the Origins of the Sicilian Mafia: Theory and Evidence](#research-mafia) · [Resource Cursed or Policy Cursed? US Regulation of Conflict Minerals and Violence in the Congo](#extraction-mineral-sourcing) · [Governmental Order in Early Medieval Iceland](#hist-iceland-affiliation) · [Unpolicing the Urban Poor: Consequences of Third-Party Policing for Inner-City Women](#livelihoods-emergency-tenancies) · [The effects of legal representation on tenant outcomes in housing court: Evidence from New York City’s Universal Access program](#livelihoods-tenant-lawyers) · [Anatomy of the State](#en-anatomy) · [This Mine Is Mine! How Minerals Fuel Conflicts in Africa](#extraction-minerals-conflict) · [An-arrgh-chy: The Law and Economics of Pirate Organization](#emp-pirate-governance) · [Libertarian Anarchism: Responses to Ten Objections](#en-long-objections) · [Libertariánský anarchismus: Odpověd na deset námitek](#cz-long-namitky) · [Correspondence and Report from His Majesty’s Consul at Boma Respecting the Administration of the Independent State of the Congo](#empire-casement) · [Concessions, Violence, and Indirect Rule: Evidence from the Congo Free State](#empire-concession-borders) · [General Act of the Berlin Conference on West Africa](#empire-berlin) · [Leviathan](#en-leviathan)
 
 **[Can a wealthy client tilt a hearing without bribing anyone?](http://localhost:3000/#note/rich-clients)**  Může bohatý klient zvrátit spor ve svůj prospěch i bez úplatku?
 
@@ -208,11 +208,11 @@ Vycházeli jsme z otázek v sekci Brain. K textům o svobodě a trhu jsme hledal
 
 **[Can the first owners close off an entire coast?](http://localhost:3000/#note/exclusion)**  Mohou první vlastníci uzavřít celé pobřeží?
 
-[Instead of a Book, by a Man Too Busy to Write One: A Fragmentary Exposition of Philosophical Anarchism](#en-instead-of-a-book) · [Large-Scale Institutional Changes: Land Demarcation in the British Empire](#marx-colonial-surveys) · [Enclosures, Common Rights, and Women: The Proletarianization of Families in the Late Eighteenth and Early Nineteenth Centuries](#marx-household-rights) · [Second Treatise of Government](#hist-locke-labour) · [Effectiveness and supply effects of high-coverage rent control policies](#rent-catalonia) · [Kapitál. Kritika politické ekonomie. Díl první. Výrobní proces kapitálu](#marx-czech-volume-one) · [The Effects of Rent Control Expansion on Tenants, Landlords, and Inequality: Evidence from San Francisco](#research-rent) · [Hawaii v. Office of Hawaiian Affairs, 556 U.S. 163](#marx-hawaii-lands) · [Shelley v. Kraemer](#doc-shelley) · [Public Law 103-150. Joint Resolution to acknowledge the 100th anniversary of the January 17, 1893 overthrow of the Kingdom of Hawaii, and to offer an apology to Native Hawaiians on behalf of the United States for the overthrow of the Kingdom of Hawaii](#marx-hawaii-apology) · [The rise and effects of homeowners associations](#study-hoa-premium)
+[Instead of a Book, by a Man Too Busy to Write One: A Fragmentary Exposition of Philosophical Anarchism](#en-instead-of-a-book) · [Large-Scale Institutional Changes: Land Demarcation in the British Empire](#marx-colonial-surveys) · [Enclosures, Common Rights, and Women: The Proletarianization of Families in the Late Eighteenth and Early Nineteenth Centuries](#marx-household-rights) · [Second Treatise of Government](#hist-locke-labour) · [Effectiveness and supply effects of high-coverage rent control policies](#rent-catalonia) · [Kapitál. Kritika politické ekonomie. Díl první. Výrobní proces kapitálu](#marx-czech-volume-one) · [Determinants and Consequences of Land Sales Market Participation: Panel Evidence from India](#extraction-rainfall-sales) · [Getting Institutions “Right” for Whom? Credit Constraints and the Impact of Property Rights on the Quantity and Composition of Investment](#extraction-farm-investment) · [The Effects of Rent Control Expansion on Tenants, Landlords, and Inequality: Evidence from San Francisco](#research-rent) · [Hawaii v. Office of Hawaiian Affairs, 556 U.S. 163](#marx-hawaii-lands) · [Shelley v. Kraemer](#doc-shelley) · [Public Law 103-150. Joint Resolution to acknowledge the 100th anniversary of the January 17, 1893 overthrow of the Kingdom of Hawaii, and to offer an apology to Native Hawaiians on behalf of the United States for the overthrow of the Kingdom of Hawaii](#marx-hawaii-apology) · [The rise and effects of homeowners associations](#study-hoa-premium)
 
 **[Can I freely accept a job if refusal means hunger?](http://localhost:3000/#note/work-or-starve)**  Mohu práci přijmout svobodně, když mi při odmítnutí hrozí hlad?
 
-[The Causes of Ukrainian Famine Mortality, 1932–33](#soviet-ukrainian-mortality) · [Usnesení Evropského parlamentu ze dne 15. prosince 2022 o 90. výročí hladomoru na Ukrajině: uznání masového zabíjení hladem za genocidu (2022/3001(RSP))](#soviet-recognition) · [Dějiny Těšínska/Josef II. (1780—1790)](#hist-tesinsko-serfdom) · [Children and Gender Inequality: Evidence from Denmark](#care-denmark) · [A History of the Direct Taxation of the African People of Kenya, 1895–1973](#levies-kenya-hut) · [Enclosures, Common Rights, and Women: The Proletarianization of Families in the Late Eighteenth and Early Nineteenth Centuries](#marx-household-rights) · [Coping with the Contradictions: The Development of the Colonial State in Kenya, 1895–1914](#levies-kenya-tax) · [The Political Economy of Famine: The Ukrainian Famine of 1933](#soviet-naumenko-famine) · [‘Evading the Tax Collector’: Native Responses to the Head Tax in Colonial Njombe, Tanzania, 1920–1960](#levies-njombe-tax) · [Libertarian Feminism: Can This Marriage Be Saved?](#care-libertarian-feminism) · [Holodomor of 1932–33 in Ukraine: Documents and Materials](#soviet-ukraine-documents) · [Wages Against Housework](#care-federici) · [Gender Differences in the Consequences of Divorce: A Study of Multiple Outcomes](#bargaining-west-germany-separation) · [Letter from Vlas Chubar to Molotov and Stalin on agricultural affairs in the Ukrainian SSR](#soviet-chubar-letter)
+[The Causes of Ukrainian Famine Mortality, 1932–33](#soviet-ukrainian-mortality) · [Does access to improved grain storage technology increase farmers' welfare? Experimental evidence from maize farming in Ethiopia](#extraction-maize-bags) · [Usnesení Evropského parlamentu ze dne 15. prosince 2022 o 90. výročí hladomoru na Ukrajině: uznání masového zabíjení hladem za genocidu (2022/3001(RSP))](#soviet-recognition) · [Dějiny Těšínska/Josef II. (1780—1790)](#hist-tesinsko-serfdom) · [Children and Gender Inequality: Evidence from Denmark](#care-denmark) · [Food price seasonality in Africa: Measurement and extent](#extraction-price-seasons) · [A History of the Direct Taxation of the African People of Kenya, 1895–1973](#levies-kenya-hut) · [Enclosures, Common Rights, and Women: The Proletarianization of Families in the Late Eighteenth and Early Nineteenth Centuries](#marx-household-rights) · [Coping with the Contradictions: The Development of the Colonial State in Kenya, 1895–1914](#levies-kenya-tax) · [The Political Economy of Famine: The Ukrainian Famine of 1933](#soviet-naumenko-famine) · [Regional variations of 1932–34 famine losses in Ukraine](#transitions-rural-aid) · [‘Evading the Tax Collector’: Native Responses to the Head Tax in Colonial Njombe, Tanzania, 1920–1960](#levies-njombe-tax) · [Libertarian Feminism: Can This Marriage Be Saved?](#care-libertarian-feminism) · [Holodomor of 1932–33 in Ukraine: Documents and Materials](#soviet-ukraine-documents) · [Wages Against Housework](#care-federici) · [Gender Differences in the Consequences of Divorce: A Study of Multiple Outcomes](#bargaining-west-germany-separation) · [Letter from Vlas Chubar to Molotov and Stalin on agricultural affairs in the Ukrainian SSR](#soviet-chubar-letter)
 
 **[Can a parent have a legal duty to feed a child?](http://localhost:3000/#note/neglect)**  Může mít rodič právní povinnost živit své dítě?
 
@@ -256,7 +256,7 @@ Vycházeli jsme z otázek v sekci Brain. K textům o svobodě a trhu jsme hledal
 
 **[Can a run destroy a solvent bank?](http://localhost:3000/#note/bank-runs)**  Může hromadný výběr vkladů položit i solventní banku?
 
-[Misreporting of second liens in portfolio mortgages and privately securitized mortgages](#structure-second-liens) · [An Inquiry Into the Nature and Causes of the Wealth of Nations (Cannan ed.), vol. 1](#hist-smith-scottish-banks) · [Explaining the Demand for Free Bank Notes](#hist-banknote-discounts) · [Household Balance Sheets, Consumption, and the Economic Slump](#mortgages-balance-sheets) · [Sovereign Debt Relief and Its Aftermath](#incidence-relief) · [The Commission’s intervention in the Greek financial crisis](#incidence-audit) · [The Financial Crisis Inquiry Report](#mortgages-inquiry) · [Inaugural Address](#slump-inauguration) · [Monetary Intervention Mitigated Banking Panics during the Great Depression: Quasi-Experimental Evidence from a Federal Reserve District Border, 1929–1933](#slump-mississippi) · [Bankovnictví částečných rezerv pohledem práva a ekonomie](#cz-havel-rezervy) · [John Law a jeho Systém: 1716–1720](#cz-havel-law) · [The Greek Debt Restructuring: An Autopsy](#incidence-autopsy) · [The Greek Debt Restructuring: An Autopsy, Working Paper 13-8](#incidence-terms) · [Money, Bank Credit, and Economic Cycles](#en-bank-credit) · [Peníze, banky a hospodářské krize](#cz-soto-krize) · [Kapitál, III. díl, kapitola 30. Peněžní kapitál a skutečný kapitál. I](#cycles-credit-cs) · [Capital, Volume III, Chapter 30. Money-Capital and Real Capital. I](#cycles-credit) · [A New Banking System: The Needful Capital for Rebuilding the Burnt District](#hist-spooner-mortgages) · [Avoiding Default: The Role of Credit in the Consumption Collapse of 1930](#cycles-olney) · [The Consumption Response to Predictable Changes in Discretionary Income: Evidence from the Repayment of Vehicle Loans](#cycles-repayment) · [Credit Booms Gone Bust: Monetary Policy, Leverage Cycles, and Financial Crises, 1870–2008](#research-credit-booms) · [America’s Great Depression](#en-great-depression) · [The Panic of 1819: Reactions and Policies](#en-panic-1819) · [The Great Mortgaging: Housing Finance, Crises, and Business Cycles](#research-mortgages) · [The Accumulation of Capital, Chapter 30: International Loans](#levies-luxemburg-loans) · [Financial Crises and Political Radicalization: How Failing Banks Paved Hitler's Path to Power](#regimes-bank-exposure) · [Asset Quality Misrepresentation by Financial Intermediaries: Evidence from the RMBS Market](#structure-mortgage-disclosures)
+[Misreporting of second liens in portfolio mortgages and privately securitized mortgages](#structure-second-liens) · [An Inquiry Into the Nature and Causes of the Wealth of Nations (Cannan ed.), vol. 1](#hist-smith-scottish-banks) · [Minimum wages and firm employment: Evidence from a minimum wage reduction in Greece](#institutions-greek-hires) · [Explaining the Demand for Free Bank Notes](#hist-banknote-discounts) · [Household Balance Sheets, Consumption, and the Economic Slump](#mortgages-balance-sheets) · [Sovereign Debt Relief and Its Aftermath](#incidence-relief) · [The Second Economic Adjustment Programme for Greece](#institutions-greek-programme) · [The Commission’s intervention in the Greek financial crisis](#incidence-audit) · [The Financial Crisis Inquiry Report](#mortgages-inquiry) · [Inaugural Address](#slump-inauguration) · [Monetary Intervention Mitigated Banking Panics during the Great Depression: Quasi-Experimental Evidence from a Federal Reserve District Border, 1929–1933](#slump-mississippi) · [Bankovnictví částečných rezerv pohledem práva a ekonomie](#cz-havel-rezervy) · [John Law a jeho Systém: 1716–1720](#cz-havel-law) · [The Greek Debt Restructuring: An Autopsy](#incidence-autopsy) · [The Greek Debt Restructuring: An Autopsy, Working Paper 13-8](#incidence-terms) · [Money, Bank Credit, and Economic Cycles](#en-bank-credit) · [Peníze, banky a hospodářské krize](#cz-soto-krize) · [Kapitál, III. díl, kapitola 30. Peněžní kapitál a skutečný kapitál. I](#cycles-credit-cs) · [Capital, Volume III, Chapter 30. Money-Capital and Real Capital. I](#cycles-credit) · [A New Banking System: The Needful Capital for Rebuilding the Burnt District](#hist-spooner-mortgages) · [Avoiding Default: The Role of Credit in the Consumption Collapse of 1930](#cycles-olney) · [The Consumption Response to Predictable Changes in Discretionary Income: Evidence from the Repayment of Vehicle Loans](#cycles-repayment) · [Credit Booms Gone Bust: Monetary Policy, Leverage Cycles, and Financial Crises, 1870–2008](#research-credit-booms) · [America’s Great Depression](#en-great-depression) · [The Panic of 1819: Reactions and Policies](#en-panic-1819) · [The Great Mortgaging: Housing Finance, Crises, and Business Cycles](#research-mortgages) · [The Accumulation of Capital, Chapter 30: International Loans](#levies-luxemburg-loans) · [Financial Crises and Political Radicalization: How Failing Banks Paved Hitler's Path to Power](#regimes-bank-exposure) · [International Negotiations and Domestic Politics: The Case of IMF Labor Market Conditionality](#institutions-labour-conditions) · [Asset Quality Misrepresentation by Financial Intermediaries: Evidence from the RMBS Market](#structure-mortgage-disclosures)
 
 **[Does deposit insurance reward reckless banks?](http://localhost:3000/#note/deposit-insurance)**  Odměňuje pojištění vkladů banky za nezodpovědné chování?
 
@@ -280,7 +280,7 @@ Vycházeli jsme z otázek v sekci Brain. K textům o svobodě a trhu jsme hledal
 
 **[Do speculators make shortages worse?](http://localhost:3000/#note/speculation)**  Prohlubují spekulanti nedostatek zboží?
 
-[Starvation and Exchange Entitlements: A General Approach and Its Application to the Great Bengal Famine](#hunger-bengal-sen) · [On the Behaviour of Commodity Prices](#econ-commodity-storage) · [Nařízení Evropského parlamentu a Rady (EU) č. 1308/2013 ze dne 17. prosince 2013, kterým se stanoví společná organizace trhů se zemědělskými produkty a zrušují nařízení Rady (EHS) č. 922/72, (EHS) č. 234/79, (ES) č. 1037/2001 a (ES) č. 1234/2007](#markets-grain-reserves) · [India (Food Situation)](#hunger-bengal-debate) · [Competition and Entry in Agricultural Markets: Experimental Evidence from Kenya](#markets-trader-entry) · [Sell Low and Buy High: Arbitrage and Local Price Effects in Kenyan Markets](#markets-harvest-loans) · [The causes of famine: A refutation of Professor Sen’s theory](#hunger-bengal-rice) · [Ambiguity aversion and household portfolio choice puzzles: Empirical evidence](#study-ambiguity-portfolios) · [Drought and Famine in India, 1870–2016](#hunger-bengal-soil) · [Defending the Undefendable: The Pimp, Prostitute, Scab, Slumlord, Libeler, Moneylender, and Other Scapegoats in the Rogue’s Gallery of American Society](#en-defending-undefendable) · [Upzoning Chicago: Impacts of a Zoning Reform on Property Values and Housing Construction](#research-chicago-upzoning)
+[Fed by Famine: The Hindu Mahasabha’s politics of religion, caste, and relief in response to the Great Bengal Famine, 1943–1944](#transitions-private-relief) · [Starvation and Exchange Entitlements: A General Approach and Its Application to the Great Bengal Famine](#hunger-bengal-sen) · [On the Behaviour of Commodity Prices](#econ-commodity-storage) · [Nařízení Evropského parlamentu a Rady (EU) č. 1308/2013 ze dne 17. prosince 2013, kterým se stanoví společná organizace trhů se zemědělskými produkty a zrušují nařízení Rady (EHS) č. 922/72, (EHS) č. 234/79, (ES) č. 1037/2001 a (ES) č. 1234/2007](#markets-grain-reserves) · [India (Food Situation)](#hunger-bengal-debate) · [Competition and Entry in Agricultural Markets: Experimental Evidence from Kenya](#markets-trader-entry) · [Sell Low and Buy High: Arbitrage and Local Price Effects in Kenyan Markets](#markets-harvest-loans) · [The causes of famine: A refutation of Professor Sen’s theory](#hunger-bengal-rice) · [Ambiguity aversion and household portfolio choice puzzles: Empirical evidence](#study-ambiguity-portfolios) · [Drought and Famine in India, 1870–2016](#hunger-bengal-soil) · [Defending the Undefendable: The Pimp, Prostitute, Scab, Slumlord, Libeler, Moneylender, and Other Scapegoats in the Rogue’s Gallery of American Society](#en-defending-undefendable) · [Upzoning Chicago: Impacts of a Zoning Reform on Property Values and Housing Construction](#research-chicago-upzoning)
 
 **[Does waiting explain all interest?](http://localhost:3000/#note/time-preference)**  Stačí k vysvětlení úroku samotné čekání?
 
@@ -288,7 +288,7 @@ Vycházeli jsme z otázek v sekci Brain. K textům o svobodě a trhu jsme hledal
 
 **[Do we owe the national debt to ourselves?](http://localhost:3000/#note/public-debt)**  Dlužíme v případě státního dluhu sami sobě?
 
-[On the Number and Size of Nations](#exit-scale) · [The output effect of fiscal consolidation plans](#cuts-plans) · [Sovereign Debt Relief and Its Aftermath](#incidence-relief) · [Peněžní reforma](#hist-currency-reform-1953) · [Rašínova měnová reforma](#hist-rasin-currency) · [The Commission’s intervention in the Greek financial crisis](#incidence-audit) · [Stimulace hospodářství z pohledu rakouské školy](#cz-kindlova-stimulace) · [Politická ekonomie monarchie, demokracie a myšlenka přirozeného řádu](#cz-hoppe-monarchie) · [The Political Economy of Monarchy and Democracy, and the Idea of a Natural Order](#en-hoppe-monarchy) · [Budget 2010](#cuts-uk-budget) · [The Greek Debt Restructuring: An Autopsy](#incidence-autopsy) · [The Greek Debt Restructuring: An Autopsy, Working Paper 13-8](#incidence-terms) · [The Accumulation of Capital, Chapter 30: International Loans](#levies-luxemburg-loans)
+[On the Number and Size of Nations](#exit-scale) · [The output effect of fiscal consolidation plans](#cuts-plans) · [Minimum wages and firm employment: Evidence from a minimum wage reduction in Greece](#institutions-greek-hires) · [Sovereign Debt Relief and Its Aftermath](#incidence-relief) · [Peněžní reforma](#hist-currency-reform-1953) · [Rašínova měnová reforma](#hist-rasin-currency) · [The Second Economic Adjustment Programme for Greece](#institutions-greek-programme) · [The Commission’s intervention in the Greek financial crisis](#incidence-audit) · [Stimulace hospodářství z pohledu rakouské školy](#cz-kindlova-stimulace) · [Politická ekonomie monarchie, demokracie a myšlenka přirozeného řádu](#cz-hoppe-monarchie) · [The Political Economy of Monarchy and Democracy, and the Idea of a Natural Order](#en-hoppe-monarchy) · [Budget 2010](#cuts-uk-budget) · [The Greek Debt Restructuring: An Autopsy](#incidence-autopsy) · [The Greek Debt Restructuring: An Autopsy, Working Paper 13-8](#incidence-terms) · [The Accumulation of Capital, Chapter 30: International Loans](#levies-luxemburg-loans) · [International Negotiations and Domestic Politics: The Case of IMF Labor Market Conditionality](#institutions-labour-conditions)
 
 **[Can public spending end a recession?](http://localhost:3000/#note/stimulus)**  Mohou veřejné výdaje ukončit recesi?
 
@@ -296,15 +296,15 @@ Vycházeli jsme z otázek v sekci Brain. K textům o svobodě a trhu jsme hledal
 
 **[Does a higher minimum wage cost jobs?](http://localhost:3000/#note/minimum-wage)**  Připraví vyšší minimální mzda lidi o práci?
 
-[The Effect of Minimum Wages on Low-Wage Jobs](#econ-low-wage-jobs) · [Kontroverze konceptu minimální mzdy, aplikace na Českou republiku](#cz-chytilova-minimalni-mzda) · [Minimum Wage Employment Effects and Labour Market Concentration](#econ-retail-concentration) · [Anarchokapitalismus — Práce](#cz-urza-prace)
+[Minimum Wage Shocks, Employment Flows, and Labor Market Frictions](#livelihoods-worker-flows) · [The Effect of Minimum Wages on Low-Wage Jobs](#econ-low-wage-jobs) · [Kontroverze konceptu minimální mzdy, aplikace na Českou republiku](#cz-chytilova-minimalni-mzda) · [Minimum Wage Employment Effects and Labour Market Concentration](#econ-retail-concentration) · [Location, Search Costs and Youth Unemployment: Experimental Evidence from Transport Subsidies](#livelihoods-search-fares) · [Anarchokapitalismus — Práce](#cz-urza-prace)
 
 **[Can an employer profit from keeping a job vacant?](http://localhost:3000/#note/monopsony)**  Může zaměstnavatel vydělat na tom, že nechá pracovní místo neobsazené?
 
-[Fairness and Frictions: The Impact of Unequal Raises on Quit Behavior](#labor-peer-pay) · [Is There Monopsony in the Labor Market? Evidence from a Natural Experiment](#labor-va-nurses) · [Minimum Wage Employment Effects and Labour Market Concentration](#econ-retail-concentration) · [Wages and the Value of Nonemployment](#welfare-austria-fallback-wages) · [Anarchokapitalismus — Práce](#cz-urza-prace)
+[Fairness and Frictions: The Impact of Unequal Raises on Quit Behavior](#labor-peer-pay) · [Minimum Wage Shocks, Employment Flows, and Labor Market Frictions](#livelihoods-worker-flows) · [Is There Monopsony in the Labor Market? Evidence from a Natural Experiment](#labor-va-nurses) · [Minimum Wage Employment Effects and Labour Market Concentration](#econ-retail-concentration) · [Location, Search Costs and Youth Unemployment: Experimental Evidence from Transport Subsidies](#livelihoods-search-fares) · [Wages and the Value of Nonemployment](#welfare-austria-fallback-wages) · [Anarchokapitalismus — Práce](#cz-urza-prace)
 
 **[Do unions raise wages by excluding other workers?](http://localhost:3000/#note/unions)**  Zvyšují odbory mzdy tím, že jiným brání získat práci?
 
-[Effects of Union Certification on Workplace-Safety Enforcement: Regression-Discontinuity Evidence](#labor-union-safety) · [The Capital Order: How Economists Invented Austerity and Paved the Way to Fascism](#cuts-capital-order) · [Solidarity and Sexuality: Lesbians and Gays Support the Miners 1984–5](#bargaining-dulais-solidarity) · [Unions and Inequality over the Twentieth Century: New Evidence from Survey Data](#labor-union-inequality) · [Capital: A Critique of Political Economy, Volume One](#en-capital-volume-one) · [The Distributional Effects of Fiscal Consolidation](#cuts-wage-shares) · [Political Aspects of Full Employment](#cuts-kalecki) · [XIV.8.1 Kolektivní smlouva](#cz-kolektivni-smlouva) · [The Union Effect on Wages in Chile: A Two-Stage Approach Using Panel Data](#mobilization-union-premium) · [Why Is It So Difficult to Reform Collective Labour Law? Associational Power and Policy Continuity in Chile in Comparative Perspective](#mobilization-labor-law) · [Mutual Aid: A Factor of Evolution](#hist-kropotkin-mutual-aid) · [Defending the Undefendable: The Pimp, Prostitute, Scab, Slumlord, Libeler, Moneylender, and Other Scapegoats in the Rogue’s Gallery of American Society](#en-defending-undefendable) · [The direct incidence of corporate income tax on wages](#labor-europe-tax-bargain)
+[Effects of Union Certification on Workplace-Safety Enforcement: Regression-Discontinuity Evidence](#labor-union-safety) · [Minimum Wage Shocks, Employment Flows, and Labor Market Frictions](#livelihoods-worker-flows) · [The Capital Order: How Economists Invented Austerity and Paved the Way to Fascism](#cuts-capital-order) · [Solidarity and Sexuality: Lesbians and Gays Support the Miners 1984–5](#bargaining-dulais-solidarity) · [Unions and Inequality over the Twentieth Century: New Evidence from Survey Data](#labor-union-inequality) · [Capital: A Critique of Political Economy, Volume One](#en-capital-volume-one) · [The Distributional Effects of Fiscal Consolidation](#cuts-wage-shares) · [Political Aspects of Full Employment](#cuts-kalecki) · [XIV.8.1 Kolektivní smlouva](#cz-kolektivni-smlouva) · [The Union Effect on Wages in Chile: A Two-Stage Approach Using Panel Data](#mobilization-union-premium) · [Why Is It So Difficult to Reform Collective Labour Law? Associational Power and Policy Continuity in Chile in Comparative Perspective](#mobilization-labor-law) · [Mutual Aid: A Factor of Evolution](#hist-kropotkin-mutual-aid) · [Defending the Undefendable: The Pimp, Prostitute, Scab, Slumlord, Libeler, Moneylender, and Other Scapegoats in the Rogue’s Gallery of American Society](#en-defending-undefendable) · [The direct incidence of corporate income tax on wages](#labor-europe-tax-bargain)
 
 **[Who pays for a tariff on imports?](http://localhost:3000/#note/tariffs)**  Kdo zaplatí dovozní clo?
 
@@ -316,7 +316,7 @@ Vycházeli jsme z otázek v sekci Brain. K textům o svobodě a trhu jsme hledal
 
 **[What if free trade ruins a whole town?](http://localhost:3000/#note/trade-shock)**  Co když volný obchod zruinuje celé město?
 
-[Exporting and Firm Performance: Evidence from a Randomized Experiment](#empire-rug-exporters) · [Deindustrialization in 18th and 19th century India: Mughal decline, climate shocks and British industrial ascent](#empire-india-supply) · [On the Principles of Political Economy, and Taxation](#en-ricardo-principles) · [Economic Sophisms](#en-economic-sophisms) · [Dominant Currency Paradigm](#markets-dominant-currency) · [Unequal exchange of labour in the world economy](#empire-labor-balance) · [Indian Cotton Duties](#empire-weavers) · [The British Rule in India](#empire-marx-india) · [Hind Swaraj or Indian Home Rule](#empire-gandhi-machinery) · [Obchodně-politické překážky vývozu zboží z Evropské unie do USA: význam liberalizace obchodních toků](#cz-bednar-obchod) · [Manufacturing Revolutions: Industrial Policy and Industrialization in South Korea](#markets-korea-industry) · [From Negotiation to Coercion: Textile Manufacturing in India in the Eighteenth Century](#tenure-bengal-buyers) · [Contracts, Hold-Up, and Exports: Textiles and Opium in Colonial India](#tenure-contract-holdup) · [The Economic Development of Latin America and Its Principal Problems](#empire-prebisch) · [Obchodem k bohatství: Příběh o svobodném obchodě a mýtech protekcionismu](#cz-roberts-obchod) · [Lancashire, India, and shifting competitive advantage in cotton textiles, 1700–1850: the neglected role of factor prices](#empire-lancashire)
+[Multinationals and Anti-sweatshop Activism](#livelihoods-indonesian-campaigns) · [Exporting and Firm Performance: Evidence from a Randomized Experiment](#empire-rug-exporters) · [Deindustrialization in 18th and 19th century India: Mughal decline, climate shocks and British industrial ascent](#empire-india-supply) · [On the Principles of Political Economy, and Taxation](#en-ricardo-principles) · [Economic Sophisms](#en-economic-sophisms) · [Dominant Currency Paradigm](#markets-dominant-currency) · [Unequal exchange of labour in the world economy](#empire-labor-balance) · [Indian Cotton Duties](#empire-weavers) · [The British Rule in India](#empire-marx-india) · [Multinational Enforcement of Labor Law: Experimental Evidence on Strengthening Occupational Safety and Health Committees](#livelihoods-supplier-safety) · [Hind Swaraj or Indian Home Rule](#empire-gandhi-machinery) · [Obchodně-politické překážky vývozu zboží z Evropské unie do USA: význam liberalizace obchodních toků](#cz-bednar-obchod) · [Manufacturing Revolutions: Industrial Policy and Industrialization in South Korea](#markets-korea-industry) · [From Negotiation to Coercion: Textile Manufacturing in India in the Eighteenth Century](#tenure-bengal-buyers) · [Contracts, Hold-Up, and Exports: Textiles and Opium in Colonial India](#tenure-contract-holdup) · [The Economic Development of Latin America and Its Principal Problems](#empire-prebisch) · [Obchodem k bohatství: Příběh o svobodném obchodě a mýtech protekcionismu](#cz-roberts-obchod) · [Lancashire, India, and shifting competitive advantage in cotton textiles, 1700–1850: the neglected role of factor prices](#empire-lancashire)
 
 **[Does foreign aid help households or their rulers?](http://localhost:3000/#note/foreign-aid)**  Pomáhá zahraniční pomoc domácnostem, nebo těm, kdo jim vládnou?
 
@@ -324,7 +324,7 @@ Vycházeli jsme z otázek v sekci Brain. K textům o svobodě a trhu jsme hledal
 
 **[Did the Industrial Revolution quickly make workers richer?](http://localhost:3000/#note/factory-wages)**  Zbohatli dělníci díky průmyslové revoluci rychle?
 
-[Exporting and Firm Performance: Evidence from a Randomized Experiment](#empire-rug-exporters) · [The Condition of the Working Class in England — The Great Towns](#hunger-engels) · [Time and Work in Eighteenth-Century London](#hunger-voth) · [Evidence on substitutability of adult and child labour](#bargaining-egypt-adult-labor) · [Pessimism Perpetuated: Real Wages and the Standard of Living in Britain during and after the Industrial Revolution](#hunger-feinstein) · [Unequal exchange of labour in the world economy](#empire-labor-balance) · [Capital: A Critique of Political Economy, Volume One](#en-capital-volume-one) · [Hind Swaraj or Indian Home Rule](#empire-gandhi-machinery) · [The Decline of Child Labor in the U.S. Fruit and Vegetable Canning Industry: Law or Economics?](#hunger-canneries) · [Slow real wage growth during the Industrial Revolution: productivity paradox or pro-rich growth?](#hunger-crafts) · [Perverse Consequences of Well Intentioned Regulation: Evidence from India’s Child Labor Ban](#bargaining-india-sibling-ban) · [The Economic Development of Latin America and Its Principal Problems](#empire-prebisch) · [Engels’ pause: Technical change, capital accumulation, and inequality in the British industrial revolution](#econ-engels-pause) · [Urbanization and mortality in Britain, c. 1800–50](#hunger-davenport) · [Lancashire, India, and shifting competitive advantage in cotton textiles, 1700–1850: the neglected role of factor prices](#empire-lancashire) · [Keating-Owen Child Labor Act (1916)](#hunger-keating-owen) · [Child labour and industrialization: Evidence from factory records and the 1851 British census](#hunger-cotton-census)
+[Multinationals and Anti-sweatshop Activism](#livelihoods-indonesian-campaigns) · [Exporting and Firm Performance: Evidence from a Randomized Experiment](#empire-rug-exporters) · [The Condition of the Working Class in England — The Great Towns](#hunger-engels) · [Time and Work in Eighteenth-Century London](#hunger-voth) · [Evidence on substitutability of adult and child labour](#bargaining-egypt-adult-labor) · [Pessimism Perpetuated: Real Wages and the Standard of Living in Britain during and after the Industrial Revolution](#hunger-feinstein) · [The Impact of Supply Constraints on House Prices in England](#livelihoods-building-earnings) · [Unequal exchange of labour in the world economy](#empire-labor-balance) · [Capital: A Critique of Political Economy, Volume One](#en-capital-volume-one) · [Multinational Enforcement of Labor Law: Experimental Evidence on Strengthening Occupational Safety and Health Committees](#livelihoods-supplier-safety) · [Hind Swaraj or Indian Home Rule](#empire-gandhi-machinery) · [The Decline of Child Labor in the U.S. Fruit and Vegetable Canning Industry: Law or Economics?](#hunger-canneries) · [Slow real wage growth during the Industrial Revolution: productivity paradox or pro-rich growth?](#hunger-crafts) · [Perverse Consequences of Well Intentioned Regulation: Evidence from India’s Child Labor Ban](#bargaining-india-sibling-ban) · [The Economic Development of Latin America and Its Principal Problems](#empire-prebisch) · [Engels’ pause: Technical change, capital accumulation, and inequality in the British industrial revolution](#econ-engels-pause) · [Urbanization and mortality in Britain, c. 1800–50](#hunger-davenport) · [The Making of the Modern Metropolis: Evidence from London](#livelihoods-london-rail) · [Lancashire, India, and shifting competitive advantage in cotton textiles, 1700–1850: the neglected role of factor prices](#empire-lancashire) · [Keating-Owen Child Labor Act (1916)](#hunger-keating-owen) · [Child labour and industrialization: Evidence from factory records and the 1851 British census](#hunger-cotton-census)
 
 **[Do machines create enough jobs for displaced workers?](http://localhost:3000/#note/automation)**  Vytvářejí stroje dost nových míst pro lidi, které připravily o práci?
 
@@ -340,7 +340,7 @@ Vycházeli jsme z otázek v sekci Brain. K textům o svobodě a trhu jsme hledal
 
 **[Does paying benefits keep people poor?](http://localhost:3000/#note/poverty)**  Udržují sociální dávky lidi v chudobě?
 
-[Communism and the Family](#care-kollontai) · [Local government funding and life expectancy in England: a longitudinal ecological study](#cuts-alexiou-longevity) · [Starvation and Exchange Entitlements: A General Approach and Its Application to the Great Bengal Famine](#hunger-bengal-sen) · [Child Benefit Bill](#care-castle) · [Local Effects of Large New Apartment Buildings in Low-Income Areas](#research-apartment-rents) · [Migration as disaster relief: Lessons from the Great Irish Famine](#hunger-migration) · [City-wide effects of new housing supply: Evidence from moving chains](#research-helsinki-chains) · [Starobní důchod](#cz-cssz-duchod) · [Příjmy a životní podmínky domácností - data za rok 2025](#cz-housing-burden) · [Government Old-Age Support and Labor Supply: Evidence from the Old Age Assistance Program](#labor-old-age-assistance) · [On Questions of Rural Policy](#reform-deng-farms) · [Criminalizing Poverty: The Consequences of Court Fees in a Randomized Experiment](#ethics-court-fees) · [Capitalism and extreme poverty: A global analysis of real wages, human height, and mortality since the long 16th century](#empire-historical-poverty) · [Inequality Among World Citizens: 1820–1992](#empire-world-inequality) · [Efficiency of Chinese Township and Village Enterprises and Property Rights in the 1990s: Case Study of Wuxi](#regimes-wuxi) · [Poor Relief (Ireland) Bill](#hunger-gregory) · [Food Exports from Ireland 1846-47](#hunger-shipping) · [Incentive contracting versus ownership reforms: evidence from China's township and village enterprises](#regimes-village-returns) · [How do we know the history of extreme poverty?](#empire-poverty-methods) · [Rural Reforms and Agricultural Growth in China](#reform-china-farms) · [Vývoj cen a dostupnosti potravin v Česku 2010–2025](#cz-ceny-potravin) · [State of Ireland](#hunger-irish-kitchens) · [WTO Accession and Performance of Chinese Manufacturing Firms](#reform-wto-china) · [China's (uneven) progress against poverty](#reform-china-poor) · [Universal Child Care, Maternal Labor Supply, and Family Well-Being](#care-quebec) · [Zákon o podpoře bydlení](#cz-housing-support) · [“Insufficient for the Support of a Family” - Wages on the Public Works During the Great Irish Famine](#hunger-public-works) · [The causes of famine: A refutation of Professor Sen’s theory](#hunger-bengal-rice) · [Why Ireland Starved and the Big Issues in Pre-Famine Irish Economic History](#tenure-irish-comparisons) · [Industrial Policy and Competition](#reform-china-rivalry) · [Market Externalities of Large Unemployment Insurance Extension Programs](#welfare-austria-applicant-queue) · [Property rights for the poor: Effects of land titling](#research-land-titles) · [The Developing World is Poorer than We Thought, But No Less Successful in the Fight Against Poverty](#empire-survey-poverty) · [Money for nothing? Universal child care and maternal employment](#care-norway-work) · [No Child Left Behind: Subsidized Child Care and Children's Long-Run Outcomes](#care-norway-children) · [Microcredit and adjustment to environmental shock: Evidence from the Great Famine in Ireland](#tenure-irish-loan-funds) · [June 2025 Update to Global Poverty Lines](#empire-poverty-lines)
+[Fed by Famine: The Hindu Mahasabha’s politics of religion, caste, and relief in response to the Great Bengal Famine, 1943–1944](#transitions-private-relief) · [Communism and the Family](#care-kollontai) · [Local government funding and life expectancy in England: a longitudinal ecological study](#cuts-alexiou-longevity) · [Starvation and Exchange Entitlements: A General Approach and Its Application to the Great Bengal Famine](#hunger-bengal-sen) · [The Value of Medicaid: Interpreting Results from the Oregon Health Insurance Experiment](#livelihoods-oregon-valuation) · [Child Benefit Bill](#care-castle) · [Local Effects of Large New Apartment Buildings in Low-Income Areas](#research-apartment-rents) · [Employment-Based Health Insurance and Job Mobility: Is there Evidence of Job-Lock?](#livelihoods-coverage-turnover) · [Migration as disaster relief: Lessons from the Great Irish Famine](#hunger-migration) · [City-wide effects of new housing supply: Evidence from moving chains](#research-helsinki-chains) · [Starobní důchod](#cz-cssz-duchod) · [Příjmy a životní podmínky domácností - data za rok 2025](#cz-housing-burden) · [Government Old-Age Support and Labor Supply: Evidence from the Old Age Assistance Program](#labor-old-age-assistance) · [On Questions of Rural Policy](#reform-deng-farms) · [Criminalizing Poverty: The Consequences of Court Fees in a Randomized Experiment](#ethics-court-fees) · [Capitalism and extreme poverty: A global analysis of real wages, human height, and mortality since the long 16th century](#empire-historical-poverty) · [Inequality Among World Citizens: 1820–1992](#empire-world-inequality) · [Public policy for the poor? A randomised assessment of the Mexican universal health insurance programme](#livelihoods-mexican-insurance) · [Efficiency of Chinese Township and Village Enterprises and Property Rights in the 1990s: Case Study of Wuxi](#regimes-wuxi) · [Poor Relief (Ireland) Bill](#hunger-gregory) · [Food Exports from Ireland 1846-47](#hunger-shipping) · [Incentive contracting versus ownership reforms: evidence from China's township and village enterprises](#regimes-village-returns) · [How do we know the history of extreme poverty?](#empire-poverty-methods) · [Rural Reforms and Agricultural Growth in China](#reform-china-farms) · [Vývoj cen a dostupnosti potravin v Česku 2010–2025](#cz-ceny-potravin) · [State of Ireland](#hunger-irish-kitchens) · [WTO Accession and Performance of Chinese Manufacturing Firms](#reform-wto-china) · [China's (uneven) progress against poverty](#reform-china-poor) · [Universal Child Care, Maternal Labor Supply, and Family Well-Being](#care-quebec) · [Zákon o podpoře bydlení](#cz-housing-support) · [“Insufficient for the Support of a Family” - Wages on the Public Works During the Great Irish Famine](#hunger-public-works) · [The causes of famine: A refutation of Professor Sen’s theory](#hunger-bengal-rice) · [Why Ireland Starved and the Big Issues in Pre-Famine Irish Economic History](#tenure-irish-comparisons) · [Industrial Policy and Competition](#reform-china-rivalry) · [Market Externalities of Large Unemployment Insurance Extension Programs](#welfare-austria-applicant-queue) · [The Value of Employer-Sponsored Child Care to Employees](#livelihoods-nursery-value) · [Property rights for the poor: Effects of land titling](#research-land-titles) · [Colonial Biopolitics and the Great Bengal Famine of 1943](#transitions-war-shops) · [The Developing World is Poorer than We Thought, But No Less Successful in the Fight Against Poverty](#empire-survey-poverty) · [Money for nothing? Universal child care and maternal employment](#care-norway-work) · [No Child Left Behind: Subsidized Child Care and Children's Long-Run Outcomes](#care-norway-children) · [Microcredit and adjustment to environmental shock: Evidence from the Great Famine in Ireland](#tenure-irish-loan-funds) · [June 2025 Update to Global Poverty Lines](#empire-poverty-lines)
 
 **[Is Social Security a Ponzi scheme?](http://localhost:3000/#note/social-security)**  Je americký důchodový systém Social Security Ponziho schéma?
 
@@ -364,11 +364,11 @@ Vycházeli jsme z otázek v sekci Brain. K textům o svobodě a trhu jsme hledal
 
 **[Will competition make discrimination disappear?](http://localhost:3000/#note/discrimination)**  Odstraní konkurence diskriminaci?
 
-[Od mateřství k nezaměstnanosti: Postavení žen s malými dětmi na trhu práce](#incidence-returns) · [(Un)intended effects of parental leave policies: Evidence from the Czech Republic](#incidence-leave) · [Career Breaks after Childbirth: The Impact of Family Leave Reforms in the Czech Republic](#incidence-breaks) · [Is longer maternal care always beneficial? The impact of a 4-year paid parental leave](#incidence-ages) · [Child Benefit Bill](#care-castle) · [Dopady reformy rodičovských příspěvků v roce 2008 na pracovní zařazení matek](#incidence-speed) · [Antidiskriminační zákon a jeho ekonomické a právní souvislosti z pohledu liberální ekonomie](#cz-brozova-diskriminace) · [The Effects of the 1930s HOLC “Redlining” Maps](#history-lines) · [Vývoj genderové mzdové nerovnosti v České republice za posledních 20 let](#cz-bilkova-mzdy) · [Underwriting Manual: Underwriting and Valuation Procedure Under Title II of the National Housing Act](#history-mortgages) · [Redlining](#history-redlining) · [The Origin of the Family, Private Property and the State — The Monogamous Family](#care-engels) · [Gender (in)equality in divorce in Switzerland: Lawyers’ formal-egalitarian vs. compensatory interpretations](#bargaining-swiss-pension-division) · [Children and Gender Inequality: Evidence from Denmark](#care-denmark) · [Capital, Volume I, Chapter 23. Simple Reproduction](#incidence-reproduction) · [A Vindication of the Rights of Woman With Strictures on Political and Moral Subjects](#hist-wollstonecraft-education) · [What Drives Racial and Ethnic Differences in High-Cost Mortgages? The Role of High-Risk Lenders](#structure-costly-mortgages) · [The HOLC Maps: How Race and Poverty Influenced Real Estate Professionals’ Evaluation of Lending Risk in the 1930s](#history-grading) · [Consumer-lending discrimination in the FinTech Era](#structure-mortgage-rates) · [Libertarian Feminism: Can This Marriage Be Saved?](#care-libertarian-feminism) · [Do Husbands and Wives Pool Their Resources? Evidence from the United Kingdom Child Benefit](#care-uk-pooling) · [Shelley v. Kraemer](#doc-shelley) · [Gender Differences in the Consequences of Divorce: A Study of Multiple Outcomes](#bargaining-west-germany-separation) · [Prohlášení nezávislosti československého národa jeho prozatímní vládou československou](#hist-washington-declaration)
+[Od mateřství k nezaměstnanosti: Postavení žen s malými dětmi na trhu práce](#incidence-returns) · [(Un)intended effects of parental leave policies: Evidence from the Czech Republic](#incidence-leave) · [Career Breaks after Childbirth: The Impact of Family Leave Reforms in the Czech Republic](#incidence-breaks) · [Is longer maternal care always beneficial? The impact of a 4-year paid parental leave](#incidence-ages) · [Child Benefit Bill](#care-castle) · [Dopady reformy rodičovských příspěvků v roce 2008 na pracovní zařazení matek](#incidence-speed) · [Antidiskriminační zákon a jeho ekonomické a právní souvislosti z pohledu liberální ekonomie](#cz-brozova-diskriminace) · [The Effects of the 1930s HOLC “Redlining” Maps](#history-lines) · [Vývoj genderové mzdové nerovnosti v České republice za posledních 20 let](#cz-bilkova-mzdy) · [Underwriting Manual: Underwriting and Valuation Procedure Under Title II of the National Housing Act](#history-mortgages) · [Redlining](#history-redlining) · [The Origin of the Family, Private Property and the State — The Monogamous Family](#care-engels) · [Gender (in)equality in divorce in Switzerland: Lawyers’ formal-egalitarian vs. compensatory interpretations](#bargaining-swiss-pension-division) · [Children and Gender Inequality: Evidence from Denmark](#care-denmark) · [Capital, Volume I, Chapter 23. Simple Reproduction](#incidence-reproduction) · [A Vindication of the Rights of Woman With Strictures on Political and Moral Subjects](#hist-wollstonecraft-education) · [How Does Job-Protected Maternity Leave Affect Mothers' Employment?](#livelihoods-canadian-return) · [What Drives Racial and Ethnic Differences in High-Cost Mortgages? The Role of High-Risk Lenders](#structure-costly-mortgages) · [The HOLC Maps: How Race and Poverty Influenced Real Estate Professionals’ Evaluation of Lending Risk in the 1930s](#history-grading) · [Parental Leave and Mothers' Careers: The Relative Importance of Job Protection and Cash Benefits](#livelihoods-austrian-leave) · [Consumer-lending discrimination in the FinTech Era](#structure-mortgage-rates) · [Libertarian Feminism: Can This Marriage Be Saved?](#care-libertarian-feminism) · [Do Husbands and Wives Pool Their Resources? Evidence from the United Kingdom Child Benefit](#care-uk-pooling) · [Shelley v. Kraemer](#doc-shelley) · [Gender Differences in the Consequences of Divorce: A Study of Multiple Outcomes](#bargaining-west-germany-separation) · [Prohlášení nezávislosti československého národa jeho prozatímní vládou československou](#hist-washington-declaration)
 
 **[What does a victim have the right to demand?](http://localhost:3000/#note/punishment)**  Co má oběť právo požadovat?
 
-[Criminalizing Poverty: The Consequences of Court Fees in a Randomized Experiment](#ethics-court-fees) · [Cooperation and Punishment in Public Goods Experiments](#research-cooperation) · [The Bill of Rights: A Transcription](#en-bill-of-rights) · [The Deterrent Effects of Prison: Evidence from a Natural Experiment](#ethics-italian-clemency) · [How to Promote Order and Property Rights under Weak Rule of Law? An Experiment in Changing Dispute Resolution Behavior through Community Education](#emp-liberia-mediation) · [Reducing Crime and Violence: Experimental Evidence from Cognitive Behavioral Therapy in Liberia](#emp-liberia-prevention) · [Freedom and Convict Leasing in the Postbellum South](#incidence-muller) · [The Political Economy of Incarceration in the Cotton South, 1910–1925](#incidence-weevil) · [Capital, Volume I, Chapter 28. Bloody Legislation against the Expropriated](#incidence-vagrancy) · [An Essay on the Trial by Jury](#hist-spooner-juries) · [Vices Are Not Crimes: A Vindication of Moral Liberty](#en-vices-crimes) · [The Proper Scope of Government: Theory and an Application to Prisons](#inst-prison-contracts) · [Mediace](#ethics-czech-mediation) · [13th Amendment to the U.S. Constitution: Abolition of Slavery](#incidence-penal) · [A Fine is a Price](#research-fine) · [The Souls of Black Folk](#incidence-belt) · [The Effects of Pretrial Detention on Conviction, Future Crime, and Employment: Evidence from Randomly Assigned Judges](#emp-pretrial-detention) · [Convict Lease System](#incidence-fort)
+[Criminalizing Poverty: The Consequences of Court Fees in a Randomized Experiment](#ethics-court-fees) · [Cooperation and Punishment in Public Goods Experiments](#research-cooperation) · [The Bill of Rights: A Transcription](#en-bill-of-rights) · [The Deterrent Effects of Prison: Evidence from a Natural Experiment](#ethics-italian-clemency) · [How to Promote Order and Property Rights under Weak Rule of Law? An Experiment in Changing Dispute Resolution Behavior through Community Education](#emp-liberia-mediation) · [Reducing Crime and Violence: Experimental Evidence from Cognitive Behavioral Therapy in Liberia](#emp-liberia-prevention) · [Freedom and Convict Leasing in the Postbellum South](#incidence-muller) · [The Political Economy of Incarceration in the Cotton South, 1910–1925](#incidence-weevil) · [Capital, Volume I, Chapter 28. Bloody Legislation against the Expropriated](#incidence-vagrancy) · [An Essay on the Trial by Jury](#hist-spooner-juries) · [Vices Are Not Crimes: A Vindication of Moral Liberty](#en-vices-crimes) · [The Proper Scope of Government: Theory and an Application to Prisons](#inst-prison-contracts) · [Mediace](#ethics-czech-mediation) · [Coercive Contract Enforcement: Law and the Labor Market in Nineteenth Century Industrial Britain](#extraction-british-breach) · [“The Spawn of Slavery”? Race, State Capacity, and the Development of Carceral Institutions in the Postbellum South](#extraction-georgia-capacity) · [13th Amendment to the U.S. Constitution: Abolition of Slavery](#incidence-penal) · [A Fine is a Price](#research-fine) · [The Souls of Black Folk](#incidence-belt) · [The Effects of Pretrial Detention on Conviction, Future Crime, and Employment: Evidence from Randomly Assigned Judges](#emp-pretrial-detention) · [Convict Lease System](#incidence-fort)
 
 **[How can a voluntary exchange count as theft?](http://localhost:3000/#note/fraud)**  Jak může být dobrovolná směna krádeží?
 
@@ -416,7 +416,7 @@ Vycházeli jsme z otázek v sekci Brain. K textům o svobodě a trhu jsme hledal
 
 **[Does competition reward cutting corners?](http://localhost:3000/#note/service-quality)**  Vyplácí se v konkurenci šetřit na kvalitě?
 
-[The Privatization of Roads and Highways: Human and Economic Factors](#en-roads) · [Tax Farming Redux: Experimental Evidence on Performance Pay for Tax Collectors](#emp-collector-pay) · [Communism and the Family](#care-kollontai) · [Effect of reduced formal care availability on formal/informal care patterns and caregiver health: a quasi-experimental study using the Japanese long-term care insurance reform](#welfare-japan-relative-health) · [Effectiveness of a provider and patient-focused intervention to improve hypertension management and control in the primary health care setting in Cuba: a controlled before-after study](#reform-cuba-bp) · [Bureaucracy](#en-bureaucracy) · [Byrokracie](#cz-mises-byrokracie) · [Power to the People: Evidence from a Randomized Field Experiment on Community-Based Monitoring in Uganda](#emp-uganda-clinics) · [Universal Child Care, Maternal Labor Supply, and Family Well-Being](#care-quebec) · [Zákon o podpoře bydlení](#cz-housing-support) · [The adult social care market in England](#cuts-care-market) · [The Proper Scope of Government: Theory and an Application to Prisons](#inst-prison-contracts) · [Active and Passive Waste in Government Spending: Evidence from a Policy Experiment](#emp-italy-procurement) · [Did government spending cuts to social care for older people lead to an increase in emergency hospital admissions? An ecological study, England 2005–2016](#cuts-seamer-admissions) · [The impact of the economic crisis and the US embargo on health in Cuba](#reform-cuba-crisis) · [Long-term care spending and hospital use among the older population in England](#cuts-crawford-hospitals) · [The Effect of Free Personal Care for the Elderly on Informal Caregiving](#welfare-scotland-personal-care) · [Money for nothing? Universal child care and maternal employment](#care-norway-work) · [No Child Left Behind: Subsidized Child Care and Children's Long-Run Outcomes](#care-norway-children) · [Do children benefit from universal early childhood education and care? A meta-analysis of evidence from natural experiments](#care-meta) · [A Fine is a Price](#research-fine) · [The Economics of Credence Goods: An Experiment on the Role of Liability, Verifiability, Reputation, and Competition](#ethics-expert-liability) · [The Cuban revolution and infant mortality: A synthetic control approach](#reform-cuba-infants)
+[The Privatization of Roads and Highways: Human and Economic Factors](#en-roads) · [Tax Farming Redux: Experimental Evidence on Performance Pay for Tax Collectors](#emp-collector-pay) · [Communism and the Family](#care-kollontai) · [Effect of reduced formal care availability on formal/informal care patterns and caregiver health: a quasi-experimental study using the Japanese long-term care insurance reform](#welfare-japan-relative-health) · [Employment-Based Health Insurance and Job Mobility: Is there Evidence of Job-Lock?](#livelihoods-coverage-turnover) · [Effectiveness of a provider and patient-focused intervention to improve hypertension management and control in the primary health care setting in Cuba: a controlled before-after study](#reform-cuba-bp) · [Risk Protection, Service Use, and Health Outcomes under Colombia’s Health Insurance Program for the Poor](#transitions-colombia) · [Bureaucracy](#en-bureaucracy) · [Byrokracie](#cz-mises-byrokracie) · [Power to the People: Evidence from a Randomized Field Experiment on Community-Based Monitoring in Uganda](#emp-uganda-clinics) · [Universal Child Care, Maternal Labor Supply, and Family Well-Being](#care-quebec) · [Zákon o podpoře bydlení](#cz-housing-support) · [The adult social care market in England](#cuts-care-market) · [Burden of hypertension and associated risks for cardiovascular mortality in Cuba: a prospective cohort study](#transitions-cuban-homes) · [The Proper Scope of Government: Theory and an Application to Prisons](#inst-prison-contracts) · [Active and Passive Waste in Government Spending: Evidence from a Policy Experiment](#emp-italy-procurement) · [Did government spending cuts to social care for older people lead to an increase in emergency hospital admissions? An ecological study, England 2005–2016](#cuts-seamer-admissions) · [The impact of the economic crisis and the US embargo on health in Cuba](#reform-cuba-crisis) · [The Value of Employer-Sponsored Child Care to Employees](#livelihoods-nursery-value) · [Long-term care spending and hospital use among the older population in England](#cuts-crawford-hospitals) · [The Effect of Free Personal Care for the Elderly on Informal Caregiving](#welfare-scotland-personal-care) · [Money for nothing? Universal child care and maternal employment](#care-norway-work) · [No Child Left Behind: Subsidized Child Care and Children's Long-Run Outcomes](#care-norway-children) · [Do children benefit from universal early childhood education and care? A meta-analysis of evidence from natural experiments](#care-meta) · [A Fine is a Price](#research-fine) · [The Economics of Credence Goods: An Experiment on the Role of Liability, Verifiability, Reputation, and Competition](#ethics-expert-liability) · [The Cuban revolution and infant mortality: A synthetic control approach](#reform-cuba-infants)
 
 **[Can a bureaucracy police itself?](http://localhost:3000/#note/public-audits)**  Dokáže úřad sám sebe kontrolovat?
 
@@ -424,11 +424,11 @@ Vycházeli jsme z otázek v sekci Brain. K textům o svobodě a trhu jsme hledal
 
 **[Who gets a road when the state sells it?](http://localhost:3000/#note/privatization)**  Komu připadne silnice, když ji stát prodá?
 
-[The effect of rapid privatisation on mortality in mono-industrial towns in post-Soviet Russia: a retrospective cohort study](#russia-town-mortality) · [“Loans for Shares” Revisited](#russia-loans-shares) · [The Influence of Pinochet on the Chilean Miracle](#chile-synthetic) · [The Privatization Origins of Political Corporations: Evidence from the Pinochet Regime](#chile-connected-buyers) · [Re-evaluating Augusto Pinochet’s influence on Chile’s economic growth](#chile-estimators) · [Incentive contracting versus ownership reforms: evidence from China's township and village enterprises](#regimes-village-returns) · [Rozdělení, privatizace podniků a jejich výkonnost](#cz-hanousek-privatizace) · [Understanding the Soft Budget Constraint](#lange-soft-budget) · [The Gorbachev Anti-Alcohol Campaign and Russia’s Mortality Crisis](#russia-alcohol-campaign) · [Analýza teorie vlastnických práv](#cz-zeman-vlastnictvi) · [Analýza vývoje ekonomické kondice a efektivnosti privatizačního procesu bank v České republice](#cz-zeman-banky) · [Privatizing Russia](#russia-reformers) · [How and How Not to Desocialize](#exit-privatization) · [Trade Liberalization, Exit, and Productivity Improvements: Evidence from Chilean Plants](#chile-pavcnik) · [The Proper Scope of Government: Theory and an Application to Prisons](#inst-prison-contracts) · [Why Is It So Difficult to Reform Collective Labour Law? Associational Power and Policy Continuity in Chile in Comparative Perspective](#mobilization-labor-law) · [Ownership Structure and the Temptation to Loot: Evidence from Privatized Firms in the Czech Republic](#exit-czech-credit)
+[The effect of rapid privatisation on mortality in mono-industrial towns in post-Soviet Russia: a retrospective cohort study](#russia-town-mortality) · [“Loans for Shares” Revisited](#russia-loans-shares) · [The Influence of Pinochet on the Chilean Miracle](#chile-synthetic) · [The Privatization Origins of Political Corporations: Evidence from the Pinochet Regime](#chile-connected-buyers) · [Drinking in transition: trends in alcohol consumption in Russia 1994–2004](#transitions-russia-crash) · [Re-evaluating Augusto Pinochet’s influence on Chile’s economic growth](#chile-estimators) · [Incentive contracting versus ownership reforms: evidence from China's township and village enterprises](#regimes-village-returns) · [Rozdělení, privatizace podniků a jejich výkonnost](#cz-hanousek-privatizace) · [Understanding the Soft Budget Constraint](#lange-soft-budget) · [The Gorbachev Anti-Alcohol Campaign and Russia’s Mortality Crisis](#russia-alcohol-campaign) · [Analýza teorie vlastnických práv](#cz-zeman-vlastnictvi) · [Analýza vývoje ekonomické kondice a efektivnosti privatizačního procesu bank v České republice](#cz-zeman-banky) · [Privatizing Russia](#russia-reformers) · [How and How Not to Desocialize](#exit-privatization) · [Trade Liberalization, Exit, and Productivity Improvements: Evidence from Chilean Plants](#chile-pavcnik) · [The Proper Scope of Government: Theory and an Application to Prisons](#inst-prison-contracts) · [Why Is It So Difficult to Reform Collective Labour Law? Associational Power and Policy Continuity in Chile in Comparative Perspective](#mobilization-labor-law) · [Ownership Structure and the Temptation to Loot: Evidence from Privatized Firms in the Czech Republic](#exit-czech-credit) · [Acute alcohol-related dysfunction as a predictor of employment status in a longitudinal study of working-age men in Izhevsk, Russia](#transitions-izhevsk)
 
 **[Do private schools teach more?](http://localhost:3000/#note/school-choice)**  Naučí se děti v soukromých školách víc?
 
-[Free to Choose: Can School Choice Reduce Student Achievement?](#inst-louisiana-vouchers) · [The Signaling Value of a High School Diploma](#rights-exam-signaling) · [Does school autonomy make sense everywhere? Panel estimates from PISA](#rights-school-autonomy) · [The Problem of Cuba and its Revolutionary Policy](#reform-castro-education) · [Long-term health and human capital effects of massive investments in public health and education: Evidence from Cuba](#reform-cuba-schools) · [The Aggregate Effect of School Choice: Evidence from a Two-Stage Experiment in India](#inst-andhra-vouchers) · [Child Labor and the Labor Supply of Other Household Members: Evidence from 1920 America](#hunger-siblings) · [Perverse Consequences of Well Intentioned Regulation: Evidence from India’s Child Labor Ban](#bargaining-india-sibling-ban) · [No Child Left Behind: Subsidized Child Care and Children's Long-Run Outcomes](#care-norway-children) · [Vzdělání a trh: Sborník textů](#cz-urbanova-vzdelani) · [Do children benefit from universal early childhood education and care? A meta-analysis of evidence from natural experiments](#care-meta) · [Child labour and industrialization: Evidence from factory records and the 1851 British census](#hunger-cotton-census)
+[Free to Choose: Can School Choice Reduce Student Achievement?](#inst-louisiana-vouchers) · [The Signaling Value of a High School Diploma](#rights-exam-signaling) · [Does school autonomy make sense everywhere? Panel estimates from PISA](#rights-school-autonomy) · [The Problem of Cuba and its Revolutionary Policy](#reform-castro-education) · [Long-term health and human capital effects of massive investments in public health and education: Evidence from Cuba](#reform-cuba-schools) · [The Aggregate Effect of School Choice: Evidence from a Two-Stage Experiment in India](#inst-andhra-vouchers) · [Child Labor and the Labor Supply of Other Household Members: Evidence from 1920 America](#hunger-siblings) · [How Does Job-Protected Maternity Leave Affect Mothers' Employment?](#livelihoods-canadian-return) · [Perverse Consequences of Well Intentioned Regulation: Evidence from India’s Child Labor Ban](#bargaining-india-sibling-ban) · [Parental Leave and Mothers' Careers: The Relative Importance of Job Protection and Cash Benefits](#livelihoods-austrian-leave) · [The Value of Employer-Sponsored Child Care to Employees](#livelihoods-nursery-value) · [No Child Left Behind: Subsidized Child Care and Children's Long-Run Outcomes](#care-norway-children) · [Vzdělání a trh: Sborník textů](#cz-urbanova-vzdelani) · [Do children benefit from universal early childhood education and care? A meta-analysis of evidence from natural experiments](#care-meta) · [Child labour and industrialization: Evidence from factory records and the 1851 British census](#hunger-cotton-census)
 
 **[Does school choice belong to parents or children?](http://localhost:3000/#note/school-freedom)**  Mají školu vybírat rodiče, nebo děti?
 
@@ -452,11 +452,11 @@ Vycházeli jsme z otázek v sekci Brain. K textům o svobodě a trhu jsme hledal
 
 **[Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison)**  Fungovalo někdy právo bez státu?
 
-[Somalia after state collapse: Chaos or improvement?](#research-somalia) · [Great War, Civil War, and Recovery: Russia’s National Income, 1913 to 1928](#soviet-civil-war-income) · [Quality, Experience, and Monopoly: the Soviet Market for Weapons Under Stalin](#mobilization-acceptance) · [The Causes of Ukrainian Famine Mortality, 1932–33](#soviet-ukrainian-mortality) · [The Industrialization and Economic Development of Russia through the Lens of a Neoclassical Growth Model](#soviet-industrial-transition) · [State Capitalism and Dictatorship](#state-pannekoek) · [Coups, Corporations, and Classified Information](#history-coups) · [Draft Memorandum for the Record, Program for PBSUCCESS](#history-success) · [Drivers of declining CO2 emissions in 18 developed economies](#hunger-emissions-drivers) · [An overview of the embargo against Cuba and its impact on the Island’s agricultural and food sectors](#mobilization-cuban-cereals) · [Commercial Imperialism? Political Influence and Trade During the Cold War](#history-imperialism) · [Deindustrialization in 18th and 19th century India: Mughal decline, climate shocks and British industrial ascent](#empire-india-supply) · [The Importance of Slavery and the Slave Trade to Industrializing Britain](#empire-industrial-linkages) · [Capitalism and extreme poverty: A global analysis of real wages, human height, and mortality since the long 16th century](#empire-historical-poverty) · [The Republic of Cospaia: An Anarchist Renaissance City](#hist-cospaia-argument) · [Capitalism and Slavery](#empire-williams) · [Effectiveness of a provider and patient-focused intervention to improve hypertension management and control in the primary health care setting in Cuba: a controlled before-after study](#reform-cuba-bp) · [Usnesení Evropského parlamentu ze dne 15. prosince 2022 o 90. výročí hladomoru na Ukrajině: uznání masového zabíjení hladem za genocidu (2022/3001(RSP))](#soviet-recognition) · [The Problem of Cuba and its Revolutionary Policy](#reform-castro-education) · [Socialism: Utopian and Scientific](#state-utopian) · [Large-Scale Institutional Changes: Land Demarcation in the British Empire](#marx-colonial-surveys) · [The Fascist Offensive and the Tasks of the Communist International in the Struggle of the Working Class against Fascism](#history-dimitrov) · [Long-term health and human capital effects of massive investments in public health and education: Evidence from Cuba](#reform-cuba-schools) · [India (Food Situation)](#hunger-bengal-debate) · [Agency and Famine in China's Sichuan Province, 1958–1962](#reform-china-sichuan) · [The Role of Private Property in the Nazi Economy: The Case of Industry](#history-industry) · [Trial of the Major War Criminals, 23 November 1945](#history-schnitzler) · [A History of the Direct Taxation of the African People of Kenya, 1895–1973](#levies-kenya-hut) · [Is green growth happening? An empirical analysis of achieved versus Paris-compliant CO2–GDP decoupling in high-income countries](#hunger-carbon-budgets) · [How do we know the history of extreme poverty?](#empire-poverty-methods) · [Proclamation 3447—Embargo on All Trade with Cuba](#reform-us-embargo) · [Coping with the Contradictions: The Development of the Colonial State in Kenya, 1895–1914](#levies-kenya-tax) · [The Political Economy of U.S. Foreign Direct Investment in Latin America: A Reappraisal](#regimes-latin-investment) · [Seven Interpretive Essays on Peruvian Reality, III. The Problem of Land](#incidence-land) · [Indian Cotton Duties](#empire-weavers) · [Capital, Volume I, Chapter 31. Genesis of the Industrial Capitalist](#incidence-metals) · [The British Rule in India](#empire-marx-india) · [CIA and Assassinations: The Guatemala 1954 Documents](#history-archive) · [The Revolution Betrayed](#state-trotsky) · [The Decline and Fall of Castro](#reform-mallory) · [Private Commercial Law in the Cotton Industry: Creating Cooperation Through Rules, Norms, and Institutions](#emp-cotton-rules) · [Historické prostředí vzniku Rakouské ekonomické školy](#cz-mises-historie) · [The Historical Setting of the Austrian School of Economics](#en-historical-setting) · [Radio and the Rise of the Nazis in Prewar Germany](#history-radio) · [Comment On A Report On Secretary Chang Kai-fan Of Secretariat Of CPC Anhwei Provincial Committee Giving Order To Abolish Mess-Halls In Wu-Wei County](#reform-mao-dining) · [Natural Disaster and Human Actions in the Soviet Famine of 1931–1933](#soviet-crop-failure) · [Resource mobilization for World War II: the U.S.A., U.K., U.S.S.R., and Germany, 1938–1945](#mobilization-reserve) · [The USSR and Total War: Why Didn’t the Soviet Economy Collapse in 1942?](#soviet-total-war) · [China's (uneven) progress against poverty](#reform-china-poor) · [The Persistent Effects of Peru’s Mining Mita](#incidence-draft) · [The Development Effects of the Extractive Colonial Economy: The Dutch Cultivation System in Java](#levies-java-factories) · [Max Havelaar; or, the Coffee Auctions of the Dutch Trading Company](#levies-multatuli) · [The Political Economy of Famine: The Ukrainian Famine of 1933](#soviet-naumenko-famine) · [Editorial Note, meeting of September 15, 1970](#history-helms) · [The Interesting Narrative of the Life of Olaudah Equiano, or Gustavus Vassa, the African](#empire-equiano) · [From Negotiation to Coercion: Textile Manufacturing in India in the Eighteenth Century](#tenure-bengal-buyers) · [“Insufficient for the Support of a Family” - Wages on the Public Works During the Great Irish Famine](#hunger-public-works) · [Allocation under Dictatorship: Research in Stalin’s Archives](#state-allocation) · [Impact of Sanctions Policy Shifts: A Case Study of the United States and Cuba, 1994–2020](#mobilization-cuban-consumption) · [Why Ireland Starved and the Big Issues in Pre-Famine Irish Economic History](#tenure-irish-comparisons) · [How Important is State Enforcement for Trade?](#emp-arbitration-enforcement) · [The Laws of Lawlessness](#emp-border-restitution) · [Trading with Bandits](#emp-trade-with-raiders) · [The Demographic Effects of Colonialism: Forced Labor and Mortality in Java, 1834–1879](#levies-java-mortality) · [Contracts, Hold-Up, and Exports: Textiles and Opium in Colonial India](#tenure-contract-holdup) · [Capital accumulation, the soft budget constraint and Soviet industrialisation](#soviet-allen-industry) · [The end of red rubber: a reassessment](#empire-red-rubber) · [Correspondence and Report from His Majesty’s Consul at Boma Respecting the Administration of the Independent State of the Congo](#empire-casement) · [Working Silver for the World: Mining Labor and Popular Economy in Colonial Potosí](#incidence-silver) · [Holodomor of 1932–33 in Ukraine: Documents and Materials](#soviet-ukraine-documents) · [Concessions, Violence, and Indirect Rule: Evidence from the Congo Free State](#empire-concession-borders) · [Financial Crises and Political Radicalization: How Failing Banks Paved Hitler's Path to Power](#regimes-bank-exposure) · [Bowling for Fascism: Social Capital and the Rise of the Nazi Party](#regimes-nazi-entry) · [The Developing World is Poorer than We Thought, But No Less Successful in the Fight Against Poverty](#empire-survey-poverty) · [General Act of the Berlin Conference on West Africa](#empire-berlin) · [The Slave Trade and British Capital Formation in the Eighteenth Century: A Comment on the Williams Thesis](#empire-capital-formation) · [Slavery and the British Industrial Revolution](#empire-slavery-wealth) · [Foreign Relations of the United States, 1952–1954, Guatemala, Introduction](#history-land) · [Bringing Capital Back In: The Industrial Revolution and the Crisis of Slavery in the British Empire](#empire-trade-circuits) · [Betting on Hitler: The Value of Political Connections in Nazi Germany](#history-connections) · [Political regimes and foreign intervention](#regimes-regime-intervention) · [Microcredit and adjustment to environmental shock: Evidence from the Great Famine in Ireland](#tenure-irish-loan-funds) · [Overview of Cuban Imports of Goods and Services and Effects of U.S. Restrictions](#reform-trade-cuba) · [Constitution (Fundamental Law) of the Union of Soviet Socialist Republics](#state-foundations) · [Imperialism, the Highest Stage of Capitalism, IV. Export of Capital](#history-capital-export) · [Drought and Famine in India, 1870–2016](#hunger-bengal-soil) · [Are Anarcho-Capitalists Insane? Medieval Icelandic Conflict Institutions in Comparative Perspective](#emp-iceland-comparison) · [The Cuban revolution and infant mortality: A synthetic control approach](#reform-cuba-infants) · [June 2025 Update to Global Poverty Lines](#empire-poverty-lines) · [The Institutional Causes of China's Great Famine, 1959–1961](#reform-china-grain) · [Theft under Stalin: a property rights analysis](#state-gorlizki)
+[Somalia after state collapse: Chaos or improvement?](#research-somalia) · [Fed by Famine: The Hindu Mahasabha’s politics of religion, caste, and relief in response to the Great Bengal Famine, 1943–1944](#transitions-private-relief) · [Great War, Civil War, and Recovery: Russia’s National Income, 1913 to 1928](#soviet-civil-war-income) · [Quality, Experience, and Monopoly: the Soviet Market for Weapons Under Stalin](#mobilization-acceptance) · [The Causes of Ukrainian Famine Mortality, 1932–33](#soviet-ukrainian-mortality) · [The Industrialization and Economic Development of Russia through the Lens of a Neoclassical Growth Model](#soviet-industrial-transition) · [State Capitalism and Dictatorship](#state-pannekoek) · [Coups, Corporations, and Classified Information](#history-coups) · [Draft Memorandum for the Record, Program for PBSUCCESS](#history-success) · [Drivers of declining CO2 emissions in 18 developed economies](#hunger-emissions-drivers) · [An overview of the embargo against Cuba and its impact on the Island’s agricultural and food sectors](#mobilization-cuban-cereals) · [Commercial Imperialism? Political Influence and Trade During the Cold War](#history-imperialism) · [Deindustrialization in 18th and 19th century India: Mughal decline, climate shocks and British industrial ascent](#empire-india-supply) · [The Importance of Slavery and the Slave Trade to Industrializing Britain](#empire-industrial-linkages) · [Resource Cursed or Policy Cursed? US Regulation of Conflict Minerals and Violence in the Congo](#extraction-mineral-sourcing) · [Capitalism and extreme poverty: A global analysis of real wages, human height, and mortality since the long 16th century](#empire-historical-poverty) · [The Republic of Cospaia: An Anarchist Renaissance City](#hist-cospaia-argument) · [Capitalism and Slavery](#empire-williams) · [Effectiveness of a provider and patient-focused intervention to improve hypertension management and control in the primary health care setting in Cuba: a controlled before-after study](#reform-cuba-bp) · [Usnesení Evropského parlamentu ze dne 15. prosince 2022 o 90. výročí hladomoru na Ukrajině: uznání masového zabíjení hladem za genocidu (2022/3001(RSP))](#soviet-recognition) · [The Problem of Cuba and its Revolutionary Policy](#reform-castro-education) · [Socialism: Utopian and Scientific](#state-utopian) · [Large-Scale Institutional Changes: Land Demarcation in the British Empire](#marx-colonial-surveys) · [Public policy for the poor? A randomised assessment of the Mexican universal health insurance programme](#livelihoods-mexican-insurance) · [The Fascist Offensive and the Tasks of the Communist International in the Struggle of the Working Class against Fascism](#history-dimitrov) · [Long-term health and human capital effects of massive investments in public health and education: Evidence from Cuba](#reform-cuba-schools) · [Risk Protection, Service Use, and Health Outcomes under Colombia’s Health Insurance Program for the Poor](#transitions-colombia) · [India (Food Situation)](#hunger-bengal-debate) · [Agency and Famine in China's Sichuan Province, 1958–1962](#reform-china-sichuan) · [The Role of Private Property in the Nazi Economy: The Case of Industry](#history-industry) · [Trial of the Major War Criminals, 23 November 1945](#history-schnitzler) · [A History of the Direct Taxation of the African People of Kenya, 1895–1973](#levies-kenya-hut) · [Political elites and hometown favoritism in famine-stricken China](#transitions-hometown) · [Is green growth happening? An empirical analysis of achieved versus Paris-compliant CO2–GDP decoupling in high-income countries](#hunger-carbon-budgets) · [How do we know the history of extreme poverty?](#empire-poverty-methods) · [Proclamation 3447—Embargo on All Trade with Cuba](#reform-us-embargo) · [Coping with the Contradictions: The Development of the Colonial State in Kenya, 1895–1914](#levies-kenya-tax) · [The Political Economy of U.S. Foreign Direct Investment in Latin America: A Reappraisal](#regimes-latin-investment) · [Seven Interpretive Essays on Peruvian Reality, III. The Problem of Land](#incidence-land) · [Indian Cotton Duties](#empire-weavers) · [Capital, Volume I, Chapter 31. Genesis of the Industrial Capitalist](#incidence-metals) · [The British Rule in India](#empire-marx-india) · [CIA and Assassinations: The Guatemala 1954 Documents](#history-archive) · [The Revolution Betrayed](#state-trotsky) · [The Decline and Fall of Castro](#reform-mallory) · [Private Commercial Law in the Cotton Industry: Creating Cooperation Through Rules, Norms, and Institutions](#emp-cotton-rules) · [Historické prostředí vzniku Rakouské ekonomické školy](#cz-mises-historie) · [The Historical Setting of the Austrian School of Economics](#en-historical-setting) · [Radio and the Rise of the Nazis in Prewar Germany](#history-radio) · [Comment On A Report On Secretary Chang Kai-fan Of Secretariat Of CPC Anhwei Provincial Committee Giving Order To Abolish Mess-Halls In Wu-Wei County](#reform-mao-dining) · [Natural Disaster and Human Actions in the Soviet Famine of 1931–1933](#soviet-crop-failure) · [Resource mobilization for World War II: the U.S.A., U.K., U.S.S.R., and Germany, 1938–1945](#mobilization-reserve) · [The USSR and Total War: Why Didn’t the Soviet Economy Collapse in 1942?](#soviet-total-war) · [China's (uneven) progress against poverty](#reform-china-poor) · [The Persistent Effects of Peru’s Mining Mita](#incidence-draft) · [The Development Effects of the Extractive Colonial Economy: The Dutch Cultivation System in Java](#levies-java-factories) · [The “Class Ration” and Food Reserves during the Civil War](#transitions-class-rations) · [Revolution, State Building, and the Great Famine in China](#transitions-province) · [Max Havelaar; or, the Coffee Auctions of the Dutch Trading Company](#levies-multatuli) · [Regional 1932–1933 Famine Losses: A Comparative Analysis of Ukraine and Russia](#transitions-regional-losses) · [The Political Economy of Famine: The Ukrainian Famine of 1933](#soviet-naumenko-famine) · [This Mine Is Mine! How Minerals Fuel Conflicts in Africa](#extraction-minerals-conflict) · [Burden of hypertension and associated risks for cardiovascular mortality in Cuba: a prospective cohort study](#transitions-cuban-homes) · [Editorial Note, meeting of September 15, 1970](#history-helms) · [The Interesting Narrative of the Life of Olaudah Equiano, or Gustavus Vassa, the African](#empire-equiano) · [Regional variations of 1932–34 famine losses in Ukraine](#transitions-rural-aid) · [From Negotiation to Coercion: Textile Manufacturing in India in the Eighteenth Century](#tenure-bengal-buyers) · [“Insufficient for the Support of a Family” - Wages on the Public Works During the Great Irish Famine](#hunger-public-works) · [Local Economic Development, Agglomeration Economies, and the Big Push: 100 Years of Evidence from the Tennessee Valley Authority](#extraction-tennessee-region) · [Allocation under Dictatorship: Research in Stalin’s Archives](#state-allocation) · [Impact of Sanctions Policy Shifts: A Case Study of the United States and Cuba, 1994–2020](#mobilization-cuban-consumption) · [Why Ireland Starved and the Big Issues in Pre-Famine Irish Economic History](#tenure-irish-comparisons) · [How Important is State Enforcement for Trade?](#emp-arbitration-enforcement) · [The Laws of Lawlessness](#emp-border-restitution) · [Trading with Bandits](#emp-trade-with-raiders) · [The Demographic Effects of Colonialism: Forced Labor and Mortality in Java, 1834–1879](#levies-java-mortality) · [Contracts, Hold-Up, and Exports: Textiles and Opium in Colonial India](#tenure-contract-holdup) · [Free and Unfree Labour in the Colonial Andes in the Sixteenth and Seventeenth Centuries](#extraction-andean-migration) · [Capital accumulation, the soft budget constraint and Soviet industrialisation](#soviet-allen-industry) · [The end of red rubber: a reassessment](#empire-red-rubber) · [Correspondence and Report from His Majesty’s Consul at Boma Respecting the Administration of the Independent State of the Congo](#empire-casement) · [Working Silver for the World: Mining Labor and Popular Economy in Colonial Potosí](#incidence-silver) · [Dynamics of Continuity and Change: Shifts in Labour Relations in the Potosí Mines (1680–1812)](#extraction-potosi-ledger) · [Holodomor of 1932–33 in Ukraine: Documents and Materials](#soviet-ukraine-documents) · [Rations, Labour and Social Justice: The Workers and the Ration System in Petrograd in the Era of the Russian Civil War, 1918-1921](#transitions-petrograd) · [Concessions, Violence, and Indirect Rule: Evidence from the Congo Free State](#empire-concession-borders) · [Financial Crises and Political Radicalization: How Failing Banks Paved Hitler's Path to Power](#regimes-bank-exposure) · [Colonial Biopolitics and the Great Bengal Famine of 1943](#transitions-war-shops) · [Bowling for Fascism: Social Capital and the Rise of the Nazi Party](#regimes-nazi-entry) · [The Developing World is Poorer than We Thought, But No Less Successful in the Fight Against Poverty](#empire-survey-poverty) · [General Act of the Berlin Conference on West Africa](#empire-berlin) · [The Slave Trade and British Capital Formation in the Eighteenth Century: A Comment on the Williams Thesis](#empire-capital-formation) · [Slavery and the British Industrial Revolution](#empire-slavery-wealth) · [Foreign Relations of the United States, 1952–1954, Guatemala, Introduction](#history-land) · [Bringing Capital Back In: The Industrial Revolution and the Crisis of Slavery in the British Empire](#empire-trade-circuits) · [Betting on Hitler: The Value of Political Connections in Nazi Germany](#history-connections) · [Political regimes and foreign intervention](#regimes-regime-intervention) · [Microcredit and adjustment to environmental shock: Evidence from the Great Famine in Ireland](#tenure-irish-loan-funds) · [Overview of Cuban Imports of Goods and Services and Effects of U.S. Restrictions](#reform-trade-cuba) · [Constitution (Fundamental Law) of the Union of Soviet Socialist Republics](#state-foundations) · [Imperialism, the Highest Stage of Capitalism, IV. Export of Capital](#history-capital-export) · [Drought and Famine in India, 1870–2016](#hunger-bengal-soil) · [Are Anarcho-Capitalists Insane? Medieval Icelandic Conflict Institutions in Comparative Perspective](#emp-iceland-comparison) · [The Cuban revolution and infant mortality: A synthetic control approach](#reform-cuba-infants) · [Necessity Is the Mother of Invention: Input Supplies and Directed Technical Change](#extraction-cotton-patents) · [Temporary Shocks and Persistent Effects in Urban Economies: Evidence from British Cities after the U.S. Civil War](#extraction-cotton-towns) · [Agglomeration Economies and Productivity Growth in Manufacturing Industry: Empirical Evidence from Indonesia](#extraction-indonesia-plants) · [June 2025 Update to Global Poverty Lines](#empire-poverty-lines) · [The Institutional Causes of China's Great Famine, 1959–1961](#reform-china-grain) · [Theft under Stalin: a property rights analysis](#state-gorlizki)
 
 **[How could a state disappear without a power vacuum?](http://localhost:3000/#note/transition)**  Jak by mohl stát zaniknout, aniž by vzniklo mocenské vakuum?
 
-[Great War, Civil War, and Recovery: Russia’s National Income, 1913 to 1928](#soviet-civil-war-income) · [The effect of rapid privatisation on mortality in mono-industrial towns in post-Soviet Russia: a retrospective cohort study](#russia-town-mortality) · [Freedom and the Law](#en-freedom-law) · [“Loans for Shares” Revisited](#russia-loans-shares) · [State Capacity and Economic Development: A Network Approach](#exit-capacity) · [The Influence of Pinochet on the Chilean Miracle](#chile-synthetic) · [The Politics of Obedience: The Discourse of Voluntary Servitude](#en-politics-obedience) · [Ústavní zákon o zániku České a Slovenské Federativní Republiky](#exit-federation) · [The Privatization Origins of Political Corporations: Evidence from the Pinochet Regime](#chile-connected-buyers) · [Re-evaluating Augusto Pinochet’s influence on Chile’s economic growth](#chile-estimators) · [The Gorbachev Anti-Alcohol Campaign and Russia’s Mortality Crisis](#russia-alcohol-campaign) · [The Bolshevik Sowing Committees of 1920: Apotheosis of War Communism?](#soviet-sowing-committees) · [Privatizing Russia](#russia-reformers) · [The Market for Liberty](#en-market-liberty) · [How and How Not to Desocialize](#exit-privatization) · [Zákon ze dne 13. listopadu 1918 o prozatímní ústavě](#exit-interim) · [The Union Effect on Wages in Chile: A Two-Stage Approach Using Panel Data](#mobilization-union-premium) · [Why Is It So Difficult to Reform Collective Labour Law? Associational Power and Policy Continuity in Chile in Comparative Perspective](#mobilization-labor-law) · [Ownership Structure and the Temptation to Loot: Evidence from Privatized Firms in the Czech Republic](#exit-czech-credit) · [The Origins of State Capacity: Property Rights, Taxation, and Politics](#emp-legal-fiscal-capacity) · [Economics and Politics in the Era of the Dictatorship of the Proletariat](#soviet-lenin-distribution) · [The New Economic Policy and the Tasks of the Political Education Departments](#soviet-october-retreat) · [The Tax in Kind (The Significance of the New Policy and Its Conditions)](#soviet-tax-in-kind)
+[Great War, Civil War, and Recovery: Russia’s National Income, 1913 to 1928](#soviet-civil-war-income) · [The effect of rapid privatisation on mortality in mono-industrial towns in post-Soviet Russia: a retrospective cohort study](#russia-town-mortality) · [Freedom and the Law](#en-freedom-law) · [“Loans for Shares” Revisited](#russia-loans-shares) · [State Capacity and Economic Development: A Network Approach](#exit-capacity) · [The Influence of Pinochet on the Chilean Miracle](#chile-synthetic) · [The Politics of Obedience: The Discourse of Voluntary Servitude](#en-politics-obedience) · [Ústavní zákon o zániku České a Slovenské Federativní Republiky](#exit-federation) · [The Privatization Origins of Political Corporations: Evidence from the Pinochet Regime](#chile-connected-buyers) · [Drinking in transition: trends in alcohol consumption in Russia 1994–2004](#transitions-russia-crash) · [Re-evaluating Augusto Pinochet’s influence on Chile’s economic growth](#chile-estimators) · [The Gorbachev Anti-Alcohol Campaign and Russia’s Mortality Crisis](#russia-alcohol-campaign) · [The Bolshevik Sowing Committees of 1920: Apotheosis of War Communism?](#soviet-sowing-committees) · [Privatizing Russia](#russia-reformers) · [The “Class Ration” and Food Reserves during the Civil War](#transitions-class-rations) · [The Market for Liberty](#en-market-liberty) · [How and How Not to Desocialize](#exit-privatization) · [Zákon ze dne 13. listopadu 1918 o prozatímní ústavě](#exit-interim) · [The Union Effect on Wages in Chile: A Two-Stage Approach Using Panel Data](#mobilization-union-premium) · [Why Is It So Difficult to Reform Collective Labour Law? Associational Power and Policy Continuity in Chile in Comparative Perspective](#mobilization-labor-law) · [Ownership Structure and the Temptation to Loot: Evidence from Privatized Firms in the Czech Republic](#exit-czech-credit) · [Rations, Labour and Social Justice: The Workers and the Ration System in Petrograd in the Era of the Russian Civil War, 1918-1921](#transitions-petrograd) · [Acute alcohol-related dysfunction as a predictor of employment status in a longitudinal study of working-age men in Izhevsk, Russia](#transitions-izhevsk) · [The Origins of State Capacity: Property Rights, Taxation, and Politics](#emp-legal-fiscal-capacity) · [Economics and Politics in the Era of the Dictatorship of the Proletariat](#soviet-lenin-distribution) · [The New Economic Policy and the Tasks of the Political Education Departments](#soviet-october-retreat) · [The Tax in Kind (The Significance of the New Policy and Its Conditions)](#soviet-tax-in-kind)
 
 **[Why study politics if my vote won’t decide?](http://localhost:3000/#note/voter-incentives)**  Proč se zajímat o politiku, když můj hlas nerozhodne?
 
@@ -464,7 +464,7 @@ Vycházeli jsme z otázek v sekci Brain. K textům o svobodě a trhu jsme hledal
 
 **[Can a tax on profits come out of wages?](http://localhost:3000/#note/tax-incidence)**  Může se daň ze zisku promítnout do nižších mezd?
 
-[K bytové krisi](#cz-rasin-bytova-krise) · [Capital Tax Reform and the Real Economy: The Effects of the 2003 Dividend Tax Cut](#labor-dividend-reform) · [History Matters: The Long-Term Impact of Colonial Public Investments in French West Africa](#levies-investment) · [Daň z příjmů právnických osob — Obecné informace](#cz-fs-dan-firem) · [Convention concerning Forced or Compulsory Labour (No. 29)](#levies-ilo-labor) · [The distributional effect of tax and benefit reforms to be introduced between June 2010 and April 2014: a revised assessment](#cuts-british-deciles) · [Kdo platí největší daně?](#cz-havlicek-dane) · [How Does Fiscal Consolidation Impact on Income Inequality?](#cuts-income-distribution) · [Paving Streets for the Poor: Experimental Analysis of Infrastructure Effects](#tenure-street-paving) · [Matematický model Giniho koeficientu a zhodnocení redistribuční funkce daňového systému České republiky](#cz-gencev-gini) · [Financing the African Colonial State: The Revenue Imperative and Forced Labor](#levies-corvee) · [‘Evading the Tax Collector’: Native Responses to the Head Tax in Colonial Njombe, Tanzania, 1920–1960](#levies-njombe-tax) · [Active vs. Passive Decisions and Crowd-Out in Retirement Savings Accounts: Evidence from Denmark](#labor-pension-accounts) · [The Permanent Effects of Transportation Revolutions in Poor Countries: Evidence from Africa](#tenure-african-railways) · [The Accumulation of Capital, Chapter 30: International Loans](#levies-luxemburg-loans) · [The direct incidence of corporate income tax on wages](#labor-europe-tax-bargain)
+[K bytové krisi](#cz-rasin-bytova-krise) · [Does access to improved grain storage technology increase farmers' welfare? Experimental evidence from maize farming in Ethiopia](#extraction-maize-bags) · [Capital Tax Reform and the Real Economy: The Effects of the 2003 Dividend Tax Cut](#labor-dividend-reform) · [History Matters: The Long-Term Impact of Colonial Public Investments in French West Africa](#levies-investment) · [Daň z příjmů právnických osob — Obecné informace](#cz-fs-dan-firem) · [Food price seasonality in Africa: Measurement and extent](#extraction-price-seasons) · [Convention concerning Forced or Compulsory Labour (No. 29)](#levies-ilo-labor) · [The distributional effect of tax and benefit reforms to be introduced between June 2010 and April 2014: a revised assessment](#cuts-british-deciles) · [Kdo platí největší daně?](#cz-havlicek-dane) · [How Does Fiscal Consolidation Impact on Income Inequality?](#cuts-income-distribution) · [Paving Streets for the Poor: Experimental Analysis of Infrastructure Effects](#tenure-street-paving) · [Matematický model Giniho koeficientu a zhodnocení redistribuční funkce daňového systému České republiky](#cz-gencev-gini) · [Financing the African Colonial State: The Revenue Imperative and Forced Labor](#levies-corvee) · [‘Evading the Tax Collector’: Native Responses to the Head Tax in Colonial Njombe, Tanzania, 1920–1960](#levies-njombe-tax) · [Active vs. Passive Decisions and Crowd-Out in Retirement Savings Accounts: Evidence from Denmark](#labor-pension-accounts) · [The Permanent Effects of Transportation Revolutions in Poor Countries: Evidence from Africa](#tenure-african-railways) · [The Accumulation of Capital, Chapter 30: International Loans](#levies-luxemburg-loans) · [The direct incidence of corporate income tax on wages](#labor-europe-tax-bargain)
 
 **[Can a unique political event have a probability?](http://localhost:3000/#note/uncertainty)**  Lze jedinečné politické události přiřadit pravděpodobnost?
 
@@ -472,7 +472,7 @@ Vycházeli jsme z otázek v sekci Brain. K textům o svobodě a trhu jsme hledal
 
 **[Can we add up gains and losses?](http://localhost:3000/#note/welfare-comparisons)**  Můžeme sčítat zisky a ztráty různých lidí?
 
-[Local government funding and life expectancy in England: a longitudinal ecological study](#cuts-alexiou-longevity) · [The Impossibility of a Paretian Liberal](#ethics-sen-liberal) · [Effect of reduced formal care availability on formal/informal care patterns and caregiver health: a quasi-experimental study using the Japanese long-term care insurance reform](#welfare-japan-relative-health) · [The Intrinsic Value of Decision Rights](#ethics-decision-rights) · [Principles of Economics](#en-principles) · [Příjmy a životní podmínky domácností - data za rok 2025](#cz-housing-burden) · [Capitalism and extreme poverty: A global analysis of real wages, human height, and mortality since the long 16th century](#empire-historical-poverty) · [Inequality Among World Citizens: 1820–1992](#empire-world-inequality) · [Vnímání příjmových nerovností a preference ohledně rozdělení příjmů v České republice](#cz-petrusek-nerovnosti) · [Accounting for Household Production: A Prototype Satellite Account Using the American Time Use Survey](#care-household-accounts) · [Affordable Housing and City Welfare](#rent-insurance) · [How do we know the history of extreme poverty?](#empire-poverty-methods) · [The Development Effects of the Extractive Colonial Economy: The Dutch Cultivation System in Java](#levies-java-factories) · [Max Havelaar; or, the Coffee Auctions of the Dutch Trading Company](#levies-multatuli) · [Ekonomie státních zásahů](#cz-rothbard-zasahy) · [Power and Market: Government and the Economy](#en-power-market) · [Toward a Reconstruction of Utility and Welfare Economics](#ethics-rothbard-welfare) · [The Demographic Effects of Colonialism: Forced Labor and Mortality in Java, 1834–1879](#levies-java-mortality) · [The Developing World is Poorer than We Thought, But No Less Successful in the Fight Against Poverty](#empire-survey-poverty) · [Do Husbands and Wives Pool Their Resources? Evidence from the United Kingdom Child Benefit](#care-uk-pooling) · [June 2025 Update to Global Poverty Lines](#empire-poverty-lines)
+[Local government funding and life expectancy in England: a longitudinal ecological study](#cuts-alexiou-longevity) · [The Impossibility of a Paretian Liberal](#ethics-sen-liberal) · [The Value of Medicaid: Interpreting Results from the Oregon Health Insurance Experiment](#livelihoods-oregon-valuation) · [Effect of reduced formal care availability on formal/informal care patterns and caregiver health: a quasi-experimental study using the Japanese long-term care insurance reform](#welfare-japan-relative-health) · [The Intrinsic Value of Decision Rights](#ethics-decision-rights) · [Principles of Economics](#en-principles) · [Příjmy a životní podmínky domácností - data za rok 2025](#cz-housing-burden) · [Capitalism and extreme poverty: A global analysis of real wages, human height, and mortality since the long 16th century](#empire-historical-poverty) · [Inequality Among World Citizens: 1820–1992](#empire-world-inequality) · [Public policy for the poor? A randomised assessment of the Mexican universal health insurance programme](#livelihoods-mexican-insurance) · [Vnímání příjmových nerovností a preference ohledně rozdělení příjmů v České republice](#cz-petrusek-nerovnosti) · [Accounting for Household Production: A Prototype Satellite Account Using the American Time Use Survey](#care-household-accounts) · [Affordable Housing and City Welfare](#rent-insurance) · [How do we know the history of extreme poverty?](#empire-poverty-methods) · [The Development Effects of the Extractive Colonial Economy: The Dutch Cultivation System in Java](#levies-java-factories) · [Max Havelaar; or, the Coffee Auctions of the Dutch Trading Company](#levies-multatuli) · [Ekonomie státních zásahů](#cz-rothbard-zasahy) · [Power and Market: Government and the Economy](#en-power-market) · [Toward a Reconstruction of Utility and Welfare Economics](#ethics-rothbard-welfare) · [Local Economic Development, Agglomeration Economies, and the Big Push: 100 Years of Evidence from the Tennessee Valley Authority](#extraction-tennessee-region) · [The Demographic Effects of Colonialism: Forced Labor and Mortality in Java, 1834–1879](#levies-java-mortality) · [The Developing World is Poorer than We Thought, But No Less Successful in the Fight Against Poverty](#empire-survey-poverty) · [Do Husbands and Wives Pool Their Resources? Evidence from the United Kingdom Child Benefit](#care-uk-pooling) · [Agglomeration Economies and Productivity Growth in Manufacturing Industry: Empirical Evidence from Indonesia](#extraction-indonesia-plants) · [June 2025 Update to Global Poverty Lines](#empire-poverty-lines)
 
 **[Can Austrian economics use equations and experiments?](http://localhost:3000/#note/math-models)**  Může rakouská ekonomie používat rovnice a experimenty?
 
@@ -2240,6 +2240,20 @@ Missing second liens also turn up on loans lenders keep. A comparison with loans
 
 [Back to questions · Zpět k otázkám](#questions)
 
+<a id="transitions-private-relief"></a>
+
+### Fed by Famine: The Hindu Mahasabha’s politics of religion, caste, and relief in response to the Great Bengal Famine, 1943–1944
+
+**Abhijit Sarkar** · 2020 · Modern Asian Studies 54 · EN · [Record · Záznam](<https://doi.org/10.1017/s0026749x19000192>)
+
+Sarkar examines relief work as a form of political organization in Bengal. The case tests the hope that private distribution would be impartial. Its findings concern a particular movement.
+
+Sarkar zkoumá pomoc v Bengálsku jako formu politického organizování. Případ prověřuje naději, že soukromé rozdělování bude nestranné. Závěry se týkají konkrétního hnutí.
+
+[Does paying benefits keep people poor?](http://localhost:3000/#note/poverty) · [Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison) · [Do speculators make shortages worse?](http://localhost:3000/#note/speculation)
+
+[Back to questions · Zpět k otázkám](#questions)
+
 <a id="emp-india-reading-camps"></a>
 
 ### Pitfalls of Participatory Programs: Evidence from a Randomized Evaluation in Education in India
@@ -2492,6 +2506,20 @@ Srovnání podobných amerických lovišť zkoumá, zda si posádky díky zaruč
 
 [Back to questions · Zpět k otázkám](#questions)
 
+<a id="institutions-package-bids"></a>
+
+### A New and Improved Design for Multiobject Iterative Auctions
+
+**Anthony M. Kwasnica, John O. Ledyard, David Porter and Christine DeMartini** · 2005 · Management Science 51 (3), 419–434 · EN · [Record · Záznam](<https://doi.org/10.1287/mnsc.1040.0334>)
+
+The experiments compare auction rules when items can be worth more together than apart. See also the earlier Caltech manuscript, section 7 and its discussion of exposure.
+
+Experimenty srovnávají pravidla aukcí, v nichž mají položky společně vyšší hodnotu než jednotlivě. Viz též oddíl 7 staršího rukopisu z Caltechu a rozbor rizika neúplného nákupu.
+
+[Why can’t public firms use market prices?](http://localhost:3000/#note/market-socialism) · [Can we plan without market prices?](http://localhost:3000/#note/calculation)
+
+[Back to questions · Zpět k otázkám](#questions)
+
 <a id="soviet-industrial-transition"></a>
 
 ### The Industrialization and Economic Development of Russia through the Lens of a Neoclassical Growth Model
@@ -2688,6 +2716,20 @@ Tucker tvrdí, že odstranění výsad v bankovnictví, držbě půdy, clech a p
 
 [Back to questions · Zpět k otázkám](#questions)
 
+<a id="extraction-maize-bags"></a>
+
+### Does access to improved grain storage technology increase farmers' welfare? Experimental evidence from maize farming in Ethiopia
+
+**Betelhem M. Negede, Hugo De Groote, Bart Minten and Maarten Voors** · 2024 · Journal of Agricultural Economics · EN · [Record · Záznam](<https://ideas.repec.org/a/bla/jageco/v75y2024i1p137-152.html>)
+
+Airtight bags bought farmers some extra storage time. A large seasonal price spread alone proved a poor guide to the welfare gain from better storage.
+
+Vzduchotěsné pytle umožnily zemědělcům skladovat úrodu o něco déle. Velký sezónní rozdíl cen sám špatně předpovídal přínos lepšího skladování pro domácnosti.
+
+[Can I freely accept a job if refusal means hunger?](http://localhost:3000/#note/work-or-starve) · [Can a tax on profits come out of wages?](http://localhost:3000/#note/tax-incidence) · [Why call taxes theft when society makes earnings possible?](http://localhost:3000/#note/taxation)
+
+[Back to questions · Zpět k otázkám](#questions)
+
 <a id="ethics-decision-rights"></a>
 
 ### The Intrinsic Value of Decision Rights
@@ -2727,6 +2769,20 @@ A trader may accept a good she has no use for because it will be easier to sell 
 Obchodnice může přijmout statek, který sama nepotřebuje, protože ho snáze prodá dál. V šesté a sedmé části Menger vysvětluje, jak se díky napodobování může z takového statku stát běžný prostředek směny. Jak skutečně vznikly peníze v určité společnosti, musí zkoumat historik.
 
 [Who would accept money without a state?](http://localhost:3000/#note/money-origins) · [Would a gold standard prevent crises?](http://localhost:3000/#note/gold-standard)
+
+[Back to questions · Zpět k otázkám](#questions)
+
+<a id="transitions-quebec"></a>
+
+### Multi-stakeholder Governance in Cooperative Organizations: Toward a New Framework for Research?
+
+**Catherine Leviten-Reid and Brett Fairbairn** · 2011 · Canadian Journal of Nonprofit and Social Economy Research 2 · EN · [PDF](<https://library.uniteddiversity.coop/Cooperatives/Multi-Stakeholder_Co-ops/Multi-stakeholder_Governance_in_Cooperative_Organizations.pdf>)
+
+This review compares fears of deadlock with evidence from cooperatives whose members have different roles. Attendance and board representation can diverge even when participants report smooth decisions.
+
+Přehled porovnává obavy z patové situace se zkušenostmi družstev, v nichž členové zastávají různé role. Účast na schůzích a zastoupení v představenstvu se mohou lišit, i když účastníci popisují hladké rozhodování.
+
+[What bargaining power would workers have?](http://localhost:3000/#note/workers) · [Why can’t public firms use market prices?](http://localhost:3000/#note/market-socialism)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -2954,6 +3010,20 @@ Soud v okrese Oklahoma odpustil dluh náhodně vybrané skupině. V tabulce 3 po
 
 [Back to questions · Zpět k otázkám](#questions)
 
+<a id="extraction-mineral-sourcing"></a>
+
+### Resource Cursed or Policy Cursed? US Regulation of Conflict Minerals and Violence in the Congo
+
+**Dominic P. Parker and Bryan Vadheim** · 2017 · Journal of the Association of Environmental and Resource Economists · EN · [Record · Záznam](<https://ideas.repec.org/a/ucp/jaerec/doi10.1086-689865.html>)
+
+When buyers avoid one mineral, armed groups can turn to other sources of revenue. Track what happens to nearby civilians as well as sales by each mine.
+
+Když se kupci začnou jedné surovině vyhýbat, mohou ozbrojené skupiny hledat příjmy jinde. Vedle tržeb jednotlivých dolů sledujme osud okolních obyvatel.
+
+[What stops a security firm from becoming a warlord?](http://localhost:3000/#note/warlords) · [Would competing protection agencies recreate the state?](http://localhost:3000/#note/protection-cartel) · [Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison)
+
+[Back to questions · Zpět k otázkám](#questions)
+
 <a id="markets-tinplate"></a>
 
 ### Did Late-Nineteenth-Century U.S. Tariffs Promote Infant Industries? Evidence from the Tinplate Industry
@@ -3066,6 +3136,20 @@ Klinické hodnocení v onkologii může trvat déle u prevence nebo časných st
 
 [Back to questions · Zpět k otázkám](#questions)
 
+<a id="institutions-course-match"></a>
+
+### Course Match: A Large-Scale Implementation of Approximate Competitive Equilibrium from Equal Incomes for Combinatorial Allocation
+
+**Eric Budish, Gérard P. Cachon, Judd B. Kessler and Abraham Othman** · 2017 · Operations Research 65 (2), 314–336 · EN · [Record · Záznam](<https://doi.org/10.1287/opre.2016.1544>)
+
+The journal abstract reports two semesters of allocating course schedules with artificial budgets. Students could value combinations without paying money for seats.
+
+Abstrakt článku popisuje dva semestry přidělování rozvrhů s umělými rozpočty. Studenti mohli ocenit kombinace předmětů bez peněžních plateb za místa.
+
+[Why can’t public firms use market prices?](http://localhost:3000/#note/market-socialism) · [Can we plan without market prices?](http://localhost:3000/#note/calculation)
+
+[Back to questions · Zpět k otázkám](#questions)
+
 <a id="ethics-authority-game"></a>
 
 ### The Lure of Authority: Motivation and Incentive Effects of Power
@@ -3105,6 +3189,20 @@ The researchers trace underpriced sales to some politically connected buyers and
 Autoři sledují prodeje pod cenou některým politicky napojeným kupcům a zkoumají vazby po návratu demokracie. Zpochybňují oprávněnost konkrétních převodů, aniž by tím odsuzovali všechny soukromé firmy.
 
 [Who gets a road when the state sells it?](http://localhost:3000/#note/privatization) · [Why tolerate inherited inequality?](http://localhost:3000/#note/inequality) · [How could a state disappear without a power vacuum?](http://localhost:3000/#note/transition)
+
+[Back to questions · Zpět k otázkám](#questions)
+
+<a id="transitions-russia-crash"></a>
+
+### Drinking in transition: trends in alcohol consumption in Russia 1994–2004
+
+**Francesca J. A. Perlman** · 2010 · BMC Public Health 10 · EN · [Text](<https://pmc.ncbi.nlm.nih.gov/articles/PMC2997093/>)
+
+Follow frequent heavy drinkers through the Russian financial crisis. Loss of income could curb purchases even when distress increased. The survey misses some of those most at risk.
+
+Sledujte muže s častou vysokou spotřebou alkoholu během ruské finanční krize. Ztráta příjmu mohla omezit nákupy i při rostoucí tísni. Některé nejohroženější lidi průzkum nezachytil.
+
+[How could a state disappear without a power vacuum?](http://localhost:3000/#note/transition) · [Who gets a road when the state sells it?](http://localhost:3000/#note/privatization)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -3287,6 +3385,20 @@ Before privatization in Wuxi, did collective producers waste machine capacity? A
 Plýtvaly kolektivní podniky ve Wu-si před privatizací kapacitou strojů? Srovnání efektivity zpochybňuje představu, že samotná nejasnost vlastnických práv brzdila výrobu. Neřeší však, kdo získal výnosy.
 
 [Does paying benefits keep people poor?](http://localhost:3000/#note/poverty) · [Why can’t public firms use market prices?](http://localhost:3000/#note/market-socialism)
+
+[Back to questions · Zpět k otázkám](#questions)
+
+<a id="transitions-colombia"></a>
+
+### Risk Protection, Service Use, and Health Outcomes under Colombia’s Health Insurance Program for the Poor
+
+**Grant Miller, Diana Pinto and Marcos Vera-Hernández** · 2013 · American Economic Journal: Applied Economics 5 · EN · [Text](<https://pmc.ncbi.nlm.nih.gov/articles/PMC4208673/>)
+
+Reconstructed eligibility cutoffs let researchers compare similar Colombian households facing different chances of insurance coverage. The results illuminate risk pooling under a subsidy. Transferring the estimates to Cuba would require evidence on local institutions.
+
+Rekonstrukce hranic nároku na pojištění umožňuje srovnat podobné kolumbijské domácnosti s různou šancí pojištění získat. Výsledky osvětlují sdílení rizik při dotovaném pojištění. Přenos odhadů na Kubu by vyžadoval znalost místních institucí.
+
+[Does competition reward cutting corners?](http://localhost:3000/#note/service-quality) · [Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -3518,6 +3630,20 @@ Mužům zapojeným do trestné činnosti v Libérii výzkumníci losem nabídli 
 
 [Back to questions · Zpět k otázkám](#questions)
 
+<a id="extraction-price-seasons"></a>
+
+### Food price seasonality in Africa: Measurement and extent
+
+**Christopher L. Gilbert, Luc Christiaensen and Jonathan Kaminski** · 2017 · Food Policy · EN · [Record · Záznam](<https://ideas.repec.org/a/eee/jfpoli/v67y2017icp119-132.html>)
+
+The way researchers pick peak and trough months can inflate apparent trading opportunities. The study also shows how much seasonal spreads differ by crop.
+
+Způsob výběru nejdražších a nejlevnějších měsíců může nadsadit odhad příležitostí k výdělku. Studie ukazuje i rozdílnou sezónnost cen různých plodin.
+
+[Can I freely accept a job if refusal means hunger?](http://localhost:3000/#note/work-or-starve) · [Can a tax on profits come out of wages?](http://localhost:3000/#note/tax-incidence) · [Why call taxes theft when society makes earnings possible?](http://localhost:3000/#note/taxation)
+
+[Back to questions · Zpět k otázkám](#questions)
+
 <a id="regimes-village-returns"></a>
 
 ### Incentive contracting versus ownership reforms: evidence from China's township and village enterprises
@@ -3585,6 +3711,20 @@ The authors read policy documents to distinguish intended deficit cuts from chan
 Autoři v dobových dokumentech odlišují záměrné snižování schodku od změn spojených s hospodářským cyklem. Odhadují krátkodobý pokles soukromé poptávky i HDP. Zaznamenané úmysly nemusejí vystihnout všechny důvody ke zpřísnění politiky.
 
 [Can public spending end a recession?](http://localhost:3000/#note/stimulus) · [Why would bad investments cause a general recession?](http://localhost:3000/#note/recession)
+
+[Back to questions · Zpět k otázkám](#questions)
+
+<a id="transitions-hometown"></a>
+
+### Political elites and hometown favoritism in famine-stricken China
+
+**James Kai-sing Kung and Titi Zhou** · 2021 · Journal of Comparative Economics 49 · EN · [Record · Záznam](<https://ideas.repec.org/a/eee/jcecon/v49y2021i1p22-37.html>)
+
+Trace grain sold back to the countryside through the hometown connections of Central Committee members. Lower losses where patrons had roots need not mean fewer deaths nationwide.
+
+Sledujte obilí prodávané zpět na venkov podle vazeb členů ústředního výboru k rodným místům. Nižší ztráty v rodištích vlivných lidí ještě nemusejí znamenat méně úmrtí v celé zemi.
+
+[Couldn’t we put all that knowledge online?](http://localhost:3000/#note/knowledge) · [Can we plan without market prices?](http://localhost:3000/#note/calculation) · [Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -3865,6 +4005,20 @@ In Andhra Pradesh, pupils who won vouchers scored higher in Hindi, a subject off
 V indickém státě Ándhrapradéš dosáhli žáci, kteří získali školní poukázku losem, lepších výsledků v hindštině, již vyučovaly jen soukromé školy. Po dvou ani čtyřech letech se ve společných předmětech neprokázala výhoda. Na výběru hodnocených předmětů tedy záleží, co si rodiny ze srovnání odnesou.
 
 [Do private schools teach more?](http://localhost:3000/#note/school-choice) · [Can schools manufacture political agreement?](http://localhost:3000/#note/curriculum) · [Does school choice belong to parents or children?](http://localhost:3000/#note/school-freedom)
+
+[Back to questions · Zpět k otázkám](#questions)
+
+<a id="extraction-rainfall-sales"></a>
+
+### Determinants and Consequences of Land Sales Market Participation: Panel Evidence from India
+
+**Klaus Deininger, Songqing Jin and Hari K. Nagarajan** · 2009 · World Development · EN · [Record · Záznam](<https://ideas.repec.org/a/eee/wdevel/v37y2009i2p410-421.html>)
+
+Household histories distinguish sales under pressure from purchases by newly prosperous farmers. The gains to buyers leave the sellers’ recovery open.
+
+Historie domácností pomáhají rozlišit prodeje pod tlakem od nákupů nově prosperujících zemědělců. Přínos pro kupující neříká, jak se zotavili prodávající.
+
+[Can the first owners close off an entire coast?](http://localhost:3000/#note/exclusion) · [Why should the first settler get the land?](http://localhost:3000/#note/ownership) · [Why can’t we own things together?](http://localhost:3000/#note/commons)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -4208,6 +4362,20 @@ Porovnejte změny čekacích lhůt v amerických státech s dočasným federáln
 
 [Back to questions · Zpět k otázkám](#questions)
 
+<a id="extraction-farm-investment"></a>
+
+### Getting Institutions “Right” for Whom? Credit Constraints and the Impact of Property Rights on the Quantity and Composition of Investment
+
+**Michael R. Carter and Pedro Olinto** · 2003 · American Journal of Agricultural Economics · EN · [Record · Záznam](<https://ideas.repec.org/a/oup/ajagec/v85y2003i1p173-186.html>)
+
+Distinguish improvements that stay with the land from tools a farmer can take away. Stronger rights can change the mix even where credit remains scarce.
+
+Rozlišme úpravy pevně spojené s půdou a nářadí, které si zemědělec může odvézt. Posílení práv může poměr investic změnit i při nedostatku úvěrů.
+
+[Can the first owners close off an entire coast?](http://localhost:3000/#note/exclusion) · [Why should the first settler get the land?](http://localhost:3000/#note/ownership) · [Why can’t we own things together?](http://localhost:3000/#note/commons)
+
+[Back to questions · Zpět k otázkám](#questions)
+
 <a id="cuts-kalecki"></a>
 
 ### Political Aspects of Full Employment
@@ -4222,6 +4390,20 @@ Kalecki vysvětluje, proč mohou někteří podnikatelé odporovat plné zaměst
 
 [Back to questions · Zpět k otázkám](#questions)
 
+<a id="transitions-class-rations"></a>
+
+### The “Class Ration” and Food Reserves during the Civil War
+
+**Mikhail Khodyakov** · 2021 · Quaestio Rossica 9 · EN · [Record · Záznam](<https://openalex.org/W3152415785>)
+
+Khodyakov traces the change from class labels to lists of priority workplaces. The English abstract describes archival evidence on the gap between ration norms and supplies but gives no household consumption series.
+
+Choďakov sleduje přechod od třídních kategorií k seznamům přednostně zásobovaných podniků. Anglický abstrakt popisuje archivní doklady o rozdílu mezi normami a dodávkami, neuvádí však řadu spotřeby domácností.
+
+[How could a state disappear without a power vacuum?](http://localhost:3000/#note/transition) · [Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison)
+
+[Back to questions · Zpět k otázkám](#questions)
+
 <a id="cz-rikovsky-podnikatelstvi"></a>
 
 ### Podnikatelství a konkurenční tržní proces v Rakouské škole a v díle J. A. Schumpetera
@@ -4233,6 +4415,20 @@ Kalecki vysvětluje, proč mohou někteří podnikatelé odporovat plné zaměst
 Říkovský porovnává Kirznerův objev přehlédnuté příležitosti se Schumpeterovým pojetím inovace. Představte si dopravce, který objeví opomíjenou trasu a pak vyvine levnější vůz. Vysvětlují obě teorie různá rozhodnutí uvnitř jedné firmy?
 
 [Couldn’t we put all that knowledge online?](http://localhost:3000/#note/knowledge) · [Why should owners keep the profit?](http://localhost:3000/#note/profits)
+
+[Back to questions · Zpět k otázkám](#questions)
+
+<a id="transitions-province"></a>
+
+### Revolution, State Building, and the Great Famine in China
+
+**Mingxing Liu, Victor Shih and Dong Zhang** · 2023 · Political Research Quarterly 76 · EN · [Record · Záznam](<https://openalex.org/W4294716480>)
+
+Biographies place provincial leaders in networks of local and central authority. Compare the direction of their links with mortality during the famine. A provincial average cannot establish who approved a specific shipment.
+
+Životopisy ukazují, jak byli vedoucí představitelé provincií napojeni na místní a ústřední moc. Srovnejte jejich vazby s úmrtností za hladomoru. Z provinčního průměru nelze určit, kdo schválil konkrétní zásilku.
+
+[Couldn’t we put all that knowledge online?](http://localhost:3000/#note/knowledge) · [Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -4414,6 +4610,20 @@ Změna pravidel ukazuje, jak rozhodci rozhodují sami a jak v senátu. Z častě
 
 [Back to questions · Zpět k otázkám](#questions)
 
+<a id="transitions-regional-losses"></a>
+
+### Regional 1932–1933 Famine Losses: A Comparative Analysis of Ukraine and Russia
+
+**Nataliia Levchuk and colleagues** · 2020 · Nationalities Papers 48 · EN · [Text](<https://doi.org/10.1017/nps.2019.55>)
+
+Levchuk and colleagues compare procurement and reconstructed excess deaths across Soviet regions. The article explicitly challenges an explanation based on urban supply priorities. Several authors also contributed to the Ukrainian regional study.
+
+Levčuková a její tým srovnávají výkup a rekonstruovaná nadúmrtí v sovětských regionech. Článek přímo zpochybňuje vysvětlení založené na prioritách městského zásobování. Několik autorů se podílelo i na studii ukrajinských oblastí.
+
+[Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison) · [Why call taxes theft when society makes earnings possible?](http://localhost:3000/#note/taxation) · [Couldn’t we put all that knowledge online?](http://localhost:3000/#note/knowledge)
+
+[Back to questions · Zpět k otázkám](#questions)
+
 <a id="soviet-naumenko-famine"></a>
 
 ### The Political Economy of Famine: The Ukrainian Famine of 1933
@@ -4470,6 +4680,20 @@ Publikovaný abstrakt spojuje prognózy vedení s investicemi. Průzkum zachycuj
 
 [Back to questions · Zpět k otázkám](#questions)
 
+<a id="extraction-minerals-conflict"></a>
+
+### This Mine Is Mine! How Minerals Fuel Conflicts in Africa
+
+**Nicolas Berman, Mathieu Couttenier, Dominic Rohner and Mathias Thoenig** · 2017 · American Economic Review · EN · [Record · Záznam](<https://ideas.repec.org/a/aea/aecrev/v107y2017i6p1564-1610.html>)
+
+World prices change the value of controlling a mine. This African comparison tests incentives for fighting at extraction sites, with no direct measure of rubber collection.
+
+Světové ceny mění hodnotu kontroly nad dolem. Africké srovnání zkoumá pobídky k boji v místech těžby. O sběru kaučuku přímo nevypovídá.
+
+[What stops a security firm from becoming a warlord?](http://localhost:3000/#note/warlords) · [Would competing protection agencies recreate the state?](http://localhost:3000/#note/protection-cartel) · [Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison)
+
+[Back to questions · Zpět k otázkám](#questions)
+
 <a id="chile-pavcnik"></a>
 
 ### Trade Liberalization, Exit, and Productivity Improvements: Evidence from Chilean Plants
@@ -4495,6 +4719,34 @@ Okishio explains why a comparison of equilibrium rates needs a separate account 
 Okishio vysvětluje, proč srovnání rovnovážných měr vyžaduje samostatný výklad cesty, kterou k nim konkurence dospěje. Zkoumá dynamiku bez technické změny. Nulový zisk vychází při určitých parametrech a počátečních podmínkách.
 
 [Why should owners keep the profit?](http://localhost:3000/#note/profits) · [Do machines create enough jobs for displaced workers?](http://localhost:3000/#note/automation) · [Can Austrian economics use equations and experiments?](http://localhost:3000/#note/math-models)
+
+[Back to questions · Zpět k otázkám](#questions)
+
+<a id="transitions-cuban-homes"></a>
+
+### Burden of hypertension and associated risks for cardiovascular mortality in Cuba: a prospective cohort study
+
+**Nurys Armas Rojas and colleagues** · 2019 · The Lancet Public Health 4 · EN · [Text](<https://pmc.ncbi.nlm.nih.gov/articles/PMC6365887/>)
+
+Home measurements help identify people missing from clinic lists. Read the successive denominators in table 2 before attributing a treatment gap to income or to a particular financing system.
+
+Měření v domácnostech pomáhá odhalit lidi chybějící v seznamech pacientů. Než mezeru v léčbě přičtete příjmům nebo určitému způsobu financování, všimněte si, jak se v tabulce 2 mění základ pro výpočet podílů.
+
+[Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison) · [Does competition reward cutting corners?](http://localhost:3000/#note/service-quality)
+
+[Back to questions · Zpět k otázkám](#questions)
+
+<a id="transitions-rural-aid"></a>
+
+### Regional variations of 1932–34 famine losses in Ukraine
+
+**Oleh Wolowyna and colleagues** · 2016 · Canadian Studies in Population 43 · EN · [Text](<https://doi.org/10.25336/P6KC7Q>)
+
+Regional totals conceal how widely the timing and amount of aid per rural inhabitant differed. Compare the direction of food deliveries with monthly excess mortality and the conditions for receiving help.
+
+Oblastní součty zastírají rozdíly v termínech i množství pomoci na obyvatele venkova. Porovnejte, kam dodávky směřovaly, s měsíční nadúmrtností a podmínkami pro získání pomoci.
+
+[Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison) · [Can I freely accept a job if refusal means hunger?](http://localhost:3000/#note/work-or-starve)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -4635,6 +4887,20 @@ Separate the risk of receiving a high-cost loan into differences across and with
 Studie rozlišuje, nakolik pravděpodobnost drahého úvěru vysvětlují rozdíly mezi věřiteli a nakolik rozdíly mezi jejich vlastními klienty. Soustředění rozdílů u rizikových institucí ponechává otevřené, kudy se k nim klienti dostali.
 
 [Will competition make discrimination disappear?](http://localhost:3000/#note/discrimination) · [How could a flat I can’t afford help me?](http://localhost:3000/#note/housing-supply) · [Why should the first settler get the land?](http://localhost:3000/#note/ownership)
+
+[Back to questions · Zpět k otázkám](#questions)
+
+<a id="extraction-tennessee-region"></a>
+
+### Local Economic Development, Agglomeration Economies, and the Big Push: 100 Years of Evidence from the Tennessee Valley Authority
+
+**Patrick Kline and Enrico Moretti** · 2014 · Quarterly Journal of Economics · EN · [Record · Záznam](<https://ideas.repec.org/a/oup/qjecon/v129y2014i1p275-331.html>)
+
+A US development program offers a way to distinguish gains from better infrastructure and gains from drawing firms together. Whether regional benefits survive national accounting depends on what happens elsewhere.
+
+Americký rozvojový program ukazuje, jak rozlišit přínos lepší infrastruktury od přínosu soustředění firem. O tom, co z místního přínosu zbude pro celou zemi, rozhodují i změny jinde.
+
+[Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison) · [Can we add up gains and losses?](http://localhost:3000/#note/welfare-comparisons) · [Is wage labor exploitation?](http://localhost:3000/#note/exploitation)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -4862,6 +5128,20 @@ Jednorázové odstupné umožní člověku hledat práci déle, přestože si ho
 
 [Back to questions · Zpět k otázkám](#questions)
 
+<a id="extraction-andean-migration"></a>
+
+### Free and Unfree Labour in the Colonial Andes in the Sixteenth and Seventeenth Centuries
+
+**Raquel Gil Montero** · 2011 · International Review of Social History · EN · [Text](<https://doi.org/10.1017/s0020859011000472>)
+
+A mine without a local draft attracted families needing money for tribute. Compare obligations in the home village with employment terms at the destination.
+
+Do dolu bez místní povinné služby přicházely rodiny hledající peníze na tribut. Srovnejme povinnosti v domovské obci s pracovními podmínkami v cíli.
+
+[Is wage labor exploitation?](http://localhost:3000/#note/exploitation) · [Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison) · [Could the rich just pay to hurt people?](http://localhost:3000/#note/restitution)
+
+[Back to questions · Zpět k otázkám](#questions)
+
 <a id="reform-cuba-banks"></a>
 
 ### The Impact of US Sanctions on Cuba’s Economic Development
@@ -4992,6 +5272,20 @@ Long a Johnson zkoumají, jak společenské zvyklosti udržují nerovné postave
 
 [Back to questions · Zpět k otázkám](#questions)
 
+<a id="extraction-potosi-ledger"></a>
+
+### Dynamics of Continuity and Change: Shifts in Labour Relations in the Potosí Mines (1680–1812)
+
+**Rossana Barragán Romano** · 2016 · International Review of Social History · EN · [Text](<https://doi.org/10.1017/s0020859016000511>)
+
+Mining records connect the same workers to compulsory shifts and independent activity. The 1762 bank ledger gives a measure of silver sales, while family earnings require accounting for expenses.
+
+Báňské záznamy spojují tytéž pracovníky s povinnými směnami i samostatnou činností. Bankovní kniha z roku 1762 ukazuje prodeje stříbra, pro zjištění výdělků rodin však musíme odečíst výdaje.
+
+[Is wage labor exploitation?](http://localhost:3000/#note/exploitation) · [Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison) · [Could the rich just pay to hurt people?](http://localhost:3000/#note/restitution)
+
+[Back to questions · Zpět k otázkám](#questions)
+
 <a id="cuts-crawford-hospitals"></a>
 
 ### Long-term care spending and hospital use among the older population in England
@@ -5020,6 +5314,34 @@ Bubb a Kaufman nacházejí na bodových hranicích změny prověřování žadat
 
 [Back to questions · Zpět k otázkám](#questions)
 
+<a id="transitions-petrograd"></a>
+
+### Rations, Labour and Social Justice: The Workers and the Ration System in Petrograd in the Era of the Russian Civil War, 1918-1921
+
+**Ryu Han-su (류한수)** · 2012 · 러시아연구 (Russian Studies) 22 · EN · [Record · Záznam](<https://doi.org/10.22414/rusins.2012.22.2.235>)
+
+Petrograd workers disputed which jobs deserved better rations. The English abstract reports that privileged factories showed no productivity advantage. The comparison cannot tell us how those factories would have performed if food deliveries had stopped.
+
+Petrohradští dělníci se přeli o to, která práce si zaslouží vyšší příděly. Podle anglického abstraktu neměly zvýhodněné závody vyšší produktivitu. Ze srovnání nezjistíme, jak by si vedly při zastavení dodávek potravin.
+
+[How could a state disappear without a power vacuum?](http://localhost:3000/#note/transition) · [Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison)
+
+[Back to questions · Zpět k otázkám](#questions)
+
+<a id="transitions-eroski"></a>
+
+### Efficiency in Employee-Owned Enterprises: An Econometric Case Study of Mondragon
+
+**Saioa Arando, Monica Gago, Derek C. Jones and Takao Kato** · 2015 · ILR Review 68 · EN · [Record · Záznam](<https://ideas.repec.org/a/sae/ilrrev/v68y2015i2p398-425.html>)
+
+Arando and colleagues compare stores within one retail group. Sales growth, ownership and workers’ satisfaction tell different stories. The stores operate in markets, so extrapolation to a single investment authority is risky.
+
+Arandová a její tým porovnávají prodejny jedné maloobchodní skupiny. Růst tržeb, vlastnické vztahy a spokojenost zaměstnanců dávají různé obrazy. Prodejny působí na trhu, takže zobecnění na soustavu s jediným investičním orgánem je ošidné.
+
+[What bargaining power would workers have?](http://localhost:3000/#note/workers) · [Why can’t public firms use market prices?](http://localhost:3000/#note/market-socialism) · [Can we plan without market prices?](http://localhost:3000/#note/calculation)
+
+[Back to questions · Zpět k otázkám](#questions)
+
 <a id="empire-concession-borders"></a>
 
 ### Concessions, Violence, and Indirect Rule: Evidence from the Congo Free State
@@ -5031,6 +5353,20 @@ Former concession borders let the authors compare development in nearby communit
 Hranice bývalých koncesí umožňují autorům porovnat vývoj v sousedních obcích. Zjištění, že slabší kontrolu místních představitelů provází silnější vzájemná důvěra, zpochybňuje jednoduchá vysvětlení úpadku institucí.
 
 [What stops a security firm from becoming a warlord?](http://localhost:3000/#note/warlords) · [Would competing protection agencies recreate the state?](http://localhost:3000/#note/protection-cartel) · [Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison) · [What stops a monopoly from raising prices forever?](http://localhost:3000/#note/monopoly)
+
+[Back to questions · Zpět k otázkám](#questions)
+
+<a id="transitions-izhevsk"></a>
+
+### Acute alcohol-related dysfunction as a predictor of employment status in a longitudinal study of working-age men in Izhevsk, Russia
+
+**Sarah Cook, Bianca DeStavola, Lyudmila Saburova and David A. Leon** · 2014 · Addiction 109 · EN · [Text](<https://pmc.ncbi.nlm.nih.gov/articles/PMC3992905/>)
+
+In Izhevsk the pattern of drinking predicted later absence from regular paid employment better than total annual intake. This later cohort illuminates selection without identifying a privatization effect.
+
+V Iževsku předpovídal způsob pití pozdější absenci pravidelné placené práce lépe než celková roční spotřeba. Tato pozdější kohorta pomáhá pochopit výběr pracovníků, ale neurčuje účinek privatizace.
+
+[Who gets a road when the state sells it?](http://localhost:3000/#note/privatization) · [How could a state disappear without a power vacuum?](http://localhost:3000/#note/transition)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -5059,6 +5395,20 @@ Links between firms and banks before the German banking crisis help identify com
 Vazby firem a bank před německou bankovní krizí pomáhají určit, které obce více zasáhl pád banky. Větší místní přírůstky nacistických hlasů po úvěrovém otřesu málo prozradí o záměrném financování kampaně.
 
 [Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison) · [Can a run destroy a solvent bank?](http://localhost:3000/#note/bank-runs)
+
+[Back to questions · Zpět k otázkám](#questions)
+
+<a id="transitions-war-shops"></a>
+
+### Colonial Biopolitics and the Great Bengal Famine of 1943
+
+**Senjuti Mallik** · 2023 · GeoJournal 88 · EN · [Text](<https://pmc.ncbi.nlm.nih.gov/articles/PMC9735018/>)
+
+Mallik connects preferential supplies for war industries with colonial priorities. Read the institutional argument alongside the 1945 inquiry’s evidence about actual shortages in employers’ shops.
+
+Malliková spojuje přednostní zásobování válečného průmyslu s koloniálními prioritami. Srovnejte její rozbor institucí s doklady o skutečných výpadcích v podnikových prodejnách ze zprávy komise z roku 1945.
+
+[Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison) · [Does paying benefits keep people poor?](http://localhost:3000/#note/poverty)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -5143,6 +5493,34 @@ High wages gave British firms a reason to mechanize, while dear cotton delayed t
 Vysoké mzdy motivovaly britské podniky k mechanizaci, zatímco drahá bavlna nástup jejich převahy zdržela. Srovnání vysvětluje výrobní náklady, ale neměří volnost při stanovování cel.
 
 [What if free trade ruins a whole town?](http://localhost:3000/#note/trade-shock) · [Did the Industrial Revolution quickly make workers richer?](http://localhost:3000/#note/factory-wages) · [Do machines create enough jobs for displaced workers?](http://localhost:3000/#note/automation)
+
+[Back to questions · Zpět k otázkám](#questions)
+
+<a id="extraction-british-breach"></a>
+
+### Coercive Contract Enforcement: Law and the Labor Market in Nineteenth Century Industrial Britain
+
+**Suresh Naidu and Noam Yuchtman** · 2013 · American Economic Review · EN · [Record · Záznam](<https://www.aeaweb.org/articles?id=10.1257/aer.103.1.107>)
+
+Compare prosecutions when employers need more labor and wages once criminal penalties disappear. Britain offers a test of the value employers placed on restricting exit.
+
+Sledujme stíhání při rostoucí poptávce po práci a mzdy po zrušení trestních postihů. Británie umožňuje zkoumat, jak výhodné bylo pro zaměstnavatele omezit odchod pracovníků.
+
+[What does a victim have the right to demand?](http://localhost:3000/#note/punishment) · [Is wage labor exploitation?](http://localhost:3000/#note/exploitation) · [What bargaining power would workers have?](http://localhost:3000/#note/workers)
+
+[Back to questions · Zpět k otázkám](#questions)
+
+<a id="extraction-georgia-capacity"></a>
+
+### “The Spawn of Slavery”? Race, State Capacity, and the Development of Carceral Institutions in the Postbellum South
+
+**Susanne Schwarz** · 2023 · Studies in American Political Development · EN · [Text](<https://doi.org/10.1017/s0898588x22000281>)
+
+Georgia’s prison system faced financial pressure after emancipation. Tracing who introduced leasing and who later defended it helps distinguish the origins of coercion from its persistence.
+
+Po zrušení otroctví se vězeňství v Georgii dostalo pod finanční tlak. Zkoumání iniciátorů pronájmu vězňů i jeho pozdějších obhájců pomáhá odlišit důvody vzniku a přetrvávání nátlaku.
+
+[What does a victim have the right to demand?](http://localhost:3000/#note/punishment) · [Is wage labor exploitation?](http://localhost:3000/#note/exploitation) · [What bargaining power would workers have?](http://localhost:3000/#note/workers)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -5314,6 +5692,48 @@ Geloso a Leeson porovnávají středověký Island s dalšími tehdejšími evro
 
 [Back to questions · Zpět k otázkám](#questions)
 
+<a id="extraction-cotton-patents"></a>
+
+### Necessity Is the Mother of Invention: Input Supplies and Directed Technical Change
+
+**W. Walker Hanlon** · 2015 · Econometrica · EN · [Record · Záznam](<https://ideas.repec.org/a/wly/emetrp/v83y2015ip67-100.html>)
+
+The cotton shortage redirected invention toward machines better suited to Indian fiber. Wartime adaptation reveals what an established industrial network could do under pressure.
+
+Nedostatek bavlny nasměroval vynálezce ke strojům vhodnějším pro indické vlákno. Válečné přizpůsobení ukazuje možnosti již vybudované průmyslové sítě.
+
+[Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison) · [Could the rich just pay to hurt people?](http://localhost:3000/#note/restitution) · [Is wage labor exploitation?](http://localhost:3000/#note/exploitation)
+
+[Back to questions · Zpět k otázkám](#questions)
+
+<a id="extraction-cotton-towns"></a>
+
+### Temporary Shocks and Persistent Effects in Urban Economies: Evidence from British Cities after the U.S. Civil War
+
+**W. Walker Hanlon** · 2017 · Review of Economics and Statistics · EN · [Record · Záznam](<https://ideas.repec.org/a/tpr/restat/v99y2017i1p67-79.html>)
+
+Compare the populations of British cotton towns and their less exposed neighbors. A short interruption can change where workers settle for decades.
+
+Srovnejme vývoj obyvatelstva v britských bavlnářských městech a méně zasažených městech v okolí. I krátký výpadek může na desetiletí ovlivnit, kde se lidé usadí.
+
+[Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison) · [Could the rich just pay to hurt people?](http://localhost:3000/#note/restitution) · [Is wage labor exploitation?](http://localhost:3000/#note/exploitation)
+
+[Back to questions · Zpět k otázkám](#questions)
+
+<a id="extraction-indonesia-plants"></a>
+
+### Agglomeration Economies and Productivity Growth in Manufacturing Industry: Empirical Evidence from Indonesia
+
+**Wahyu Widodo, Ruhul Salim and Harry Bloch** · 2014 · Economic Record · EN · [Record · Záznam](<https://ideas.repec.org/a/bla/ecorec/v90y2014ip41-58.html>)
+
+Productivity growth and the clustering of similar firms move together in modern Indonesia. Use the relationship to ask what a colonial factory might have changed beyond business addresses.
+
+V moderní Indonésii souvisí růst produktivity se soustředěním podobných podniků. Vztah vede k otázce, co mohl koloniální závod změnit vedle adres firem.
+
+[Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison) · [Can we add up gains and losses?](http://localhost:3000/#note/welfare-comparisons) · [Is wage labor exploitation?](http://localhost:3000/#note/exploitation)
+
+[Back to questions · Zpět k otázkám](#questions)
+
 <a id="emp-pretrial-detention"></a>
 
 ### The Effects of Pretrial Detention on Conviction, Future Crime, and Employment: Evidence from Randomly Assigned Judges
@@ -5444,6 +5864,20 @@ The introduction explains eligibility. Read sections 4.2–4.4 for education, em
 
 [Back to questions · Zpět k otázkám](#questions)
 
+<a id="institutions-pravda-councils"></a>
+
+### Workers Participation in Czechoslovakia, 1968–69
+
+**Alex Pravda** · 1977 · Canadian Slavonic Papers 19 (3), 312–334 · EN · [Record · Záznam](<https://doi.org/10.1080/00085006.1977.11091495>)
+
+The published abstract traces changing support for enterprise councils among managers, technical staff, workers and unions during the reform and after the invasion.
+
+Abstrakt článku sleduje proměny podpory podnikových rad mezi vedoucími, techniky, dělníky a odbory během reformy i po invazi.
+
+[Why can’t public firms use market prices?](http://localhost:3000/#note/market-socialism) · [Can we plan without market prices?](http://localhost:3000/#note/calculation)
+
+[Back to questions · Zpět k otázkám](#questions)
+
 <a id="exit-remedy"></a>
 
 ### Secession
@@ -5486,6 +5920,20 @@ Opatření, které má dostat dostupné vakcíny k pacientům, může ovlivnit i
 
 [Back to questions · Zpět k otázkám](#questions)
 
+<a id="livelihoods-oregon-valuation"></a>
+
+### The Value of Medicaid: Interpreting Results from the Oregon Health Insurance Experiment
+
+**Amy Finkelstein, Nathaniel Hendren and Erzo F. P. Luttmer** · 2019 · Journal of Political Economy 127(6), 2836–2874 · EN · [Record · Záznam](<https://ideas.repec.org/a/ucp/jpolec/doi10.1086-702238.html>)
+
+How much income would a patient give up for public insurance? The Oregon study separates the value of avoiding risk from payments that reimburse providers for previously uncompensated care.
+
+Jaké části příjmu by se pacient vzdal za veřejné pojištění? Oregonská studie odlišuje hodnotu ochrany před rizikem od plateb poskytovatelům za péči, kterou dříve poskytovali bez úhrady.
+
+[Does paying benefits keep people poor?](http://localhost:3000/#note/poverty) · [Can we add up gains and losses?](http://localhost:3000/#note/welfare-comparisons)
+
+[Back to questions · Zpět k otázkám](#questions)
+
 <a id="labor-swiss-border"></a>
 
 ### The Abolition of Immigration Restrictions and the Performance of Firms and Workers: Evidence from Switzerland
@@ -5497,6 +5945,48 @@ The Swiss reform reached firms close to the border more strongly than those fart
 Švýcarská reforma se více dotkla firem blízko hranic než těch vzdálenějších. Zaměřte se na podniky, které už před reformou hlásily nedostatek kvalifikovaných lidí. Studie zkoumá přístup k práci přes hranice. Lidé, kteří denně dojíždějí, mohou dál bydlet v zemi původu.
 
 [Can private owners close a border to invited guests?](http://localhost:3000/#note/immigration) · [What bargaining power would workers have?](http://localhost:3000/#note/workers) · [Couldn’t we put all that knowledge online?](http://localhost:3000/#note/knowledge)
+
+[Back to questions · Zpět k otázkám](#questions)
+
+<a id="institutions-greek-hires"></a>
+
+### Minimum wages and firm employment: Evidence from a minimum wage reduction in Greece
+
+**Andreas Georgiadis, Ioannis Kaplanis and Vassilis Monastiriotis** · 2020 · Economics Letters 193, 109255 · EN · [Record · Záznam](<https://ideas.repec.org/a/eee/ecolet/v193y2020ics0165176520301750.html>)
+
+The journal abstract compares changes in hiring and wages in firms with different shares of young employees after the Greek minimum wage cut.
+
+Abstrakt článku porovnává změny náboru a mezd po řeckém snížení minimální mzdy ve firmách s různým zastoupením mladých zaměstnanců.
+
+[Do we owe the national debt to ourselves?](http://localhost:3000/#note/public-debt) · [Can a run destroy a solvent bank?](http://localhost:3000/#note/bank-runs)
+
+[Back to questions · Zpět k otázkám](#questions)
+
+<a id="institutions-recovered-firms"></a>
+
+### Worker takeovers: a comparative analysis of employee buyouts, other worker-managed firms, and conventional firms in Uruguay
+
+**Andrés Dean** · 2024 · Journal of Institutional Economics 20, e22 · EN · [Record · Záznam](<https://doi.org/10.1017/S1744137424000080>)
+
+The published abstract distinguishes survival of firms rescued by workers from the incomes those workers subsequently earned in Uruguay.
+
+Abstrakt článku rozlišuje mezi přežitím podniků zachráněných pracovníky a příjmy, které tito pracovníci následně pobírali v Uruguayi.
+
+[Why can’t public firms use market prices?](http://localhost:3000/#note/market-socialism) · [What bargaining power would workers have?](http://localhost:3000/#note/workers)
+
+[Back to questions · Zpět k otázkám](#questions)
+
+<a id="livelihoods-indonesian-campaigns"></a>
+
+### Multinationals and Anti-sweatshop Activism
+
+**Ann Harrison and Jason Scorse** · 2010 · American Economic Review 100(1), 247–273 · EN · [Record · Záznam](<https://www.aeaweb.org/articles?id=10.1257/aer.100.1.247>)
+
+Investigate wage increases following campaigns against sweatshops in Indonesia. A gain in a factory that stayed open must be weighed against what happened to smaller plants and future investment.
+
+Prozkoumejte růst mezd po kampaních proti špatným pracovním podmínkám v Indonésii. Zisky zaměstnanců továren, které zůstaly v provozu, je třeba posuzovat i ve světle osudu menších závodů a budoucích investic.
+
+[Is wage labor exploitation?](http://localhost:3000/#note/exploitation) · [What if free trade ruins a whole town?](http://localhost:3000/#note/trade-shock) · [Why tolerate inherited inequality?](http://localhost:3000/#note/inequality) · [Did the Industrial Revolution quickly make workers richer?](http://localhost:3000/#note/factory-wages)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -5553,6 +6043,20 @@ Compare departures when everyone gets a similar raise with departures when a col
 Srovnejte odchody zaměstnanců, když všichni dostanou přidáno podobně a když si jeden kolega polepší víc. Oba vlivy pomáhají rozlišit skoky v systému odměňování jednoho obchodního řetězce. Tam, kde rozdíly v platu odpovídají zjevně odlišným povinnostem, mohou lidé reagovat jinak.
 
 [Can an employer profit from keeping a job vacant?](http://localhost:3000/#note/monopsony) · [What bargaining power would workers have?](http://localhost:3000/#note/workers) · [Why tolerate inherited inequality?](http://localhost:3000/#note/inequality)
+
+[Back to questions · Zpět k otázkám](#questions)
+
+<a id="livelihoods-worker-flows"></a>
+
+### Minimum Wage Shocks, Employment Flows, and Labor Market Frictions
+
+**Arindrajit Dube, T. William Lester and Michael Reich** · 2016 · Journal of Labor Economics 34(3), 663–704 · EN · [Record · Záznam](<https://ideas.repec.org/a/ucp/jlabec/doi10.1086-685449.html>)
+
+Follow the people entering and leaving jobs around US state borders. Fewer hires can accompany longer stays at the same workplace, which complicates an inference about excluded job seekers.
+
+Sledujte nástupy a odchody zaměstnanců v okolí hranic amerických států. Méně nástupů se může pojit s delším setrváním u stejného zaměstnavatele. Těžko z toho vyvozovat, kdo se do práce vůbec nedostal.
+
+[Does a higher minimum wage cost jobs?](http://localhost:3000/#note/minimum-wage) · [Can an employer profit from keeping a job vacant?](http://localhost:3000/#note/monopsony) · [Do unions raise wages by excluding other workers?](http://localhost:3000/#note/unions)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -5651,6 +6155,20 @@ A new building can attract both tenants and shops. The authors compare rents clo
 Nový dům může přilákat nájemníky i obchody. Autoři srovnávají nájemné v okolí velkých novostaveb s nájemným ve větší vzdálenosti nebo poblíž pozdější výstavby. Odhad zachycuje celkový místní dopad. Osud konkrétní domácnosti, které hrozí vystěhování, z něj nevyčteme.
 
 [How could a flat I can’t afford help me?](http://localhost:3000/#note/housing-supply) · [What if a project benefits people who never pay?](http://localhost:3000/#note/externalities) · [Does paying benefits keep people poor?](http://localhost:3000/#note/poverty)
+
+[Back to questions · Zpět k otázkám](#questions)
+
+<a id="livelihoods-coverage-turnover"></a>
+
+### Employment-Based Health Insurance and Job Mobility: Is there Evidence of Job-Lock?
+
+**Brigitte C. Madrian** · 1994 · The Quarterly Journal of Economics 109(1), 27–54 · EN · [Record · Záznam](<https://ideas.repec.org/a/oup/qjecon/v109y1994i1p27-54..html>)
+
+An employer benefit can make a job attractive and costly to leave. This US health insurance study suggests how to investigate the same question about workplace child care.
+
+Zaměstnanecká výhoda může zároveň zvýšit přitažlivost práce a prodražit odchod. Americká studie zdravotního pojištění naznačuje, jak stejnou otázku zkoumat u podnikové péče o děti.
+
+[Does competition reward cutting corners?](http://localhost:3000/#note/service-quality) · [Does paying benefits keep people poor?](http://localhost:3000/#note/poverty)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -6074,6 +6592,20 @@ Swiss lawyers weighed equal pension shares against compensation for future disad
 
 [Back to questions · Zpět k otázkám](#questions)
 
+<a id="livelihoods-mexican-insurance"></a>
+
+### Public policy for the poor? A randomised assessment of the Mexican universal health insurance programme
+
+**Gary King and colleagues** · 2009 · The Lancet 373(9673), 1447–1454 · EN · [Record · Záznam](<https://europepmc.org/article/MED/19359034>)
+
+The Mexican insurance experiment separates protection against a ruinous bill from an improvement in health. It also shows how much the length of follow-up matters when the two outcomes can arrive at different times.
+
+Mexický pokus s pojištěním rozlišuje ochranu před finančně neúnosným účtem a zlepšení zdraví. Ukazuje také, proč záleží na délce sledování, když se oba výsledky mohou dostavit v různou dobu.
+
+[Does paying benefits keep people poor?](http://localhost:3000/#note/poverty) · [Can we add up gains and losses?](http://localhost:3000/#note/welfare-comparisons) · [Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison)
+
+[Back to questions · Zpět k otázkám](#questions)
+
 <a id="research-mariel-revisited"></a>
 
 ### The Wage Impact of the Marielitos: A Reappraisal
@@ -6214,6 +6746,20 @@ Sichuan’s county data challenge a weather-only explanation. Bramall argues for
 
 [Back to questions · Zpět k otázkám](#questions)
 
+<a id="livelihoods-building-earnings"></a>
+
+### The Impact of Supply Constraints on House Prices in England
+
+**Christian A. L. Hilber and Wouter Vermeulen** · 2016 · The Economic Journal 126(591), 358–405 · EN · [Record · Záznam](<https://ideas.repec.org/a/wly/econjl/v126y2016i591p358-405.html>)
+
+Compare the effects of rising local incomes where a builder needs permission and where the scarce input is land. The authors find different patterns across English planning areas.
+
+Porovnejte dopady růstu místních příjmů tam, kde stavebník obtížně získává povolení, a tam, kde scházejí pozemky. V různých částech Anglie nacházejí autoři odlišné výsledky.
+
+[Did the Industrial Revolution quickly make workers richer?](http://localhost:3000/#note/factory-wages) · [Why tolerate inherited inequality?](http://localhost:3000/#note/inequality)
+
+[Back to questions · Zpět k otázkám](#questions)
+
 <a id="history-industry"></a>
 
 ### The Role of Private Property in the Nazi Economy: The Case of Industry
@@ -6337,6 +6883,20 @@ Time diaries and alternative wages put a value on household services. The estima
 Deníky o využití času a různé mzdové sazby umožňují ocenit služby domácností. Odhad závisí na metodě ocenění a zahrnuje mnohem víc než péči o děti.
 
 [Is wage labor exploitation?](http://localhost:3000/#note/exploitation) · [Why can’t we count materials and hours?](http://localhost:3000/#note/opportunity-cost) · [Can we add up gains and losses?](http://localhost:3000/#note/welfare-comparisons)
+
+[Back to questions · Zpět k otázkám](#questions)
+
+<a id="institutions-slouf-skoda"></a>
+
+### Samosprávný socialismus v československém průmyslu, 1968–1969
+
+**Jakub Šlouf** · 2020 · Soudobé dějiny 27 (1), 9–57 · CS · [PDF](<https://sd.usd.cas.cz/pdfs/sod/2020/01/01.pdf>)
+
+Šlouf uses factory and party records to reconstruct the director selection at Škoda Plzeň, contested dismissals and the reversal in 1969. See pages 36–40 and 54.
+
+Šlouf na základě podnikových a stranických záznamů rekonstruuje výběr ředitele plzeňské Škody, sporná odvolání a obrat v roce 1969. Viz strany 36–40 a 54.
+
+[Why can’t public firms use market prices?](http://localhost:3000/#note/market-socialism) · [Can we plan without market prices?](http://localhost:3000/#note/calculation)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -6508,6 +7068,20 @@ V obchodních čtvrtích Los Angeles se ze společných prostředků hradily mí
 
 [Back to questions · Zpět k otázkám](#questions)
 
+<a id="institutions-job-stability"></a>
+
+### Wages, Employment, and Capital in Capitalist and Worker-Owned Firms
+
+**John Pencavel, Luigi Pistaferri and Fabiano Schivardi** · 2006 · Industrial and Labor Relations Review 60 (1), 23–44 · EN · [Record · Záznam](<https://ideas.repec.org/a/sae/ilrrev/v60y2006i1p23-44.html>)
+
+Matched Italian records reveal different patterns of wage and employment stability. The authors also describe the position of nonmembers in IZA Discussion Paper 2188.
+
+Propojené italské záznamy ukazují odlišnou stabilitu mezd a zaměstnanosti. Autoři také popisují postavení nečlenů v diskusní studii IZA č. 2188.
+
+[Why can’t public firms use market prices?](http://localhost:3000/#note/market-socialism) · [What bargaining power would workers have?](http://localhost:3000/#note/workers)
+
+[Back to questions · Zpět k otázkám](#questions)
+
 <a id="rent-catalonia"></a>
 
 ### Effectiveness and supply effects of high-coverage rent control policies
@@ -6533,6 +7107,20 @@ In US retail, employment rose after minimum wage increases in the most concentra
 V americkém maloobchodu po zvýšení minimální mzdy rostla zaměstnanost tam, kde místnímu trhu práce nejvíce dominovalo pár firem. To odpovídá modelu, v němž zaměstnavatelé dokážou držet mzdy pod úrovní, která by se ustálila za konkurence. Ze samotné koncentrace trhu nevyčteme, jak snadno může zaměstnanec změnit práci.
 
 [Can an employer profit from keeping a job vacant?](http://localhost:3000/#note/monopsony) · [Does a higher minimum wage cost jobs?](http://localhost:3000/#note/minimum-wage)
+
+[Back to questions · Zpět k otázkám](#questions)
+
+<a id="institutions-swedish-fuel"></a>
+
+### Carbon Taxes and CO2 Emissions: Sweden as a Case Study
+
+**Julius J. Andersson** · 2019 · American Economic Journal: Economic Policy 11 (4), 1–30 · EN · [Record · Záznam](<https://www.aeaweb.org/articles?id=10.1257/pol.20170144>)
+
+The journal abstract measures Swedish transport emissions against a weighted combination of other economies after carbon and value-added taxes on fuel.
+
+Abstrakt článku porovnává švédské emise z dopravy po zavedení uhlíkové daně a DPH na paliva s váženou kombinací jiných ekonomik.
+
+[Who stops a factory from poisoning my water?](http://localhost:3000/#note/pollution) · [What if a project benefits people who never pay?](http://localhost:3000/#note/externalities)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -6603,6 +7191,20 @@ The 1920 sowing campaign exposes the difference between enforcing a grain monopo
 Osevní kampaň z roku 1920 ukazuje rozdíl mezi vynucením obilního monopolu a obnovou schopnosti obilí vypěstovat. Lih rekonstruuje spory mezi představiteli správy. Z jejich návrhů samotných lze o úrodě při jiné politice vyčíst jen málo.
 
 [How could a state disappear without a power vacuum?](http://localhost:3000/#note/transition) · [Couldn’t we put all that knowledge online?](http://localhost:3000/#note/knowledge)
+
+[Back to questions · Zpět k otázkám](#questions)
+
+<a id="livelihoods-supplier-safety"></a>
+
+### Multinational Enforcement of Labor Law: Experimental Evidence on Strengthening Occupational Safety and Health Committees
+
+**Laura Boudreau** · 2024 · Econometrica 92(4), 1269–1308 · EN · [Record · Záznam](<https://www.econometricsociety.org/publications/econometrica/2024/07/01/Multinational-Enforcement-of-Labor-Law-Experimental-Evidence-on-Strengthening-Occupational-Safety-and-Health-Committees>)
+
+An experiment in Bangladesh asks whether a clothing buyer can get a supplier to make a statutory safety committee effective. Management quality helps explain why workers in different factories had different experiences.
+
+Experiment v Bangladéši zkoumá, zda může odběratel oděvů přimět dodavatele, aby u něj skutečně fungoval zákonem předepsaný bezpečnostní výbor. Rozdílné zkušenosti zaměstnanců jednotlivých továren pomáhá vysvětlit kvalita vedení.
+
+[Is wage labor exploitation?](http://localhost:3000/#note/exploitation) · [What if free trade ruins a whole town?](http://localhost:3000/#note/trade-shock) · [Did the Industrial Revolution quickly make workers richer?](http://localhost:3000/#note/factory-wages)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -6732,6 +7334,20 @@ Abstrakt rozlišuje vliv provládního vysílání před jmenováním kancléře
 
 [Back to questions · Zpět k otázkám](#questions)
 
+<a id="institutions-private-engagement"></a>
+
+### Returns to Shareholder Activism: Evidence from a Clinical Study of the Hermes UK Focus Fund
+
+**Marco Becht, Julian Franks, Colin Mayer and Stefano Rossi** · 2009 · The Review of Financial Studies 22 (8), 3093–3129 · EN · [Record · Záznam](<https://ideas.repec.org/a/oup/rfinst/v22y2009i8p3093-3129.html>)
+
+The journal abstract describes private records of a British fund’s discussions with management. Compare the information available to researchers using only public votes.
+
+Abstrakt článku popisuje interní záznamy rozhovorů britského fondu s vedením firem. Porovnejte je s informacemi dostupnými jen z veřejných hlasování.
+
+[Why tolerate inherited inequality?](http://localhost:3000/#note/inequality) · [What bargaining power would workers have?](http://localhost:3000/#note/workers)
+
+[Back to questions · Zpět k otázkám](#questions)
+
 <a id="hunger-siblings"></a>
 
 ### Child Labor and the Labor Supply of Other Household Members: Evidence from 1920 America
@@ -6844,6 +7460,20 @@ Růst na venkově a změny nerovnosti vysvětlují, proč z podobného přírůs
 
 [Back to questions · Zpět k otázkám](#questions)
 
+<a id="livelihoods-emergency-tenancies"></a>
+
+### Unpolicing the Urban Poor: Consequences of Third-Party Policing for Inner-City Women
+
+**Matthew Desmond and Nicol Valdez** · 2013 · American Sociological Review 78(1), 117–141 · EN · [Record · Záznam](<https://openalex.org/works/W2147113541>)
+
+What happens when an owner can face a penalty after a tenant calls the police? Milwaukee’s experience suggests a reason to check on the safety of former tenants before crediting an owner for fewer calls.
+
+Co se stane, když majiteli hrozí sankce poté, co nájemník zavolá policii? Zkušenost z Milwaukee ukazuje, proč je dobré zjistit i osud bývalých nájemníků, než majitele pochválíme za pokles počtu volání.
+
+[What stops a security firm from becoming a warlord?](http://localhost:3000/#note/warlords) · [Would competing protection agencies recreate the state?](http://localhost:3000/#note/protection-cartel)
+
+[Back to questions · Zpět k otázkám](#questions)
+
 <a id="history-top"></a>
 
 ### Top Wealth in America: New Estimates Under Heterogeneous Returns
@@ -6900,6 +7530,20 @@ Vznikne po vyloučení zahraničních zemědělských pracovníků stejný poče
 
 [Back to questions · Zpět k otázkám](#questions)
 
+<a id="livelihoods-canadian-return"></a>
+
+### How Does Job-Protected Maternity Leave Affect Mothers' Employment?
+
+**Michael Baker and Kevin Milligan** · 2008 · Journal of Labor Economics 26(4), 655–691 · EN · [Record · Záznam](<https://ideas.repec.org/a/ucp/jlabec/v26y2008i4p655-691.html>)
+
+A mother can return to work on the same date yet keep a more suitable job because of a right to return. Canadian changes to protected leave let us distinguish those outcomes.
+
+Díky právu na návrat si matka může udržet vhodnější místo, i když se do práce vrátí ve stejný den. Kanadské změny v ochraně zaměstnání během mateřské dovolené umožňují tyto výsledky odlišit.
+
+[Will competition make discrimination disappear?](http://localhost:3000/#note/discrimination) · [What bargaining power would workers have?](http://localhost:3000/#note/workers) · [Do private schools teach more?](http://localhost:3000/#note/school-choice) · [Why tolerate inherited inequality?](http://localhost:3000/#note/inequality)
+
+[Back to questions · Zpět k otázkám](#questions)
+
 <a id="care-quebec"></a>
 
 ### Universal Child Care, Maternal Labor Supply, and Family Well-Being
@@ -6911,6 +7555,20 @@ Quebec’s reform increased use of care and maternal labor supply while some chi
 Po québecké reformě přibylo využívaných služeb a vzrostla nabídka práce matek, zatímco některé ukazatele u dětí se zhoršily. Ptejme se, jakou péči každé nové místo nahradilo.
 
 [Does competition reward cutting corners?](http://localhost:3000/#note/service-quality) · [Does paying benefits keep people poor?](http://localhost:3000/#note/poverty)
+
+[Back to questions · Zpět k otázkám](#questions)
+
+<a id="livelihoods-tenant-lawyers"></a>
+
+### The effects of legal representation on tenant outcomes in housing court: Evidence from New York City’s Universal Access program
+
+**Mike Cassidy and Janet Currie** · 2023 · Journal of Public Economics 222, article 104844 · EN · [Record · Záznam](<https://ideas.repec.org/a/eee/pubeco/v222y2023ics0047272723000269.html>)
+
+Compare an eviction order with an eviction actually carried out. New York’s expansion of access to counsel lets readers follow a change in both outcomes when tenants can defend their leases.
+
+Srovnejte rozhodnutí o vystěhování se skutečným vystěhováním. Rozšíření právní pomoci v New Yorku umožňuje sledovat, jak se obojí změnilo, když nájemníci získali pomoc s obranou svého nájmu.
+
+[What stops a security firm from becoming a warlord?](http://localhost:3000/#note/warlords) · [Would competing protection agencies recreate the state?](http://localhost:3000/#note/protection-cartel)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -7152,6 +7810,20 @@ Zdravotní záznamy ukazují, jak nerovnoměrně dopadla kubánská krize počá
 
 [Back to questions · Zpět k otázkám](#questions)
 
+<a id="livelihoods-austrian-leave"></a>
+
+### Parental Leave and Mothers' Careers: The Relative Importance of Job Protection and Cash Benefits
+
+**Rafael Lalive, Analía Schlosser, Andreas Steinhauer and Josef Zweimüller** · 2014 · The Review of Economic Studies 81(1), 219–265 · EN · [Record · Záznam](<https://ideas.repec.org/a/oup/restud/v81y2014i1p219-265.html>)
+
+Read the observed effects of Austrian reforms alongside a model of how mothers search for work after birth. The distinction matters when comparing policy combinations that families never actually faced.
+
+Čtěte výsledky rakouských reforem společně s modelem hledání práce po porodu. Odlišení pozorování od modelu je důležité při srovnávání kombinací opatření, které rodiny ve skutečnosti nezažily.
+
+[Will competition make discrimination disappear?](http://localhost:3000/#note/discrimination) · [What bargaining power would workers have?](http://localhost:3000/#note/workers) · [Do private schools teach more?](http://localhost:3000/#note/school-choice) · [Why tolerate inherited inequality?](http://localhost:3000/#note/inequality)
+
+[Back to questions · Zpět k otázkám](#questions)
+
 <a id="welfare-austria-applicant-queue"></a>
 
 ### Market Externalities of Large Unemployment Insurance Extension Programs
@@ -7163,6 +7835,20 @@ Some Austrian jobseekers found work faster when other applicants could claim ben
 Někteří rakouští uchazeči našli práci rychleji poté, co jiní získali nárok na delší podporu. Sledováním lidí mimo program lze odlišit dopad na hledání práce jednoho člověka od změn na celém místním trhu práce.
 
 [Does unemployment insurance pay people to stay idle?](http://localhost:3000/#note/unemployment-insurance) · [Does paying benefits keep people poor?](http://localhost:3000/#note/poverty)
+
+[Back to questions · Zpět k otázkám](#questions)
+
+<a id="livelihoods-nursery-value"></a>
+
+### The Value of Employer-Sponsored Child Care to Employees
+
+**Rachel Connelly, Deborah S. DeGraff and Rachel A. Willis** · 2004 · Industrial Relations: A Journal of Economy and Society 43(4), 759–792 · EN · [Record · Záznam](<https://openalex.org/works/W2083393684>)
+
+Ask workers with and without young children what they would pay for a center at work. The answers give reasons to look beyond current users when considering who benefits from the service.
+
+Kolik by za podnikové zařízení pro děti zaplatili zaměstnanci s malými dětmi a kolik ti ostatní? Z odpovědí plyne, proč mezi příjemci výhod hledat i lidi, kteří službu právě nevyužívají.
+
+[Does competition reward cutting corners?](http://localhost:3000/#note/service-quality) · [Does paying benefits keep people poor?](http://localhost:3000/#note/poverty) · [Do private schools teach more?](http://localhost:3000/#note/school-choice)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -7390,6 +8076,20 @@ V souboru 85 zemí souvisejí větší administrativní překážky při zaklád
 
 [Back to questions · Zpět k otázkám](#questions)
 
+<a id="livelihoods-search-fares"></a>
+
+### Location, Search Costs and Youth Unemployment: Experimental Evidence from Transport Subsidies
+
+**Simon Franklin** · 2018 · The Economic Journal 128(614), 2353–2379 · EN · [Record · Záznam](<https://ideas.repec.org/a/wly/econjl/v128y2018i614p2353-2379.html>)
+
+A fare can absorb money a job seeker needs today. This Ethiopian experiment traces how a subsidy changes the search for permanent work even before the first paycheck.
+
+Jízdné může uchazeči o práci spolknout peníze, které potřebuje už dnes. Etiopský experiment sleduje, jak příspěvek mění hledání stálého zaměstnání ještě před první výplatou.
+
+[Does a higher minimum wage cost jobs?](http://localhost:3000/#note/minimum-wage) · [Can an employer profit from keeping a job vacant?](http://localhost:3000/#note/monopsony)
+
+[Back to questions · Zpět k otázkám](#questions)
+
 <a id="welfare-austria-fallback-wages"></a>
 
 ### Wages and the Value of Nonemployment
@@ -7429,6 +8129,20 @@ A donor offers a large gift to the Bavarian State Opera. Should the organizers a
 Mecenáš nabízí velký dar Bavorské státní opeře. Mají ho pořadatelé oznámit, nebo jím dorovnávat menší dary? Experiment odděluje částku zaslanou oslovenými lidmi od celkového výnosu včetně mecenášových peněz.
 
 [Would the arts survive without subsidies?](http://localhost:3000/#note/art-funding) · [Could voluntary aid replace welfare?](http://localhost:3000/#note/charity) · [Why risk my money on a road nobody else will fund?](http://localhost:3000/#note/pivotal-pledge)
+
+[Back to questions · Zpět k otázkám](#questions)
+
+<a id="livelihoods-london-rail"></a>
+
+### The Making of the Modern Metropolis: Evidence from London
+
+**Stephan Heblich, Stephen J. Redding and Daniel M. Sturm** · 2020 · The Quarterly Journal of Economics 135(4), 2059–2133 · EN · [Record · Záznam](<https://ideas.repec.org/a/oup/qjecon/v135y2020i4p2059-2133..html>)
+
+London’s railway let people live farther from their jobs. The authors ask how much property value would disappear without it, allowing the population to move too.
+
+Londýnská železnice umožnila lidem bydlet dál od práce. Autoři zkoumají, o kolik by bez ní klesla hodnota nemovitostí. Počítají přitom i se stěhováním obyvatel.
+
+[Did the Industrial Revolution quickly make workers richer?](http://localhost:3000/#note/factory-wages) · [Why tolerate inherited inequality?](http://localhost:3000/#note/inequality) · [Is wage labor exploitation?](http://localhost:3000/#note/exploitation)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -7516,6 +8230,20 @@ Urbanová přechází od práv k vodě přes převoditelné rybolovné kvóty a�
 
 [Back to questions · Zpět k otázkám](#questions)
 
+<a id="institutions-labour-conditions"></a>
+
+### International Negotiations and Domestic Politics: The Case of IMF Labor Market Conditionality
+
+**Teri L. Caraway, Stephanie J. Rickard and Mark S. Anner** · 2012 · International Organization 66 (1), 27–61 · EN · [Record · Záznam](<https://doi.org/10.1017/S0020818311000348>)
+
+The authors code labour provisions in IMF programmes and examine how the political strength of organised workers relates to the conditions democracies negotiate.
+
+Autoři třídí ustanovení programů MMF o trhu práce a zkoumají, jak politická síla organizovaných pracovníků souvisí s podmínkami, které demokracie vyjednají.
+
+[Do we owe the national debt to ourselves?](http://localhost:3000/#note/public-debt) · [Can a run destroy a solvent bank?](http://localhost:3000/#note/bank-runs)
+
+[Back to questions · Zpět k otázkám](#questions)
+
 <a id="study-dutch-grants"></a>
 
 ### The Matthew effect in science funding
@@ -7569,6 +8297,20 @@ See page 1255 and the decomposition of accumulation and valuation. National bala
 Viz strana 1255 a rozklad na akumulaci a přecenění. Národní rozvahy porovnávají stav majetku s tokem příjmů.
 
 [Why tolerate inherited inequality?](http://localhost:3000/#note/inequality) · [Why should owners keep the profit?](http://localhost:3000/#note/profits)
+
+[Back to questions · Zpět k otázkám](#questions)
+
+<a id="institutions-swedish-votes"></a>
+
+### Voting Power and Shareholder Activism: A Study of Swedish Shareholder Meetings
+
+**Thomas Poulsen, Therese Strand and Steen Thomsen** · 2010 · Corporate Governance: An International Review 18 (4), 329–343 · EN · [Record · Záznam](<https://doi.org/10.1111/j.1467-8683.2010.00811.x>)
+
+The published abstract connects the potential influence of small shareholders with the proposals that nomination committees bring to Swedish meetings.
+
+Abstrakt článku spojuje možný vliv malých akcionářů s návrhy, které nominační výbory předkládají švédským valným hromadám.
+
+[Why tolerate inherited inequality?](http://localhost:3000/#note/inequality) · [What bargaining power would workers have?](http://localhost:3000/#note/workers)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -7751,6 +8493,20 @@ Matching children across factory records and the census uncovers missing employm
 Propojení záznamů z továren a ze sčítání odhaluje nezachycenou práci dětí. Ani přesnější počet pracujících neukáže změnu pracovní doby jednotlivých dětí.
 
 [Can a parent have a legal duty to feed a child?](http://localhost:3000/#note/neglect) · [Did the Industrial Revolution quickly make workers richer?](http://localhost:3000/#note/factory-wages) · [Do private schools teach more?](http://localhost:3000/#note/school-choice)
+
+[Back to questions · Zpět k otázkám](#questions)
+
+<a id="institutions-luxury-emissions"></a>
+
+### Luxury-focused carbon taxation improves fairness of climate policy
+
+**Yannick Oswald, Joel Millward-Hopkins, Julia K. Steinberger, Anne Owen and Diana Ivanova** · 2023 · One Earth 6 (7), 884–898 · EN · [PDF](<https://eprints.whiterose.ac.uk/id/eprint/202098/1/PIIS2590332223002610.pdf>)
+
+Read Figure 3 with the assumptions about household demand. The 88-country model compares taxes across consumption categories before spending any revenue.
+
+Obrázek 3 čtěte spolu s předpoklady o poptávce domácností. Model pro 88 zemí porovnává zdanění kategorií spotřeby ještě před použitím výnosů.
+
+[Who stops a factory from poisoning my water?](http://localhost:3000/#note/pollution) · [What if a project benefits people who never pay?](http://localhost:3000/#note/externalities)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -8065,6 +8821,20 @@ Clause 29 protects free men against arbitrary dispossession. Clause 15 allows es
 Článek 29 chrání svobodné muže před svévolným zbavením majetku. Článek 15 zachovává dosavadní povinnosti při údržbě mostů a říčních břehů. Oba články v potvrzení listiny z roku 1297 ukazují, jak daleko měla středověká výsada k všeobecnému osvobození od povinných služeb.
 
 [Wouldn’t private judges favor the rich?](http://localhost:3000/#note/courts) · [Who would build the roads?](http://localhost:3000/#note/roads) · [Does human nature uniquely imply libertarian rights?](http://localhost:3000/#note/natural-law)
+
+[Back to questions · Zpět k otázkám](#questions)
+
+<a id="institutions-greek-programme"></a>
+
+### The Second Economic Adjustment Programme for Greece
+
+**European Commission** · 2012 · European Economy, Occasional Papers 94 · EN · [PDF](<https://ec.europa.eu/economy_finance/publications/occasional_paper/2012/pdf/ocp94_en.pdf>)
+
+Read the memorandum on specific economic policy conditionality, section 4.1 on page 147. It lists the wage measures required before disbursement.
+
+V memorandu o konkrétních hospodářskopolitických podmínkách viz oddíl 4.1 na straně 147. Vyjmenovává mzdová opatření požadovaná před uvolněním peněz.
+
+[Do we owe the national debt to ourselves?](http://localhost:3000/#note/public-debt) · [Can a run destroy a solvent bank?](http://localhost:3000/#note/bank-runs)
 
 [Back to questions · Zpět k otázkám](#questions)
 

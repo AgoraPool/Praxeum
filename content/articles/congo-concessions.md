@@ -33,6 +33,16 @@ sources:
     year: "2021"
     url: https://ideas.repec.org/a/oup/qjecon/v136y2021i4p2047-2091..html
     note: "Quarterly Journal of Economics 136(4), pp. 2047–2091. Published abstract on boundary comparisons, surveys and experiments."
+  - author: "Nicolas Berman, Mathieu Couttenier, Dominic Rohner and Mathias Thoenig"
+    title: "This Mine Is Mine! How Minerals Fuel Conflicts in Africa"
+    year: "2017"
+    url: https://ideas.repec.org/a/aea/aecrev/v107y2017i6p1564-1610.html
+    note: "American Economic Review 107(6), 2017, pp. 1564–1610, abstract. Mineral price movements and nearby fighting."
+  - author: "Dominic P. Parker and Bryan Vadheim"
+    title: "Resource Cursed or Policy Cursed? US Regulation of Conflict Minerals and Violence in the Congo"
+    year: "2017"
+    url: https://ideas.repec.org/a/ucp/jaerec/doi10.1086-689865.html
+    note: "Journal of the Association of Environmental and Resource Economists 4(1), 2017, pp. 1–49, abstract. Changes in looting and fighting after US reporting rules."
 ---
 
 Concession companies profited from forced labor under authority granted by Leopold II’s Congo Free State. The state supplied claims over territory and resources. Companies organized armed enforcement and had a commercial interest in higher deliveries. Any defense of private security has to explain how villagers could resist that combination.
@@ -62,3 +72,21 @@ Lowes and Montero compare nearby communities on opposite sides of former concess
 The comparison is persuasive to the extent that neighboring places would otherwise have developed similarly. Even then it isolates a package of territorial privilege, company violence and rule through chiefs. It cannot tell us what changing the owners alone would do. [5]
 
 Casement reported no accessible court there. A proposed private court faces a practical test. Could it take testimony outside the company post, bring in independent protection and recover damages from a buyer that pays the guards? If every road out and every witness depends on the defendant, a contractual right to change providers is worth very little. [1]
+
+## Can the buyer pay for violence without ordering it?
+
+Suppose a European buyer pays an extra 100 francs if a shipment arrives on time. Hiring enough willing collectors would cost the supplier 120 francs. Sending guards to take hostages costs 30. The supplier can earn 70 francs by meeting the deadline through coercion. An invoice recording the grade, weight and date of delivery can be entirely accurate while concealing how the rubber arrived.
+
+That is a hypothetical contract. Casement documented a commission on turnover and the taking of hostages. His evidence gives us reason to investigate commercial incentives but leaves the terms offered by the final buyer unresolved. The strongest indictment goes beyond knowledge of a particular raid. A buyer able to check the source could profit from making ignorance part of its purchasing policy. [1]
+
+## Can a fall in demand put a village in danger?
+
+Modern mineral markets offer two tests of the incentive, a century removed from the rubber posts. Berman and colleagues match African extraction sites for fourteen minerals with nearby conflict events in 1997–2010. When a mineral’s world price rose, violence tended to rise where that mineral was mined. A foreign price movement helps separate the value of controlling a mine from the effect of fighting on local output. It does not identify a buyer’s orders or distinguish a fight over territory from coercion at work. [6]
+
+One might expect discouraging purchases to reverse the effect. Parker and Vadheim examined eastern Congo after US disclosure legislation in 2010 discouraged purchases of tin, tungsten and tantalum there. They found more looting of civilians and a shift of militia battles toward gold areas. A group losing reliable income from a mine can turn to looting. A safer sourcing report in a distant office could coincide with greater danger for the family outside the mine. [7]
+
+## Who could collect from a negligent buyer?
+
+A libertarian court must distinguish financing a known raid, ignoring credible warnings and buying a lot whose origin could reasonably escape inspection. A contract could require the buyer to post a bond accessible to injured villagers. Give them a channel to report outside the company post and independent protection against retaliation. A certificate signed by the supplier would leave the crucial evidence under its control.
+
+To test the historical claim, find buyers that changed verification rules while guards retained their powers. Match posts by vine depletion, transport costs and previous violence. Compare hostage reports, paid collection and raids in neighboring districts. Fewer detentions alongside voluntary deliveries would favor effective oversight. A fall in reported abuse only where complainants disappeared would be an alarming result for either system of enforcement.

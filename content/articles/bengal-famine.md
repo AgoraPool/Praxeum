@@ -33,6 +33,21 @@ sources:
     year: "1986"
     url: https://ideas.repec.org/a/eee/jfpoli/v11y1986i2p125-132.html
     note: Food Policy 11(2), 125–132. Bibliographic record of Sen’s response in the same journal issue.
+  - author: "Famine Inquiry Commission"
+    title: "Report on Bengal"
+    year: "1945"
+    url: "https://archive.org/details/in.ernet.dli.2015.206311"
+    note: "Government of India Press. Part I, chapter VIII, paragraphs 23–24 on employer shops, and chapter X, pp. 100–102, paragraphs 73–74 on distribution and the dissent. Digitized scan."
+  - author: "Senjuti Mallik"
+    title: "Colonial Biopolitics and the Great Bengal Famine of 1943"
+    year: "2023"
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC9735018/"
+    note: "GeoJournal 88, pp. 3205–3221. Published online in 2022. Search the full text for the Bengal Chamber of Commerce Foodstuffs Scheme."
+  - author: "Abhijit Sarkar"
+    title: "Fed by Famine: The Hindu Mahasabha’s politics of religion, caste, and relief in response to the Great Bengal Famine, 1943–1944"
+    year: "2020"
+    url: "https://doi.org/10.1017/s0026749x19000192"
+    note: "Modern Asian Studies 54(6), pp. 2022–2086. Cambridge abstract on primary sources, caste and class in private relief, and competing political allegations."
 ---
 
 People could lose the power to buy rice even in places where it was still for sale. A damaged harvest and wartime restrictions could make that loss worse. The evidence supports taking both dangers seriously. It does not settle how much grain a different trading system would have delivered.
@@ -62,3 +77,21 @@ Amery acknowledged exports from India to Ceylon and the Persian Gulf, arguing th
 A merchant expecting a worse shortage in July can save rice in May and release it when supplies run low. The same price rise can induce panic buying. To tell these stories apart, follow inventories and later sales. A high price by itself establishes neither useful conservation nor deliberate withholding to extract a monopoly profit.
 
 Even perfectly timed sales leave our six-coin laborer short. An anarcho-capitalist defense of free entry and unimpeded transport must explain who guarantees his access if wages lag, insurers exclude war and local donors need help too. In a district with available grain, a redeemable food voucher might restore purchasing power. In an isolated district with empty stores, issuing vouchers without arranging deliveries could simply bid up prices. The first practical question for either private relief or a government is which situation it faces.
+
+## A job with a shop attached
+
+Two families can live within walking distance of the same rice dealer and face different prices. One buys through a dockyard shop. The other pays the open-market price from a farm laborer’s wage. Mallik describes how a Bengal Chamber of Commerce scheme supplied workers in priority war industries. A Marxist objection follows even if every merchant traded honestly. The authority deciding whose work was essential could protect one wage from inflation while allowing another to collapse in real terms. [7]
+
+The 1945 Famine Inquiry Commission describes an allocation rule for employers’ shops. The ordinary weekly allowance was five seers of rice per worker, a seer being a unit of weight. Engineering works, including dockyards, qualified for seven. So did public utilities. The commission relates the higher allocation to provision for dependants and concerns over industrial peace. The commission also records reduced issues when supplies ran short. These were rules for stocking shops. They cannot tell us what reached each worker’s children. [6]
+
+## The inquiry split over the same rice
+
+In their dissent, two commissioners set out the arithmetic. Of 206,000 tons available to the Bengal government at Calcutta in 1943, 141,000 stayed there and 65,000 went outside the city. Much government-controlled rice came from outside Bengal. Calling the entire urban allotment rice seized from Bengal’s villages would get the origin wrong. The dissenters argued that sending more out could have eased high rural prices without endangering essential urban supplies. [6]
+
+The majority anticipated a second purchase. If the city received less through official channels, urban buyers could replace the missing rice on rural markets and push prices up. The commissioners favoring this explanation wanted wider public control. A market economist should recognize their argument about substitution. Send ten tons out by rail and attract eight tons back through private sales. The district gains two. Whether those two reach hungry people still depends on the terms of distribution. [6]
+
+## Follow the next buyer and the last person in line
+
+Match changes in employer allocations to railway receipts, private purchases and village prices along routes that remained open. Compare districts with similar harvest damage. Sustained increases in rural supplies after an urban cut would favor the dissenters. A near equal rise in purchases back toward Calcutta would favor the majority’s mechanism. Neither finding would settle who deserved protection.
+
+Sarkar’s research on the Hindu Mahasabha documents caste and class bias in private relief. An anarcho-capitalist proposal needs more than generous donors. Could a rejected family redeem its claim through a second distributor without an employer’s or party official’s approval? Count refusals alongside meals served. Competition among kitchens offers little protection where every kitchen recognizes the same gatekeeper. [8]

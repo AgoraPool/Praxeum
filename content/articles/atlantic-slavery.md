@@ -38,6 +38,26 @@ sources:
     year: "2022"
     url: https://www.nber.org/system/files/working_papers/w30451/w30451.pdf
     note: "NBER Working Paper 30451, August 2023 revision, pp. 3–5 and section on compensation records. The national income result is a model estimate."
+  - author: "W. Walker Hanlon"
+    title: "Necessity Is the Mother of Invention: Input Supplies and Directed Technical Change"
+    year: "2015"
+    url: https://ideas.repec.org/a/wly/emetrp/v83y2015ip67-100.html
+    note: "Econometrica 83(1), 2015, pp. 67–100, abstract. Changing supplies and the relative price of Indian cotton."
+  - author: "W. Walker Hanlon"
+    title: "Temporary Shocks and Persistent Effects in Urban Economies: Evidence from British Cities after the U.S. Civil War"
+    year: "2017"
+    url: https://ideas.repec.org/a/tpr/restat/v99y2017i1p67-79.html
+    note: "Review of Economics and Statistics 99(1), 2017, pp. 67–79, abstract. Population paths after the cotton shortage."
+  - author: "W. Walker Hanlon"
+    title: "Necessity is the Mother of Invention: Input Supplies and Directed Technical Change"
+    year: "2014"
+    url: https://www.walkerhanlon.com/papers/hanlon_dtc.pdf
+    note: "Author’s draft of 6 March, pp. 2–3. Machinery categories, timing of patents and the relative price of Indian cotton."
+  - author: "W. Walker Hanlon"
+    title: "Temporary Shocks and Persistent Effects in Urban Economies: Evidence from British Cities after the U.S. Civil War"
+    year: "2015"
+    url: https://www.walkerhanlon.com/papers/hanlon_persistence.pdf
+    note: "Author’s draft of 25 September, pp. 1–2. The comparison includes towns specializing in wool, linen or silk."
 ---
 
 Britain drew industrial capital, raw materials and customers from economies built on slavery. There is good reason to think this accelerated growth in some places. The harder claim is that Britain could never have industrialized without slavery. To establish it we would have to know what investors, workers and suppliers would otherwise have done.
@@ -67,3 +87,21 @@ That comparison needs the voyage shocks to affect later industry through slaveho
 Olaudah Equiano describes relatives separated at a sale in Barbados. A British income account has no entry for the family’s loss. An anarcho-capitalist who rejects ownership of persons must also explain what a private court should do when a respectable firm’s assets can be traced to a theft. Would it hear descendants without a subscription, preserve plantation records and enforce a judgment against its largest client? [2]
 
 A family connection alone cannot establish a particular debt. But a theory that demands proof from the injured while letting beneficiaries control every record would protect the proceeds of coercion. How the mill got its capital matters even if another mill could have opened across the street.
+
+## A substitute measured in yarn
+
+Suppose a mill needs 900 pounds of usable fiber each week. With a tenth lost in cleaning, it buys 1,000 pounds of cotton. A replacement that loses a quarter requires 1,200 pounds. If the cleaning room can handle only 1,000, the new supplier can fill the warehouse while the spinning frames still run short. The mill must pay for new machinery, extra shifts or a different product.
+
+That gives the Williams argument a stronger form. A cheap input can determine when it pays to build a mill at all. Delay the orders and fewer mechanics learn to repair spinning machines, fewer merchants learn to grade cotton and a bank has less reason to finance another mill nearby. An accounting exercise that replaces slave-grown cotton at its old price assumes away the very advantage in dispute.
+
+## How fast could engineers adapt?
+
+The US Civil War interrupted supplies from the American South in 1861. British mills turned toward cotton from India. W. Walker Hanlon compares patents for machines especially useful in preparing Indian cotton with other spinning technologies. His draft reports simple improvements in the first year and a peak in innovation for the affected machines three years into the war. Equipment for separating seed, opening and cleaning cotton, and aligning fibers mattered. [7, 9]
+
+As machinery improved, the price of Indian cotton relative to American cotton recovered to its prewar level despite an increase in relative Indian supply. A bale became more useful to the people bidding for it. Even complete recovery of that price ratio would tell us little about the absolute cost of running a mill during the transition. [7]
+
+## Who lost the years in between?
+
+Hanlon also compares cotton towns with other English towns, including textile centers working wool, linen or silk. Cotton towns grew more slowly during the shock. The growth setback was temporary, yet their population remained below the comparison path. A worker who leaves to find another job need never come back. These two papers study the same disruption, so their results fit together without providing independent historical experiments. [8, 10]
+
+An Austrian reply can point to inventors responding to scarcity. By 1861 they inherited a mature industry. India under colonial rule also supplies no clean example of unrestricted free labor. For the earlier decades, find growers able to refuse contracts, price the required grade at British docks including credit and freight, and time the first repeat deliveries. If comparable supplies could expand before mills postponed investment, the bottleneck argument weakens. If expansion required years of learning, slavery may have accelerated industrialization even where alternatives eventually worked.

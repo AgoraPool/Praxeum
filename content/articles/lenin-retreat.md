@@ -43,6 +43,21 @@ sources:
     year: "1970"
     url: https://doi.org/10.2307/2493378
     note: "Slavic Review 29(2), pp. 238–261. The opening extract explicitly challenges the explanation based entirely on emergency measures."
+  - author: "Mikhail Khodyakov"
+    title: "The “Class Ration” and Food Reserves during the Civil War"
+    year: "2021"
+    url: "https://openalex.org/W3152415785"
+    note: "Quaestio Rossica 9(1), pp. 169–187. English abstract via OpenAlex on Petrograd in 1918 and the food commission created in November 1919."
+  - author: "Ryu Han-su (류한수)"
+    title: "Rations, Labour and Social Justice: The Workers and the Ration System in Petrograd in the Era of the Russian Civil War, 1918-1921"
+    year: "2012"
+    url: "https://doi.org/10.22414/rusins.2012.22.2.235"
+    note: "러시아연구 (Russian Studies) 22(2), pp. 235–258. English abstract on the Korea Citation Index, especially demands to equalize rations."
+  - author: "Vladimir Ilyich Lenin"
+    title: "Meeting Of Presidium Of The Petrograd Soviet With Delegates From Food Supply Organisations"
+    year: "1918"
+    url: "https://www.marxists.org/archive/lenin/works/1918/jan/14.htm"
+    note: "14 January (27 January), Collected Works, vol. 26, pp. 501–502. See the discussion of bread cards and searches. Minutes first published in 1924."
 ---
 
 The war explains why the Bolsheviks urgently needed grain and had so little to offer in exchange. Lenin also treated state distribution as a step toward communism. In 1921 he defended the wartime effort and acknowledged a mistaken expectation about the transition. Recovery under changed rules cannot show that the rules he abandoned had worked.
@@ -72,3 +87,21 @@ In October Lenin called the assumed direct transition to communist production an
 Markevich and Harrison reconstruct real net national income per person on the same interwar Soviet territory. Taking 1913 as 100, their series falls to 37.2 in 1921, reaches 62.6 in 1923/24 and 96.9 in 1927/28. They date the recovery to 1922 and stress how much idle capacity could return to use. Restarting a workshop is easier than building its replacement. [6]
 
 A stronger test would compare villages with similar war damage, seed stocks and weather but different changes in how much they could keep. Did marketed grain rise where the extra harvest was safest from collection? Peace, repairs and revived trade moved together in the national figures. The recovery supports taking incentives seriously. It cannot isolate the effect of every reform, excuse every seizure or establish how a stateless economy would have managed the war.
+
+## A sack in town and an empty lunch pail
+
+Suppose a railway fitter can buy four loaves on payday. By Friday his remaining wages buy only one. A dealer who brings flour into town has increased the supply. A dealer paid in boots may even bring flour when the official depot has run out. But the fitter needs his boots to work. A bread card redeemable each day can insure him against a collapse in the value of money. His children need that protection even on days when the depot sends him home.
+
+That is the force of the socialist defense of rations. A working railway benefits farmers and city dwellers alike. A family with a cupboard full of valuables can outbid the fitter for bread without having any interest in paying him to keep the trains moving. Giving railway staff priority might preserve food deliveries for everyone. That argument immediately raises a question about the next family in line.
+
+## Who qualified for a second loaf?
+
+Khodyakov describes how hard it was for local officials to classify people under the class ration introduced in Petrograd in 1918. A commission established in November 1919 drew up monthly lists of enterprises and reserved food for workers. Supply norms were inadequate and sometimes went unfulfilled. A list of entitlements therefore overstates actual protection. [8]
+
+Ryu Han-su describes workers demanding equal rations because they saw food as social security. Favored enterprises showed no higher labor productivity in his account. That result leaves room for a rescue effect if these were precisely the plants closest to stopping. Conversely, a worker could lose protection for political reasons. At a January 1918 meeting Lenin proposed threatening workers and soldiers with loss of bread cards for refusing to join searches. A proposal in meeting minutes gives no count of cards actually withdrawn. [9, 10]
+
+## Can a ration coexist with private sales?
+
+Take one hundred farms each paying the two-sack levy above. If a fifth is lost on the way, 160 sacks arrive. At one sack per household for the period, a promise to 200 households leaves forty uncovered. A fixed levy protects the incentive to grow more. It needs reserves, purchases or a smaller promise to cover this shortfall. Seizing additional grain risks taking next year’s seed.
+
+Compare nearby factories with similar rail access when only one moves up the ration list. Record actual distributions, days without bread among low-paid workers, attendance and food left in supplying villages. A reduction in hunger deserves credit. A libertarian should then ask whether a cooperative could guarantee the same deliveries through advance purchases while allowing private sales. Establishing that workers needed food security cannot establish that they needed a ban on other suppliers.

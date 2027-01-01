@@ -1,3 +1,7 @@
+import { extractionEvidence } from './extractionEvidence.ts'
+import { transitionsEvidence } from './transitionsEvidence.ts'
+import { livelihoodsEvidence } from './livelihoodsEvidence.ts'
+import { institutionsEvidence } from './institutionsEvidence.ts'
 import { cyclesEvidence } from './cyclesEvidence.ts'
 import { tenureEvidence } from './tenureEvidence.ts'
 import { mobilizationEvidence } from './mobilizationEvidence.ts'
@@ -175,6 +179,10 @@ export const evidence = [
   ...marketCaseEvidence,
   ...laborEvidence,
   ...ethicsEvidence,
+  ...extractionEvidence,
+  ...transitionsEvidence,
+  ...livelihoodsEvidence,
+  ...institutionsEvidence,
   ...cyclesEvidence,
   ...tenureEvidence,
   ...mobilizationEvidence,

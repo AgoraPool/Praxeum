@@ -38,6 +38,16 @@ sources:
     year: "2025"
     url: https://www.worldbank.org/en/news/factsheet/2025/06/05/june-2025-update-to-global-poverty-lines
     note: "5 June, questions on purchasing power parities, the new international line and changes in survey coverage."
+  - author: "Gary King and colleagues"
+    title: "Public policy for the poor? A randomised assessment of the Mexican universal health insurance programme"
+    year: "2009"
+    url: https://europepmc.org/article/MED/19359034
+    note: "The Lancet 373(9673), 1447–1454. Abstract, Methods and Findings on matched catchment areas and effects of assignment to Seguro Popular."
+  - author: "Amy Finkelstein, Nathaniel Hendren and Erzo F. P. Luttmer"
+    title: "The Value of Medicaid: Interpreting Results from the Oregon Health Insurance Experiment"
+    year: "2019"
+    url: https://ideas.repec.org/a/ucp/jpolec/doi10.1086-702238.html
+    note: "Journal of Political Economy 127(6), 2836–2874. Abstract on willingness to pay per dollar of resource cost and transfers to providers."
 ---
 
 Extreme poverty fell sharply in much of the developing world over recent decades. Earlier integration into commercial empires often coincided with terrible losses of health and livelihood. Both findings can stand. The question is whether a particular change gave poor families better options or took options away.
@@ -69,3 +79,21 @@ Absolute poverty can also fall while inequality rises. François Bourguignon and
 Consider ending an exclusive right to buy grain. Compare villages that lost the restriction at different dates, checking prior trends, harvests and transport links. Did farmers keep more of the sale price? Did landless households pay more for food? Track deaths and consumption through a bad harvest. If the only gains went to landlords while families lost customary access to land, a higher average would be a weak defense of privatization.
 
 An anarcho-capitalist proposal faces one further comparison. If public clinics and relief disappear, who reaches the family during those seventy unpaid days? A serious answer counts the resources that actually arrive before the child misses a meal, alongside any gains from freer exchange.
+
+## A clinic closes on payday
+
+A family earns 98 coins a month after taxes. The poverty line is 100. A new job raises earnings to 106, just as a free clinic closes. The same prescription now costs twelve. The family has crossed the line and has 94 coins left after buying medicine it used to receive free. If it skips the prescription, spending records show no new medical bill. Ask whether the child received the medicine.
+
+The socialist case for counting public provision is strongest when access changes who bears a risk. Even a family that never falls ill can benefit from knowing that treatment will be available. Crediting its improved security entirely to wage growth would overlook a collective contribution. Adding the entire clinic budget to patients’ incomes would also be misleading if the clinic repeatedly ran out of medicine.
+
+## A bill avoided and a treatment received
+
+Gary King and colleagues randomly assigned an expansion of Mexico’s Seguro Popular within matched pairs of areas served by health facilities. The intervention encouraged enrollment and improved facilities. Follow-up after ten months covered 50 of the original 74 pairs. Assignment to the program reduced the risk of catastrophic health spending by an estimated 1.9 percentage points overall and 3 points among poor households. The researchers detected no change in health outcomes or use of services over that period. Financial protection can matter before a health gain becomes visible. The design combines insurance with resources for providers. [7]
+
+Amy Finkelstein, Nathaniel Hendren and Erzo Luttmer applied several valuation methods to Oregon’s Medicaid experiment. Their estimates of what uninsured adults with low incomes would pay ranged from 50 cents to $1.20 per dollar of resources used to provide coverage. The value assigned to protection against risk varied considerably. Some spending compensated providers who otherwise supplied care without being paid. Funding that care can keep a provider afloat even when patients already received the treatment. [8]
+
+## How to count the same benefit once
+
+An Austrian economist can object that a government invoice cannot measure the value of treatment to a patient. A patient with four spare coins also cannot offer twelve, however desperately she needs the medicine. Give both objections weight. Report actual treatment, waiting time and missed doses alongside the household budget. If the budget already credits the saved prescription fee, adding the same saving as a service benefit counts it twice.
+
+Follow the same families across a funding change and compare districts served later. Count months below the line after taxes and fees. Vary the assumed value of coverage and include families denied care by either provider. If the apparent improvement disappears whenever lost access counts, the wage chart needs a prominent qualification.

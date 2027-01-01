@@ -48,6 +48,16 @@ sources:
     year: "2011"
     url: https://doi.org/10.1017/S030574101100110X
     note: The China Quarterly 208, 990–1008. Cambridge abstract on county mortality, weather and variation in local officials’ responses.
+  - author: "Mingxing Liu, Victor Shih and Dong Zhang"
+    title: "Revolution, State Building, and the Great Famine in China"
+    year: "2023"
+    url: "https://openalex.org/W4294716480"
+    note: "Political Research Quarterly 76(3), pp. 1058–1073. Abstract via OpenAlex. First online in 2022, print issue September 2023, DOI 10.1177/10659129221120384."
+  - author: "James Kai-sing Kung and Titi Zhou"
+    title: "Political elites and hometown favoritism in famine-stricken China"
+    year: "2021"
+    url: "https://ideas.repec.org/a/eee/jcecon/v49y2021i1p22-37.html"
+    note: "Journal of Comparative Economics 49(1), pp. 22–37. Published abstract via RePEc on prefectural deaths and county grain transfers."
 ---
 
 Bad harvests mattered. They cannot by themselves explain why some of the more productive rural areas suffered higher mortality. Procurement rules, exports and the political cost of challenging orders help explain who went hungry. The Soviet recall came after the crisis had begun.
@@ -81,3 +91,21 @@ Kasahara and Li examine counties from 1955 to 1963. Different crops faced differ
 A bad harvest does not decide whose bowl stays empty. Leaders who choose delivery rules and punish challenges bear responsibility for the risks they impose. Local officials retain responsibility for what they do with their discretion. Evidence that similarly exposed counties secured timely quota relief and avoided mortality spikes would help separate those roles. Evidence of equally severe mortality wherever weather matched, regardless of deliveries, would weaken the procurement account.
 
 The Austrian concern about local knowledge becomes concrete when a village knows its harvest has failed but cannot change a delivery order safely. Independent trade and the right to retain grain could help. A household without money may still starve in a functioning market. Any proposed capitalist or anarcho-capitalist alternative owes an account of emergency credit, relief and access for families with nothing left to sell.
+
+## The second decision about the same grain
+
+Return to the village that kept 25 sacks. Suppose a county official obtains ten sacks for local resale after the original collection. If all ten reach the village, its stocks rise to 35. A procurement ledger can record complete compliance with the disastrous order while missing a decision that almost closed the gap with the other village. Even those ten sacks count as relief only to families able to obtain them.
+
+A defender of planning has a serious point here. Once the state controls a large reserve it can move grain across jurisdictions that would otherwise protect their own stocks. A locally trusted official might persuade superiors to release food before a desperate village can raise cash. Whether that discretion worked should leave traces in both leadership records and the direction of shipments.
+
+## Whom did leaders answer to?
+
+Liu, Shih and Zhang reconstruct political ties from over 400 biographies. They compare changes in mortality across provinces that differed in how strongly local cadres were represented in provincial leadership. More local representation went with lower mortality during the famine. Stronger connections to powerful central figures went with higher mortality. The authors read this as competing pressures from below and above. Their comparison requires a judgment about how those provinces would otherwise have fared. Revolutionary history could also have left them with different administrative capacities. [9]
+
+Kung and Zhou approach the problem through the birthplaces of 181 Central Committee members. They estimate fewer excess deaths in prefectures with an additional native member, especially one working in the planning apparatus responsible for grain transfers. County evidence points to more grain supplied for resale in better-connected places. Someone with access to Beijing might protect neighbors even while a provincial leader dependent on Beijing enforced harsh targets elsewhere. [10]
+
+## Was an extra delivery also an extra rescue?
+
+If the ten sacks came from a warehouse holding idle stocks, both villages might survive. If they came from the other village’s expected 39, it now has 29. Counting the beneficiaries in the first village alone rewards political influence even when it shifts hunger across a boundary. An Austrian critic should apply the same objection to a wealthy buyer bidding food away from poorer neighbors.
+
+Pair dated requests with warehouse releases, receipts and subsequent deaths on both sides. Check whether officials who reported shortages kept their posts and whether equally needy counties without patrons could appeal. Consistent rescue on evidence of need would strengthen the case for delegated planning. Rescue dependent on birthplace would instead support enforceable local claims on reserves and independent channels for reporting hunger before anyone has to beg a superior.

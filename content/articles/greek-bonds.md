@@ -33,6 +33,21 @@ sources:
     year: "2016"
     url: "https://ideas.repec.org/a/bla/jeurec/v14y2016i1p215-251.html"
     note: "Read the abstract for two historical samples and the comparison between outright write-offs and changing future payment terms."
+  - author: "Teri L. Caraway, Stephanie J. Rickard and Mark S. Anner"
+    title: "International Negotiations and Domestic Politics: The Case of IMF Labor Market Conditionality"
+    year: "2012"
+    url: "https://doi.org/10.1017/S0020818311000348"
+    note: "The authors code labour provisions in IMF programmes and examine how the political strength of organised workers relates to the conditions democracies negotiate."
+  - author: "Andreas Georgiadis, Ioannis Kaplanis and Vassilis Monastiriotis"
+    title: "Minimum wages and firm employment: Evidence from a minimum wage reduction in Greece"
+    year: "2020"
+    url: "https://ideas.repec.org/a/eee/ecolet/v193y2020ics0165176520301750.html"
+    note: "The journal abstract compares changes in hiring and wages in firms with different shares of young employees after the Greek minimum wage cut."
+  - author: "European Commission"
+    title: "The Second Economic Adjustment Programme for Greece"
+    year: "2012"
+    url: "https://ec.europa.eu/economy_finance/publications/occasional_paper/2012/pdf/ocp94_en.pdf"
+    note: "Read the memorandum on specific economic policy conditionality, section 4.1 on page 147. It lists the wage measures required before disbursement."
 ---
 
 Greece reduced what it owed participating bondholders. The rescue also let some creditors exit before the exchange, shifted risk onto public balance sheets and required action to stabilize banks. The claim that creditors escaped every loss fails. The objection that political choices shaped which creditors lost money survives.
@@ -58,3 +73,21 @@ If a bank with €8 in equity takes a €12 loss, it needs €4 just to get back
 Reinhart and Trebesch find stronger evidence of recovery after outright write-offs than after softer changes to interest rates and maturities in two historical samples. That makes an earlier reduction worth testing. Their data end before the Greek exchange. Even a reliable estimate of aggregate recovery would leave open who regained employment and who paid more tax. [5]
 
 A libertarian objection to compulsory rescues cuts both ways. Buying risky sovereign debt gives a lender no automatic claim on outsiders’ taxes. Refusing a rescue still requires a rule for bank shareholders, creditors and depositors under the contracts actually made. To test capture, publish holdings at each decision date, the expected recovery of each group under immediate restructuring and the cost of protecting ordinary payments under both plans. Name the people left carrying the risk in each.
+
+## A wage clause in a rescue loan
+
+A bank selling an old bond at a loss and an official lender deciding whether to release fresh money occupy different positions. Combining them under the word creditor hides the shift in leverage. Even a bank that takes a haircut can benefit from a policy that improves repayment on the rest of its loans. To show coordination between the two creditors, we would still need evidence of what the bank asked the official lender to do. [2, 3]
+
+Section 4.1 of the memorandum published in March 2012 is unusually specific. Before disbursement, the minimum wages set by the national collective agreement were to fall by 22 percent from January levels and by 32 percent for workers under 25. On a hypothetical floor of 100, that leaves 78 and 68. These were wage floors. Someone already earning 130 need not have suffered either percentage cut. [8]
+
+## Whose bargaining position improved?
+
+The Marxist objection has a concrete foothold. Financing the state became conditional on changing a wage bargain in private employment. A firm could now offer less to a new hire. The strongest defense is that Greece shared a currency with its trading partners. Lower costs might restore orders and bring the unemployed into formal jobs. Success requires sales and hiring to respond before falling household purchases and harder debt service overwhelm the gains. [1, 8]
+
+Georgiadis and colleagues compare firms with different youth employment shares. Where young workers were more prevalent, their wages fell less and their employment grew less or even declined. Older workers there saw larger wage cuts and stronger employment gains. New hiring accounted for much of the divergence. The bigger legal cut for the young therefore cannot stand in for their actual pay change or their chance of getting hired. [7]
+
+## The rejected draft matters
+
+Earlier IMF programmes imposed milder labour conditions on democracies with politically stronger workers. Domestic bargaining can shape what looks like an external command. Recover dated Greek proposals with comparable cash needs, bank support and expected repayment. A rejected alternative protecting wage floors, followed by a documented threat to withhold funds over that clause, would identify leverage more sharply than the signed text alone. [6, 8]
+
+A libertarian can oppose a compulsory wage floor and still challenge a taxpayer-backed lender’s authority to rewrite collective terms. The document establishes a financing condition. Who insisted on it, who benefited overall and who had the right to decide are three further questions.

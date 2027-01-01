@@ -33,6 +33,16 @@ sources:
     year: "2017"
     url: https://www.nber.org/system/files/working_papers/w24009/w24009.pdf
     note: "NBER Working Paper 24009, pp. 1–2 and 12–13. See the factory catchments, simulated sites and selection criteria in Figure 1."
+  - author: "Wahyu Widodo, Ruhul Salim and Harry Bloch"
+    title: "Agglomeration Economies and Productivity Growth in Manufacturing Industry: Empirical Evidence from Indonesia"
+    year: "2014"
+    url: https://ideas.repec.org/a/bla/ecorec/v90y2014ip41-58.html
+    note: "Economic Record 90(S1), 2014, pp. 41–58, abstract. Modern Indonesian firms and local specialization."
+  - author: "Patrick Kline and Enrico Moretti"
+    title: "Local Economic Development, Agglomeration Economies, and the Big Push: 100 Years of Evidence from the Tennessee Valley Authority"
+    year: "2014"
+    url: https://ideas.repec.org/a/oup/qjecon/v129y2014i1p275-331.html
+    note: "Quarterly Journal of Economics 129(1), 2014, pp. 275–331, abstract. The difference between regional employment gains and national productivity."
 ---
 
 Parts of Java near colonial sugar factories later became more industrial and prosperous. Other evidence links heavier forced labor under the wider Dutch cultivation system to higher death rates. A school built decades later could help a worker’s grandchildren. It could hardly compensate a worker who died before seeing it.
@@ -64,3 +74,23 @@ They estimate that crude death rates in the late 1870s would have been roughly 1
 A mill is expensive before the first stalk arrives. Farmers may refuse to plant until the mill is built. A libertarian alternative could condition construction on advance supply commitments, give growers shares and require compensation if the mill fails to collect promptly. The hard case is a village with a single viable buyer and no credit to wait out a dispute.
 
 Look for comparable districts where growers could refuse and kept their land. Did factories secure enough cane, and did families eat better? Failure to coordinate would weaken the voluntary proposal. Success would weaken the claim that compulsion was necessary. Neither finding would give a factory owner a right to someone else’s harvest.
+
+## A factory moves a workshop
+
+Suppose twenty repair shops open near a sugar factory. Twelve owners moved their shops from the next district to follow customers. Eight are new. A survey counting only the factory district finds twenty more shops. Across both districts the increase is eight. A comparison that treats the neighboring district as unaffected sees a gain of twenty here against a loss of twelve there. It reports a difference of thirty-two.
+
+That arithmetic illustrates a danger for the factory comparison on Java. A plausible alternative mill site might itself have lost customers to the site the Dutch selected. The stronger the pull of the actual factory, the worse the comparison site could look. A colonial authority could concentrate roads, skilled labor and orders in places useful for shipping sugar while making other forms of production harder elsewhere. [4, 5]
+
+## Can neighbors make each other more productive?
+
+Moving a shop can also create something. A mechanic who once spent half the week on the road can serve several mills from one workshop. A parts supplier can keep a rare bearing in stock once enough customers live nearby. Output per worker can rise even with exactly the same number of mechanics.
+
+Widodo, Salim and Bloch study Indonesian manufacturers in the first decade of this century. They relate productivity growth at individual firms to local specialization, diversity and competition. More specialization is associated with faster productivity growth. Already productive firms may choose the same places, and these modern manufacturers faced different institutions from the forced growers. The study suggests a mechanism worth measuring in the historical record. [6]
+
+## Widen the map until the gain stops changing
+
+Kline and Moretti compare the Tennessee Valley Authority with other proposed US regional authorities Congress never approved. Manufacturing employment gains outlasted federal transfers. In their model, direct infrastructure improvements raised national manufacturing productivity. Extra benefits from clustering in the valley were offset by losses elsewhere. That separation depends on the model. The American comparison shows how to pose the question for Java. [7]
+
+Trace business addresses and workers’ origins. Sum production after subtracting purchased inputs across progressively wider areas, including the places people left. A vanishing gain would favor displacement. A durable rise per hour across both destinations and origins would favor learning or lower transport costs.
+
+A libertarian mill proposal could invite repair shops and growers to subscribe jointly to a shared depot. Its advocates must price the risk that too few join. Defenders of compulsory cultivation owe a separate comparison with a mill paying willing suppliers. A genuine regional gain would still leave the first growers’ claim for lost harvests outstanding.

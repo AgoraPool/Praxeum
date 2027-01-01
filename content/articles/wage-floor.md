@@ -44,6 +44,16 @@ sources:
     year: "2021"
     url: https://www.cbo.gov/publication/56975
     note: "February 8 report, overview of projected employment and poverty effects in 2025 under the proposed US bill."
+  - author: "Arindrajit Dube, T. William Lester and Michael Reich"
+    title: "Minimum Wage Shocks, Employment Flows, and Labor Market Frictions"
+    year: "2016"
+    url: https://ideas.repec.org/a/ucp/jlabec/doi10.1086-685449.html
+    note: "Journal of Labor Economics 34(3), 663–704. Abstract on hiring, separations and time without employment at state borders."
+  - author: "Simon Franklin"
+    title: "Location, Search Costs and Youth Unemployment: Experimental Evidence from Transport Subsidies"
+    year: "2018"
+    url: https://ideas.repec.org/a/wly/econjl/v128y2018i614p2353-2379.html
+    note: "The Economic Journal 128(614), 2353–2379. Abstract on randomized travel subsidies, phone surveys and permanent jobs."
 ---
 
 Yes, if a firm holds down pay by hiring too few people. A moderate floor can remove the payoff from keeping vacancies open. A higher floor can instead eliminate both jobs. The difference turns on the terms the employer must offer to attract one more worker.
@@ -79,3 +89,21 @@ Rothbard distinguishes refusing work together from using force to prevent others
 DiNardo and Lee compared workplaces where a union narrowly won recognition with workplaces where it narrowly lost. Estimated effects on survival and employment were small. So were wage effects. A close election is a poor test of what a large negotiated raise does to outsiders if winning produces little change in pay. [5]
 
 I would look for new hires, hours, earnings and applicant queues at comparable shops, then follow unsuccessful applicants into neighboring industries. If strong wage gains repeatedly came with shorter queues and more hires where workers had few alternatives, the simple exclusion story would lose force. Falling entry and lower wages in nearby jobs would strengthen it.
+
+## Suppose a bus reaches the next shop
+
+Go back to Ada and Ben. A new bus route lets Ada reach another employer offering the equivalent of $13 an hour after fares and travel time. Assume she now requires $13 to stay, Ben still requires $14 and both still bring the original shop $17 each. Hiring Ada alone now leaves $4. Hiring both at $14 still leaves $6. The shop hires both before the law changes. A $14 floor adds nobody. The same floor added a worker when Ada had fewer alternatives.
+
+A union organizer has a reason to ask who can use the bus. If it stops running before the night shift ends, the offer across town may be worthless to the people with the weakest bargaining position. A legal minimum applies to those workers too, provided they can insist on payment without losing their shifts.
+
+## How many openings ever appeared?
+
+Two shops each start and finish the year with ten people. One loses six workers and hires six. The other loses two and hires two. Someone seeking a first job faced four fewer chances at the second shop. A worker spared the expense of a forced move may prefer it there.
+
+Arindrajit Dube, T. William Lester and Michael Reich used changes in wage rules across US state borders. Among affected workers both departures and hires fell, particularly among recent hires, while the number employed changed little. They found no change in time without employment around the transitions they studied. Better retention could explain fewer openings. Counting a foregone replacement hire as a destroyed job would confuse two outcomes. [7]
+
+## Who can afford to look elsewhere?
+
+Simon Franklin randomly offered transport subsidies to unemployed young people in urban Ethiopia. Recipients searched more intensively and were more likely to find permanent jobs. Temporary work initially fell. The trial shows that reaching vacancies can change job choices. It did not vary a wage floor or give employed Americans a new route to work. [8]
+
+A libertarian could favor commuter cooperatives and easier entry for rival shops. Test the proposal where routes open at different dates. Compare otherwise similar shifts that gain access to another employer with shifts ending after the last bus. Track applications, departures, first hires and hourly pay before and after the same wage increase. Check customer traffic too. A bus bringing shoppers could raise hiring through sales alone. If the floor adds jobs mainly where alternatives remain scarce, the employer power account gains support. If transport helps only established staff, a proposal relying on mobility still owes new entrants a way in.

@@ -43,6 +43,16 @@ sources:
     year: "2003"
     url: "https://www.aeaweb.org/articles?id=10.1257/002205103771799999"
     note: "Journal of Economic Literature 41, pp. 1095–1136. The review places rescue expectations in the wider problem of credible commitments."
+  - author: "Eric Budish, Gérard P. Cachon, Judd B. Kessler and Abraham Othman"
+    title: "Course Match: A Large-Scale Implementation of Approximate Competitive Equilibrium from Equal Incomes for Combinatorial Allocation"
+    year: "2017"
+    url: "https://doi.org/10.1287/opre.2016.1544"
+    note: "The journal abstract reports two semesters of allocating course schedules with artificial budgets. Students could value combinations without paying money for seats."
+  - author: "Anthony M. Kwasnica, John O. Ledyard, David Porter and Christine DeMartini"
+    title: "A New and Improved Design for Multiobject Iterative Auctions"
+    year: "2005"
+    url: "https://doi.org/10.1287/mnsc.1040.0334"
+    note: "The experiments compare auction rules when items can be worth more together than apart. See also the earlier Caltech manuscript, section 7 and its discussion of exposure."
 ---
 
 Yes, for some well-defined allocation problems. Oskar Lange showed why a board might discover useful scarcity prices by observing orders. Success depends on how markets interact, whether orders are credible and who can change the productive assets themselves.
@@ -78,3 +88,21 @@ Suppose our mechanic spots a machine that halves repair time. Hayek asks how loc
 Now let each fund expect rescue after a large loss. The cost of an extra booking or a failed machine may cease to discipline requests. Kornai, Maskin and Roland review this commitment problem across economic systems. Private lenders anticipating rescue deserve the same scrutiny. [7]
 
 Test the institutions with the same surprise breakdown. Record time to a feasible schedule, unfilled urgent jobs, losses transferred to outsiders and the fate of a rejected entrant. A correct price for yesterday’s hours is a real achievement. Choosing tomorrow’s capacity calls for a separate defense of authority and accountability under either ownership regime.
+
+## A reservation costs the workshop something
+
+Give each shop a budget of points it can spend on parts. A pump repair requires both a seal and an impeller. Allow an offer of eight points for the pair, conditional on getting both. Winning a seal alone can no longer strand it on a shelf. Now let shops reserve kits before customers confirm their orders. This creates a second problem. A manager can tie up both parts just to keep an option open.
+
+Suppose the deposit counts toward payment on collection and is lost on cancellation. In half the cases the customer comes and the shop gains six points net of price. Otherwise it forfeits two. A manager maximizing expected points gains two on average by reserving. Yet if another shop has a certain job worth four net points and cannot wait, giving the first shop priority wastes a better opportunity. Here the two shops value points equally, both face the same kit price and a missed job cannot be recovered. The penalty disciplines speculation without revealing the rival’s loss.
+
+## What a public exchange can learn
+
+A market socialist can let the second shop bid for priority, reopen unused bookings early and credit points saved toward future orders. Every extra reservation then competes with something the shop wants. Wharton’s Course Match offers a working precedent for one part of that proposal. Students obtained whole schedules through artificial budgets and computed prices. Surveys over the implementation showed gains in perceived fairness. Money changing hands is unnecessary for that kind of comparison. [8]
+
+Kwasnica and colleagues tested auctions where a bundle could be especially valuable. Their RAD design improved efficiency relative to a simultaneous multiple-round auction. That supports redesigning the trading rules. Neither study shows that a manager will disclose the true chance of cancellation. A deposit equal to the full price could deter a remote village from reserving a part for a rare, life-threatening failure. [8, 9]
+
+## Let an order fall through
+
+Run the same sequence of breakdowns with separate bids, then package bids, then packages with randomized cancellation charges. Give the experimenter the customer probabilities and record managers’ forecasts before bidding. Count idle parts and delayed urgent repairs separately. Vary whether unused points carry over and whether headquarters restores losses. This isolates incentives that disappear under automatic reimbursement. [7]
+
+If public shops release parts promptly and serve more urgent jobs under a durable spending limit, the objection about costless orders loses force. The Austrian question moves upstream. When a new supplier proposes a different pump, who can redirect savings to its tooling, and what competing project does that decision displace? Keep the same question on the table for a protected private incumbent.

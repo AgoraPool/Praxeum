@@ -35,7 +35,7 @@ test('one bilingual counterargument per debate with explicit and reproducible re
   assert.equal(new Set(reviews.map((r) => r.title)).size, reviews.length)
   assert.deepEqual(
     reviewModes.map((m) => reviews.filter(m.includes).length),
-    [56, 13, 16, 27],
+    [56, 27, 13, 16],
   )
   assert.deepEqual(
     rankedReviews.map(priority),
@@ -51,42 +51,43 @@ test('one bilingual counterargument per debate with explicit and reproducible re
     assert.ok(targets.has(anchor), anchor)
   for (const r of reviews) {
     assert.ok([r.gap, r.evidence].every((x) => [0, 1, 2].includes(x)))
-    assert.equal(!!r.reply, priority(r) >= 3, r.id)
+    assert.ok(r.reply && r.section, r.id)
     assert.equal(reviewModes.slice(1).filter((m) => m.includes(r)).length, 1)
     assert.ok(report.includes('id="audit-' + r.id + '"'))
-    if (r.reply) {
-      const a = articles.find((a) => a.id === r.id)
-      assert.equal(a.sections.filter((s) => s.heading === r.section).length, 1, r.id)
-      assert.ok(translateCzech(r.section), r.section)
-      for (const lang of ['en', 'cs']) {
-        const key = r.id + '-' + lang
-        assert.ok(targets.has(key))
-        const start = report.indexOf('<a id="' + key + '">')
-        const endKey = r.id + (lang === 'en' ? '-cs' : '-refs')
-        const body = report.slice(start, report.indexOf('<a id="' + endKey + '">', start + 1))
-        assert.ok(targets.has(r.id + '-new-' + lang))
-        for (const s of a.sections)
-          assert.ok(body.includes(lang === 'en' ? s.heading : translateCzech(s.heading)), s.heading)
-        for (const [i, s] of a.sources.entries())
-          assert.ok(body.includes('(#' + r.id + '-ref-' + (i + 1) + ')'), s.title)
-      }
+
+    const a = articles.find((a) => a.id === r.id)
+    assert.equal(a.sections.filter((s) => s.heading === r.section).length, 1, r.id)
+    assert.ok(translateCzech(r.section), r.section)
+    for (const lang of ['en', 'cs']) {
+      const key = r.id + '-' + lang
+      assert.ok(targets.has(key))
+      const start = report.indexOf('<a id="' + key + '">')
+      const endKey = r.id + (lang === 'en' ? '-cs' : '-refs')
+      const body = report.slice(start, report.indexOf('<a id="' + endKey + '">', start + 1))
+      assert.ok(targets.has(r.id + '-new-' + lang))
+      for (const s of a.sections)
+        assert.ok(body.includes(lang === 'en' ? s.heading : translateCzech(s.heading)), s.heading)
+      for (const [i, s] of a.sources.entries())
+        assert.ok(body.includes('(#' + r.id + '-ref-' + (i + 1) + ')'), s.title)
     }
-    for (const s of [r.title, r.objection, r.diagnosis, r.test, ...(r.reply ? [r.reply] : [])]) {
+    for (const s of [r.title, r.objection, r.diagnosis, r.test, r.reply]) {
       const cs = translateCzech(s)
       assert.ok(cs && cs !== s && report.includes(s) && report.includes(cs), s)
     }
   }
   assert.ok(filterClaims('', 'osamostatnit vsichni').some((c) => c.id === 'marx-value'))
   assert.ok(filterClaims('', 'internal bids').some((c) => c.id === 'walmart'))
+  assert.ok(filterClaims('', 'slouf plzen').some((c) => c.id === 'prague-reform'))
+  assert.ok(filterClaims('', 'Budish').some((c) => c.id === 'lange-prices'))
   assert.ok(
     readFileSync(new URL('../docs/REVIEW.md', import.meta.url), 'utf8') === report,
     'Run node scripts/review-report.mjs',
   )
 })
 
-test('the 13 latest revisions include both languages, full readings and local navigation', () => {
+test('the 27 latest revisions include both languages, full readings and local navigation', () => {
   const report = reviewReport('./Praxeum.html', { latestOnly: true })
-  const ids = [
+  const secondRound = [
     'marx-crisis',
     'stalin-industry',
     'cuba-embargo',
@@ -102,10 +103,44 @@ test('the 13 latest revisions include both languages, full readings and local na
     'austerity-inequality',
   ]
   assert.deepEqual(
+    rankedReviews.filter(reviewModes.find((m) => m.id === 'next').includes).map((r) => r.id),
+    secondRound,
+  )
+  const ids = [
+    'marx-history',
+    'lenin-retreat',
+    'real-socialism',
+    'cuba-health',
+    'lange-prices',
+    'tito-enterprises',
+    'prague-reform',
+    'warlords',
+    'swedish-funds',
+    'atlantic-slavery',
+    'congo-concessions',
+    'industrial-wages',
+    'bengal-famine',
+    'unequal-exchange',
+    'poverty-counts',
+    'carbon-growth',
+    'care-services',
+    'hut-tax',
+    'java-sugar',
+    'andean-mita',
+    'greek-bonds',
+    'grain-famine',
+    'russian-privatization',
+    'czech-leave',
+    'mao-leap',
+    'wage-floor',
+    'convict-leasing',
+  ]
+  assert.deepEqual(
     rankedReviews.filter(latestReview.includes).map((r) => r.id),
     ids,
   )
   assert.doesNotMatch(report, /undefined|localhost/)
+  assert.ok(report.includes('./Praxeum.html#claims/follow-up'))
   const anchors = new Set([...report.matchAll(/<a id="([^"]+)"><\/a>/g)].map((m) => m[1]))
   for (const [, anchor] of report.matchAll(/\]\(#([^)]+)\)/g))
     assert.ok(anchors.has(anchor), anchor)
@@ -115,7 +150,7 @@ test('the 13 latest revisions include both languages, full readings and local na
     const revised = article.sections.slice(
       article.sections.findIndex((s) => s.heading === r.section),
     )
-    assert.ok(revised.length >= 2, r.id)
+    assert.ok(revised.length >= 3, r.id)
     for (const section of revised) {
       for (const line of [section.heading, ...section.paragraphs]) {
         for (const part of line
@@ -132,7 +167,7 @@ test('the 13 latest revisions include both languages, full readings and local na
 
 test('each revision cites two new journal records with Czech findings, limits and locators', () => {
   const urls = new Set()
-  for (const r of reviews.filter((r) => r.reply)) {
+  for (const r of reviews) {
     const c = claimById.get(r.id)
     const a = articles.find((a) => a.id === r.id)
     const old = [c.record, c.comparison?.record].map((id) => evidence.find((e) => e.id === id)?.url)
@@ -153,7 +188,7 @@ test('each revision cites two new journal records with Czech findings, limits an
       assert.ok(work.notes.some((n) => e.notes.includes(n)))
     }
   }
-  assert.equal(urls.size, 58)
+  assert.equal(urls.size, 112)
 })
 
 test('debate positions have distinct stable destinations and bilingual search terms', () => {

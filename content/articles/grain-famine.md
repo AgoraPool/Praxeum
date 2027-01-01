@@ -53,6 +53,16 @@ sources:
     year: "2022"
     url: https://eur-lex.europa.eu/legal-content/CS/TXT/HTML/?uri=CELEX:52022IP0449
     note: "Official Czech text, resolution P9_TA(2022)0449, especially paragraphs 1–5 on recognition and access to archives."
+  - author: "Oleh Wolowyna and colleagues"
+    title: "Regional variations of 1932–34 famine losses in Ukraine"
+    year: "2016"
+    url: "https://doi.org/10.25336/P6KC7Q"
+    note: "Canadian Studies in Population 43(3–4), pp. 175–202. See pp. 193–194 and figures 1–2 on rural assistance in February–July 1933 and the timing of excess deaths."
+  - author: "Nataliia Levchuk and colleagues"
+    title: "Regional 1932–1933 Famine Losses: A Comparative Analysis of Ukraine and Russia"
+    year: "2020"
+    url: "https://doi.org/10.1017/nps.2019.55"
+    note: "Nationalities Papers 48(3), pp. 492–512. Table 4 and p. 507, especially the authors’ discussion of Wheatcroft and Garnaut’s account of supplies to Kyiv."
 ---
 
 No. Even a very poor harvest cannot explain orders to remove goods from village shops and send people searching for food back home. Soviet decisions shaped who went hungry and who could escape. The extent of crop failure and the specific intent behind the policies are separate historical questions.
@@ -90,3 +100,21 @@ Markevich, Naumenko and Qian conclude that Ukraine as a whole produced enough fo
 The European Parliament recognized the Holodomor as genocide in 2022. The 1948 Genocide Convention defines a specific intent to destroy a protected group in whole or in part. Deliberate restrictions, prior warnings and ethnic targeting are evidence to weigh in that debate. Neither a regional regression nor a legislative vote can settle intent on its own. [5, 7, 8, 9]
 
 The narrower verdict is firm. Authorities with notice of hunger deliberately closed ways of obtaining food. A libertarian defense of exchange and movement has a concrete application here. It still owes an answer about relief for someone too poor or weak to travel. These documents cannot prove that private ownership alone prevents famine.
+
+## What if the railway stops?
+
+Imagine a district with ten sacks to spare and two urgent requests. A railway depot needs them to keep a crew on duty. A village needs them to feed families until the next delivery. If that crew really can bring fifty more sacks tomorrow, a planner could save more people by feeding the railway first. This defense of unequal rations deserves a hearing even when we know that villagers died. The difficult words are “can” and “tomorrow”.
+
+A similar argument applies to sowing. Keeping somebody strong enough to plant can protect a future harvest. A child too weak to work may die before that harvest arrives. A production target rewards officials for the seed planted and offers no automatic protection to the child. Ask separately which activities extra rations sustained and who had a claim to food regardless of usefulness.
+
+## Trace what returned to the countryside
+
+Wolowyna and colleagues compare the geography of assistance with reconstructed monthly excess deaths. From February through July 1933 food aid amounted to 22.3 kilograms per rural inhabitant in Odesa region and 3.9 in Kyiv region. The Odesa deliveries came earlier and the June mortality peak was lower. The authors describe help directed toward people able to work on the next crop. The averages spread the food across everyone on paper. Actual distribution was selective. [10]
+
+A later study with several of the same authors examines a specific rival explanation. Wheatcroft and Garnaut suggested that protection of industrial cities in Donetsk region left Kyiv short of central supplies, forcing it to draw more from nearby villages. Levchuk and colleagues question the supporting evidence and point to similarly severe losses in Kharkiv region. A story about Kyiv needs an additional explanation there. The two studies draw on related reconstructions, so counting them as independent confirmations would exaggerate confidence. [10, 11]
+
+## Ask what required closing the road
+
+Compare districts with similar harvest damage, access to rail, freight duties and urban populations to supply. Look for actual dispatches after priority rations and record who received the cargo. A documented return flow to hungry districts would support the railway argument. A persistent ethnic disparity in grain retained and permission to leave after those comparisons would weaken it. Matching only by the amount taken ignores how much was there to begin with. [7, 11]
+
+The libertarian objection is strongest where families had relatives willing to feed them elsewhere. Giving freight priority on a crowded train could delay their trip. Intercepting people and sending them back to a hungry village requires another justification. Nor does an appeal to freedom of movement feed someone unable to travel. Reserve claims for dependants must survive even when no member of the household can work. [5]

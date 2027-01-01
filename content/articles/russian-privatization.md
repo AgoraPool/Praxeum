@@ -28,6 +28,16 @@ sources:
     year: "2013"
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC3818525/"
     note: "American Economic Journal: Applied Economics 5(2), pp. 232–260. Author manuscript, figure 2 and table 3 on regional mortality by prior drinking."
+  - author: "Francesca J. A. Perlman"
+    title: "Drinking in transition: trends in alcohol consumption in Russia 1994–2004"
+    year: "2010"
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC2997093/"
+    note: "BMC Public Health 10, article 691. Table 3 compares drinking in 1996 and 1998. See the discussion of underreporting and losses to follow-up."
+  - author: "Sarah Cook, Bianca DeStavola, Lyudmila Saburova and David A. Leon"
+    title: "Acute alcohol-related dysfunction as a predictor of employment status in a longitudinal study of working-age men in Izhevsk, Russia"
+    year: "2014"
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC3992905/"
+    note: "Addiction 109(1), pp. 44–54. Table 3, model 3, proxy report of zapoi. Issue dated January 2014, first available online in 2013."
 ---
 
 Men died at higher rates in some Russian towns where privatization proceeded quickly. The evidence deserves weight in any defense of rapid reform. It cannot turn the entire national mortality surge into a death toll attributable to one policy. The legitimacy of disputed asset transfers poses a separate challenge.
@@ -61,3 +71,21 @@ Bhattacharya, Gathmann and Miller use regional records from 1978–2000. Places 
 ## Before enforcing a new title
 
 An anarcho-capitalist transition needs a rule for hearing excluded bidders, tracing earlier claims and funding services promised to workers. Ask who can enforce a clinic obligation against a buyer’s preferred court. Then compare a phased transfer with rapid sale on employment, care and survival, including movers. Delay has costs when insiders can strip assets. Speed has costs when nobody can challenge them.
+
+## Which drink belongs in the comparison?
+
+Two lathe operators lose their jobs. One had missed shifts after drinking long before the sale. The other starts drinking heavily after the factory cancels his housing allowance. A researcher who records drinking only once after the layoffs can put both men in the same category. Their histories call for different comparisons.
+
+The strongest socialist objection concerns the second man. A buyer may save on housing precisely because families must absorb risks the enterprise once carried. Holding later drinking constant would hide a possible cost of that saving. For the first man, prior drinking could help explain both his dismissal and his health. Ignoring it could wrongly attribute an existing risk to the change of owner. The difference between the two mortality estimates above cannot tell us which story dominates. [3]
+
+## Two clocks running in different directions
+
+Francesca Perlman compared men interviewed in both 1996 and 1998, across Russia’s financial crash. Among men who initially drank large quantities of spirits frequently, those who lost work were more likely to drop out of that drinking category. A smaller pay packet can restrict purchases even while distress grows. Over the longer period the survey also recorded a rise in drinking cheap home-distilled spirits. A change in one measure can miss another kind of risk. [5]
+
+In Izhevsk, Cook and colleagues started with 1,143 men in regular paid work in 2003–06 and checked employment in 2008–09. Reports of continuous drunkenness lasting at least two days predicted subsequent absence from regular paid work. Among drinkers the adjusted odds ratio was 3.08, with a 95% confidence interval from 1.71 to 5.55. Annual alcohol volume was a much weaker predictor. Timing makes prior vulnerability plausible. A study starting in the next decade cannot explain who lost a job at a voucher auction. [6]
+
+## What was promised before the sale?
+
+A libertarian can object that an insolvent employer may already be months behind on benefits. Count actual rent payments under continued insider control and ask whether a buyer could assume a funded obligation to tenants. A sale that finances a portable benefit may protect a family better than a promise tied to keeping an unviable job. Honoring accrued claims would reduce what bidders can offer the treasury.
+
+Start with payrolls before a sale is announced. Match towns on arrears, prior drinking and order losses. Follow displaced workers and movers through benefit changes, heavy drinking episodes and deaths. Estimate the overall difference first. Then ask how much runs through drinking. Divergence before the announcement weakens the sale explanation. Divergence concentrated after an abrupt benefit cutoff would challenge reformers to explain why speed required that particular loss.

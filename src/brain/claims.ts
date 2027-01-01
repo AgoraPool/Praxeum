@@ -75,7 +75,7 @@ function details(c: Claim, matches: Claim[], mode?: ReviewMode) {
   <h3>${second ? 'What the evidence shows' : 'Where it falls short'}</h3>
   <p>${esc(c.reply ?? a.answer)}</p>
   <div class="claim-question"><h3>A question to press</h3><p>${esc(c.question)}</p></div>
-  <a class="claim-objection" href="${href(c, reviewModes[0])}"><small>${reviewById.get(c.id)!.reply ? 'New evidence' : 'Counterarguments'}</small><span>${esc(reviewById.get(c.id)!.title)}</span>${arrow}</a>
+  <a class="claim-objection" href="${href(c, reviewModes[0])}"><small>New evidence</small><span>${esc(reviewById.get(c.id)!.title)}</span>${arrow}</a>
   <nav class="claim-links">
     <a class="claim-primary" href="#read/${c.id}">Read the full argument ${arrow}</a>
     ${
@@ -133,7 +133,7 @@ export function showClaims(id: string, step: string) {
   <div class="claim-mast">
     <div><a class="up-link" href="${mode ? '#claims' : '#brain/questions'}">${icon('ArrowLeft', 15)} ${mode ? 'Debate guide' : 'All questions'}</a>
       <h1>${mode ? 'Counterarguments' : 'Socialism &amp; the state'}</h1>
-      <p>${mode ? 'What could change the answer? Explore the questions in order of research priority.' : 'Claims are paraphrases. Follow each argument to the original sources.'}</p>
+      <p>${mode ? 'All 56 answers have been revised. Scores show gaps in the original readings.' : 'Claims are paraphrases. Follow each argument to the original sources.'}</p>
       ${mode ? '' : `<a class="review-index" href="#claims/review">Counterarguments ${arrow}</a>`}
     </div>
     <div class="claim-art" aria-hidden="true">${cover('courts')}</div>

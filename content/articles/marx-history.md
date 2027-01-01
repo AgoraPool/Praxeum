@@ -63,6 +63,16 @@ sources:
     year: "2018"
     url: "https://mises.org/library/book/rothbard-z"
     note: "“Crime” reproduces the title and heirs rule from The Ethics of Liberty, p. 60. Compiled by Edward W. Fuller and edited by David Gordon."
+  - author: "Klaus Deininger, Songqing Jin and Hari K. Nagarajan"
+    title: "Determinants and Consequences of Land Sales Market Participation: Panel Evidence from India"
+    year: "2009"
+    url: https://ideas.repec.org/a/eee/wdevel/v37y2009i2p410-421.html
+    note: "World Development 37(2), 2009, pp. 410–421, abstract. Rainfall shocks and farm purchases in India."
+  - author: "Michael R. Carter and Pedro Olinto"
+    title: "Getting Institutions “Right” for Whom? Credit Constraints and the Impact of Property Rights on the Quantity and Composition of Investment"
+    year: "2003"
+    url: https://ideas.repec.org/a/oup/ajagec/v85y2003i1p173-186.html
+    note: "American Journal of Agricultural Economics 85(1), 2003, pp. 173–186, abstract. Farm investment in Paraguay under credit constraints."
 ---
 
 States helped create important concentrations of private wealth by force. That history defeats any presumption that every registered owner has a just title. To establish that all wage labor and private investment depend on a state, one must also show why alternative institutions cannot sustain them.
@@ -98,3 +108,21 @@ A credible remedy would admit testimony about shared use, allow rival claimants 
 ## From origins to necessity
 
 Two families with secure plots could pool savings for a mill and hire a neighbor who retains her plot. That possibility answers a claim of logical necessity. A historical critic can reasonably ask whether credit, enforcement and entry would remain open after several generations of unequal accumulation. Compare actual routes into ownership, reversals of wrongful awards and the cost of challenging powerful incumbents. Calling the registry private settles none of those questions.
+
+## A deed in a drought
+
+Give every family an equal share of a common field, including everyone who once grazed a cow there. Now suppose each plot can secure a loan. One family can afford a well for the first time. Another borrows to eat after a failed harvest. If the next crop fails too, both families may have to sell when every neighbor also needs cash. The only bidder with money may be a merchant whose income comes from another region.
+
+The Marxist objection here survives an impeccable survey. A family that sells its last productive asset may have to work for the buyer. A right that once insured its children against a crisis has become a source of funds its parents can exhaust in one. Calling the sale voluntary leaves a question about who had authority to pledge the children’s claim.
+
+## Who bought and who needed cash?
+
+Deininger, Jin and Nagarajan follow rural Indian households over almost twenty years and compare land transactions with rainfall shocks. Market activity increased with shocks, less so where banks were present. Growth also encouraged transactions. Many purchasers had previously owned no land. Buyers accumulated other assets and improved their living standards. A sale during a bad year and a landless household buying its first plot can appear in the very same ledger. [12]
+
+The seller’s alternative matters just as much. Keeping a plot but losing a plow can leave it hard to farm. Carter and Olinto use repeated observations of Paraguayan farms to examine investment after property rights reform. Producers short of credit shifted investment toward improvements tied to the land and away from movable equipment. A more valuable farm on paper can coexist with less money to work it. [13]
+
+## Could a community reserve a right against foreclosure?
+
+A libertarian association could keep grazing rights in common and let members pledge only their share of future milk sales. A creditor could collect that income while the next generation retained access. The cost could be a smaller loan, too little for the well. A collective veto could also keep a family from selling to finance a move it genuinely wants.
+
+Neither study compares those exact rules. Look for neighboring villages with equally secure use rights and different limits on collateral before a common drought. Track loan refusals, meals missed, forced sales and the next generation’s holdings. More lending followed by better consumption and no lasting concentration would weaken the objection. More wells alongside permanent dispossession would force a reckoning with whose losses paid for the extra investment.

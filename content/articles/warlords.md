@@ -55,6 +55,16 @@ sources:
     year: "2026"
     url: https://www.anarchistfaq.org/afaq/sectionF.html#secf64
     note: Version 15.12, section F.6.4, opening discussion of ownership and territorial power. A political objection from the public debate.
+  - author: "Matthew Desmond and Nicol Valdez"
+    title: "Unpolicing the Urban Poor: Consequences of Third-Party Policing for Inner-City Women"
+    year: "2013"
+    url: https://openalex.org/works/W2147113541
+    note: "American Sociological Review 78(1), 117–141. Published abstract on Milwaukee nuisance citations and domestic violence, checked through Crossref. OpenAlex links to the journal."
+  - author: "Mike Cassidy and Janet Currie"
+    title: "The effects of legal representation on tenant outcomes in housing court: Evidence from New York City’s Universal Access program"
+    year: "2023"
+    url: https://ideas.repec.org/a/eee/pubeco/v222y2023ics0047272723000269.html
+    note: "Journal of Public Economics 222, article 104844. Abstract on free representation in New York City housing court and case outcomes."
 ---
 
 An armed firm could become a government. Losing customers can deter misconduct while customers can still leave. Once the firm can collect from people who cancel, its incentives change. There is also a peaceful route to concentrated power. A network that settles disputes can acquire the last word over who may enforce a judgment.
@@ -96,3 +106,21 @@ Now let incumbents refuse to recognize any award from the newcomer and forcibly 
 Look for contested handovers, including failed attempts. Follow who controlled the gates after cancellation, whether a replacement actually operated, whether dissenters kept shipping and who paid to reverse wrongful seizures. For the quieter route, track what happens when an outsider passes the safety tests that incumbents themselves meet. Can it serve willing clients without asking a rival’s permission?
 
 Repeated peaceful transfers under financial pressure and successful challenges by small entrants would strengthen the case for private checks on power. Forced fees after cancellation or an unreviewable veto would defeat that claim for the port. A fair comparison would record the same failures under public policing, including the cost and time it takes residents to obtain a remedy.
+
+## Three bids for the same search
+
+Three firms bid to guard a block of flats. Each promises to stop strangers at the entrance. The owner asks which firm will also search the bags of tenants bringing neighbors to a meeting about broken heating. One refuses and loses the contract. The other two compete over the price. Even if no guard can demand tribute, the owner can still buy a service that makes collective action dangerous.
+
+The socialist challenge concerns who gets to define good performance. A landlord can switch contractors without moving a single brick. A tenant who wants a different guard may have to move a whole family. A low complaint count could mean that everyone feels safe or that the people most likely to complain expect the lease to end. [8]
+
+## When calling for help threatens a tenancy
+
+Matthew Desmond and Nicol Valdez examined every notice issued under Milwaukee’s nuisance property rules over two years. Owners faced municipal sanctions for problems on their premises. Domestic violence generated nearly a third of citations. The researchers describe landlords discouraging emergency calls and responding to abuse by evicting women who suffered it. A rule meant to improve order could make a resident afraid to call for protection. [9]
+
+Here a public authority supplied the incentive. Repealing the penalty could remove one reason to silence residents. An owner trying to postpone a costly repair already has another. The Milwaukee records tell us about landlord responses to official pressure. They cannot establish how often guards would search a tenant for organizing a meeting. [9]
+
+## Let the resident bring the claim
+
+Mike Cassidy and Janet Currie used the rollout of free housing lawyers in New York City and court records by address from 2016 to 2019. Tenants who gained representation were less likely to face eviction warrants or actual eviction. The comparison depends on expanding access to counsel being separable from other changes in local eviction risk. Even a successful defense against eviction leaves the question of compensation for a search unanswered. [10]
+
+A libertarian can start from the tenant’s rights under the lease. Renting out a home gives up some control over it. A tenants’ association could buy legal cover independently and require the patrol to post a bond payable directly to residents after an adverse ruling. The decisive case is the resident whose landlord refuses those terms. Can she still prevent an unauthorized search, obtain a hearing before renewal and collect damages without her opponent’s permission? Count people who moved away after complaining. If only owners can enforce awards against guards, competitive bidding has protected the customer at the expense of the person being policed.

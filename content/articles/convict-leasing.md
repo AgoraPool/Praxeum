@@ -38,6 +38,21 @@ sources:
     year: "2021"
     url: "https://escholarship.org/content/qt5jb7286v/qt5jb7286v.pdf?download=1"
     note: "Compare the property and homicide estimates in Figure 2 and the discussion of the competing explanations after leasing ended."
+  - author: "Susanne Schwarz"
+    title: "“The Spawn of Slavery”? Race, State Capacity, and the Development of Carceral Institutions in the Postbellum South"
+    year: "2023"
+    url: https://doi.org/10.1017/s0898588x22000281
+    note: "Studies in American Political Development 37(2), 2023, pp. 181–182 and conclusion. Georgia’s prison capacity and the politics of leasing."
+  - author: "Suresh Naidu and Noam Yuchtman"
+    title: "Coercive Contract Enforcement: Law and the Labor Market in Nineteenth Century Industrial Britain"
+    year: "2013"
+    url: https://www.aeaweb.org/articles?id=10.1257/aer.103.1.107
+    note: "American Economic Review 103(1), 2013, pp. 107–144, abstract. British employment contract prosecutions and the 1875 change."
+  - author: "Supreme Court of the United States"
+    title: "United States v. Reynolds, 235 U.S. 133"
+    year: "1914"
+    url: https://supreme.justia.com/cases/federal/us/235/133/
+    note: "Pages 139–140 recount the allegations about Ed Rivers. Pages 149–150 distinguish a criminal sentence from compulsory service to a private surety."
 ---
 
 Georgia gave companies control over the labor of overwhelmingly Black prisoners after emancipation. This was a real route back into forced work. The link to the plantation economy is subtler. A mine could gain a worker through a conviction that cost a planter a farmhand.
@@ -63,3 +78,23 @@ Two explanations survive that comparison. Families facing lost earnings may have
 ## A test for private justice
 
 Proof of an injury can support a claim for restitution. It gives a railroad no automatic title to someone’s labor. An anarcho-capitalist proposal needs an answer when the firm financing an investigation can also collect the output of the accused. Separate adjudication from hiring, let the accused contest the evidence and cap recovery at the demonstrated loss. Then ask who will hear an appeal by a worker too poor to interest another agency. Competition helps only if that appeal is practicable.
+
+## A fine of one cent and another year of work
+
+The record in United States v. Reynolds supplies what a county prison count cannot. It names a worker, two men who stood surety for him and the cost of trying to leave. The facts came before the US Supreme Court in 1914 as allegations in federal criminal proceedings from Alabama. The Court was deciding whether the conduct described could violate federal law. [9]
+
+Ed Rivers received a $15 fine for petty theft and $43.75 in costs. Reynolds paid and Rivers contracted to work as a farmhand for nine months and twenty-four days at $6 a month. When Rivers stopped, Reynolds allegedly had him arrested. The new fine was one cent. Costs added $87.05. With Broughton as the new surety, Rivers signed for another fourteen months and fifteen days at the same rate. [9]
+
+The Court distinguished the original punishment from labor enforced through the threat of arrest to satisfy a private debt. It held that the system violated federal protections against peonage. The case establishes an available mechanism in Alabama. It supplies no frequency estimate for Georgia. [9]
+
+## Why would public officials agree?
+
+Schwarz reconstructs the origins of convict leasing in Georgia. Rising convictions overwhelmed prison capacity after emancipation. Leasing offered officials a cheap solution with early support across party lines. Profits for contractors and the state later helped sustain the system. This sequence complicates a story of one coordinated plan by employers. It also shows how an institution that met a public budget problem could create organized interests in keeping people captive. [7]
+
+Leasing transferred a prisoner’s labor to a contractor. A surety agreement could keep a person outside prison by making return to custody the penalty for leaving. A planter and a mining company could disagree about where Rivers should work while sharing an interest in making his departure costly.
+
+## What would an ordinary loan look like?
+
+Naidu and Yuchtman find that in industrial Britain stronger labor demand brought more prosecutions for breach of employment contracts. After criminal penalties ended in 1875, wages rose relatively more in counties with more previous prosecutions. Wages also became more responsive to demand. A worker might willingly accept lower pay for stability. Criminal sanctions gave employers a way to hold workers precisely when outside offers improved. [8]
+
+A defensible private lender could seek repayment from earnings at a new job. Match Georgia fine receipts to wage books, attempted moves and arrest warrants. Workers switching employers freely while paying down balances would weaken the debt-control account. New fees and arrests triggered by quitting would strengthen it even if prison admissions fell.

@@ -28,6 +28,16 @@ sources:
     year: "2022"
     url: "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/A3EA6060B9A66F27C32D1CEDC065CC04/S1467222722000234a.pdf/div-class-title-from-marxist-venture-to-venture-capitalists-the-swedish-wage-earner-funds-and-the-market-turn-1983-1994-div.pdf"
     note: "Pages 1019–1021 compare the union proposal and the enacted financing. Pages 1024–1026 report holdings, benchmarks and the agencies’ different performance calculations."
+  - author: "Thomas Poulsen, Therese Strand and Steen Thomsen"
+    title: "Voting Power and Shareholder Activism: A Study of Swedish Shareholder Meetings"
+    year: "2010"
+    url: "https://doi.org/10.1111/j.1467-8683.2010.00811.x"
+    note: "The published abstract connects the potential influence of small shareholders with the proposals that nomination committees bring to Swedish meetings."
+  - author: "Marco Becht, Julian Franks, Colin Mayer and Stefano Rossi"
+    title: "Returns to Shareholder Activism: Evidence from a Clinical Study of the Hermes UK Focus Fund"
+    year: "2009"
+    url: "https://ideas.repec.org/a/oup/rfinst/v22y2009i8p3093-3129.html"
+    note: "The journal abstract describes private records of a British fund’s discussions with management. Compare the information available to researchers using only public votes."
 ---
 
 Sweden shows that high taxes, social insurance and profitable firms can coexist. It also tried collective ownership. The five wage-earner funds bought shares on a stock exchange and by the end of 1991 held 2.6% of its value. That experiment left most control elsewhere.
@@ -55,3 +65,21 @@ Whyman recognizes financial and macroeconomic merits and finds employee influenc
 An Austrian should expect a minority fund to learn from bids by outside investors. Ask what would happen if all rival funds answered to one political authority. Could an independent group buy an underperforming mill, replace management and keep the gains? A democratic socialist can preserve rival funds, outside entry and hard losses. If so, the objection must identify a specific interference with those decisions.
 
 A libertarian can still contest compulsory contributions. Give that objection teeth by comparing an employee who wants voting power with one who needs portable savings and would rather diversify away from her employer. Who can decline the arrangement, who chooses the trustees and who gets to leave with a share? These are questions a national income ranking cannot answer.
+
+## The three votes that never get cast
+
+Consider a board election with 100 votes cast and two competing slates. Management can count on 49. A rival group has 48. A union controls the remaining three and asks for a candidate with experience redeploying workers after a closure. If management amends its list and the rival withdraws, the public record might show unanimous support for the board. The union could have changed the outcome even if it never cast a dissenting vote.
+
+This hypothetical fits the scale of a real rule. A Swedish wage-earner fund could initially hold up to eight percent of the votes in a listed company and transfer half to the local union. The ceiling fell to six percent in 1989. Count the transferred votes once. Adding them to the fund’s original holding would invent power. Westerberg finds no collective takeover by the funds. [4]
+
+## What happens before the meeting
+
+The socialist case rests on organization. A worker holding a few shares may spend more attending a meeting than any likely personal gain. A fund can sustain an analyst, recruit allies and connect a bargaining demand to a director’s reelection. Its willingness to switch sides matters. A trustee committed to one slate whatever it does has much less to trade. [2]
+
+Poulsen and colleagues find that where small shareholders could matter more in Sweden, nomination committees made more proposals and fewer proposals faced opposition. This fits an early compromise. It also fits selection of proposals that everyone already liked. Becht and colleagues obtained internal records for a British activist fund and found much of its activity invisible to outsiders. Neither finding tells us what the Swedish funds won for workers. [5, 6]
+
+## Find the abandoned offer
+
+For a proposed merger, reconstruct expected attendance, votes by share class and written commitments before negotiations. Compare the first takeover terms with the final severance and retraining agreements, including withdrawn bids. Did a documented demand precede a change when the union could block approval? Check comparable targets where it fell just short. Strong workplace bargaining could produce both a larger voting block and better terms independently of the vote.
+
+A concession would establish influence. To judge whom it served, compare the affected workers’ later earnings with pension losses, if any, borne by contributors elsewhere. Even a gain for both groups leaves a libertarian question about compulsory participation. Conversely, an objection to compulsory funding gives no reason to dismiss the bargaining potential of a voluntary worker trust.

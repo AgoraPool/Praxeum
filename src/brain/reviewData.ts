@@ -8,8 +8,8 @@ export type Review = {
   objection: string
   diagnosis: string
   test: string
-  section?: string
-  reply?: string
+  section: string
+  reply: string
 }
 export const reviewCs: Record<string, string> = {}
 function tr(en: string, cs: string) {
@@ -61,6 +61,11 @@ export const reviews: Review[] = [
       'Compare neighboring villages hit by the same bad harvest under different rights to mortgage land. Follow credit access, consumption and land concentration through recovery.',
       'Po stejné neúrodě porovnejme sousední vesnice s různými pravidly pro zastavení půdy. Až do zotavení sledujme dostupnost úvěru, spotřebu a koncentraci vlastnictví.',
     ),
+    section: 'A deed in a drought',
+    reply: tr(
+      'Rainfall shocks increased land transactions in rural India, especially where banks were absent. Many buyers had once been landless. To distinguish opportunity from dispossession, follow sellers through recovery and check which rights they could pledge.',
+      'Při výkyvech srážek přibývalo na indickém venkově převodů půdy, hlavně tam, kde chyběly banky. Mnozí kupující sami dříve půdu nevlastnili. Příležitost od ztráty obživy odlišíme lépe, když zjistíme, jak se prodávající zotavili a jaká práva směli zastavit.',
+    ),
   },
   {
     id: 'marx-crisis',
@@ -107,6 +112,11 @@ export const reviews: Review[] = [
     test: tr(
       'Compare days without food among low-paid workers with similar access to trains but different ration coverage. Check how much grain a fixed levy could have supported at the same time.',
       'Porovnejme počet dnů bez jídla u špatně placených dělníků se stejně dostupnou železnicí, ale různým přístupem k přídělům. Kolik obilí by tehdy vynesla předem stanovená dávka v naturáliích?',
+    ),
+    section: 'A sack in town and an empty lunch pail',
+    reply: tr(
+      'A bread card could protect a family when wages lost value, yet priority went to selected factories and promised supplies sometimes failed. A fixed levy could also fund rations if it raised enough grain after delivery losses. Compare actual days without bread in similar households alongside the food left to farming families.',
+      'Když mzdy ztrácely hodnotu, mohl chlebový lístek rodinu chránit. Přednost ale dostávaly vybrané továrny a slíbené dodávky někdy nepřišly. Příděly mohla zajistit i pevná naturální daň, pokud by po ztrátách při přepravě vynesla dost obilí. Srovnejme skutečný počet dnů bez chleba v podobných domácnostech i to, kolik jídla zůstalo zemědělcům.',
     ),
   },
   {
@@ -155,6 +165,11 @@ export const reviews: Review[] = [
       'Match districts on harvest damage, rail access and urban provisioning obligations. A persistent disparity in both grain retained and permission to leave would weaken the logistics defense.',
       'Porovnejme okresy s obdobnými škodami na úrodě, přístupem k železnici i povinnostmi zásobovat města. Přetrvávající rozdíl v ponechaném obilí i povoleních k odjezdu by oslabil obhajobu založenou na potřebách dopravy.',
     ),
+    section: 'What if the railway stops?',
+    reply: tr(
+      'Keeping railways running could justify priority deliveries, and food aid also favored some areas important for the next harvest. In February–July 1933 the recorded aid amounted to 22.3 kilograms per rural resident in Odesa region and 3.9 in Kyiv region. These averages cannot explain bans on escape. Compare retained food and freedom to leave among districts with similar transport obligations.',
+      'Udržení železnic v provozu mohlo odůvodnit přednostní dodávky. Potravinová pomoc zvýhodňovala i některé oblasti důležité pro příští sklizeň. Od února do července 1933 připadlo v Oděské oblasti na obyvatele venkova 22,3 kilogramu evidované pomoci, v Kyjevské 3,9. Tyto průměry nevysvětlí zákaz útěku, proto u okresů s podobnými dopravními povinnostmi srovnejme ponechané potraviny i svobodu odejít.',
+    ),
   },
   {
     id: 'real-socialism',
@@ -176,6 +191,11 @@ export const reviews: Review[] = [
       'Give two elected councils incompatible claims on one machine. Specify who can override the allocation and whether losing users can finance a replacement outside the federation.',
       'Dvě volené rady si nárokují týž stroj. Určeme, kdo může rozhodnutí o přídělu změnit a zda neúspěšní zájemci mohou financovat náhradní stroj mimo svaz.',
     ),
+    section: 'Two majorities claim the same machine',
+    reply: tr(
+      'Consumers and workers can share authority. A review of four Québec cooperatives reports little conflict on three boards, with uneven attendance at some member meetings. To test a wider federation, give rival councils one machine and require a decision rule, an appeal and a way for the losing group to finance a substitute.',
+      'Spotřebitelé a zaměstnanci se mohou o pravomoci dělit. Přehled čtyř québeckých družstev uvádí málo sporů ve třech představenstvech, ale také nerovnoměrnou účast na některých členských schůzích. Širší svaz prověřme na jediném stroji pro dvě soupeřící rady. Kdo rozhodne, ke komu se lze odvolat a jak si neúspěšná skupina může zaplatit náhradu?',
+    ),
   },
   {
     id: 'cuba-health',
@@ -196,6 +216,11 @@ export const reviews: Review[] = [
     test: tr(
       'Follow comparable households through income shocks and record missed diagnoses, treatment gaps and travel costs. Include patients who never reached a clinic in either system.',
       'Sledujme srovnatelné domácnosti při výpadku příjmů a zjišťujme nezachycená onemocnění, přerušení léčby i jízdné. V obou systémech zahrňme i lidi, kteří se do ordinace vůbec nedostali.',
+    ),
+    section: 'The illness that never reached the waiting room',
+    reply: tr(
+      'Coverage can insure a family against a sudden bill even without an immediate change in mortality. Cuban household screening found a third of hypertensive adults in the study lacked a diagnosis. A Colombian comparison suggests subsidized coverage can reduce financial risk, but testing Cuba’s protection requires following families through income shocks, including those missing care.',
+      'I bez okamžité změny úmrtnosti může pojištění chránit rodinu před nečekaným účtem. Při vyšetření v kubánských domácnostech neměla třetina účastníků s vysokým tlakem stanovenou diagnózu. Kolumbijské srovnání naznačuje, že dotované pojištění může snížit finanční riziko. Ochranu na Kubě je třeba ověřit sledováním rodin během výpadků příjmu včetně těch, které péči nedostaly.',
     ),
   },
   {
@@ -244,6 +269,11 @@ export const reviews: Review[] = [
       'Link dated appeals and grain releases to subsequent deaths among similarly exposed counties. Compare officials punished for reporting a shortfall with those granted relief.',
       'V podobně postižených okresech spojme data žádostí a uvolnění obilí s následnou úmrtností. Porovnejme funkcionáře potrestané za hlášení nedostatku s těmi, kteří získali pomoc.',
     ),
+    section: 'The second decision about the same grain',
+    reply: tr(
+      'Provinces with more local cadres in leadership had lower famine mortality in one study. Another links hometown ties to senior officials with larger grain transfers back to counties. A release to a favored county can hurt another, so check the dispatch date, both destinations and the fate of officials who asked for help.',
+      'V jedné studii měly provincie s větším zastoupením místních funkcionářů ve vedení nižší úmrtnost za hladomoru. Druhá spojuje vazby vysokých představitelů k rodnému kraji s většími zpětnými dodávkami obilí. Zvýhodnění jednoho okresu může poškodit druhý, proto ověřme datum odeslání, obě místa určení i osud funkcionářů, kteří požádali o pomoc.',
+    ),
   },
   {
     id: 'china-poverty',
@@ -291,6 +321,11 @@ export const reviews: Review[] = [
       'Repeat the exercise with complementary parts, uncertain orders and deposits charged to a binding budget. Count idle stocks, unfinished repairs and attempts to shift losses to the next budget.',
       'Zopakujme pokus se vzájemně se doplňujícími díly, nejistými zakázkami a zálohami hrazenými z pevného rozpočtu. Spočítejme ležící zásoby, nedokončené opravy a pokusy převést ztráty do dalšího rozpočtu.',
     ),
+    section: 'A reservation costs the workshop something',
+    reply: tr(
+      'A workshop can bid for both parts together and forfeit a deposit on cancellation. That makes exaggeration costly if the budget binds, yet a speculative booking can still displace a certain repair. Course allocation and auction experiments support parts of this design while leaving truthful forecasts and investment in new capacity open.',
+      'Dílna může nabídnout cenu za oba díly společně a při zrušení přijít o zálohu. Závazný rozpočet tak zdražuje nadsazování poptávky, ale spekulativní rezervace stále může vytlačit jistou opravu. Přidělování předmětů studentům a aukční experimenty podporují části návrhu. Pravdivost předpovědí a investice do nových kapacit zůstávají otevřené.',
+    ),
   },
   {
     id: 'tito-enterprises',
@@ -312,6 +347,11 @@ export const reviews: Review[] = [
       'After a similar demand shock compare hours, household earnings and job loss for members and outsiders. Include entry rates and the cost of any subsidized loans.',
       'Po podobném poptávkovém šoku porovnejme hodiny, výdělky domácností a ztráty míst u členů i nečlenů. Započtěme přístup k členství a cenu případných zvýhodněných úvěrů.',
     ),
+    section: 'A vote on the next pay packet',
+    reply: tr(
+      'Sharing a pay cut can keep every household above its rent bill. Italian cooperatives had steadier employment and more variable wages. In Uruguay firms rescued by workers survived longer while their workers earned less. Judging Yugoslav councils still requires following applicants and temporary workers as well as members.',
+      'Rozložení mzdového výpadku může všem domácnostem umožnit zaplatit nájem. Italská družstva vykazovala stabilnější zaměstnanost a proměnlivější mzdy. V Uruguayi podniky zachráněné zaměstnanci přežívaly déle, ale jejich pracovníci vydělávali méně. K posouzení jugoslávských rad je třeba vedle členů sledovat také uchazeče a dočasné pracovníky.',
+    ),
   },
   {
     id: 'prague-reform',
@@ -332,6 +372,11 @@ export const reviews: Review[] = [
     test: tr(
       'Match council minutes to ministerial correspondence, appointments and actual funding decisions. Look for reversals that survived political pressure and compare similar plants without councils.',
       'Spojme zápisy rad s korespondencí ministerstev, jmenováním ředitelů a skutečným přidělením peněz. Hledejme změny, které odolaly politickému tlaku, a porovnejme je s podobnými závody bez rad.',
+    ),
+    section: 'A contest at Škoda Plzeň',
+    reply: tr(
+      'At Škoda Plzeň the council dismissed three senior officials in March 1969 despite pressure to retain two. In October one of the three replaced the director the council had chosen. Workers could contest appointments, but that power proved fragile. Independent control over funding would require separate evidence.',
+      'V plzeňské Škodě rada v březnu 1969 odvolala tři vedoucí pracovníky přes tlak na ponechání dvou z nich. V říjnu jeden z trojice vystřídal ředitele, kterého rada vybrala. Pracovníci mohli zasáhnout do obsazování funkcí, tato pravomoc však byla křehká. Nezávislou kontrolu financování je třeba doložit zvlášť.',
     ),
   },
   {
@@ -484,6 +529,11 @@ export const reviews: Review[] = [
       'Follow tenants who challenged a search ordered by the landlord. Could they secure an independent hearing, stay in their homes and collect damages against the client’s wishes?',
       'Sledujte nájemníky, kteří napadli prohlídku nařízenou majitelem domu. Mohli se i přes jeho odpor obrátit na nezávislý soud, zůstat v bytě a vymoci si odškodnění?',
     ),
+    section: 'Three bids for the same search',
+    reply: tr(
+      'A change of guards can leave the landlord’s power intact. Milwaukee owners facing municipal sanctions discouraged emergency calls, while access to lawyers helped New York tenants resist eviction. Neither setting tests a private patrol directly. A tenant still needs a way to challenge the person paying the guard without losing the lease.',
+      'Výměna strážných nemusí na moci pronajímatele nic změnit. V Milwaukee majitelé pod hrozbou městských sankcí odrazovali nájemníky od tísňového volání, zatímco v New Yorku pomohl nájemníkům právník bránit se vystěhování. Ani jeden případ přímo neprověřuje soukromou ostrahu. Nájemník musí mít možnost bránit se tomu, kdo strážné platí, aniž by přišel o nájem.',
+    ),
   },
   {
     id: 'safety-net',
@@ -527,6 +577,11 @@ export const reviews: Review[] = [
     test: tr(
       'Reconstruct coalitions in contested takeovers from correspondence and minutes. Look for changes in terms before votes where a fund could tip the balance, compared with similar bids where it could not.',
       'Z korespondence a zápisů rekonstruujme koalice při sporných převzetích. Porovnejme předhlasovací změny podmínek u podobných nabídek podle toho, zda fond mohl zvrátit výsledek.',
+    ),
+    section: 'The three votes that never get cast',
+    reply: tr(
+      'A fund can win a change in the proposed board before anyone votes by threatening to back a rival. Swedish nomination committees and private British negotiations show where such influence could surface. Proving a gain for Swedish workers requires an earlier proposal, a credible coalition and a concession linked to its intervention.',
+      'Hrozbou podpory soupeře může fond prosadit změnu navrženého složení správní rady ještě před hlasováním. Švédské nominační výbory a neveřejná britská jednání ukazují, kde hledat stopy takového vlivu. Přínos pro švédské pracovníky vyžaduje doložit původní návrh, věrohodnou koalici a ústupek související s jejím zásahem.',
     ),
   },
   {
@@ -575,6 +630,11 @@ export const reviews: Review[] = [
       'Repeat the comparison where a new bus route opens access to other employers. If the hiring gain shrinks as alternatives improve, the explanation based on employer power gains support.',
       'Zopakujte srovnání tam, kde nová autobusová linka zpřístupní další zaměstnavatele. Slábne-li s lepší dostupností jiné práce přírůstek míst po zvýšení minimální mzdy, svědčí to pro výklad založený na tržní síle zaměstnavatelů.',
     ),
+    section: 'Suppose a bus reaches the next shop',
+    reply: tr(
+      'A higher floor can make a vacancy worth filling or keep a worker from leaving in the first place. A US border study found fewer hires and departures with little change in total jobs. Ethiopian transport subsidies improved job search, but whether better transport changes the hiring effect of a wage floor remains open.',
+      'Vyšší minimální mzda může vést k obsazení volného místa nebo zabránit odchodu dosavadního pracovníka. Studie z hranic amerických států zjistila méně nástupů i odchodů při malé změně celkové zaměstnanosti. Příspěvky na dopravu v Etiopii usnadnily hledání práce. Zda lepší doprava mění dopad minimální mzdy na nábor, zůstává otevřené.',
+    ),
   },
   {
     id: 'income-security',
@@ -622,6 +682,11 @@ export const reviews: Review[] = [
       'Match mill requirements to the costs and expansion rates of suppliers using free labor. When studying interruptions, separate cotton scarcity from wartime disruption to finance and shipping.',
       'Porovnejme požadavky přádelen s náklady a tempem růstu dodavatelů se svobodnou pracovní silou. U výpadků dodávek oddělme nedostatek bavlny od válečného narušení úvěrů a přepravy.',
     ),
+    section: 'A substitute measured in yarn',
+    reply: tr(
+      'British engineers improved machinery for Indian cotton within a year of the US Civil War’s outbreak. Cotton towns still suffered a lasting setback in population relative to other towns. Earlier mills had less technical experience, and colonial India cannot stand in for a wholly free labor market.',
+      'Britští konstruktéři vylepšili stroje pro indickou bavlnu už v prvním roce americké občanské války. Bavlnářská města přesto počtem obyvatel trvale zaostala za vývojem ostatních měst. Dřívější přádelny měly méně zkušeností a koloniální Indie nemůže posloužit jako vzor zcela svobodného trhu práce.',
+    ),
   },
   {
     id: 'congo-concessions',
@@ -639,6 +704,11 @@ export const reviews: Review[] = [
     test: tr(
       'Match purchase terms and guard records across posts with similar access to vines. Did coercion ease when buyers had to document the supplier’s conduct, even where local officials kept their powers?',
       'Srovnejme kupní podmínky a záznamy stráží na stanicích s podobnou dostupností lián. Ubylo donucování tam, kde odběratelé museli dokládat postup dodavatele a místní úředníci přitom neztratili pravomoci?',
+    ),
+    section: 'Can the buyer pay for violence without ordering it?',
+    reply: tr(
+      'Modern African mining data link high mineral prices to violence near mines. Discouraging purchases in eastern Congo also redirected some fighting toward gold and increased looting. A test of buyer responsibility at the rubber posts needs purchasing terms and testimony protected from the guards.',
+      'Novodobá data z afrických dolů spojují vyšší ceny nerostů s násilím v okolí těžby. Omezení nákupů ve východním Kongu však také přesunulo část bojů za zlatem a přibylo rabování. K posouzení odpovědnosti kupců kaučuku potřebujeme nákupní podmínky a svědky chráněné před strážemi.',
     ),
   },
   {
@@ -686,6 +756,11 @@ export const reviews: Review[] = [
     test: tr(
       'Compare rents for similar rooms after mills hire at the same pace in towns with different access to building land. Check construction costs, crowding and which families moved away.',
       'Porovnejte nájmy podobných pokojů ve městech, kde továrny nabíraly stejně rychle, ale pozemky pro stavbu byly různě dostupné. Zohledněte stavební náklady, přelidnění i to, které rodiny odešly.',
+    ),
+    section: 'A raise that comes due on rent day',
+    reply: tr(
+      'Landowners can gain when better access to jobs raises the value of a location. A London railway model illustrates that gain, and later English data show house prices responding more to earnings where building is restricted. Neither measures how much of a mill worker’s raise went into the rent for an unchanged room.',
+      'Lepší dostupnost práce může zvýšit cenu pozemků ve prospěch jejich vlastníků. Ukazuje to model londýnské železnice a novější anglická data zase dokládají silnější reakci cen domů na výdělky tam, kde je výstavba omezená. Ani jedna studie neměří, kolik ze zvýšení mzdy dělníka pohltil vyšší nájem za stejný pokoj.',
     ),
   },
   {
@@ -759,6 +834,11 @@ export const reviews: Review[] = [
     test: tr(
       'Match procurement orders and urban ration records to deliveries in nearby villages sharing the same harvest shock. Did a change in priority redirect rice while the route remained open?',
       'Porovnejte příkazy k výkupu a městské přídělové záznamy s dodávkami do okolních vesnic se srovnatelnou neúrodou. Změnily nové priority směr dodávek rýže, přestože cesta zůstala průjezdná?',
+    ),
+    section: 'A job with a shop attached',
+    reply: tr(
+      'Two members of the 1945 inquiry reported that Calcutta kept 141,000 of the 206,000 tons the government handled there. Dissenters wanted more sent out, while the majority feared urban buyers would replace it by bidding up village prices. Count private purchases after each transfer and ask who could actually obtain rice through public or private relief.',
+      'Podle vyšetřovací komise z roku 1945 zůstalo z 206 000 tun, které měla vláda v Kalkatě k dispozici, 141 000 tun ve městě. Část členů chtěla poslat víc mimo město, většina se obávala, že by městští kupci náhradními nákupy vyhnali ceny na venkově výš. Po každém přesunu započítejme i soukromé nákupy a zjistěme, kdo se k rýži skutečně dostal díky veřejné či soukromé pomoci.',
     ),
   },
   {
@@ -934,6 +1014,11 @@ export const reviews: Review[] = [
       'Follow workers with similar prior consumption across fast and slow sales, including those who moved away. Did drinking diverge after layoffs or before the ownership decision?',
       'Sledujme pracovníky s podobnou předchozí spotřebou při rychlých i pomalých prodejích včetně těch, kteří se odstěhovali. Začalo se pití lišit až po propouštění, nebo už před rozhodnutím o prodeji?',
     ),
+    section: 'Which drink belongs in the comparison?',
+    reply: tr(
+      'Layoffs could damage health by changing how people drink. In Izhevsk, earlier heavy drinking episodes also predicted losing regular work. In the 1998 crisis some newly unemployed men cut back. Follow workers before any sale announcement, then track layoffs, drinking patterns and deaths, including among movers.',
+      'Alkohol mohl zprostředkovat část zdravotních dopadů propouštění. V Iževsku ale i dřívější několikadenní opilost předpovídala ztrátu pravidelné práce a za krize v roce 1998 někteří nově nezaměstnaní pití omezili. Sledujme pracovníky už před oznámením prodeje a poté zaznamenejme propuštění, změny v pití i úmrtí včetně lidí, kteří se odstěhovali.',
+    ),
   },
   {
     id: 'unequal-exchange',
@@ -955,6 +1040,11 @@ export const reviews: Review[] = [
       'Link orders to payrolls before and after a bargaining reform. Compare wages, safety, hours and displaced jobs where a few buyers dominate and where suppliers can switch buyers.',
       'Propojme objednávky se mzdovými záznamy před reformou vyjednávání a po ní. Porovnejme mzdy, bezpečnost, hodiny a zaniklá místa tam, kde dominuje pár odběratelů, i tam, kde je možné je změnit.',
     ),
+    section: 'Follow the order into the payroll',
+    reply: tr(
+      'Campaigns in Indonesia raised real wages in targeted factories, although smaller plants faced a higher risk of closure. In Bangladesh buyer enforcement strengthened safety committees and improved safety modestly, especially in better managed plants. Both results make the terms of trade worth contesting. Neither shows how many orders buyers moved in response to organizing.',
+      'Kampaně v Indonésii zvedly reálné mzdy v dotčených továrnách, menším závodům však více hrozilo uzavření. V Bangladéši tlak odběratelů posílil výbory pro bezpečnost práce a mírně zlepšil bezpečnost, zvláště v lépe řízených závodech. Oba výsledky ukazují, že má smysl o podmínkách obchodu vyjednávat. Ani jeden neříká, kolik zakázek odběratelé přesunuli kvůli organizování pracovníků.',
+    ),
   },
   {
     id: 'poverty-counts',
@@ -972,6 +1062,11 @@ export const reviews: Review[] = [
     test: tr(
       'Follow the same households across a service reform. Compare consumption after taxes and fees, treatment received, attendance and time in poverty, varying the value assigned to in-kind benefits.',
       'Sledujme stejné domácnosti při změně financování služeb. Porovnejme spotřebu po daních a poplatcích, poskytnutou léčbu, docházku a délku chudoby při různém ocenění nepeněžních plnění.',
+    ),
+    section: 'A clinic closes on payday',
+    reply: tr(
+      'Mexico’s insurance expansion reduced the risk of catastrophic expenses before researchers could detect a health improvement. In Oregon estimates of the value of insurance to recipients varied substantially with the method. Count the bills families avoid and the care they receive, then check whether the poverty trend survives different valuations.',
+      'Rozšíření pojištění v Mexiku snížilo riziko finančně neúnosných výdajů, i když výzkumníci zatím nezjistili zlepšení zdraví. V Oregonu se odhady hodnoty pojištění pro příjemce výrazně lišily podle metody. Započítejme ušetřené výdaje i skutečně poskytnutou péči a ověřme, zda při různých oceněních vychází stejný trend chudoby.',
     ),
   },
   {
@@ -1019,6 +1114,11 @@ export const reviews: Review[] = [
     test: tr(
       'Compare targeted restrictions with a carbon price rebated to households under the same cumulative cap. Track heating, mobility, imported emissions and substitution across income groups.',
       'Při stejném souhrnném stropu porovnejme cílená omezení se zpoplatněním emisí, jehož výnos se vrací domácnostem. Podle příjmů sledujme vytápění, mobilitu, emise z dovozu a přesun spotřeby.',
+    ),
+    section: 'A warm bedroom or another flight?',
+    reply: tr(
+      'A uniform price can induce a tenant to cut heating while a richer traveler keeps flying. In an 88-country model, taxing luxuries more heavily narrowed emissions inequality at a similar global household reduction. Compare both rules after returning revenues, measuring warmth, mobility and cumulative emissions including imports.',
+      'Při jednotné ceně může nájemník omezit topení, zatímco bohatší cestující dál létá. V modelu 88 zemí vyšší zdanění luxusu zmírnilo nerovnost emisí při podobném celosvětovém snížení emisí domácností. Po vrácení výnosů porovnejme u obou pravidel teplo v bytech, mobilitu a souhrnné emise včetně dovozu.',
     ),
   },
   {
@@ -1090,6 +1190,11 @@ export const reviews: Review[] = [
       'Compare equally priced places with and without a condition of continued employment at one firm. Follow voluntary job changes, pay and interruptions in care.',
       'Porovnejte stejně drahá místa v jeslích podle toho, zda je podmínkou práce pro určitou firmu. Sledujte dobrovolné změny zaměstnání, výdělky a výpadky péče.',
     ),
+    section: 'The nursery key goes back with the uniform',
+    reply: tr(
+      'Employees can value a workplace nursery and still feel unable to leave because they would lose the place. A US study of employer health insurance found fewer voluntary job changes when switching was costly. That comparison suggests a mechanism. Its estimate cannot tell us how often parents would change jobs if child care followed them.',
+      'Zaměstnanci si mohou podnikových jeslí vážit a současně se bát změnit práci, aby o místo v jeslích nepřišli. Americká studie zdravotního pojištění přes zaměstnavatele zjistila méně dobrovolných změn práce tam, kde byl přechod nákladný. Srovnání ukazuje možný mechanismus. Neříká, jak často by rodiče měnili práci, kdyby si mohli místo v jeslích ponechat.',
+    ),
   },
   {
     id: 'czech-leave',
@@ -1111,6 +1216,11 @@ export const reviews: Review[] = [
       'Compare otherwise similar parents entitled to the same payment but different periods of job protection. Count returns to the original employer and check whether hiring changes before a first birth.',
       'Porovnejte jinak podobné rodiče se stejným příspěvkem, ale různě dlouhou ochranou zaměstnání. Sledujte návraty k původnímu zaměstnavateli i případnou změnu náboru před narozením prvního dítěte.',
     ),
+    section: 'What expires on the third birthday?',
+    reply: tr(
+      'Canadian leave protections helped mothers retain their original employer even when short entitlements barely changed time at home. Austrian estimates also suggest that protected leave and cash can work together. Neither study identifies what a fourth protected year in Czechia would do to hiring or the child’s later education.',
+      'Kanadská ochrana zaměstnání usnadnila matkám návrat k původnímu zaměstnavateli i u krátkého volna, které dobu doma téměř nezměnilo. Také rakouské odhady naznačují, že se ochrana zaměstnání a peněžitá dávka mohou doplňovat. Ani jedna studie neurčuje, jak by čtvrtý rok ochrany v Česku ovlivnil nábor nebo pozdější vzdělání dětí.',
+    ),
   },
   {
     id: 'hut-tax',
@@ -1131,6 +1241,11 @@ export const reviews: Review[] = [
     test: tr(
       'Look for a change in the collection date without a change in harvest timing. If a local price discount moves with the deadline and disappears where farmers have credit, the argument gains force.',
       'Hledejme změnu termínu výběru daně při stejném načasování sklizně. Pokud se propad místních výkupních cen přesune s termínem a zmizí tam, kde mají zemědělci přístup k úvěru, argument zesílí.',
+    ),
+    section: 'A farmer can pay without taking a job',
+    reply: tr(
+      'A cash deadline can make a family sell more grain to raise the same sum. Modern African markets show large seasonal price gaps that could obscure such an effect. Look for a local discount that moves with the collection date while harvest dates stay fixed.',
+      'Kvůli splatnosti daně v hotovosti může rodina muset prodat více obilí za stejné peníze. Velké sezónní výkyvy cen známé z dnešních afrických trhů by takový vliv snadno zakryly. Hledejme místní propad cen, který se přesune s výběrem daně při stejné době sklizně.',
     ),
   },
   {
@@ -1176,6 +1291,11 @@ export const reviews: Review[] = [
       'Trace where new firms and workers came from and measure output over progressively larger areas. A gain that vanishes as the comparison area expands would favor displacement.',
       'Zjistěme, odkud přišli pracovníci a firmy, a měřme výrobu na postupně větším území. Pokud by přínos s rozšiřováním oblasti zmizel, svědčilo by to pro přesun výroby.',
     ),
+    section: 'A factory moves a workshop',
+    reply: tr(
+      'Repair shops may move toward a mill and also become more productive there. A US regional study found gains from infrastructure alongside clustering effects that canceled out nationwide. To measure Java’s net gain, include production in the districts workers left.',
+      'Opravny se mohou k cukrovaru přestěhovat a zároveň tam zvýšit produktivitu. V americké studii přinesla infrastruktura užitek, zatímco vlivy soustředění firem se na úrovni celé země vyrovnaly. Pro zjištění čistého přínosu na Jávě započítejme i výrobu v okresech, odkud pracovníci odešli.',
+    ),
   },
   {
     id: 'andean-mita',
@@ -1197,6 +1317,11 @@ export const reviews: Review[] = [
       'Link draft rolls to ore sales and family accounts across rotations. Did households retain access to ore and independent earnings once compulsory service ended?',
       'Propojme odvodní seznamy s prodeji rudy a rodinnými účty v jednotlivých obdobích povinné služby. Zachovaly si domácnosti přístup k rudě a vlastní výdělky i po skončení povinnosti?',
     ),
+    section: 'One miner in three sets of accounts',
+    reply: tr(
+      'Some conscripts took paid shifts between compulsory turns or worked ore independently. Silver sales could cover the shortfall in a draft wage while also giving miners bargaining power. To separate those effects, trace what the same families earned after release where access to ore remained open.',
+      'Někteří povolanci chodili mezi povinnými směnami na placené směny nebo těžili na vlastní účet. Prodej stříbra mohl doplnit nízkou odměnu za povinnou službu a zároveň posílit vyjednávací pozici horníků. Oba vlivy rozlišíme lépe podle výdělků stejných rodin po skončení služby tam, kde jim zůstal přístup k rudě.',
+    ),
   },
   {
     id: 'convict-leasing',
@@ -1217,6 +1342,11 @@ export const reviews: Review[] = [
     test: tr(
       'Match the person paying each fine to later wage deductions and evidence of a worker trying to leave. Unconditional payments followed by free movement would weaken the debt argument.',
       'Zjistěme, kdo pokutu zaplatil, a dohledávejme pozdější srážky ze mzdy a pokusy pracovníka odejít. Platby bez podmínek následované svobodnou změnou práce by vysvětlení dluhovou závislostí oslabily.',
+    ),
+    section: 'A fine of one cent and another year of work',
+    reply: tr(
+      'An Alabama indictment described a worker arrested after leaving the man who paid his fine. A new one-cent fine and $87.05 in costs led to a longer labor contract. To measure this practice in Georgia, follow fine payments into wage books and warrants issued when workers quit.',
+      'Podle obžaloby v Alabamě zatkli pracovníka po odchodu od muže, který za něj zaplatil pokutu. Nová pokuta jeden cent a náklady 87,05 dolaru vedly k delšímu pracovnímu závazku. Rozsah této praxe v Georgii by pomohlo zjistit propojení plateb pokut se mzdovými knihami a zatykači po odchodu z práce.',
     ),
   },
   {
@@ -1313,6 +1443,11 @@ export const reviews: Review[] = [
     test: tr(
       'Compare rejected and accepted plans with similar projected financing needs. Which terms changed at creditors’ insistence, and which groups lost income as a result?',
       'Porovnejme odmítnuté a přijaté plány s podobnou předpokládanou potřebou financování. Které podmínky se změnily na naléhání věřitelů a které skupiny tím přišly o příjem?',
+    ),
+    section: 'A wage clause in a rescue loan',
+    reply: tr(
+      'Private bondholders lost principal while official lenders made cuts to wage floors a condition for disbursement. Firms with more young workers saw smaller youth employment gains or even declines despite the deeper cut to the youth minimum. Draft agreements would help establish who insisted on that condition and which alternatives were available.',
+      'Soukromí držitelé dluhopisů ztratili část jistiny, zatímco veřejní věřitelé podmínili vyplacení peněz snížením mzdových minim. Ve firmách s větším podílem mladých rostla jejich zaměstnanost pomaleji, nebo dokonce klesala i přes hlubší snížení jejich minima. Návrhy dohod by pomohly určit, kdo na podmínce trval a jaké byly alternativy.',
     ),
   },
 ]

@@ -38,6 +38,16 @@ sources:
     year: "2026"
     url: https://arxiv.org/pdf/2605.29785
     note: Working paper, arXiv 2605.29785. Abstract and research design for the 1961 intervention. Estimates remain provisional.
+  - author: "Nurys Armas Rojas and colleagues"
+    title: "Burden of hypertension and associated risks for cardiovascular mortality in Cuba: a prospective cohort study"
+    year: "2019"
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6365887/"
+    note: "The Lancet Public Health 4(2), pp. e107–e115. Methods on household visits and table 2 on prevalence, diagnosis, treatment and control."
+  - author: "Grant Miller, Diana Pinto and Marcos Vera-Hernández"
+    title: "Risk Protection, Service Use, and Health Outcomes under Colombia’s Health Insurance Program for the Poor"
+    year: "2013"
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC4208673/"
+    note: "American Economic Journal: Applied Economics 5(4), pp. 61–91. See the limitations of the eligibility comparison, table 3 panel A and table 4 column 1."
 ---
 
 Cuba reached people whom earlier provision had missed. That achievement deserves credit. Whether state ownership of the wider economy made those gains larger than feasible alternatives is a separate question, and even careful comparisons of infant mortality disagree.
@@ -71,3 +81,21 @@ A 2026 working paper by Mellace and Spruk takes the 1961 health and education re
 A libertarian can argue that competing clinics could copy good training and that scholarships could finance village teachers. The serious objection is continuity. When a donor withdraws, a remote family may lack both a second provider and the money to reach one. A credible voluntary proposal would show multiyear funding, follow-up after grants end and access for families unable to pay. Advocates of state provision owe the same accounting of staff time, forgone services and patients unable to obtain a second opinion.
 
 If matched districts sustained better outcomes for the poorest residents at similar total cost under public provision, that would count in its favor. It would leave open who should own farms, whether patients should be free to leave a provider and how an anarcho-capitalist system would perform. Those are consequential choices. A literacy percentage cannot settle them.
+
+## The illness that never reached the waiting room
+
+A driver loses a month of work just as his wife needs a prescription renewed. In one system she pays nothing at the clinic and catches a cheap bus. In another she must borrow for the visit. Both obtain the medicine and survive. The difference shows up in the family’s debt. Reverse the comparison if the first clinic has no stock and the second delivers on credit before the family runs out.
+
+The socialist case for a universal service starts before anyone falls ill. People can change jobs without fearing a new insurer will refuse a costly family member. Counting only bills paid misses patients who saved money by abandoning care. Counting only people already in treatment misses a different group, those who never learned they needed it.
+
+## Change the denominator
+
+Armas Rojas and colleagues worked through randomly selected family practices in five Cuban areas. Staff visited homes and measured blood pressure twice. Among 136,111 adults aged 35–79 included in the baseline analysis in 1996–2002, about a third met the study definition of hypertension. Of those, 66.5% had a diagnosis. The rest would be easy to overlook in a review beginning with diagnosed patients. [7]
+
+Control reached 35.5% among those treated and only 17.9% among everyone meeting the definition. These are standardized estimates from the same table. A high reading on one visit can be temporary. The survey identifies a reason to check again. It cannot say whether missed cases arose from household costs, clinical decisions or people feeling well. The later training study involved different places and dates, so its higher control rates cannot measure a national improvement. [4, 7]
+
+## Separate insurance from ownership
+
+Colombia offers a way to study financial protection. Miller, Pinto and Vera-Hernández reconstructed local eligibility thresholds for subsidized health insurance. Nearby households on opposite sides of a cutoff differed in their chances of enrollment. Using that difference, the authors estimate less variation in direct hospital expenses and a 29 percentage point increase in the probability of a preventive physician visit over a year. Errors in reconstructed eligibility and small samples near cutoffs limit precision. The comparison tests a Colombian subsidy. It supplies no estimate for Cuba. [8]
+
+A voluntary mutual could promise renewable coverage and let families switch clinics. Ask who funds that promise when a town’s main employer closes and contributions stop together. Follow households before and after the closure with independent screening, medicine checks and travel diaries. Compare interrupted treatment, debt and untreated illness at similar total cost. If the public service protects the poorest more reliably, its rivals owe those families a better guarantee than the right to choose an unaffordable alternative.

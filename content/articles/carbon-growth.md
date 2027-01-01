@@ -33,6 +33,16 @@ sources:
     year: "2015"
     url: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A22016A1019%2801%29
     note: Articles 2 and 4. Temperature goals, equity and successive nationally determined contributions. Official Journal of the European Union L 282, 19 October 2016.
+  - author: "Yannick Oswald, Joel Millward-Hopkins, Julia K. Steinberger, Anne Owen and Diana Ivanova"
+    title: "Luxury-focused carbon taxation improves fairness of climate policy"
+    year: "2023"
+    url: "https://eprints.whiterose.ac.uk/id/eprint/202098/1/PIIS2590332223002610.pdf"
+    note: "Read Figure 3 with the assumptions about household demand. The 88-country model compares taxes across consumption categories before spending any revenue."
+  - author: "Julius J. Andersson"
+    title: "Carbon Taxes and CO2 Emissions: Sweden as a Case Study"
+    year: "2019"
+    url: "https://www.aeaweb.org/articles?id=10.1257/pol.20170144"
+    note: "The journal abstract measures Swedish transport emissions against a weighted combination of other economies after carbon and value-added taxes on fuel."
 ---
 
 Some rich countries have grown while reducing emissions, even counting imports. Their observed pace fell far short of one influential estimate of what equitable climate targets require. The gap challenges both automatic optimism about growth and claims that cleaner growth is impossible.
@@ -66,3 +76,21 @@ Two assumptions matter. Future reductions could accelerate. And dividing a globa
 An anarcho-capitalist might propose liability insurance and enforceable claims against emitters. A mill discharging waste into one neighbor’s well is the easy case. Who represents future victims of emissions from millions of sources, apportions responsibility across borders and collects from firms that have since dissolved? A credible scheme needs answers before it can count avoided harm as a benefit.
 
 Judge private and public remedies against the same cumulative budget, including imports and the cost of reliable energy for low-income households. Falling emissions alongside growth refute a claim of physical impossibility. They offer no guarantee that waiting for innovation will protect those households in time.
+
+## A warm bedroom or another flight?
+
+A tenant needs one tonne of emissions for winter heat in a leaky building. A frequent flyer can give up a trip that produces a tonne. Suppose a charge of 100 induces the tenant to turn down the heat while the traveler pays and flies. Both faced the same price. The outcome ranks willingness and ability to pay together. A socialist can accept that the cheapest private adjustment occurred and still object that the person with the tighter budget bore a much greater loss of well-being.
+
+The proposed remedy reserves a minimum of heating and mobility, then phases out selected high-emission luxuries. It addresses a real bargaining problem. The landlord chooses insulation while the tenant pays for fuel. Returning cash can relieve hardship immediately, yet a tenant on a short lease still has little incentive or authority to renovate. A serious price proposal must explain who finances improvements and how much the next rent rises.
+
+## Two ways to save roughly six percent
+
+Oswald and colleagues model households across 88 countries. They charge more for categories where demand rises especially fast with income. Before spending the receipts, both their uniform and differentiated taxes reduce annual global household emissions by about six percent relative to no tax in the static comparison. Differentiation tends to narrow emissions inequality within countries. Their definition sorts categories by spending patterns. A flight to care for a parent can fall in the same category as a weekend away. [6]
+
+Sweden supplies evidence that prices can change actual fuel use. Andersson estimates transport emissions almost eleven percent below a constructed comparison after carbon taxation and VAT on fuel. This is a different sector, outcome and comparison group. Subtracting six from eleven would say nothing about which policy wins. [7]
+
+## Give each proposal the same deadline
+
+Set a ten-year limit including imports. Compare priority allocations with a uniform price adjusted to that limit and a fixed dividend per person independent of fuel use. A dividend can preserve purchasing power while leaving a reward for saving the next tonne. Track indoor temperatures, access to work and total spending by income and region. Include emissions from spending the refund or the money saved on canceled trips. [3, 6]
+
+If targeted cuts protect essentials better at comparable cost, the case for uniform pricing weakens. If households find cheaper substitutions that administrators missed, the knowledge objection gains force. Either result leaves a separate question about who may enforce the limit and hear appeals from households misclassified by the rule.

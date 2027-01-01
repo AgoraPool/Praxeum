@@ -494,6 +494,24 @@ A libertarian proposal might combine parent cooperatives, independent inspection
 
 Where places are rationed by lottery, follow successful and unsuccessful applicants, including the grandparents. Record the care displaced, household expenses, staff turnover and children’s development. If low-income families consistently gain more from guaranteed provision at similar cost, the voluntary case weakens. If flexible alternatives offer equal access and better care, a single public model becomes harder to defend.
 
+### The nursery key goes back with the uniform
+
+The nurse gets an offer at another hospital. Same hours, a shorter commute and eighty euros more a month. Her current hospital runs a nursery. The place ends on her last working day. A temporary arrangement until the next vacancy would cost an extra three hundred euros a month for four months. The raise takes fifteen months to cover that cost, ignoring the shorter commute. A parent without savings may never reach month two.
+
+An employer can be generous and gain leverage at the same time. A socialist defense of shared care can grant that the hospital runs an excellent nursery. It asks why a nurse should have to surrender a place that fits her child in order to challenge the conditions of her own employment. No increase in total hours is necessary for an independent place to improve her bargaining position. ([1](#care-services-ref-1))
+
+### What workers value and what they would leave
+
+Rachel Connelly, Deborah DeGraff and Rachel Willis asked employees at three firms about paying to establish or retain a workplace center. Two firms already had one. Even employees without young children appeared to value its existence. Recent hires valued it more than longer-serving staff. The survey asked what employees would pay. Workers attracted by the center may have selected those firms, and stated preferences need never face an actual bill. ([8](#care-services-ref-8))
+
+A different benefit gives us a test of the cost of leaving. Brigitte Madrian compared voluntary job changes among US workers with high and low medical expenses, with and without employer health insurance. Using 1987 survey data she estimated that the risk of losing coverage when preexisting conditions could be excluded reduced annual voluntary turnover from 16% to 12% among covered workers. ([9](#care-services-ref-9))
+
+Illness itself can discourage a move. The comparison requires that this effect would otherwise be similar across insurance groups. A nursery has a different waiting list and a child eventually outgrows it. Applying those four percentage points to the nurse would be unjustified. ([9](#care-services-ref-9))
+
+### Who owns the right to stay?
+
+A parent cooperative could hold the nursery contract while several hospitals contribute to it. A departing employee keeps the place at the same fee for six months. Someone must finance overlapping claims when a new hire needs care immediately. If every place is taken, a new contribution may pay a teacher’s salary long before a second room opens. Compare this arrangement with equally priced municipal and employer places. Track voluntary moves, pay offers, interruptions and families still waiting. If continuity helps parents leave but shuts newcomers out, publish both outcomes before calling it a gain in freedom.
+
 ### Compare two studies
 
 Norway and Quebec expanded provision under different conditions. Compare which outcomes were measured and what care children would otherwise have received.
@@ -555,6 +573,24 @@ Souhrnný rozbor 250 odhadů ze 30 studií přinesl celkově smíšené výsledk
 Libertariánský návrh může spojit rodičovská družstva, nezávislé kontroly a příspěvky využitelné u několika poskytovatelů. Rodiny by si volily dobu péče a mohly odejít, pokud jim zařízení nevyhovuje. Jak by to ale fungovalo ve vsi s jediným poskytovatelem, žádným volným místem a dárcem, který může příští rok odejít? I zákonný nárok vyžaduje personál a prostory, aby dítě skutečně mělo kam chodit.
 
 Tam, kde se místa losují, sledujme úspěšné i neúspěšné žadatele včetně prarodičů. Zaznamenejme, jakou péči nová místa nahradila, výdaje domácností, střídání personálu a vývoj dětí. Pokud nízkopříjmovým rodinám soustavně prospívá víc zaručená péče za podobnou cenu, argument pro dobrovolné řešení slábne. Pokud pružnější alternativy nabídnou stejnou dostupnost a lepší péči, bude těžší obhájit jednotný veřejný model.
+
+### S uniformou se vrací i klíč od jeslí
+
+Zdravotní sestra dostane nabídku z jiné nemocnice. Stejná pracovní doba, kratší dojíždění a osmdesát eur měsíčně navíc. Dosavadní nemocnice provozuje jesle. Místo v nich zaniká posledním pracovním dnem. Náhradní péče do uvolnění dalšího místa by stála čtyři měsíce po třech stech eurech navíc. Bez započtení kratšího dojíždění trvá patnáct měsíců, než zvýšení mzdy náklady pokryje. Rodič bez úspor se možná nedostane ani do druhého měsíce.
+
+Zaměstnavatel může být štědrý a přitom získat větší vliv. Socialistická obhajoba společně zajišťované péče může klidně uznat, že nemocnice provozuje výborné jesle. Proč by ale sestra musela obětovat místo, které jejímu dítěti vyhovuje, aby mohla odmítnout vlastní pracovní podmínky? Nezávislé místo může posílit její vyjednávací pozici i beze změny celkového počtu odpracovaných hodin. ([1](#care-services-ref-1))
+
+### Čeho si lidé v práci cení a kdy by odešli
+
+Rachel Connellyová, Deborah DeGraffová a Rachel Willisová se ve třech firmách ptaly zaměstnanců, kolik by zaplatili za vznik či zachování podnikového zařízení pro děti. Dvě firmy už takové zařízení měly. Zdá se, že jeho existenci oceňovali i lidé bez malých dětí. Noví zaměstnanci mu přikládali větší hodnotu než ti s delší praxí ve firmě. Právě kvůli zařízení si ale někteří mohli firmu vybrat a částku uvedenou v dotazníku nemuseli ve skutečnosti nikdy zaplatit. ([8](#care-services-ref-8))
+
+U jiné zaměstnanecké výhody lze zkoumat náklady odchodu. Brigitte Madrianová porovnala dobrovolné změny zaměstnání u amerických pracovníků s vysokými a nízkými výdaji na léčení podle toho, zda měli zdravotní pojištění přes zaměstnavatele. Z šetření z roku 1987 odhadla, že v době možných výluk na dřívější onemocnění snižovalo riziko ztráty pojištění roční podíl pojištěných pracovníků, kteří dobrovolně měnili práci, z 16 % na 12 %. ([9](#care-services-ref-9))
+
+Nemoc může od změny práce odradit sama o sobě. Srovnání předpokládá, že tento vliv by jinak byl u obou skupin podobný. V jeslích se čeká na místo z jiných důvodů a dítě z nich časem vyroste. Přenášet odhad čtyř procentních bodů na zdravotní sestru by nebylo oprávněné. ([9](#care-services-ref-9))
+
+### Komu patří právo zůstat?
+
+Smlouvu s jeslemi by mohlo mít družstvo rodičů, na jehož provoz by přispívalo několik nemocnic. Odcházející zaměstnanec by si místo za stejný poplatek ponechal šest měsíců. Když nový zaměstnanec potřebuje péči hned, musí souběh nároků někdo zaplatit. Při plné kapacitě může nový příspěvek pokrýt mzdu pečovatelky dlouho předtím, než se podaří otevřít další třídu. Porovnejme toto uspořádání se stejně drahými místy v obecních a podnikových jeslích. Sledujme dobrovolné změny práce, mzdové nabídky, přerušení péče i rodiny čekající na místo. Pokud jistota péče usnadní rodičům odchod, ale zavře dveře nováčkům, zveřejněme oba výsledky, než prohlásíme, že přibylo svobody.
 
 ### Porovnat dvě studie
 
@@ -624,6 +660,18 @@ Journal of Political Economy 116(4), 709–745. Abstract on Quebec’s reform, m
 
 Economics of Education Review 66, 206–222. Abstract comparing 250 estimates from 30 studies, including differences by quality and family background. / Economics of Education Review 66, 206–222. Abstrakt srovnává 250 odhadů ze 30 studií včetně rozdílů podle kvality péče a rodinného zázemí.
 
+<a id="care-services-ref-8"></a>
+
+**8.** Rachel Connelly, Deborah S. DeGraff and Rachel A. Willis (2004). [The Value of Employer-Sponsored Child Care to Employees](<https://openalex.org/works/W2083393684>)
+
+Industrial Relations 43(4), 759–792. Published abstract on employees’ stated willingness to pay, checked through Crossref. OpenAlex links to the journal. / Industrial Relations 43(4), 759–792. Abstrakt o ochotě zaměstnanců platit podle vlastních výpovědí ověřený v databázi Crossref. Záznam OpenAlex odkazuje na časopis.
+
+<a id="care-services-ref-9"></a>
+
+**9.** Brigitte C. Madrian (1994). [Employment-Based Health Insurance and Job Mobility: Is there Evidence of Job-Lock?](<https://ideas.repec.org/a/oup/qjecon/v109y1994i1p27-54..html>)
+
+The Quarterly Journal of Economics 109(1), 27–54. Abstract on voluntary job changes and health insurance, used as an analogy for child care. / The Quarterly Journal of Economics 109(1), 27–54. Abstrakt o dobrovolných změnách práce a zdravotním pojištění. Slouží jako analogie k péči o děti.
+
 [Contents · Obsah](#index)
 
 <a id="czech-leave-en"></a>
@@ -661,6 +709,24 @@ The design compares eligibility across cohorts. A coincident change affecting ju
 The 2008 reform let eligible parents choose a two-, three- or four-year schedule. A Czech analysis reports a drop from 40 to 34 months between the youngest child’s birth and the mother’s return to the labor market. That comparison alone cannot isolate the effect of flexibility from changing jobs and childcare availability. ([4](#czech-leave-ref-4), [6](#czech-leave-ref-6))
 
 A libertarian case for flexible contracts should compare families offered a real choice of hours, childcare and return terms with otherwise similar families facing one fixed arrangement. Measure retained earnings, control of the money and children’s outcomes as well as participation. The case weakens if flexibility reaches only workers already able to pay for substitutes. The welfare evidence alone cannot decide who may compel others to finance a benefit.
+
+### What expires on the third birthday?
+
+Two machinists have the same pay, training and parental allowance. A firm promises the first a return after four years. The second can count on a job only through the third year. She returns at three because her old machine takes months to learn and a new employer would start her on a trainee’s rate. Her colleague stays home another year and then returns at full pay. A survey at three would record the protected worker as the one outside paid employment.
+
+That possibility matters for a socialist defense of leave. The firm benefits when an experienced worker returns. A parent who bears the entire risk of losing a skilled position may take less time for care than either employer or worker would have chosen with a reliable guarantee. Czechia’s 1995 change left the duration of protection fixed. It cannot settle this comparison. ([3](#czech-leave-ref-3))
+
+### Separate the right to return from the payment
+
+Michael Baker and Kevin Milligan studied the introduction and extension of statutory maternity leave protections in Canada. Short entitlements of seventeen to eighteen weeks made little difference to time away from paid work. Longer entitlements increased it. Every entitlement they examined increased continuity with the employer a mother had worked for before giving birth. Keeping a job and spending more time away from it can happen together. ([7](#czech-leave-ref-7))
+
+Rafael Lalive and colleagues studied several Austrian reforms. Longer benefit payments delayed mothers’ return especially during protected periods. They found little evidence of harm to medium-term employment outcomes. A job search model fitted to return patterns, including returns to the same employer, favored combining the two instruments to allow early care while preserving later attachment to work. That last comparison comes from simulated alternatives. It depends on how mothers search and what employers offer. ([8](#czech-leave-ref-8))
+
+### Would the firm still hire her?
+
+A small workshop may struggle to hire a skilled replacement for a single year. A group of workshops could train a shared reserve and offer contractual return rights. A voluntary arrangement risks excluding the least experienced parents. A mandate could move the cost into starting pay or hiring decisions. Each prediction needs evidence. If new hires face a pay cut while experienced employees keep their jobs on better terms, reporting only the returning mothers’ wages misses part of the cost.
+
+Compare parents with equal payments on opposite sides of a change in job protection. Follow offers before childbirth, returns to the same firm, pay and advancement through school entry. Check whether comparable kindergarten places were available. Even a clear improvement in job continuity would leave open how children fare in home care instead of preschool between ages three and four. ([3](#czech-leave-ref-3))
 
 ### Compare two studies
 
@@ -719,6 +785,24 @@ Výzkum srovnává ročníky podle nároku na dávku. Souběžná změna zasahuj
 Reforma roku 2008 umožnila oprávněným rodičům zvolit čerpání příspěvku do dvou, tří či čtyř let věku dítěte. Český rozbor uvádí pokles průměrné doby od narození nejmladšího dítěte do návratu matky na trh práce ze 40 na 34 měsíců. Samotné srovnání neoddělí vliv větší volnosti od změn v nabídce práce a dostupnosti péče. ([4](#czech-leave-ref-4), [6](#czech-leave-ref-6))
 
 Libertariánská obhajoba pružných smluv by měla porovnat rodiny se skutečnou volbou pracovní doby, péče a podmínek návratu s jinak podobnými rodinami odkázanými na jediné pevné uspořádání. Vedle účasti na trhu práce sledujme čisté výdělky, rozhodování o penězích a výsledky dětí. Pokud volnost získají jen lidé schopní si náhradní péči zaplatit už předem, argument slábne. Samotné zjištění dopadů na životní podmínky nerozhodne, kdo smí ostatní nutit dávku financovat.
+
+### Co končí třetími narozeninami?
+
+Dvě obráběčky mají stejnou mzdu, kvalifikaci i rodičovský příspěvek. První z nich firma slíbí návrat po čtyřech letech. Druhá může s místem počítat jen do konce třetího roku. Vrátí se ve třech letech dítěte, protože obsluhu svého stroje se učila měsíce a nový zaměstnavatel by jí dal nástupní mzdu začátečnice. Kolegyně zůstane ještě rok doma a pak se vrátí za plnou mzdu. Při šetření ve třech letech dítěte by mimo placené zaměstnání byla právě pracovnice s delší ochranou.
+
+Na této možnosti záleží při socialistické obhajobě rodičovské dovolené. Z návratu zkušené pracovnice těží i podnik. Pokud rodič nese celé riziko ztráty kvalifikovaného místa, může péči věnovat méně času, než by při spolehlivé záruce vyhovovalo jemu i zaměstnavateli. Česká změna z roku 1995 ponechala délku ochrany zaměstnání beze změny. Tuto otázku proto nerozhodne. ([3](#czech-leave-ref-3))
+
+### Jak oddělit právo na návrat od peněžité dávky
+
+Michael Baker a Kevin Milligan zkoumali zavádění a prodlužování zákonné ochrany pracovního místa během mateřské dovolené v Kanadě. Krátké nároky v délce sedmnácti až osmnácti týdnů na dobu mimo placenou práci téměř nepůsobily. Při delší zákonné ochraně už matky zůstávaly doma déle. Všechna zkoumaná opatření zvýšila pravděpodobnost, že matka zůstane u zaměstnavatele, pro kterého pracovala před porodem. Práci si tedy může udržet a zároveň v ní déle chybět. ([7](#czech-leave-ref-7))
+
+Rafael Lalive a jeho kolegové zkoumali několik rakouských reforem. Delší výplata dávky oddálila návrat matek zejména v době ochrany zaměstnání. Pro zhoršení jejich střednědobého uplatnění na trhu práce našli jen málo dokladů. Model hledání práce přizpůsobený údajům o návratech včetně návratů k původnímu zaměstnavateli upřednostnil spojení obou opatření, pokud cílem byla péče krátce po porodu a pozdější zapojení do práce. Poslední srovnání vychází ze simulace alternativ. Záleží na předpokladech o hledání práce a nabídkách zaměstnavatelů. ([8](#czech-leave-ref-8))
+
+### Přijala by ji firma i potom?
+
+Malá dílna může obtížně shánět kvalifikovaný záskok na jediný rok. Několik dílen by mohlo společně vyškolit střídající pracovníky a smluvně zaručit návrat. Dobrovolná dohoda může ponechat stranou nejméně zkušené rodiče. Zákonná povinnost by se zase mohla promítnout do nástupních mezd nebo rozhodování o přijetí. Obojí je třeba ověřit. Pokud nově přijatí dostanou nižší mzdu a zkušení zaměstnanci si práci udrží za výhodnějších podmínek, z výdělků vracejících se matek část nákladů nevyčteme.
+
+Porovnejme rodiče se stejnou dávkou těsně před změnou ochrany zaměstnání a po ní. Sledujme pracovní nabídky před porodem, návraty ke stejné firmě, mzdy i postup až do nástupu dítěte do školy. Ověřme, zda měli rodiče k dispozici srovnatelná místa ve školkách. Ani jasné zlepšení návratů k původní firmě by nevyřešilo otázku, jak na dítě působí domácí péče místo školky ve čtvrtém roce života. ([3](#czech-leave-ref-3))
 
 ### Porovnat dvě studie
 
@@ -782,6 +866,18 @@ The Czech summary compares unemployment by education when the child is three. Re
 
 The Czech summary compares months until return before and after the 2008 reform and examines subsequent occupations. / České shrnutí porovnává počet měsíců do návratu před reformou v roce 2008 a po ní a zkoumá pozdější pracovní zařazení.
 
+<a id="czech-leave-ref-7"></a>
+
+**7.** Michael Baker and Kevin Milligan (2008). [How Does Job-Protected Maternity Leave Affect Mothers' Employment?](<https://ideas.repec.org/a/ucp/jlabec/v26y2008i4p655-691.html>)
+
+Journal of Labor Economics 26(4), 655–691. Abstract on short and long leave entitlements and continuity with the original employer in Canada. / Journal of Labor Economics 26(4), 655–691. Abstrakt o krátkém i dlouhém nároku na mateřskou dovolenou a návratech k původnímu zaměstnavateli v Kanadě.
+
+<a id="czech-leave-ref-8"></a>
+
+**8.** Rafael Lalive, Analía Schlosser, Andreas Steinhauer and Josef Zweimüller (2014). [Parental Leave and Mothers' Careers: The Relative Importance of Job Protection and Cash Benefits](<https://ideas.repec.org/a/oup/restud/v81y2014i1p219-265.html>)
+
+The Review of Economic Studies 81(1), 219–265. Abstract on Austrian leave reforms and simulations of combinations of cash and job protection. / The Review of Economic Studies 81(1), 219–265. Abstrakt o rakouských reformách rodičovské dovolené a simulacích různých kombinací peněžitých dávek a ochrany zaměstnání.
+
 [Contents · Obsah](#index)
 
 <a id="hut-tax-en"></a>
@@ -821,6 +917,24 @@ In Njombe district the authorities recorded another response. In 1935 people fac
 A libertarian can condemn the levy and still defend a worker’s right to take the best offer available. Closing the farm could leave the family with the debt and no earnings. A harder test for an anarcho-capitalist is whether a private court would hear a community’s claim to land seized for that farm and enforce it against a paying client.
 
 Look for a tax reduction that left crop prices and recruitment rules unchanged. If wage work fell mainly among households just short of cash, the pressure mechanism would gain support. If households kept taking the jobs after the bill disappeared and viable alternatives returned, the case that taxation sustained those particular jobs would weaken.
+
+### A farmer can pay without taking a job
+
+Suppose the ten shillings fall due today and maize sells for one shilling a basket. Ten baskets cover the bill. A month later, the same maize might sell for one and a quarter. With another month to pay, eight baskets would suffice. The difference is two baskets of food in a family’s store. An official could report collecting the same sum in either month. The estate payroll could stay exactly the same.
+
+The merchant who buys ten baskets now and sells later collects a gross difference of two and a half shillings. Storing grain ties up cash. Insects, transport and a price fall can wipe out the gain. The sharper socialist charge concerns the merchant who knows an entire village must sell on Tuesday and can afford to wait until Wednesday to make a decent offer.
+
+### How big a discount needs explaining?
+
+Gilbert, Christiaensen and Kaminski examine thirteen foods in 193 markets across seven African countries. Their estimated seasonal price gap averages 33% for maize and 16.5% for rice. Standard ways of picking the expensive and cheap months can exaggerate the spread because a random high or low also helps determine which month gets picked. Smoother estimates reduce that problem. These modern figures tell us why timing deserves attention. They give no estimate of the colonial tax effect. ([5](#hut-tax-ref-5))
+
+Could better storage let households wait? Negede and colleagues randomized access to airtight grain bags in western Ethiopia. Maize prices before the new harvest were 36% higher than just after harvest. Farmers with access stored maize meant for sale about two weeks longer, with no detectable improvement in the welfare measures. Many households already had other pest controls. A better bag would also leave the family in our example ten shillings short on Tuesday. ([6](#hut-tax-ref-6))
+
+### Move the deadline, leave the harvest alone
+
+Look for a district where administrative rescheduling moved collection and a neighboring district that kept its date. Compare the price paid at farms with same-day wholesale prices after freight and quality adjustments. If the local discount follows the tax collector while the crop calendar stays put, the deadline explanation gains ground. A discount that follows harvest across both districts would favor a seasonal glut.
+
+A libertarian could defend payment for storage while demanding freedom to pool grain and borrow against warehouse receipts. Check who controlled the warehouse, whose receipts lenders accepted and what interest cost. If the same buyers controlled credit and storage, legal permission to wait might have been worth very little.
 
 ### Compare two studies
 
@@ -882,6 +996,24 @@ Libertarián může daň odsoudit a současně hájit právo pracovníka přijmo
 
 Hledejme snížení daně, při němž se nezměnily ceny plodin ani pravidla náboru. Kdyby námezdní práce ubylo hlavně v domácnostech, kterým na daň trochu chybělo, podpořilo by to vysvětlení daňovým tlakem. Kdyby lidé přijímali tatáž místa i po zrušení povinnosti a obnovení schůdných alternativ, tvrzení, že je u této práce držela daň, by ztratilo na síle.
 
+### Zemědělec může zaplatit i bez nástupu do zaměstnání
+
+Deset šilinků je splatných dnes a koš kukuřice se prodává za šilink. Rodina musí prodat deset košů. Za měsíc by za stejnou kukuřici mohla dostat šilink a čtvrt za koš. S měsíčním odkladem by stačilo prodat osm košů. Rozdíl jsou dva koše jídla v rodinné zásobárně. Úředník by v obou měsících vykázal stejnou vybranou částku. Počet zaměstnanců na plantáži by se vůbec nemusel změnit.
+
+Obchodník, který dnes koupí deset košů a později je prodá, utrží navíc dva a půl šilinku. Ve skladovaném obilí má ovšem vázané peníze. Hmyz, doprava a pokles ceny ho mohou o zisk připravit. Přesnější socialistická výtka míří na obchodníka, který ví, že celá vesnice musí prodat v úterý, a se slušnou nabídkou může počkat do středy.
+
+### Jak velký propad ceny máme vysvětlit?
+
+Gilbert, Christiaensen a Kaminski zkoumají třináct potravin na 193 trzích v sedmi afrických zemích. Průměrný rozdíl sezónních cen odhadují u kukuřice na 33 % a u rýže na 16,5 %. Běžný výběr nejdražšího a nejlevnějšího měsíce může rozdíl zveličit, protože o výběru spolurozhoduje i náhodný výkyv ceny. Vyhlazení cenového průběhu tento problém zmírňuje. Novodobá čísla ukazují, proč má smysl zkoumat termíny prodeje. Vliv koloniální daně z nich neodhadneme. ([5](#hut-tax-ref-5))
+
+Umožnilo by rodinám počkat lepší skladování? Negede a jeho tým v západní Etiopii náhodně rozdělili přístup ke vzduchotěsným pytlům na obilí. Před novou sklizní byla kukuřice o 36 % dražší než těsně po sklizni. Kdo měl k pytlům přístup, skladoval kukuřici na prodej asi o dva týdny déle. Ve sledovaných ukazatelích životní úrovně se zlepšení neprojevilo. Mnohé domácnosti už používaly jiné prostředky proti škůdcům. A i s lepším pytlem by rodině z našeho příkladu v úterý chybělo deset šilinků. ([6](#hut-tax-ref-6))
+
+### Posuňme splatnost, sklizeň nechme beze změny
+
+Hledejme okres, kde úřady posunuly výběr daně, a sousední okres, kde termín zůstal stejný. Srovnejme výkupní ceny u zemědělců s velkoobchodními cenami téhož dne po zohlednění dopravy a jakosti. Pokud se místní propad ceny přesune s výběrčím a doba sklizně se nezmění, získá vysvětlení splatností oporu. Pokles spojený se sklizní v obou okresech by spíše ukazoval na sezónní převis nabídky.
+
+Libertarián může hájit odměnu za skladování a zároveň žádat svobodu spojit zásoby a půjčit si proti skladištním listům. Zjistěme, kdo ovládal sklad, čí potvrzení věřitelé uznávali a kolik stál úrok. Pokud úvěr i skladování ovládali stejní výkupci, zákonná možnost počkat mohla mít nepatrnou cenu.
+
 ### Porovnat dvě studie
 
 Srovnejte úřední pokyny k práci na plantážích se způsoby, jak domácnosti získávaly peníze v sousední kolonii.
@@ -931,6 +1063,18 @@ Rhodes University doctoral thesis, scan pp. 70–72. The discussion of the 1901 
 **4.** John Lonsdale and Bruce Berman (1979). [Coping with the Contradictions: The Development of the Colonial State in Kenya, 1895–1914](<https://www.cambridge.org/core/services/aop-cambridge-core/content/view/0CDD1A5175A8455539DE02093930B0B7/S0021853700017503a.pdf/div-class-title-coping-with-the-contradictions-the-development-of-the-colonial-state-in-kenya-1895-1914-div.pdf>)
 
 Journal of African History 20(4), pp. 497 and 501–502. See the revenue figures, Governor Belfield’s words and evidence from the Labour Commission. / Journal of African History 20(4), s. 497 a 501–502. Viz údaje o příjmech, vyjádření guvernéra Belfielda a podklady pracovní komise.
+
+<a id="hut-tax-ref-5"></a>
+
+**5.** Christopher L. Gilbert, Luc Christiaensen and Jonathan Kaminski (2017). [Food price seasonality in Africa: Measurement and extent](<https://ideas.repec.org/a/eee/jfpoli/v67y2017icp119-132.html>)
+
+Food Policy 67, 2017, pp. 119–132, abstract. Comparing estimates of seasonal price gaps. / Food Policy 67, 2017, s. 119–132, abstrakt. Srovnání odhadů sezónních cenových rozdílů.
+
+<a id="hut-tax-ref-6"></a>
+
+**6.** Betelhem M. Negede, Hugo De Groote, Bart Minten and Maarten Voors (2024). [Does access to improved grain storage technology increase farmers' welfare? Experimental evidence from maize farming in Ethiopia](<https://ideas.repec.org/a/bla/jageco/v75y2024i1p137-152.html>)
+
+Journal of Agricultural Economics 75(1), 2024, pp. 137–152, abstract. A randomized test of improved maize storage. / Journal of Agricultural Economics 75(1), 2024, s. 137–152, abstrakt. Náhodné přidělení lepších obalů pro skladování kukuřice.
 
 [Contents · Obsah](#index)
 
@@ -1198,6 +1342,26 @@ A mill is expensive before the first stalk arrives. Farmers may refuse to plant 
 
 Look for comparable districts where growers could refuse and kept their land. Did factories secure enough cane, and did families eat better? Failure to coordinate would weaken the voluntary proposal. Success would weaken the claim that compulsion was necessary. Neither finding would give a factory owner a right to someone else’s harvest.
 
+### A factory moves a workshop
+
+Suppose twenty repair shops open near a sugar factory. Twelve owners moved their shops from the next district to follow customers. Eight are new. A survey counting only the factory district finds twenty more shops. Across both districts the increase is eight. A comparison that treats the neighboring district as unaffected sees a gain of twenty here against a loss of twelve there. It reports a difference of thirty-two.
+
+That arithmetic illustrates a danger for the factory comparison on Java. A plausible alternative mill site might itself have lost customers to the site the Dutch selected. The stronger the pull of the actual factory, the worse the comparison site could look. A colonial authority could concentrate roads, skilled labor and orders in places useful for shipping sugar while making other forms of production harder elsewhere. ([4](#java-sugar-ref-4), [5](#java-sugar-ref-5))
+
+### Can neighbors make each other more productive?
+
+Moving a shop can also create something. A mechanic who once spent half the week on the road can serve several mills from one workshop. A parts supplier can keep a rare bearing in stock once enough customers live nearby. Output per worker can rise even with exactly the same number of mechanics.
+
+Widodo, Salim and Bloch study Indonesian manufacturers in the first decade of this century. They relate productivity growth at individual firms to local specialization, diversity and competition. More specialization is associated with faster productivity growth. Already productive firms may choose the same places, and these modern manufacturers faced different institutions from the forced growers. The study suggests a mechanism worth measuring in the historical record. ([6](#java-sugar-ref-6))
+
+### Widen the map until the gain stops changing
+
+Kline and Moretti compare the Tennessee Valley Authority with other proposed US regional authorities Congress never approved. Manufacturing employment gains outlasted federal transfers. In their model, direct infrastructure improvements raised national manufacturing productivity. Extra benefits from clustering in the valley were offset by losses elsewhere. That separation depends on the model. The American comparison shows how to pose the question for Java. ([7](#java-sugar-ref-7))
+
+Trace business addresses and workers’ origins. Sum production after subtracting purchased inputs across progressively wider areas, including the places people left. A vanishing gain would favor displacement. A durable rise per hour across both destinations and origins would favor learning or lower transport costs.
+
+A libertarian mill proposal could invite repair shops and growers to subscribe jointly to a shared depot. Its advocates must price the risk that too few join. Defenders of compulsory cultivation owe a separate comparison with a mill paying willing suppliers. A genuine regional gain would still leave the first growers’ claim for lost harvests outstanding.
+
 ### Compare two studies
 
 The mortality estimates cover demands across crops. The later development comparison follows specific sugar factories and their supply areas.
@@ -1260,6 +1424,26 @@ Cukrovar stojí hodně peněz ještě před dodáním prvního stébla. Zemědě
 
 Hledejme srovnatelné oblasti, kde mohli pěstitelé odmítnout dodávky a ponechat si půdu. Získaly cukrovary dost třtiny a měly rodiny lepší stravu? Neúspěch při koordinaci by oslabil návrh dobrovolného řešení. Úspěch by oslabil tvrzení o nutnosti donucení. Ani jeden výsledek by majiteli cukrovaru nedal právo na cizí sklizeň.
 
+### Dílna se stěhuje za cukrovarem
+
+U cukrovaru se otevře dvacet opraven. Dvanáct majitelů přestěhovalo dílny ze sousedního okresu za zákazníky. Osm je nových. Šetření v samotném cukrovarnickém okrese napočítá dvacet dílen navíc. V obou okresech dohromady jich přibylo osm. Kdo vezme sousední okres jako srovnávací oblast, na kterou cukrovar neměl vliv, uvidí přírůstek dvaceti dílen zde a úbytek dvanácti tam. Vyjde mu rozdíl dvaatřiceti.
+
+Příklad ukazuje úskalí při porovnávání míst na Jávě. I vhodné místo pro jiný cukrovar mohlo přijít o zákazníky ve prospěch lokality vybrané Nizozemci. Čím silněji skutečný závod přitahoval obchod, tím hůř mohla srovnávací lokalita dopadnout. Koloniální správa mohla soustředit silnice, kvalifikované pracovníky a zakázky tam, odkud se dobře vyvážel cukr, a současně ztížit jiné druhy výroby jinde. ([4](#java-sugar-ref-4), [5](#java-sugar-ref-5))
+
+### Mohou si sousední podniky navzájem zvýšit produktivitu?
+
+Přestěhování dílny může také něco vytvořit. Mechanik, který kdysi trávil půl týdne na cestách, může z jedné dílny obsloužit několik cukrovarů. Jakmile je v okolí dost zákazníků, vyplatí se dodavateli držet na skladě vzácné ložisko. Výroba na pracovníka může vzrůst i při naprosto stejném počtu mechaniků.
+
+Widodo, Salim a Bloch zkoumají indonéské výrobní podniky v prvním desetiletí tohoto století. Sledují souvislost mezi růstem produktivity jednotlivých podniků a místní specializací, rozmanitostí odvětví a konkurencí. Vyšší specializace se pojí s rychlejším růstem produktivity. Stejná místa si ale mohou vybírat už předem výkonnější firmy a dnešní podniky fungují podle jiných pravidel než tehdejší povinní pěstitelé. Studie naznačuje, co má smysl hledat v historických pramenech. ([6](#java-sugar-ref-6))
+
+### Rozšiřujme mapu, dokud se přínos nepřestane měnit
+
+Kline a Moretti srovnávají americký program rozvoje údolí Tennessee s návrhy pro jiné oblasti, které Kongres neschválil. Přírůstek pracovních míst v průmyslu přetrval i po skončení federálních převodů. Podle modelu autorů zlepšení infrastruktury přímo zvýšilo produktivitu průmyslu v celé zemi. Dodatečné výhody soustředění firem v údolí vyrovnaly ztráty jinde. Rozlišení obou vlivů závisí na modelu. Americké srovnání ukazuje, jak položit otázku v případě Jávy. ([7](#java-sugar-ref-7))
+
+Dohledávejme adresy podniků i původ pracovníků. Sčítejme hodnotu výroby po odečtení nakoupených vstupů na stále širším území včetně míst, odkud lidé odešli. Mizející přírůstek by svědčil o přesunu výroby. Trvalý růst hodnoty na odpracovanou hodinu v cílových i výchozích místech by svědčil pro získávání zkušeností či nižší náklady na dopravu.
+
+Libertariánský návrh může nabídnout opravnám a pěstitelům společný podíl na překladišti. Musí počítat s rizikem, že se jich přihlásí příliš málo. Obhájci povinného pěstování zase dluží srovnání s cukrovarem, který platí dobrovolným dodavatelům. Ani skutečný přínos pro celý kraj by nevyřídil nároky prvních pěstitelů na náhradu za ztracené sklizně.
+
 ### Porovnat dvě studie
 
 Odhady úmrtnosti pokrývají pracovní nároky u různých plodin. Srovnání pozdějšího rozvoje sleduje konkrétní cukrovary a jejich zásobovací oblasti.
@@ -1316,6 +1500,18 @@ Review of Economic Studies 87(1), pp. 164–203, published abstract. Factory pro
 
 NBER Working Paper 24009, pp. 1–2 and 12–13. See the factory catchments, simulated sites and selection criteria in Figure 1. / Pracovní studie NBER č. 24009, s. 1–2 a 12–13. Viz zásobovací oblasti cukrovarů, simulovaná místa a kritéria výběru u obrázku 1.
 
+<a id="java-sugar-ref-6"></a>
+
+**6.** Wahyu Widodo, Ruhul Salim and Harry Bloch (2014). [Agglomeration Economies and Productivity Growth in Manufacturing Industry: Empirical Evidence from Indonesia](<https://ideas.repec.org/a/bla/ecorec/v90y2014ip41-58.html>)
+
+Economic Record 90(S1), 2014, pp. 41–58, abstract. Modern Indonesian firms and local specialization. / Economic Record 90(S1), 2014, s. 41–58, abstrakt. Moderní indonéské firmy a místní specializace.
+
+<a id="java-sugar-ref-7"></a>
+
+**7.** Patrick Kline and Enrico Moretti (2014). [Local Economic Development, Agglomeration Economies, and the Big Push: 100 Years of Evidence from the Tennessee Valley Authority](<https://ideas.repec.org/a/oup/qjecon/v129y2014i1p275-331.html>)
+
+Quarterly Journal of Economics 129(1), 2014, pp. 275–331, abstract. The difference between regional employment gains and national productivity. / Quarterly Journal of Economics 129(1), 2014, s. 275–331, abstrakt. Rozdíl mezi růstem zaměstnanosti v oblasti a produktivitou celé země.
+
 [Contents · Obsah](#index)
 
 <a id="andean-mita-en"></a>
@@ -1353,6 +1549,24 @@ Dell finds a surprise on the other end of the journey. Obligated districts histo
 A preexisting break in living standards at the draft boundary would weaken a causal reading of the modern difference. Dell examines geography and historical conditions. The design is more informative about nearby communities than about the total effect of the silver trade on world growth. A mine without a draft might have paid more, mechanized or closed. The border comparison cannot rank those alternatives. ([3](#andean-mita-ref-3))
 
 A libertarian response begins with an enforceable right to refuse both service and payment for a replacement. A credible remedy must also let a community challenge a tainted land title without needing a wealthy patron. A present-day average loss can guide an investigation. It cannot by itself identify the debtor or calculate the compensation owed to a particular family.
+
+### One miner in three sets of accounts
+
+A village clerk records a man sent to Potosí. A mine clerk records someone of the same name earning a daily wage. A small mill buys ore from him at the weekend. Counting occupations could produce three workers. Counting names might produce one. A stronger objection to the language of free labor asks whether the last two transactions made it affordable to compel the first.
+
+Barragán Romano describes a rotation in which one week of compulsory work was, in principle, followed by two weeks off. Employers could recruit paid mingas from the men between compulsory turns. Other records connect workers under both arrangements with independent ore extraction or processing. A week free of the draft was an opportunity to earn. It was also a week in which the household still had to eat. ([5](#andean-mita-ref-5))
+
+### A ledger measures sales, a household counts costs
+
+In the San Carlos Bank’s 1762 records, small mill operators known as trapicheros accounted for 16% of recorded silver sales by value. Some were women. These sellers were important enough for officials to weigh the tax they paid against demands from established owners to suppress their activities. Gross silver receipts reveal little about the share a drafted miner could spend. The refiner had to obtain ore, arrange processing and pay others. ([5](#andean-mita-ref-5))
+
+Suppose the compulsory wage is four coins and food and travel for the posting cost seven. Selling ore brings five after processing. The family has two coins left before counting the harvest forgone at home. If it could earn the same five without the posting, compulsion cost at least three. If access to ore depended on serving, abolishing the draft while closing the workings could take away a valuable livelihood.
+
+### A comparison mine with obligations outside its gates
+
+Gil Montero examines San Antonio del Nuevo Mundo, a mining center without the Potosí draft. Royal inspections in 1683 and 1689 document migrants and their families. Workers described earning money for clothing, food and obligations that included tribute. Even a mine hiring on the market could attract people under pressure from collectors elsewhere. The two centers also differed in geography and settlement. ([6](#andean-mita-ref-6))
+
+A libertarian remedy would protect both refusal of the draft and independently established rights to work ore. Link named families across draft lists, mill accounts and bank sales. Compare earnings before and after release where access remained open. If former conscripts kept trading and demanded higher pay to take shifts, independent work gave them leverage. If sales dried up as soon as a quota was filled, investigate who controlled entry and who had borne the cost of recruitment.
 
 ### Compare two studies
 
@@ -1412,6 +1626,24 @@ Kdyby už před odvody na jejich budoucí hranici existoval skok v životní úr
 
 Libertariánská odpověď začíná vymahatelným právem odmítnout službu i platbu za náhradníka. Věrohodná náprava také musí obci umožnit napadnout pochybně nabytý vlastnický titul bez zámožného patrona. Dnešní průměrná ztráta může nasměrovat šetření. Sama neurčí dlužníka ani částku náležející konkrétní rodině.
 
+### Jeden horník ve třech účetních knihách
+
+Vesnický písař zapíše muže vyslaného do Potosí. V dole vedou člověka téhož jména, který si vydělává za den práce. O víkendu od něj malá úpravna koupí rudu. Podle počtu zaměstnání bychom napočítali tři pracovníky. Podle jmen možná jediného. Závažnější námitka proti označení práce za svobodnou se ptá, zda právě poslední dva obchody umožnily tak levně vynutit první službu.
+
+Barragán Romano popisuje střídání směn, při kterém po týdnu povinné práce měly následovat dva týdny volna. Zaměstnavatelé mohli placené pracovníky zvané mingas najímat právě mezi muži čekajícími na další povinnou směnu. Jiné prameny spojují pracovníky v obou režimech se samostatnou těžbou nebo zpracováním rudy. V týdnu bez povinné služby si člověk mohl vydělat. Rodina ale musela i v tom týdnu jíst. ([5](#andean-mita-ref-5))
+
+### Účetní kniha měří tržby, rodina počítá náklady
+
+Podle záznamů banky San Carlos z roku 1762 připadlo na provozovatele malých úpraven zvané trapicheros 16 % hodnoty zaznamenaných prodejů stříbra. Byly mezi nimi i ženy. Tito prodejci měli takový význam, že úředníci proti požadavkům zavedených vlastníků na potlačení jejich činnosti zvažovali i výnos z jejich daní. Z hrubých tržeb za stříbro se o částce dostupné povolanému horníkovi mnoho nedozvíme. Zpracovatel musel získat rudu, zajistit úpravu a zaplatit dalším lidem. ([5](#andean-mita-ref-5))
+
+Představme si mzdu čtyři mince za povinnou službu a sedm mincí nákladů na jídlo a cestu. Prodej rudy po odečtení nákladů na úpravu vynese pět. Rodině zbývají dvě mince, ještě než započte ušlou úrodu doma. Kdyby stejných pět mohla vydělat i bez služby, stála ji povinnost nejméně tři mince. Jestliže přístup k rudě závisel na službě, mohlo zrušení povinnosti spojené s uzavřením dolů připravit rodinu o cenný zdroj obživy.
+
+### Důl bez povinných směn, závazky za jeho branami
+
+Gil Montero zkoumá hornické středisko San Antonio del Nuevo Mundo, kde neplatil systém povinných směn jako v Potosí. Královské inspekce z let 1683 a 1689 zachycují přistěhovalce a jejich rodiny. Pracovníci popisovali, jak si vydělávají na oděv, jídlo a povinné platby včetně tributu. I důl najímající lidi na trhu tak mohl přitahovat pracovníky pod tlakem výběrčích jinde. Obě střediska se navíc lišila polohou i osídlením. ([6](#andean-mita-ref-6))
+
+Libertariánská náprava by chránila právo odmítnout povolání i samostatně doložená práva k těžbě rudy. Dohledávejme stejné rodiny v odvodních seznamech, účtech úpraven a prodejích bance. Porovnejme výdělky před ukončením služby a po něm tam, kde přístup zůstal otevřený. Pokud bývalí povolanci dále obchodovali a za směny žádali vyšší mzdu, samostatná práce jim dodávala vyjednávací sílu. Pokud prodej ustal hned po splnění kvóty, zjistěme, kdo rozhodoval o vstupu do dolu a kdo nesl náklady na získání pracovníků.
+
 ### Porovnat dvě studie
 
 Jedna studie sleduje obce vysílající pracovníky. Druhá rekonstruuje vyjednávání a obchod u dolů.
@@ -1462,6 +1694,18 @@ Read pp. 1863–1868 on draft quotas and the study design, then compare the cons
 
 The published abstract describes relations among drafted, hired and independent workers and the role of women in processing and trade. / Publikovaný abstrakt popisuje vztahy nuceně nasazených, najatých a samostatných pracovníků a úlohu žen při zpracování rudy a obchodu.
 
+<a id="andean-mita-ref-5"></a>
+
+**5.** Rossana Barragán Romano (2016). [Dynamics of Continuity and Change: Shifts in Labour Relations in the Potosí Mines (1680–1812)](<https://doi.org/10.1017/s0020859016000511>)
+
+International Review of Social History 61(S24), 2016, pp. 99, 109 and 114. Rotation, sales to the San Carlos Bank and overlapping occupations. / International Review of Social History 61(S24), 2016, s. 99, 109 a 114. Střídání povinných směn, prodeje bance San Carlos a souběh prací.
+
+<a id="andean-mita-ref-6"></a>
+
+**6.** Raquel Gil Montero (2011). [Free and Unfree Labour in the Colonial Andes in the Sixteenth and Seventeenth Centuries](<https://doi.org/10.1017/s0020859011000472>)
+
+International Review of Social History 56(S19), 2011, pp. 310–312 and 316. Royal inspections in San Antonio and reasons for seeking work. / International Review of Social History 56(S19), 2011, s. 310–312 a 316. Královské inspekce v San Antoniu a důvody hledání práce.
+
 [Contents · Obsah](#index)
 
 <a id="convict-leasing-en"></a>
@@ -1497,6 +1741,26 @@ Two explanations survive that comparison. Families facing lost earnings may have
 ### A test for private justice
 
 Proof of an injury can support a claim for restitution. It gives a railroad no automatic title to someone’s labor. An anarcho-capitalist proposal needs an answer when the firm financing an investigation can also collect the output of the accused. Separate adjudication from hiring, let the accused contest the evidence and cap recovery at the demonstrated loss. Then ask who will hear an appeal by a worker too poor to interest another agency. Competition helps only if that appeal is practicable.
+
+### A fine of one cent and another year of work
+
+The record in United States v. Reynolds supplies what a county prison count cannot. It names a worker, two men who stood surety for him and the cost of trying to leave. The facts came before the US Supreme Court in 1914 as allegations in federal criminal proceedings from Alabama. The Court was deciding whether the conduct described could violate federal law. ([9](#convict-leasing-ref-9))
+
+Ed Rivers received a $15 fine for petty theft and $43.75 in costs. Reynolds paid and Rivers contracted to work as a farmhand for nine months and twenty-four days at $6 a month. When Rivers stopped, Reynolds allegedly had him arrested. The new fine was one cent. Costs added $87.05. With Broughton as the new surety, Rivers signed for another fourteen months and fifteen days at the same rate. ([9](#convict-leasing-ref-9))
+
+The Court distinguished the original punishment from labor enforced through the threat of arrest to satisfy a private debt. It held that the system violated federal protections against peonage. The case establishes an available mechanism in Alabama. It supplies no frequency estimate for Georgia. ([9](#convict-leasing-ref-9))
+
+### Why would public officials agree?
+
+Schwarz reconstructs the origins of convict leasing in Georgia. Rising convictions overwhelmed prison capacity after emancipation. Leasing offered officials a cheap solution with early support across party lines. Profits for contractors and the state later helped sustain the system. This sequence complicates a story of one coordinated plan by employers. It also shows how an institution that met a public budget problem could create organized interests in keeping people captive. ([7](#convict-leasing-ref-7))
+
+Leasing transferred a prisoner’s labor to a contractor. A surety agreement could keep a person outside prison by making return to custody the penalty for leaving. A planter and a mining company could disagree about where Rivers should work while sharing an interest in making his departure costly.
+
+### What would an ordinary loan look like?
+
+Naidu and Yuchtman find that in industrial Britain stronger labor demand brought more prosecutions for breach of employment contracts. After criminal penalties ended in 1875, wages rose relatively more in counties with more previous prosecutions. Wages also became more responsive to demand. A worker might willingly accept lower pay for stability. Criminal sanctions gave employers a way to hold workers precisely when outside offers improved. ([8](#convict-leasing-ref-8))
+
+A defensible private lender could seek repayment from earnings at a new job. Match Georgia fine receipts to wage books, attempted moves and arrest warrants. Workers switching employers freely while paying down balances would weaken the debt-control account. New fees and arrests triggered by quitting would strengthen it even if prison admissions fell.
 
 ### Compare two studies
 
@@ -1553,6 +1817,26 @@ S tímto srovnáním se slučují dvě vysvětlení. Rodiny postižené výpadke
 ### Zkouška soukromé spravedlnosti
 
 Důkaz újmy může založit nárok na náhradu škody. Železniční společnosti tím automaticky nevzniká právo na něčí práci. Anarchokapitalistický návrh musí řešit situaci, kdy firma financující vyšetřování může zároveň získat produkt práce obviněného. Oddělme rozhodování sporu od najímání, dovolme obviněnému napadnout důkazy a omezme náhradu na doloženou škodu. Kdo pak projedná odvolání pracovníka příliš chudého na to, aby zaujal jinou agenturu? Konkurence pomůže, jen pokud je takové odvolání skutečně dostupné.
+
+### Pokuta jeden cent a další rok práce
+
+Spis ve věci United States v. Reynolds přináší to, co v okresních počtech vězňů nenajdeme. Uvádí jméno pracovníka, dva muže, kteří za něj ručili, a cenu pokusu o odchod. Nejvyšší soud USA se případem v roce 1914 zabýval na základě tvrzení obžaloby ve federálním trestním řízení z Alabamy. Rozhodoval, zda popsané jednání mohlo porušit federální právo. ([9](#convict-leasing-ref-9))
+
+Ed Rivers dostal za drobnou krádež pokutu 15 dolarů a měl uhradit náklady řízení ve výši 43,75 dolaru. Reynolds zaplatil a Rivers se zavázal pracovat na farmě devět měsíců a čtyřiadvacet dní za šest dolarů měsíčně. Když přestal pracovat, nechal ho podle obžaloby Reynolds zatknout. Nová pokuta činila jediný cent. Náklady řízení přidaly 87,05 dolaru. S novým ručitelem Broughtonem podepsal Rivers závazek na dalších čtrnáct měsíců a patnáct dní za stejnou odměnu. ([9](#convict-leasing-ref-9))
+
+Soud odlišil původní trest od práce vynucované hrozbou zatčení kvůli splacení soukromého dluhu. Rozhodl, že systém porušoval federální ochranu před dluhovým nevolnictvím. Případ dokládá, jak tento postup v Alabamě mohl fungovat. Jeho četnost v Georgii z něj nezjistíme. ([9](#convict-leasing-ref-9))
+
+### Proč by na to úřady přistoupily?
+
+Schwarz rekonstruuje vznik pronájmu vězňů v Georgii. Po zrušení otroctví počet odsouzených rostl rychleji než kapacita věznic. Pronájem nabídl úřadům levné řešení, které zpočátku podporovaly obě hlavní strany. Později systém pomáhaly udržet zisky podnikatelů i státu. Tento sled událostí zpochybňuje představu jednotného plánu zaměstnavatelů. Ukazuje také, jak řešení rozpočtové potíže mohlo vytvořit organizovaný zájem na tom, aby lidé zůstávali v zajetí. ([7](#convict-leasing-ref-7))
+
+Při pronájmu dostal podnikatel k dispozici práci vězně. Dohoda s ručitelem mohla člověka ponechat na svobodě pod hrozbou, že za odchod z práce znovu skončí ve vazbě. Plantážník a těžební společnost se mohli přít o to, kde má Rivers pracovat, a přitom mít společný zájem na tom, aby ho odchod přišel draho.
+
+### Jak by vypadala obyčejná půjčka?
+
+Naidu a Yuchtman zjistili, že v průmyslové Británii s poptávkou po práci přibývalo trestních stíhání za porušení pracovní smlouvy. Po zrušení trestních postihů v roce 1875 vzrostly mzdy relativně víc v hrabstvích, kde bylo dříve více stíhání. Citlivěji také reagovaly na poptávku. Pracovník může dobrovolně přijmout menší výdělek za větší jistotu. Trestní postih však umožnil zaměstnavatelům udržet lidi právě ve chvíli, kdy se nabídky jinde zlepšily. ([8](#convict-leasing-ref-8))
+
+Soukromý věřitel by mohl oprávněně požadovat splátky z výdělku v novém zaměstnání. Propojme v Georgii stvrzenky o zaplacení pokuty s mzdovými knihami, pokusy o odchod a zatýkacími rozkazy. Svobodná změna zaměstnavatele při pokračujícím splácení by oslabila vysvětlení dluhovou závislostí. Nové poplatky a zatýkání vyvolané odchodem by je posílily i při poklesu počtu nově uvězněných.
 
 ### Porovnat dvě studie
 
@@ -1615,6 +1899,24 @@ Read the discussion of peonage versus leasing and Table 3 on property offenses, 
 **6.** Christopher Muller and Daniel Schrage (2021). [The Political Economy of Incarceration in the Cotton South, 1910–1925](<https://escholarship.org/content/qt5jb7286v/qt5jb7286v.pdf?download=1>)
 
 Compare the property and homicide estimates in Figure 2 and the discussion of the competing explanations after leasing ended. / Porovnejte odhady pro majetkové delikty a usmrcení na obrázku 2 a rozbor soupeřících vysvětlení po skončení pronájmu.
+
+<a id="convict-leasing-ref-7"></a>
+
+**7.** Susanne Schwarz (2023). [“The Spawn of Slavery”? Race, State Capacity, and the Development of Carceral Institutions in the Postbellum South](<https://doi.org/10.1017/s0898588x22000281>)
+
+Studies in American Political Development 37(2), 2023, pp. 181–182 and conclusion. Georgia’s prison capacity and the politics of leasing. / Studies in American Political Development 37(2), 2023, s. 181–182 a závěr. Kapacita věznic v Georgii a politické pozadí pronájmu vězňů.
+
+<a id="convict-leasing-ref-8"></a>
+
+**8.** Suresh Naidu and Noam Yuchtman (2013). [Coercive Contract Enforcement: Law and the Labor Market in Nineteenth Century Industrial Britain](<https://www.aeaweb.org/articles?id=10.1257/aer.103.1.107>)
+
+American Economic Review 103(1), 2013, pp. 107–144, abstract. British employment contract prosecutions and the 1875 change. / American Economic Review 103(1), 2013, s. 107–144, abstrakt. Britské trestní stíhání za porušení pracovní smlouvy a změna z roku 1875.
+
+<a id="convict-leasing-ref-9"></a>
+
+**9.** Supreme Court of the United States (1914). [United States v. Reynolds, 235 U.S. 133](<https://supreme.justia.com/cases/federal/us/235/133/>)
+
+Pages 139–140 recount the allegations about Ed Rivers. Pages 149–150 distinguish a criminal sentence from compulsory service to a private surety. / Na s. 139–140 jsou tvrzení obžaloby o Edu Riversovi. Na s. 149–150 soud rozlišuje výkon trestu od nucené služby soukromému ručiteli.
 
 [Contents · Obsah](#index)
 
@@ -2306,6 +2608,24 @@ Reinhart and Trebesch find stronger evidence of recovery after outright write-of
 
 A libertarian objection to compulsory rescues cuts both ways. Buying risky sovereign debt gives a lender no automatic claim on outsiders’ taxes. Refusing a rescue still requires a rule for bank shareholders, creditors and depositors under the contracts actually made. To test capture, publish holdings at each decision date, the expected recovery of each group under immediate restructuring and the cost of protecting ordinary payments under both plans. Name the people left carrying the risk in each.
 
+### A wage clause in a rescue loan
+
+A bank selling an old bond at a loss and an official lender deciding whether to release fresh money occupy different positions. Combining them under the word creditor hides the shift in leverage. Even a bank that takes a haircut can benefit from a policy that improves repayment on the rest of its loans. To show coordination between the two creditors, we would still need evidence of what the bank asked the official lender to do. ([2](#greek-bonds-ref-2), [3](#greek-bonds-ref-3))
+
+Section 4.1 of the memorandum published in March 2012 is unusually specific. Before disbursement, the minimum wages set by the national collective agreement were to fall by 22 percent from January levels and by 32 percent for workers under 25. On a hypothetical floor of 100, that leaves 78 and 68. These were wage floors. Someone already earning 130 need not have suffered either percentage cut. ([8](#greek-bonds-ref-8))
+
+### Whose bargaining position improved?
+
+The Marxist objection has a concrete foothold. Financing the state became conditional on changing a wage bargain in private employment. A firm could now offer less to a new hire. The strongest defense is that Greece shared a currency with its trading partners. Lower costs might restore orders and bring the unemployed into formal jobs. Success requires sales and hiring to respond before falling household purchases and harder debt service overwhelm the gains. ([1](#greek-bonds-ref-1), [8](#greek-bonds-ref-8))
+
+Georgiadis and colleagues compare firms with different youth employment shares. Where young workers were more prevalent, their wages fell less and their employment grew less or even declined. Older workers there saw larger wage cuts and stronger employment gains. New hiring accounted for much of the divergence. The bigger legal cut for the young therefore cannot stand in for their actual pay change or their chance of getting hired. ([7](#greek-bonds-ref-7))
+
+### The rejected draft matters
+
+Earlier IMF programmes imposed milder labour conditions on democracies with politically stronger workers. Domestic bargaining can shape what looks like an external command. Recover dated Greek proposals with comparable cash needs, bank support and expected repayment. A rejected alternative protecting wage floors, followed by a documented threat to withhold funds over that clause, would identify leverage more sharply than the signed text alone. ([6](#greek-bonds-ref-6), [8](#greek-bonds-ref-8))
+
+A libertarian can oppose a compulsory wage floor and still challenge a taxpayer-backed lender’s authority to rewrite collective terms. The document establishes a financing condition. Who insisted on it, who benefited overall and who had the right to decide are three further questions.
+
 ### Compare two studies
 
 First reconstruct the Greek bond exchange. Then ask what earlier debt crises tell us about the difference between writing off debt and postponing payments.
@@ -2361,6 +2681,24 @@ Má-li banka vlastní kapitál osm eur a utrpí ztrátu dvanáct eur, potřebuje
 Reinhartová a Trebesch nacházejí ve dvou historických souborech silnější doklady oživení po přímých odpisech než po mírnějších změnách sazeb a splatnosti. Dřívější snížení proto stojí za prověření. Jejich data končí před řeckou výměnou. I spolehlivý odhad celkového oživení by nechal otevřenou otázku, kdo znovu získal práci a kdo platil vyšší daně. ([5](#greek-bonds-ref-5))
 
 Libertariánská námitka proti vynuceným záchranným programům platí oběma směry. Koupě rizikového státního dluhu nedává věřiteli automatický nárok na daně třetích osob. I odmítnutí záchrany vyžaduje pravidla pro akcionáře banky, věřitele a vkladatele podle skutečně uzavřených smluv. Chceme-li prověřit vliv zájmových skupin, zveřejněme držbu dluhopisů ke každému rozhodnému dni, očekávané plnění pro jednotlivé skupiny při okamžité restrukturalizaci a cenu zachování běžného platebního styku v obou plánech. V každém určeme, kdo dál nese riziko.
+
+### Mzdová podmínka záchranného úvěru
+
+Banka prodávající starý dluhopis se ztrátou a veřejná instituce rozhodující o uvolnění dalších peněz jsou v odlišném postavení. Souhrnné označení věřitelé zakrývá přesun vyjednávací síly. I banka přistupující na odpis může získat díky opatření, které zlepší splácení zbytku jejích úvěrů. K prokázání společného postupu obou věřitelů bychom ještě potřebovali doklad, co banka od veřejné instituce žádala. ([2](#greek-bonds-ref-2), [3](#greek-bonds-ref-3))
+
+Oddíl 4.1 memoranda zveřejněného v březnu 2012 je nezvykle konkrétní. Před vyplacením peněz měly minimální mzdy dané celostátní kolektivní smlouvou klesnout oproti lednu o 22 procent a u pracovníků mladších 25 let o 32 procent. Z pomyslného minima 100 tak zbývá 78 a 68. Šlo o dolní hranice mezd. Kdo už vydělával 130, nemusel pocítit ani jedno z těchto procentních snížení. ([8](#greek-bonds-ref-8))
+
+### Čí vyjednávací postavení se zlepšilo?
+
+Marxistická námitka má konkrétní oporu. Financování státu bylo podmíněno změnou mzdové dohody v soukromém sektoru. Firma teď mohla nováčkovi nabídnout méně. Nejsilnější obhajoba připomíná, že Řecko sdílelo měnu s obchodními partnery. Nižší náklady mohly obnovit zakázky a přivést nezaměstnané do legální práce. Úspěch vyžaduje, aby tržby a nábor vzrostly dříve, než přínos převáží slabší nákupy domácností a obtížnější splácení dluhů. ([1](#greek-bonds-ref-1), [8](#greek-bonds-ref-8))
+
+Georgiadis a kolegové porovnávají firmy podle podílu mladých pracovníků. Kde jich bylo více, jejich mzdy klesly méně a zaměstnanost rostla pomaleji, nebo dokonce klesala. Starší pracovníci tam zaznamenali větší snížení mezd a rychlejší růst zaměstnanosti. Velkou část rozdílu vysvětloval nový nábor. Z hlubšího zákonného snížení minima pro mladé tedy nevyčteme skutečnou změnu výdělku ani šanci získat práci. ([7](#greek-bonds-ref-7))
+
+### Záleží na odmítnutém návrhu
+
+Dřívější programy MMF ukládaly demokraciím s politicky silnějšími pracovníky mírnější podmínky na trhu práce. Domácí vyjednávání může utvářet zdánlivý vnější diktát. Hledejme datované řecké návrhy se srovnatelnou potřebou hotovosti, podporou bank a očekávanými splátkami. Odmítnutá alternativa zachovávající mzdová minima a doložená hrozba zadržení peněz právě kvůli této podmínce by vyjednávací moc ukázaly přesněji než samotný podpis. ([6](#greek-bonds-ref-6), [8](#greek-bonds-ref-8))
+
+Libertarián může odmítat povinnou minimální mzdu a přesto zpochybnit oprávnění věřitele jištěného daňovými poplatníky měnit podmínky kolektivní smlouvy. Dokument dokládá podmínku financování. Kdo na ní trval, kdo v souhrnu získal a kdo měl právo rozhodovat, jsou tři další otázky.
 
 ### Porovnat dvě studie
 
@@ -2419,5 +2757,23 @@ Use page 10 for the exchange terms, the discussion of holdouts for repayments an
 **5.** Carmen M. Reinhart and Christoph Trebesch (2016). [Sovereign Debt Relief and Its Aftermath](<https://ideas.repec.org/a/bla/jeurec/v14y2016i1p215-251.html>)
 
 Read the abstract for two historical samples and the comparison between outright write-offs and changing future payment terms. / Abstrakt uvádí dva historické soubory a srovnání přímých odpisů dluhu se změnou podmínek budoucích splátek.
+
+<a id="greek-bonds-ref-6"></a>
+
+**6.** Teri L. Caraway, Stephanie J. Rickard and Mark S. Anner (2012). [International Negotiations and Domestic Politics: The Case of IMF Labor Market Conditionality](<https://doi.org/10.1017/S0020818311000348>)
+
+The authors code labour provisions in IMF programmes and examine how the political strength of organised workers relates to the conditions democracies negotiate. / Autoři třídí ustanovení programů MMF o trhu práce a zkoumají, jak politická síla organizovaných pracovníků souvisí s podmínkami, které demokracie vyjednají.
+
+<a id="greek-bonds-ref-7"></a>
+
+**7.** Andreas Georgiadis, Ioannis Kaplanis and Vassilis Monastiriotis (2020). [Minimum wages and firm employment: Evidence from a minimum wage reduction in Greece](<https://ideas.repec.org/a/eee/ecolet/v193y2020ics0165176520301750.html>)
+
+The journal abstract compares changes in hiring and wages in firms with different shares of young employees after the Greek minimum wage cut. / Abstrakt článku porovnává změny náboru a mezd po řeckém snížení minimální mzdy ve firmách s různým zastoupením mladých zaměstnanců.
+
+<a id="greek-bonds-ref-8"></a>
+
+**8.** European Commission (2012). [The Second Economic Adjustment Programme for Greece](<https://ec.europa.eu/economy_finance/publications/occasional_paper/2012/pdf/ocp94_en.pdf>)
+
+Read the memorandum on specific economic policy conditionality, section 4.1 on page 147. It lists the wage measures required before disbursement. / V memorandu o konkrétních hospodářskopolitických podmínkách viz oddíl 4.1 na straně 147. Vyjmenovává mzdová opatření požadovaná před uvolněním peněz.
 
 [Contents · Obsah](#index)

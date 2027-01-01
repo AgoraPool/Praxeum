@@ -43,6 +43,16 @@ sources:
     year: "2020"
     url: https://pmc.ncbi.nlm.nih.gov/articles/PMC7186836/
     note: Economic History Review 73(2), 455–485. Open text, especially sections IV–VI on mortality in childhood and scarlet fever.
+  - author: "Stephan Heblich, Stephen J. Redding and Daniel M. Sturm"
+    title: "The Making of the Modern Metropolis: Evidence from London"
+    year: "2020"
+    url: https://ideas.repec.org/a/oup/qjecon/v135y2020i4p2059-2133..html
+    note: "The Quarterly Journal of Economics 135(4), 2059–2133. Abstract on local data for London and a model without the railway network."
+  - author: "Christian A. L. Hilber and Wouter Vermeulen"
+    title: "The Impact of Supply Constraints on House Prices in England"
+    year: "2016"
+    url: https://ideas.repec.org/a/wly/econjl/v126y2016i591p358-405.html
+    note: "The Economic Journal 126(591), 358–405. Abstract on planning constraints, land scarcity and local earnings."
 ---
 
 Real wages broadly kept pace with productivity after the mid-nineteenth century in an influential reconstruction. Earlier gains in family purchasing power were slow and uneven. Scholars disagree on how much of that delay reflected a shift of income toward capital.
@@ -74,3 +84,21 @@ Romola Davenport compared mortality across cities and selected rural populations
 ## Who could wait for the return?
 
 In Allen’s model profits financed investment that eventually raised wages. An anarcho-capitalist defending accumulation still owes an answer to the worker who bore the early costs. Could she change employers, claim damages for pollution or organize with neighbors to obtain sanitation without the owner’s approval? Compare otherwise similar towns with different access to those remedies and follow hourly purchasing power, childhood survival and rents. Later prosperity supports the value of productive investment. It cannot retroactively compensate a family that lacked recourse. [2]
+
+## A raise that comes due on rent day
+
+A spinner earns twelve shillings a week and pays three for a room. A new mill opens. Her pay rises to fourteen, her rent to five. Nine shillings remain. If the room, hours and other prices are unchanged, the whole raise has passed to the owner. If she takes in a lodger to make the rent, her cash position improves at the price of privacy. A rent index per person might even suggest that housing has become cheaper.
+
+The class argument can survive a competitive market in rooms. With a fixed number within walking distance, workers can bid away their own gains trying to live near the mill. A landlord need never conspire with the owner of the mill. The timing matters. Even a town that builds enough houses after fifteen years can transfer a large share of one generation’s pay to the original owners.
+
+## What changed when workers could commute?
+
+Stephan Heblich, Stephen Redding and Daniel Sturm assembled local data on London from 1801 to 1921. Steam railways allowed homes and jobs to spread apart on a large scale. In their model, removing the network reduced the value of London’s land and buildings by as much as 53.3%. That is a simulation of a city reorganizing around different travel costs. It includes a change in population. It gives no percentage for the rent increase on a particular room. [8]
+
+A faster train can free a worker from the mill landlord and raise what another landlord earns near the station. She gains if the new rent plus fares and the cost of her time leave her better off. Owners can gain at the same time. The historical question is how much each retained.
+
+## A shortage of sites or permission?
+
+Christian Hilber and Wouter Vermeulen studied 353 English planning authorities from 1974 to 2008. Using variation from a policy reform, voting and historical density, they found that house prices responded more strongly to local earnings under tighter regulatory constraints. Scarce buildable land mattered mainly in highly urbanized areas. Political preferences could also reflect demand for attractive neighborhoods. These are modern sale prices, a considerable distance from Manchester rents in 1845. [9]
+
+A libertarian defense of open building should compare towns with similar hiring booms. Match rooms by size, sanitation and distance. Recover construction bills and map both legal restrictions and private covenants. Did rents jump where owners could block entry even on cheap, accessible land? Follow families forced out as well as those who stayed. If opening sites only enriches a new set of owners while workers still crowd together, the proposed remedy has missed its target.

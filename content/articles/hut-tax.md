@@ -28,6 +28,16 @@ sources:
     year: "1979"
     url: https://www.cambridge.org/core/services/aop-cambridge-core/content/view/0CDD1A5175A8455539DE02093930B0B7/S0021853700017503a.pdf/div-class-title-coping-with-the-contradictions-the-development-of-the-colonial-state-in-kenya-1895-1914-div.pdf
     note: "Journal of African History 20(4), pp. 497 and 501–502. See the revenue figures, Governor Belfield’s words and evidence from the Labour Commission."
+  - author: "Christopher L. Gilbert, Luc Christiaensen and Jonathan Kaminski"
+    title: "Food price seasonality in Africa: Measurement and extent"
+    year: "2017"
+    url: https://ideas.repec.org/a/eee/jfpoli/v67y2017icp119-132.html
+    note: "Food Policy 67, 2017, pp. 119–132, abstract. Comparing estimates of seasonal price gaps."
+  - author: "Betelhem M. Negede, Hugo De Groote, Bart Minten and Maarten Voors"
+    title: "Does access to improved grain storage technology increase farmers' welfare? Experimental evidence from maize farming in Ethiopia"
+    year: "2024"
+    url: https://ideas.repec.org/a/bla/jageco/v75y2024i1p137-152.html
+    note: "Journal of Agricultural Economics 75(1), 2024, pp. 137–152, abstract. A randomized test of improved maize storage."
 ---
 
 Yes, in some places officials even pointed taxpayers toward particular employers. A compulsory cash payment could make an unwanted job the best remaining option. People with land, livestock or access to buyers often had other ways to pay. The difference matters if we want to know whose labor the tax made available and at what cost.
@@ -57,3 +67,21 @@ In Njombe district the authorities recorded another response. In 1935 people fac
 A libertarian can condemn the levy and still defend a worker’s right to take the best offer available. Closing the farm could leave the family with the debt and no earnings. A harder test for an anarcho-capitalist is whether a private court would hear a community’s claim to land seized for that farm and enforce it against a paying client.
 
 Look for a tax reduction that left crop prices and recruitment rules unchanged. If wage work fell mainly among households just short of cash, the pressure mechanism would gain support. If households kept taking the jobs after the bill disappeared and viable alternatives returned, the case that taxation sustained those particular jobs would weaken.
+
+## A farmer can pay without taking a job
+
+Suppose the ten shillings fall due today and maize sells for one shilling a basket. Ten baskets cover the bill. A month later, the same maize might sell for one and a quarter. With another month to pay, eight baskets would suffice. The difference is two baskets of food in a family’s store. An official could report collecting the same sum in either month. The estate payroll could stay exactly the same.
+
+The merchant who buys ten baskets now and sells later collects a gross difference of two and a half shillings. Storing grain ties up cash. Insects, transport and a price fall can wipe out the gain. The sharper socialist charge concerns the merchant who knows an entire village must sell on Tuesday and can afford to wait until Wednesday to make a decent offer.
+
+## How big a discount needs explaining?
+
+Gilbert, Christiaensen and Kaminski examine thirteen foods in 193 markets across seven African countries. Their estimated seasonal price gap averages 33% for maize and 16.5% for rice. Standard ways of picking the expensive and cheap months can exaggerate the spread because a random high or low also helps determine which month gets picked. Smoother estimates reduce that problem. These modern figures tell us why timing deserves attention. They give no estimate of the colonial tax effect. [5]
+
+Could better storage let households wait? Negede and colleagues randomized access to airtight grain bags in western Ethiopia. Maize prices before the new harvest were 36% higher than just after harvest. Farmers with access stored maize meant for sale about two weeks longer, with no detectable improvement in the welfare measures. Many households already had other pest controls. A better bag would also leave the family in our example ten shillings short on Tuesday. [6]
+
+## Move the deadline, leave the harvest alone
+
+Look for a district where administrative rescheduling moved collection and a neighboring district that kept its date. Compare the price paid at farms with same-day wholesale prices after freight and quality adjustments. If the local discount follows the tax collector while the crop calendar stays put, the deadline explanation gains ground. A discount that follows harvest across both districts would favor a seasonal glut.
+
+A libertarian could defend payment for storage while demanding freedom to pool grain and borrow against warehouse receipts. Check who controlled the warehouse, whose receipts lenders accepted and what interest cost. If the same buyers controlled credit and storage, legal permission to wait might have been worth very little.

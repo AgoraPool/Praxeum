@@ -38,6 +38,16 @@ sources:
     year: "2016"
     url: "https://pure.manchester.ac.uk/ws/files/25976103/POST-PEER-REVIEW-NON-PUBLISHERS.PDF"
     note: "Manuscript pp. 21–22, especially notes 75–76, compare sentences and convictions. The discussion around note 88 gives a contemporary complaint about proportionality."
+  - author: "Catherine Leviten-Reid and Brett Fairbairn"
+    title: "Multi-stakeholder Governance in Cooperative Organizations: Toward a New Framework for Research?"
+    year: "2011"
+    url: "https://library.uniteddiversity.coop/Cooperatives/Multi-Stakeholder_Co-ops/Multi-stakeholder_Governance_in_Cooperative_Organizations.pdf"
+    note: "Canadian Journal of Nonprofit and Social Economy Research 2(2), pp. 25–36. Compare p. 27 on representation with pp. 30–31 on Québec surveys and cases."
+  - author: "Saioa Arando, Monica Gago, Derek C. Jones and Takao Kato"
+    title: "Efficiency in Employee-Owned Enterprises: An Econometric Case Study of Mondragon"
+    year: "2015"
+    url: "https://ideas.repec.org/a/sae/ilrrev/v68y2015i2p398-425.html"
+    note: "ILR Review 68(2), pp. 398–425. RePEc abstract under the main title, monthly changes in Eroski stores and individual job satisfaction."
 ---
 
 The Soviet economy is a case of state ownership and administrative planning. If socialism requires workers themselves to control production, nationalization alone cannot qualify it. That distinction saves a proposed alternative from a bad comparison. It still leaves its advocates responsible for explaining how workers would keep control after power changes hands.
@@ -67,3 +77,21 @@ The distinction between property categories had teeth. Gorlizki reports that aft
 Ask the proposed alternative to allocate one scarce machine between rival factories. If a single board still makes the decision on reports from interested managers, the Soviet literature on reporting incentives and administrative limits remains relevant. Electing that board changes accountability. It does not by itself reveal the value of the forgone project. [5]
 
 If independent cooperatives instead bid for equipment, can fail and may set up competing funds, test those arrangements directly. Soviet experience bears on a transition that concentrates control in the hope of handing it back. It cannot disprove every association of workers. An anarcho-capitalist who defends freedom of association should welcome the freedom to attempt one.
+
+## Two majorities claim the same machine
+
+Imagine an elected council at a bicycle works voting to keep a press to protect forty jobs. Workers at a second enterprise want the press to make replacement parts for pumps. Hundreds of households waiting for repairs have no vote in either workplace. All three groups could consist entirely of workers. Calling the decision democratic at the bicycle works leaves the other two groups asking where their democracy went.
+
+A socialist federation could reserve seats for users. Suppose each workplace and the households elect one delegate. Two votes award the press for six months. An independent panel can order a new vote if a delegate hid a conflict of interest. The losing side can lease equipment elsewhere from its own savings. These hypothetical rules give users standing and specify where the federation’s authority ends. They also let two groups repeatedly outvote the same third.
+
+## Does a mixed board always deadlock?
+
+Leviten-Reid and Fairbairn review four Québec cooperatives bringing different kinds of members into management. Three boards reported little conflict across groups. At general meetings in two organizations, worker members participated disproportionately. A consumer saves a little on an occasional purchase. An employee may have a livelihood at stake at every meeting. Equal rights on paper can coexist with unequal reasons to show up. The review provides a counterexample to inevitable paralysis, with little evidence about how often an absent group lost out. [7]
+
+For an economic comparison, Arando and colleagues examined monthly changes in stores belonging to Eroski, part of Mondragón. Cooperative hypermarkets grew sales faster than counterparts with more limited employee ownership and voice. Across supermarkets overall they found no significant performance difference among the three ownership forms. Cooperative workers also reported lower job satisfaction than workers in the intermediate model. Training, rewards and expectations can all change with ownership. Neither sales growth nor employee satisfaction directly measures gains for shoppers. [8]
+
+## Give the losing side a way to act
+
+A market rent for the press would tell both councils what an outside user would pay. A repair fund financed by poor households might bid very little despite the urgency of restoring water. An Austrian defense of prices has to confront that distribution of buying power. An elected board has to explain what prevents both factories from exaggerating the cost of waiting.
+
+Publish the rejected lease offers, repair delays and cost of substitutes. Let users pool funds outside the federation and compare the results. If a board repeatedly blocks better alternatives by denying access to finance, recall at one factory offers little protection. If users can replace the board and take their savings elsewhere, the Soviet ministry is a poor stand-in for that experiment.
