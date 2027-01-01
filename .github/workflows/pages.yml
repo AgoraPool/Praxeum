@@ -109,10 +109,13 @@ jobs:
           tar -xf "$RUNNER_TEMP/published/artifact.tar" -C dist/site
           node scripts/prepare-pages.mjs
           git add -- index.html assets/
-          if git diff --cached --quiet; then exit 0; fi
+          if git diff --cached --quiet && [[ -f revision.txt ]]; then exit 0; fi
+          # The branch publisher can serve this copy after the artifact deploy.
+          cp dist/site/revision.txt revision.txt
+          git add -- revision.txt
           if [[ "$(git ls-remote origin refs/heads/main | cut -f1)" != "$GITHUB_SHA" ]]; then exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "Update Pages assets for ${GITHUB_SHA:0:7}"
-          # The built-in GITHUB_TOKEN does not start another push workflow.
+          # The built-in GITHUB_TOKEN does not recursively run Publish Praxeum.
           git push origin HEAD:main

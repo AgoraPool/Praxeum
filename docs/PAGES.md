@@ -16,7 +16,7 @@ The [Publish Praxeum workflow](../.github/workflows/pages.yml) runs on every pus
 
 The workflow supports **Settings → Pages → Build and deployment → Source → GitHub Actions**. With this setting, only the workflow publishes the site.
 
-If Pages is configured to serve the root of `main`, GitHub also runs a branch publisher on each push. The workflow waits for that publisher before deploying. It then uses GitHub's built-in token to commit changed copies of `index.html` and `assets/` to `main`. This keeps the previous working build available while the next edit is checked. These bot commits do not trigger another workflow run. Keep `.nojekyll` in the root in this mode. Switching the source to **GitHub Actions** automatically disables this extra step.
+If Pages is configured to serve the root of `main`, GitHub also runs a branch publisher on each push. The workflow waits for that publisher before deploying. When the site changes, the workflow uses GitHub's built-in token to commit `index.html`, `assets/` and `revision.txt` to `main`. This keeps the previous working build available while the next edit is checked. GitHub may publish this branch copy again. The bot commit does not restart **Publish Praxeum**. Keep `.nojekyll` in the root in this mode. Switching the source to **GitHub Actions** automatically disables this extra step.
 
 ## Other static hosting
 
