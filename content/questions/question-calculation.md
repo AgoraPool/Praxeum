@@ -21,18 +21,19 @@ readings:
   - calculation-debate
 simulator: ecp
 proof: Calculation.indistinguishable_reports
+sourceNumbers: [1, 2, 3]
 ---
 
-Yes, for some tasks. Mises’s challenge is how a single owner of all productive assets would discover the [[opportunity-cost|cost of passing up rival investments]] once independent buyers can no longer bid for those assets.
+Engineers can plan production without market prices when the goal, techniques and available resources are specified. Mises asks how a single owner of productive assets would discover the [[opportunity-cost|value of the best alternative forgone]] when deciding among competing investments.
 
 ## Objection
 
-Give a planning board the steel inventory, the capacity of every plant and a list of needed repairs. Engineers can draw up a feasible plan.
+A planning authority could calculate the value of relaxing each resource constraint, revise targets in response to shortages and use consumer purchases to correct forecasts. Cottrell and Cockshott explicitly allow prices for consumer goods in their proposal.
 
 ## Reply
 
-In the steel example, identical physical reports fit two situations. Rail should get two lots in one and six in the other. Any fixed choice based on that report alone loses at least $8 of bid value in one situation.
+In the steel model two situations produce identical physical reports but call for different allocations. Any fixed choice using those reports alone sacrifices at least $8 of bid value in one situation. A planner who observes demand has additional information. The debate then concerns how quickly institutions elicit new proposals, expose overstated benefits and move resources away from mistakes.
 
 ## Limit
 
-The proof covers that information gap. A board that learns which repairs matter most can escape it.
+The proof is conditional on the specified information and objective. It leaves open both the performance of adaptive planning and whether willingness to pay is an adequate measure of social priorities.

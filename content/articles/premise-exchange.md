@@ -1,41 +1,50 @@
 ---
-title: Voluntary trade can coordinate strangers.
+title: Exchange can coordinate decisions among strangers.
 topic: Economics
 level: Beginner
 kind: Argument
-summary: How can a driver find out where a tanker is worth sending?
-tags: [Prices, Trade, Local knowledge, F. A. Hayek, Water conservation]
-notes: [knowledge, externalities, calculation]
-challenges:
-  challenge-th-bargain: "Both sides could gain and still fail to agree on a price."
-  question-knowledge: "A dispatcher with live data could find the same tanker."
-  question-monopoly: "The only driver who can get through can dictate the terms."
-  question-externalities: "The deal leaves out benefits to neighbors who never pay."
-  question-fraud: "Both signed, but the seller concealed a defect."
-related: [calculation, growth-and-scarcity, public-goods]
+summary: How can buyers and suppliers adjust to one another when each knows only a small part of the market?
+tags:
+  - Prices
+  - Trade
+  - Local knowledge
+  - F. A. Hayek
+  - Market power
+related:
+  - calculation
+  - growth-and-scarcity
+  - public-goods
 sources:
   - author: F. A. Hayek
-    title: "The Use of Knowledge in Society"
+    title: The Use of Knowledge in Society
     year: "1945"
     url: https://www.econlib.org/library/Essays/hykKnw.html
     note: Section V uses a change in the supply or demand for tin to show how a price conveys information.
-  - author: Paul J. Ferraro and Michael K. Price
-    title: "Using Nonpecuniary Strategies to Influence Behavior: Evidence from a Large-Scale Field Experiment"
-    year: "2013"
-    url: https://ideas.repec.org/a/tpr/restat/v95y2013i1p64-73.html
-    note: Review of Economics and Statistics 95(1), pp. 64–73. The abstract reports effects of messages sent to more than 100,000 households.
+  - author: Nathan H. Miller and Matthew C. Weinberg
+    title: Understanding the Price Effects of the MillerCoors Joint Venture
+    year: "2017"
+    url: https://www.nathanhmiller.org/mwbeer.pdf
+    note: Econometrica 85. Table X, columns i, iii and v, and accompanying discussion of coordination and cost savings in 2011.
+notes:
+  - knowledge
+  - externalities
+  - calculation
+challenges:
+  challenge-th-bargain: The parties may have room to agree on a price and still walk away.
+  challenge-th-reports: A central system could ask people to rank alternatives directly.
+  question-monopoly: A dominant supplier can exploit the lack of alternatives.
+  question-externalities: Some benefits go to people who never pay.
+  question-fraud: Agreement can depend on a seller concealing a defect.
 ---
 
-A driver returning with an empty tanker sees an offer of €180 to deliver water to the village. The extra trip would cost her €120, including her time. She accepts. The villagers had no idea which truck was passing. The driver never needed to know which pump had failed. [1]
+Buyers usually know more about the uses they have for a product than its suppliers do. Suppliers often know more about the cost of making it. When a buyer accepts an offer, each side expects to gain relative to the available alternatives. They can agree without sharing all the information behind their decisions.
 
-## Could a dispatcher do the same?
+## How a price carries information
 
-Yes. A regional water service could track trucks, check the urgency of each request and send the closest one. It might serve a poor village first even if a rich village offered more.
+Hayek used the example of tin. A new industrial use or the loss of a source of supply can push up the price. Manufacturers who see the increase have a reason to economize or seek substitutes even if they never learn what happened. Their responses in turn affect demand for other materials. Expectations about how long the change will last matter particularly for investments that take years to recover. [1]
 
-## What the offer does
+## Why the cause still matters
 
-At €180 the driver expects to gain €60 over the cost of the trip. She knows about an empty return trip. Her willingness to take the job brings that information into the decision. Hayek’s point is especially useful when circumstances change faster than a central list can be updated. A dispatcher can use bids too. [1]
+A price increase can also reflect weaker competition. Studying the MillerCoors joint venture, Miller and Weinberg estimated that in 2011 prices for the beer brands they examined were 6 to 8 percent higher than under their model of independent price setting after the merger. The comparison allows for production savings. How much of the difference to attribute to coordination depends on their estimates of demand and costs. [2]
 
-## What the offer misses
-
-The offer leaves out families who cannot pay and any damage from drawing the water elsewhere. Other tools can work alongside prices. In a field experiment, comparing households’ water use with that of their neighbors encouraged conservation, although the effect weakened over time. [2]
+Customers may respond to either increase by buying less. The case for treating that response as socially beneficial depends on the underlying cause, the alternatives buyers have and the effects on others.

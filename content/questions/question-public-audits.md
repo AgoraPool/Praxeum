@@ -1,9 +1,9 @@
 ---
-title: Can a bureaucracy police itself?
-prompt: Without a profit test, public oversight must be useless.
+title: "Can public agencies detect misuse of public money?"
+prompt: "If officials supervise one another, why would they expose a colleague’s mistakes or misconduct?"
 next:
-  service-quality: What escapes a written contract?
-  math-models: What can a field experiment establish?
+  service-quality: "Which aspects of quality are hardest to specify in a contract?"
+  math-models: "What can a field experiment tell us about the effects of an audit?"
 order: 99
 topic: Economics
 level: Intermediate
@@ -21,20 +21,20 @@ sourceNumbers:
 group: Public institutions
 ---
 
-A bureau can verify a specified task even when it lacks a market test for the choice of task.
+An audit can check whether the work paid for was done. Deciding whether that work was worth commissioning requires a separate comparison with [[opportunity-cost|other uses of the same resources]].
 
 ## Objection
 
-The auditor answers to the same hierarchy. Residents who see theft have little reason to bear the cost of challenging officials.
+Investigators may answer to the same officials who approved a project. Residents who suspect fraud bear the personal costs of reporting it, while any recovered funds are shared across the community.
 
 ## Reply
 
-Engineers can sample materials and compare them with claims for payment. Random assignment of higher audit probabilities reduced measured discrepancies in Indonesian road projects. That rebuts a universal claim, while leaving [[opportunity-cost|the choice of road]] open.
+Benjamin Olken studied road construction in Indonesia. Randomly selected communities were told their projects were much more likely to face a government audit. Independent engineers estimated the cost of the work from materials and labour. In the selected communities the gap between reported spending and those estimates was smaller on average.
 
 ## Limit
 
-A discrepancy need not be theft. Auditors can be captured, and effort can shift to unmeasured margins.
+Some discrepancies can arise from measurement error. Officials may also shift questionable spending to categories that escape inspection, so the measured improvement need not equal the total saving.
 
 ## Test
 
-Compare project quality and total costs including inspections. Look for unexplained changes in procurement outside the audited category.
+Compare the cost of inspections with changes in construction quality and spending across all categories. Check whether residents can report defects safely and whether an independent body follows up.

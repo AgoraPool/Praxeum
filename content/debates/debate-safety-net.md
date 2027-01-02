@@ -1,6 +1,6 @@
 ---
 title: Can a donor silence a striker?
-section: When the donor owns the mill
+section: When employers fund relief
 impact: 1
 evidence: 2
 study:

@@ -18,21 +18,23 @@ tags:
   - Private security
   - Coercion
 readings:
-  - ancap
   - public-goods
+  - challenge-pr-scale
+  - ancap
   - courts
+sourceNumbers: [1, 3]
 ---
 
-Port operators, insurers and resident associations could pool funds for coastal defense. Insurers covering thousands of buildings have a reason to prevent losses even when protection also reaches people who paid nothing.
+Territorial defence protects people beyond those paying for it. Insurers, ports and large employers may finance some precautions when the reduction in expected losses to their own assets exceeds their share of the cost.
 
 ## Objection
 
-An invasion threatens everyone at once. Insurers might fail together, residents can [[public-goods|wait for others to pay]], and a powerful armed contractor could eventually demand tribute.
+An invasion threatens many policyholders at once, so insurers may be unable to pay. Residents can [[public-goods|benefit without contributing]], and an armed contractor strong enough to repel an attack may also be able to impose its own rule.
 
 ## Reply
 
-Suppose a harbor insurer expects a warning network to reduce annual claims by $2 million. It could fund the entire $1 million system and still expect to save money. Several ports could share equipment while retaining separate oversight and control over renewals.
+Associations could share surveillance, arrange reserves and agree in advance on the scope of joint command. Their incentive to cooperate is strongest where a few participants have large identifiable stakes. As the number of beneficiaries grows, the political case for compulsory finance becomes stronger if voluntary agreements leave important gaps and a public institution can credibly fill them.
 
 ## Limit
 
-That explains a possible warning network. It offers little assurance that enough resources will be mobilized against an army or that an armed provider will accept dismissal.
+Coordination of an early warning system supplies little evidence about sustained mobilisation against an invading army. Both proposals require an account of finance under extreme losses and a means of ending emergency powers.

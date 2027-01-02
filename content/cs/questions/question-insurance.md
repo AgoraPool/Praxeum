@@ -2,8 +2,8 @@
 title: Kdo zůstane pojištěný, když zdraví lidé odejdou?
 prompt: Co když už jsem nemocný a žádná pojišťovna mě nechce pojistit?
 next:
-  charity: Zaplatili by dárci rozdíl?
-  inequality: Jak moc záleží na rozdělení zdrojů?
+  charity: "Pokryly by dobrovolné příspěvky náklady na péči, kterou pojištění nehradí?"
+  inequality: "Jak záleží dostupnost péče na rozdělení majetku?"
   deposit-insurance: Odměňuje pojištění vkladů banky za nezodpovědné chování?
   fire-service: Kdo uhasí požár, když zapomenu zaplatit?
 ---

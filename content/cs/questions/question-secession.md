@@ -2,8 +2,8 @@
 title: Kdo se smí odtrhnout od území, které právě získalo nezávislost?
 prompt: Naše město odhlasovalo odtržení. Může si naše čtvrť odhlasovat, že zůstane?
 next:
-  immigration: Může odtržený obvod zakázat vstup lidem, které pozvu na návštěvu?
-  conscription: Musím sloužit v armádě, i když jsem hlasoval pro vystoupení z ní?
+  immigration: "Může odtržená oblast zakázat vstup lidem, které pozvu na návštěvu?"
+  conscription: "Musím sloužit v armádě státu, i když jsem hlasoval pro odtržení své obce?"
 ---
 
 Právo odtrhnout se od státu přiznává Rothbard i jednotlivým čtvrtím a nakonec každému člověku. Na podobný problém upozorňuje Urza v souvislosti s revolucí. Kdo lidem zakáže znovu si ustavit vládu, sám se tím ujímá vládní moci.

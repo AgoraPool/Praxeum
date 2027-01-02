@@ -1,10 +1,10 @@
 ---
-title: Mírové nasazení a násilí proti civilistům
-locator: Mírové udržování OSN a civilní ochrana v občanské válce. American Journal of Political Science 57(4), s. (Spojené státy americké) 875–891. Abstrakt časopisu RePEc popisuje personální a civilní násilí.
+title: "Mírové mise a ochrana civilistů"
+locator: "American Journal of Political Science 57 (2013), tab. 1, modely 1, 4 a 5, a grafy 4–5."
 ---
 
-Autoři porovnávali měsíční údaje o zaměstnancích mise OSN s násilím proti civilistům v afrických konfliktech v letech 1991–2008. Více vojenských a policejních pracovníků bylo spojeno s menším počtem civilistů, kteří byli terčem násilí.
+V afrických občanských válkách v letech 1991 až 2008 souviselo nasazení většího počtu vojáků a policistů OSN s nižším počtem civilistů úmyslně zabitých bojujícími stranami. U pozorovatelů byla souvislost odlišná.
 
 ## Omezení
 
-Mise reagují na místní podmínky. Sdružení nemůže urovnat účinek každého nasazení nebo ospravedlnit účast v určité válce.
+Místní podmínky ovlivňují nasazení jednotek i rozsah násilí. Výsledky neurčují účinek každé jednotlivé mise ani neospravedlňují vstup do války na straně některého z účastníků.

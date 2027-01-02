@@ -3,7 +3,7 @@ title: Jak Cospaia financovala veřejné služby?
 next:
   roads: Jak by se dala dobrovolně financovat dálnice?
   public-goods: Co s lidmi, kteří nikdy nezaplatí?
-  iceland: Existuje větší historický příklad?
+  iceland: "Existuje podobný historický příklad většího společenství?"
 ---
 
 Malá pohraniční obec Cospaia nabízí konkrétní odpověď na jednu dílčí otázku. Lidé se někdy složí na společnou službu i bez místního výběrčího daní. Příkladem je způsob, jakým vesnice platila lékaře.

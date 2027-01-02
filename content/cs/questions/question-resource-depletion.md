@@ -2,8 +2,8 @@
 title: Může růst cen zabránit vyčerpání zdrojů?
 prompt: K čemu je nám cenový signál, když škodu odhalíme příliš pozdě?
 next:
-  water: Mohla by cena sucha způsobit žízni chudým domácnostem?
-  pollution: Mohou vlastnická práva dosáhnout škody daleko po proudu?
+  water: "Mohla by cena vody za sucha vzrůst natolik, že by si ji chudé domácnosti nemohly dovolit?"
+  pollution: "Jak mohou vlastnická práva chránit lidi, kterým znečištění způsobí škodu daleko po proudu řeky?"
 ---
 
 Prostým vydělením známých zásob dnešní roční spotřebou přehlížíme hledání nových ložisek i možnosti náhrady suroviny. Vlastník, který může prodat budoucí úrodu, má důvod ji chránit. Tyto mechanismy fungují nejlépe, když náklady na vyčerpání zdroje nesou sami vlastníci.

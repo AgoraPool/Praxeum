@@ -1,24 +1,24 @@
 ---
 title: Proč by si zisk měli nechat vlastníci?
 next:
-  recession: Proč by mnoho firem selhalo najednou?
-  exploitation: Jsem stále zneužíván, pokud firma riskuje?
-  opportunity-cost: Jak mám říct, zda zisk pokrývá to, čeho jsem se vzdal?
-  inequality: Co kdybych zdědila pekárnu?
+  recession: "Proč by mělo tolik firem zkrachovat současně?"
+  exploitation: "Může mě firma vykořisťovat, i když sama nese podnikatelské riziko?"
+  opportunity-cost: "Jak poznám, zda mi zisk vynahradí ušlou příležitost?"
+  inequality: "Co když jsem podnik získal dědictvím?"
   time-preference: Stačí k vysvětlení úroku samotné čekání?
   speculation: Prohlubují spekulanti nedostatek zboží?
 ---
 
-Při dohodě o pevné mzdě připadne to, co zbude po zaplacení všech účtů, tomu, kdo předem poskytl peníze a komu patří výrobek. [[workers|Zaměstnanci]] si tak mohou zvolit předvídatelný příjem a riziko špatného prodeje přenechat někomu jinému.
+Při pevně sjednané mzdě zaměstnavateli obvykle připadne část tržeb, která zbude po splnění smluvních závazků. Pokud tržby nestačí, nese ztrátu. Toto rozdělení finančních nároků samo o sobě nevysvětluje, proč jsou sjednané podmínky spravedlivé.
 
 ## Námitka
 
-Riziko nesou i pracovníci. Neúspěšná továrna je stojí pracovní místa, úspory vázané v místním domě a roky strávené učením, které potřebuje jen málo jiných firem.
+Při úpadku podniku mohou zaměstnanci přijít o práci, příjem i hodnotu úzce zaměřené kvalifikace. Investor s podíly v mnoha firmách může být osobně vystaven menšímu riziku než zaměstnanec odkázaný na jediného zaměstnavatele.
 
 ## Odpověď
 
-Pekař zaplatí $900 za práci a materiály před prodejem svatebního dortu. Prodej $ 1,100 ponechává $ 200 před financováním a režií. Zrušení a další prodej $ 400 zanechávají ztrátu $ 500. Dekoratér si nechá dohodnutý poplatek tak jako tak, za předpokladu, že pekař zaplatí.
+Pevný nárok a nárok na zbytek tržeb reagují na změnu prodejů různě. Zaměstnanci mohou dostat smluvenou mzdu, i když akcionářům nic nezbude, pokud je podnik nadále schopen platit. [[workers|Zaměstnanecké vlastnictví]] může spojit mzdu, hlasovací práva a podíl na přebytku. Volba mezi těmito uspořádáními závisí mimo jiné na přístupu k financování a na schopnosti nést ztráty soustředěné do jediného podniku.
 
 ## Meze argumentu
 
-Nesení ztráty vysvětluje jednu funkci vlastnictví. Nemůže prokázat, že původní název byl spravedlivý nebo každé rozdělení výnosů spravedlivé.
+Účetní zisk může zahrnovat výnos z kapitálu, odměnu za řízení podniku i příjmy z tržní síly. Samotný odkaz na nejistotu neospravedlní každou složku ani nevysvětlí, jak mzdu ovlivnila vyjednávací síla stran.

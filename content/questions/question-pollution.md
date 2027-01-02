@@ -12,6 +12,7 @@ tags:
   - Liability
   - Injunctions
   - Externalities
+sourceNumbers: [1, 2, 3, 4]
 readings:
   - pollution
   - courts

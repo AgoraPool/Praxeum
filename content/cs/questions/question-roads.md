@@ -5,7 +5,7 @@ next:
   monopoly: Jak se mohu bránit proti vlastníkovi jediné cesty?
   public-goods: Proč bych platil, když ostatní mohou silnici používat zdarma?
   courts: Kdo by vymohl mé právo průjezdu?
-  cospaia: Udržovala už někdy nějaká obec silnice tímto způsobem?
+  cospaia: "Existují historické příklady obcí, které si samy zajišťovaly údržbu cest?"
   service-quality: Vyplácí se v konkurenci šetřit na kvalitě?
   public-audits: Dokáže úřad sám sebe kontrolovat?
 ---

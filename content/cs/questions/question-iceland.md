@@ -1,7 +1,7 @@
 ---
 title: Bylo právo na středověkém Islandu v soukromých rukou?
 next:
-  courts: Mohl bych si dnes vybrat soudce?
+  courts: "Mohl bych si v soukromém soudnictví vybrat, kdo bude můj spor rozhodovat?"
   restitution: Opravdu povinnost nahradit škodu odrazuje od násilí?
   cospaia: Jak fungovalo jiné samosprávné společenství?
   historical-comparison: Fungovalo někdy právo bez státu?

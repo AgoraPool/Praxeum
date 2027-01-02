@@ -1,9 +1,9 @@
 ---
 title: Přežilo by umění bez dotací?
-prompt: Mistrovské dílo může zaniknout, protože od budoucích obdivovatelů dnes nikdo nevybere peníze.
+prompt: "Kdo zaplatí obnovu uměleckého díla, když z ní budou mít prospěch hlavně budoucí generace?"
 next:
-  research-grants: Jak granty ovlivňují vynález?
-  long-horizons: Kdo zastupuje budoucí uživatele?
+  research-grants: "Jak granty ovlivňují vznik nových objevů a vynálezů?"
+  long-horizons: "Kdo hájí zájmy lidí, kteří budou dílo využívat až v budoucnu?"
 ---
 
 Umění mohou financovat příjmy ze vstupného, zakázky, dary a podmíněné přísliby příspěvků, i když se kopie děl volně šíří.

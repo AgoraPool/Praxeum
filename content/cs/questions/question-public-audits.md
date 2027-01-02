@@ -1,25 +1,25 @@
 ---
-title: Dokáže úřad sám sebe kontrolovat?
-prompt: Když úřad nemůžeme hodnotit podle zisku, veřejná kontrola musí být k ničemu.
+title: "Dokážou úřady odhalit zneužití veřejných peněz?"
+prompt: "Proč by úředníci při vzájemné kontrole upozorňovali na chyby nebo podvody kolegů?"
 next:
-  service-quality: Co uniká písemné smlouvě?
-  math-models: Co může terénní experiment stanovit?
+  service-quality: "Které stránky kvality lze ve smlouvě jen těžko vymezit?"
+  math-models: "Co lze terénním experimentem zjistit o účinku kontrol?"
 ---
 
-Úřad může ověřit, zda se konkrétní úkol splnil, i když mu trh neposkytuje měřítko pro posouzení, zda měl vybrat právě tento úkol.
+Kontrola může ověřit, zda byla zaplacená práce skutečně odvedena. Zda mělo smysl ji vůbec zadat, posoudíme až po srovnání s [[opportunity-cost|jiným využitím stejných prostředků]].
 
 ## Námitka
 
-Auditor odpovídá stejné hierarchii. Obyvatelé, kteří vidí krádeže, nemají důvod nést náklady na náročné úředníky.
+Kontroloři mohou podléhat stejným lidem, kteří projekt schválili. Obyvatel, který má podezření na podvod, nese riziko oznámení sám, zatímco z navrácených peněz má prospěch celá obec.
 
 ## Odpověď
 
-Inženýři mohou vzorkovat materiály a porovnávat je s nároky na platbu. Náhodné přidělení vyšších pravděpodobností auditu snížilo naměřené rozdíly v indonéských silničních projektech. To vyvrací univerzální tvrzení, zatímco odchází [[opportunity-cost|výběr silnice]] otevřené.
+Benjamin Olken zkoumal výstavbu silnic v Indonésii. Náhodně vybrané obce se dozvěděly, že pravděpodobnost státní kontroly jejich projektů výrazně vzrostla. Nezávislí technici odhadli náklady na stavbu podle množství použitého materiálu a odpracovaných hodin. Ve vybraných obcích byl rozdíl mezi vykázanými výdaji a těmito odhady v průměru menší.
 
 ## Meze argumentu
 
-Nesoulad nemusí být krádež. Auditoři mohou být zachyceni a úsilí se může přesunout na neměřené rozpětí.
+Část rozdílů může vzniknout chybou měření. Úředníci také mohou přesunout pochybné výdaje do položek, které kontrole unikají. Naměřené zlepšení se proto nemusí rovnat celkové úspoře.
 
 ## Jak tvrzení ověřit
 
-Porovnat kvalitu projektu a celkové náklady včetně inspekcí. Hledejte nevysvětlitelné změny v zadávání veřejných zakázek mimo kontrolovanou kategorii.
+Náklady na kontroly je třeba porovnat se změnami v kvalitě staveb a ve všech výdajových položkách. Mohou obyvatelé bezpečně hlásit závady a prověřuje jejich oznámení nezávislý orgán?

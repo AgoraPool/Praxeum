@@ -2,9 +2,9 @@
 title: Vyvrací behaviorální ekonomie Misesovu teorii?
 prompt: Lidé každý den naletí na stejné triky. Jak to mohou ekonomové rakouské školy považovat za racionální?
 next:
-  falsifiability: Jak bych mohl dát tvrzení o motivech zkoušce?
-  expectations: Zlikvidovala by konkurence stejnou chybu mezi investory?
-  knowledge: Kdo by mohl vědět, který plán odpovídá mým okolnostem?
+  falsifiability: "Jak lze ověřit tvrzení o motivech lidského jednání?"
+  expectations: "Zabrání konkurence tomu, aby mnoho investorů udělalo stejnou chybu?"
+  knowledge: "Kdo dokáže posoudit, který plán mi vzhledem k mé situaci nejlépe vyhovuje?"
 ---
 
 Mises chápe racionalitu v úzkém smyslu. Člověk podle něj jedná racionálně už tím, že se snaží dosáhnout nějakého cíle. Kdo si špatně přečte cílovou zastávku, může zcela záměrně nastoupit do autobusu, který ho veze jinam, než chtěl.

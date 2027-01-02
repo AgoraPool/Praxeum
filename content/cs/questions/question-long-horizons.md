@@ -1,9 +1,9 @@
 ---
 title: Dokáže trh plánovat dál než na příští čtvrtletí?
-prompt: Les, který doroste za osmdesát let, dnešní investory nikdy nezaujme.
+prompt: "Proč by dnes někdo investoval do lesa, který bude možné těžit až za osmdesát let?"
 next:
   research-grants: Co když objev prospěje každému?
-  voter-incentives: Upřednostňují volby budoucnost?
+  voter-incentives: "Vedou volby politiky k tomu, aby brali ohled na budoucí generace?"
 ---
 
 Pokud kupující přikládá hodnotu zbývajícím budoucím výnosům, může investor prodejem nároku na ně získat odměnu dlouho před poslední sklizní.

@@ -1,24 +1,24 @@
 ---
 title: Proč o svém těle mluvit jako o majetku?
 next:
-  child-rescue: Může cizí člověk vyřadit dítě z nebezpečí?
-  workers: Jak svobodný mám skončit, když moje rodina potřebuje mzdu?
-  ownership: Proč by moje kontrola mého těla měla ospravedlňovat vlastnictví továrny?
-  argumentation: Už to předpokládám správně, kdykoli nesouhlasím?
-  voluntary-slavery: Může člověk prodat své právo odmítnout budoucí příkazy?
-  drug-prohibition: Ověřilo Portugalsko argumenty pro legalizaci drog?
+  child-rescue: "Smí cizí člověk zasáhnout na ochranu ohroženého dítěte?"
+  workers: "Nakolik mohu svobodně odejít ze zaměstnání, když je rodina závislá na mé mzdě?"
+  ownership: "Jak souvisí právo rozhodovat o vlastním těle s vlastnictvím výrobních prostředků?"
+  argumentation: "Předpokládáme toto právo už tím, že vedeme spor?"
+  voluntary-slavery: "Může se člověk za úplatu navždy vzdát práva odmítnout příkaz?"
+  drug-prohibition: "Co vypovídá portugalská zkušenost o drogové politice?"
 ---
 
-Podle zásady sebevlastnictví každý rozhoduje o tom, kdo smí využít jeho tělo a práci. Majitel továrny i shromáždění zaměstnanců potřebují váš souhlas, než vás mohou zapojit do práce.
+Pojem sebevlastnictví vyjadřuje silný nárok člověka rozhodovat o tom, kdo se smí dotýkat jeho těla a kdo mu smí ukládat práci. Přirovnání k vlastnictví je sporné v okamžiku, kdy se ptáme, která oprávnění vlastníka věci lze vztáhnout i na člověka.
 
 ## Námitka
 
-Socialisté mohou také hájit tělesnou autonomii. Nemovitosti často zahrnují moc prodávat. Pokud se lidé vlastní, mohl by někdo zoufale toužící po jídle prodat každou budoucnost, aby odmítl práci?
+Rovná lidská důstojnost může být důvodem k ochraně tělesné nedotknutelnosti a současně vylučovat prodej vlastní budoucí svobody. Pokud vlastnictví běžně zahrnuje právo věc prodat, může přirovnání zastřít právě tu ochranu, na které nám záleží.
 
 ## Odpověď
 
-Podle Rothbarda můžete na druhého převést peníze nebo nástroje, ale svou vůli nadále ovládáte sami. Zpěvačka, která zruší vystoupení, možná musí vrátit zálohu. Divadlo ji však nemůže donutit vystoupit na jevišti. Díky tomuto rozlišení může pracovník svůj [[consent|souhlas]] i později odvolat.
+Právo rozhodovat, právo vyloučit druhé a právo převést oprávnění na někoho jiného lze oddělit. Pacient může svolit k operaci a přitom si zachovat možnost souhlas před zákrokem odvolat. Obhájce [[voluntary-slavery|neodvolatelného podřízení]] by musel vysvětlit, proč dřívější rozhodnutí zbavuje člověka práva později odmítnout, i když se poslušnost musí vynutit násilím.
 
 ## Meze argumentu
 
-Právo skončit může být těžké vykonávat, když ztráta zaměstnání také znamená ztrátu bydlení. Tělesná autonomie ponechává rozdělování vyjednávací síly nevyřešené.
+Z práva rozhodovat o vlastním těle ještě nevyplývá, jaké máme povinnosti vůči člověku v nouzi ani komu patří vnější zdroje potřebné k přežití.

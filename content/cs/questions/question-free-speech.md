@@ -1,9 +1,9 @@
 ---
 title: Chrání svoboda projevu kritika i před soukromým vlastníkem?
-prompt: Když pronajímatelce patří sál, může mi uprostřed schůze vypnout proud?
+prompt: "Smí majitelka pronajatého sálu přerušit moji schůzi, protože nesouhlasí s mými názory?"
 next:
-  public-square: Kde mohu oslovit lidi, kteří o mé věci nikdy neslyšeli?
-  discrimination: Proč by soupeř vítal lidi, které město nemá rádo?
+  public-square: "Kde mohu oslovit lidi, kteří o mém návrhu ještě neslyšeli?"
+  discrimination: "Proč by konkurence přijímala zákazníky, které místní obyvatelé odmítají?"
 ---
 
 Pokud vám majitelka pronajala sál bez omezení pro politická shromáždění, chrání vás smlouva i v případě, že si to později rozmyslí. Ze stejného důvodu je po dobu pronájmu na vás, koho pozvete jako řečníka.

@@ -54,7 +54,13 @@ export function makeEditions(readings: Article[]) {
   for (const n of builtinNotes) {
     const c = critiqueById.get(n.id)
     const source = byId.get(n.readings[0])
-    const references = c && source ? c.sourceNumbers.map((i) => source.sources[i - 1]) : []
+    const references =
+      n.sourceNumbers?.map((i) => {
+        const citation = source?.sources[i - 1]
+        if (!Number.isInteger(i) || !citation)
+          throw new Error(`Invalid source ${i} in question-${n.id}`)
+        return citation
+      }) ?? []
     const sections = [
       heading('The strongest objection', plain(n.objection)),
       heading('The reply', plain(n.reply)),

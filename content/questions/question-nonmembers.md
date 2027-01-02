@@ -1,10 +1,10 @@
 ---
 title: Who represents someone with no money or membership?
-prompt: I’m broke and uninsured. Who takes my case if winning pays nothing?
+prompt: "Who will represent me if I cannot afford a lawyer and a successful defence pays nothing?"
 next:
-  rich-clients: Can the warehouse influence the judge without a bribe?
-  restitution: How could I collect if the guard has no money?
-  iceland: Did private enforcement ever work for ordinary people?
+  rich-clients: "Can an influential client gain an advantage without paying a bribe?"
+  restitution: "Can a victim obtain redress from someone with no assets?"
+  iceland: "Could ordinary people enforce their rights in medieval Iceland?"
 order: 41
 kind: Institutional
 topic: Law
@@ -26,20 +26,20 @@ sourceNumbers:
 group: Private justice
 ---
 
-A representative might take part of a future cash award instead of charging up front. Someone defending an accusation needs another source of support, such as a legal aid fund.
+A person who never bought protection may have a valid claim against an agency’s client. Whether that person can obtain a hearing, advice and enforcement depends on three distinct provisions of the system.
 
 ## Objection
 
-A guard confiscates my bicycle. I need it back today, the guard’s employer pays the court and I never bought a policy. Returning the bicycle leaves no money to split.
+An agency has a reason to satisfy paying clients. A person challenging an arrest or trying to stop harassment may have no money for representation and no prospect of a cash award from which a lawyer could recover fees.
 
 ## Reply
 
-A warehouse insurer could pay an independent advocate to review every disputed seizure, including complaints from strangers. Correcting mistakes quickly could prevent larger claims for lost wages.
+An agreement among agencies could allow any affected person to bring a claim and require a bond to cover legitimate awards. Mutual aid or a legal defence fund could finance representation before the outcome is known. A fee contingent on recovery helps only where [[restitution|collectible damages]] are likely to cover the work.
 
 ## Limit
 
-If injured people cannot pursue [[restitution|compensation]], the insurer may save more by ignoring them. A voluntary fund can also run out.
+The proposal needs independent administration and dependable funding during a surge in claims. A right to submit a complaint gives little protection if the accused agency can block review or ignore the result.
 
 ## Test
 
-Start with every recorded seizure, including cases nobody filed. Compare time to recover property and access to counsel for members and outsiders with equally strong evidence.
+Among people with comparable claims, how often do nonmembers obtain timely advice, review of the evidence and compliance with the ruling? Include people who tried to file and were turned away.

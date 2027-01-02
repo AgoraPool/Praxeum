@@ -1,9 +1,9 @@
 ---
 title: Musí bytost chápat povinnosti, aby mohla mít práva?
-prompt: Proč by měl vlk nejdřív respektovat má práva, než vůči němu budu mít nějaké povinnosti?
+prompt: "Proč bych měl mít vůči vlkovi povinnosti jen tehdy, když i on respektuje má práva?"
 next:
-  natural-law: Proč by mělo členství v druhu určit mé nároky?
-  child-rescue: Kdo může zasáhnout pro někoho, kdo nemůže mluvit?
+  natural-law: "Proč má o mých právech rozhodovat příslušnost k určitému druhu?"
+  child-rescue: "Kdo smí zasáhnout na ochranu někoho, kdo se sám nemůže ozvat?"
 ---
 
 Rothbard přiznává lidem práva jako příslušníkům druhu schopného morálního úsudku. Vlka, který loví ovce, nelze činit trestně odpovědným. Máme tedy dobrý důvod odmítnout představu, že bychom vlka postavili před soud.

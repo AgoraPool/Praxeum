@@ -1,10 +1,10 @@
 ---
 title: Kdo smí zasáhnout, když opatrovník odmítá pomoc pro dítě?
-prompt: Za zamčenou bránou je miminko v nebezpečí. Budu agresorem, když vstoupím?
+prompt: "Smím bez svolení vstoupit na cizí pozemek, abych zachránil dítě v nebezpečí?"
 next:
-  neglect: Co když nikdo neví, že strážce odešel?
-  nonmembers: Jak mohu získat slyšení pro někoho bez politiky?
-  courts: Kdo může vymáhat rozhodnutí o námitce opatrovníka?
+  neglect: "Co když nikdo neví, že opatrovník nechal dítě bez péče?"
+  nonmembers: "Jak se domůže slyšení člověk, který nemá sjednanou právní ochranu?"
+  courts: "Kdo může vymoci rozhodnutí i přes nesouhlas opatrovníka?"
 ---
 
 Lze hájit pravidlo, podle něhož smí přihlížející odvrátit bezprostřední hrozbu vážné újmy dítěti tím nejšetrnějším z účinných zásahů. Pravomoc opatrovníka chránit dítě by končila tam, kde opatrovník brání nezbytné pomoci.

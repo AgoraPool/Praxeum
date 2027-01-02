@@ -1,9 +1,9 @@
 ---
-title: Why can’t public firms use market prices?
+title: Can publicly owned firms use market prices?
 next:
-  profits: Why should I trust investors chasing profits?
-  shadow-prices: What if I use the values from an optimal plan?
-  participation: Could I let competing worker councils run trials?
+  profits: Why should investors be entitled to the profits?
+  shadow-prices: Could shadow prices guide investment?
+  participation: Could worker councils run competing trials?
 order: 7
 topic: Economics
 level: Advanced
@@ -18,18 +18,19 @@ readings:
   - calculation
 simulator: ecp
 proof: Feedback.convergence
+sourceNumbers: [2, 6]
 ---
 
-They can. The Austrian objection concerns who gets to risk capital on a competing forecast when the public investment authority turns it down.
+Public firms can buy and sell at market prices. In a system with public ownership of all major productive assets, the harder question concerns the terms on which rival projects can obtain capital and take over resources from existing users.
 
 ## Objection
 
-Lange’s board raises accounting prices during shortages and lowers them during surpluses. Managers can substitute cheaper inputs while the public retains ownership.
+In Lange’s proposal a board raises accounting prices when demand exceeds supply and lowers them when goods go unsold. Managers can substitute cheaper inputs, and several public investment funds could independently assess new proposals. Ownership could remain public even as decisions are decentralized.
 
 ## Reply
 
-In the steel model a board with accurate comparisons reaches the best split within four revisions. Now imagine an inventor proposing a rail joint that halves steel use. No shortage report tells the board how promising the unbuilt joint is. [[profits|Independent backers]] can disagree and finance competing trials.
+The steel model shows how feedback can work. Given eight lots, the specified starting quota, diminishing marginal returns and accurate comparisons, moving one lot at a time reaches the best feasible allocation within four rounds. This result concerns a fixed set of uses and a specified objective. Choosing which new production methods to test also requires forecasts. Competing [[profits|investors who stand to gain or lose]] can act on different forecasts without a common investment committee.
 
 ## Limit
 
-Several autonomous public investment funds could also sponsor experiments. Their independence matters most when a politically popular project starts losing money.
+Public funds can also back rival experiments, while private lenders can keep failing projects alive. The comparison depends on who may challenge an incumbent, how losses affect future budgets and whether benefits outside the accounts receive adequate weight.

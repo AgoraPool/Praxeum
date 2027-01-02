@@ -1,39 +1,52 @@
 ---
-title: "Vyvrací hodnota vody Marxovu pracovní teorii hodnoty?"
+title: Odporuje subjektivní hodnota Marxově teorii hodnoty?
 topic: Economics
 level: Intermediate
 kind: Argument
-summary: "Dvě lahve vyžadují stejné množství práce, prodají se však za různé ceny. Která teorie předpovídala opak?"
-tags: ["Labor theory of value", "Karl Marx", "Subjective value", "Socially necessary labor time", "Carl Menger"]
-notes: [exploitation, profits, opportunity-cost]
-challenges:
-  marx-value: "I při férové směně může vlastníkovi zůstat přebytek vytvořený pracujícími."
-  question-opportunity-cost: "Výrobní postupy mohu porovnávat podle práce vložené do výrobků."
-  question-profits: "Odhad budoucí poptávky nedává právo na celý zisk."
-related: [marx-history, marx-crisis]
+summary: Obě teorie se zabývají různými otázkami spotřeby a výroby. Při vysvětlování cen si přesto mohou konkurovat.
+tags:
+  - Labor theory of value
+  - Karl Marx
+  - Subjective value
+  - Socially necessary labor time
+  - Carl Menger
+related:
+  - marx-history
+  - marx-crisis
 sources:
-  - author: "Karl Marx"
-    title: "Capital, Volume I, Chapter 1. Commodities"
+  - author: Karl Marx
+    title: Capital, Volume I, Chapter 1. Commodities
     year: "1867"
     url: https://www.marxists.org/archive/marx/works/1867-c1/ch01.htm
-    note: "Oddíl 1. Viz užitná hodnota, společensky nutná pracovní doba a příklad mechanického tkalcovského stavu."
-  - author: "Carl Menger"
-    title: "Principles of Economics"
+    note: Oddíl 1. Viz užitná hodnota, společensky nutná pracovní doba a příklad mechanického tkalcovského stavu.
+  - author: Carl Menger
+    title: Principles of Economics
     year: "1871"
-    url: https://mises.org/library/book/principles-economics
-    note: "Kapitola III o významu potřeb, jejichž uspokojení závisí na konkrétním množství statku."
+    url: https://cdn.mises.org/principles_of_economics.pdf
+    note: Kapitola III, s. 139, body 4 a 5 o nejméně důležité potřebě, kterou lze uspokojit z dostupné zásoby.
+  - author: Karl Marx
+    title: Capital, Volume III, Chapter 9. Formation of a General Rate of Profit and Transformation of Commodity Values into Prices of Production
+    year: "1894"
+    url: https://www.marxists.org/archive/marx/works/1894-c3/ch09.htm
+    note: Srovnání pěti kapitálů a číselný příklad s kapitálem 500 za definicí výrobní ceny.
+notes:
+  - exploitation
+  - profits
+  - opportunity-cost
+challenges:
+  marx-value: Pracovníci mohou vytvářet nadhodnotu pro vlastníky, i když prodávají pracovní sílu za její hodnotu.
+  question-opportunity-cost: Stačilo by při srovnání výrobních postupů počítat práci a fyzické vstupy?
+  question-profits: I když vysvětlíme vznik zisku, zbývá otázka, kdo na něj má nárok.
 ---
 
-Láhev stojí u studny jedno euro, při poruše se prodá za čtyři. Naplnit ji dalo stejnou práci. To odporuje pravidlu, podle kterého se každá cena rovná práci vynaložené na konkrétní láhev. Marx však rozlišuje užitnou hodnotu zboží a jeho hodnotu. Tu druhou měří pracovní dobou společensky nutnou za obvyklých podmínek. [1]
+Marx rozlišoval užitečnost zboží a jeho hodnotu. Tu vztahoval k pracovní době společensky nutné k opětovné výrobě zboží za převládajících podmínek. Mimořádně pomalý výrobce tak delší prací sám o sobě větší hodnotu nevytvoří. Menger se ptal, které potřeby může jednotlivec uspokojit další jednotkou zboží. Jejich pořadí se může změnit i při nezměněném výrobním postupu. [1] [2]
 
-## Kdy má vysvětlení prací sílu?
+## Proč se ceny mohou odchýlit od pracovních hodnot
 
-Plnicí stroj zkrátí běžnou dobu práce na polovinu. Stará dílna, které dávka pořád zabere hodinu, už nemůže počítat s původní cenou. Tento tlak vystihuje Marxův příklad s mechanickým tkalcovským stavem. Také teorie osobních preferencí potřebuje vysvětlit, jak změna ve výrobě vede ke zlevnění zboží.
+Ve třetím dílu Kapitálu Marx zkoumá, jak konkurence vede k vyrovnávání míry zisku mezi odvětvími. Výrobní cena u něj zahrnuje náklady na spotřebované vstupy a průměrný zisk z celého zálohovaného kapitálu. V jeho příkladu s kapitálem 500, náklady 410 a mírou zisku 10 procent vychází výrobní cena 460. Výše vázaného kapitálu a doba jeho obratu tedy hrají roli i v Marxově vlastním výkladu. [3]
 
-## V čem se výklady liší?
+## Podle čeho mezi výklady rozhodovat?
 
-Menger se ptá, které potřeby dnes uspokojíme díky jedné lahvi navíc. Porucha může odpověď okamžitě změnit. Zastánce pracovní teorie může cenový skok považovat za dočasný. Pak ale musí vysvětlit vztah hodnot a cen v období, o kterém jeho teorie něco tvrdí, zvlášť když výroba váže zařízení na různě dlouhou dobu. [1, 2]
+Dočasný cenový výkyv teorii dlouhodobého vývoje cen příliš neohrozí. Naopak vysoká korelace celkových tržeb a souhrnného objemu práce napříč odvětvími může odrážet velikost odvětví. I souvislost po přepočtu na jednotku výrobku lze vysvětlit tím, že mzdy představují významnou složku nákladů podle několika různých teorií.
 
-## Jak teorie rozlišit?
-
-Porovnejme opakovaně vyráběné zboží za mnoho výrobních cyklů. Přímou i nepřímou práci odhadněme nezávisle na prodejních cenách. Předem určeme, jak započítat náklady kapitálu a trvalou vzácnost. Porovnejme předpovědi s výkladem založeným na nabídce a poptávce. Jeden nouzový prodej tento spor nerozhodne ani neurčí, komu výnos po právu patří.
+Přesvědčivější by bylo odhadnout přímou i nepřímou potřebu práce nezávisle na vysvětlovaných cenách, předem určit roli zisku a obratu kapitálu a pak předpovědět změny relativních cen po změně produktivity. Také konkurenční model by musel výslovně stanovit předpoklady o nákladech, poptávce a konkurenci. Výsledek sám by nerozhodl o morálním nároku na přebytek.

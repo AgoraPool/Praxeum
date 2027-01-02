@@ -3,7 +3,7 @@ title: Může se město bránit, aniž by vládlo svým obyvatelům?
 topic: Ethics
 level: Advanced
 kind: Critique
-summary: Ohrožený přístav testuje návrh, ochranu civilistů a právo menšiny na odchod.
+summary: "Z práva bránit se útoku ještě neplyne, koho lze povolat do služby, jaké riziko smějí nést civilisté a kdo může po válce odejít."
 tags:
   - War
   - Conscription
@@ -52,8 +52,8 @@ sources:
   - author: Lisa Hultman, Jacob Kathman and Megan Shannon
     title: United Nations Peacekeeping and Civilian Protection in Civil War
     year: "2013"
-    url: https://ideas.repec.org/a/wly/amposc/v57y2013i4p875-891.html
-    note: American Journal of Political Science 57(4), s. (anglicky) 875–891. Abstrakt časopisu RePEc popisuje personální a civilní násilí.
+    url: "https://jacobkathman.weebly.com/uploads/1/5/5/5/15556812/9_hultman-kathman-shannon-ajps2013.pdf"
+    note: "American Journal of Political Science 57 (2013), tab. 1, modely 1, 4 a 5, a grafy 4–5."
   - author: Allen Buchanan and Elizabeth Levinson
     title: Secession
     year: "2021"
@@ -70,38 +70,38 @@ notes:
   - secession
 ---
 
-Město může mít spravedlivý důvod k odporu, zatímco nemá pravomoc navrhnout zdravotníka, vystavit vesnici smrtelnému nebezpečí nebo vládnout obvodu, který hlasuje pro odchod. Každé rozhodnutí ohrožuje někoho jiného. Každá vyžaduje samostatnou obranu.
+Společenství může mít dobré důvody k obraně, i když nemá právo vynucovat vojenskou službu. Právo odrazit útok se týká jednání útočníka. Odvody omezují i svobodu lidí, kteří nikomu neublížili.
 
-## Jeden zdravotník krátký
+## Kdo má povinnost sloužit?
 
-Ozbrojená síla se přiblíží k přístavu. Dobrovolnická záchranná služba očekává oběti, ale postrádá kvalifikovaného zdravotníka. Chirurg, který se nikdy nepřipojil ke službě, odmítá odejít. Může ji město donutit?
+Při nedostatku zdravotníků je střet zvlášť zřetelný. Povolání odborníků do služby může zachránit životy a zároveň je vystavit nebezpečí, které se nikdy nezavázali podstoupit.
 
-Rothbardova odpověď začíná tím, že jedinec je pod útokem. Může se bránit nebo požádat souseda o pomoc. Nezískal žádnou pravomoc nad chirurgem tím, že byl napaden, takže sdružování jeho práv s těmi ostatních obyvatel nemůže dodat ani to. Rothbard dokonce namítá, že dobrovolníky nutí dokončit termín narukování. [1]
+Podle Rothbarda se napadený může bránit nebo požádat o pomoc. Útok mu nedává moc nad sousedem, takže taková pravomoc nevznikne ani spojením práv mnoha obětí. Rothbard odmítá i nucené dokončení služby, k níž se člověk původně přihlásil dobrovolně. [1]
 
-Vážná odpověď začíná náklady na ostatní dobrovolníky. Chirurg těží z jejich práce. Pokud každý vyškolený člověk může odejít, když se služba stane nebezpečnou, ti, kteří zůstanou, nesou větší a možná fatální břemeno. Pravidlo vyžadující, aby se všichni obrátili, by mohlo chránit samotnou nezávislost, kterou odmítnutí ohrožuje.
+Nejsilnější námitka se opírá o spravedlivé rozdělení břemene. Také vyškolený odborník má prospěch z ochoty ostatních riskovat. Může-li každý při rostoucím nebezpečí odejít, mohou ti, kdo zůstanou, nést nepřiměřeně velkou zátěž.
 
-Oddělte dva případy. Chirurg, který odmítl každou žádost o pomoc, nedal žádný slib. Chirurg, který přijal jediné místo a zatajil úmysl odejít, zabránil službě v náboru náhrady. Tvrzení o újmě způsobené tímto podvodem je snazší uzemnit než právo vnutit kteréhokoli chirurga k nebezpečí. Obecná povinnost nouzové záchrany by vyžadovala výčet přijatelného osobního rizika a kdo by ji mohl posoudit.
+Kdo službu přislíbí s úmyslem závazek nesplnit, může zabránit včasnému náboru náhradníka. Nárok na náhradu škody způsobené podvodem má jiný základ než právo někoho poslat do nebezpečí. U obecné povinnosti pomoci je navíc třeba vymezit únosné osobní riziko a určit, kdo je spravedlivě posoudí.
 
-Rothbard tvrdí, že návrh může způsobit, že pracovní síla bude vypadat levně tím, že přesune část svých nákladů mimo rozpočet. [1] Angrist použil náhodné rozdíly v expozici návrhu loterie z éry Vietnamu, aby studoval vliv vojenské služby na výdělky. Odhadoval, že bílí veteráni na začátku 80. let vydělali asi o 15 procent méně než srovnatelní neveteráni. Odhad se týká služby vyvolané tímto nastavením. Neposkytuje ani všeobecný mzdový postih, ani ocenění toho, co válka dokázala. [4]
+Rothbard upozorňuje, že odvody přesouvají část nákladů mimo vojenský rozpočet. Angrist využil rozdílů v pravděpodobnosti povolání do služby při losování za války ve Vietnamu. Podle jeho odhadu vydělávali bělošští veteráni na počátku osmdesátých let asi o 15 % méně než srovnatelní muži bez této zkušenosti. Odhad se týká konkrétní generace a podmínek služby. [1, 4]
 
-## Druhý soud možná nebude
+## Připravenost před krizí
 
-Služba předplatného by mohla platit za rezervy, náhražky vlaků a testovací připravenost ve cvičeních. Urza poukazuje na neobvykle závažné potíže při výběru trhu. Chudá restaurace může zavřít, zatímco strávníci si vybírají jinou. Neúspěšná obhajoba může ukončit podmínky, za kterých by mohl každý zkusit jiného poskytovatele. Rozlišuje také vstup na území od vládnutí rozptýleného obyvatelstva. Síla usilující pouze o kontrolu nad přístavem může mít malý zájem na řízení svého zázemí. [2]
+Dobrovolné sdružení může vyškolit náhradníky a financovat zálohy. Urza upozorňuje, že po selhání obrany už obyvatelé nemusí mít možnost zvolit si někoho jiného. Rozlišuje také mezi obsazením území a správou rozptýleného obyvatelstva. Útočníkovi přitom může stačit ovládnutí strategické infrastruktury. [2]
 
-Užitečný test by zveřejnil personální závazky před překvapivým cvičením a změřil skutečné pokrytí, když několik okresů potřebuje pomoc najednou. Přičítejte zdravotníka, který slíbil třem okresům jen jednou. Úspěch by podpořil tvrzení o připravenosti. Výkon města by byl pod trvalým útokem nejistý.
+Při cvičení lze zjistit, zda několik oblastí nezapočítalo do záloh tytéž lidi. O výdrži při dlouhodobém útoku se tak dozvíme méně.
 
-## Obyvatelé přes vodu
+## Ochrana civilistů a zásah zvenčí
 
-Předpokládejme, že odoláte útoku na přístav, vystavuje civilisty přes vodu předvídatelnému poškození. Rothbard omezuje legitimní obranné násilí na agresory. Kritik se může ptát, co se stane s obyvateli přístavu, pokud se vyhnete každému riziku pro cizince, který umožní masakr. Obhájce přísné imunity se může ptát, proč nebezpečí pro přístav přenáší břemeno na nevinné cizince. [1, 5]
+Podle Rothbarda lze obrannou sílu použít jen proti útočníkům. Snaha vyhnout se každému riziku pro nezúčastněné lidi by ale mohla jiné vystavit hromadnému zabíjení. Při zdůvodnění přijatelného rizika je proto třeba vzít v úvahu obě skupiny. [1, 5]
 
-Mezinárodní humanitární právo dodává skutečný alternativní standard. Zakazuje nasměrování útoků na civilisty, vyžaduje preventivní opatření a zakazuje očekávanou náhodnou civilní újmu nadměrnou ve vztahu k očekávané konkrétní a přímé vojenské výhodě. Standard pro náhodnou újmu nedává žádné povolení cílit na civilisty jako prostředek. Právní soulad by stále nechal morální argument otevřený. [6]
+Mezinárodní humanitární právo zakazuje zaměřovat útoky na civilisty a vyžaduje proveditelná preventivní opatření. Zakazuje také útoky, u nichž lze očekávat vedlejší újmu civilistům nepřiměřenou předpokládané konkrétní a přímé vojenské výhodě. O morálním oprávnění vystavit nezúčastněné lidi nebezpečí se vedou spory. [6]
 
-Mohou outsideři chránit obě skupiny? Rothbard se obává, že kolektivní bezpečnost vtáhne do místních sporů více států. Hultman, Kathman a Shannon studovali měsíční pozorování z afrických konfliktů v letech 1991-2008. Větší nasazení jednotek a policie OSN bylo spojeno s menším počtem civilistů, kteří byli terčem násilí. Rozhodnutí o nasazení reagují na podmínky na místě a mírové situace se liší od vstupu do války proti určenému agresorovi. Sdružení zaručuje zkoumání ochrany a eskalace. [1, 7]
+Rothbard varuje, že zásah zvenčí může do konfliktu vtáhnout další státy. Hultmanová, Kathman a Shannonová zkoumali měsíční údaje z afrických občanských válek v letech 1991 až 2008. S větším počtem nasazených vojáků a policistů OSN souvisel nižší počet civilistů úmyslně zabitých bojujícími stranami. U pozorovatelů byl vztah odlišný. Autoři zkoumali výběr misí i načasování zásahů, přesto mohla situace na místě ovlivňovat nasazení sil i zabíjení. Mírová mise se navíc liší od vstupu do války na jedné straně. [1, 7]
 
-## Když přístav hlasuje pro odchod
+## Odtržení území a práva menšin
 
-Po mimořádné události hlasuje pro nezávislost 60 procent obyvatel přístavu. Menší obvod v drtivé většině preferuje starou jurisdikci. Rothbard sleduje logiku secese až k jednotlivcům. Urza se ptá, jak by revolucionáři mohli zakázat obnovenou vládu, aniž by se sami stali vládci. Společně kladou pro vítěznou koalici těžkou otázku. Kdo to dal okresu? [1, 3]
+Hlasuje-li většina pro nezávislost, menší oblast může chtít zůstat pod dosavadní správou. Rothbard vztahuje právo na odtržení až na jednotlivce. Urza se ptá, jak by revolucionáři mohli ostatním zakázat obnovit stát, aniž by se sami stali vládci. [1, 3]
 
-Hlasování může povolovat jednání. Nápravný argument by místo toho mohl poukazovat na systematické zneužívání. Ani jedno samo neposoudí přístav, nesplacené dluhy nebo práva průchodu. Političtí filozofové rozlišují ospravedlnění, že se odtrhnou od tvrzení, že ostatní musí respektovat novou jurisdikci. Ekonomové mohou modelovat náklady na duplikaci služeb proti výhodám politik bližších místním preferencím. Takový model nemůže přiřadit název. [8, 9]
+Soustavné bezpráví může posílit důvody k odtržení a hlasování může dát mandát k jednání. Zbývá vyřešit spory o společnou infrastrukturu, dluhy a práva průchodu. Ekonomické modely velikosti správních celků porovnávají náklady na zdvojení služeb s výhodami politiky bližší místním potřebám. Vlastnictví z nich určit nelze. [8, 9]
 
-Nejprve bych ochránil osobní odchod, zachoval zdokumentovaný průchod a nároky na splacení a pak vyjednal, které společné služby přežijí. Náročná zkouška přichází, když nový přístavní úřad musí ctít odmítnutí prohraného okresu přesně za podmínek, které si nárokoval sám.
+Při hodnocení dohody záleží i na tom, zda nová správa přizná nesouhlasící oblasti stejnou svobodu vyjednávat, jakou žádala pro sebe. Během jednání je třeba chránit již existující práva průchodu a doložené finanční nároky.

@@ -1,17 +1,17 @@
 ---
 title: "Using Nonpecuniary Strategies to Influence Behavior: Evidence from a Large-Scale Field Experiment"
-locator: Review of Economics and Statistics 95(1), pp. 64–73. Abstract, randomized utility messages to over 100,000 households.
+locator: "Review of Economics and Statistics 95(1), pp. 64–73. Table 2, model A, Table 3 on prior consumption and Table 4, columns A and B, on persistence over the summer."
 order: 285
 kind: Paper
 author: Paul J. Ferraro and Michael K. Price
 year: "2013"
-url: https://ideas.repec.org/a/tpr/restat/v95y2013i1p64-73.html
+url: "https://www.pauljferraro.com/s/Ferraro-Price-ReStat-s85f.pdf"
 notes:
   - water
 ---
 
-Households receiving comparisons with neighbors conserved more water than those receiving simple appeals or technical information. Effects were stronger among high users and declined over time.
+In a randomised trial in Georgia, households sent advice, an appeal to conserve and a comparison with other households used an estimated 1,740 fewer US gallons on average than controls over June–September 2007. For advice and an appeal alone, the estimated reduction was 990 gallons.
 
 ## Limit
 
-The trial identifies a way to influence consumption. The welfare consequences for families with unusual water needs remain open.
+The effect of the combined message diminished over the summer. Meter readings do not reveal which uses households gave up, and the intervention did not change tariffs.

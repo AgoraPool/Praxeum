@@ -1,44 +1,54 @@
 ---
-title: "Musím vrátit majetek, který jsem koupil v dobré víře?"
+title: Musí kupující v dobré víře vrátit násilně zabraný majetek?
 topic: Law
 level: Intermediate
 kind: Critique
-summary: "Eva má kupní smlouvu. Obyvatelé mají důkazy o násilném zabrání pramene."
-tags: [Rectification, Property, Restitution, Supersession, Historical injustice]
-notes: [ownership, informal-settlement, exclusion]
-challenges:
-  question-ownership: "Co když nikdo nedoloží první oprávněný nárok?"
-  question-informal-settlement: "Za smírnou dohodou může být pouhý strach."
-  question-exclusion: "Ani platný vlastnický titul neopravňuje k uzavření jediné cesty."
-related: [ownership, exclusion, equal-justice]
+summary: Závažné nároky může mít zároveň nevinný kupující i rodina, která o majetek přišla.
+tags:
+  - Rectification
+  - Property
+  - Restitution
+  - Supersession
+  - Historical injustice
+related:
+  - ownership
+  - exclusion
+  - equal-justice
 sources:
-  - author: "Jeremy Waldron"
-    title: "Superseding Historic Injustice"
+  - author: Jeremy Waldron
+    title: Superseding Historic Injustice
     year: "1992"
     url: https://doi.org/10.1086/293468
-    note: "Ethics 103(1), s. 4–28. Ke změně okolností viz zejména s. 25–27."
-  - author: "Lukas Meyer"
-    title: "Intergenerational Justice"
-    year: "Spring 2025 edition"
+    note: Ethics 103(1), s. 4–28. Bibliografický odkaz na původní článek. Výklad argumentu vychází z volně přístupného oddílu 5.3 u Meyera.
+  - author: Lukas Meyer
+    title: Intergenerational Justice
+    year: Spring 2025 edition
     url: https://plato.stanford.edu/archives/spr2025/entries/justice-intergenerational/
-    note: "Stanford Encyclopedia of Philosophy, oddíl 5.3 pojednává o Waldronově příkladu se zdrojem vody a rozlišuje částečný a úplný zánik dřívějšího nároku."
-  - author: "Bas van der Vossen and Billy Christmas"
-    title: "Libertarianism"
-    year: "Spring 2025 edition"
+    note: Stanford Encyclopedia of Philosophy, oddíl 5.3 pojednává o Waldronově příkladu se zdrojem vody a rozlišuje částečný a úplný zánik dřívějšího nároku.
+  - author: Bas van der Vossen and Billy Christmas
+    title: Libertarianism
+    year: Spring 2025 edition
     url: https://plato.stanford.edu/archives/spr2025/entries/libertarianism/
-    note: "Stanford Encyclopedia of Philosophy, oddíly 1, 2 a 5 pojednávají o vlastnictví sebe sama, nabývání majetku a sporu o stát."
+    note: Stanford Encyclopedia of Philosophy, oddíly 1, 2 a 5 pojednávají o vlastnictví sebe sama, nabývání majetku a sporu o stát.
+notes:
+  - ownership
+  - informal-settlement
+  - exclusion
+challenges:
+  question-restitution: Bohatí pachatelé mohou náhradu škody považovat za cenu, za kterou si smějí vzít, co chtějí.
+  question-ownership: Co když nikdo nedoloží první oprávněný nárok?
+  question-informal-settlement: Za zdánlivě smírnou dohodou může být strach.
+  question-exclusion: Ani platný vlastnický titul neopravňuje k uzavření jediné cesty.
 ---
 
-Stará kronika dokládá násilné vyhnání. Vyhnané rodiny měly právo čerpat vodu. Starosta je zahnal a prodal výhradní přístup k prameni. Eva později v dobré víře pozemek koupila. Předpokládejme, že rodiny dokážou, že se svého práva nikdy nevzdaly.
+Kupující může zaplatit přiměřenou cenu, ověřit všechny dostupné záznamy a přesto získat majetek od někoho, kdo ho nesměl prodat. V pojetí vlastnictví, podle něhož záleží na historii nabytí, má dobrá víra kupujícího význam pro posouzení jeho viny. Sama však nenapraví vadu vlastnického titulu prodávajícího. Jinak by jediným prodejem nic netušícímu zájemci mohl zaniknout veškerý nárok poškozeného. [3]
 
-## Rozhoduje o vlastnictví nevina?
+## Jaké právo by bez záboru trvalo?
 
-Pokud smí prodávající převést jen práva, která sám má, ani nepřerušená řada kupních smluv nedává Evě právo bránit rodinám v přístupu. Za jejich vyhnání nenese vinu. Možná má nárok na vrácení peněz od prodávajícího. Ani jedno nevysvětluje, jak rodiny přišly o své právo. Teorie obhajující dobrovolné převody se musí vypořádat i s násilným záborem. [3]
+Nejprve je nutné zjistit, o jaké právo poškození přišli. Doklady o tradiční pastvě či společném užívání mohou prokázat trvající právo přístupu, aniž by doložily výlučné vlastnictví. Požadavek na předložení úředně evidovaných listin soustavně znevýhodní oběti tam, kde při záboru někdo zničil záznamy nebo odmítl zapsat zvyková práva.
 
-## Co když ostatní prameny vyschnou?
+## Může změna okolností ovlivnit způsob nápravy?
 
-Změňme předpoklad. Vyhnané rodiny měly původně výhradní právo. Jeho přesné obnovení by jim dnes umožnilo odepřít pitnou vodu osadě, která měla v době záboru vlastní prameny. Jeremy Waldron namítá, že změna okolností může změnit i to, co dnes žádá spravedlnost. Povinnost podělit se v nouzi o poslední zdroj vody může zavazovat i právoplatné vlastníky. [1, 2]
+Waldron se ptá, zda změny potřeb a dostupnosti zdrojů mohou vést k zániku původního nároku. Můžeme se ptát, zda by i vlastník, který by pozemek držel nepřetržitě, dnes musel umožnit určitý přístup ostatním. Pokud ano, obnovením původního práva vyloučit druhé bychom rodině mohli přiznat víc, než by jí dnes po právu patřilo. Nároky na náhradu dřívějších ztrát i na další užívání přitom mohou trvat. [1, 2]
 
-## Oddělme přístup, ztráty a rozhodování
-
-Zkusme přístup obnovit hned. Kdo dluží náhradu za léta znemožněného odběru? Komu patří pozdější úpravy? Má po skončení sucha znovu platit výhradní právo? Dnešní sdílení vody samo o sobě neruší nárok na náhradu dřívějších ztrát. Kdyby dobyvatel zničil ostatní prameny, úplný zánik nároků by ho za vyvolání nouze odměnil. Příklad nám nedává vzorec pro ocenění ztrát ani způsob, jak při chybějících záznamech určit právní nástupce.
+Při nápravě je třeba přihlédnout i k tomu, že se současný držitel na platnost koupě spolehl. Náhrada od původce křivdy či prodávajícího, vrácení domu s ochranou nynějších obyvatel a obnova společných práv rozdělují náklady různě. Jestliže původce křivdy už nežije, žádné pravidlo tyto náklady neodstraní.

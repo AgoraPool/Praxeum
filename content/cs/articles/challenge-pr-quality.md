@@ -1,30 +1,35 @@
 ---
-title: "Co když smlouva odměňuje šetření na špatném místě?"
+title: "Kdy se dodavateli vyplatí šetřit na kvalitě?"
 topic: Economics
 level: Intermediate
 kind: Critique
-summary: "Dvě stejně velké úspory při opravě mohou znamenat zcela jiná rizika."
+summary: "Při pevné ceně si dodavatel ponechá úspory z lepšího pracovního postupu i z méně nápadného zhoršení kvality."
 tags: ["Neúplné smlouvy", "Kvalita", "Úspory"]
-notes: [service-quality, public-audits, monopoly]
+notes: ["service-quality", "public-audits", "monopoly"]
 challenges:
-  question-service-quality: "Všichni uchazeči mohou šetřit na stejném skrytém místě."
-  question-monopoly: "Na pověsti moc nezáleží, když je k dispozici jediná četa."
-  question-public-audits: "Kontrolora lze hlídat stejně těžko jako stavitele."
-related: [service-contracts, roads]
+  challenge-pr-auditor: "Kontroloři závisejí na firmách, které mají hodnotit."
+  question-service-quality: "Konkurence motivuje každého uchazeče, aby zatajil vady."
+  question-monopoly: "Opravy může zvládnout jen původní dodavatel."
+related: ["service-contracts", "roads"]
 sources:
-  - author: "Oliver Hart, Andrei Shleifer and Robert W. Vishny"
-    title: "The Proper Scope of Government: Theory and an Application to Prisons"
-    year: "1997"
-    url: https://ideas.repec.org/a/oup/qjecon/v112y1997i4p1127-1161..html
-    note: "Quarterly Journal of Economics 112(4), s. 1127–1161. Abstrakt o neúplných smlouvách a pobídkách ke zlepšení kvality či úspoře nákladů. Most je náš příklad."
+  - author: "Benjamin A. Olken"
+    title: "Monitoring Corruption: Evidence from a Field Experiment in Indonesia"
+    year: "2007"
+    url: "https://economics.mit.edu/research/publications/monitoring-corruption-evidence-field-experiment-indonesia"
+    note: "Journal of Political Economy 115 (2007), tab. 4–5 a rozbor citlivosti výsledků."
+  - author: "Esther Duflo, Michael Greenstone, Rohini Pande and Nicholas Ryan"
+    title: "Truth-telling by Third-party Auditors and the Response of Polluting Firms: Experimental Evidence from India"
+    year: "2013"
+    url: "https://economics.mit.edu/research/publications/truth-telling-third-party-auditors-and-response-polluting-firms-experimental"
+    note: "Quarterly Journal of Economics 128 (2013), s. 1499–1545. Verze MIT z 21. září 2012, tab. 3, 5 a 6."
 ---
 
-Dodavatel ušetří 20 000 Kč opětovným použitím lešení. Druhý ušetří stejnou částku vynecháním ochrany proti korozi uvnitř uzavřeného spoje. Kontrolor ani jedno rozhodnutí nevidí. Při pevné ceně si každý stavitel úsporu ponechá.
+Objednatel může předepsat materiály, odebrat vzorky hotové vozovky a část platby zadržet, dokud silnice neobstojí v těžkém provozu. Dlouhá záruka dává dodavateli důvod zohlednit náklady budoucích oprav. Tato motivace slábne, pokud může firmu zrušit nebo předčasné opotřebení přičíst mimořádné dopravní zátěži.
 
-## Důvod ponechat práci vlastním zaměstnancům
+## Které vady lze zjistit?
 
-Hart, Shleifer a Vishny modelují dvojí účinek. Soukromý dodavatel má silnější motivaci zvyšovat kvalitu i snižovat náklady. Pokud dokáže skryté ztráty přenést na uživatele, může šetřit příliš. Placená četa s menší rozhodovací volností může obě příležitosti nechat ležet. [1]
+Rozdíl mezi vykázanými výdaji na indonéské silnice a nezávislými odhady souvisel především s množstvím materiálu a rozsahem odvedené práce. Ověřením místní ceny kamene by se na problém nepřišlo. Kontrola skutečné spotřeby něco stojí a vzorky nemusí odhalit vady na úsecích, kde dodavatel návštěvu kontrolorů nečeká. [1]
 
-## Může zadavatel změnit motivaci?
+## Co stojí vlastní provoz
 
-Ať stavitel deset let hradí opravy. Časná koroze ho pak může stát peníze. Bude firma v desátém roce ještě existovat? Půjde prokázat, že vada vznikla při stavbě? Kdo zaplatí v jedenáctém roce? Pokud odpovědi nejsou přesvědčivé a hrozí velké nebezpečí, oslabuje to argument pro zakázku za pevnou cenu.
+Vlastní technická správa obce může při potížích změnit postup bez nového smluvního jednání. Její vedení ale také může mít důvod o chybách mlčet. Zadání práce jiné firmě je výhodnější tam, kde obec dokáže porovnat životnost staveb a změnit dodavatele. Když se kvalita projeví až po letech, roste význam nezávislého ověření. Nakolik mohou výsledek ovlivnit zájmy samotných kontrolorů, ukazuje experiment s vykazováním průmyslového znečištění v Indii. [2]

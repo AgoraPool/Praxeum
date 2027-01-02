@@ -21,18 +21,19 @@ readings:
   - taxation
   - public-goods
   - consent
+sourceNumbers: [3, 4, 5, 6, 7]
 ---
 
-Rothbard argues that a worker who earns an agreed wage has a prior claim to it. Compulsory collection violates that claim unless the collector can establish a debt or another right to payment.
+Calling taxation theft presupposes a theory of ownership. Rothbard begins with a claim to earnings acquired through legitimate production and exchange. On that view a compulsory payment requires justification even when it pays for useful services.
 
 ## Objection
 
-Courts enforce contracts, schools train workers and public roads bring customers. The wage itself depends on institutions supported by taxes. Treating every pretax dollar as morally settled assumes the answer.
+Murphy and Nagel argue that property rules, courts and public services help determine what anyone could earn. A pretax income measured within this system is a questionable benchmark for deciding what people would be entitled to keep under another.
 
 ## Reply
 
-A carpenter benefits from the town’s flood barrier. Even if that creates a duty to share its cost, the council still owes an explanation for charging her to subsidize a rival’s shop. Evaluate the purpose, amount and authority behind each levy.
+The objection rules out simply treating the amount on a payslip as a morally decisive baseline. It still leaves several ways to finance the institutions on which earnings depend. A justification based on reciprocal benefit must explain why people owe this particular contribution, who may collect it and what protection dissenters have against excessive demands.
 
 ## Limit
 
-That challenge leaves a hard case for opponents of all taxes. Fair contributions toward indispensable [[public-goods|shared protection]] might be owed even without individual consent.
+An ethical case for a levy and an estimate of [[tax-incidence|who actually bears its cost]] answer different questions. Both matter when comparing feasible arrangements.

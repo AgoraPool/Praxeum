@@ -1,40 +1,52 @@
 ---
-title: "Public officials must justify their powers too."
+title: Public authority needs a justification for each power it claims.
 topic: Philosophy
 level: Beginner
 kind: Argument
-summary: "Why may a public inspector shut a well when a neighbor may not?"
-tags: [Political authority, Legitimacy, Monopoly, Joseph Raz, Equal liberty]
-notes: [ancap, protection-cartel, warlords]
-challenges:
-  challenge-ph-service: "An expert authority can help us do what we already owe others."
-  challenge-ph-finality: "Only a public court can bind everyone on equal terms."
-  question-protection-cartel: "Competing agencies would end up with a single gatekeeper."
-  question-warlords: "A private guard with a gun could become the new ruler."
-related: [ancap, courts, consent]
+summary: What gives an official the right to make binding decisions for others?
+tags:
+  - Political authority
+  - Legitimacy
+  - Monopoly
+  - Joseph Raz
+  - Equal liberty
+related:
+  - ancap
+  - courts
+  - consent
 sources:
-  - author: "Tom Christiano"
-    title: "Authority"
-    year: "Spring 2025 edition"
+  - author: Tom Christiano
+    title: Authority
+    year: Spring 2025 edition
     url: https://plato.stanford.edu/archives/spr2025/entries/authority/
-    note: "Stanford Encyclopedia of Philosophy, §§1.1–1.3 distinguish powers and obligations. §3.1 presents Joseph Raz’s normal justification thesis."
-  - author: "Bas van der Vossen and Billy Christmas"
-    title: "Libertarianism"
-    year: "Spring 2025 edition"
+    note: Stanford Encyclopedia of Philosophy, §§1.1–1.3 distinguish powers and obligations. §3.1 presents Joseph Raz’s normal justification thesis.
+  - author: Bas van der Vossen and Billy Christmas
+    title: Libertarianism
+    year: Spring 2025 edition
     url: https://plato.stanford.edu/archives/spr2025/entries/libertarianism/
-    note: "Stanford Encyclopedia of Philosophy, §§1, 2 and 5 discuss self-ownership, acquisition and arguments over the state."
+    note: Stanford Encyclopedia of Philosophy, §§1, 2 and 5 discuss self-ownership, acquisition and arguments over the state.
+notes:
+  - ancap
+  - protection-cartel
+  - warlords
+challenges:
+  challenge-ph-service: An authority can help us fulfill duties we already have.
+  challenge-ph-finality: Only a public court can bind strangers as equals.
+  question-protection-cartel: Competing protection agencies would eventually exclude rivals.
+  question-warlords: A private security provider could turn into an armed ruler.
+  challenge-ph-enforcement: Making a rule binding includes the power to punish violations.
 ---
 
-A neighbor locks the well, threatens anyone who opens it and charges every family for tests. An inspector does the same. If one may act and the other may not, what relevant difference explains the permission?
+An official may have a legal power to issue an order. The moral question concerns what gives that order weight for the person who receives it. A useful distinction separates permission to act, a power to create duties for others and permission to punish disobedience. Each can have a different basis. [1]
 
-## A public role can make a difference
+## Why an office can make a difference
 
-The inspector can have training, a legal duty to publish the results, independent review and a mandate to protect every resident. It might be safer to follow one warning than to let each family risk exposing others. These are reasons to take public authority seriously even without a personal promise to obey. [1]
+Consider traffic rules. We have independent reasons to avoid collisions, yet either side of the road would work if everyone coordinated. A publicly recognized decision can settle which side each driver has a duty to use. The ability to settle expectations gives an institution a reason to act that a lone driver ordinarily lacks.
 
-## Try separating three powers
+That argument depends on the value of coordination, the suitability of the rule and the institution’s ability to secure compliance. It tells us little about the right size of a fine or who should receive the revenue.
 
-Evidence of poison could justify an immediate closure by either person. The cost of the tests raises another question about who owes payment. Barring an equally reliable second laboratory from testing the water requires a further reason. The case for one power can survive the failure of the other two.
+## The dispute over exclusive authority
 
-## How far have we come?
+A public system can offer common standards and a forum open to people who could never agree on a judge. A libertarian objection is that the same system may exclude alternatives even when it fails, leaving those harmed by officials dependent on the institution responsible. [2]
 
-The anarcho-capitalist challenges the claim that anyone must have an exclusive, compulsory role. A defender of limited government can accept every step so far and argue that only public institutions can protect equal rights reliably. [2] Compare the two proposals on the hard case. Who can reopen the well when the person controlling it has a reason to keep it closed?
+A comparison with competing providers has to include the risks of both arrangements. In particular, who can obtain a hearing against a powerful party, who reviews the decision and what happens if the loser refuses to comply?

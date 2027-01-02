@@ -10,12 +10,20 @@ import { articleById, entryUrl, origins, catalog, minutes } from './catalog'
 import { companionIds, exampleId } from './base'
 import { afterPath, conclusion, debateTrail, pathFor, readingUrl } from './path'
 import type { Article } from './types'
+import { branchChoices, alternativeBranch } from './branches'
 
 const proofNames = new Map(Object.keys(examples).map((p) => [exampleId(p), p]))
 const arrow = icon('ArrowRight', 17)
 const back = icon('ArrowLeft', 15)
-const link = (id: string, title: string) =>
-  `<a href="${readingUrl(id)}"><span translate="no">${esc(title)}</span>${arrow}</a>`
+const option = (url: string, title: string) =>
+  `<a href="${url}"><span translate="no">${esc(title)}</span>${arrow}</a>`
+const link = (id: string, title: string) => option(readingUrl(id), title)
+const choicesFor = (a: Article) =>
+  branchChoices(
+    a,
+    origins.get(a.id)?.shelf === 'question' ? findNote(a.id.slice(9)) : undefined,
+    notes,
+  )
 
 // Use the label on the edge the reader selected, which can be more specific
 // than the title of the destination. The source of both is the active edition.
@@ -94,15 +102,11 @@ export function follow(a: Article) {
     const choices = ids.includes(id) ? revisits : forks
     if (!choices.has(id)) choices.set(id, text ?? target.title)
   }
-  for (const [id, label] of Object.entries(a.challenges ?? {})) add(id, label)
-  const explicit = forks.size + revisits.size > 0
-  if (question) {
-    for (const [id, title] of question.next) add('question-' + id, title)
-  } else if (!explicit) {
-    for (const id of a.notes ?? []) add('question-' + id)
-    if (!isStep)
-      for (const n of notes) if (!n.article && n.readings.includes(a.id)) add('question-' + n.id)
-  }
+  for (const [id, label] of choicesFor(a)) add(id, label)
+  const explicit = !!a.challenges && forks.size + revisits.size > 0
+  // A relay revision may refer to a target that has yet to arrive.
+  if (a.challenges && !explicit && !question)
+    for (const [id, label] of choicesFor({ ...a, challenges: undefined })) add(id, label)
   if (a.id.startsWith('reference-') || origin?.shelf === 'evidence') {
     for (const [id] of citations.get(key) ?? []) add('study-' + id.toLowerCase())
   }
@@ -118,6 +122,15 @@ export function follow(a: Article) {
   if (a.id.startsWith('claim-')) add('debate-' + key)
   if (origin?.shelf === 'debate') add('claim-' + key)
   const options = Array.from(forks, ([id, title]) => link(id, title))
+  const alternative =
+    root && !options.length
+      ? alternativeBranch(ids, location.hash, articleById, choicesFor)
+      : undefined
+  const otherBranch = alternative
+    ? `<a class="branch-parent" href="${readingUrl(alternative.source.id)}" translate="no">${esc(alternative.source.title)}</a>`
+    : ''
+  if (alternative)
+    for (const { url, label } of alternative.options) options.push(option(url, label))
   const earlier = !revisits.size
     ? ''
     : `<details class="revisit" ${options.length ? '' : 'open'}>
@@ -130,11 +143,7 @@ export function follow(a: Article) {
       ? `<details><summary data-cs="Další otázky">More questions</summary>${options.slice(shown).join('')}</details>`
       : ''
   const advance = next ? readingUrl(next) : path ? afterPath(path) : '#debate'
-  const nextLabel = next
-    ? isStep
-      ? 'I agree. Next premise'
-      : 'Next premise'
-    : (path?.nextLabel ?? 'All paths')
+  const nextLabel = next ? 'Next premise' : (path?.nextLabel ?? 'All paths')
   const backLabel =
     previous?.id !== root
       ? 'Back one step'
@@ -147,15 +156,17 @@ export function follow(a: Article) {
     ${previous ? `<a class="return-step" href="${readingUrl(previous.id)}">${back} ${backLabel}</a>` : ''}
     <a class="advance" href="${advance}">${nextLabel} ${arrow}</a>
   </div>`
-  const choiceTitle = isStep
-    ? 'Which point do you dispute?'
-    : root && (question || explicit)
-      ? 'What still troubles you?'
-      : 'Follow the argument'
+  const choiceTitle = alternative
+    ? 'Other branches of an earlier question'
+    : isStep
+      ? 'Which point do you dispute?'
+      : root && (question || explicit)
+        ? 'Which question would you like to explore?'
+        : 'Follow the argument'
   const branch =
     options.length || root
       ? `<section id="follow" class="fork" data-no-definitions>
-    ${options.length || earlier ? `<h2>${choiceTitle}</h2><div class="fork-options">${options.slice(0, shown).join('')}${more}${earlier}</div>` : ''}
+    ${options.length || earlier ? `<h2>${choiceTitle}</h2>${otherBranch}<div class="fork-options">${options.slice(0, shown).join('')}${more}${earlier}</div>` : ''}
     ${root ? `<button class="other-objection" type="button" aria-haspopup="dialog">${icon('Search', 15)} Find a different objection</button>` : ''}
     ${action}</section>`
       : ''

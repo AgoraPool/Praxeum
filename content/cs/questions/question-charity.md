@@ -2,9 +2,9 @@
 title: Mohla by dobrovolná pomoc nahradit státní sociální podporu?
 prompt: Kdo nasytí chudé, až dobročinným spolkům dojdou peníze?
 next:
-  insurance: Může podílový fond pokrýt lidi, kteří jsou již nemocní?
-  free-rider: Může zástava záviset i na ostatních, kteří dávají?
-  taxation: Odůvodňuje potřeba vybírat daně?
+  insurance: "Může fond vzájemné pomoci hradit péči i lidem, kteří už jsou nemocní?"
+  free-rider: "Mohu svůj příspěvek podmínit tím, že přispějí i ostatní?"
+  taxation: "Opravňuje nás nouze druhých k výběru daní?"
   foreign-aid: Pomáhá zahraniční pomoc domácnostem, nebo těm, kdo jim vládnou?
   social-security: Je americký důchodový systém Social Security Ponziho schéma?
 ---

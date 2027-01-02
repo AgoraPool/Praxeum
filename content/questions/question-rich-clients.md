@@ -1,10 +1,10 @@
 ---
 title: Can a wealthy client tilt a hearing without bribing anyone?
-prompt: We each get two vetoes, but their lawyers know every judge. How is that fair?
+prompt: "Both parties can reject two arbitrators, but only one knows their previous decisions. Is that a fair procedure?"
 next:
-  nonmembers: What if I cannot pay for a lawyer in the first place?
-  courts: If my judge disagrees with theirs, whose ruling counts?
-  protection-cartel: Could one club decide which courts count?
+  nonmembers: "What if I cannot afford a lawyer?"
+  courts: "Whose ruling applies when the courts disagree?"
+  protection-cartel: "Could a single organisation decide which courts everyone must recognise?"
 order: 40
 kind: Empirical
 topic: Law
@@ -26,20 +26,20 @@ sourceNumbers:
 group: Private justice
 ---
 
-Yes. A repeat client can use knowledge of prior decisions to steer cases toward sympathetic judges. A private forum could remove party vetoes and draw from an independently reviewed pool.
+A frequent litigant can learn which arbitrators are sympathetic to its arguments. Equal numbers of objections to prospective arbitrators may therefore give the parties unequal influence over the final appointment.
 
 ## Objection
 
-The pool itself may already favor firms. If arbitrators earn money only when chosen, those who often rule against repeat clients may get too little work to stay.
+An experienced claimant association could share information with new claimants. Competition among tribunals could also reward judges whose decisions both sides regard as fair.
 
 ## Reply
 
-Paying for a fixed term and reviewing a random sample of decisions could reward accuracy even when a judge disappoints a big customer. Consumer associations could share the appointment power with businesses.
+Sharing decisions helps if the records cover losses, settlements and the reasons for each ruling. If a repeat player alone knows which disputes were quietly settled, an outsider sees a selected record. Random assignment from a jointly agreed list would address one part of this problem. A person [[nonmembers|without representation]] would still have to gather and present the evidence.
 
 ## Limit
 
-Someone still chooses the reviewers and the rules. Even perfect selection leaves [[nonmembers|the cost of getting a hearing]] unresolved.
+Employees in Colvin’s study won less often when the same employer and arbitrator met repeatedly. Differences in cases and appointment choices make it difficult to isolate deliberate favouritism.
 
 ## Test
 
-Compare otherwise similar cases under random assignment and party selection. Have independent reviewers score errors without seeing party names. Larger awards alone cannot establish fairness.
+Compare similar claims under random and party-controlled appointments. Record who drafted the list, which cases settled, how much the parties spent and whether successful claimants actually recovered the award.

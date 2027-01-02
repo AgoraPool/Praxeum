@@ -17,18 +17,19 @@ readings:
   - equal-justice
   - ownership
   - courts
+sourceNumbers: [8]
 ---
 
-A mediator can help neighbors agree on a boundary without a fight. A farmer who gives up a strip of land for fear of retaliation also produces a peaceful outcome. Count both violence and the security of each side’s claim.
+Reducing violence is valuable even if the underlying claim remains contested. A weaker party might also accept a loss of land to avoid retaliation. A settlement rate alone cannot distinguish the two explanations.
 
 ## Objection
 
-The village elder’s relatives cultivate the disputed field. I signed the settlement because they control the only path to my farm. Why should a signature settle what I own?
+A negotiated settlement can preserve long-term relationships, recognise local evidence of use and avoid the costs of litigation. Formal proceedings may privilege written deeds over equally credible claims by people who lack documentation.
 
 ## Reply
 
-Record the disputed boundary before talks begin. Offer each side confidential advice, preserve [[road-access|existing access rights]] while the case is heard and let either side seek independent review. Follow up with people who withdrew claims as well as those who signed.
+The Liberian mediation study separately measured unresolved disputes, threats, violence and security of tenure. A short-term improvement in reported resolution did not persist at three years. Evidence of reduced threats or violence also depends on how the researchers account for testing multiple outcomes. Evaluating a settlement requires asking both parties about the agreement and checking who subsequently exercised the [[ownership|disputed rights]].
 
 ## Limit
 
-A Liberian training experiment found less violence among respondents reporting land disputes. Evidence that political connections shaped whose rights felt safer was more tentative. The experiment did not test these specific safeguards.
+Reports may reflect fear or changed expectations. Independent follow-up should include people who refused mediation and those who left the area.

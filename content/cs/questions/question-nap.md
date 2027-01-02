@@ -1,9 +1,9 @@
 ---
 title: Není vystěhování projevem agrese?
 next:
-  neglect: Může odmítnutí nakrmit dítě, které porušuje právo?
-  ownership: Proč bych měl uznat titul pronajímatele?
-  restitution: Jak bych získal zpět, co mě stálo nepravomocné vystěhování?
+  neglect: "Může rodič porušit práva dítěte tím, že mu odmítne dát jídlo?"
+  ownership: "Proč mám uznat vlastnické právo pronajímatele?"
+  restitution: "Jak se domohu náhrady škody za neoprávněné vystěhování?"
   pollution: Mohu bránit svůj domov proti neviditelnému znečištění?
   animal-rights: Musí bytost chápat povinnosti, aby mohla mít práva?
   utility: Mohou být práva jednotlivce v rozporu s tím, co si přejí všichni?

@@ -1,9 +1,9 @@
 ---
 title: Může rakouská ekonomie používat rovnice a experimenty?
-prompt: Lidská rozhodnutí se mění. Matematický model nás o ekonomii nikdy nic nenaučí.
+prompt: "Lidé svá rozhodnutí mění. Co se tedy můžeme o ekonomice dozvědět z matematických modelů?"
 next:
-  uncertainty: Jak můžeme bodovat prognózy?
-  public-audits: Co určí randomizovaný audit?
+  uncertainty: "Jak lze vyhodnotit přesnost předpovědí?"
+  public-audits: "Co zjistíme, když kontrolované projekty vybereme náhodně?"
 ---
 
 Dedukcí ověřujeme, zda z daných předpokladů plyne určitý závěr. Experimentem můžeme u vymezené skupiny ověřit předpověď o příčinném vztahu.

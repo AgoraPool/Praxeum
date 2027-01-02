@@ -2,9 +2,9 @@
 title: Stačí k vysvětlení úroku samotné čekání?
 prompt: Proč by měly peníze něco vynášet jen proto, že uplynul rok?
 next:
-  profits: Kolik výnosu majitele firmy platí za čekání?
-  expectations: Mohla by nízká sazba úvěru uvést investora v omyl?
-  stimulus: Kam se poděl nevyčerpaný příjem domácnosti?
+  profits: "Jaká část výnosu podnikatele je odměnou za čekání?"
+  expectations: "Může nízká úroková sazba vést investora k chybnému rozhodnutí?"
+  stimulus: "Co se v ekonomice děje s penězi, které domácnosti neutratí?"
 ---
 
 Pracovníci mohou chtít dostat zaplaceno už dnes za výrobek, který se prodá až příští rok. Podle Rothbarda přináší poskytnutí prostředků předem výnos i tehdy, když vlastník použije vlastní úspory a žádná banka mu nepůjčí.

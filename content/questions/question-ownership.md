@@ -18,18 +18,19 @@ tags:
 readings:
   - ownership
   - nap
+sourceNumbers: [1, 2, 3]
 ---
 
-First use gives a person a visible claim others can respect. Someone who clears and cultivates an unclaimed plot has a stronger claim to continue farming it than a newcomer who simply orders them off.
+First use offers a way to identify who has invested effort in a resource and would be harmed by losing access. A right to harvest a crop, a right to use a plot and a perpetual right to sell it are distinct claims.
 
 ## Objection
 
-The settler made the improvements. Nature supplied the soil. Why should everyone born later lose their equal claim to the value of the land itself?
+Cultivation creates crops and improvements. It does little to explain why one person may exclude later arrivals from a valuable location that nobody created, particularly when alternatives have disappeared.
 
 ## Reply
 
-A right to veto every use until all future people agree would leave no one free to plant. First use lets a farmer act while requiring the next arrival to respect the crop. That rule also protects a village’s [[commons|shared pasture]] against someone who fences it and declares himself the first owner.
+Secure use can protect long-term investment and reduce conflict over competing plans. The same reasons can support a limited tenure or a [[commons|shared title]] where people have long relied on overlapping uses. To justify permanent exclusive ownership, its defender must explain the boundaries of the claim and why the loss of others’ opportunities is permissible.
 
 ## Limit
 
-Priority helps settle disputes about existing use. A permanent right to sell the land or collect rent from later generations takes further argument.
+A rule for previously unclaimed resources cannot establish the validity of a present title without evidence about prior users, dispossession and subsequent transfers.

@@ -2,22 +2,22 @@
 title: Proč zrušit stát?
 next:
   consent: Proč bych neměl demokratické hlasování považovat za souhlas?
-  monopoly: Co když se vlády ujme jediná bezpečnostní agentura?
+  protection-cartel: Co když se vlády ujme jediná bezpečnostní agentura?
   courts: Nekoupí si bohatý klient příznivěji nakloněného soudce?
   calculation: Proč nemůžeme výrobu plánovat společně?
   transition: Jak by mohl stát zaniknout, aniž by vzniklo mocenské vakuum?
 ---
 
-Pokud skupina lidí potřebuje váš souhlas, aby od vás mohla vybírat peníze a vyloučit konkurenci, proč by měla některá z těchto podmínek odpadnout jen proto, že skupina získá úřední postavení? Anarchokapitalisté vycházejí u [[courts|soudů a policie]] ze stejného předpokladu svobody jako u vydávání novin.
+Anarchokapitalisté se ptají, proč stát smí vynucovat platby za ochranu a omezovat konkurenci mezi [[courts|soudy]], když by soukromé sdružení muselo obojí zdůvodnit. Vycházejí z předpokladu, že pro obě instituce platí stejná morální pravidla.
 
 ## Námitka
 
-Bez autority s posledním slovem mohou soupeřící bezpečnostní agentury proměnit právní spor ve válku. Když státní soud udrží mír, těží z toho i lidé, kteří jeho pravidla odmítají.
+I lidé, kteří se nikdy nedohodli na soudci, si mohou navzájem ublížit. Stát může zaručit projednání sporu a závazné rozhodnutí, i když by se vlivný žalovaný rozsudku rád vyhnul.
 
 ## Odpověď
 
-Dvě pojišťovny se mohou přít o viníka nehody a přitom se předem dohodnout, že spor svěří nezávislému rozhodci. Odmítání všech rozhodnutí zvenčí prodražuje vyřizování nároků oběma stranám. I monopol je ve střetu zájmů, když rozhoduje o stížnostech na vlastní jednání. Argument pro konkurenci závisí na tom, zda lidé mohou odejít od špatného poskytovatele a dál mít zajištěnou ochranu.
+Agentury, které spolu budou jednat opakovaně, se mohou na nezávislém přezkumu dohodnout předem. Státní monopol se také ocitá ve střetu zájmů, když projednává stížnosti na vlastní zaměstnance. To jsou důvody pro povolení alternativ. Zrušení státu vyžaduje ještě závěr, že žádná nepostradatelná záruka neospravedlňuje výlučné právo státu rozhodovat v poslední instanci.
 
 ## Meze argumentu
 
-Zásada souhlasu je morální předpoklad. Příklad pojišťoven ukazuje jednu z cest k dohodě. Otevřené zůstává, jak čelit kartelu, který používá nátlak, a jak chránit člověka, na něhož se nevztahuje žádná smlouva.
+U dobrovolného uspořádání zbývá vysvětlit, jak ochrání nečleny, jak obstojí při společném odporu silných účastníků a proč má rozhodnutí zavazovat i toho, kdo odmítá podmínky řízení.

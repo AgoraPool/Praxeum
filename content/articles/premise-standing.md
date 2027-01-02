@@ -1,40 +1,48 @@
 ---
-title: "Everyone affected deserves equal consideration."
+title: Each person has an equal claim to consideration.
 topic: Philosophy
 level: Beginner
 kind: Argument
-summary: "The mayor, the mechanic and a child all need water. Whose reasons count?"
-tags: [Equal standing, Moral status, Agency, Respect]
-notes: [self-ownership, animal-rights, neglect]
-challenges:
-  challenge-ph-dependence: "A rule based on independent choice leaves dependent people out."
-  question-animal-rights: "If suffering matters, why stop at human beings?"
-  question-welfare-comparisons: "Counting everyone equally requires comparing their well-being."
-  challenge-ph-loyalty: "I owe more to my own child than to a stranger."
-related: [animal-standing, guardianship, equal-justice]
+summary: Equal respect is compatible with differences in need, responsibility and ability to make decisions.
+tags:
+  - Equal standing
+  - Moral status
+  - Agency
+  - Respect
+related:
+  - animal-standing
+  - guardianship
+  - equal-justice
 sources:
-  - author: "Robin S. Dillon"
-    title: "Respect"
-    year: "Spring 2025 edition"
+  - author: Robin S. Dillon
+    title: Respect
+    year: Spring 2025 edition
     url: https://plato.stanford.edu/archives/spr2025/entries/respect/
-    note: "Stanford Encyclopedia of Philosophy, §§1.2 and 2.2 distinguish kinds of respect and explain Kant’s demand to respect persons as ends."
-  - author: "Agnieszka Jaworska and Julie Tannenbaum"
-    title: "The Grounds of Moral Status"
-    year: "Spring 2025 edition"
+    note: Stanford Encyclopedia of Philosophy, §§1.2 and 2.2 distinguish kinds of respect and explain Kant’s demand to respect persons as ends.
+  - author: Agnieszka Jaworska and Julie Tannenbaum
+    title: The Grounds of Moral Status
+    year: Spring 2025 edition
     url: https://plato.stanford.edu/archives/spr2025/entries/grounds-moral-status/
-    note: "Stanford Encyclopedia of Philosophy, §§2, 4 and 5 compare protection from interference, reasons for aid and the role of cognitive capacities."
+    note: Stanford Encyclopedia of Philosophy, §§2, 4 and 5 compare protection from interference, reasons for aid and the role of cognitive capacities.
+notes:
+  - self-ownership
+  - animal-rights
+  - neglect
+challenges:
+  challenge-ph-dependence: Basing rights on independent choice excludes people who need care.
+  question-animal-rights: If suffering matters, why limit rights to humans?
+  question-welfare-comparisons: Equal consideration requires comparing welfare across people.
+  challenge-ph-loyalty: Parents owe their own children more than they owe strangers.
 ---
 
-Two families wait at the pump with equally thirsty children and identical buckets. The mayor’s child gets water first solely because of the family name. Exchange the names. What changed about the children’s claims?
+Asking for a justification leaves open whose interests deserve consideration. A rule could require officials to explain themselves to landowners while ignoring tenants altogether. Equal moral standing adds a separate requirement. Every person affected has interests that count in their own right, even if they have little influence over the decision. [1]
 
-## Give a reason that survives the swap
+## Why give people equal standing?
 
-If one child is dangerously dehydrated, that child may need water first whichever family they belong to. We can defend unequal treatment when the difference matters for the decision. Equal standing denies that someone’s interests count for less merely because of who they are. [1]
+Pain, loss of liberty and the disruption of personal commitments matter to the person experiencing them. A difference in wealth or rank gives us no obvious reason to discount the same injury to someone poorer or less powerful. A defender of unequal standing needs to explain why the difference affects the importance of that injury.
 
-## Why accept even that?
+This argument begins with the judgment that comparable interests deserve comparable weight. Anyone who thinks that some people are intrinsically worth more can dispute that premise. Consistency alone cannot establish equality.
 
-A parent can have special duties to their own child. Why shouldn’t the mayor put family first? Suppose he gives his child his own ration. Now suppose he gives the child the next family’s ration. A reason to sacrifice his own share need not give him authority over theirs. To defend his public rule, he still owes the other parents a reason to accept it. Someone who values inherited privilege for its own sake can reject that demand. Consistency alone cannot settle it.
+## Which differences matter?
 
-## Whose choice?
-
-The children’s interests count even if they cannot run the pump or speak for themselves. Giving a mechanic authority to operate the valve may protect them. Giving the mechanic discretion to favor her family is another matter. We still need to decide when equal regard calls for help and when it calls for leaving someone free to decide. [2]
+A more serious illness can justify earlier treatment because the danger of delay is greater. Someone who cannot understand the risks may need support in deciding about treatment. That need changes how a decision should be made while leaving the person’s interest in relief intact. The capacity to make decisions and the capacity to suffer have different implications for what others owe us. [2]

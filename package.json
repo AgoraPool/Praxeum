@@ -26,6 +26,7 @@
     "test:cases": "node tests/investigations-browser.mjs",
     "test:pages": "node tests/pages-browser.mjs",
     "test:tree": "node tests/tree-browser.mjs",
+    "audit:tree": "npm run compile:content && node scripts/debate-routes.mjs",
     "compile:content": "node scripts/compile.mjs",
     "precheck:content": "npm run compile:content && node scripts/reports.mjs",
     "pretest": "npm run precheck:content",

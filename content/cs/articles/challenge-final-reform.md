@@ -1,47 +1,41 @@
 ---
-title: Proč zachovat státní soud, když soukromá arbitráž funguje?
+title: "Obešla by se soukromá arbitráž bez státních soudů?"
 topic: Law
+level: Advanced
 kind: Critique
-level: Academic
-summary: "Soud může hrát důležitou roli, i když neprojedná jediný případ. Jak bychom to ověřili?"
-tags: [Arbitráž, Vymáhání práva, Trhy v Champagne, Alternativní scénář, Kupecké právo]
+summary: "Strany se mohou dohodnout mimosoudně právě proto, že vědí, co by následovalo při odmítnutí dohody. Historické prameny a experimenty pomáhají rozlišit možné příčiny."
+tags: [Arbitration, Merchant law, Champagne fairs, Institutional comparison]
 notes: [historical-comparison, informal-settlement, transition]
 challenges:
-  question-historical-comparison: "Udržela někdy celá společnost právní řád bez ústřední donucovací moci?"
-  question-informal-settlement: "I za pokojným urovnáním sporu se může skrývat zastrašování."
-  question-transition: "Zrušení státní pojistky může zničit samotné předpoklady reformy."
-  challenge-pr-selection: "Soukromé soudy možná řeší jen ty nejsnazší případy."
+  challenge-pr-selection: "K rozhodcům se možná dostávají jen spory, u nichž je dohoda nejsnazší."
+  challenge-final-trust: "Lepší státní soudy by mohly snížit zájem o místní alternativy."
+  question-historical-comparison: "Udržela někdy nějaká společnost právní řád bez ústřední donucovací moci?"
+  question-informal-settlement: "Za některými dohodami může být zastrašování."
+  question-transition: "Zrušením veřejné záruky mohou zaniknout podmínky, za nichž reforma fungovala."
 related: [merchant-law, courts, state-origins]
 sources:
-  - author: Jeremy Edwards and Sheilagh Ogilvie
+  - author: "Jeremy Edwards & Sheilagh Ogilvie"
     title: "What lessons for economic development can we draw from the Champagne fairs?"
     year: "2012"
-    url: https://sheilaghogilvie.com/wp-content/uploads/publications/Edwards-Ogilvie-2012-Champagne-Fairs.pdf
-    note: "Explorations in Economic History 49, s. 133–134 o správcích a veřejném vymáhání práva, s. 139 o konfiskacích. Stejné veřejné pravomoci mohly obchod usnadnit i poškodit."
-  - author: Paul R. Milgrom, Douglass C. North and Barry R. Weingast
-    title: "The Role of Institutions in the Revival of Trade: The Law Merchant, Private Judges, and the Champagne Fairs"
-    year: "1990"
-    url: https://ideas.repec.org/a/bla/ecopol/v2y1990i1p1-23.html
-    note: "Economics & Politics 2, s. 1–23. Model popisuje motivaci zjišťovat dřívější jednání obchodníků a respektovat rozhodnutí soudců."
-  - author: Elinor Ostrom
-    title: "Beyond Markets and States: Polycentric Governance of Complex Economic Systems"
-    year: "2010"
-    url: https://www.aeaweb.org/articles?id=10.1257/aer.100.3.641
-    note: "American Economic Review 100, s. 641–672. Porovnejte uspořádání služeb ve velkých městech a správy společných zdrojů."
+    url: "https://sheilaghogilvie.com/wp-content/uploads/publications/Edwards-Ogilvie-2012-Champagne-Fairs.pdf"
+    note: "Explorations in Economic History 49, s. 131–148, zejména oddíl 4 na s. 141–144. Jmenování správců trhů, odvolání a souběh několika soudních pravomocí."
+  - author: "Alexandra C. Hartman, Robert A. Blair & Christopher Blattman"
+    title: "Engineering Informal Institutions: Long-Run Impacts of Alternative Dispute Resolution on Violence and Property Rights in Liberia"
+    year: "2021"
+    url: "https://chrisblattman.com/documents/research/2020.ADR_JP.pdf"
+    note: "Journal of Politics 83, doi 10.1086/709431. Oddíl o randomizaci a odhadu účinků a tabulka 1, výsledky za všechny obyvatele po jednom roce a po třech letech."
 ---
 
-Každý dodavatel v obci zaplatí, co mu rozhodce uloží. Deset let se nikdo neobrátil na státní soud. Platili by dodavatelé dál, kdyby se soud zítra zavřel?
+Když neúspěšná strana dobrovolně splní rozhodčí nález, může k tomu mít různé důvody. Může jí záležet na budoucích obchodech, hrozit ztráta složené jistoty nebo může očekávat, že při nesplnění povinnosti nařídí státní soud zabavení jejího majetku. Právě kvůli poslední možnosti se z malého počtu případů soudního vymáhání obtížně usuzuje, co by se stalo po jeho zrušení.
 
-## Dvě vysvětlení téhož výsledku
+## Co víme o trzích v Champagne?
 
-Nezaplacením by dodavatel ušetřil 100 korun. V první obci by vyloučením z budoucích zakázek přišel o 130 korun. Ve druhé by ztratil jen 20 korun, ale věrohodná hrozba státního vymáhání zvyšuje očekávané náklady o dalších 110 korun. Předpokládejme, že náklady se sčítají a dodavatele zajímá jen očekávaný peněžní výsledek. Oba zaplatí. Zrušíme-li možnost státního vymáhání, změní chování jen druhý. Čísla ilustrují, jaké srovnání nám chybí.
+Obchodník, který počítá s dalšími obchody, může vyloučením z trhu ztratit víc, než kolik ho stojí splacení dluhu. I když se dva obchodníci setkají jen jednou, může jim záležet na tom, co se o nich ostatní dozvědí ze společné evidence nesplacených dluhů. Takové uspořádání vyžaduje spolehlivé ověření totožnosti, možnost napadnout chybný záznam a důvod, proč by ostatní měli odmítnout výhodný obchod s neplatičem.
 
-## Co víme z historie?
+Často se v této souvislosti uvádějí středověké trhy v Champagne. Edwards a Ogilvieová doložili, že pravomoc správců trhů pocházela od hrabat ze Champagne a později od francouzských králů. V roce 1287 se obchodníci z Châlons-sur-Marne proti příkazu zabavit sukno odvolali k pařížskému parlamentu, který tehdy působil jako soud. Obchodníci měli na výběr z více soudů a současně mohli využít veřejnou moc k vymáhání závazků. Prameny tak vylučují výklad, podle něhož šlo o čistě soukromé uspořádání. Nakolik by stačila samotná obava o pověst, z nich určit nelze. [1]
 
-Model kupeckého práva vysvětluje, proč mohou zprávy o nesplněných rozsudcích ohrozit budoucí obchody natolik, že se dlužníkovi vyplatí zaplatit. [2] Edwards a Ogilvie dokládají, jaké pravomoci měli veřejní činitelé na středověkých trzích v Champagne. Dokládají i konfiskace, které obchodu uškodily. [1] Model ukazuje jeden možný mechanismus. Podle historických záznamů lze těžko připsat úspěch výhradně pověsti obchodníků nebo předpokládat, že veřejná moc vždy pomáhá.
+## Jak získat přesnější srovnání?
 
-## Jaký výsledek by změnil odpověď?
+Do srovnání patří i lidé, kteří by v jednom z uspořádání vůbec nedokázali svůj nárok uplatnit. Pokud výzkumníci osloví obyvatele celého území, mohou vedle projednaných případů zachytit také nevyřešené spory. V Libérii vědci náhodně vybrali obce, kde mělo proběhnout školení ve vyjednávání a mediaci, a poté se dotazovali obyvatel. Po roce byl odhadovaný podíl obyvatel s nevyřešeným pozemkovým sporem o dva procentní body nižší než v kontrolní skupině, kde činil 7 %. Statistická průkaznost výsledku závisela na korekci pro souběžné testování více ukazatelů. Po třech letech se odhad rozdílu blížil nule. [2]
 
-Hledejme podobné rozhodčí nálezy, z nichž jen některých se dotkla změna právní vymahatelnosti. Ověřme, zda se platební morálka obou skupin před změnou vyvíjela podobně a zda se nezměnilo i to, kdo arbitráž využil. Sledujme také lidi, kteří o přístup přišli, zpožděné platby a neuhrazené škody. Porovnejme stálé dodavatele s končícími firmami, pro něž už budoucí obchod nemá velkou cenu.
-
-Jestliže se placení zhorší jen u končících firem, mohla by pomoci předem složená jistota. Pokud však bez státních soudů nelze uhlídat ani správce jistot, problém se pouze přesunul. Dokud navržená náhrada nezvládne obě úlohy, zůstává smíšený systém vážnou alternativou. [3]
+Experiment změnil dostupnost školení při zachování okolního právního řádu. Závislost arbitráže na státním vymáhání by šlo zkoumat přímočařeji při změně pravidel, která určuje, jaké druhy nálezů soudy vykonají. Věrohodné srovnání by zahrnulo podobné nároky nedotčené změnou, prověřilo předchozí vývoj a sledovalo změny smluv, výše jistot i ochoty přistoupit na arbitráž. Kdybychom sledovali pouze ty, kteří s ní souhlasí i po změně, mohl by nám nejdůležitější dopad uniknout.

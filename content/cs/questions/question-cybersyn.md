@@ -1,9 +1,9 @@
 ---
 title: Neukázal chilský Cybersyn, že plánování funguje?
 next:
-  participation: Co když do hlášení přidám místní priority?
-  walmart: Existuje v dnešním maloobchodě příklad plně rozvinutého systému?
-  market-socialism: Mohl bych síť propojit s účetními cenami?
+  participation: "Co kdyby hlášení z podniků zachycovala i místní priority?"
+  walmart: "Jak dnes podobné plánování funguje ve velkých obchodních řetězcích?"
+  market-socialism: "Co kdyby síť při plánování využívala i účetní ceny?"
 ---
 
 Cybersyn pomohl Chile koordinovat dopravu za mimořádné situace. [[calculation|Problém ekonomické kalkulace]] jde dál. Jak porovnat dlouhodobé investice, když o výrobní prostředky nemohou usilovat nezávislí kupci?

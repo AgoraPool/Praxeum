@@ -1,26 +1,26 @@
 ---
 title: Nevytvořily by si konkurenční bezpečnostní agentury zase stát?
-prompt: Když se všechny pojišťovny musí přidat k jedné síti, nevynalezli jsme jen znovu stát?
+prompt: "Pokud se každá pojišťovna musí připojit k jediné síti, v čem se taková síť liší od státu?"
 next:
-  warlords: Proč by mě ozbrojená síť vůbec nechala odejít?
-  rich-clients: Mohou velcí klienti utvářet pravidla sítě?
-  consent: Znamená pobyt v oblasti, že souhlasím s jejími pravidly?
+  warlords: "Proč by mi ozbrojená organizace dovolila odejít?"
+  rich-clients: "Mohou velcí klienti ovlivnit pravidla sítě?"
+  consent: "Znamená pobyt na určitém území souhlas s jeho pravidly?"
 ---
 
-Nezávislé agentury mohou vzájemně uznávat svá rozhodnutí a přitom si ponechat možnost z dohody vystoupit. Samotný společný postup při odvolání nedává žádné z nich poslední slovo ve sporech s lidmi, kteří k dohodě nepřistoupili.
+Několik agentur může sdílet odvolací postup, aniž si činí nárok na výlučnou pravomoc na určitém území. Jiný druh moci získává síť ve chvíli, kdy může nečlenům bránit ve vymáhání oprávněných nároků vůči členům.
 
 ## Námitka
 
-Nozick tvrdí, že klienti se mohou bránit nespolehlivému řízení. Dominantní síť by mohla skončit rozhodováním, kteří soupeři jsou v bezpečí, a odškodnit lidi, jejichž vlastní možnosti vymáhání blokuje.
+Podle Nozicka se lidé mohou bránit nebezpečně nespolehlivému řízení. Je-li některá síť dost silná, aby výkonu rozhodnutí zabránila, může časem sama určovat, která řízení splňují její požadavky, a nabídnout ochranu lidem, které její zákazy znevýhodňují.
 
 ## Odpověď
 
-Dvě sítě by mohly podat námitky vůči třetí komisi vybrané pro každý spor. Oba mohli změnit partnery a ani jeden nemohl zakázat soupeři sloužit ochotným klientům. To je protipříklad tvrzení, že spolupráce nutně vytváří stát.
+Právo bránit se nespolehlivému rozsudku by měl i člověk stojící mimo síť. Vzájemný přezkum je možný, když mají obě strany důvod uznat nezávislý výrok. Obtížnější je vysvětlit, proč by nejsilnější síť přijala rozhodnutí ve svůj neprospěch, pokud může toho, kdo její postup napadl, jednoduše vyloučit.
 
 ## Meze argumentu
 
-Kdyby síť mohla silou zbraní bránit vstupu i těm, kdo splňují podmínky, měla by moc, kterou samotný [[monopoly|vysoký podíl na trhu]] nevysvětluje.
+Je rozdíl mezi [[monopoly|velkým podílem na trhu]] a pravomocí zakázat konkurenci. Může-li síť násilím vyloučit stejně spolehlivé konkurenty bez možnosti přezkumu, poskytuje tento rozdíl nečlenům jen malou praktickou ochranu.
 
 ## Jak tvrzení ověřit
 
-Dejte outsiderovi stejné procesní záruky jako stávající. Může vymáhat platné ocenění vůči členovi bez svolení sítě?
+Může způsobilý konkurent vymoci oprávněný nárok vůči členovi sítě? Kdo posuzuje jeho způsobilost a může nečlen rozhodnutí napadnout bez svolení sítě?

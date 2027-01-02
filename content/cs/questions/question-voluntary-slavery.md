@@ -3,7 +3,7 @@ title: Může člověk prodat své právo odmítnout budoucí příkazy?
 prompt: Když patřím sám sobě, proč se nemohu prodat, abych zachránil svůj statek?
 next:
   conscription: Může dobrovolník opustit armádu, když začne válka?
-  punishment: Může neplacené restituce někdy ospravedlnit nucenou práci?
+  punishment: "Může nezaplacená náhrada škody ospravedlnit nucenou práci?"
   natural-law: Která práva vyplývají z mé schopnosti volby?
 ---
 

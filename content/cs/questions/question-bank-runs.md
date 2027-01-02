@@ -1,9 +1,9 @@
 ---
 title: Může hromadný výběr vkladů položit i solventní banku?
-prompt: Když moje banka zkrachuje, jakmile lidé požádají o své peníze, byla vůbec někdy solventní?
+prompt: "Když banka neustojí hromadný výběr vkladů, znamená to, že ani předtím její majetek nestačil na pokrytí všech závazků?"
 next:
   deposit-insurance: Kdo by měl chránit můj vklad?
-  free-banking: Pomohly by konkurenční banky rivalovi splnit výběry?
+  free-banking: "Pomohly by ostatní banky konkurentovi vyplatit vklady?"
 ---
 
 Ano. Hodnota úvěrů poskytnutých bankou může v době jejich splatnosti převyšovat její dluhy, a přesto jí dnes může chybět hotovost na výplatu vkladů.

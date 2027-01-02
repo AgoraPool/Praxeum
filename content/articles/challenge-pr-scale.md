@@ -1,30 +1,33 @@
 ---
-title: "Can enough defenders arrive at once?"
+title: "Can voluntary associations organize territorial defence?"
 topic: Law
 level: Intermediate
 kind: Critique
-summary: "The insurer can afford a patrol. Who keeps a reserve ready for a regional crisis?"
+summary: "The hard part is maintaining a force that can respond together when several regions need help at once."
 tags: ["Peacekeeping", "Defense", "Coordination"]
-notes: [civilian-immunity, conscription, defense]
+notes: ["civilian-immunity", "conscription", "defense"]
 challenges:
-  question-conscription: "If volunteers fall short, a draft may be necessary."
-  question-civilian-immunity: "The alliance might save subscribers at the expense of civilians outside it."
-  question-defense: "Everyone benefits from a reserve force, so each town may wait for others to pay."
-related: [civilian-protection, war-and-exit]
+  challenge-pr-emergency: "Joint command could turn into permanent political authority."
+  question-conscription: "Volunteers may be too few to defend everyone."
+  question-civilian-immunity: "Decisions about defence can put civilians at unacceptable risk."
+  question-defense: "People who never contribute still benefit from deterrence."
+related: ["civilian-protection", "war-and-exit"]
 sources:
   - author: "Lisa Hultman, Jacob Kathman and Megan Shannon"
     title: "United Nations Peacekeeping and Civilian Protection in Civil War"
     year: "2013"
-    url: https://ideas.repec.org/a/wly/amposc/v57y2013i4p875-891.html
-    note: "American Journal of Political Science 57(4), pp. 875–891. Abstract, monthly personnel and civilian deaths in African armed conflicts from 1991 to 2008."
+    url: "https://jacobkathman.weebly.com/uploads/1/5/5/5/15556812/9_hultman-kathman-shannon-ajps2013.pdf"
+    note: "American Journal of Political Science 57 (2013), Table 1, models 1, 4 and 5, and Figures 4–5."
 ---
 
-Six villages contract with the same firm. Each pays for an emergency crew of ten. For isolated incidents one crew might serve them all. A regional crisis could leave fifty promised places unfilled.
+A mutual defence agreement allows local organizations to share training, information and equipment. An attack that threatens all members at once limits how far they can rely on reserves elsewhere. If each member counts the same reserve unit as available for its own defence, the alliance can promise more than it can deliver.
 
-## The argument for scale
+## What centralized command offers
 
-Hultman and colleagues found fewer civilians targeted with violence when UN peacekeeping missions in African conflicts included more troops and police. Deployment responds to conditions on the ground, which complicates causal estimates. These were peacekeeping operations. Defending against an invasion could demand much more. [1]
+A common command can allocate scarce personnel where they are most needed and a tax base can finance readiness between wars. Concentrating command also exposes the whole system to errors at the top. A voluntary alliance can delegate operations in advance, but must settle priority disputes, fund common capacity and ensure that members honour costly commitments under pressure.
 
-## Try a simultaneous call
+## Evidence on personnel and civilian safety
 
-The villages could share a command for emergencies, verify staffing against other contracts and pay for standby capacity. Ask each village and the public alternative to demonstrate what remains available after the other five call for help. One command can coordinate faster. Limiting its authority once the emergency ends is a separate task.
+Hultman, Kathman and Shannon studied monthly observations from African civil conflicts between 1991 and 2008. Larger UN troop and police deployments were associated with fewer civilians deliberately killed by combatants. Observers showed a different pattern. The authors examined mission selection and timing, although changing battlefield conditions could influence both deployment and killings. [1]
+
+Personnel with different roles cannot be counted as interchangeable. Whether a voluntary alliance can sustain enough deployable forces to deter an invasion remains open. UN missions relied on contributions by states and had different operational aims.

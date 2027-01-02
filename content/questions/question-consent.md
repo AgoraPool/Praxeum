@@ -19,18 +19,19 @@ readings:
   - consent
   - taxation
   - ancap
+sourceNumbers: [1, 2, 3, 5, 6]
 ---
 
-A ballot can express a preference between candidates without promising obedience to either. Anarcho-capitalists ask what authority each voter actually agreed to grant.
+A vote usually records which of the available outcomes a person prefers. Whether it also creates an obligation to obey the result depends on what the voter could reasonably be understood to have agreed to.
 
 ## Objection
 
-Everybody relies on common rules. A person who votes when they expect to win and rejects the result when they lose gets an advantage over neighbors who play fairly.
+People who take part when they expect to win and reject the rules whenever they lose seem to claim an unfair privilege. Others have accepted political losses on the understanding that everyone will do likewise.
 
 ## Reply
 
-Suppose a council votes on demolishing your home. You join the campaign against demolition because losing would be disastrous. Your participation is compatible with denying the council any right to take your house. A [[commons|cooperative]] whose members expressly delegated renovation decisions has a stronger claim to bind them.
+An agreement to delegate certain decisions to a majority can create an obligation, as it can in a [[commons|cooperative]]. In a political election, the result applies even to those who abstain. A person who votes to limit the damage of a policy may consistently dispute the authority to enact it. Participation alone therefore leaves the scope of any promise uncertain.
 
 ## Limit
 
-Even without a promise, a fair institution might deserve support for protecting vulnerable people. That argument depends on what the institution does and whom it protects.
+The case for complying with a fair procedure can rest on reciprocity or the need to protect others. Those arguments require an account of fairness and of the limits of what a majority may decide.

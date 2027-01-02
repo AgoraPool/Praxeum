@@ -1,9 +1,9 @@
 ---
-title: How could a state disappear without a power vacuum?
-prompt: The first group with weapons would inherit the tax office.
+title: "How could a state relinquish power without leaving a vacuum?"
+prompt: "If an armed group takes control of the courts and property records, what could stop it from collecting taxes?"
 next:
-  privatization: Who inherits public assets?
-  warlords: What restrains a new ruler?
+  privatization: "Who has a claim to the public assets being transferred?"
+  warlords: "What could prevent a security provider from taking power?"
 order: 108
 simulator: exit-ledger
 proof: Division.cash_constraint
@@ -18,26 +18,27 @@ kind: Institutional
 readings:
   - state-origins
 sourceNumbers:
+  - 8
   - 1
   - 2
   - 3
 group: Public institutions
 ---
 
-A voluntary alternative can be tried before exclusive authority ends. Failure is especially costly where security or title depends on a single record keeper.
+A state can admit competitors before withdrawing from a service. This allows people to try alternatives while preserving access to existing records, appeals and remedies. A successful trial may still depend on the public institutions scheduled to close.
 
 ## Objection
 
-An incumbent can capture the transfer. Strong associations can block rivals, leaving nominal exit and a [[protection-cartel|new territorial ruler]].
+Whoever controls records of ownership and unsettled claims can make departure costly by refusing to recognize a transfer. If the strongest providers also agree to reject outsiders’ decisions, even several competing firms can form a [[protection-cartel|territorial monopoly]].
 
 ## Reply
 
-Start with contested services where users can retain alternatives. Make case files portable, secure outstanding claims independently, agree interagency appeal before withdrawal and test switching against the strongest incumbent.
+One option is to let people obtain authenticated copies of their records and transfer pending cases without forfeiting claims. Different providers could recognize common standards for evidence and submit disputed transfers to an independent tribunal. The public authority could retain responsibility for existing cases until the new process works in contested cases.
 
 ## Limit
 
-These checks presuppose enough cooperation to bind powerful actors. No sequence supplied here guarantees voluntary enforcement against an armed defecting coalition.
+An armed coalition may disregard a judgment. A transition plan has to explain why it would comply after public enforcement ends, especially when it stands to gain from a refusal.
 
 ## Test
 
-Can a dissenter keep title, move a claim and obtain review without buying the incumbent’s protection? Try the case before authority is transferred.
+Examine recent transfers involving the largest provider. Could a former client retain title, pursue an appeal and collect compensation after switching? Identify any step that required a public court or police intervention.

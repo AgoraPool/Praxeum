@@ -1,39 +1,58 @@
 ---
-title: "Je veto menšiny spravedlivější než vláda většiny?"
+title: Dává rovný hlas každého většině právo rozhodovat?
 topic: Philosophy
 level: Intermediate
 kind: Critique
-summary: "Má-li čerpadlo jediné nastavení, přiklání se i nečinnost k jedné straně."
-tags: [Political equality, Democracy, Majority rule, Veto]
-notes: [consent, holdout, commons]
-challenges:
-  question-commons: "Ať pravidla společně určí lidé odkázaní na vodu."
-  question-consent: "Pokud jsem hlasoval, souhlasil jsem s postupem."
-  challenge-ph-fairness: "K rovnému zacházení patří i rozdělení nákladů."
-related: [consent, public-goods, liberty-pareto]
+summary: Také právo menšiny vetovat změnu vyžaduje obhajobu, pokud dosavadní uspořádání zatěžuje ostatní.
+tags:
+  - Political equality
+  - Democracy
+  - Majority rule
+  - Veto
+related:
+  - consent
+  - public-goods
+  - liberty-pareto
 sources:
-  - author: "Fabienne Peter"
-    title: "Political Legitimacy"
-    year: "Spring 2025 edition"
+  - author: Fabienne Peter
+    title: Political Legitimacy
+    year: Spring 2025 edition
     url: https://plato.stanford.edu/archives/spr2025/entries/legitimacy/
-    note: "Stanford Encyclopedia of Philosophy, oddíly 4.1–4.3 porovnávají ospravedlnění demokracie založená na důsledcích, na postupu rozhodování i na kombinaci obojího."
-  - author: "Richard Dagger and David Lefkowitz"
-    title: "Political Obligation"
-    year: "Spring 2025 edition"
+    note: Stanford Encyclopedia of Philosophy, oddíly 4.1–4.3 porovnávají ospravedlnění demokracie založená na důsledcích, na postupu rozhodování i na kombinaci obojího.
+  - author: Richard Dagger and David Lefkowitz
+    title: Political Obligation
+    year: Spring 2025 edition
     url: https://plato.stanford.edu/archives/spr2025/entries/political-obligation/
-    note: "Stanford Encyclopedia of Philosophy, oddíly 4.1–4.4 porovnávají souhlas, férovou spolupráci, členství a přirozenou povinnost. Oddíl 4.2 rozebírá Harta, Nozicka a Kloska."
+    note: Stanford Encyclopedia of Philosophy, oddíly 4.1–4.4 porovnávají souhlas, férovou spolupráci, členství a přirozenou povinnost. Oddíl 4.2 rozebírá Harta, Nozicka a Kloska.
+  - author: Harrison Frye and George Klosko
+    title: Democratic Authority and Respect for the Law
+    year: "2017"
+    url: https://uva.theopenscholar.com/files/george-klosko/files/documents/democratic-authority-and-respect-for-the-law.pdf
+    note: Law and Philosophy 36, s. 1–23. Oddíly IV–V, zejména s. 15, 19–20 a 22–23, rozlišují povinnost brát demokratické rozhodnutí vážně a povinnost poslechnout.
+  - author: Benjamin A. Olken
+    title: "Direct Democracy and Local Public Goods: Evidence from a Field Experiment in Indonesia"
+    year: "2010"
+    url: https://economics.mit.edu/research/publications/direct-democracy-and-local-public-goods-evidence-field-experiment-indonesia
+    note: American Political Science Review 104(2), s. 243–267. Tabulky 1, 7 a 9 popisují rozdělení obcí do skupin, škály odpovědí a zohlednění vlastností projektu.
+notes:
+  - consent
+  - holdout
+  - commons
+challenges:
+  question-commons: O zdroji by měli společně rozhodovat lidé, kteří ho užívají.
+  question-consent: Hlasováním dávám najevo, že jsem přijal pravidla rozhodování.
+  challenge-ph-fairness: K rovnému zacházení patří i rozdělení nákladů.
+  challenge-ph-duty: Spravedlivé instituce musíme podporovat i bez předchozího souhlasu.
 ---
 
-Jedno čerpadlo dokáže zajistit vysoký tlak buď ráno, nebo večer. Obojí nezvládne. Původní nastavení vyhovuje šesti domácnostem. Vyžaduje-li změna jednomyslnost, může jediná z těch šesti nechat ostatní čtyři čekat donekonečna.
+Když nelze současně uskutečnit dvě protichůdná rozhodnutí, má každý důvod odmítat postup, který dává některým lidem trvalou převahu. Podle obhájců demokratické autority vyžaduje rovné postavení občanů, abychom se řídili spravedlivě přijatým společným rozhodnutím i tehdy, když ho považujeme za chybné. Kdyby každý sám určoval, kdy se podřídí, mohli by znovu získat výhodu ti, kdo mají dost sil klást odpor. [1]
 
-## Proč záleží na samotném hlasování?
+## Úcta ke spoluobčanům
 
-O vhodném rozvrhu se mohou přít i rozumní lidé. Když se všichni musejí řídit jedinou odpovědí, spravedlivé hlasování dává každému stejný podíl na jejím vzniku. Podle zastánců tohoto postupu mohou mít přehlasovaní důvod výsledek respektovat, i kdyby se dodávky vody zhoršily. Kritik, který pouze upozorní na omylnost většiny, tuto námitku míjí. [1]
+Podle Frye a Kloska zasluhuje demokraticky přijatý zákon vážnou pozornost, protože zachycuje uvážený úsudek spoluobčanů o společných záležitostech. Povinnost poslechnout však závisí i na důvodech, jako je ochrana lidí před újmou nebo spravedlivý podíl na společných nákladech. Odpůrce zákona může názory druhých důkladně zvážit a dojít k závěru, že vymáhání zákona by porušilo práva menšiny. [2, 3]
 
-## Kdo hlasuje a o čem?
+## Co se změní při přímém hlasování?
 
-Pokud obyvatelé už čerpadlo sdílejí, dává smysl společně rozhodovat o jeho provozu. Co když vedle deseti vlastníků užívají čerpadlo i čtyři rodiny v nájmu, které vlastníci z hlasování vyloučili? Z výsledku hlasování nevyčteme, zda měli hlasovat i nájemníci. Ani nám neřekne, zda pravomoc rozhodovat o provozu společného čerpadla zahrnuje i právo nařídit Evě neplacené směny.
+Olken v 49 indonéských obcích náhodně určil, zda budou návrhy projektů vybírat zástupci na schůzi, nebo sami obyvatelé přímým hlasováním. Na čtyřstupňové škále převedené na hodnoty od nuly do jedné se při přímém hlasování průměrné hodnocení spravedlnosti vybraného návrhu zvýšilo o 0,060 se směrodatnou chybou 0,027. Rozdíl přetrval i po zohlednění vlastností projektu. [4]
 
-## Co musí obhájit libertarián?
-
-Navrhněme střídání rozvrhů nebo instalaci zásobníku. Také tyto návrhy něco stojí a někdo o nich musí rozhodnout. Je-li jediné řešení pro všechny opravdu nevyhnutelné, musí odpůrce hlasování vysvětlit, proč se ke čtyřem rodinám chová spravedlivěji staré nastavení, los nebo rozhodnutí soukromého vlastníka. I povinnost přijmout férový výsledek v tomto případě by měla svůj předmět a meze. [2]
+Výsledky svědčí o významu účasti pro vnímání spravedlnosti. Neurčují, zda měli právo hlasovat i lidé vyloučení z rozhodování nebo zda se odpůrci museli výsledku podřídit.

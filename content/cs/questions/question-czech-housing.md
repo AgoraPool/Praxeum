@@ -1,7 +1,7 @@
 ---
 title: Je bydlení v Česku stále méně dostupné?
 next:
-  housing-supply: Jak mi může pomoci byt, na který nemám?
+  housing-supply: "Jak mi může pomoci výstavba bytů, které si nemohu dovolit?"
   rent-control: Může regulace nájemného pomoci stávajícím nájemníkům a uškodit nově příchozím?
   inequality: Znamenají větší příjmové rozdíly větší chudobu?
 ---

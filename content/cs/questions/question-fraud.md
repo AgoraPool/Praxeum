@@ -2,9 +2,9 @@
 title: Jak může být dobrovolná směna krádeží?
 prompt: Účet za opravu jsem zaplatil dobrovolně. Co když mechanik díl vůbec nenamontoval?
 next:
-  punishment: Kolik mohu tvrdit, když je lež prokázána?
-  courts: Kdo rozhoduje o tom, kdy se dva odborníci neshodnou?
-  drug-prohibition: Měl by být prodávající také odpovědný za riziko, které zveřejnil?
+  punishment: "Jakou náhradu mohu požadovat, když se prokáže podvod?"
+  courts: "Kdo rozhodne spor, když se dva znalci neshodnou?"
+  drug-prohibition: "Odpovídá prodejce i za riziko, na které kupujícího předem upozornil?"
 ---
 
 Pokud byla podmínkou platby montáž nové baterie a automechanička úmyslně ponechala ve voze starou, přijala peníze bez splnění dohodnuté podmínky. Zákazník se rozhodoval na základě smyšleného údaje.

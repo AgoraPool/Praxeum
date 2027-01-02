@@ -2,8 +2,8 @@
 title: Dostávají lidé díky podpoře v nezaměstnanosti zaplaceno za to, že nepracují?
 prompt: Proč mě trestat za to, že si chci dát čas na hledání práce, která mi sedne?
 next:
-  automation: Co když stroj eliminoval mé povolání?
-  unions: Udržují odbory ostatní uchazeče o zaměstnání venku?
+  automation: "Co když kvůli automatizaci moje povolání zaniklo?"
+  unions: "Brání odbory dalším uchazečům získat práci?"
 ---
 
 Kdo po nástupu do práce přijde o týdenní podporu, má z přijetí nabídky menší okamžitý finanční prospěch. Rothbard předpovídá delší nezaměstnanost. Člověku, kterému chybějí peníze na nájem, však podpora může dát čas najít práci, v níž vydrží déle.

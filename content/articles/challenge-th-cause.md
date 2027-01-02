@@ -1,39 +1,55 @@
 ---
-title: "Two contractors took the same risk. Must the victim identify the culprit?"
+title: Who bears the risk of uncertainty about causation?
 topic: Law
-level: Intermediate
+level: Advanced
 kind: Argument
-summary: "A lost pressure log exposes a conflict between protecting the accused and giving a victim a remedy."
-tags: ["Causation", "Tort law", "Burden of proof", "Summers v Tice", "Pollution"]
-notes: [pollution, restitution, nonmembers]
-challenges:
-  pollution: "Hundreds of small discharges can combine to cause an injury."
-  question-nonmembers: "Only the firms can afford experts to interpret the pressure data."
-  question-restitution: "Even proven liability is useless when the company has no assets."
-related: [pollution, victims-remedies, equal-justice]
+summary: Several defendants can each create a wrongful risk even when only one of them caused the injury.
+tags:
+  - Causation
+  - Tort law
+  - Burden of proof
+  - Summers v Tice
+  - Pollution
+related:
+  - pollution
+  - victims-remedies
+  - equal-justice
 sources:
-  - author: "Supreme Court of California"
-    title: "Summers v. Tice"
+  - author: Supreme Court of California
+    title: Summers v. Tice
     year: "1948"
     url: https://law.justia.com/cases/california/supreme-court/2d/33/80.html
-    note: "33 Cal. 2d 80, pp. 85–88, especially paragraph [6]. The opinion shifts the burden on causation in the two-hunter case."
-  - author: "Murray N. Rothbard"
-    title: "Law, Property Rights, and Air Pollution"
+    note: 33 Cal. 2d 80, pp. 85–88, especially paragraph [6]. The opinion shifts the burden on causation in the two-hunter case.
+  - author: Murray N. Rothbard
+    title: Law, Property Rights, and Air Pollution
     year: "1982"
     url: https://cdn.mises.org/Law%2C%20Property%20Rights%2C%20and%20Air%20Pollution_2.pdf
-    note: "Cato Journal 2(1), pp. 55–99. In the linked reprint see p. 140 on strict causality and p. 165 on independent contributions to damage."
+    note: Cato Journal 2(1), pp. 55–99. In the linked reprint see p. 140 on strict causality and p. 165 on independent contributions to damage.
+  - author: Qian Di and colleagues
+    title: Air Pollution and Mortality in the Medicare Population
+    year: "2017"
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC5766848/
+    note: New England Journal of Medicine 376. Methods, Table 2, two-pollutant analysis, and discussion of exposure measurement error.
+notes:
+  - pollution
+  - restitution
+  - nonmembers
+challenges:
+  pollution: Small emissions from many sources can combine to cause a single injury.
+  question-nonmembers: A person without money may have no way to present expert evidence.
+  challenge-th-insolvency: Proving responsibility still leaves victims exposed to insolvency.
 ---
 
-Two contractors independently run unsafe pressure tests. Exactly one ruptures the pipe. A power cut erases the timing record. The shopkeeper can prove both firms acted negligently toward her and one caused the flood, yet cannot say which one. If she must prove each firm’s individual responsibility, both may walk away.
+In Summers v. Tice, two hunters negligently fired toward the plaintiff. The evidence implicated both in dangerous conduct and established that one of them caused the principal injury. The plaintiff could not identify which. Requiring him to prove the case against each separately could have left him with no recovery. [1]
 
-## Give the victim the benefit of the doubt?
+## Shifting the burden of proof
 
-In Summers v. Tice two hunters negligently fired in the plaintiff’s direction. The California court shifted the burden to the defendants to clear themselves on causation. Both had wrongfully exposed the plaintiff to danger. The court reasoned that requiring him to identify the shooter could leave him without redress. [1]
+The California Supreme Court required the defendants to show that they had not caused the injury. The case for that rule rests on unusually restrictive facts. Both possible sources were before the court, each had acted negligently toward the plaintiff and one had caused the harm. If a substantial possibility remains that someone outside the case caused it, the justification is weaker. [1]
 
-## The cost of that rule
+Rothbard’s demand for proof of individual causation beyond reasonable doubt protects against imposing damages on someone whose conduct created a risk but did not produce this loss. The cost is that uncertainty can leave a genuinely injured claimant without compensation from either wrongdoer. A rule about burden of proof allocates this risk of error. [2]
 
-A contractor can be guilty of creating a risk and innocent of causing this loss. Making it pay the entire bill can confiscate property on the strength of a different wrong. Rothbard demands a causal link proved beyond reasonable doubt. That protects defendants at the price of leaving some genuine victims uncompensated by the wrongdoer. [2]
+## What population evidence establishes
 
-## A narrower alternative
+Air pollution raises an additional difficulty. In a US Medicare cohort, Di and colleagues estimated a mortality hazard ratio of 1.073 per additional 10 micrograms of fine particles per cubic meter in a model also accounting for ozone. This is a relative difference in the rate of death among those still alive, subject to exposure measurement error and possible residual confounding. [3]
 
-Require independent pressure records as a condition of the installation contract and a joint guarantee covering damage from either test. A trustee could pay the shopkeeper first while the firms resolve responsibility. The guarantee would need to grant outsiders a claim. It cannot retroactively repair a missing agreement, and the two-hunter analogy weakens if a third, unidentified source could also have caused the flood.
+Even a causal estimate of the average effect would leave open how much exposure came from a particular plant and how to attribute an individual illness. When several sources jointly contribute, dividing responsibility by their contributions is a different legal problem from identifying a single unknown source.

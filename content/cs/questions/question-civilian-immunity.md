@@ -2,7 +2,7 @@
 title: Smějí obránci ohrozit nezúčastněné civilisty?
 prompt: Co když se naše město dá zachránit jedině za cenu ohrožení sousední vesnice?
 next:
-  conscription: Může mě město přinutit, abych se zapojil do obrany?
+  conscription: "Může mě obec přinutit k účasti na své obraně?"
   secession: Smí někdo zvenčí vnutit lidem novou hranici, aby zastavil násilí?
   guns: Co když mě nošení zbraně chrání, ale ostatní ohrožuje?
 ---

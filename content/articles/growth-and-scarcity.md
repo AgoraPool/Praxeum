@@ -42,13 +42,13 @@ sources:
   - author: Paul J. Ferraro and Michael K. Price
     title: "Using Nonpecuniary Strategies to Influence Behavior: Evidence from a Large-Scale Field Experiment"
     year: "2013"
-    url: https://ideas.repec.org/a/tpr/restat/v95y2013i1p64-73.html
-    note: "Review of Economics and Statistics 95(1), pp. 64–73. Abstract, randomized utility messages to over 100,000 households."
+    url: https://www.pauljferraro.com/s/Ferraro-Price-ReStat-s85f.pdf
+    note: Review of Economics and Statistics 95(1), pp. 64–73. Table 2, model A, Table 3 on prior consumption and Table 4, columns A and B, on persistence over the summer.
   - author: Lisa Pfeiffer and C.-Y. Cynthia Lin
     title: "Does efficient irrigation technology lead to reduced groundwater extraction? Empirical evidence"
     year: "2014"
-    url: https://ideas.repec.org/a/eee/jeeman/v67y2014i2p189-208.html
-    note: "Journal of Environmental Economics and Management 67(2), pp. 189–208. Abstract, dropped-nozzle center pivots in western Kansas."
+    url: https://www.des.ucdavis.edu/faculty/Lin/PfeifferLin_irrigationtechnology_paper.pdf
+    note: Journal of Environmental Economics and Management 67(2), pp. 189–208. Author manuscript dated December 3, 2013, Tables 2, 5 and 7. Total extraction, crop choice and differences across districts.
   - author: Intergovernmental Panel on Climate Change
     title: "Climate Change 2023: Synthesis Report, Summary for Policymakers"
     year: "2023"
@@ -72,16 +72,18 @@ Suppose a robot replaces one operator and cuts the price of every appliance by $
 
 Acemoglu and Restrepo studied differences in exposure to industrial robots across US commuting zones. Their estimates associate one more robot per thousand workers with a 0.2 percentage point drop in employment relative to population and a 0.42 percent decline in wages. A national evaluation would also count cheaper products and work created elsewhere. Applying those figures to a new software tool would require fresh evidence about the tasks it replaces or creates. [5]
 
-## What does a water price achieve?
+## How can a utility reduce demand during a drought?
 
-Rothbard proposes allowing the price to rise in a drought so that each customer can decide which uses to give up. A nursery can switch plants while a household can shorten showers. But an affluent household may keep watering its lawn while a poorer one cuts back on washing. A fixed credit for essential needs could preserve an incentive to save the next liter while easing the income constraint. Who pays for the credit remains a political question. [1]
+Rothbard proposes allowing the price of water to rise so that each customer can decide which uses to give up. The sacrifices depend on income as well as preferences. A household on a tight budget may cut basic hygiene before a wealthier household stops watering a lawn. A fixed payment independent of consumption could ease the burden while preserving the incentive to save the next liter. Eligibility and financing require separate justification. [1]
 
-A utility also has options beyond prices and compulsory restrictions. In a field experiment involving more than 100,000 households, Ferraro and Price found that comparisons with neighbors reduced use more effectively than conservation appeals or technical information alone. High users responded particularly strongly, though the effect faded. A drought plan that relies on voluntary responses should measure how long those reductions last. [6]
+A utility can also change the information households receive. Ferraro and Price worked with the water utility in Cobb County, Georgia, to randomly assign more than 100,000 households to groups. One received technical advice, another received the advice and an appeal to conserve, and a third also received a comparison of its previous consumption with that of other households in the county. A control group received none of these materials. [6]
 
-## What counts as conservation?
+From June through September 2007, the estimated reduction for the third group relative to the control group averaged 1,740 US gallons per household, about 6,600 liters. For the advice and appeal without the comparison, the estimate was 990 gallons. The effect of the full package relative to the control group weakened over time, from an estimated 5.62 percent in June to 3.63 percent in September. The experiment did not compare tariffs, and meter readings cannot establish which uses households gave up. [6]
 
-A farmer uses ten units of water on each of ten acres. New equipment uses eight per acre, but profitable cultivation now extends to fourteen acres. Pumping rises from 100 units to 112. In western Kansas, Pfeiffer and Lin found that adoption of more efficient irrigation equipment increased average groundwater extraction, partly through changes in crops. The arithmetic illustrates one possible mechanism. To infer actual depletion one must also measure recharge and how much water flows back. [7]
+## When does efficient irrigation conserve water?
 
-Urza observes that dividing known oil reserves by annual use ignores exploration and substitution. Rothbard argues that an owner considering a sale has reason to protect future harvests. Both arguments are strongest where investors can secure future gains and bear the damage they cause. A farmer who shares an aquifer may capture the crop income while other well owners pay for deeper pumps. [1, 2]
+When equipment makes irrigation cheaper, farmers may irrigate a larger fraction of a field, switch crops or leave land fallow less often. Pfeiffer and Lin studied conversions from standard center pivots to systems with nozzles closer to the crop in western Kansas between 1996 and 2005. Depending on the statistical method, estimated annual groundwater extraction rose by an average of 3.6 to 5 acre-feet per field. In separate estimates for five districts, the increase was statistically significant in only two. Measuring depletion also requires knowing how much water returns to the aquifer. [7]
 
-Urza also writes on page 133 that the cause of global warming is unknown. That empirical claim fails against the IPCC’s assessment. Human activities, principally greenhouse gas emissions, have unequivocally caused warming. Finding more fuel can ease supply pressure while increasing climate risks. A defense of voluntary coordination here would need evidence that emitters face those costs soon enough to prevent irreversible losses. [2, 8]
+Urza observes that dividing known oil reserves by annual use ignores exploration and substitution. Rothbard argues that an owner considering a sale has reason to protect future harvests. Both arguments are strongest where investors can secure future gains and bear the damage they cause. A farmer who shares an aquifer may capture the crop income while other well owners pay to deepen their wells. [1, 2]
+
+Urza also writes on page 133 that the cause of global warming is unknown. The IPCC concludes that human activities, principally greenhouse gas emissions, have unequivocally caused warming. Finding more fuel can ease supply pressure while increasing climate risks. A defense of voluntary coordination here would need evidence that emitters face those costs soon enough to prevent irreversible losses. [2, 8]

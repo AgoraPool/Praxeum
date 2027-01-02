@@ -1,40 +1,50 @@
 ---
-title: "Using force calls for a reason."
+title: Anyone who uses force owes others a justification.
 topic: Philosophy
 level: Beginner
 kind: Argument
-summary: "A repair would help everyone. Who may make the mechanic do it?"
-tags: [Coercion, Is and ought, Justification, Natural law, Consequences]
-notes: [natural-law, argumentation, nap]
-challenges:
-  challenge-ph-skeptic: "Moral reasons are just preferences backed by power."
-  challenge-ph-sacrifice: "If the benefits outweigh the harm, that is reason enough."
-  question-natural-law: "Human nature already tells us which rights we have."
-  question-argumentation: "The very act of debating commits us to private property."
-related: [moral-boundaries, argumentation, nap]
+summary: Why do we ask who may enforce a rule even when the rule itself seems right?
+tags:
+  - Coercion
+  - Is and ought
+  - Justification
+  - Natural law
+  - Consequences
+related:
+  - moral-boundaries
+  - argumentation
+  - nap
 sources:
-  - author: "Rachel Cohon"
-    title: "Hume’s Moral Philosophy"
-    year: "Spring 2025 edition"
+  - author: Rachel Cohon
+    title: Hume’s Moral Philosophy
+    year: Spring 2025 edition
     url: https://plato.stanford.edu/archives/spr2025/entries/hume-moral/
-    note: "Stanford Encyclopedia of Philosophy, §5 surveys competing readings of the move from “is” to “ought” in A Treatise of Human Nature, III.i.1."
-  - author: "Mark Murphy"
-    title: "The Natural Law Tradition in Ethics"
-    year: "Spring 2025 edition"
+    note: Stanford Encyclopedia of Philosophy, §5 surveys competing readings of the move from “is” to “ought” in A Treatise of Human Nature, III.i.1.
+  - author: Mark Murphy
+    title: The Natural Law Tradition in Ethics
+    year: Spring 2025 edition
     url: https://plato.stanford.edu/archives/spr2025/entries/natural-law-ethics/
-    note: "Stanford Encyclopedia of Philosophy, §§2.1–2.4 distinguish basic goods, how we recognize them and what they require of us."
+    note: Stanford Encyclopedia of Philosophy, §§2.1–2.4 distinguish basic goods, how we recognize them and what they require of us.
+notes:
+  - natural-law
+  - argumentation
+  - nap
+challenges:
+  challenge-ph-skeptic: Moral judgments only express the preferences of those with power.
+  challenge-ph-sacrifice: A greater total benefit is enough to justify coercion.
+  question-natural-law: Human nature determines what rights we have.
+  question-argumentation: Debating already commits us to private property.
+  challenge-ph-enforcement: If someone violates a duty, we may enforce it.
 ---
 
-The village pump has stopped. Eva can fix it in one evening. A repair would give fifty families clean water. The mayor threatens to lock Eva in the workshop until she finishes. Which fact gave him permission to turn the key?
+Coercion means making someone act or refrain from acting by using force or threatening a penalty. A credible threat can be enough even when everyone complies and nobody gets hurt. Whoever issues it has taken control of a decision that would otherwise be open to someone else. That loss of choice gives the person affected a reason to ask why the interference is justified.
 
-## Find the missing step
+## What kind of reason would count?
 
-Try supplying a rule. “Anyone may compel a short, safe rescue when it is the only way to prevent a death.” Now we can ask whether someone will die, whether there is another source of water and whether the mayor may use this threat. A fact about the pump and a rule about rescue do different jobs. Hume famously asked writers to explain such steps. [1]
+An explanation of why people obey a law can tell us how effective the penalties are. Whether anyone ought to impose them is a further question. Suppose we know that a restriction prevents injuries. We still need a principle about when reducing a risk to others warrants restricting someone’s freedom, and evidence about how much risk the restriction actually prevents. This illustrates the problem Hume raised about moving from statements of fact to conclusions about what ought to happen. [1]
 
-## Isn’t the need obvious?
+## Who has to make the case?
 
-A defender of natural law can say that life and health already give us reasons to act. Grant that point. Eva might have a duty to repair the pump, and a neighbor might have a duty to drive her to it. We still need to explain who may compel whom and by what means. [2]
+The principle applies to private owners who forcibly exclude others as well as to officials who collect fines. It allows immediate action to stop an assault. The justification for intervening can exist before there is time to explain it.
 
-## Apply the same question at the gate
-
-Suppose Eva uses force to keep families away from the spring. She owes a justification too. This starting rule puts a burden on anyone who would use force. Whether a right, an emergency or the likely consequences meet that burden is the next dispute.
+Some philosophers ground obligations in basic human goods such as life and knowledge. Even if we agree about those goods, we may disagree about who must protect them and at what cost. Requiring a justification leaves the choice of moral standard open. [2]

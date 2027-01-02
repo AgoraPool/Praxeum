@@ -1003,7 +1003,7 @@ Predation is a genuine danger for stateless security. Yet in parts of Medellín,
 
 **Evidence and limits**
 
-**Why do gangs settle local disputes?** · A border change moved some blocks closer to state security services. Over time, gangs governed more in those blocks, especially where drug revenues were at stake. Interviewed leaders described maintaining order as a way to protect those revenues. A service can benefit residents and help an armed group protect its rents. The comparison concerns gangs operating alongside a state and leaves the behavior of competing contractual patrols open.
+**Why do gangs settle local disputes?** · In Medellín, a boundary change altered distance to the assigned public offices. For every 100 metres closer, the estimated index of gang involvement in governance was 0.019 higher on a scale from zero to one. The corresponding change for public authorities was 0.011. The difference between the estimates was statistically inconclusive. The comparison depends on similar blocks on either side of the boundaries. How often a gang intervenes tells us little about whether residents regard its authority as legitimate.
 
 ### Soukromá ochrana může přerůst v územní nadvládu
 
@@ -1021,13 +1021,13 @@ Bezstátnímu zajištění bezpečnosti skutečně hrozí vydírání. V částe
 
 **Doklady a jejich meze**
 
-**Proč gangy řeší místní spory?** · Hraniční změna posunula některé bloky blíže ke státním bezpečnostním službám. Postupem času gangy vládly více v těchto blocích, zejména tam, kde byly v sázce příjmy z drog. Dotazovaní lídři popsali udržování pořádku jako způsob, jak tyto příjmy chránit. Služba může být přínosem pro obyvatele a pomoci ozbrojené skupině chránit její nájemné. Srovnání se týká gangů působících po boku státu a ponechává otevřené chování konkurenčních smluvních hlídek.
+**Proč gangy řeší místní spory?** · Po změně správních hranic v Medellínu se změnila vzdálenost k příslušným úřadům. O sto metrů kratší vzdálenosti odpovídal odhadovaný nárůst indexu zapojení gangů do místní správy o 0,019 na stupnici od nuly do jedné. U veřejných orgánů činil odhadovaný nárůst 0,011. Rozdíl mezi oběma odhady nebyl statisticky průkazný. Výklad závisí na srovnatelnosti obytných bloků po obou stranách hranice. Z četnosti zásahů gangu nelze spolehlivě usuzovat, zda mu obyvatelé přiznávají právo rozhodovat.
 
 **Sources · Prameny**
 
-Christopher Blattman, Gustavo Duncan, Benjamin Lessing and Santiago Tobón (2025). [Gang Rule: Understanding and Countering Criminal Governance](<https://ideas.repec.org/a/oup/restud/v92y2025i3p1497-1531..html>)
+Christopher Blattman, Gustavo Duncan, Benjamin Lessing and Santiago Tobón (2025). [Gang Rule: Understanding and Countering Criminal Governance](<https://osf.io/5nyqs/download>)
 
-Gang Rule, Review of Economic Studies 92(3), pp. 1497–1531. Abstract on the change in administrative borders in Medellín. / Gang Rule, Review of Economic Studies 92(3), s. (přezkum ekonomických studií 92(3), s.) 1497–1531. Abstrakt ke změně administrativních hranic v Medellínu. · [Evidence · Doklady](http://localhost:3000/#archive/medellin-governance)
+Review of Economic Studies 92(3), pp. 1497–1531. Author manuscript of 30 July 2024, §§5.3 and 6.1, pp. 24–27 and 30–31, Table 3. DOI 10.1093/restud/rdae079. / Review of Economic Studies 92(3), s. 1497–1531. Autorská verze z 30. července 2024, oddíly 5.3 a 6.1, s. 24–27 a 30–31, tabulka 3. DOI 10.1093/restud/rdae079. · [Evidence · Doklady](http://localhost:3000/#archive/medellin-governance)
 
 [Debate · Debata](http://localhost:3000/#claims/warlords) · [Full reading · Celý rozbor](http://localhost:3000/#read/warlords)
 
@@ -1051,7 +1051,7 @@ Private relief reached real households. Evidence from six Christian denomination
 
 **Evidence and limits**
 
-**Church charity and New Deal relief** · Using six Christian denominations and variation in local relief spending, the authors estimated crowding out equivalent to about 30% of church spending and 3% of New Deal spending. The same change looks different with each denominator. The causal reading needs the instruments to shift church charity only through public relief. The estimates leave the response of other donors and the long-run effect of withdrawing aid unresolved.
+**Church charity and New Deal relief** · The estimated reduction in charitable spending by six US religious denominations was equivalent to about 30% of their benevolent spending and 3% of New Deal expenditure. These ratios measure the same displacement relative to different budgets. The estimates rely on congressional influence and state debt restrictions affecting charity through relief spending. They cannot establish how quickly charities would replace aid withdrawn today.
 
 ### Soukromá dobročinnost nedokáže ochránit chudé
 
@@ -1069,13 +1069,13 @@ Soukromá pomoc se k domácnostem skutečně dostala. Údaje ze šesti křesťan
 
 **Doklady a jejich meze**
 
-**Církevní charita a New Deal úleva** · S využitím šesti křesťanských denominací a variací v místních výdajích na pomoc autoři odhadují, že se vyrovná přibližně 30% výdajů na církev a 3% výdajů na New Deal. Stejná změna vypadá s každým jmenovatelem jinak. Příčinné čtení potřebuje nástroje k posunu církevní charity pouze prostřednictvím veřejné úlevy. Odhady ponechávají reakci ostatních dárců a dlouhodobý účinek stažení pomoci nevyřešen.
+**Církevní dobročinnost a veřejná pomoc v době New Dealu** · Odhadovaný pokles výdajů šesti amerických církví na dobročinné účely odpovídal zhruba 30 % jejich dobročinných výdajů a 3 % výdajů na New Deal. Obě čísla vyjadřují tutéž změnu v poměru k různým rozpočtům. Výklad předpokládá, že vliv v Kongresu a omezení zadlužení jednotlivých států působily na dobročinnost prostřednictvím veřejné pomoci. Neurčuje, jak rychle by charita dokázala nahradit dnešní dávky při jejich omezení.
 
 **Sources · Prameny**
 
-Jonathan Gruber and Daniel M. Hungerman (2007). [Faith-based charity and crowd-out during the Great Depression](<https://ideas.repec.org/a/eee/pubeco/v91y2007i5-6p1043-1069.html>)
+Jonathan Gruber and Daniel M. Hungerman (2007). [Faith-based charity and crowd-out during the Great Depression](<https://dl.dropboxusercontent.com/s/v6ae2q7qdtbj0am/Faith-Based%20Crowdout.pdf>)
 
-Faith-based charity and crowd-out during the Great Depression. Journal of Public Economics 91, pp. 1043–1069, abstract. / Charita založená na víře a dav během Velké hospodářské krize. Časopis veřejné ekonomie 91, s. 1043–1069, abstraktní. · [Evidence · Doklady](http://localhost:3000/#archive/church-relief)
+Journal of Public Economics 91 (2007), Tables 4–6 and conclusions, p. 1064. / Journal of Public Economics 91 (2007), tab. 4–6 a závěry na s. 1064. · [Evidence · Doklady](http://localhost:3000/#archive/church-relief)
 
 [Debate · Debata](http://localhost:3000/#claims/safety-net) · [Full reading · Celý rozbor](http://localhost:3000/#read/safety-net)
 

@@ -1,26 +1,26 @@
 ---
 title: Co zabrání bezpečnostní agentuře, aby se chopila moci silou?
-prompt: Když ozbrojence propustím, kdo je přiměje odejít?
+prompt: "Kdo přiměje ozbrojenou ostrahu, aby po ukončení smlouvy odešla?"
 next:
-  protection-cartel: Co když hlídky souhlasí s tím, že všechny ostatní udrží venku?
-  defense: Kdo by mohl bránit mé město proti větší síle?
-  nonmembers: Kdo mi pomůže, když si nikdy nekoupím plán ochrany?
+  protection-cartel: "Co když se agentury dohodnou na vyloučení konkurence?"
+  defense: "Kdo zajistí obranu proti vojenské přesile?"
+  nonmembers: "Kdo mi pomůže, pokud nemám smlouvu o ochraně?"
 ---
 
-Město může svěřit správu bran, hlídkovou službu a peníze pro případ nouze různým skupinám, které jsou na sobě nezávislé. Hlídka, která by po odvolání odmítla odejít, riskuje ztrátu kauce. Navíc by jen těžko bránila nástupu nové hlídky.
+Možnost vypovědět smlouvu o ochraně má význam jen tehdy, když se původní poskytovatel skutečně vzdá kontroly. Firma s ozbrojeným personálem může být schopna vybírat platby i od lidí, kteří si ji nikdy nenajali.
 
 ## Námitka
 
-Hlídka může profitovat tím, že bude udržovat pořádek a účtovat všem, včetně lidí, kteří zrušili. Poklidné město možná vzdává hold.
+Kdo ovládne určité území, může mít prospěch z jeho prosperity a současně vymáhat povinné platby. I člověk, který se živí vydíráním, může mít důvod potírat krádeže ostatních.
 
 ## Odpověď
 
-Obchodníci by mohli vyžadovat zálohu drženou mimo město. Hlídka očekávající $200,000 z převzetí by přišla o peníze, kdyby nezávislý správce zaplatil obchodníkům svůj vklad $300,000.
+Převzetí moci lze ztížit tím, že o platbách, přístupu k vybavení a vyšetřování stížností rozhodují různé instituce. Ostatní agentury také mohou mít zájem převratu zabránit. Tato obrana slábne, pokud by tytéž agentury více vydělaly na [[protection-cartel|rozdělení území]] mezi sebou.
 
 ## Meze argumentu
 
-Důstojníci by mohli peníze uložit do kapsy, zatímco akcionáři přijdou o zálohu. Nebo by mohly být konkurenční hlídky [[protection-cartel|dohodnout rozdělení území]].
+Podobné prostředky soustřeďuje i státní policie. Srovnání rizik vyžaduje zkoumat skutečná omezení použití síly v obou uspořádáních včetně toho, zda se ohrožení lidé mohou obrátit na nezávislou instituci.
 
 ## Jak tvrzení ověřit
 
-Následujte sporné předání. Může obchodník, který odmítl obnovit, přinést zboží branou, aniž by zaplatil staré hlídce?
+Kdo měl po sporných výpovědích ve své moci objekty a záznamy, mohl službu převzít nový poskytovatel a byli stěžovatelé chráněni před odvetou?

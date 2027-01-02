@@ -2,9 +2,9 @@
 title: Je bankovnictví částečných rezerv podvod?
 prompt: Jak mi může banka vydat peníze na požádání, když je někomu půjčila?
 next:
-  bank-runs: Co když všichni vkladatelé dorazí společně?
-  free-banking: Mohla by konkurence donutit banky, aby si udržely plné rezervy?
-  ownership: Co přesně vlastním po vkladu?
+  bank-runs: "Co když si všichni vkladatelé budou chtít vybrat peníze najednou?"
+  free-banking: "Přiměla by konkurence banky držet stoprocentní rezervy?"
+  ownership: "Co přesně vlastním po uložení peněz do banky?"
 ---
 
 Rothbardova námitka má největší váhu, když banka slíbí mince uschovat a pak tytéž mince půjčí někomu jinému. Klient, který bance vědomě poskytne půjčku, má vůči ní pohledávku.

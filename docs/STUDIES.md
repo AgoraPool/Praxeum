@@ -8009,13 +8009,13 @@ Social Philosophy and Policy 32(2), 62–90. Abstract, two challenges and the qu
 
 ### 2. Why do gangs settle local disputes?
 
-**Christopher Blattman, Gustavo Duncan, Benjamin Lessing and Santiago Tobón** · 2025 · Paper · [Source](<https://ideas.repec.org/a/oup/restud/v92y2025i3p1497-1531..html>)
+**Christopher Blattman, Gustavo Duncan, Benjamin Lessing and Santiago Tobón** · 2025 · Paper · [Source](<https://osf.io/5nyqs/download>)
 
-Gang Rule, Review of Economic Studies 92(3), pp. 1497–1531. Abstract on the change in administrative borders in Medellín.
+Review of Economic Studies 92(3), pp. 1497–1531. Author manuscript of 30 July 2024, §§5.3 and 6.1, pp. 24–27 and 30–31, Table 3. DOI 10.1093/restud/rdae079.
 
-**Contribution**  A border change moved some blocks closer to state security services. Over time, gangs governed more in those blocks, especially where drug revenues were at stake. Interviewed leaders described maintaining order as a way to protect those revenues.
+**Contribution**  In Medellín, a boundary change altered distance to the assigned public offices. For every 100 metres closer, the estimated index of gang involvement in governance was 0.019 higher on a scale from zero to one. The corresponding change for public authorities was 0.011.
 
-**Limit**  A service can benefit residents and help an armed group protect its rents. The comparison concerns gangs operating alongside a state and leaves the behavior of competing contractual patrols open.
+**Limit**  The difference between the estimates was statistically inconclusive. The comparison depends on similar blocks on either side of the boundaries. How often a gang intervenes tells us little about whether residents regard its authority as legitimate.
 
 **Used in**  [U17](#study-u17) · [U211](#study-u211) · [U216](#study-u216) · [R73](#study-r73)
 
@@ -8051,13 +8051,13 @@ Review of Economics and Statistics 93(1), 382–386. Abstract, staggered municip
 
 ### 5. Monitoring Corruption: Evidence from a Field Experiment in Indonesia
 
-**Benjamin A. Olken** · 2007 · Paper · [Source](<https://ideas.repec.org/a/ucp/jpolec/v115y2007p200-249.html>)
+**Benjamin A. Olken** · 2007 · Paper · [Source](<https://economics.mit.edu/research/publications/monitoring-corruption-evidence-field-experiment-indonesia>)
 
-Journal of Political Economy 115(2), 200–249. Abstract, village road experiment.
+Journal of Political Economy 115 (2007), Tables 4–5 and accompanying sensitivity analysis.
 
-**Contribution**  Across more than 600 projects, raising government audit probability from 4% to 100% reduced missing expenditures by eight percentage points. Community monitoring had little average effect.
+**Contribution**  In a randomised study of more than 600 Indonesian road projects, the estimated gap between declared road spending and engineering estimates fell by 8.5 percentage points when an audit was announced. The estimate was 4.8 points after accounting for the groups used in randomisation.
 
-**Limit**  The outcome is the gap between reported costs and engineers’ estimates. A lower gap does not establish a general welfare gain or identify every discrepancy as theft.
+**Limit**  The size and precision of the estimated reduction depend on the specification. Measurement error can also contribute to the gap between declared costs and independent estimates.
 
 **Used in**  [U23](#study-u23) · [R16](#study-r16) · [R39](#study-r39) · [R42](#study-r42) · [R65](#study-r65) · [R66](#study-r66) · [R101](#study-r101) · [R207](#study-r207) · [R250](#study-r250)
 
@@ -9619,13 +9619,13 @@ Psychological Science 25(5), 1106–1115. Abstract, two-year forecasting tournam
 
 ### 117. Do Higher Corporate Taxes Reduce Wages? Micro Evidence from Germany
 
-**Clemens Fuest, Andreas Peichl and Sebastian Siegloch** · 2018 · Paper · [Source](<https://www.aeaweb.org/articles?id=10.1257/aer.20130570>)
+**Clemens Fuest, Andreas Peichl and Sebastian Siegloch** · 2018 · Paper · [Source](<https://ftp.zew.de/pub/zew-docs/dp/dp16003.pdf>)
 
-American Economic Review 108(2), 393–418. Abstract, municipal tax changes.
+American Economic Review 108(2), pp. 393–418. Linked text is the earlier ZEW Discussion Paper 16-003, §§5.1–5.2, Figure 2 and pp. 38–39. Results here refer to that version.
 
-**Contribution**  Using 6,800 changes over twenty years, the authors estimate that workers bear roughly half of the tax burden. Shares vary with worker and firm characteristics.
+**Contribution**  In the linked working paper, wages at firms liable for a local business tax fell after tax increases. Estimates for exempt firms were statistically inconclusive and results varied with bargaining arrangements.
 
-**Limit**  Changes across German municipalities need not predict a national reform. The counterfactual wage path and spillovers matter.
+**Limit**  The comparison depends on how wages would have evolved without the tax change. It provides limited evidence about a national reform and does not give a universal share of the burden borne by workers.
 
 **Used in**  [R31](#study-r31) · [R154](#study-r154) · [R169](#study-r169) · [R256](#study-r256)
 
@@ -10263,13 +10263,13 @@ Stanford Encyclopedia of Philosophy, spring 2025 archive. §§2.5, 3 and 4 on ne
 
 ### 163. Peacekeeping deployments and violence against civilians
 
-**Lisa Hultman, Jacob Kathman and Megan Shannon** · 2013 · Paper · [Source](<https://ideas.repec.org/a/wly/amposc/v57y2013i4p875-891.html>)
+**Lisa Hultman, Jacob Kathman and Megan Shannon** · 2013 · Paper · [Source](<https://jacobkathman.weebly.com/uploads/1/5/5/5/15556812/9_hultman-kathman-shannon-ajps2013.pdf>)
 
-United Nations Peacekeeping and Civilian Protection in Civil War. American Journal of Political Science 57(4), pp. 875–891. Journal abstract on RePEc describes personnel and civilian violence measures.
+American Journal of Political Science 57 (2013), Table 1, models 1, 4 and 5, and Figures 4–5.
 
-**Contribution**  The authors matched monthly UN mission personnel data with violence against civilians in African conflicts in 1991–2008. More military and police personnel were associated with fewer civilians targeted with violence.
+**Contribution**  Across African civil wars in 1991–2008, larger UN troop and police deployments were associated with fewer civilians deliberately killed by combatants. The pattern differed for observers.
 
-**Limit**  Missions respond to local conditions. The association cannot settle the effect of every deployment or justify participation in a particular war.
+**Limit**  Conditions on the ground influence both deployment and violence. The results cannot establish the effect of every mission or justify joining a war on one side.
 
 **Used in**  [R85](#study-r85) · [R269](#study-r269) · [R277](#study-r277)
 
@@ -10809,13 +10809,13 @@ American Economic Review 99(4), 1145–1177. Abstract, grocery field experiment 
 
 ### 202. Church charity and New Deal relief
 
-**Jonathan Gruber and Daniel M. Hungerman** · 2007 · Historical study · [Source](<https://ideas.repec.org/a/eee/pubeco/v91y2007i5-6p1043-1069.html>)
+**Jonathan Gruber and Daniel M. Hungerman** · 2007 · Historical study · [Source](<https://dl.dropboxusercontent.com/s/v6ae2q7qdtbj0am/Faith-Based%20Crowdout.pdf>)
 
-Faith-based charity and crowd-out during the Great Depression. Journal of Public Economics 91, pp. 1043–1069, abstract.
+Journal of Public Economics 91 (2007), Tables 4–6 and conclusions, p. 1064.
 
-**Contribution**  Using six Christian denominations and variation in local relief spending, the authors estimated crowding out equivalent to about 30% of church spending and 3% of New Deal spending. The same change looks different with each denominator.
+**Contribution**  The estimated reduction in charitable spending by six US religious denominations was equivalent to about 30% of their benevolent spending and 3% of New Deal expenditure. These ratios measure the same displacement relative to different budgets.
 
-**Limit**  The causal reading needs the instruments to shift church charity only through public relief. The estimates leave the response of other donors and the long-run effect of withdrawing aid unresolved.
+**Limit**  The estimates rely on congressional influence and state debt restrictions affecting charity through relief spending. They cannot establish how quickly charities would replace aid withdrawn today.
 
 **Used in**  [R147](#study-r147)
 
@@ -11159,13 +11159,13 @@ Stanford Encyclopedia of Philosophy, spring 2025 archive. §§1–3 on conceptio
 
 ### 227. Does efficient irrigation technology lead to reduced groundwater extraction? Empirical evidence
 
-**Lisa Pfeiffer and C.-Y. Cynthia Lin** · 2014 · Paper · [Source](<https://ideas.repec.org/a/eee/jeeman/v67y2014i2p189-208.html>)
+**Lisa Pfeiffer and C.-Y. Cynthia Lin** · 2014 · Paper · [Source](<https://www.des.ucdavis.edu/faculty/Lin/PfeifferLin_irrigationtechnology_paper.pdf>)
 
-Journal of Environmental Economics and Management 67(2), pp. 189–208. Abstract, dropped-nozzle center pivots in western Kansas.
+Journal of Environmental Economics and Management 67(2), pp. 189–208. Author manuscript dated December 3, 2013, Tables 2, 5 and 7. Total extraction, crop choice and differences across districts.
 
-**Contribution**  More efficient technology raised average groundwater extraction in this setting, partly because farmers changed crops.
+**Contribution**  In western Kansas, a shift to more efficient irrigation equipment was associated with higher average groundwater extraction per field. Farmers also changed which crops they grew.
 
-**Limit**  Farm withdrawals and net basin depletion can differ when water returns to an aquifer. Changes in crop choice depend on local opportunities and water rights.
+**Limit**  Separate estimates for five districts showed a statistically significant increase in only two. Gross withdrawals also differ from net depletion if some water returns to the aquifer.
 
 **Used in**  [R180](#study-r180) · [R278](#study-r278)
 
@@ -11593,13 +11593,13 @@ The Impossibility of a Paretian Liberal. Journal of Political Economy 78(1), pp.
 
 ### 258. Using Nonpecuniary Strategies to Influence Behavior: Evidence from a Large-Scale Field Experiment
 
-**Paul J. Ferraro and Michael K. Price** · 2013 · Paper · [Source](<https://ideas.repec.org/a/tpr/restat/v95y2013i1p64-73.html>)
+**Paul J. Ferraro and Michael K. Price** · 2013 · Paper · [Source](<https://www.pauljferraro.com/s/Ferraro-Price-ReStat-s85f.pdf>)
 
-Review of Economics and Statistics 95(1), pp. 64–73. Abstract, randomized utility messages to over 100,000 households.
+Review of Economics and Statistics 95(1), pp. 64–73. Table 2, model A, Table 3 on prior consumption and Table 4, columns A and B, on persistence over the summer.
 
-**Contribution**  Households receiving comparisons with neighbors conserved more water than those receiving simple appeals or technical information. Effects were stronger among high users and declined over time.
+**Contribution**  In a randomised trial in Georgia, households sent advice, an appeal to conserve and a comparison with other households used an estimated 1,740 fewer US gallons on average than controls over June–September 2007. For advice and an appeal alone, the estimated reduction was 990 gallons.
 
-**Limit**  The trial identifies a way to influence consumption. The welfare consequences for families with unusual water needs remain open.
+**Limit**  The effect of the combined message diminished over the summer. Meter readings do not reveal which uses households gave up, and the intervention did not change tariffs.
 
 **Used in**  [R278](#study-r278)
 

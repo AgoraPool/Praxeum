@@ -1,35 +1,33 @@
 ---
-title: "Funguje dobrovolný systém i bez státního vymáhání práva?"
+title: "Obstojí soukromé dohody i bez státního vymáhání?"
 topic: Law
 level: Intermediate
 kind: Critique
-summary: "Dodavatel vždy splní rozhodnutí. Možná se bojí státního soudu."
+summary: "Některé dohody udrží dobrá pověst, vzájemné závazky a vyhlídka na další obchod. Obtížnější je řešit spory mezi cizími lidmi, kteří už žádný další kontakt neočekávají."
 tags: ["Státní kapacita", "Somálsko", "Přechod", "Vymahatelnost"]
-notes: [transition, historical-comparison, iceland, cospaia]
+notes: ["transition", "historical-comparison", "iceland", "cospaia"]
 challenges:
-  challenge-pr-iceland: "Na středověkém Islandu mohl systém fungovat jen pro lidi s mocnými přáteli."
-  question-cospaia: "Malé území může žít na účet větších sousedů."
-  question-transition: "Během předávání může moc převzít první ozbrojená skupina."
-  question-historical-comparison: "Příklady, které přetrvaly, mohou být výjimkami."
-related: [state-origins, merchant-law, warlords]
+  challenge-pr-iceland: "Delší zkušenost s decentralizovaným vymáháním práva nabízí středověký Island."
+  question-cospaia: "Vhodnější příklad může být Cospaia, která se vyhnula rozsáhlému rozpadu státu."
+  question-transition: "Dohodnuté předání pravomocí by mohlo předejít rizikům náhlého rozpadu."
+  question-historical-comparison: "Historické příklady mohly záviset na mocných sousedech."
+related: ["state-origins", "merchant-law", "warlords"]
 sources:
-  - author: "Ken Menkhaus"
-    title: "Governance without Government in Somalia: Spoilers, State Building, and the Politics of Coping"
-    year: "2006–2007"
-    url: https://www.belfercenter.org/publication/governance-without-government-somalia-spoilers-state-building-and-politics-coping
-    note: "International Security 31(3), s. 74–106. Abstrakt o místní správě, proměně zájmů a vyjednávání se slabými státními institucemi."
+  - author: "Benjamin Powell, Ryan Ford and Alex Nowrasteh"
+    title: "Somalia after state collapse: Chaos or improvement?"
+    year: "2008"
+    url: "https://www.benjaminwpowell.com/scholarly-publications/journal-articles/somalia-after-state-collapse.pdf"
+    note: "Journal of Economic Behavior & Organization 67 (2008), oddíly 2–3, s. 659–668."
 ---
 
-Vodárna pokaždé zaplatí náhradu škody, kterou jí uloží místní rozhodce. Třeba si váží zákazníků. Třeba její právník ví, že státní soud může nechat obstavit účty. Včasné platby odpovídají oběma vysvětlením.
+Pokud lze rozhodčí nález vymoci u státního soudu, může už tato možnost ovlivnit dohodu stran, i když se na soud nikdo neobrátí. Z nízkého počtu soudních zásahů proto těžko odhadneme důsledky zrušení této možnosti.
 
-## Kdy se předpovědi rozejdou?
+## Somálsko po roce 1991
 
-Hledejme dodavatele, který už další zakázku téměř jistě nezíská a na jehož majetek státní soud nedosáhne. Zaplatil? Jestliže nezávislý správce uvolnil kauci, zjistěme, kdo správce ovládá a zda může soud převod zvrátit. Každá odpověď ukáže, kde může přetrvávat závislost na státu.
+Powell, Ford a Nowrasteh popsali řešení sporů podle zvykového práva po rozpadu somálské ústřední vlády. Starší z různých klanů mohli hledat dohodu a spor předložit dalšímu rozhodci. Když pachatel nezaplatil náhradu, povinnost přešla na příbuzenskou skupinu. Příbuzní tak měli důvod dohlédnout na plnění rozhodnutí, současně ale nesli závazky vyplývající z rodinné příslušnosti. Změna skupiny vyžadovala přijetí jinou skupinou nebo možnost založit vlastní. [1]
 
-## Pohled do historie
+Autoři také popisují regionální správu a rozdílné náhrady za usmrcení muže a ženy. Případ dokládá možnost vymáhat rozhodnutí mimo celostátní soudní soustavu a zároveň vyvolává závažné námitky ohledně osobního souhlasu a rovného zacházení. [1]
 
-Po rozpadu ústřední státní moci v Somálsku v roce 1991 zajišťovaly místní a oblastní instituce část bezpečnosti a řešení sporů. Menkhaus popisuje, jak nové investice dávaly některým lidem důvod podporovat pořádek a současně bránit obnově ústředního státu. Stejné zájmy mohly upevňovat místní nadvládu. [1]
+## S čím výsledek srovnat?
 
-## Co zůstává otevřené?
-
-Tato historie zpochybňuje tvrzení, že s ústřední vládou končí veškerá správa. Srovnání s diktaturou ale vesnici neřekne, zda jí prospěje zrušit fungující odvolací soud. Počítejme případy, kdy se mocní poražení skutečně podřídili rozsudku, i lidi, které nikdo nevyslechl, včetně těch, kteří uprchli.
+Některé sociální ukazatele se ve srovnání s posledními lety diktatury zlepšily. Srovnání komplikují chybějící údaje, válka, zahraniční pomoc a následná obnova. U dnešních fungujících soudů může být dostupnou alternativou jejich reforma. Ze schopnosti lidí přizpůsobit se po pádu diktatury nelze vyvodit, že zrušením instituce s účinnější veřejnou kontrolou zlepšíme přístup ke spravedlnosti.

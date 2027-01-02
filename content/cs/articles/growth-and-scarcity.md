@@ -3,7 +3,7 @@ title: Kdy si díky lepšímu stroji někdo skutečně polepší?
 topic: Economics
 level: Advanced
 kind: Critique
-summary: Výkonový stav, robot a zavlažovací čerpadlo testují tři tvrzení o produktivitě.
+summary: Jak se mechanizace výroby promítá do mezd, zaměstnanosti a spotřeby vody?
 tags:
   - industrial revolution
   - real wages
@@ -44,13 +44,13 @@ sources:
   - author: Paul J. Ferraro and Michael K. Price
     title: "Using Nonpecuniary Strategies to Influence Behavior: Evidence from a Large-Scale Field Experiment"
     year: "2013"
-    url: https://ideas.repec.org/a/tpr/restat/v95y2013i1p64-73.html
-    note: Přehled ekonomie a statistiky 95(1), s. 64–73. Abstraktní, randomizované užitkové zprávy do více než 100.000 domácností.
+    url: https://www.pauljferraro.com/s/Ferraro-Price-ReStat-s85f.pdf
+    note: Review of Economics and Statistics 95(1), s. 64–73. Tabulka 2, model A, tabulka 3 o domácnostech podle předchozí spotřeby a tabulka 4, sloupce A a B, o vývoji účinku během léta.
   - author: Lisa Pfeiffer and C.-Y. Cynthia Lin
     title: Does efficient irrigation technology lead to reduced groundwater extraction? Empirical evidence
     year: "2014"
-    url: https://ideas.repec.org/a/eee/jeeman/v67y2014i2p189-208.html
-    note: Journal of Environmental Economics and Management 67(2), s. (anglicky) 189–208. Abstraktní, spadlé tryskové středové pivoty v západním Kansasu.
+    url: https://www.des.ucdavis.edu/faculty/Lin/PfeifferLin_irrigationtechnology_paper.pdf
+    note: Journal of Environmental Economics and Management 67(2), s. 189–208. Autorská verze z 3. prosince 2013, tabulky 2, 5 a 7. Celkové odběry, výběr plodin a rozdíly mezi oblastmi.
   - author: Intergovernmental Panel on Climate Change
     title: "Climate Change 2023: Synthesis Report, Summary for Policymakers"
     year: "2023"
@@ -79,16 +79,18 @@ Předpokládejme, že robot nahradí jednoho operátora a sníží cenu každéh
 
 Acemoglu a Restrepo zkoumali rozdíly v expozici průmyslovým robotům napříč americkými dojíždějícími zónami. Jejich odhady spojují ještě jednoho robota na tisíc pracovníků s poklesem zaměstnanosti o 0,2 procentního bodu v poměru k počtu obyvatel a poklesem mezd o 0,42 procenta. Národní hodnocení by také počítalo levnější produkty a práce vytvořené jinde. Použití těchto údajů na nový softwarový nástroj by vyžadovalo nové důkazy o úkolech, které nahrazuje nebo vytváří. [5]
 
-## Čeho dosahuje cena vody?
+## Jak lze za sucha snížit spotřebu vody?
 
-Rothbard navrhuje umožnit růst ceny v suchu, aby se každý zákazník mohl rozhodnout, které využití se vzdát. Školka může vyměnit rostliny, zatímco domácnost může zkrátit sprchy. Ale zámožná domácnost může pokračovat v zalévání trávníku, zatímco chudší se omezí na praní. Fixní úvěr na základní potřeby by mohl zachovat pobídku k úspoře dalšího litru a zároveň zmírnit omezení příjmu. Kdo platí za úvěr, zůstává politickou otázkou. [1]
+Rothbard navrhuje, aby při nedostatku vody mohla vzrůst její cena. Odběratelé pak mohou sami rozhodnout, kde vodou ušetří s nejmenší újmou. Záleží však i na jejich příjmech. Nízkopříjmová domácnost může omezit osobní hygienu dřív, než zámožnější domácnost přestane zalévat trávník. Pevný příspěvek nezávislý na odběru by pomohl s úhradou základních potřeb a zachoval motivaci šetřit každým dalším litrem. Zbývá zdůvodnit, kdo příspěvek získá a kdo ho zaplatí. [1]
 
-Nástroj má také možnosti nad rámec cen a povinných omezení. V terénním experimentu zahrnujícím více než 100.000 domácností Ferraro a Price zjistili, že srovnání se sousedy snížilo využití efektivněji než samotné ochranářské apely nebo technické informace. Vysoce výkonní uživatelé reagovali obzvláště důrazně, i když účinek vyprchal. Plán sucha, který se opírá o dobrovolné reakce, by měl měřit, jak dlouho toto snížení trvá. [6]
+Spotřebu může ovlivnit i to, jaké údaje dostávají domácnosti od dodavatele. Ferraro a Price ve spolupráci s vodárnami v okrese Cobb v americkém státě Georgia náhodně rozdělili přes sto tisíc domácností do skupin. Jedna dostala praktické rady k úsporám, druhá navíc výzvu k šetření a třetí také srovnání své dřívější spotřeby se spotřebou ostatních domácností v okrese. Kontrolní skupina tyto materiály nedostala. [6]
 
-## Co se počítá jako ochrana přírody?
+Od června do září 2007 byla odhadovaná spotřeba domácnosti ve třetí skupině oproti kontrolní skupině v průměru o 1 740 amerických galonů nižší, tedy asi o 6 600 litrů. U skupiny s radami a výzvou bez srovnání činil rozdíl 990 galonů. Účinek celého souboru sdělení vůči kontrolní skupině postupně slábl. V červnu činil odhad úspory 5,62 procenta, v září 3,63 procenta. Pokus neporovnával různé ceny a ze stavu vodoměru nelze poznat, kterých způsobů využití vody se domácnost vzdala. [6]
 
-Zemědělec používá deset jednotek vody na každém z deseti akrů. Nové vybavení spotřebuje osm na akr, ale ziskové pěstování se nyní rozšiřuje na čtrnáct akrů. Čerpání stoupá ze 100 jednotek na 112. V západním Kansasu Pfeiffer a Lin zjistili, že přijetí účinnějších zavlažovacích zařízení zvýšilo průměrnou těžbu podzemních vod, částečně prostřednictvím změn plodin. Aritmetika ilustruje jeden možný mechanismus. Chcete-li odvodit skutečnou vyčerpání, musíte také měřit dobíjení a kolik vody proudí zpět. [7]
+## Kdy úspornější závlaha skutečně šetří vodu?
 
-Urza poznamenává, že rozdělení známých zásob ropy ročním využitím ignoruje průzkum a nahrazení. Rothbard tvrdí, že majitel, který zvažuje prodej, má důvod chránit budoucí sklizně. Oba argumenty jsou nejsilnější, kde si investoři mohou zajistit budoucí zisky a nést škody, které způsobují. Zemědělec, který sdílí zvodně, může zachytit příjem plodin, zatímco ostatní majitelé dobře platí za hlubší čerpadla. [1, 2]
+Když účinnější zařízení zlevní zavlažování, může se vyplatit zavlažovat větší část pole, pěstovat jiné plodiny nebo méně často nechávat půdu ladem. Pfeifferová a Linová sledovaly v západním Kansasu v letech 1996 až 2005 přechod od běžných otočných zavlažovačů k soustavám s tryskami spuštěnými blíž k porostu. Podle použité statistické metody vycházel průměrný roční odběr podzemní vody na pole po změně o 3,6 až 5 akrových stop vyšší. V samostatných odhadech pro pět oblastí však bylo zvýšení statisticky průkazné jen ve dvou. Pro posouzení úbytku podzemních zásob je navíc třeba sledovat, kolik vody se do nich vrací. [7]
 
-Urza také na straně 133 píše, že příčina globálního oteplování není známa. Toto empirické tvrzení selhává proti hodnocení IPCC. Lidské činnosti, především emise skleníkových plynů, jednoznačně způsobily oteplování. Nalezení většího množství paliva může zmírnit tlak na dodávky a zároveň zvýšit klimatická rizika. Obrana dobrovolné koordinace by zde potřebovala důkazy, že emitenti čelí těmto nákladům dostatečně brzy, aby zabránili nevratným ztrátám. [2, 8]
+Urza upozorňuje, že při pouhém dělení známých zásob ropy roční spotřebou přehlížíme průzkum nových ložisek i možnosti náhrady. Podle Rothbarda má vlastník, který uvažuje o prodeji, důvod chránit budoucí výnosy. Oba argumenty mají největší váhu tehdy, když investorům připadnou budoucí výnosy a zároveň ponesou náklady způsobených škod. Při společném využívání podzemních zásob vody může příjem z úrody připadnout jednomu zemědělci, zatímco náklady na prohloubení studní ponesou ostatní. [1, 2]
+
+Urza na straně 133 také píše, že příčina globálního oteplování není známa. Podle hodnocení Mezivládního panelu pro změnu klimatu však lidská činnost, především emise skleníkových plynů, globální oteplování jednoznačně způsobila. Objev dalších ložisek může zmírnit nedostatek paliv a současně zvýšit klimatická rizika. Při obhajobě dobrovolné koordinace je proto třeba doložit, jak by se budoucí škody promítly do rozhodování původců emisí včas, aby se předešlo nevratným ztrátám. [2, 8]

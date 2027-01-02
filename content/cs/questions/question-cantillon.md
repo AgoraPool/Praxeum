@@ -2,9 +2,9 @@
 title: Kdo získá výhodu tím, že se k novým penězům dostane jako první?
 prompt: Je inflace jen způsob, jak na můj účet obohatit bankéře?
 next:
-  inflation: Jak bych mohl měřit ztrátu v mém rozpočtu?
+  inflation: "Jak poznám, o kolik mi inflace snížila kupní sílu?"
   deflation: Co když ceny a příjmy místo toho klesnou?
-  inequality: Jak na počáteční distribuci záleží?
+  inequality: "Jakou roli hraje původní rozdělení majetku?"
 ---
 
 Kdo se k novým penězům dostane brzy, může je utratit ještě před růstem cen. Rothbard zdůrazňuje výhodu toho, komu prodejní ceny vzrostou dřív než náklady.

@@ -1,19 +1,19 @@
 ---
 title: Church charity and New Deal relief
-locator: Faith-based charity and crowd-out during the Great Depression. Journal of Public Economics 91, pp. 1043–1069, abstract.
+locator: "Journal of Public Economics 91 (2007), Tables 4–6 and conclusions, p. 1064."
 order: 251
 kind: Historical study
 author: Jonathan Gruber and Daniel M. Hungerman
 year: "2007"
-url: https://ideas.repec.org/a/eee/pubeco/v91y2007i5-6p1043-1069.html
+url: "https://dl.dropboxusercontent.com/s/v6ae2q7qdtbj0am/Faith-Based%20Crowdout.pdf"
 notes:
   - charity
   - free-rider
   - taxation
 ---
 
-Using six Christian denominations and variation in local relief spending, the authors estimated crowding out equivalent to about 30% of church spending and 3% of New Deal spending. The same change looks different with each denominator.
+The estimated reduction in charitable spending by six US religious denominations was equivalent to about 30% of their benevolent spending and 3% of New Deal expenditure. These ratios measure the same displacement relative to different budgets.
 
 ## Limit
 
-The causal reading needs the instruments to shift church charity only through public relief. The estimates leave the response of other donors and the long-run effect of withdrawing aid unresolved.
+The estimates rely on congressional influence and state debt restrictions affecting charity through relief spending. They cannot establish how quickly charities would replace aid withdrawn today.

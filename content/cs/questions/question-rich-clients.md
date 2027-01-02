@@ -1,26 +1,26 @@
 ---
 title: Může bohatý klient zvrátit spor ve svůj prospěch i bez úplatku?
-prompt: Každý smíme odmítnout dva soudce, ale jejich právníci všechny soudce znají. V čem je to spravedlivé?
+prompt: "Obě strany smějí odmítnout dva rozhodce, ale jen jedna zná jejich předchozí rozhodnutí. Je takový výběr spravedlivý?"
 next:
-  nonmembers: Co když nemohu zaplatit za právníka?
-  courts: Pokud můj soudce nesouhlasí s jejich, čí rozhodnutí se počítá?
-  protection-cartel: Mohl by jeden klub rozhodnout, které soudy se počítají?
+  nonmembers: "Co když nemám na advokáta?"
+  courts: "Které rozhodnutí platí, když se soudy neshodnou?"
+  protection-cartel: "Mohla by jediná organizace rozhodovat, které soudy ostatní uznají?"
 ---
 
-Ano. Stálý klient může díky znalosti dřívějších rozsudků nasměrovat případy k soudcům, kteří mu budou nakloněni. Soukromý soud by mohl stranám odebrat právo veta a soudce losovat ze seznamu, který podléhá nezávislé kontrole.
+Častý účastník sporů může časem zjistit, kteří rozhodci jsou nakloněni jeho výkladu. I když obě strany smějí odmítnout stejný počet kandidátů, jejich vliv na konečný výběr může být rozdílný.
 
 ## Námitka
 
-Samotný bazén už může upřednostňovat firmy. Pokud arbitri vydělávají peníze pouze při výběru, ti, kteří často vládnou proti opakovaným klientům, mohou získat příliš málo práce, aby zůstali.
+Sdružení se zkušenostmi ze sporů může své znalosti předat novým žalobcům. Konkurence mezi soudy může prospívat i rozhodcům, jejichž rozhodnutí pokládají za spravedlivá obě strany.
 
 ## Odpověď
 
-Placení za pevný termín a přezkoumání náhodného vzorku rozhodnutí by mohlo odměnit přesnost, i když soudce zklame velkého zákazníka. Spotřebitelská sdružení by mohla sdílet jmenovací sílu s podniky.
+Zveřejňování rozhodnutí pomáhá, pokud evidence zahrnuje i neúspěchy, dohody a důvody jednotlivých rozhodnutí. Když jen pravidelný účastník ví, které spory skončily neveřejnou dohodou, ostatní vidí zkreslený výběr. Náhodné přidělování případů ze společně schváleného seznamu by část problému řešilo. Člověk [[nonmembers|bez právního zastoupení]] by však stále musel opatřit a předložit důkazy.
 
 ## Meze argumentu
 
-Někdo si stále vybírá recenzenty a pravidla. I dokonalý výběr odchází [[nonmembers|náklady na získání slyšení]] Nevyřešeno.
+V Colvinově studii uspěli zaměstnanci méně často, když se stejný zaměstnavatel s rozhodcem setkávali opakovaně. Odlišnosti mezi případy a způsob výběru rozhodců ztěžují odhad, jakou část rozdílu lze připsat úmyslnému nadržování.
 
 ## Jak tvrzení ověřit
 
-Porovnat jinak podobné případy pod náhodným zadáním a výběrem strany. Máte nezávislé recenzenty skóre chyb, aniž by viděli jména stran. Větší ocenění sama o sobě nemohou prokázat spravedlnost.
+U obdobných nároků lze porovnat náhodné přidělení rozhodce s výběrem stranami. Záleží také na tom, kdo sestavil seznam, které případy skončily dohodou, kolik účastníci zaplatili a zda úspěšní žalobci přiznanou náhradu získali.

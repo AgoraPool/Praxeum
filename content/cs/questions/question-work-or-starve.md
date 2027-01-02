@@ -1,10 +1,10 @@
 ---
 title: Mohu práci přijmout svobodně, když mi při odmítnutí hrozí hlad?
-prompt: Pracuj, nebo hladov. To zní jako výhrůžka. Co je na tom dobrovolného?
+prompt: "Když musím přijmout práci, abych nehladověl, v čem je moje rozhodnutí dobrovolné?"
 next:
-  exclusion: Jak by nade mnou mohly získat všechny čtyři rodiny?
-  workers: Co když si mohu vybrat pouze mezi jedním zaměstnavatelem a nezaměstnaností?
-  exploitation: Mohla by dohoda prospět mně a být stále vykořisťovatelská?
+  exclusion: "Jak mohli vlastníci pozemků získat právo odepřít mi veškerý přístup k pobřeží?"
+  workers: "Co když mohu buď přijmout práci u jediného zaměstnavatele, nebo zůstat bez práce?"
+  exploitation: "Mohu mít ze smlouvy prospěch, i když mě druhá strana vykořisťuje?"
   unemployment-insurance: Dostávají lidé díky podpoře v nezaměstnanosti zaplaceno za to, že nepracují?
   poverty: Udržují sociální dávky lidi v chudobě?
 ---

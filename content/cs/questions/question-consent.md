@@ -1,23 +1,23 @@
 ---
 title: Nevyjádřili jsme souhlas už tím, že jsme šli volit?
 next:
-  taxation: Nedlužím něco za služby, které využívám?
-  workers: Proč počítat svou pracovní smlouvu jako dobrovolnou, když tu práci potřebuji?
-  commons: Mohu souhlasit s většinovým vládnutím v družstvu?
-  secession: Kdo se smí odtrhnout od území, které právě získalo nezávislost?
-  voter-incentives: Proč se zajímat o politiku, když můj hlas nerozhodne?
+  taxation: "Nevzniká mi povinnost platit za služby, které využívám?"
+  workers: "Je pracovní smlouva dobrovolná, pokud tu práci potřebuji?"
+  commons: "Mohu se v družstvu zavázat k rozhodování většinou hlasů?"
+  secession: "Kdo se smí odtrhnout od nově nezávislého území?"
+  voter-incentives: "Proč se zajímat o politiku, když můj hlas výsledek neovlivní?"
 ---
 
-Hlasem ve volbách můžete dát jednomu kandidátovi přednost před druhým, aniž kterémukoli z nich slibujete poslušnost. Anarchokapitalisté se ptají, s předáním jakých pravomocí vlastně jednotliví voliči souhlasili.
+Hlasování obvykle vyjadřuje, které z nabízených možností dává člověk přednost. Zda ho současně zavazuje výsledek respektovat, záleží na tom, s čím podle rozumného výkladu svého jednání souhlasil.
 
 ## Námitka
 
-Všichni se spoléhají na společná pravidla. Člověk, který hlasuje, když očekává, že vyhraje a výsledek odmítne, když prohraje, dostane výhodu oproti sousedům, kteří hrají spravedlivě.
+Kdo se hlasování účastní, když čeká vítězství, ale po každé prohře odmítá pravidla, jako by pro sebe žádal nespravedlivou výsadu. Ostatní se přitom s vlastními prohrami smířili v očekávání, že totéž udělá každý.
 
 ## Odpověď
 
-Předpokládejme, že rada bude hlasovat o zboření vašeho domu. Připojíte se k tažení proti demolici, protože prohra by byla katastrofální. Vaše účast je slučitelná s tím, že zastupitelstvu odepřete jakékoli právo vzít si váš dům. A [[commons|spolupráce]] jejichž členové mají výslovně delegovaná rozhodnutí o renovaci silnější nárok na jejich vazbu.
+Závazek může vzniknout dohodou, že určité otázky rozhodne většina, jak tomu může být v [[commons|družstvu]]. Výsledek politických voleb ale dopadá i na ty, kteří se hlasování zdrželi. Člověk může hlasovat proto, aby omezil škody zamýšleného opatření, a přitom popírat, že ho vůbec někdo smí přijmout. Z pouhé účasti proto nelze spolehlivě určit rozsah případného slibu.
 
 ## Meze argumentu
 
-I bez příslibu by si férová instituce mohla zasloužit podporu pro ochranu zranitelných lidí. Tento argument závisí na tom, co instituce dělá a koho chrání.
+Povinnost respektovat spravedlivý postup lze hájit také vzájemností nebo potřebou chránit druhé. Pak je třeba vysvětlit, v čem spočívá spravedlnost postupu a kde leží meze rozhodování většiny.

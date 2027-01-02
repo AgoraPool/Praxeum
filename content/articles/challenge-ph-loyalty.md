@@ -1,39 +1,48 @@
 ---
-title: "May I put my own child first?"
+title: Does equal respect leave room for special obligations?
 topic: Ethics
 level: Intermediate
 kind: Critique
-summary: "Equal concern meets a promise to look after one particular person."
-tags: [Partiality, Family, Special obligations, Professional duties, Equality]
-notes: [neglect, child-rescue, nonmembers]
-challenges:
-  question-neglect: "Parents owe their children more than strangers do, even without a contract."
-  question-child-rescue: "Favoring a family can mean turning a blind eye to abuse."
-  question-nonmembers: "A system of voluntary associations could leave outsiders without advocates."
-related: [guardianship, care-services, unpaid-care]
+summary: Family members can have stronger claims on one another than strangers have on them.
+tags:
+  - Partiality
+  - Family
+  - Special obligations
+  - Professional duties
+  - Equality
+related:
+  - guardianship
+  - care-services
+  - unpaid-care
 sources:
-  - author: "Diane Jeske"
-    title: "Special Obligations"
-    year: "Spring 2025 edition"
+  - author: Diane Jeske
+    title: Special Obligations
+    year: Spring 2025 edition
     url: https://plato.stanford.edu/archives/spr2025/entries/special-obligations/
-    note: "Stanford Encyclopedia of Philosophy, §§4–6 examine duties that arise from relationships, the resulting distribution of benefits and the roles of parents and professionals."
-  - author: "Troy Jollimore"
-    title: "Impartiality"
-    year: "Spring 2025 edition"
+    note: Stanford Encyclopedia of Philosophy, §§4–6 examine duties that arise from relationships, the resulting distribution of benefits and the roles of parents and professionals.
+  - author: Troy Jollimore
+    title: Impartiality
+    year: Spring 2025 edition
     url: https://plato.stanford.edu/archives/spr2025/entries/impartiality/
-    note: "Stanford Encyclopedia of Philosophy, §§2.3 and 6 distinguish equality from impartial conduct in every decision."
+    note: Stanford Encyclopedia of Philosophy, §§2.3 and 6 distinguish equality from impartial conduct in every decision.
+notes:
+  - neglect
+  - child-rescue
+  - nonmembers
+challenges:
+  question-neglect: Parents can owe legally enforceable care without a contract.
+  question-child-rescue: Respect for family decisions can conceal abuse.
+  question-nonmembers: People without advocates may be left without protection.
 ---
 
-A sudden current sweeps two children away from a swimming area. Eva can reach only one in time. Their prospects are identical and one is her daughter. Must she toss a coin? A rule that forbids parents to give any priority to their own children could undermine the reliable care every child needs. [1]
+Parents normally owe their children sustained care even when the same effort could benefit a larger number of children elsewhere. This raises an objection to any interpretation of impartiality that requires a person to choose the greatest benefit available to anyone on every occasion.
 
-## Try changing Eva’s role
+## What creates the stronger claim?
 
-If Eva is the parent who happens to be nearby, a special duty to her daughter may decide the case. Now imagine she is the only lifeguard on duty, paid to protect both children. The second family let their child swim because they relied on her promise. Even someone who would let a parent choose may insist on an impartial rescue policy for the lifeguard.
+People make plans around commitments others have undertaken. A child is especially vulnerable because adults decide on the child’s behalf and often control access to other caregivers. Those facts can ground special responsibilities even when the child has never been a party to a contract. Some philosophers also argue that a close relationship has value in part because those involved can count on one another’s particular concern. [1]
 
-## The objection from the child nobody chose
+A common rule can recognize the same responsibilities for every parent while directing each of them to care for different people. This reconciles equal standing with partiality in some decisions. [2]
 
-Let every parent give priority to family. A child without a parent may then always come last. Saying that every family has the same permission to favor its own does little for that child. A formally equal permission can have a predictable blind spot. [1, 2]
+## Where family duties leave gaps
 
-## A boundary worth testing
-
-The village could fund a rescue service committed to every child and let parents spend additional time helping their own. Ask whether the service accepts children whose families never paid. Equal consideration makes the unanswered claim visible. It does not settle who owes the money or whether collection may be compulsory.
+Children differ greatly in the resources and reliability of the adults around them. A system that relies entirely on family responsibility gives the least protection to children whose caregivers are absent or abusive. Respect for a family relationship cannot explain why the child should bear that cost. The further dispute concerns who may intervene, what evidence is sufficient and who must provide care afterward.

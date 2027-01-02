@@ -1,39 +1,52 @@
 ---
-title: "Does the value of water refute Marx’s labor theory?"
+title: Does subjective value contradict Marx’s theory of value?
 topic: Economics
 level: Intermediate
 kind: Argument
-summary: "Two bottles require the same work but sell at different prices. Which theory predicted otherwise?"
-tags: ["Labor theory of value", "Karl Marx", "Subjective value", "Socially necessary labor time", "Carl Menger"]
-notes: [exploitation, profits, opportunity-cost]
-challenges:
-  marx-value: "Even a fair exchange can leave the owner with surplus produced by workers."
-  question-opportunity-cost: "I can use embodied labor hours to compare production techniques."
-  question-profits: "Forecasting demand does not justify keeping all the profit."
-related: [marx-history, marx-crisis]
+summary: The two theories ask different questions about consumption and production. They can still yield competing explanations of prices.
+tags:
+  - Labor theory of value
+  - Karl Marx
+  - Subjective value
+  - Socially necessary labor time
+  - Carl Menger
+related:
+  - marx-history
+  - marx-crisis
 sources:
-  - author: "Karl Marx"
-    title: "Capital, Volume I, Chapter 1. Commodities"
+  - author: Karl Marx
+    title: Capital, Volume I, Chapter 1. Commodities
     year: "1867"
     url: https://www.marxists.org/archive/marx/works/1867-c1/ch01.htm
-    note: "Section 1. See use value, socially necessary labor time and the example of the power loom."
-  - author: "Carl Menger"
-    title: "Principles of Economics"
+    note: Section 1. See use value, socially necessary labor time and the example of the power loom.
+  - author: Carl Menger
+    title: Principles of Economics
     year: "1871"
-    url: https://mises.org/library/book/principles-economics
-    note: "Chapter III on the importance of the satisfactions that depend on a particular quantity of goods."
+    url: https://cdn.mises.org/principles_of_economics.pdf
+    note: Chapter III, p. 139, items 4 and 5 on the least important use that depends on the available supply.
+  - author: Karl Marx
+    title: Capital, Volume III, Chapter 9. Formation of a General Rate of Profit and Transformation of Commodity Values into Prices of Production
+    year: "1894"
+    url: https://www.marxists.org/archive/marx/works/1894-c3/ch09.htm
+    note: Comparison of five capitals and the numerical example of a capital of 500 after the definition of production price.
+notes:
+  - exploitation
+  - profits
+  - opportunity-cost
+challenges:
+  marx-value: Workers can create a surplus for owners even when labor power sells at its value.
+  question-opportunity-cost: Could we compare production techniques using labor and physical inputs alone?
+  question-profits: Explaining profit leaves open who is entitled to it.
 ---
 
-A bottle sells for €1 near the well and €4 during a breakdown. It took the same work to fill. That is a problem for a rule that says every price equals the labor spent on that bottle. Marx distinguishes a commodity’s usefulness and its value, and measures the latter by the labor socially necessary under prevailing conditions. [1]
+Marx distinguished the usefulness of a commodity from its value, which he related to the labor time socially necessary to reproduce it under prevailing conditions. An unusually slow producer cannot create extra value simply by working longer. Menger asked which wants an individual could satisfy with an additional unit. A change in that ranking can occur before any production technique changes. [1] [2]
 
-## Give labor its strongest case
+## Why market prices can depart from labor values
 
-A filling machine cuts the normal labor requirement in half. An old workshop that still takes an hour per batch cannot count on getting the old price. Marx’s example of the power loom captures this pressure. A theory of personal rankings also needs a production story to explain why goods become cheaper.
+In Volume III, Marx considers competition that tends to equalize profit rates across sectors. His price of production includes costs used up plus average profit on the capital advanced. With capital of 500, costs of 410 and a profit rate of 10 percent, his example gives 460. Different amounts of capital and different turnover times therefore matter even within Marx’s own account. [3]
 
-## Where the accounts diverge
+## Which evidence would distinguish the explanations?
 
-Menger asks which wants depend on one more bottle today. A breakdown can change that answer immediately. A labor account can call the price jump temporary. It then owes an explanation of how values relate to prices over the period it claims to explain, especially when production uses equipment tied up for different lengths of time. [1, 2]
+A temporary price spike presents little difficulty for a theory of long-run prices. Conversely, a high correlation between total sales and total labor across industries may reflect industry size. Even a relationship per unit could arise because wages are an important production cost under several theories.
 
-## A test with some bite
-
-Compare reproducible goods across many production cycles. Estimate direct and indirect labor independently of selling prices. Specify how to handle capital costs and persistent scarcity before examining prices. Compare predictions against a rival account using demand and supply. A single emergency sale cannot decide that contest or settle who deserves the proceeds.
+A stronger test would estimate direct and indirect labor requirements independently of the prices being explained, specify how profits and turnover enter, then predict relative price changes following productivity shocks. A rival model would also need explicit assumptions about costs, demand and competition. Neither result alone would establish a moral entitlement to the surplus.

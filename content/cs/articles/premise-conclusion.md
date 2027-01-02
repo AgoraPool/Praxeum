@@ -1,52 +1,57 @@
 ---
-title: Mohly by stát nahradit dobrovolné instituce?
+title: "Vyplývá z těchto argumentů, že bychom se měli obejít bez státu?"
 topic: Philosophy
 level: Beginner
 kind: Argument
-summary: Vytopený obchod je pro anarchokapitalismus zatěžkávací zkouškou. Kdo přiměje mocného dodavatele k náhradě škody?
+summary: "Možnost vybrat si poskytovatele služby ještě neřeší, kdo smí vymoci rozhodnutí vůči člověku, který s ním předem nesouhlasil."
 tags: [Anarcho-capitalism, Minimal state, Institutional comparison, Robert Nozick, Murray Rothbard]
 notes: [ancap, nonmembers, transition]
 challenges:
-  challenge-final-right: "Mohu si vybrat pojišťovnu, a přesto jsem vydán napospas cizí ochrance."
-  challenge-final-process: "Minimální stát smí zakročit, když konkurenční soudy ohrožují nevinné."
-  challenge-final-reform: "Soukromá řešení možná fungují jen díky státním zárukám v pozadí."
-  question-nonmembers: "Obchodnice třeba nemá peníze ani nikoho, kdo by se jí zastal."
-  question-transition: "I kdyby nový řád fungoval, mohl by ztroskotat už při přechodu."
+  challenge-final-right: "Možnost změnit poskytovatele mě sotva ochrání před policií, kterou si najal někdo jiný."
+  challenge-final-process: "Veřejná moc smí zasáhnout proti soudu, jehož postup ohrožuje nevinné."
+  challenge-final-reform: "Soukromá arbitráž možná závisí právě na státních soudech, které má nahradit."
+  challenge-final-access: "Kdo si nemůže dovolit advokáta, se svého práva možná vůbec nedomůže."
+  challenge-final-trust: "Lidé možná dávají přednost místní radě jen kvůli průtahům u státních soudů."
+  question-transition: "Při přechodu na jiné uspořádání by lidé mohli dočasně přijít o ochranu."
 related: [ancap, warlords, state-origins]
 sources:
-  - author: Murray N. Rothbard
+  - author: "Murray N. Rothbard"
     title: "For a New Liberty: The Libertarian Manifesto"
-    year: "1973"
-    url: https://mises.org/library/book/new-liberty-libertarian-manifesto
-    note: Kapitoly 2 a 12 spojují obhajobu práv jednotlivce s návrhem na zavedení konkurence v policii a soudnictví.
-  - author: Robert Nozick
-    title: "Anarchy, State, and Utopia"
-    year: "1974"
-    url: https://www.hachettebookgroup.com/titles/robert-nozick/anarchy-state-and-utopia/9780465051007/
-    note: Kapitoly 2 a 5 popisují možný vývoj od nezávislých ochranných agentur k minimálnímu státu. Odkaz vede na stránku vydavatele k pozdějšímu vydání.
-  - author: Elinor Ostrom
-    title: "Beyond Markets and States: Polycentric Governance of Complex Economic Systems"
-    year: "2010"
-    url: https://www.aeaweb.org/articles?id=10.1257/aer.100.3.641
-    note: American Economic Review 100(3), s. 641–672. Výzkum překrývajících se pravomocí ukazuje, že existují i smíšená uspořádání.
+    year: "1978"
+    url: "https://mises.org/library/book/new-liberty-libertarian-manifesto"
+    note: "Druhé vydání, kapitoly 2 a 12. Rothbardova obhajoba soukromé ochrany a konkurence soudů."
+  - author: "Eric Mack"
+    title: "Robert Nozick’s Political Philosophy"
+    year: "2024"
+    url: "https://plato.stanford.edu/archives/fall2024/entries/nozick-political/"
+    note: "Stanford Encyclopedia of Philosophy, oddíly 3.1 až 3.3. Rozbor a kritika argumentu z kapitol 2 až 5 Nozickovy knihy Anarchy, State, and Utopia."
+  - author: "Jeremy Edwards & Sheilagh Ogilvie"
+    title: "What lessons for economic development can we draw from the Champagne fairs?"
+    year: "2012"
+    url: "https://sheilaghogilvie.com/wp-content/uploads/publications/Edwards-Ogilvie-2012-Champagne-Fairs.pdf"
+    note: "Explorations in Economic History 49, s. 131–148, zejména oddíl 4 na s. 141–144. Jmenování správců trhů, odvolání a souběh několika soudních pravomocí."
 ---
 
-Představme si, že si vesničané dohodou zajistili vodu, zaplatili mechaničce a vyřešili smluvní spor. Majitelka vytopeného obchodu stále čeká na náhradu škody. Anarchokapitalisté navrhují rozšířit svobodu volby i na soudy a ochranu osob a majetku. Konkurenci by tak čelila i agentura, která vymáhá splnění rozsudku. [1]
+Podle anarchokapitalistů by si lidé měli mít možnost zajistit ochranu a řešení sporů bez státu, který si na určitém území vyhrazuje právo rozhodovat s konečnou platností o všech jeho obyvatelích. Při obraně práva připouštějí i použití síly. Nejtěžší je určit, kdo smí zasáhnout, když se strany neshodnou ani na tom, čí právo bylo porušeno. [1]
 
-## Co když dodavatel odmítne zaplatit?
+## O čem se mohou lidé dohodnout předem?
 
-Dodavatelova ochranka zatarasí vchod. Státní soud by mohl nařídit výkon rozhodnutí i proti vůli dodavatele. Konkurenční agentury by se mohly střetnout nebo by nejsilnější z nich začala diktovat pravidla. Podle Roberta Nozicka by za určitých podmínek mohla dominantní agentura oprávněně přerůst v minimální stát. [2]
+Smluvní strany si mohou určit, kdo vyloží sporná ustanovení smlouvy, kolik bude řízení stát a co se stane, když některá ze stran smlouvu poruší. Mohou například u třetí osoby složit peníze, které pak vyplatí podle výsledku řízení. Každá ze stran může být jednou v postavení žalobce, a obě proto mají důvod hledat spolehlivého rozhodce.
 
-## Prověřme obě možnosti stejným měřítkem
+Člověk, kterému ublížil někdo zcela cizí, s ním žádnou takovou dohodu neuzavřel. I když si oba najmou právního zástupce, pořád se nemusejí shodnout na tom, který soud smí případ projednat. Kdyby každý z nich mohl odmítnout kteréhokoli navrženého soudce, mohl by se žalovaný řízení snadno vyhnout.
 
-Dodavatel by mohl před montáží čerpadla složit kauci. Nezávislý soud by z ní mohl odškodnit i lidi mimo smlouvu. Kdo ale pokryje škodu, která výši kauce přesáhne? Teď si představme, že obchod vytopily obecní vodárny. Má majitelka dost peněz, aby je mohla žalovat, uspět a domoci se náhrady? U obou možností porovnejme skutečné náklady, délku řízení a přiznané částky, které poškození nikdy nedostali.
+## Proč připustit konkurenci mezi soudy?
 
-## Co jsme zjistili na každé ze tří cest?
+Rothbard vztahuje obvyklou výhradu vůči monopolu i na samotné použití síly. Státní orgán může lidem bránit ve výběru lepší služby, dokonce i když si stěžují na jednání jeho vlastních zaměstnanců. Nezávislé soudy by se mohly předem dohodnout na vzájemném uznávání rozsudků a své spory svěřit nezávislému senátu. Taková dohoda by mohla omezit riziko střetu. Důležité je, kdo se jí může dovolat, když obvinění směřuje proti některému z jejích účastníků. [1]
 
-Filozofie žádá po dodavateli i po státu zdůvodnění, proč smějí použít sílu. Teorie vysvětluje, jak může kauce chránit i člověka mimo smlouvu. V praxi jde o to, zda obchodnice peníze skutečně dostane. Odpověď na jednu z otázek nerozhodne zbývající dvě.
+Zastánce omezeného státu s tím vším může souhlasit a přesto hájit státní soud poslední instance. Ten by zaručoval přístup k soudu i lidem mimo síť a mohl by zabránit nebezpečnému výkonu rozhodnutí. Nozick se pokusil vysvětlit, jak by taková pravomoc mohla vzniknout i mezi lidmi, kteří mají zpočátku stejné právo na sebeobranu. [2]
 
-Porovnejte tři možnosti. Obec provozuje soud a zakazuje konkurenci. Obec nechá lidi vybrat si rozhodce, ale ponechá si právo konečného přezkumu. Nezávislé soudy se dohodnou na odvolacím řízení, aniž by měl kterýkoli z nich výhradní pravomoc na určitém území. V obou posledních případech může konkurence prospět. [3]
+## Co dokládají historické prameny?
 
-## Na čem záleží?
+I pod veřejnou mocí může vedle sebe působit více soudů. Středověcí obchodníci v Champagne měli na výběr z několika soudů. Správci trhů podléhali panovníkům, jejichž soudy také projednávaly odvolání. Je tedy rozdíl mezi možností obrátit se na různé soudy a uspořádáním, v němž veřejná moc při vymáhání práva vůbec nezasahuje. [3]
 
-Dokážou-li konkurenti stejně dobře chránit i lidi mimo smlouvu a nemá-li obec zvláštní nárok vládnout, co ji opravňuje zakázat konkurenci? To je argument pro otevření soudnictví konkurenci. Chceme-li z něj odvodit zrušení státu, musíme obě podmínky obhájit i v nejtěžších případech. Kdo o některé z nich pochybuje, může přijmout všechny tři úvahy a přesto dát přednost státnímu soudu poslední instance.
+## V čem může neshoda přetrvat?
+
+Pokud konkurenční instituce dokážou poskytnout všem dotčeným lidem srovnatelnou ochranu, měl by stát zdůvodnit, proč jim v tom brání. Kdo tento závěr přijme, může zároveň podporovat dobrovolnou arbitráž i možnost odvolat se k soudu hrazenému z veřejných prostředků.
+
+Pro zrušení státu je třeba zdůvodnit, proč mu zvláštní pravomoc nepřiznat ani v obtížných případech. Zbývá také přesvědčivě vysvětlit, jak se ochrany domůže člověk bez peněz či předchozí dohody a jak během změny předejít tomu, aby byl vystaven většímu riziku. Někdo může přijmout morální argument a pochybovat o proveditelnosti návrhu. Jiný může vítat konkurenci a hájit veřejnou moc s odkazem na rovné postavení občanů.

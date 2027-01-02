@@ -1,33 +1,33 @@
 ---
-title: "People can fund a road even when others ride free."
+title: "Who would pay for roads without taxes?"
 topic: Economics
 level: Beginner
 kind: Argument
-summary: "A dairy needs a bridge to the spring. Is that enough to get it built?"
+summary: "Voluntary finance is easier when those who gain most from a road can organize and recover their costs."
 tags: ["Roads", "Free riders", "Pledges"]
-notes: [roads, free-rider, funding-gap, road-access]
+notes: ["roads", "free-rider", "funding-gap", "road-access"]
 challenges:
-  question-free-rider: "If my neighbors cover the cost, I gain by holding back."
-  question-funding-gap: "Our street needs the bridge but cannot afford the pledges."
-  question-road-access: "Whoever pays could block my only way home."
-  challenge-pr-upkeep: "The bridge needs repairs long after the donors leave."
-related: [roads, assurance-contracts, public-goods]
+  question-free-rider: "Even with a refund I could wait for others to pay."
+  question-funding-gap: "A poor area may never raise enough for an essential road."
+  question-road-access: "Charging a toll gives the owner control over access to my home."
+  challenge-pr-upkeep: "A successful collection leaves future repairs unfunded."
+related: ["roads", "assurance-contracts", "public-goods"]
 sources:
   - author: "John A. List and David Lucking-Reiley"
     title: "The Effects of Seed Money and Refunds on Charitable Giving: Experimental Evidence from a University Capital Campaign"
     year: "2002"
-    url: https://ideas.repec.org/a/ucp/jpolec/v110y2002i1p215-233.html
-    note: "Journal of Political Economy 110(1), pp. 215–233. Abstract, fundraising experiment with 3,000 households."
+    url: "https://www.davidreiley.com/papers/SeedMoney.pdf"
+    note: "Journal of Political Economy 110 (2002), pp. 215–233. Author manuscript of 15 March 2001, Table 1, p. 24."
 ---
 
-A bridge on the road to the spring costs 100,000 Kč. The dairy offers 60,000 because it expects to save more on deliveries. Eight shops pledge 5,000 each. The builder gets paid only if all the money is in place. Everyone else can cross for free.
+A road saves some users enough time and transport costs to make construction worthwhile even if others use it for free. A developer can recover part of that saving through higher sale prices for accessible land. A group of businesses can share costs by contract. Toll collection is another option where traffic can be measured at reasonable expense and access rights are settled.
 
-## Why risk a pledge?
+## Why a useful project can still fail
 
-Given those other pledges, the last shop can make the difference. If the crossing is worth 7,000 to it, paying 5,000 leaves a gain of 2,000. If someone else would cover the gap tomorrow, waiting might be better.
+Benefits may be spread across thousands of households. Each has a reason to wait for others to pay, and some cannot afford a contribution. A conditional pledge collects money only if commitments reach a target. That protects donors against paying for a project that never starts. It leaves them free to hope others will meet the target without them.
 
-## When does this work?
+In a field experiment, 3,000 households received different appeals for university equipment. With no refund offer, 8.4% contributed when two thirds of the target was already funded, compared with 3.4% when only a tenth was funded. Refund offers had little consistent effect on participation. The experiment concerned fundraising for equipment, so road coverage remains a separate question. [1]
 
-In a university fundraiser, announcing more money already committed raised contributions. A refund promise helped too. That experiment tested one campaign. An isolated village might have no dairy, and the poorest shops may have no cash. [1]
+## What a public budget changes
 
-A tax can spread the cost over a wider area. It can also fund a bridge people would rarely use. Compare routes that stay open through winter, including the ones each funding method leaves out.
+Compulsory contributions allow a wider area to finance a route that users alone could not fund. They also allow politically influential groups to pass costs to others. A useful comparison includes the routes left unbuilt, the burden on households and how priorities are set across the network.

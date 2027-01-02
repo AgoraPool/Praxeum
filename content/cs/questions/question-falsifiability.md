@@ -1,10 +1,10 @@
 ---
 title: Je praxeologie nevyvratitelná?
-prompt: Když žádná data nemohou Misese vyvrátit, proč tomu říkat věda?
+prompt: "Pokud žádná data nemohou vyvrátit Misesovu teorii, v jakém smyslu je vědecká?"
 next:
-  rationality: Mohl bych se chovat cíleně a ještě udělat předvídatelnou chybu?
-  expectations: Co by bylo potřeba, aby se ukázalo, že investoři úrokovou sazbu špatně pochopili?
-  free-rider: Mohu si vážit cesty a přesto odmítnout za to zaplatit?
+  rationality: "Mohu jednat cílevědomě a přitom se dopustit předvídatelné chyby?"
+  expectations: "Jak by se dalo prokázat, že si investoři chybně vyložili změnu úrokové sazby?"
+  free-rider: "Mohu mít o silnici zájem a přesto na ni odmítnout přispět?"
 ---
 
 Podle Misese je logika účelového jednání nezávislá na ověřování pomocí historických dat. Chybu v úsudku přesto odhalí případ, kdy platí všechny jeho předpoklady, ale závěr neplatí. Tvrzení o tom, která příčina měla při skutečné události rozhodující význam, je navíc třeba prověřit podle dostupných důkazů.

@@ -4,6 +4,7 @@ import assert from 'node:assert/strict'
 import { chromium } from 'playwright-core'
 import { afterPath, paths, pathFor, readingUrl, steps, debateTrail } from '../src/library/path.ts'
 import { repositoryMaps } from '../src/library/repository.ts'
+import { auditRoutes } from '../scripts/debate-routes.mjs'
 
 const browser = await chromium.launch({
   executablePath: process.env.CHROMIUM || '/usr/bin/chromium',
@@ -77,6 +78,24 @@ try {
       expected.reduce((n, a) => n + Object.keys(a.challenges).length, 0),
     )
     console.log(lang, todo.size, 'debate readings,', choices, 'choices checked')
+    // At a real exhausted branch, the next reading must identify the earlier
+    // question as its parent, including after a reload of the shared link.
+    const example = auditRoutes(lang).examples.sort((a, b) => a.hash.length - b.hash.length)[0]
+    assert.ok(example)
+    await page.goto(base + example.hash)
+    await page.waitForSelector('.branch-parent')
+    assert.equal(await page.textContent('.branch-parent'), texts.get(example.source).title)
+    const alternative = page.locator('.fork-options > a').first()
+    assert.equal(await alternative.textContent(), example.label)
+    await alternative.click()
+    await page.waitForURL(base + example.url)
+    await page.reload()
+    await page.waitForSelector('.return-step')
+    assert.equal(
+      await page.getAttribute('.return-step', 'href'),
+      readingUrl(example.source, example.hash),
+    )
+    assert.equal(await page.evaluate(() => document.body.scrollWidth > innerWidth + 1), false)
     await page.goto(base + '#debate')
     await page.waitForSelector('.path-list')
     assert.equal(await page.locator('.path-list a').count(), paths.length)

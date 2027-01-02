@@ -1,11 +1,11 @@
 ---
-title: Do I concede capitalism just by debating you?
+title: "Does debating commit me to capitalism?"
 next:
-  self-ownership: Why must I accept full self-ownership to speak freely?
-  ownership: How does my right to argue give me rights over land?
-  commons: Could I defend collective ownership without contradicting myself?
-  natural-law: Does human nature uniquely imply libertarian rights?
-  free-speech: Does free speech protect a critic from a private owner?
+  self-ownership: "Does independent judgment require full self-ownership?"
+  ownership: "How could a right to argue give anyone title to land?"
+  commons: "Could the speakers consistently defend common ownership?"
+  natural-law: "Does human nature uniquely imply libertarian rights?"
+  free-speech: "Does freedom of speech bind private owners?"
 order: 21
 topic: Philosophy
 level: Academic
@@ -20,16 +20,16 @@ readings:
   - ownership
 ---
 
-Hans-Hermann Hoppe argues that offering reasons presupposes each speaker’s authority over the body used to argue. He extends that reasoning to scarce resources speakers must control to live and participate.
+Hans-Hermann Hoppe argues that a person defending a rule must respect the conditions that make reasoned disagreement possible. If the proposed rule denies a right the speaker must recognize in order to defend it, the act of arguing undermines the claim. Hoppe applies this test to control over one’s body and to the acquisition of resources needed to act.
 
 ## Objection
 
-A debate club can let me use its microphone for five minutes while retaining collective ownership. Temporary control during a discussion seems compatible with socialist property rules outside it.
+Robert Murphy and Gene Callahan challenge the scope of the inference. A speaker may need uninterrupted use of something during an exchange while having no authority to sell it afterward. Even a right to speak free of interference on this occasion may be compatible with restrictions at other times. Which of these limits would make defending a rule logically inconsistent?
 
 ## Reply
 
-Try replacing the microphone with the speaker’s mouth. A chair who claims the right to dictate every word of your answer cannot appeal to that answer as independent agreement. The case for [[self-ownership|personal authority]] reaches deeper than the club’s permission to use equipment.
+The strongest reply concerns the independence of the listener’s judgment. Someone who dictates the only permitted answer cannot then cite it as evidence that the listener found the reasons persuasive. This supports a claim against interference in forming and expressing a judgment. Extending that claim to [[self-ownership|full self-ownership]] requires a reason why the same protection must govern decisions outside the discussion.
 
 ## Limit
 
-This defense establishes a condition for independent assent. Permanent ownership of external resources still requires an account of acquisition, transfer and exclusion.
+People can agree that nobody could survive if using resources required advance permission from every future claimant. They can still disagree over whether first use confers permanent ownership, a protected right of use or an obligation to share the value of the land. The argument must show why defending each competing rule defeats the very possibility of offering reasons.

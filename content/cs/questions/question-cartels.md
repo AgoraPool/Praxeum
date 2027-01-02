@@ -2,8 +2,8 @@
 title: Rozloží vlastní zájem členů každý kartel?
 prompt: Proč porušovat kartelovou dohodu, když můžeme dál bohatnout společně?
 next:
-  predation: Mohli by úřadující udržet účastníky venku?
-  protection-cartel: Co když prodejci ovládají ozbrojenou sílu?
+  predation: "Mohou zavedené firmy zabránit vstupu konkurence na trh?"
+  protection-cartel: "Co když mají firmy v kartelu k dispozici i ozbrojené složky?"
 ---
 
 Stejná snaha o zisk může vést jak k tajným slevám, tak k dodržování kartelové dohody. Záleží na tom, o jak velké budoucí obchody by člen mohl přijít. I stabilní kartel čelí [[monopoly|konkurenci firem mimo dohodu]].

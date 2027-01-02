@@ -1,39 +1,46 @@
 ---
-title: "May enough small gains outweigh one grave loss?"
+title: Can many small gains justify serious harm to one person?
 topic: Ethics
 level: Intermediate
 kind: Critique
-summary: "Testing the strongest case for adding up the consequences of forced labor."
-tags: [Utilitarianism, Rights, Welfare, Aggregation]
-notes: [welfare-comparisons, self-ownership, conscription]
-challenges:
-  question-welfare-comparisons: "We can compare people’s losses using health or capabilities."
-  challenge-ph-rescue: "Saving a child can justify making someone act."
-  question-self-ownership: "Bodily autonomy need not be a property right."
-related: [liberty-pareto, moral-boundaries]
+summary: The dispute over adding benefits together remains even if we can measure every gain and loss.
+tags:
+  - Utilitarianism
+  - Rights
+  - Welfare
+  - Aggregation
+related:
+  - liberty-pareto
+  - moral-boundaries
 sources:
-  - author: "John Stuart Mill"
-    title: "Utilitarianism"
+  - author: John Stuart Mill
+    title: Utilitarianism
     year: "1863"
     url: https://www.gutenberg.org/files/11224/11224-h/11224-h.htm
-    note: "Chapters II and V. Mill gives security special weight and considers cases in which an urgent duty can override an ordinary rule of justice."
-  - author: "Leif Wenar"
-    title: "Rights"
-    year: "Spring 2025 edition"
+    note: Chapters II and V. Mill gives security special weight and considers cases in which an urgent duty can override an ordinary rule of justice.
+  - author: Leif Wenar
+    title: Rights
+    year: Spring 2025 edition
     url: https://plato.stanford.edu/archives/spr2025/entries/rights/
-    note: "Stanford Encyclopedia of Philosophy, §2.1 distinguishes claims, liberties, powers and immunities. §§6.1–6.3 compare justifications for rights."
+    note: Stanford Encyclopedia of Philosophy, §2.1 distinguishes claims, liberties, powers and immunities. §§6.1–6.3 compare justifications for rights.
+notes:
+  - welfare-comparisons
+  - self-ownership
+  - conscription
+challenges:
+  question-welfare-comparisons: Can we compare people’s gains and losses reliably?
+  challenge-ph-rescue: Preventing death can justify compelling someone to help.
+  question-self-ownership: Bodily autonomy deserves protection even without property rights.
 ---
 
-A tanker can supply drinking water while the pump is down. Requiring Eva to work would save thousands of people a short walk. It would also keep her from a last visit with her dying father. Can enough saved minutes justify that order?
+Suppose we could reliably compare the benefits and burdens of a policy across people. A utilitarian would count the interests of each person equally in assessing the total effect. Refusing to aggregate can itself be costly. Even an individually small benefit, such as a reduction in a health risk, may prevent many deaths across a large population.
 
-## Give the calculation its best chance
+## Security and the distribution of risk
 
-A serious utilitarian counts grief, fear of the next order, the loss of trust and the incentive to hide useful skills. Stable rights can protect the security on which almost everyone’s plans depend. Mill gives security unusual weight. He also allows that an urgent duty may outweigh a normal rule of justice. [1]
+A serious assessment includes how people adapt when they expect a rule to be applied repeatedly. Mill gives security special weight because confidence in protection underlies so many other pursuits. A policy that appears attractive in isolation can make people less willing to plan or cooperate. Yet that argument still allows an exception when the benefits, including the long-term effects, are large enough. [1]
 
-## Isolate the disagreement
+## The objection from individual claims
 
-Imagine we could measure every effect in comparable units. Assume, even after counting those costs, a compulsory shift produces a small net gain. Someone who maximizes total well-being for each act now has a reason to order it. A defender of bodily rights can still object. Each neighbor avoids a small inconvenience while Eva alone bears an irreversible loss. Nobody who benefits actually undergoes that tradeoff. [2]
+One alternative asks what each person could reasonably object to under competing rules. The person facing a grave certain injury has a complaint that no single recipient of a trivial convenience can match. Adding up conveniences across people does nothing to compensate the injured person. Rights can protect that individual claim. [2]
 
-## Reverse the stakes
-
-Now one minute of Eva’s time saves a child’s life. If the order becomes acceptable, ask what changed. A threshold of grave danger and a rule that sums every convenience can agree here and disagree about the dying father. This case separates the two rules even if no one can yet measure the actual gains.
+This objection has most force where the burdens predictably fall on a few. It needs further argument when comparable risks are shared in advance and the same rule protects everyone against greater danger.

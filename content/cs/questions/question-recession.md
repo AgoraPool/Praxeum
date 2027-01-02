@@ -3,8 +3,8 @@ title: Proč by chybné investice měly vyvolat recesi v celé ekonomice?
 prompt: Když se spletli stavbaři, proč by měla propouštět i kavárna na druhém konci města?
 next:
   expectations: Proč by všechny ty firmy dělaly stejnou chybu ve financování?
-  falsifiability: Jak bych mohl zkoušet, zda úvěrový boom způsobil propad?
-  profits: Kdo ponese ztrátu na hotelu?
+  falsifiability: "Jak ověřit, zda recesi způsobilo předchozí rychlé rozšíření úvěrů?"
+  profits: "Kdo ponese ztrátu z neúspěšné investice?"
   stimulus: Mohou veřejné výdaje ukončit recesi?
   deflation: Škodí pokles cen ekonomice?
 ---

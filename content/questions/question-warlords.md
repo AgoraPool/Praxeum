@@ -1,10 +1,10 @@
 ---
 title: What stops a security firm from becoming a warlord?
-prompt: If I fire the people with the guns, who makes them leave?
+prompt: "Who makes armed guards leave when their contract ends?"
 next:
-  protection-cartel: What if the patrols agree to keep everyone else out?
-  defense: Who could defend my town against a larger force?
-  nonmembers: Who helps me if I never bought a protection plan?
+  protection-cartel: "What if security providers agree to exclude their competitors?"
+  defense: "Who would organise defence against a larger armed force?"
+  nonmembers: "Who helps someone without a protection agreement?"
 order: 38
 kind: Institutional
 topic: Law
@@ -18,28 +18,24 @@ tags:
 readings:
   - warlords
   - courts
-sourceNumbers:
-  - 1
-  - 2
-  - 3
-  - 4
 group: Private justice
+sourceNumbers: [1, 3, 4, 5, 7]
 ---
 
-A town can split control of its gates, patrols and emergency funds among independent groups. A patrol that tries to stay after dismissal then risks losing its deposit and facing a replacement it cannot easily block.
+The ability to cancel a security contract matters only if the former provider relinquishes control. A firm with armed personnel may be able to collect payments even from people who never hired it.
 
 ## Objection
 
-The patrol can profit by keeping order and charging everyone, including people who canceled. A quiet town might be paying tribute.
+A provider that secures a territory can profit from keeping it productive while extracting compulsory payments. Its interest in suppressing theft by others is compatible with a system of extortion.
 
 ## Reply
 
-Merchants could require a deposit held outside town. A patrol expecting $200,000 from a takeover would lose money if an independent custodian paid its $300,000 deposit to the merchants.
+Separate control of payment, equipment and authority to investigate complaints can raise the cost of a takeover. Other agencies may also have an interest in resisting it. That response becomes weaker when the same agencies could earn more by [[protection-cartel|dividing the territory]] among themselves.
 
 ## Limit
 
-The officers might pocket the money while shareholders lose the deposit. Or the rival patrols might [[protection-cartel|agree to divide the territory]].
+A public police force concentrates similar capabilities. Comparing the risks requires examining effective limits on the use of force in each arrangement, including whether the people exposed can call on independent help.
 
 ## Test
 
-Follow disputed handovers. Can a merchant who refused to renew bring goods through the gate without paying the old patrol?
+After contested dismissals, who actually held the premises and records, could a successor take over and were complainants protected against retaliation?

@@ -2,9 +2,9 @@
 title: Hlídaly by se konkurenční banky navzájem, aby nepodváděly?
 prompt: Co by bez centrální banky bránilo každé bance tisknout bankovky bez omezení?
 next:
-  bank-runs: Může soupeř přinutit dobrou banku zavřít?
-  gold-standard: Co se stane, když budu trvat na platbě v kovu?
-  cartels: Mohly by banky koordinovat jejich expanzi?
+  bank-runs: "Může konkurence přivést ke krachu i solventní banku?"
+  gold-standard: "Co když budu požadovat výplatu vkladu ve zlatě?"
+  cartels: "Mohou se banky dohodnout na společném rozšiřování úvěrů?"
 ---
 
 Konkurenční banky mohou shromáždit bankovky vydané jednou bankou a požadovat jejich proplacení. Podle Urzy hrozba takového společného postupu omezuje, nakolik může jednotlivá banka rozšířit emisi bankovek.

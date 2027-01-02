@@ -1,23 +1,23 @@
 ---
-title: Proč bychom nemohli věci vlastnit společně?
+title: "Mohou lidé vlastnit zdroje společně?"
 next:
-  externalities: Co když nesu náklady, které mohou majitelé ignorovat?
-  consent: Proč by mě mělo pravidlo, které přijali moji prarodiče, zavazovat?
-  calculation: Můžeme koordinovat naše společné zdroje bez cen?
-  water: Má pitná voda za sucha zdražit?
-  resource-depletion: Může růst cen zabránit vyčerpání zdrojů?
+  externalities: "Co když náklady nesou lidé mimo skupinu vlastníků?"
+  consent: "Znamená účast v hlasování souhlas s pravidly?"
+  calculation: "Jak lze bez cen rozhodovat o využití společných zdrojů?"
+  water: "Má pitná voda za sucha zdražit?"
+  resource-depletion: "Může růst cen zabránit vyčerpání zdrojů?"
 ---
 
-Anarchokapitalisté mohou hájit právo rodin společně vlastnit les, který využívají. Rodiny by mohly omezit těžbu, volit správce a dohodnout se, že les zachovají pro příští generace.
+Společné vlastnictví je slučitelné s libertariánskou obhajobou vlastnických práv. K témuž zdroji může mít práva více lidí, kteří spolu rozhodují o jeho využití. Na společné pastvině mohou například omezit počet zvířat, stanovit podmínky přijímání dalších uživatelů a rozdělit si údržbu ohrad. Při volném přístupu nemá žádná skupina účinné právo bránit ostatním v užívání.
 
 ## Námitka
 
-Les utváří přívod vody celého údolí. Dát malé skupině moc vyloučit cizince by mohlo nechat po proudu rodiny žijící s rozhodnutími, které nemají žádný hlas.
+Největší spor se týká toho, kdo smí určovat pravidla. I jednomyslné rozhodnutí dosavadních členů může připravit o přístup lidi, kteří na zdroji závisejí, nebo vystavit sousedy rizikům, o jejichž přijetí nemohli rozhodovat. Už samotné složení skupiny může být důsledkem dřívějšího vyvlastnění.
 
 ## Odpověď
 
-Předpokládejme, že následní zemědělci již dlouho udržují zavlažovací kanály napájené proudem. Jejich stávající vodní práva mohou omezit to, co mohou majitelé lesů dělat. Přelomová dohoda by mohla oběma skupinám poskytnout místa, financovat monitorování a posílat spory na [[courts|nezávislý tribunál]].
+Aby se pravidla dala obhájit, je třeba doložit dosavadní nároky včetně zvykových práv a umožnit i nečlenům, aby rozhodnutí napadli. Členové se mohou dohodnout, že o nákladech na údržbu budou hlasovat. Jejich dohoda je však neopravňuje přehlížet [[externalities|újmu způsobenou druhým]] ani rušit dosavadní práva jiných uživatelů. Nezávislé projednání námitek je zvlášť důležité tam, kde záznamy o užívání vede právě skupina, které vyloučení ostatních prospívá.
 
 ## Meze argumentu
 
-Ujednání potřebuje důkazy o dřívějších použitích a způsobu, jak zastupovat osoby vystavené novým rizikům. Vyvozovat hranici společenství je samo o sobě politickou volbou.
+Dlouhodobá spolupráce členů dokládá, že společná správa může fungovat. Sporné hranice, práva nově příchozích i odpovědnost za nová rizika je třeba posoudit zvlášť.

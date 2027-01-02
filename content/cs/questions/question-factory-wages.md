@@ -1,8 +1,8 @@
 ---
 title: Zbohatli dělníci díky průmyslové revoluci rychle?
-prompt: Když byly továrny takovým požehnáním, proč v nich celé rodiny pracovaly tak dlouho za tak málo?
+prompt: "Jestliže továrny zvýšily životní úroveň, proč v nich celé rodiny pracovaly tak dlouho za tak nízkou mzdu?"
 next:
-  automation: Zlepší mi příští generace strojů plat?
+  automation: "Poroste mi díky nové generaci strojů mzda?"
   resource-depletion: Může růst pokračovat, pokud vyčerpáme přírodní zdroje?
 ---
 

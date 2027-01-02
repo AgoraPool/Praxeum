@@ -1,35 +1,30 @@
 ---
-title: "Who pays when the bridge starts to crack?"
+title: "Who pays for road maintenance?"
 topic: Economics
 level: Intermediate
 kind: Critique
-summary: "An inspector can catch a shortcut. Can anyone collect the repair bill?"
+summary: "Routine repairs, major renewal and damage from floods require different financing arrangements."
 tags: ["Maintenance", "Audits", "Infrastructure", "Indonesia"]
-notes: [service-quality, public-audits, holdout]
+notes: ["service-quality", "public-audits", "holdout"]
 challenges:
-  challenge-pr-quality: "A fixed price may reward unsafe shortcuts."
-  question-service-quality: "The builder can cut costs where inspections miss defects."
-  question-public-audits: "An independent public audit may work better than local oversight."
-  question-holdout: "The only safe detour crosses a field whose owner refuses access."
-related: [service-contracts, roads]
+  challenge-pr-quality: "A contractor can meet every inspection target and still deliver a poor road."
+  question-public-audits: "An audit office can be captured by the same officials it monitors."
+  question-holdout: "Even a funded repair may need access across land owned by someone who refuses."
+related: ["service-contracts", "roads"]
 sources:
   - author: "Benjamin A. Olken"
     title: "Monitoring Corruption: Evidence from a Field Experiment in Indonesia"
     year: "2007"
-    url: https://ideas.repec.org/a/ucp/jpolec/v115y2007p200-249.html
-    note: "Journal of Political Economy 115(2), pp. 200–249. Abstract, government audits and grassroots monitoring in village road projects."
+    url: "https://economics.mit.edu/research/publications/monitoring-corruption-evidence-field-experiment-indonesia"
+    note: "Journal of Political Economy 115 (2007), Tables 4–5 and accompanying sensitivity analysis."
 ---
 
-A year after the opening, the dairy closes. Heavy trucks have worn the deck. The original pledges covered construction and the village can no longer find the contractor. The people most dependent on the bridge cannot afford a second collection.
+An association can collect annual charges from participating owners and save a share for resurfacing. It needs a rule for transferring obligations when property changes hands, subject to the rights of new buyers. A flood can destroy several roads at once. Insurance can spread that risk across regions if the insurer has adequate reserves and the contract covers the event.
 
-## Can a contract outlast the donor?
+## The risk left with residents
 
-Before building, price ten years of inspections and put a repair reserve beyond the operator’s reach. Release the last installment only after an independent load test. A warranty bond could pay for defective work if the contractor fails. Normal wear still needs funding. Including it in the first campaign may sink that campaign.
+A small group may have the least income precisely when reconstruction is most urgent. A larger public budget can spread losses, though appropriations may be delayed or directed elsewhere. Compare how quickly each arrangement would restore access if revenue fell and a contractor failed. Include the price of backup finance.
 
-## Would local scrutiny suffice?
+## Can contributors verify the work?
 
-In Indonesian road projects, raising the announced probability of a government audit from 4% to 100% reduced missing expenditure by about eight percentage points. Community monitoring had little average effect. The measure compared accounts with engineers’ estimates. A smaller gap leaves the bridge’s future safety unsettled. [1]
-
-## Try to collect
-
-Ask both the council and the cooperative to show who can close a dangerous bridge, call on repair funds and replace a negligent inspector. An empty reserve and an unenforceable public maintenance promise leave travelers in the same position.
+On Indonesian road projects Benjamin Olken compared reported expenditure with independent engineering estimates. Announcing a higher probability of a government audit reduced estimated missing expenditure on roads by 8.5 percentage points in one specification. The estimate fell to 4.8 points with different statistical controls. The discrepancy is an estimate subject to measurement error. The experiment tested construction oversight and did not follow a maintenance fund through a disaster. [1]

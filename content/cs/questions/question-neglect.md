@@ -2,8 +2,8 @@
 title: Může mít rodič právní povinnost živit své dítě?
 prompt: Opravdu Rothbard připouští, aby rodič nechal dítě zemřít hlady?
 next:
-  child-rescue: Mohu vstoupit na dvůr, pokud rodič zablokuje pomoc?
-  nap: Jak se nemůže nic nepočítat jako agrese?
+  child-rescue: "Smím vstoupit na cizí pozemek, pokud rodič brání pomoci dítěti?"
+  nap: "Jak může být pouhá nečinnost agresí?"
   self-ownership: Jaká práva mohu mít, než budu moci jednat sám za sebe?
   school-choice: Naučí se děti v soukromých školách víc?
   school-freedom: Mají školu vybírat rodiče, nebo děti?

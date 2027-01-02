@@ -1,35 +1,32 @@
 ---
-title: "Přežije dobrovolné pojištění odchod zdravých členů?"
+title: "Vyžaduje zdravotní pojištění povinnou účast?"
 topic: Economics
 level: Intermediate
 kind: Critique
-summary: "Při obnově smluv se může vyrovnaný rozpočet rozpadnout. Povinná účast mění počty."
+summary: "Jednotné pojistné se může obtížně udržovat, když o pojištění stojí především lidé s vysokými očekávanými výdaji."
 tags: ["Nepříznivý výběr", "Sdílení rizik", "Povinné pojištění"]
-notes: [insurance, taxation, discrimination]
+notes: ["insurance", "taxation", "discrimination"]
 challenges:
-  challenge-pr-replacement: "S poklesem daní se lidé mohou vrátit k dárcovství."
-  question-insurance: "Člověk s nízkým rizikem nemá důvod přispívat na už nemocné."
-  question-discrimination: "Volné ceny mohou vyloučit právě ty, kteří péči nejvíc potřebují."
-  question-taxation: "Kdo těží z výhod systému, má povinnost přispět."
-related: [safety-net, taxation]
+  challenge-pr-transfer: "Při pojistném podle rizika by si část lidí pojištění nemohla dovolit."
+  question-insurance: "Pojištění může fungovat i po odchodu části zdravých lidí."
+  question-taxation: "Kdo je na systému závislý, má povinnost na něj přispívat."
+related: ["safety-net", "taxation"]
 sources:
   - author: "Martin B. Hackmann, Jonathan T. Kolstad and Amanda E. Kowalski"
     title: "Adverse Selection and an Individual Mandate: When Theory Meets Practice"
     year: "2015"
-    url: https://www.aeaweb.org/articles?id=10.1257/aer.20130758
-    note: "American Economic Review 105(3), s. 1030–1066. Abstrakt o trhu individuálního pojištění v Massachusetts. Odhad změny blahobytu vychází z modelu výběru pojištěnců."
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC4408001/"
+    note: "American Economic Review 105 (2015), tab. 2, 4 a 6."
 ---
 
-Deset členů čeká roční výdaje za péči po 1 000 Kč, dalších deset po 9 000 Kč. Jednotné pojistné 5 000 Kč pokryje očekávaný součet bez nákladů na správu. Pět členů s nízkým rizikem odejde. Spolek čeká výdaje 95 000 Kč za patnáct lidí a vybere jen 75 000 Kč.
+Lidé často vědí o své budoucí potřebě péče víc, než pojišťovna dokáže zjistit nebo smí při výpočtu pojistného zohlednit. Odmítnou-li zdravější lidé pojištění, průměrné náklady na pojištěnce vzrostou. Dražší pojistné může odradit další zájemce. Tento proces, označovaný jako nepříznivý výběr, se může zastavit i u menší, ale životaschopné skupiny. Záleží na tom, jak vysoko si členové cení ochrany před nejistotou.
 
-## Vážný důvod pro povinnou účast
+## Proč zavádět povinnost?
 
-Vyšší pojistné může vyhnat další zdravé členy. Podle Hackmanna a kolegů snížila povinná účast v Massachusetts průměrné náklady i pojistné na trhu individuálního pojištění. Omezení nepříznivého výběru podle jejich modelu zvýšilo blahobyt. Kritik dobrovolnosti se tak může opřít i o skutečnou reformu. [1]
+Povinná účast může udržet ve skupině lidi s nízkými očekávanými výdaji a snížit pojistné potřebné k úhradě péče. Někteří ale musí koupit pojištění, kterého si cení méně, než kolik stojí. K posouzení celkového přínosu proto vedle úspory dosavadních pojištěnců potřebujeme znát i výhody a závazky těch, kdo se přihlásili kvůli nové povinnosti.
 
-## Udrží členy pohromadě smlouva?
+## Zkušenost z Massachusetts
 
-Dokud lidé neznají vlastní riziko, mohou ocenit dlouhodobý závazek, který je ochrání před zdražením kvůli budoucí nemoci. Hodnotu slibu by zvýšila oddělená rezerva a právo převést pojištění při úpadku pojišťovny. Člověk, který už ví, že má nízké riziko, ale může nabídku odmítnout. A rezerva něco stojí.
+Hackmann, Kolstad a Kowalski porovnali trh individuálního pojištění v Massachusetts s jinými státy USA. Podle hlavního odhadu vzrostla účast ve zkoumané skupině o 26,5 procentního bodu a průměrné výdaje na pojištěnce se oproti srovnávaným státům snížily. To podporuje výklad, že před reformou působil nepříznivý výběr. Zákon upravil také dotace a pravidla trhu. Odhad čistého přínosu samotné povinnosti proto závisí na předpokladech o poptávce a změnách rozsahu pojištění. [1]
 
-## Jak spor rozhodovat?
-
-Sledujme zdravotní stav odcházejících členů a cenu srovnatelného pojištění jinde. Jestliže spolek udrží vyrovnaný rozpočet tím, že nemocné vytlačí cenou, v dostupnosti selhal. Pokud je povinná účast uvnitř udrží, musí její zastánce ještě zdůvodnit, proč mají náklady nést i lidé, kteří se účastnit nechtějí.
+I dobrovolné pojištění může omezit termíny pro vstup a zaručit obnovení smlouvy po onemocnění. Odklad vstupu je pak riskantnější zejména pro lidi, kteří na pojistné neměli ani v době, kdy byli zdraví.

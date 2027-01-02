@@ -1,40 +1,53 @@
 ---
-title: "Dokážou veřejné investiční fondy to, co Mises očekává od vlastníků?"
+title: Mohou si veřejné investiční fondy konkurovat?
 topic: Economics
 level: Intermediate
 kind: Argument
-summary: "Druhý fond může financovat zamítnutý návrh čerpadla. Co se stane s penězi, když pokus selže?"
-tags: ["Market socialism", "Public investment", "Soft budget constraint", "Capital markets", "Entrepreneurship"]
-notes: [market-socialism, participation, profits, calculation]
-challenges:
-  lange-prices: "Plánovací rada by mohla upravovat ceny podle nedostatků a přebytků."
-  question-profits: "Nesení rizika ještě investorovi nedává právo na celý přebytek."
-  swedish-funds: "Fondy v kolektivním vlastnictví už mohou nakupovat akcie za tržní ceny."
-  question-participation: "Lepší postupy mohou objevit přímo lidé v dílně."
-related: [lange-prices, swedish-funds, tito-enterprises, prague-reform]
+summary: I společný vlastník může předat skutečné pravomoci. Záleží na tom, kdo smí investovat, odmítnout návrh a po ztrátě převést majetek jinam.
+tags:
+  - Market socialism
+  - Public investment
+  - Soft budget constraint
+  - Capital markets
+  - Entrepreneurship
+related:
+  - lange-prices
+  - swedish-funds
+  - tito-enterprises
+  - prague-reform
 sources:
-  - author: "Ludwig von Mises"
-    title: "Human Action"
+  - author: Ludwig von Mises
+    title: Human Action
     year: "1949"
     url: https://mises.org/online-book/human-action/chapter-xxvi-impossibility-economic-calculation-under-socialism/5-quasi-market
-    note: "Kapitola XXVI, § 5, Quasi-market, zejména s. 707–709 o přesunech kapitálu, reorganizaci podniků a omezené roli správce."
-  - author: "János Kornai, Eric Maskin and Gérard Roland"
-    title: "Understanding the Soft Budget Constraint"
-    year: "2003"
-    url: https://www.aeaweb.org/articles?id=10.1257/002205103771799999
-    note: "Journal of Economic Literature 41(4), s. 1095–1136. Přehled se věnuje socialistickým, transformujícím se i tržním ekonomikám. Následující příklad dvou fondů je myšlenkový pokus."
+    note: Kapitola XXVI, § 5, Quasi-market, zejména s. 707–709 o přesunech kapitálu, reorganizaci podniků a omezené roli správce.
+  - author: Xavier Giroud and Holger M. Mueller
+    title: Capital and Labor Reallocation within Firms
+    year: "2015"
+    url: https://www.columbia.edu/~xg2285/CL.pdf
+    note: Journal of Finance 70. Tabulky II, III a XI. Investice a produktivita jednotlivých závodů a výsledky za celý podnik na s. 1798–1799.
+notes:
+  - market-socialism
+  - participation
+  - profits
+  - calculation
+challenges:
+  lange-prices: Ceny může upravovat i úřad podle zjištěných nedostatků a přebytků.
+  swedish-funds: Jak velký vliv skutečně získaly kolektivní investiční fondy ve Švédsku?
+  question-profits: Ani investor, který nese riziko, nemusí mít nárok na celý zisk.
+  question-participation: Investiční příležitosti mohou objevovat přímo pracovníci.
 ---
 
-Dejme dvěma veřejným fondům oddělené rozpočty. Oba smějí financovat prototypy, navzájem si prodávat zařízení, odprodat neúspěšný projekt a výnos znovu investovat. Obyvatelé dostávají stejné dividendy. Fond A čerpadlo z použitých trubek odmítne. Fond B na ně vsadí 10 000 eur. Společenské vlastnictví zde připouští skutečný spor o to, co postavit.
+Představme si několik veřejných fondů s oddělenými rozpočty, které mohou soutěžit o koupi majetku a jmenovat i odvolávat vedení podniků. Projekt odmítnutý jedním fondem může získat finance u druhého. V nabídkách se tak projeví různé odhady budoucích výnosů. Misesova námitka vůči správcům, kteří pouze plní pokyny, má v tomto případě menší váhu. Sporné zůstává, jak se přerozdělí rozpočty a rozhodovací práva, když se odhady ukážou jako mylné. [1]
 
-## Platí obvyklá námitka?
+## Může společný vlastník účelně přerozdělovat zdroje?
 
-Správce, který má při daných účetních cenách minimalizovat náklady, nemůže zpochybnit rozhodnutí o výstavbě závodu. Fond B to dokáže. Pokud navíc může výměnou za závaznou nabídku převést právo rozhodovat o využití zařízení, část kapitálového trhu popsaného Misesem už v návrhu funguje. Pouhá zmínka o veřejném vlastnictví nevysvětlí, která informace chybí. [1]
+Giroud a Mueller zkoumali nové letecké spoje, které zkrátily cestu mezi americkými závody a centrálami firem. V dotčených závodech vzrostly investice i zaměstnanost. U firem s omezeným přístupem k financování oba ukazatele v ostatních závodech poklesly, zatímco produktivita celého podniku vzrostla. Lepší spojení s vedením může zvýšit přínos vnitřních přesunů zdrojů i při společném vlastnictví závodů. [2]
 
-## Zkusme ztrátový projekt ukončit
+Výklad výsledků závisí na tom, nakolik se podařilo oddělit změny v dopravě od místních investičních vyhlídek. Zkoumané firmy působily na trzích výrobků a kapitálu. Při zobecnění na veškeré investice by bylo třeba vysvětlit, odkud by podniky získávaly srovnávací údaje, které jim tyto trhy poskytují.
 
-Prototyp neprošel tlakovou zkouškou. Technik chce dalších 8 000 eur na zesílení konstrukce. Původních 10 000 eur je pryč. I obezřetný investor má pokračovat, pokud očekávaný výnos z dalších 8 000 eur předčí jiné využití peněz. Nebezpečné je očekávání, že záchrana přijde bez ohledu na vyhlídky. Svádí k riskování už při první nabídce. Podobnému pokušení čelí i soukromí věřitelé, kteří počítají se záchranou. [2]
+## Kdo může ukončit ztrátový projekt?
 
-## Srovnání s otevřeným výsledkem
+Veřejný fond může očekávat další peníze, protože uzavření provozu by těžce postihlo konkrétní skupinu lidí. Také soukromí věřitelé někdy znovu půjčí dlužníkovi v nesnázích a mohou k tomu mít dobrý důvod. Uzavřením životaschopného provozu se už vynaložené peníze nevrátí. Rozhodující je porovnání očekávaných budoucích přínosů s hodnotou jiného využití zbývajícího majetku.
 
-Sledujme, které odmítnuté návrhy dostanou šanci u jiného fondu, kdo může zamítnout další platbu a kam po ukončení projektu zamíří zařízení. Při podobném riziku a závazcích vůči odběratelům srovnejme i neúspěchy. Jestliže oba systémy umožňují vstup konkurence, převod rozhodovacích práv a skutečnou ztrátu, kritika jediného plánovacího úřadu na vyvrácení tohoto návrhu nestačí.
+Při hodnocení by mělo záležet na tom, zda fond po opakovaných chybách v odhadech ztrácí vliv, zda jeho majetek mohou převzít konkurenti a zda další podporu odůvodňují přínosy nezachycené v účetnictví. Stejná měřítka lze použít na soukromou banku, která počítá se záchranou.

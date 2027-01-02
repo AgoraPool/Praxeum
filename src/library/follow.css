@@ -84,6 +84,16 @@
   border-top: 1px solid var(--border);
   margin-top: 16px;
 }
+.fork .branch-parent {
+  display: inline-block;
+  color: var(--muted);
+  font: 480 16px/1.5 var(--serif);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.fork .branch-parent:hover {
+  color: var(--accent);
+}
 .fork-options a,
 .fork .next-step a {
   display: flex;

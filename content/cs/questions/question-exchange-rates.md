@@ -2,8 +2,8 @@
 title: Znemožnila by konkurence měn obchod?
 prompt: To musím umět obchodovat s měnami, jen abych si koupil oběd?
 next:
-  money-origins: Jak by se prodejci mohli sblížit na jedné jednotce?
-  inflation: Mohou se dvě domácnosti neshodnout na tom, co dolar nakupuje?
+  money-origins: "Jak by se obchodníci mohli shodnout na společné měnové jednotce?"
+  inflation: "Může mít stejná částka pro různé domácnosti různou kupní sílu?"
 ---
 
 Obchodník může uvádět ceny v jedné měně a převod z ostatních nechat na poskytovateli platebních služeb. Cenou za toto pohodlí jsou poplatky i riziko změny směnných kurzů.

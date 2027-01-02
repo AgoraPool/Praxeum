@@ -21,18 +21,19 @@ readings:
   - ownership
   - restitution
   - taxation
+sourceNumbers: [1, 2, 3]
 ---
 
-A person with a [[ownership|legitimate title]] may give a workshop to a child, just as they may give it to the workers. On this view, a gift can be valid even when it widens the wealth gap.
+A right to transfer [[ownership|legitimately acquired property]] gives people a reason to respect a gift even when it widens an existing difference in wealth. That argument depends on how extensive the owner’s power to transfer is.
 
 ## Objection
 
-The heir gets the power to hire and fire people who helped build the business. Generations of such transfers can turn an accident of birth into lasting authority over other people’s lives.
+Inheritance can confer enduring control over employment, land and political influence on people who did nothing to earn it. The objection concerns the options available to others even when every transfer was legally valid.
 
 ## Reply
 
-Trace the workshop’s history. If the founder seized the site from a family still able to establish its title, [[restitution|returning the land]] can take priority over the will. The heir can receive only what the founder rightfully held.
+An entitlement theory distinguishes a person’s desert from a donor’s freedom to choose a recipient. The same freedom lets a donor transfer a business to employees or finance scholarships. A restriction therefore needs to explain which effects on others justify overruling the donor and whether a narrower measure would address them.
 
 ## Limit
 
-Correcting identifiable theft leaves large differences in opportunity, including those created by entirely legitimate gifts.
+Where the original title was obtained by force, [[restitution|returning the asset]] can take priority over a will. Even if every such case were resolved, unequal opportunities arising from legitimate gifts would remain an independent moral issue.

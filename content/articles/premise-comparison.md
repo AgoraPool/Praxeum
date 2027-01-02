@@ -1,35 +1,33 @@
 ---
-title: "Judge rival systems by what each could actually deliver."
+title: "How can we compare public and voluntary services?"
 topic: Economics
 level: Beginner
 kind: Argument
-summary: "A cleaner spring shows the value of a repair. Who should own it?"
+summary: "A fair comparison starts with the people who need the service and the alternatives open to them."
 tags: ["Evidence", "Water", "Comparison", "Kenya"]
-notes: [math-models, falsifiability, historical-comparison, welfare-comparisons]
+notes: ["math-models", "falsifiability", "historical-comparison", "welfare-comparisons"]
 challenges:
-  challenge-pr-selection: "The cooperative looks better because it can choose its customers."
-  question-historical-comparison: "Small local successes tell us little about an entire country."
-  question-falsifiability: "You could explain away every failure of a market."
-  question-welfare-comparisons: "Cheap water for most can hide a terrible loss for a few."
-related: [evidence, method, public-goods]
+  challenge-pr-selection: "Providers can improve their record by turning away the hardest cases."
+  challenge-pr-extrapolation: "A local experiment tells us little about replacing an entire institution."
+  question-historical-comparison: "Historical examples may tell us more about stateless law."
+  question-welfare-comparisons: "There is no neutral way to weigh one person’s gain against another’s loss."
+related: ["evidence", "method", "public-goods"]
 sources:
   - author: "Michael Kremer, Jessica Leino, Edward Miguel and Alix Peterson Zwane"
     title: "Spring Cleaning: Rural Water Impacts, Valuation, and Property Rights Institutions"
     year: "2011"
-    url: https://ideas.repec.org/a/oup/qjecon/v126y2011i1p145-205.html
-    note: "Quarterly Journal of Economics 126(1), pp. 145–205. The abstract distinguishes the randomized spring improvements from simulations of alternative property rules."
+    url: "https://emiguel.econ.berkeley.edu/wordpress/wp-content/uploads/2021/03/Paper__Spring_Cleaning.pdf"
+    note: "Quarterly Journal of Economics 126 (2011), Tables II, IV and VIII, pp. 162–163, 168–170, 193–196."
 ---
 
-Eva offers to repair the village spring through a cooperative. The council proposes the same repair with public funds. If fewer children get sick, both sides might claim victory. Which part of the proposal did the village actually test?
+A service can be paid for through taxes, run by a contractor and overseen by its users. Calling the whole arrangement public or private leaves it unclear which decision to change. To judge a proposal, specify who would finance the service, who could use it and who would have to put things right if it failed.
 
-## What a real experiment found
+## What would happen under the alternative?
 
-In Kenya, researchers randomly assigned spring protection. They report 66% less fecal contamination at the source. Water could get dirty again on the way home, and the improvement at home was smaller. Childhood diarrhea fell by about a quarter. [1]
+Suppose the question is whether charging for drinking water would improve its quality. A supplier who can collect fees has a reason to maintain the source. People who cannot afford the fee may switch to unsafe water. A public supplier can spread costs across taxpayers, although its budget may reward construction more reliably than maintenance. Compare water quality at home, illness and the time and money spent obtaining water across all affected households.
 
-## Would a private owner invest more?
+## What evidence can establish
 
-An owner who could charge for clean water would have a reason to invest. But families could switch to unsafe water to avoid the fee. The researchers modeled that tradeoff and estimated little extra investment and substantial costs from pricing in that setting. They did not randomly assign ownership. [1]
+In western Kenya researchers randomly assigned springs to receive protection against contamination at different times. Protecting the springs reduced E. coli at the source. For young children in the study the estimated probability of reported diarrhoea in the previous week fell by about 4.5 percentage points in the simplest comparison. [1]
 
-## Set a fair test
-
-Let the cooperative propose a subscription that covers repairs and allows free collection. Let the council improve its own plan too. Compare safe water reaching households, unpaid work, fees and taxes over a dry year. A family that loses access counts even if it disappears from the customer list.
+Nobody randomly assigned the springs to private owners or public agencies. To compare ownership rules the researchers modelled how owners might invest and households might respond to prices. The health finding provides a reason to protect water, while the case for a particular financing rule still depends on those responses. [1]

@@ -1,30 +1,32 @@
 ---
-title: "What if the saving is someone else’s unpaid shift?"
+title: "How should we count unpaid work?"
 topic: Economics
 level: Intermediate
 kind: Critique
-summary: "Water costs less at the pump, but someone must carry it home."
+summary: "A smaller budget can reflect greater efficiency or a transfer of work to households."
 tags: ["Household work", "Measurement", "Opportunity cost"]
-notes: [opportunity-cost, welfare-comparisons, exploitation]
+notes: ["opportunity-cost", "welfare-comparisons", "exploitation"]
 challenges:
-  question-opportunity-cost: "An hour spent collecting water is still an hour, whoever carries it."
-  unpaid-care: "The people doing unpaid work deserve a wage."
-  question-welfare-comparisons: "No wage tells us how much a lost evening matters."
-related: [unpaid-care, care-penalty]
+  unpaid-care: "People who depend on relatives for care may owe them compensation."
+  question-welfare-comparisons: "Voluntary care can have a value that a wage comparison misses."
+  question-opportunity-cost: "We could record work in hours without putting a price on it."
+related: ["unpaid-care", "care-penalty"]
 sources:
   - author: "J. Steven Landefeld, Barbara M. Fraumeni and Cindy M. Vojtech"
     title: "Accounting for Household Production: A Prototype Satellite Account Using the American Time Use Survey"
     year: "2009"
-    url: https://www.roiw.org/2009/2009-9.pdf
-    note: "Review of Income and Wealth 55(2), pp. 205–225. Section 4.2, p. 214, on valuing nonmarket household services alongside GDP."
+    url: "https://www.roiw.org/2009/2009-9.pdf"
+    note: "Review of Income and Wealth 55 (2009), §5, Table 6 and discussion of columns 3–6."
 ---
 
-The cooperative replaces home delivery with a standpipe and cuts each bill by 300 Kč a month. One parent now spends five extra hours carrying water. At a value of 60 Kč per hour, the time cost exactly offsets the saving. Who gets to set that value?
+When professional home visits become less frequent, relatives may take over lifting, bathing and supervision. Some prefer providing care themselves. Others cut paid hours or sacrifice sleep because they have no affordable alternative. The budget alone cannot distinguish these experiences.
 
-## Two defensible estimates
+## Two different valuations
 
-A replacement wage asks what it would cost to hire a carrier. The parent’s opportunity cost asks what they actually forgo. One might lose paid shifts. Another might give up sleep. Economists can use time diaries to bring unpaid services into household accounts. There is still a choice about valuation. [1]
+Replacement cost estimates what hiring someone to provide comparable care would cost. Opportunity cost asks what a particular caregiver gives up. A wage gives a useful indication when an extra hour of paid work was available. With fixed shifts or simultaneous childcare, multiplying hours by a wage may misstate the loss.
 
-## Let the answer vary
+A US household production study valued unpaid household time in 2004 at 19% of conventional GDP using a housekeeper’s wage and 24% using wages for different tasks. These estimates cover many household activities. The difference illustrates how much the chosen comparison matters. [1]
 
-Report hours by person alongside the money saved. Offer delivery at its actual cost and ask who can afford it. A household choosing collection under a tight budget may be making its best available choice while losing out compared with a subsidized delivery option. Count the cost of financing that option too.
+## How to compare reforms
+
+Record changes in time use alongside the quality of care, health of caregivers and availability of respite. Show results under different valuations and report who took on the extra hours. Adding lost wages to the replacement cost of the same hours would count the work twice.

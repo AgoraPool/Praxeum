@@ -14,7 +14,7 @@ Both languages are priorities for original works and translations. Readers shoul
 
 ## What’s available today
 
-Explore a question about Austrian economics, libertarian ethics, law or political philosophy. Follow an objection to the next argument, inspect its sources, run a simulation or read the underlying Lean proof. The bundled collection includes 122 linked questions in English and Czech, 683 bilingual catalog entries, 277 argument studies, 178 standalone articles, 56 debates with counterarguments, 324 evidence records, 28 simulations, six interactive examples and 203 checked theorems.
+Explore a question about Austrian economics, libertarian ethics, law or political philosophy. Follow an objection to the next argument, inspect its sources, run a simulation or read the underlying Lean proof. The bundled collection includes 122 linked questions in English and Czech, 683 bilingual catalog entries, 277 argument studies, 191 standalone articles, 56 debates with counterarguments, 324 evidence records, 28 simulations, six interactive examples and 203 checked theorems.
 
 [Books and sources](docs/COLLECTION.md) · [Translation · Překlad](docs/TRANSLATION.md) · [Argument studies](docs/STUDIES.md) · [Book index](docs/BOOKS.md) · [Critiques](docs/CRITIQUES.md) · [Guided debates](#guided-debates) · [Road funding](#voluntary-road-funding) · [Edit the articles](content/articles/) · [Authoring guide](content/README.md) · [Nostr protocol](docs/NOSTR.md) · [Lean sources](Economics/) · [Rebuild and verify](#rebuild-and-verify)
 
@@ -22,7 +22,7 @@ Explore a question about Austrian economics, libertarian ethics, law or politica
 
 [Definitions](http://localhost:3000/#definitions) opens with `g w`. Type a term in English or Czech, even without accents. In prose, hover over a dotted underline or focus the term with Tab. Escape closes the preview. Click or tap to see the other language, a related question and examples linked to their original passages. The same links appear in new articles and public comments. Existing links, controls, formulas, code and quoted source titles retain their own behavior.
 
-[All texts](https://agorapool.github.io/Praxeum/#library) opens the [Markdown collection](content/README.md) in one reader. Each language has 2,483 entries, including 180 definitions. You can follow a question to a study, a worked example or a source guide without changing readers. Some entries explain the same research from different angles. A guide may link to an external book or paper in its original language.
+[All texts](https://agorapool.github.io/Praxeum/#library) opens the [Markdown collection](content/README.md) in one reader. Each language has 2,496 entries, including 180 definitions. You can follow a question to a study, a worked example or a source guide without changing readers. Some entries explain the same research from different angles. A guide may link to an external book or paper in its original language.
 
 [Slovník](http://localhost:3000/#definitions) otevřete klávesami `g w`. Hledat můžete i bez diakritiky. Když na tečkovaně podtržený pojem najedete myší nebo na něj přejdete tabulátorem, uvidíte krátkou definici. Kliknutím otevřete celé heslo s příklady. [Všechny texty](https://agorapool.github.io/Praxeum/#library) zahrnují 2 483 položek v každém jazyce včetně 180 hesel. Otázky, studie, příklady i průvodce četbou se otevírají ve stejné čtečce. Odkazy na původní knihy a studie mohou vést k cizojazyčným zdrojům.
 
@@ -224,10 +224,10 @@ Open `#debates` for seven debates with 29 short cases. Each asks what follows fr
 | --- | --- |
 | [Roads](http://localhost:3000/#debate/roads/pivotal-pledge) | Does your pledge decide the outcome? |
 | [Planning](http://localhost:3000/#debate/planning/walmart) | Which outside prices does a large firm use? |
-| [Political authority](http://localhost:3000/#debate/authority/consent) | Does a vote against demolition grant a town authority? |
+| [Political authority](http://localhost:3000/#debate/authority/consent) | Does voting imply a duty to obey? |
 | [Labor](http://localhost:3000/#debate/work/exploitation) | Does paying the full wage answer Marx? |
 | [Intellectual property](http://localhost:3000/#debate/ideas/ip) | Can a confidentiality agreement bind an independent inventor? |
-| [Private law](http://localhost:3000/#debate/private-law/warlords) | What happens when a merchant tries to dismiss an armed patrol? |
+| [Private law](http://localhost:3000/#debate/private-law/warlords) | Who can enforce the dismissal of a security provider? |
 | [Historical evidence](http://localhost:3000/#debate/history/iceland) | What did a free farmer have the right to leave? |
 
 These links open the local development server. To share a case on your own site, use **Copy link**. The address identifies the case. Your choices stay in local browser storage when available. Choose **Start over** on the review page to clear the answers for that debate.
@@ -244,19 +244,19 @@ Read [Can a contract solve the free rider problem?](content/articles/assurance-c
 
 ## Start with an objection
 
-[Start the debate](https://agorapool.github.io/Praxeum/#debate) and pick a path. Each starts with six claims about a village’s water supply. Choose the first one you question or work through them in order.
+[Start the debate](https://agorapool.github.io/Praxeum/#debate) and pick a path. Each begins with six premises. Start at the first one you question or work through them in order. The [debate audit](docs/DEBATE-AUDIT.md) explains the reasoning behind each revision, the full texts checked and the limits of the evidence.
 
-| Path · Cesta | First question · První otázka |
+| Path · Cesta | Central question · Hlavní otázka |
 | --- | --- |
-| [Philosophy · Filozofie](https://agorapool.github.io/Praxeum/#debate/philosophy) | Who may compel the mechanic to fix the pump? · Kdo smí přinutit mechaničku opravit čerpadlo? |
-| [Theory · Teorie](https://agorapool.github.io/Praxeum/#debate/theory) | What else could we do with the same resources? · Jak jinak bychom mohli využít stejné zdroje? |
-| [Practice · Praxe](https://agorapool.github.io/Praxeum/#debate/practice) | Whose results count when we compare water systems? · Čí zkušenost se započítá při porovnání dvou způsobů zásobování vodou? |
+| [Philosophy · Filozofie](https://agorapool.github.io/Praxeum/#debate/philosophy) | When is coercion justified? · Kdy je donucení oprávněné? |
+| [Theory · Teorie](https://agorapool.github.io/Praxeum/#debate/theory) | How could markets and law work without a central authority? · Jak by mohly fungovat trhy a právo bez ústřední autority? |
+| [Practice · Praxe](https://agorapool.github.io/Praxeum/#debate/practice) | Who provides essential services, and what if they fail? · Kdo zajistí základní služby a co když selžou? |
 
 Choose the objection that best expresses your disagreement. Each answer gives you further choices. For example, [start with ownership](https://agorapool.github.io/Praxeum/#read/premise-property), challenge the first user’s claim, then [ask about common land](https://agorapool.github.io/Praxeum/#read/question-commons/from-property/via-question-ownership). Open **Your path** to return to a previous question. Choosing another premise starts a new trail. The address contains the reading IDs, so you can switch languages, reload or share the same branch. Praxeum does not score or store agreement.
 
 The [conclusion](https://agorapool.github.io/Praxeum/#read/premise-conclusion) tests what accepting the premises would establish. Readers can dispute each remaining inference, including whether private arbitration could work without a public court of last resort. The [editing guide](content/README.md#edit-the-opening-debate--úpravy-úvodní-debaty) explains how to add objections in Markdown or Studio.
 
-[Začněte debatu](https://agorapool.github.io/Praxeum/#debate) a zvolte jednu ze tří cest. Na každé najdete šest tvrzení o vodě v jedné vesnici. Vyberte první, o kterém pochybujete, a pak námitku, která nejlépe vystihuje váš nesouhlas. U každé odpovědi můžete pokračovat další námitkou. V nabídce **Vaše cesta** se vrátíte ke kterékoli předchozí otázce. V adrese jsou uloženy identifikátory textů, takže si můžete stejnou větev otevřít i v druhém jazyce nebo poslat odkaz dál. Praxeum nezaznamenává, s čím souhlasíte. [Závěr](https://agorapool.github.io/Praxeum/#read/premise-conclusion) zkoumá, které další předpoklady by bylo potřeba obhájit, aby bylo možné stát nahradit.
+[Začněte debatu](https://agorapool.github.io/Praxeum/#debate) a zvolte jednu ze tří cest. Každá cesta začíná šesti východisky. Vyberte první, o kterém pochybujete, a pak námitku, která nejlépe vystihuje váš nesouhlas. U každé odpovědi můžete pokračovat další námitkou. V nabídce **Vaše cesta** se vrátíte ke kterékoli předchozí otázce. V adrese jsou uloženy identifikátory textů, takže si můžete stejnou větev otevřít i v druhém jazyce nebo poslat odkaz dál. Praxeum nezaznamenává, s čím souhlasíte. [Závěr](https://agorapool.github.io/Praxeum/#read/premise-conclusion) zkoumá, které další předpoklady by bylo potřeba obhájit, aby bylo možné stát nahradit.
 
 The menu keeps the [question index](https://agorapool.github.io/Praxeum/#brain/questions), map, simulations, proofs and research tools available. Use **Ctrl K**, **⌘ K** or **/** for search. You can bookmark readings locally or copy a link with the chain icon.
 

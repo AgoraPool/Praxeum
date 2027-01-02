@@ -1,9 +1,9 @@
 ---
 title: Odstraní konkurence diskriminaci?
-prompt: Když předsudky stojí peníze, proč se stejně kvalifikovanými uchazeči zacházejí různě?
+prompt: "Proč firmy zacházejí se stejně kvalifikovanými uchazeči rozdílně, když se jim předsudky prodraží?"
 next:
-  immigration: Co když mi celý region odmítne vstup?
-  work-or-starve: Kolik výběru mám pouze s jednou pracovní nabídkou?
+  immigration: "Co když mi vlastníci znemožní přístup do celého regionu?"
+  work-or-starve: "Nakolik si mohu vybírat, mám-li jedinou pracovní nabídku?"
 ---
 
 Zaměstnavatel, který přehlíží kvalifikované uchazeče, dává konkurenci příležitost je zaměstnat. Rothbard tak vysvětluje, proč se některé předsudky mohou prodražit. O kolik, záleží na tom, zda konkurent tyto lidi dokáže najít a přijmout.

@@ -1,39 +1,47 @@
 ---
-title: "Co veřejná zakázka vytlačí, když četa jinou práci nemá?"
+title: Kolik soukromé výroby mohou veřejné výdaje v recesi vytlačit?
 topic: Economics
 level: Intermediate
 kind: Argument
-summary: "Četa bez zakázek může zprovoznit čerpadlo bez odkladu jiné opravy. Co se stane s materiálem, časem a penězi?"
-tags: ["Slack", "Opportunity cost", "Keynes", "Fiscal stimulus", "Unemployment"]
-notes: [stimulus, public-debt, time-preference]
-challenges:
-  question-stimulus: "Z nových mezd se zaplatí práce dalších lidí."
-  question-public-debt: "Díky půjčce dnes ponesou část nákladů budoucí uživatelé."
-  question-time-preference: "I odklad opravy něco stojí."
-related: [saving-and-spending, patient-investment]
+summary: Záleží na tom, jak by se bez těchto výdajů vyvíjely zaměstnanost a výroba.
+tags:
+  - Slack
+  - Opportunity cost
+  - Keynes
+  - Fiscal stimulus
+  - Unemployment
+related:
+  - saving-and-spending
+  - patient-investment
 sources:
-  - author: "John Maynard Keynes"
-    title: "The General Theory of Employment, Interest and Money"
+  - author: John Maynard Keynes
+    title: The General Theory of Employment, Interest and Money
     year: "1936"
     url: https://www.marxists.org/reference/subject/economics/keynes/general-theory/ch03.htm
-    note: "Kapitola 3, části I–II. Při daných očekávaných tržbách může rovnováha nastat i při neúplné zaměstnanosti."
-  - author: "Valerie A. Ramey and Sarah Zubairy"
-    title: "Government Spending Multipliers in Good Times and in Bad: Evidence from US Historical Data"
+    note: Kapitola 3, části I–II. Při daných očekávaných tržbách může rovnováha nastat i při neúplné zaměstnanosti.
+  - author: Valerie A. Ramey and Sarah Zubairy
+    title: "Government Spending Multipliers in Good Times and in Bad: Evidence from U.S. Historical Data"
     year: "2018"
-    url: https://ideas.repec.org/a/ucp/jpolec/doi10.1086-696277.html
-    note: "Journal of Political Economy 126(2), s. 850–901. Abstrakt shrnuje odhady pro nevyužité kapacity a zvlášť pro velmi nízké úrokové sazby."
+    url: https://econweb.ucsd.edu/~vramey/research/RZUS.pdf
+    note: Journal of Political Economy 126. Autorská verze, oddíly 4.1 a 4.3, tabulka 1 a obrázek 5. Srovnání obou instrumentálních proměnných.
+notes:
+  - stimulus
+  - public-debt
+  - time-preference
+challenges:
+  question-stimulus: Když nově zaměstnaní lidé utrácejí mzdu, roste poptávka i po dalším zboží.
+  question-public-debt: Kdo nakonec nese náklady státního dluhu, když dluhopisy vlastní domácí obyvatelé?
+  challenge-th-irrigation: Výroba se může rozšířit i díky technologii, která ušetří vzácnou surovinu.
 ---
 
-Statek už si ventil opravil sám. Četa dnes žádnou práci nečeká a náhradní těsnění by se na skladě brzy znehodnotilo. Pokud si obec opraváře najme, nemusí kvůli tomu odpadnout žádná jiná oprava. Námitka proti zakázce, která předpokládala plný pracovní rozvrh, tím ztrácí základ.
+Při nedostatku zakázek mohou lidé zůstat bez zaměstnání, i když jsou ochotni pracovat za běžnou mzdu. Jedním z důvodů slabého odbytu, s nímž každá firma počítá, je právě to, že ostatní firmy zaměstnávají málo lidí. Veřejná zakázka může tato očekávání změnit a podnítit další soukromé výdaje. Poptávku, která udržuje zaměstnanost na určité úrovni, označoval Keynes jako efektivní. [1]
 
-## Silnější keynesovský argument
+## Co se změní nástupem do práce
 
-Lidé ze strachu z propouštění odkládají nákupy. Firmy očekávají slabší tržby, ruší směny a obavy se naplňují. Jistá zakázka může zaměstnavateli opět umožnit nabrat lidi. Část mzdy utratí opraváři v pekárně, kde lze roztopit další nevyužitou pec. Má tedy smysl porovnat, jak by se zaměstnanost vyvíjela se zakázkou i bez ní. [1]
+Jestliže by člověk jinak zůstal nezaměstnaný, přijetím místa se možná vzdává jen malého výdělku jinde. Může však doma o někoho pečovat, hledat vhodnou práci nebo se rekvalifikovat. Některé profese už navíc mohou být plně vytížené. Srovnání by mělo zachytit všechna tato využití času a zdrojů po celou dobu, kdy výdaje ovlivňují rozhodování lidí.
 
-## Kde se práce zadrhne?
+## Co měří odhady z historických dat
 
-Co když čerpadlo vyžaduje revizi? Pokud by revizní technička ten den kontrolovala ordinaci, otevření ordinace o den později představuje skutečný náklad. Jestli měla volno a všichni směnu navíc vítají, může být náklad velice malý. Kdybychom celou vyplacenou mzdu pokládali za hodnotu ušlé výroby, předem bychom si domysleli, že pro lidi byla jiná práce.
+Výdajový multiplikátor poměřuje změnu produktu se změnou vládních nákupů za stejné období. Rameyová a Zubairyová využily zprávy o budoucích vojenských výdajích, aby zachytily změny výdajů co nejméně závislé na současném stavu ekonomiky. V amerických datech při vysoké nezaměstnanosti vzrostl produkt více, výrazněji však stouply i vládní nákupy. Za dva roky vyšel odhad multiplikátoru při vysoké nezaměstnanosti 0,60 a při nízké 0,59. Za čtyři roky činily odhady 0,68 a 0,67. [2]
 
-## Jak to zjistit?
-
-Sledujme odložené práce, odmítnuté nabídky, změny počtu odpracovaných hodin i dlouhodobé náklady financování. Podle odhadů autorek studie připadalo v USA na dolar vládních výdajů méně než dolar dodatečné produkce i v dobách nevyužitých kapacit. Tento historický odhad nám cenu pitné vody v konkrétní obci neprozradí. Oprava může mít smysl i při malém růstu měřené produkce. [2]
+Jiná metoda založená na nečekaných změnách nákupů ukázala větší rozdíl, zčásti kvůli nižším odhadům při nízké nezaměstnanosti. Výsledky tak závisí na tom, jak výzkumníci určí, která změna výdajů byla nečekaná. Oběma metodám se vymyká společenský přínos konkrétního projektu i náklady na jeho financování. [2]

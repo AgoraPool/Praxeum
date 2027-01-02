@@ -1,21 +1,21 @@
 ---
 title: Proč riskovat vlastní peníze na silnici, na kterou nikdo další nepřispěje?
 next:
-  free-rider: Proč bych nečekal, až podepíše osm dalších lidí?
-  funding-gap: Co když nikdo na mé ulici nemá $100 nazbyt?
-  refund-bonus: Mohl bych si něco vydělat, i když disk selže?
+  free-rider: "Proč nepočkat, až přispěje osm dalších lidí?"
+  funding-gap: "Co když nikdo v ulici nemá volných sto dolarů?"
+  refund-bonus: "Mohu získat odměnu i při neúspěchu sbírky?"
 ---
 
-Zavažte se k příspěvku, který může organizátor vybrat až ve chvíli, kdy je přislíbeno dost peněz na najmutí stavební firmy. Taková smlouva vám umožňuje podpořit dokončení stavby a odmítnout financovat pokus, který by skončil hned na začátku.
+U smlouvy s podmíněnými příspěvky se lidé zavazují zaplatit pouze v případě, že se sejdou přísliby v určené výši. Přispěvatel tak nemusí hradit projekt, na který se nesešlo dost peněz.
 
 ## Námitka
 
-Posádka chce $800. Můžu dát $100, ale cesta bude stále plná výtluků, pokud ostatní vloží jen $600.
+Příslib vrácení peněz mnoho nepomůže, může-li pořadatel prostředky utratit ještě před dosažením cíle. Ani spolehlivá záruka vrácení peněz nepřiměje ostatní, aby se přidali.
 
 ## Odpověď
 
-S $ 600 slibem, vaše $ 100 zůstane v kapse. Se slíbenými $700 rozhodujete o výsledku. Pokud vám hladší cestování ušetří $ 150, podpis vám nechá $ 50 dopředu. Na $800 již slibované, [[free-rider|aritmetický otočení znovu]].
+Model předpokládá vymahatelné závazky a opravu za 800 dolarů. Přislíbí-li ostatní 600 dolarů, další příslib ve výši 100 dolarů ještě nevede k žádné platbě. Při 700 dolarech už rozhodne o provedení opravy. Kdo díky ní ušetří 150 dolarů, po zaplacení získá čistých 50 dolarů. Při 800 dolarech už je oprava zajištěna a vrací se motivace [[free-rider|přenechat náklady ostatním]].
 
 ## Meze argumentu
 
-Práh chrání před výpadkem. Někdo ještě musí zkontrolovat nabídky, bezpečně držet finanční prostředky a nechat dodavatele doručit.
+Nezávislá úschova může omezit riziko zneužití vkladů. Překročení rozpočtu nebo nesplnění smlouvy dodavatelem vyžaduje zvláštní ujednání o plnění a odpovědnosti.

@@ -1,40 +1,45 @@
 ---
-title: "Proč ani aukce nezaručí všechny zisky ze směny?"
+title: Může aukce zajistit všechny přínosy ze směny?
 topic: Economics
 level: Advanced
 kind: Argument
-summary: "Číselný příklad ukazuje, proč může pravdivé hlášení a dobrovolná účast vyžadovat víc, než směna přinese."
-tags: ["Mechanism design", "Myerson–Satterthwaite", "Information rents", "Bilateral trade"]
-notes: [knowledge, calculation, public-goods]
-challenges:
-  question-public-goods: "Rozdíl by mohli pokrýt další lidé, kterým obchod prospívá."
-  question-calculation: "Plánovač může cisterně prostě přidělit trasu."
-related: [calculation-debate, lange-prices]
+summary: Myersonova a Satterthwaiteova věta ukazuje rozpor mezi efektivní směnou, motivací uvádět pravdivé údaje, dobrovolnou účastí a vyrovnaným rozpočtem.
+tags:
+  - Mechanism design
+  - Myerson–Satterthwaite
+  - Information rents
+  - Bilateral trade
+related:
+  - calculation-debate
+  - lange-prices
 sources:
-  - author: "Roger B. Myerson and Mark A. Satterthwaite"
-    title: "Efficient Mechanisms for Bilateral Trading"
-    year: "1983"
-    url: https://ideas.repec.org/a/eee/jetheo/v29y1983i2p265-281.html
-    note: "Journal of Economic Theory 29(2), s. 265–281. Bibliografický záznam původního výsledku o nemožnosti. Další zdroj nabízí volně přístupné odvození."
-  - author: "Prize Committee of the Royal Swedish Academy of Sciences"
-    title: "Mechanism Design Theory"
+  - author: Prize Committee of the Royal Swedish Academy of Sciences
+    title: Mechanism Design Theory
     year: "2007"
     url: https://www.nobelprize.org/uploads/2018/06/advanced-economicsciences2007.pdf
-    note: "Odborný podklad k ceně, oddíl 2.4, s. 9–13. Model dvoustranného obchodu, princip odhalení a podmínky účasti."
+    note: Odborný podklad k ceně, oddíl 2.4, s. 9–13. Model dvoustranného obchodu, princip odhalení a podmínky účasti.
+notes:
+  - knowledge
+  - calculation
+  - public-goods
+challenges:
+  challenge-th-subsidy: Proč musí účastníci sami pokrýt všechny platby?
+  challenge-th-reports: I bez důvodu něco zatajovat může být těžké přesně popsat vlastní preference.
+  question-calculation: Plánovač může statky přidělit i bez dobrovolné účasti.
 ---
 
-Náklady na cestu c zná pouze řidička. Hodnotu dodávky v zná jen obec. Obě čísla jsou dvě nezávislé veličiny s rovnoměrným rozdělením mezi 0 a 1. Každý zná svou hodnotu, rozhoduje se podle očekávaného peněžního zisku a po zjištění svého čísla může účast odmítnout. Předpokládejme pravidlo, které bez vnější dotace zajistí dodávku právě tehdy, když v převyšuje c. [1, 2]
+Uvažujme jeden nedělitelný statek a dvě strany neutrální vůči riziku. Hodnota pro kupujícího v a náklad prodávajícího c jsou nezávislé veličiny s rovnoměrným rozdělením od 0 do 1. Každá strana může odmítnout účast poté, co zjistí vlastní hodnotu či náklad, ale ještě nezná údaj druhé strany. Efektivní je obchodovat vždy, když v převyšuje c. Podle principu odhalení se můžeme omezit na přímé sdělování hodnot, protože pravidlo může na základě těchto údajů napodobit rovnovážné strategie složitějšího mechanismu. [1]
 
-## Kolik musí získat pravdomluvný kupující?
+## Jaký přínos musí účastníkům zůstat
 
-Kupující, který nahlásí x, dostane dodávku s pravděpodobností x. Označme U(v) jeho očekávaný zisk při pravdivém hlášení v. Pokud by se vydával za kupujícího s hodnotou x, získal by v průměru U(x) + (v − x)x. Každá dodávka má totiž pro něj o v − x vyšší hodnotu. Aby se vyplatila pravda, musí U(v) dosáhnout alespoň této částky. Po prohození rolí dostaneme i horní mez. Pro v > x tak dostáváme x ≤ (U(v) − U(x))/(v − x) ≤ v.
+Při efektivní směně kupující, který nahlásí x, obchoduje s pravděpodobností x. Označme U(v) očekávaný čistý přínos při pravdivém hlášení. Kupující s hodnotou v by mohl uvést x a získat v průměru U(x) plus (v − x)x. Podobně by kupující s hodnotou x mohl uvést v. Má-li se oběma vyplatit pravdivé hlášení, musí pro v větší než x platit
 
-## Sečtěme obě strany
+(v − x)x ≤ U(v) − U(x) ≤ (v − x)v.
 
-Nechme x blížit se k v. Pak U′(v) = v. Kupující s nejnižší hodnotou smí odmítnout, takže U(0) ≥ 0 a U(v) ≥ v²/2. Průměr pro všechna v činí alespoň 1/6. Obdobně musí prodávající s nákladem c získat alespoň (1 − c)²/2, v průměru také 1/6.
+Limitním přechodem dostáváme U′(v) = v. Dobrovolná účast vyžaduje U(0) ≥ 0, takže U(v) ≥ v²/2. Po zprůměrování přes v vychází alespoň 1/6. Obdobně prodávajícímu při nákladu c musí zůstat alespoň (1 − c)²/2, v průměru také 1/6.
 
-Dohromady potřebují alespoň 1/3. Jenže pro dané v je očekávaný společný zisk z dodávky roven ploše trojúhelníku se základnou i výškou v, tedy v²/2. Průměr pro všechna v je pouhá 1/6. Platby mezi stranami se v součtu vyruší.
+## Kolik lze uhradit z výnosu směny
 
-## Co kdybychom vymysleli složitější postup?
+Obě strany dohromady potřebují očekávaný čistý přínos alespoň 1/3. Pro dané v je však integrál rozdílu v − c od c = 0 do v jen v²/2, v průměru tedy 1/6. Vzájemné platby se při sčítání vyruší a chybí nejméně 1/6. Tento výpočet odvozuje výsledek pro zvláštní případ rovnoměrného rozdělení. [1]
 
-Prostředník si může vyžádat obě hodnoty a sehrát za účastníky jejich rovnovážné strategie. Pokud by se vyplatilo lhát, stačilo by i v původním postupu napodobit jednání někoho jiného. To je princip odhalení. [2] Ověřitelné náklady, povinná účast, peníze zvenčí či konkurence mění předpoklady. Příklad neodhaduje velikost ztrát na skutečné trase.
+Závěr závisí na předpokladech o informacích a účasti. Veřejně známé náklady, dotace zvenčí nebo více konkurenčních prodejců zadání mění. Plánovač odkázaný na stejné dobrovolné výpovědi a stejný rozpočet čelí témuž omezení.

@@ -2,8 +2,8 @@
 title: Odměňuje pojištění vkladů banky za nezodpovědné chování?
 prompt: Proč bych hlídal, co moje banka dělá, když mi ztrátu uhradí někdo jiný?
 next:
-  free-banking: Mohl by soukromý clearinghouse to monitorovat?
-  public-debt: Ponechala by záruka účet pro daňové poplatníky?
+  free-banking: "Mohla by na banky dohlížet soukromá zúčtovací instituce?"
+  public-debt: "Doplatí na záruky za bankovní vklady daňoví poplatníci?"
 ---
 
 Záruka může oslabit zájem vkladatelů o kontrolu banky před vypuknutím potíží a zároveň omezit panické výběry během nich. Při návrhu pojištění je třeba počítat s oběma účinky.

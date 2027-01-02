@@ -1,30 +1,35 @@
 ---
-title: "What if the contract rewards the wrong kind of saving?"
+title: "Can a contract reward poor workmanship?"
 topic: Economics
 level: Intermediate
 kind: Critique
-summary: "Two ways to cut a repair bill leave very different risks."
+summary: "A fixed price lets a contractor keep the gains from better methods and from concealed cuts in quality."
 tags: ["Incomplete contracts", "Quality", "Cost cutting"]
-notes: [service-quality, public-audits, monopoly]
+notes: ["service-quality", "public-audits", "monopoly"]
 challenges:
-  question-service-quality: "Rival bidders may all cut the same hidden corners."
-  question-monopoly: "Reputation means little when there is only one repair crew."
-  question-public-audits: "An inspector can be just as hard to monitor as a builder."
-related: [service-contracts, roads]
+  challenge-pr-auditor: "Inspectors depend on the firms they are meant to evaluate."
+  question-service-quality: "Competition gives every bidder a reason to hide defects."
+  question-monopoly: "The original contractor may be the only company able to repair its work."
+related: ["service-contracts", "roads"]
 sources:
-  - author: "Oliver Hart, Andrei Shleifer and Robert W. Vishny"
-    title: "The Proper Scope of Government: Theory and an Application to Prisons"
-    year: "1997"
-    url: https://ideas.repec.org/a/oup/qjecon/v112y1997i4p1127-1161..html
-    note: "Quarterly Journal of Economics 112(4), pp. 1127–1161. Abstract on incomplete contracts and incentives to improve quality or reduce cost. The bridge is our example."
+  - author: "Benjamin A. Olken"
+    title: "Monitoring Corruption: Evidence from a Field Experiment in Indonesia"
+    year: "2007"
+    url: "https://economics.mit.edu/research/publications/monitoring-corruption-evidence-field-experiment-indonesia"
+    note: "Journal of Political Economy 115 (2007), Tables 4–5 and accompanying sensitivity analysis."
+  - author: "Esther Duflo, Michael Greenstone, Rohini Pande and Nicholas Ryan"
+    title: "Truth-telling by Third-party Auditors and the Response of Polluting Firms: Experimental Evidence from India"
+    year: "2013"
+    url: "https://economics.mit.edu/research/publications/truth-telling-third-party-auditors-and-response-polluting-firms-experimental"
+    note: "Quarterly Journal of Economics 128 (2013), pp. 1499–1545. MIT manuscript of 21 September 2012, Tables 3, 5 and 6."
 ---
 
-The contractor saves 20,000 Kč by reusing scaffolding. Another saves the same sum by skipping corrosion protection inside a sealed joint. The inspector sees neither decision. A fixed price lets each builder keep the saving.
+The buyer can specify materials, sample the finished surface and retain part of the payment until the road has survived heavy use. A long warranty gives the contractor a reason to consider future repair costs. That incentive weakens if the contractor can dissolve the company or blame unusual traffic for early deterioration.
 
-## A case for keeping work in-house
+## Which defects are observable?
 
-Hart, Shleifer and Vishny model a tradeoff. A private contractor has more incentive to improve quality and to cut costs. If the contractor can pass hidden losses to users, cost cutting can go too far. A salaried crew with less discretion may pass up both opportunities. [1]
+On Indonesian road projects most of the gap between reported and independently estimated expenditure concerned the quantity of inputs. Verifying the local price of stone would have missed the problem. Actual checks on materials cost money, and a sample may overlook defects in sections where inspection is unlikely. [1]
 
-## Can the buyer change the incentives?
+## Public production has its own costs
 
-Make the builder liable for ten years of repairs. Now early corrosion can cost it money. Ask whether it will still exist in year ten, whether a defect can be traced to the original work and who pays after year eleven. If the answers are weak and the danger large, the case for a fixed-price contract weakens.
+An in-house engineering department can change procedures as problems emerge without renegotiating a contract. Its managers may also be reluctant to disclose failures. Outsourcing is more attractive when buyers can compare durable outcomes and switch suppliers. Where quality emerges slowly, the ability to verify performance independently becomes especially valuable. An experiment with industrial pollution reports in India illustrates how much the incentives of the verifier can matter. [2]

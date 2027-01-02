@@ -1,26 +1,26 @@
 ---
 title: Kdo zastoupí člověka, který nemá peníze ani není nikde členem?
-prompt: Nemám peníze ani pojištění. Kdo mě zastoupí, když ani výhra ve sporu nic nevynese?
+prompt: "Kdo mě zastoupí, když nemám na advokáta a z výhry nedostanu žádné peníze?"
 next:
-  rich-clients: Může sklad ovlivnit soudce bez úplatku?
-  restitution: Jak bych mohl vybrat, když strážný nemá peníze?
-  iceland: Fungovalo někdy soukromé vymáhání pro obyčejné lidi?
+  rich-clients: "Může vlivný klient získat výhodu i bez úplatku?"
+  restitution: "Jak se domohu náhrady, pokud škůdce nic nevlastní?"
+  iceland: "Mohli se na středověkém Islandu domoci práva i lidé bez vlivných spojenců?"
 ---
 
-Právní zástupce by se mohl místo platby předem domluvit na podílu z částky, kterou soud klientovi přizná. Kdo se brání obvinění, potřebuje jiný zdroj podpory, třeba fond právní pomoci.
+Člověk, který si ochranu nikdy nekoupil, může mít vůči klientovi agentury oprávněný nárok. Přístup k řízení, právní pomoc a vymožení rozhodnutí vyžadují každý vlastní záruku.
 
 ## Námitka
 
-Strážný mi zabavuje kolo. Potřebuji to dnes zpátky, zaměstnavatel strážce platí soud a nikdy jsem si nekoupil pojistku. Vrácení kola nezanechává žádné peníze na rozdělení.
+Agentura má důvod vycházet vstříc platícím klientům. Kdo zpochybňuje oprávněnost zadržení nebo se snaží zastavit obtěžování, nemusí mít peníze na právní zastoupení ani vyhlídku na peněžní náhradu, z níž by advokáta zaplatil.
 
 ## Odpověď
 
-Skladový pojistitel by mohl zaplatit nezávislému obhájci, aby přezkoumal každé sporné zabavení, včetně stížností od cizích lidí. Oprava chyb by mohla zabránit větším nárokům na ušlé mzdy.
+Agentury by se mohly dohodnout, že návrh smí podat každý dotčený člověk a že složí jistotu na úhradu přiznaných nároků. Pomoc spolku nebo fondu právní ochrany může pokrýt zastoupení už před rozhodnutím. Odměna sjednaná jako podíl na výsledku pomůže jen tam, kde [[restitution|vymahatelná náhrada]] pravděpodobně pokryje cenu práce.
 
 ## Meze argumentu
 
-Pokud zranění lidé nemohou pronásledovat [[restitution|odškodnění]], pojistitel může ušetřit více tím, že je ignoruje. Docházet může i dobrovolný fond.
+Takové uspořádání potřebuje nezávislou správu a spolehlivé financování i při náhlém nárůstu počtu sporů. Právo podat stížnost má malou hodnotu, může-li agentura, proti níž stížnost směřuje, přezkumu zabránit nebo výsledek ignorovat.
 
 ## Jak tvrzení ověřit
 
-Začněte s každým zaznamenaným záchvatem, včetně případů, které nikdo nepodal. Porovnat čas na obnovu majetku a přístup k obhájcům pro členy a cizince se stejně silnými důkazy.
+Jak často se u srovnatelných nároků dostane nečlenům včasné rady, přezkoumání důkazů a splnění rozsudku? Do srovnání patří i lidé, jejichž podání někdo odmítl přijmout.

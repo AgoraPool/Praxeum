@@ -3,7 +3,7 @@ title: "Who puts out a fire at an uninsured home?"
 topic: "Economics"
 level: "Intermediate"
 kind: "Critique"
-summary: "A Tennessee fire, prison contracts and an audit experiment in Indonesia reveal different ways a service can fail, even when its provider meets the contract."
+summary: "When a household misses a payment, who decides whether a fire crew will respond?"
 tags: ["Fire protection", "Privatization", "Outsourcing", "Audits", "Urza", "Rothbard"]
 related: ["assurance-contracts", "roads", "equal-justice"]
 notes: ["fire-service", "service-quality", "public-audits", "privatization"]
@@ -31,32 +31,32 @@ sources:
   - author: "Benjamin A. Olken"
     title: "Monitoring Corruption: Evidence from a Field Experiment in Indonesia"
     year: 2007
-    url: "https://ideas.repec.org/a/ucp/jpolec/v115y2007p200-249.html"
-    note: "Journal of Political Economy 115(2), 200–249. Abstract, village road experiment."
+    url: "https://economics.mit.edu/research/publications/monitoring-corruption-evidence-field-experiment-indonesia"
+    note: "Journal of Political Economy 115 (2007), Tables 4–5 and accompanying sensitivity analysis."
 ---
 
-A fire service can guarantee dispatch before it settles a bill. To make that promise credible it needs money for standby crews and a rule for absorbing unpaid calls. Those are different problems. A contract that solves the first by refusing to dispatch can fail a household at exactly the moment the service matters most.
+A fire service can promise to send crews before settling the bill. Keeping that promise requires money to maintain readiness year round and a way to cover interventions for which nobody ultimately pays.
 
-## The house outside the boundary
+## A missed payment in Tennessee
 
-In October 2010 a Tennessee homeowner, Gene Cranick, said he had forgotten the $75 annual payment for fire coverage outside South Fulton. He offered to pay when his home was on fire. The municipal department responded when a subscribing neighbor’s property was threatened. A public operator was administering a subscription rule. Calling this incident a test of private ownership confuses two institutional choices. Calling it irrelevant to voluntary provision ignores the very rule that failed the family. [2]
+In 2010 Gene Cranick said he had forgotten the annual $75 fee for fire protection outside South Fulton. He offered to pay when his home was on fire. The municipal department responded when a subscribing neighbour’s property came under threat. This was a public department applying a subscription rule. Any provider using the same rule would face the question of when to help nonmembers. [2]
 
-Urza considers risk-rated subscriptions, charging at the time of service, industrial brigades and volunteers. A fire insurer has reason to pay to extinguish a blaze in an uninsured home if the expected loss avoided next door exceeds the cost. Take away the wind and the neighbors. The same calculation might now favor refusal. A person living alone should be able to ask what specifically changes that answer. [1]
+Urza discusses risk-based subscriptions, charges for individual calls, industrial brigades and volunteers. A fire insurer may pay to protect an uninsured home if the expected loss avoided next door exceeds the cost. That incentive is weaker for an isolated property. [1]
 
-## Try writing the missing clause
+## Who pays for readiness?
 
-Suppose a district’s standby cost is $90,000 a year, with another $1,000 per call. Nine hundred subscribers paying $100 each cover standby exactly. If a mutual aid agreement promises dispatch to every address and anticipates twenty unrecoverable calls, the reserve needs a further $20,000 just to cover those expected variable costs. Other calls must recover their costs as well. A bad fire season can exhaust that reserve. These figures are an illustration.
+A service that covers standby costs through subscriptions still needs to pay for fuel, supplies and additional staffing during sustained operations. If it guarantees a response to everyone, the budget must allow for unpaid bills and seasons of unusually heavy demand.
 
-An insurer could prepay, landlords could include cover in leases and a donor could endow emergency service. Publish the zone and dispatch first. Bill solvent nonsubscribers a higher fee when there is a basis to collect. A victim who never agreed to a tariff raises a separate question about liability. Counting every bill as revenue silently assumes an answer. If enough households can wait to pay, standby finance unravels. If a contract conditions protection on wealth, the ethical objection survives a balanced budget.
+Insurers could prepay, landlords could include cover in leases and donors could fund emergency assistance. Charging nonsubscribers after a fire requires a basis for collecting from someone who never agreed to a price. Even a legally enforceable bill may go unpaid.
 
-## Which failures change with ownership?
+## What ownership changes
 
-Rothbard appeals to past private provision of public services. A single example can establish that a task admits private provision. An argument for a particular transfer also needs to say who gets the station, whether rival crews may use a hydrant and how a tenant can complain. Exclusive rights over a water supply can make a cheap franchise exceptionally profitable. [3]
+Rothbard points to past private provision of public services. A proposal to transfer a particular service must also address ownership of the station, access to hydrants and how tenants can challenge a refusal. Exclusive access to water could prevent another crew from responding. [3]
 
-Hart, Shleifer and Vishny model a sharper difficulty. The party controlling an asset has more reason to find cost savings and innovations. Some savings impair quality that the buyer cannot write into a contract. Their application concerns prisons. The analogy to a brigade is a warning to check whether equipment readiness, unreported refusals and service to strangers are observable. A contract paying per completed call can look good by omitting the people who never got a crew. [4]
+Hart, Shleifer and Vishny model how control of assets encourages cost saving, including savings that undermine quality in ways a buyer struggles to specify in advance. Their application concerns prisons. For fire services, a similar difficulty arises if the buyer counts completed calls without recording refusals or checking equipment readiness. [4]
 
-## Give the alternative its strongest test
+## What an audit can reveal
 
-Olken randomized government audit pressure in more than 600 Indonesian village road projects. Raising the audit probability from 4% to 100% reduced the gap between reported expenditures and independent engineering estimates by eight percentage points. Grassroots participation had little average effect. A public hierarchy can sometimes discipline its agents. The experiment leaves open the cost of applying that monitoring everywhere and the value of the projects chosen. [5]
+Benjamin Olken studied more than 600 Indonesian road projects. Randomly selected communities were told to expect a government audit. The estimated gap between declared spending and independent engineering estimates fell by 8.5 percentage points for road work in one model, with a p-value of 0.058. After controlling for the groups used in random assignment, the estimate fell to 4.8 points. Measurement error can contribute to discrepancies. [5]
 
-Compare feasible services on coverage, dispatch delay, losses, prevention, staffing and the cost of oversight. Stratify by remoteness and ability to pay. Keep a second ledger of compelled contributions, unresolved claims and rights of appeal. A lower average response time cannot answer a complaint from someone deliberately left outside the boundary.
+The experiment concerns construction oversight. For fire protection, a useful comparison would track refusals, response times, injuries and losses across locations and income groups, alongside the full cost of readiness and inspection.

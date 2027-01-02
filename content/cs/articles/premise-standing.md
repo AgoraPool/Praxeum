@@ -1,40 +1,48 @@
 ---
-title: "Na každém, koho se věc týká, stejně záleží."
+title: Každý má stejný nárok na to, aby se přihlíželo k jeho zájmům.
 topic: Philosophy
 level: Beginner
 kind: Argument
-summary: "Starosta, mechanička i dítě potřebují vodu. Čí důvody se počítají?"
-tags: [Equal standing, Moral status, Agency, Respect]
-notes: [self-ownership, animal-rights, neglect]
-challenges:
-  challenge-ph-dependence: "Pravidlo založené na samostatné volbě opomíjí lidi odkázané na pomoc."
-  question-animal-rights: "Záleží-li na utrpení, proč se omezit na lidi?"
-  question-welfare-comparisons: "Chceme-li brát ohled na všechny stejně, musíme porovnat jejich blahobyt."
-  challenge-ph-loyalty: "Vlastnímu dítěti dlužím víc než cizímu."
-related: [animal-standing, guardianship, equal-justice]
+summary: Stejná úcta k lidem připouští rozdíly v potřebách, odpovědnosti i schopnosti se rozhodovat.
+tags:
+  - Equal standing
+  - Moral status
+  - Agency
+  - Respect
+related:
+  - animal-standing
+  - guardianship
+  - equal-justice
 sources:
-  - author: "Robin S. Dillon"
-    title: "Respect"
-    year: "Spring 2025 edition"
+  - author: Robin S. Dillon
+    title: Respect
+    year: Spring 2025 edition
     url: https://plato.stanford.edu/archives/spr2025/entries/respect/
-    note: "Stanford Encyclopedia of Philosophy, oddíly 1.2 a 2.2 rozlišují druhy úcty a vysvětlují Kantův požadavek přistupovat k druhým jako k účelům o sobě."
-  - author: "Agnieszka Jaworska and Julie Tannenbaum"
-    title: "The Grounds of Moral Status"
-    year: "Spring 2025 edition"
+    note: Stanford Encyclopedia of Philosophy, oddíly 1.2 a 2.2 rozlišují druhy úcty a vysvětlují Kantův požadavek přistupovat k druhým jako k účelům o sobě.
+  - author: Agnieszka Jaworska and Julie Tannenbaum
+    title: The Grounds of Moral Status
+    year: Spring 2025 edition
     url: https://plato.stanford.edu/archives/spr2025/entries/grounds-moral-status/
-    note: "Stanford Encyclopedia of Philosophy, oddíly 2, 4 a 5 rozebírají ochranu před zásahy, důvody k pomoci a význam rozumových schopností."
+    note: Stanford Encyclopedia of Philosophy, oddíly 2, 4 a 5 rozebírají ochranu před zásahy, důvody k pomoci a význam rozumových schopností.
+notes:
+  - self-ownership
+  - animal-rights
+  - neglect
+challenges:
+  challenge-ph-dependence: Odvozujeme-li práva ze samostatného rozhodování, opomíjíme lidi odkázané na péči.
+  question-animal-rights: Záleží-li na utrpení, proč přiznávat práva jen lidem?
+  question-welfare-comparisons: Stejný ohled na všechny vyžaduje porovnávat blahobyt různých lidí.
+  challenge-ph-loyalty: Rodiče mají vůči vlastním dětem větší povinnosti než vůči cizím lidem.
 ---
 
-U čerpadla čekají dvě rodiny se stejně žíznivými dětmi a stejnými kbelíky. Starostovo dítě dostane vodu dřív jen kvůli svému příjmení. Zaměňte příjmení. Co se změnilo na nárocích obou dětí?
+Požadavek, aby člověk svůj zásah zdůvodnil, ještě neurčuje, na čí zájmy má brát ohled. Úřady by třeba mohly skládat účty výhradně majitelům domů a nájemníky zcela přehlížet. Zásada rovného morálního postavení přidává další požadavek. Na zájmech každého, koho se rozhodnutí dotkne, záleží i tehdy, když má na výsledek mizivý vliv. [1]
 
-## Obstojí důvod i po záměně?
+## Proč přiznat lidem rovné postavení?
 
-Je-li jedno z dětí nebezpečně dehydrované, může potřebovat vodu dřív, ať patří ke kterékoliv rodině. Rozdílné zacházení se dá obhájit, pokud je rozdíl pro rozhodnutí podstatný. Rovné postavení znamená, že zájmům člověka nepřikládáme menší váhu jen kvůli tomu, kdo je. [1]
+Bolest, ztráta svobody i nemožnost dostát vlastním závazkům mají význam pro toho, koho postihnou. Není zřejmé, proč by stejná újma měla mít menší váhu jen proto, že ji utrpí někdo chudší nebo méně vlivný. Kdo takový rozdíl hájí, měl by vysvětlit, jak majetek nebo společenské postavení ovlivňují závažnost újmy.
 
-## Proč přijmout i tento předpoklad?
+Úvaha vychází z přesvědčení, že srovnatelným zájmům přísluší srovnatelná váha. Kdo některým lidem přisuzuje vyšší hodnotu už od narození, může tento předpoklad odmítnout. Pouhou logickou důsledností rovnost nedokážeme.
 
-Rodič může mít vůči vlastnímu dítěti zvláštní povinnosti. Proč by starosta neměl dát přednost rodině? Představme si, že dítěti přenechá vlastní příděl vody. Teď si představme, že mu dá příděl druhé rodiny. Důvod obětovat svůj podíl mu ještě nemusí dávat právo nakládat s cizím. Chce-li starosta obhájit pravidlo pro celou obec, dluží i ostatním rodičům vysvětlení, proč by ho měli přijmout. Kdo považuje dědičná privilegia za hodnotu samu o sobě, může tento požadavek odmítnout. Samotná logická důslednost spor nerozhodne.
+## Na kterých rozdílech záleží?
 
-## Kdo má rozhodovat?
-
-Na zájmech dětí záleží, i když neumějí obsluhovat čerpadlo nebo mluvit samy za sebe. Svěřit mechaničce obsluhu ventilu je může chránit. Dovolit jí libovolně zvýhodňovat vlastní rodinu je jiná věc. Pořád zbývá určit, kdy ohled na druhého žádá pomoc a kdy žádá ponechat mu svobodu volby. [2]
+Při vážnější nemoci může být namístě přednostní ošetření, protože odklad představuje větší nebezpečí. Kdo obtížně chápe rizika léčby, může potřebovat pomoc při rozhodování. Jeho zájem na úlevě od bolesti má stále stejnou váhu. Ze schopnosti rozhodovat se a ze schopnosti trpět plynou pro druhé různé povinnosti. [2]

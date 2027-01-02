@@ -1,9 +1,9 @@
 ---
 title: Mohou soukromí vlastníci uzavřít hranici i pro pozvané hosty?
-prompt: Pronajal jsem si byt v cizině. Kdo mi může zabránit se tam dostat?
+prompt: "Když si v zahraničí pronajmu byt, kdo mi může zabránit v přístupu k němu?"
 next:
-  secession: Může můj okres odejít a vydat se s ním na cestu?
-  public-square: Co když naše město nikdy nevyhrazuje přístup?
+  secession: "Může se naše obec odtrhnout a ponechat si i silnici, která jí prochází?"
+  public-square: "Co když obec při prodeji pozemků nezajistila veřejnosti právo přístupu?"
 ---
 
 V Etice svobody Rothbard odmítá, aby stát bránil pronajímateli přijmout do bytu člověka ze zahraničí, kterého tam sám pozval. Pozvání se vztahuje na byt. Aby se do něj host dostal, potřebuje také cestu, kterou smí použít.

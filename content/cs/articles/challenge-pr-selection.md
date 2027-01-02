@@ -1,35 +1,32 @@
 ---
-title: "Kdo zmizel ze statistiky úspěšnosti?"
+title: "Dostávají se k soukromým soudům hlavně jednodušší případy?"
 topic: Economics
 level: Intermediate
 kind: Critique
-summary: "Když služba změní okruh zájemců, může i poctivé srovnání uživatelů klamat."
+summary: "Podíl vyřešených sporů závisí i na tom, čím se soud zabývá a kam se mohou obrátit ti, které odmítl."
 tags: ["Výběr", "Experimenty", "Vyloučení", "Libérie"]
-notes: [informal-settlement, discrimination, historical-comparison]
+notes: ["informal-settlement", "discrimination", "historical-comparison"]
 challenges:
-  challenge-pr-time: "Levnější služba jen přesouvá neplacenou práci na rodiny."
-  question-informal-settlement: "Méně násilí ve sporech může znamenat, že slabší přestali klást odpor."
-  question-discrimination: "Vyloučení neoblíbené skupiny se poskytovatelům může vyplatit."
-  question-school-choice: "Stejným výběrem žáků lze vysvětlit výsledky soukromých škol."
-related: [evidence, school-choice, equal-justice]
+  question-informal-settlement: "Možná se spor obešel bez násilí jen proto, že slabší strana ustoupila."
+  challenge-pr-time: "Část práce, kterou dříve pokrýval poplatek, možná teď účastníci odvedou zdarma."
+  question-school-choice: "Podobně zkresluje výběr žáků i srovnání škol."
+related: ["evidence", "school-choice", "equal-justice"]
 sources:
   - author: "Alexandra C. Hartman, Robert A. Blair and Christopher Blattman"
     title: "Engineering Informal Institutions: Long-Run Impacts of Alternative Dispute Resolution on Violence and Property Rights in Liberia"
     year: "2021"
-    url: https://chrisblattman.com/documents/research/2020.ADR_JP.pdf
-    note: "Journal of Politics 83(1), s. 381–389. Tabulka 1 věnovaná pozemkovým sporům. Porovnejte výsledky pro všechny dotázané a pro ty, kteří uvedli spor."
+    url: "https://chrisblattman.com/documents/research/2020.ADR_JP.pdf"
+    note: "Journal of Politics 83 (2021), tab. 1, výsledky po třech letech a korekce na vícenásobné testování."
 ---
 
-Ve dvou ulicích stojí po stovce domů. Obec zásobuje 90 ze sta. Družstvo zásobuje všechny předplatitele, jenže předplatné si pořídilo pouze 80 domácností. Kdo je spolehlivější? Mezi zákazníky vítězí družstvo. Pro posouzení celé ulice potřebujeme vědět, co se stalo se zbývajícími dvaceti.
+U obchodní arbitráže spojuje účastníky zpravidla už předem smlouva. Oběť napadení má s útočníkem málokdy sjednaný způsob řešení sporu. Státním soudům tak mohou zbýt právě nejobtížnější případy včetně těch, kdy se jedna ze stran odmítá dostavit. Při srovnání průměrných nákladů a délky řízení bychom snadno přičetli výhodu specializace lepší práci soudu.
 
-## Výběr může zkreslit výsledek oběma směry
+## Jak zjistit, kdo se domohl práva
 
-Jestliže družstvo odmítá odlehlé domy, stoprocentní úspěšnost zakrývá jejich vyloučení. Pokud už mají nezávadnou vodu ze studní, povinná přípojka by byla plýtváním. Zjistěme, kdo o připojení žádal, koho odmítli a odkud lidé vodu skutečně brali. Totéž platí pro obecní pořadníky.
+I mimo soudní spisy potřebujeme vyhledat lidi se srovnatelnými nároky a zjistit, koho soud odmítl, kdo přistoupil na dohodu, kdo se odvolal a zda se rozhodnutí podařilo vykonat. Rychlejší obchodní arbitráž může uvolnit soudcům ruce pro těžší případy. Je ale také možné, že se na vysoké stálé náklady zbývající soustavy bude skládat méně lidí. Vedle nákladů na vyřešený případ má proto smysl sledovat podíl poškozených, kteří se nápravy nedočkali.
 
-## Ani losování nemusí stačit
+## Jak výběr účastníků mění výsledek
 
-V pokusu s výcvikem v mediaci v Libérii zjistili výzkumníci výrazně méně výhrůžek, škod či násilí mezi lidmi, kteří po třech letech uvedli pozemkový spor. Samotný program ale mohl ovlivnit, kdo se do této skupiny dostal. U všech dotázaných byl výsledek méně přesvědčivý po zohlednění počtu testovaných hypotéz. [1]
+V náhodně vybraných obcích v Libérii se lidé učili vyjednávat a zprostředkovávat dohody. Po třech letech byl mezi lidmi, kteří uvedli vážný spor o půdu, podíl těch, kdo při něm zažili výhrůžky, poškození majetku či násilí, asi o 19 procentních bodů nižší než v kontrolních obcích. Mezi všemi dotázanými činil odhadovaný pokles 1,2 bodu a po korekci na vícenásobné testování byl statisticky méně průkazný. [1]
 
-## Koho budeme počítat?
-
-Sepišme domácnosti před nabídkou služby. Kde to jde, rozdělme nabídky losem mezi srovnatelné obce a sledujme všechny, včetně odstěhovaných rodin. Tak odhadneme vliv nabídky. K odhadu účinku samotné účasti potřebujeme další předpoklady, zvlášť když nová studna pomůže i sousedovi.
+Výcvik mohl ovlivnit i to, které spory vůbec vzniknou a o kterých se lidé zmíní. Ani náhodný výběr obcí proto nezaručuje srovnatelnost skupin účastníků sporů. Studie ukazuje, jak při hodnocení výsledků záleží na volbě srovnávané skupiny, i když sama výkon konkurenčních soudů neporovnávala.

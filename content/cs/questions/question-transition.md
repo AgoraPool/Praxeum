@@ -1,25 +1,25 @@
 ---
-title: Jak by mohl stát zaniknout, aniž by vzniklo mocenské vakuum?
-prompt: Výběru daní by se ujala první ozbrojená skupina.
+title: "Jak by se stát mohl vzdát moci, aniž by vzniklo mocenské vakuum?"
+prompt: "Co zabrání ozbrojené skupině, která ovládne soudy a evidenci majetku, aby začala vybírat daně?"
 next:
-  privatization: Komu připadne veřejný majetek?
-  warlords: Co zabrání novému vládci ve svévoli?
+  privatization: "Kdo má nárok na převáděný veřejný majetek?"
+  warlords: "Co zabrání bezpečnostní službě, aby převzala moc?"
 ---
 
-Službu založenou na dobrovolné dohodě lze vyzkoušet ještě předtím, než se stát vzdá své výlučné pravomoci. Selhání přijde zvlášť draho tam, kde bezpečnost lidí nebo prokázání vlastnictví závisí na jediném správci evidence.
+Než stát přestane službu poskytovat, může povolit její poskytování i jiným subjektům. Lidé tak získají možnost vyzkoušet jiné poskytovatele a přitom si zachovat přístup k dosavadní evidenci i opravným prostředkům. Úspěch zkoušky ale může záviset právě na úřadech, které mají zaniknout.
 
 ## Námitka
 
-Dosavadní držitel moci může předání pravomocí ovládnout. Silná sdružení mohou zablokovat přístup konkurenci. Lidem pak zbude možnost odejít jen na papíře a území získá [[protection-cartel|nového vládce]].
+Kdo spravuje záznamy o vlastnictví a nevyřízených nárocích, může odmítnutím převodu ztížit lidem odchod. Pokud se navíc nejsilnější poskytovatelé dohodnou, že neuznají rozhodnutí nikoho dalšího, může i několik konkurenčních firem vytvořit [[protection-cartel|územní monopol]].
 
 ## Odpověď
 
-Začněte u služeb, o jejichž poskytování se uchází více zájemců a kde si uživatelé mohou ponechat i jiné možnosti. Umožněte předání spisu jinému poskytovateli a svěřte zajištění dosud nevypořádaných nároků nezávislé straně. Ještě než se stát stáhne, měly by se agentury dohodnout, jak budou řešit odvolání. Ověřte, zda lze odejít i od nejsilnějšího poskytovatele.
+Jednou možností je dát lidem právo získat ověřené kopie záznamů a převést probíhající řízení bez ztráty nároků. Poskytovatelé by se mohli dohodnout na společných pravidlech dokazování a sporné převody předkládat nezávislému soudu. Za starší případy by mohl stát ručit až do chvíle, kdy se nový postup osvědčí i ve sporech.
 
 ## Meze argumentu
 
-Taková opatření předpokládají, že spolupráce stačí k tomu, aby pravidla zavazovala i mocné. Ani pečlivá volba pořadí kroků nezaručí, že dobrovolná sdružení dokážou pravidla vymoci i proti ozbrojené koalici, která dohodu poruší.
+Ozbrojené uskupení může rozsudek ignorovat. Návrh přechodu musí vysvětlit, proč se taková skupina podřídí i po zániku státního vymáhání, zvlášť když by jí odmítnutí prospělo.
 
 ## Jak tvrzení ověřit
 
-Může si člověk, který se systémem nesouhlasí, zachovat vlastnické právo, předat svůj nárok k vyřízení jinam a domoci se přezkumu, aniž si koupí ochranu dosavadního poskytovatele? Vyzkoušejte to ještě před předáním pravomocí.
+U nedávných odchodů od největšího poskytovatele lze ověřit, zda si bývalí klienti zachovali vlastnické právo, mohli se odvolat a získali přiznanou náhradu. Při kterých krocích musel zasáhnout státní soud nebo policie?

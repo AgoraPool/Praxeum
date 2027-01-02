@@ -1,8 +1,8 @@
 ---
 title: Je americký důchodový systém Social Security Ponziho schéma?
-prompt: Když se z mých odvodů platí dnešní důchodci, kdo naspořil na můj důchod?
+prompt: "Pokud se z mých odvodů vyplácejí dnešní důchody, kdo spoří na ten můj?"
 next:
-  unemployment-insurance: Jak pojištění ovlivňuje práci před odchodem do důchodu?
+  unemployment-insurance: "Jak ovlivňuje podpora v nezaměstnanosti ochotu hledat práci před důchodem?"
   taxation: Může riziko chudoby ospravedlnit povinné platby?
 ---
 

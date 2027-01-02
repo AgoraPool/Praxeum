@@ -1,30 +1,32 @@
 ---
-title: "Co když úsporu někdo odpracuje zdarma?"
+title: "Jak započítat neplacenou práci?"
 topic: Economics
 level: Intermediate
 kind: Critique
-summary: "U pumpy je voda levnější, někdo ji ale musí donést domů."
+summary: "Rozpočet může klesnout díky lepší organizaci práce i tím, že část povinností převezmou domácnosti."
 tags: ["Práce v domácnosti", "Měření", "Náklady obětované příležitosti"]
-notes: [opportunity-cost, welfare-comparisons, exploitation]
+notes: ["opportunity-cost", "welfare-comparisons", "exploitation"]
 challenges:
-  question-opportunity-cost: "Hodina strávená nošením vody je pořád hodina, ať vodu nosí kdokoli."
-  unpaid-care: "Lidé, kteří pracují bez odměny, mají dostat mzdu."
-  question-welfare-comparisons: "Ze mzdy nevyčteme, jak moc člověku chybí volný večer."
-related: [unpaid-care, care-penalty]
+  unpaid-care: "Neměli by lidé odkázaní na péči příbuzných jejich práci odměnit?"
+  question-welfare-comparisons: "Osobní hodnotu dobrovolné péče ve mzdovém srovnání nenajdeme."
+  question-opportunity-cost: "Práci přece můžeme vykázat v hodinách i bez peněžního ocenění."
+related: ["unpaid-care", "care-penalty"]
 sources:
   - author: "J. Steven Landefeld, Barbara M. Fraumeni and Cindy M. Vojtech"
     title: "Accounting for Household Production: A Prototype Satellite Account Using the American Time Use Survey"
     year: "2009"
-    url: https://www.roiw.org/2009/2009-9.pdf
-    note: "Review of Income and Wealth 55(2), s. 205–225. Oddíl 4.2, s. 214, o ocenění netržních služeb domácností vedle HDP."
+    url: "https://www.roiw.org/2009/2009-9.pdf"
+    note: "Review of Income and Wealth 55 (2009), oddíl 5, tab. 6 a rozbor sloupců 3–6."
 ---
 
-Družstvo nahradí rozvoz veřejným stojanem a sníží účet každé rodině o 300 Kč měsíčně. Jeden z rodičů teď stráví nošením vody pět hodin navíc. Při ocenění hodiny na 60 Kč se náklady času přesně vyrovnají úspoře. Kdo má tu hodnotu určit?
+Když pečovatelská služba omezí návštěvy, mohou příbuzní převzít pomoc s pohybem, koupáním i dohledem. Někdo dává osobní péči přednost. Jiný kvůli nedostupnosti jiné pomoci zkrátí úvazek nebo se nevyspí. Z rozpočtu se o tomto rozdílu nedozvíme.
 
-## Dva obhajitelné odhady
+## Dva způsoby ocenění
 
-Můžeme zjistit, kolik by stálo najmout někoho na donášku. Náklady obětované příležitosti rodiče však závisejí na tom, čeho se skutečně vzdá. Někdo přijde o směnu, jiný o spánek. Ekonomové umějí podle záznamů o využití času zahrnout neplacené služby do účtů domácností. Způsob ocenění ale musí zvolit. [1]
+Můžeme se ptát, kolik by stálo najmout na srovnatelnou práci někoho jiného. Anebo nás zajímá, čeho se konkrétní pečující člověk vzdává. Mzda je užitečné vodítko, pokud mohl místo péče odpracovat další placenou hodinu. Při pevných směnách nebo souběžné péči o děti se však prostý součin počtu hodin a hodinové mzdy může od skutečné ztráty značně lišit.
 
-## Ukažme, na čem výsledek závisí
+Ve studii amerických domácností odpovídala hodnota neplacené práce v roce 2004 zhruba 19 % běžně měřeného HDP při použití mzdy za výpomoc v domácnosti a 24 % při použití mezd příslušných profesí. Odhady zahrnují řadu činností v domácnosti a dokládají citlivost výsledku na volbu srovnání. [1]
 
-Vedle úspor uvádějme čas každého člena rodiny. Nabídněme rozvoz za cenu odpovídající nákladům a zjistěme, kdo si ho může dovolit. Rodina s napjatým rozpočtem může nošením vody volit nejlepší dostupnou možnost a zároveň si pohoršit proti dotovanému rozvozu. Započítejme i náklady na financování dotace.
+## Jak vyhodnotit změnu
+
+Vedle času věnovaného péči je třeba sledovat její kvalitu, zdraví pečujících i dostupnost odlehčovacích služeb. Uveďme, komu práce přibyla a jak se odhad mění podle způsobu ocenění. Kdybychom k ušlé mzdě přičetli ještě náklady na zajištění náhradní péče za stejné hodiny, započetli bychom práci dvakrát.

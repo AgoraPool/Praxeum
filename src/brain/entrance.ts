@@ -55,7 +55,7 @@ export function premiseList() {
           )
           .join('')}
       </ol>
-      <a class="debate-conclusion premise-option" href="${readingUrl(conclusion)}"><span>What follows if I agree?</span> ${icon('ArrowRight', 18)}</a>
+      <a class="debate-conclusion premise-option" href="${readingUrl(conclusion)}"><span>What follows from these arguments?</span> ${icon('ArrowRight', 18)}</a>
     </div>`
     return
   }

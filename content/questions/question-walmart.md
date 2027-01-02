@@ -14,6 +14,7 @@ tags:
   - Corporate planning
   - Supply chains
   - Transfer prices
+sourceNumbers: [1, 2, 3, 4, 5]
 readings:
   - walmart
   - calculation-debate

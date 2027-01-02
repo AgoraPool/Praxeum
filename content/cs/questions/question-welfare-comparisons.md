@@ -1,25 +1,25 @@
 ---
-title: Můžeme sčítat zisky a ztráty různých lidí?
-prompt: Dolar má pro chudého člověka větší význam, takže přerozdělení musí zvýšit blahobyt.
+title: Lze sčítat přínosy a ztráty různých lidí?
+prompt: Stejná částka má zpravidla větší význam pro člověka, kterému chybějí peníze na základní potřeby. Zvýšil by se celkový blahobyt, kdyby ji dostal od někoho bohatého?
 next:
-  inequality: Vykazuje nerovnost sama o sobě zranění?
-  voter-incentives: Mohou hlasy vyrovnat žebříček?
+  inequality: Jak posuzovat nerovnosti, které lidé zdědili?
+  voter-incentives: Kolik se voličům vyplatí zjistit o důsledcích různých opatření?
 ---
 
-Z toho, jak jednotliví lidé řadí možnosti podle svých preferencí, nezískáme společnou jednotku, v níž by zisk jednoho člověka vyrovnal ztrátu druhého.
+Z pořadí, v jakém každý člověk řadí dvě opatření, nevyčteme, nakolik přínos pro jednoho vyváží ztrátu druhého. Pro výpočet celkového dopadu potřebujeme mezi lidmi porovnat velikost i závažnost změn.
 
 ## Námitka
 
-Teorie blahobytu mohou obhajovat srovnání pomocí zdraví, schopností nebo explicitních etických váh. Odmítnutí srovnání postihuje i zranitelné osoby.
+Pro taková srovnání často máme dobré důvody. Ztráta přístupu k nezbytné léčbě bývá závažnější než odepření luxusu. Také rozhodnutí ponechat zdroje v dosavadních rukou má důsledky pro lidi v nouzi.
 
 ## Odpověď
 
-Určete jednotky a váhy. Přeškálujte užitek jedné osoby a zároveň zachovejte všechny pozorované preference. Obrácená suma odhaluje extra premisu. Práh způsobilosti může odůvodnit zásah z různých důvodů, s výhradou [[exclusion|omezení na prostředky]].
+Uvažujme dvě opatření A a B. První člověk jim přidělí 2 a 0 bodů, druhý 0 a 1 bod. Po sečtení vítězí A poměrem 2 ku 1. Když druhý člověk vyjádří přesně stejnou preferenci pomocí 0 a 3 bodů, zvítězí B poměrem 3 ku 2. Obě bodování zachycují stejné pořadí možností u obou lidí. Dalším vodítkem při rozhodování by mohlo být společné měřítko zdravotního stavu nebo etické pravidlo, podle něhož mají přednost lidé v nejhorší situaci.
 
 ## Meze argumentu
 
-Nesrovnatelnost z údajů o volbě sama o sobě nečinnost ani počáteční rozdělení nevedená. Další důkazy a etický argument mohou licencovat srovnání.
+Z výpočtu neplyne, zda je konkrétní převod peněz oprávněný. K posouzení potřebujeme znát jeho dopady, zdůvodnit váhu, kterou jim přikládáme, a vyjasnit [[exclusion|práva upravující přístup ke zdrojům]].
 
 ## Jak tvrzení ověřit
 
-Zachovaly by všechny transformace povolené předpoklady měření politický žebříček? Pokud by to udělali, zjistěte, jaké informace vylučuje zvraty.
+Které změny stupnice zachovají všechny informace, které máme o jednotlivých lidech? Jestliže se po takové změně pořadí opatření obrátí, jaké údaje nebo etické zásady mluví pro původní stupnici?

@@ -17,18 +17,19 @@ readings:
   - taxation
 simulator: road-funding
 proof: Roads.free_rider
+sourceNumbers: [1, 2]
 ---
 
-You can rationally pass and the road can still get built. A voluntary scheme needs enough willing payers. It can accommodate some people riding free.
+A person who can enjoy a benefit without contributing has an incentive to let others pay once the project is assured. Whether this prevents provision depends on how many people expect their contribution to make a difference.
 
 ## Objection
 
-All ten households reason that way. Even if each values the repair at $150, everyone could wait forever for someone else to put up the first $100.
+If everybody waits for others to pay, a repair that would benefit every household by more than its share of the cost may never take place.
 
 ## Reply
 
-Consider simultaneous decisions. With exactly eight pledges covering $800, each signer would lose $50 by withdrawing and each passer would lose $100 by joining. Nobody wants to switch. A ninth contribution would just sit in a reserve assumed to have no extra value.
+Consider ten households choosing simultaneously whether to pledge $100 towards an $800 repair that saves each household $150. Pledges are collected only if the target is reached. With exactly eight contributors, withdrawing costs a contributor $50 in net savings. Joining costs a noncontributor $100 if excess payments add no benefit. No household can gain by changing its decision alone.
 
 ## Limit
 
-Anywhere from zero to six pledges can also be an equilibrium. One more signer cannot start the repair, so nobody gains by moving alone. A [[refund-bonus|bonus for a failed attempt]] changes that incentive.
+There are also outcomes with zero to six pledges in which nobody gains by acting alone, since one additional pledge still falls short. The existence of a successful equilibrium tells us little about which outcome people will reach. A [[refund-bonus|bonus for an unsuccessful pledge]] changes those incentives.

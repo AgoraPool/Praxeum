@@ -1,6 +1,6 @@
 ---
 title: Mohou si bezpečnostní firmy konkurovat ve službách stejných pronajímatelů?
-section: Tři nabídky na tutéž prohlídku
+section: "Čí zájmy chrání smlouva o ostraze?"
 ---
 
 Majitelé domů si mohou na konkurenčním trhu objednat ostrahu, která bude nájemníkům bránit ve sdružování. Výměna firmy by na této moci nic nezměnila.
@@ -25,7 +25,7 @@ Sledujte nájemníky, kteří napadli prohlídku nařízenou majitelem domu. Moh
 
 ## Co v původním rozboru chybělo
 
-Příklad přístavu ukazuje, že dělníci nemají stejné slovo jako vlastník. V Medellínu vedle sebe působí různé ozbrojené složky, o možnosti domoci se práva proti platícímu klientovi však víme málo.
+Výzkum z Medellínu ukazuje, jak mohou ozbrojené skupiny působit vedle veřejných institucí. Samostatnou otázkou je, zda se nájemníci domohou slyšení ve sporu s vlastníkem, který si ostrahu najal.
 
 ## Přečíst si pasáž v souvislostech
 

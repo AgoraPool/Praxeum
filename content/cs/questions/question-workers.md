@@ -3,8 +3,8 @@ title: Jakou vyjednávací sílu by měli zaměstnanci?
 next:
   work-or-starve: Co když je mou jedinou volbou pracovat nebo hladovět?
   exploitation: Proč bych měl vůbec prodávat svou práci?
-  profits: Proč majitel dostane to, co zbylo poté, co dostanu zaplaceno?
-  market-socialism: Mohl bych místo toho vést firmu se svými spolupracovníky?
+  profits: "Proč má zbytek výnosu po vyplacení mezd připadnout vlastníkovi?"
+  market-socialism: "Mohli bychom podnik řídit společně s kolegy?"
   unions: Zvyšují odbory mzdy tím, že jiným brání získat práci?
   minimum-wage: Připraví vyšší minimální mzda lidi o práci?
 ---

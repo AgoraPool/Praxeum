@@ -16,18 +16,19 @@ tags:
 readings:
   - calculation-debate
   - ancap
+sourceNumbers: [2, 3, 9, 10]
 ---
 
-Workers can own and plan a firm together under anarcho-capitalism. The dispute begins when a council’s decision binds everyone who might want to fund an alternative.
+Workers can plan production jointly in a cooperative that trades with other firms. Participatory planning goes further by asking councils of [[workers|workers]] and consumers to revise their proposals in light of each other’s demands and resource costs.
 
 ## Objection
 
-Worker and neighborhood councils could submit proposals, revise them against indicative prices and agree on a feasible plan. Residents could speak for a clinic that lacks money to bid.
+Competitive bidding gives people with greater purchasing power more influence. Councils could give affected people equal standing and account explicitly for working conditions and environmental harms that firms can pass on to others.
 
 ## Reply
 
-Suppose two clinics ask for the last generator. Both have reasons to overstate their need if claiming it costs them nothing. A council could charge each request against a budget. Then it must justify those budgets and give a rejected clinic some way to appeal or seek another supplier.
+A council can use revised estimates of social cost to identify incompatible requests. A stronger test asks how people learn about techniques nobody has proposed, what they gain from disclosing spare capacity and who bears the cost of continuing a failed project. A simulation in which proposals converge under prescribed behaviour establishes a narrower result than a test with strategic participants.
 
 ## Limit
 
-Bidding can favor the richer clinic. [[workers|Worker control]] and independent sources of finance can coexist.
+Markets also face problems of unequal influence and undisclosed costs. A comparison needs the same information constraints, environmental effects and distributional objectives on both sides.

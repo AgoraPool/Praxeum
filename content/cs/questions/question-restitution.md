@@ -1,24 +1,24 @@
 ---
 title: Mohli by bohatí ubližovat druhým, pokud by za to zaplatili?
 next:
-  pollution: Jak jsem mohl dokázat, která továrna mi udělala špatně?
-  courts: Kdo by vymáhal můj rozsudek proti mocnému zaměstnavateli?
-  nap: Kolik síly mohu použít k zastavení dalšího porušení?
-  punishment: Co má oběť právo požadovat?
-  fraud: Jak může být dobrovolná směna krádeží?
-  informal-settlement: Znamená méně násilí při sporech o půdu spravedlivější dohody?
+  pollution: "Jak prokážu, který podnik způsobil škodu?"
+  courts: "Kdo vymůže rozsudek proti vlivnému zaměstnavateli?"
+  nap: "Jakou míru síly smím použít k odvrácení dalšího útoku?"
+  punishment: "Na jaký trest má poškozený právo?"
+  fraud: "Kdy se dobrovolná směna stává podvodem?"
+  informal-settlement: "Znamená méně násilí při sporech o půdu spravedlivější dohody?"
 ---
 
-Má-li pachatel povinnost napravit újmu, může se oběť této nápravy domáhat. Oběť má nadále právo čin předem odmítnout a domáhat se ochrany před jeho opakováním.
+Povinnost nahradit způsobenou újmu zakládá poškozenému nárok vůči škůdci. Nedává škůdci předem svolení újmu způsobit. Samostatnou otázkou je, zda samotná náhrada poskytuje dostatečnou ochranu.
 
 ## Námitka
 
-Společnost může vydělat miliony vyhazováním odpadu a rozpočtu na příležitostnou výplatu. Nízká šance na odhalení může způsobit, že porušení bude ziskové, i když každý úspěšný žadatel dostane plnou náhradu.
+Zámožný člověk by mohl předvídatelnou výši náhrady chápat jako cenu za možnost ublížit. Člověk bez majetku by zase nemusel být schopen zaplatit vůbec nic. V obou případech ponechává důraz výhradně na platbu poškozené bez dostatečné ochrany, zejména při nevratné újmě.
 
 ## Odpověď
 
-Sousedé by mohli požádat soud, aby zastavil [[pollution|vypouštění]] škodlivin a nařídil odstranění následků. Předem složená jistota by mohla zajistit peníze na vyčištění i v případě zániku firmy. Rothbard vedle náhrady připouští i přiměřený trest, takže ani libertariáni se neshodují, zda stačí samotná restituce.
+Právo odvrátit bezprostředně hrozící zásah se může doplňovat s pozdějším nárokem na náhradu. Soud může nařídit, aby trvající zásah skončil. Část škod může při platební neschopnosti škůdce pokrýt pojištění nebo složená jistota. Pro uložení dalšího [[punishment|trestu]] je třeba zdůvodnit jeho přísnost a zajistit ochranu nevinných.
 
 ## Meze argumentu
 
-Někdo musí zjistit škodu, prokázat odpovědnost a vymáhat příkaz. Zraněná rodina s malým množstvím peněz může na kterémkoli z těchto kroků ztratit.
+Přiznanou náhradu se nemusí podařit vymoci. Při hodnocení záleží na skutečně získané částce, době do zaplacení, opakování újmy i situaci lidí, kteří nárok nedokážou uplatnit.

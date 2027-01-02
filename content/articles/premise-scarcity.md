@@ -1,35 +1,43 @@
 ---
-title: "Using a scarce resource can rule out another use."
+title: Using a scarce resource can mean giving up another use.
 topic: Economics
 level: Beginner
 kind: Argument
-summary: "One crew, two repairs. How much does a free repair cost?"
-tags: ["Opportunity cost", "Scarcity", "Choice", "Ludwig von Mises", "Water"]
-notes: [opportunity-cost, stimulus, resource-depletion]
-challenges:
-  challenge-th-idle: "The crew would otherwise sit idle. Nothing gets displaced."
-  question-opportunity-cost: "I can compare the repairs just by counting hours and parts."
-  challenge-th-irrigation: "Better technology can make the shortage disappear."
-  question-commons: "The whole village can share the pump. Nobody needs to own it alone."
-related: [growth-and-scarcity, saving-and-spending]
+summary: How do we identify what a decision costs when resources have several uses or would otherwise lie idle?
+tags:
+  - Opportunity cost
+  - Scarcity
+  - Choice
+  - Ludwig von Mises
+  - Water
+related:
+  - growth-and-scarcity
+  - saving-and-spending
 sources:
-  - author: "Ludwig von Mises"
-    title: "Human Action"
+  - author: Ludwig von Mises
+    title: Human Action
     year: "1949"
     url: https://mises.org/online-book/human-action/chapter-iv-first-analysis-category-action/4-action-exchange
-    note: "Chapter IV, §4, Action as an Exchange. Mises defines cost through the satisfaction an actor gives up."
+    note: Chapter IV, §4, Action as an Exchange. Mises defines cost through the satisfaction an actor gives up.
+notes:
+  - opportunity-cost
+  - stimulus
+  - resource-depletion
+challenges:
+  challenge-th-idle: During a recession, hiring unemployed workers may displace very little production.
+  question-opportunity-cost: Why do we need anything beyond a list of the hours and materials used?
+  challenge-th-irrigation: If technology reduces resource use per unit, can scarcity disappear?
+  question-commons: Communities can manage scarce resources in common.
 ---
 
-A repair crew offers the village a free morning. It can fix either the drinking water pump or the irrigation valve before noon. Both jobs take four hours. Only one crew has the right tools. A vote to fix the pump means the crops go without water until tomorrow.
+A resource is scarce when the available supply cannot meet all the competing uses people have for it. Even a plentiful resource can be scarce at a particular time and place. An electricity network may have ample capacity overnight and too little to meet all the demand at six in the evening.
 
-## What did the village give up?
+## Which alternative matters?
 
-Suppose the crew could also repaint a shed. Choosing the pump does not cost both the irrigation repair and a fresh coat of paint. Even without the pump job the crew could have done only one. Economists call the value of the best alternative forgone the opportunity cost. [1]
+The opportunity cost of a choice is the value of the best feasible alternative forgone. If several projects each require the same entire site, only one of them could have gone ahead. Adding the benefits of all the rejected projects would overstate what was lost. If two could have shared the site, their joint use belongs among the alternatives. [1]
 
-## Best for whom?
+A payment is a useful clue to cost. It can also mislead. Land acquired decades ago at a low price may now have valuable alternative uses. Conversely, an expensive machine with spare capacity may be able to handle another order at little extra cost.
 
-For the grower, waiting could mean losing a crop. For a household with no water left, waiting could mean a trip to the next town. Whoever sets the schedule faces a physical limit. Calling the village a single decision maker can hide the disagreement over what matters most.
+## Who bears the cost?
 
-## Change one fact
-
-Lend the growers a second tool kit and find another trained crew. If they can now do both jobs, the original trade-off disappears. Check what those extra people and tools would otherwise have done. Nothing here determines who should own the tools or make the decision.
+A landowner deciding whether to build may count forgone rent. Neighbors may also lose access to open space. Describing both losses leaves two questions open. How much weight should each receive, and who has the right to decide? Private firms, public agencies and associations of users all face trade-offs, even when they answer those questions differently.

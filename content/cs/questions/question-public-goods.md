@@ -9,16 +9,16 @@ next:
   research-grants: Šlo by na volném trhu do základního výzkumu příliš málo peněz?
 ---
 
-Sousedé mohou platbu podmínit tím, že [[pivotal-pledge|se k ní zaváže dost lidí]]. Pokud je nutný každý příspěvek, můžete odmítnutím přijít o službu, které si ceníte víc, než kolik by činil váš podíl na nákladech.
+Ze služby, která prospívá celému okolí, může mít domácnost užitek i bez placení. Příspěvek lze podmínit tím, že [[pivotal-pledge|se k platbě zaváže dost zájemců]] na pokrytí všech nákladů. Při neúspěchu sbírky tak přispěvatelé o peníze nepřijdou. Podmínka může ovlivnit i to, zda se jim vyplatí přispět.
 
 ## Námitka
 
-Jakmile zazní povodňová siréna, všichni ji slyší. Každá domácnost by si raději nechala své peníze a nechala sousedy účet pokrýt.
+Varování před povodní uslyší i sousedé, kteří na varovný systém ničím nepřispěli. Kdyby měla každá domácnost jistotu, že varování dostane i bez svého příspěvku, raději by nechala zaplatit ostatní. Potřebná částka se tak nemusí vybrat, ani když celkový přínos služby převyšuje její náklady.
 
 ## Odpověď
 
-Předpokládejme, že siréna stojí $ 40 a čtyři domácnosti to oceňují na $ 16. Nabízejí $10 za kus, splatné pouze v případě, že všechny čtyři podepsat. Jakmile tři podepsají, čtvrtý může zajistit čistý prospěch $ 6 tím, že se připojí. Odmítnutí ponechává všechny bez poplachu.
+Předpokládejme, že na službu je třeba vybrat 40 dolarů a každá ze čtyř domácností by za ni byla ochotna dát až 16 dolarů. Každá může slíbit 10 dolarů s podmínkou, že zaplatí, jen když se připojí všechny čtyři. Po příslibu tří domácností může poslední za 10 dolarů získat službu, které si cení na 16 dolarů. Polepší si tedy o 6 dolarů. Odmítnutím by ušetřila 10 dolarů, ale přišla by o celý přínos. Výpočet předpokládá, že při nedostatku peněz se projekt skutečně zruší.
 
 ## Meze argumentu
 
-Pokud bez vás může platit dostatek ostatních, [[free-rider|motivovat k vydržení]] Návrat. Financování [[defense|regionální obrany]] je těžší.
+Když chybějící částku mohou doplatit ostatní, znovu se vyplatí [[free-rider|využívat službu bez placení]]. Pokud lidé pochybují, že se přidá někdo další, samotná záruka vrácení peněz je k organizaci sbírky přesvědčit nemusí. U [[defense|obrany celého regionu]] je navíc třeba dohodnout rozsah ochrany, náklady a okruh přispěvatelů.

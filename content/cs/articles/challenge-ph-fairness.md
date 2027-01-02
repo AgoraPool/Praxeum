@@ -1,41 +1,53 @@
 ---
-title: "Musím platit za ochranu, kterou jsem si neobjednal?"
+title: Musí člověk platit za výhody, o které nežádal?
 topic: Ethics
 level: Intermediate
 kind: Critique
-summary: "Ochranu studny před znečištěním někdy ani nelze odmítnout."
-tags: [Fair play, Public goods, Political obligation, Consent]
-notes: [taxation, free-rider, public-goods]
-challenges:
-  question-taxation: "Výši mého výdělku ovlivňují i instituce, které ho chrání."
-  question-public-goods: "Bez povinného příspěvku nemusí projekt vůbec vzniknout."
-  question-free-rider: "Pokud zaplatí dost ostatních, vyplatí se mi nepřispět."
-related: [taxation, consent, assurance-contracts]
+summary: Pro sdílení nákladů mluví nejvíc to, že nezbytné služby závisí na příspěvcích nebo sebeomezení druhých.
+tags:
+  - Fair play
+  - Public goods
+  - Political obligation
+  - Consent
+related:
+  - taxation
+  - consent
+  - assurance-contracts
 sources:
-  - author: "Richard Dagger and David Lefkowitz"
-    title: "Political Obligation"
-    year: "Spring 2025 edition"
+  - author: Richard Dagger and David Lefkowitz
+    title: Political Obligation
+    year: Spring 2025 edition
     url: https://plato.stanford.edu/archives/spr2025/entries/political-obligation/
-    note: "Stanford Encyclopedia of Philosophy, oddíly 4.1–4.4 porovnávají souhlas, férovou spolupráci, členství a přirozenou povinnost. Oddíl 4.2 rozebírá Harta, Nozicka a Kloska."
-  - author: "Robert Nozick"
-    title: "Anarchy, State, and Utopia"
+    note: Stanford Encyclopedia of Philosophy, oddíly 4.1–4.4 porovnávají souhlas, férovou spolupráci, členství a přirozenou povinnost. Oddíl 4.2 rozebírá Harta, Nozicka a Kloska.
+  - author: Robert Nozick
+    title: Anarchy, State, and Utopia
     year: "1974"
     url: https://www.hachettebookgroup.com/titles/robert-nozick/anarchy-state-and-utopia/9780465051007/
-    note: "Kapitola 5, s. 90–95 původního vydání, o nevyžádaném prospěchu. Odkaz vede k pozdějšímu vydání."
+    note: Kapitola 5, s. 90–95 původního vydání, o nevyžádaném prospěchu. Odkaz vede k pozdějšímu vydání.
+  - author: George Klosko
+    title: Fairness Obligations and Non-acceptance of Benefits
+    year: "2014"
+    url: https://uva.theopenscholar.com/files/george-klosko/files/documents/fairness-obligations-and-non-acceptance-of-benefits.pdf
+    note: Political Studies 62(1), s. 159–171. Na s. 160 jsou podmínky férové spolupráce, na s. 169–170 alternativy a výhrady svědomí.
+notes:
+  - taxation
+  - free-rider
+  - public-goods
+challenges:
+  question-taxation: Výši příjmů ovlivňují i instituce, které je chrání.
+  question-public-goods: Bez povinného příspěvku nemusí služba vůbec vzniknout.
+  question-free-rider: Pokud zaplatí dost ostatních, vyplatí se mi nepřispět.
+  challenge-ph-enforcement: Spravedlivý podíl nemá smysl, když ho nelze vybrat.
 ---
 
-Devět domácností tráví víkendy tím, že brání splaškům proniknout do společné studny. Desátá má díky nim pitnou vodu. Přispět by pro ni bylo snadné. Odmítá jen proto, že ji ostatní z ochrany nemohou vyloučit. Námitka zní, že tím zneužívá ochoty sousedů.
+Argument založený na férové spolupráci vychází ze vztahu mezi přispěvateli. Jestliže druzí nesou náklady na uspořádání, které chrání i mě, mohu odmítnutím vlastního podílu zneužívat jejich ochotu spolupracovat. Křivda by spočívala v tom, že získám nespravedlivou výhodu na úkor ostatních účastníků. Zda jsem slíbil zaplatit, je samostatná otázka. [1]
 
-## Proč je koncert zdarma jiný případ?
+## Výhody, které nelze odmítnout
 
-V Nozickově příkladu sousedé zřídí místní rozhlas pro zábavu a každému přidělí jeden den obsluhy. To, že se vám některé pořady líbí, je slabý důvod k tomu, abyste sousedům dlužili den práce. Jinak by si každý mohl vytvářet nároky poskytováním nevyžádaných služeb. [2]
+Nozick namítá, že by poskytovatelé mohli z lidí udělat své dlužníky tím, že jim bez objednávky dodají užitečnou službu a určí cenu. Klosko omezuje argument na statky, které stojí za požadovaný příspěvek, jsou nepostradatelné pro uspokojivý život a jejichž výhody a náklady se rozdělují spravedlivě. Služba může splnit první podmínku a v ostatních neobstát. I nezbytnou ochranu lze financovat za podmínek zvýhodňujících ty, kterým poskytuje největší bezpečí. [2, 3]
 
-Zastánce férové spolupráce může pravidlo omezit na přiměřeně spravedlivá uspořádání, která zajišťují nezbytnou ochranu za únosnou cenu. Pitná voda je životně důležitá. Ochranu před znečištěním někdy ani nelze odmítnout. Požadavek na výslovný souhlas každého příjemce by mohl odměňovat právě postup, který spolupráci ohrožuje. [1]
+## Existuje věrohodná alternativa?
 
-## Jaký účet?
+Klosko se ptá, zda ti, kdo výhodu odmítají, dokážou vysvětlit, jak by se bez ní skutečně obešli. Navrhovatel alternativy musí řešit dostupnost služby během přechodu i náklady na ochranu těch, kteří nemohou přispět. Zvláštní posouzení si může zasloužit výhrada svědomí. [3]
 
-Desátá rodina nabízí stejný počet hodin práce při opravě studny. Devět ostatních trvá na penězích pro drahou firmu jednoho z příbuzných. Povinnost přispět může obstát, i když se nepodaří obhájit právě tohoto výběrčího, tuto cenu nebo tuto formu platby.
-
-## Nejtěžší případ
-
-Vraťme se ke stejným a dostupným příspěvkům. Desátá rodina odmítá každou férovou alternativu. Kdo donucení vždy odmítá, musí vysvětlit, proč mají ostatní její podíl dál nést, nebo riskovat závadnou vodu. Kdo naopak příspěvek vymáhá, musí ještě zdůvodnit vznik vymahatelného dluhu a přiměřenost postihu.
+Stejně důkladné prověření si zaslouží poskytovatel. Z potřebnosti služby ještě neplyne nezbytnost dnešní ceny, dodavatele ani způsobu vymáhání. Povinnost přispět by bylo možné splnit i jiným uspořádáním, které poskytne srovnatelnou ochranu bez přenesení nákladů na ostatní.

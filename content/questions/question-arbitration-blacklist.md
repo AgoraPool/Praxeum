@@ -19,16 +19,16 @@ readings:
   - restitution
 ---
 
-Losing a case and refusing to honor the award are different events. A trade association can make the second costly by alerting other traders. The same network can spread a mistake.
+Losing an arbitration and refusing to comply with the resulting award are different events. A trade association might notify members of a default. Whether that becomes effective exclusion depends on how much of the market relies on its reports.
 
 ## Objection
 
-I paid the award on Friday. On Monday a rival circulated last week’s list of defaulters. Three exchanges turned me away before anyone checked the date. How does my freedom to leave the association help?
+A trader whose livelihood depends on access to the network may accept an unfair settlement. The threat can be enough even when a formal appeal exists, because the loss of customers while waiting for review may be irreversible.
 
 ## Reply
 
-Require a dated notice, a chance to challenge it and a correction sent to everyone who received the original. A registry that guarantees compensation for a false listing has a reason to check before publication. Test how quickly [[nonmembers|a trader outside the association]] can get a correction.
+A registry can distinguish a disputed award from a confirmed default, give the trader access to the evidence and suspend publication during independent review. An effective correction must reach everyone who received the initial report. These safeguards require a way to challenge the conduct of the [[protection-cartel|network itself]].
 
 ## Limit
 
-Those safeguards are proposals. In the cotton trade, several associations could act on the same default. An independent appeal means little if buyers keep using stale lists.
+Withholding information also exposes prospective partners to repeat defaults. The appropriate timing depends on the reliability of the decision, the urgency of the risk and the availability of less damaging precautions.

@@ -1,47 +1,41 @@
 ---
-title: If private arbitration works, why keep a public court?
+title: "Could private arbitration work without public courts?"
 topic: Law
+level: Advanced
 kind: Critique
-level: Academic
-summary: "A court can matter without hearing a single case. How would we test its contribution?"
-tags: [Arbitration, Enforcement, Champagne fairs, Counterfactual, Law merchant]
+summary: "Disputes may settle privately because the parties know what will happen if one of them refuses. Historical and experimental evidence help separate these mechanisms."
+tags: [Arbitration, Merchant law, Champagne fairs, Institutional comparison]
 notes: [historical-comparison, informal-settlement, transition]
 challenges:
-  question-historical-comparison: "Has a whole society ever sustained law without a central enforcer?"
-  question-informal-settlement: "Even peaceful settlement can conceal intimidation."
-  question-transition: "Removing the public fallback could destroy the conditions for reform."
-  challenge-pr-selection: "Private courts may handle only the easiest cases."
+  challenge-pr-selection: "Arbitrators may hear only the disputes most likely to settle."
+  challenge-final-trust: "Improving public courts might reduce demand for local alternatives."
+  question-historical-comparison: "Has a society sustained law without a central enforcer?"
+  question-informal-settlement: "Some settlements may reflect intimidation."
+  question-transition: "Withdrawing the public guarantee might destroy the conditions for reform."
 related: [merchant-law, courts, state-origins]
 sources:
-  - author: Jeremy Edwards and Sheilagh Ogilvie
+  - author: "Jeremy Edwards & Sheilagh Ogilvie"
     title: "What lessons for economic development can we draw from the Champagne fairs?"
     year: "2012"
-    url: https://sheilaghogilvie.com/wp-content/uploads/publications/Edwards-Ogilvie-2012-Champagne-Fairs.pdf
-    note: "Explorations in Economic History 49, pp. 133–134 on wardens and public enforcement, p. 139 on confiscation. The same public powers could facilitate or obstruct trade."
-  - author: Paul R. Milgrom, Douglass C. North and Barry R. Weingast
-    title: "The Role of Institutions in the Revival of Trade: The Law Merchant, Private Judges, and the Champagne Fairs"
-    year: "1990"
-    url: https://ideas.repec.org/a/bla/ecopol/v2y1990i1p1-23.html
-    note: "Economics & Politics 2, pp. 1–23. The model describes incentives to inquire about past conduct and honor judgments."
-  - author: Elinor Ostrom
-    title: "Beyond Markets and States: Polycentric Governance of Complex Economic Systems"
-    year: "2010"
-    url: https://www.aeaweb.org/articles?id=10.1257/aer.100.3.641
-    note: "American Economic Review 100, pp. 641–672. Compare the institutional arrangements in the discussion of metropolitan services and common resources."
+    url: "https://sheilaghogilvie.com/wp-content/uploads/publications/Edwards-Ogilvie-2012-Champagne-Fairs.pdf"
+    note: "Explorations in Economic History 49, 131–148, especially section 4, pp. 141–144. Appointment of wardens, appeals and competing jurisdictions."
+  - author: "Alexandra C. Hartman, Robert A. Blair & Christopher Blattman"
+    title: "Engineering Informal Institutions: Long-Run Impacts of Alternative Dispute Resolution on Violence and Property Rights in Liberia"
+    year: "2021"
+    url: "https://chrisblattman.com/documents/research/2020.ADR_JP.pdf"
+    note: "Journal of Politics 83, doi 10.1086/709431. Randomization and estimation section and Table 1, all residents, one and three years after training."
 ---
 
-Every supplier in the village pays its arbitration awards. Nobody has sued in a public court for ten years. Would payment continue if the court closed tomorrow?
+When a losing party honours an award voluntarily, several explanations fit the observation. It may value future business, risk losing a deposit or expect a public court to seize assets if it refuses. The last possibility creates a problem for anyone trying to infer the effects of abolishing public enforcement from the small number of cases in which it is used.
 
-## Two explanations fit the record
+## What the Champagne fairs tell us
 
-Suppose refusing to pay saves a supplier 100. In the first village, exclusion from future contracts costs 130. In the second it costs 20, but the credible threat of public enforcement adds an expected cost of 110. Suppose the costs add and the suppliers care only about expected money. Both pay. Remove the public remedy and only the second supplier changes course. These numbers illustrate a missing comparison.
+A merchant who expects to trade repeatedly can lose more from exclusion than from paying a debt. Even merchants who meet only once may care about a common record of default. The mechanism requires reliable identification, a way to challenge false reports and a reason for other traders to turn down profitable dealings with a defaulter.
 
-## What history can tell us
+The medieval Champagne fairs are often invoked as an example. Edwards and Ogilvie traced the authority of the fair wardens to the counts of Champagne and later the French crown. In 1287 merchants from Châlons-sur-Marne appealed to the Parlement of Paris against an order to seize cloth. The opportunity to use several tribunals coexisted with a publicly enforceable procedure. The record rules out a purely private description of this case, while leaving open how much enforcement reputation alone could have achieved. [1]
 
-A model of merchant law explains how information about unpaid judgments can make future trade valuable enough to discipline a debtor. [2] At the medieval Champagne fairs, Edwards and Ogilvie document powers exercised by public officials. They also document confiscations that damaged commerce. [1] The model identifies a possible mechanism. The historical record makes it difficult to credit reputation alone or assume that public power always helps.
+## What would a better comparison measure?
 
-## A test that could change the answer
+The relevant cases include people who would be unable to bring a claim under one of the arrangements. Starting with an entire population at risk allows researchers to count unresolved disputes as well as cases that reach a tribunal. In Liberia, researchers randomly assigned communities to receive training in negotiation and mediation and surveyed residents. A year later the estimated share with an unresolved land dispute was 2 percentage points lower than the comparison group’s 7%. The result was sensitive to adjustment for testing several outcomes. At three years the estimated difference was close to zero. [2]
 
-Look for similar awards on opposite sides of a change in legal enforceability. Check whether payment trends were similar beforehand and whether the rule also changed who chose arbitration. Count those who lost access, delayed payments and uncompensated losses. Compare repeat suppliers with firms about to dissolve, for whom future trade is worth little.
-
-If compliance falls only for departing firms, a requirement to post security might address that gap. If public courts are also needed to keep the security fund honest, the proposal has moved the problem. A mixed system remains a serious alternative until the substitute can handle both tasks. [3]
+That experiment varied access to training while the surrounding legal order remained in place. To test dependence on public enforcement more directly, one could study a change in which kinds of awards public courts will enforce. A credible comparison would follow similar unaffected claims, check earlier trends and include changes in contracting, deposits and entry into arbitration. Looking only at the parties who still agree to arbitrate after the change could conceal the most important effect.

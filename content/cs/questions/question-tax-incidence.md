@@ -1,8 +1,8 @@
 ---
 title: Může se daň ze zisku promítnout do nižších mezd?
-prompt: Daň z příjmů firem platí jen jejich akcionáři.
+prompt: "Dopadá daň z příjmů firem výhradně na jejich akcionáře?"
 next:
-  voter-incentives: Vědí voliči, kdo nese břemeno?
+  voter-incentives: "Vědí voliči, kdo ve skutečnosti nese daňové břemeno?"
   profits: Odkud pocházejí zisky?
 ---
 

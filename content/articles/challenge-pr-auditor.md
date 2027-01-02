@@ -1,30 +1,32 @@
 ---
-title: "Can a factory buy a clean inspection report?"
+title: "Can we trust an auditor chosen by the polluter?"
 topic: Economics
 level: Intermediate
 kind: Critique
-summary: "The client paying the auditor wants to pass. Who wants the truth?"
+summary: "A firm can reward lenient reporting simply by hiring the same auditor again."
 tags: ["Auditing", "Conflict of interest", "India", "Regulation"]
-notes: [public-audits, rich-clients, service-quality]
+notes: ["public-audits", "rich-clients", "service-quality"]
 challenges:
-  question-rich-clients: "A large client can influence decisions without paying bribes."
-  question-public-audits: "Public inspectors face pressure from their own superiors."
-  question-service-quality: "A factory may fix what the test measures and ignore the rest."
-related: [service-contracts, equal-justice]
+  question-rich-clients: "A large client can still influence an independent decision maker."
+  question-public-audits: "An agency supervising inspectors may itself avoid scrutiny."
+  question-service-quality: "A firm can comply with the test by cutting quality elsewhere."
+related: ["service-contracts", "equal-justice"]
 sources:
   - author: "Esther Duflo, Michael Greenstone, Rohini Pande and Nicholas Ryan"
     title: "Truth-telling by Third-party Auditors and the Response of Polluting Firms: Experimental Evidence from India"
     year: "2013"
-    url: https://ideas.repec.org/a/oup/qjecon/v128y2013i4p1499-1545.html
-    note: "Quarterly Journal of Economics 128(4), pp. 1499–1545. Abstract, two-year experiment with environmental audits in Gujarat."
+    url: "https://economics.mit.edu/research/publications/truth-telling-third-party-auditors-and-response-polluting-firms-experimental"
+    note: "Quarterly Journal of Economics 128 (2013), pp. 1499–1545. MIT manuscript of 21 September 2012, Tables 3, 5 and 6."
 ---
 
-A certificate can be profitable even when the water is unsafe. The factory can choose a lenient auditor and the auditor can keep a paying client. Downstream families may discover the deception years later.
+An auditor who depends on repeat business has a reason to interpret ambiguous readings in the client’s favour. Professional reputation can offset that incentive when errors are likely to come to light and other clients value accuracy. If customers mainly want a certificate, even an excellent reputation among them may reveal little about accuracy.
 
-## A test of conflicting incentives
+## What changed in Gujarat?
 
-In Gujarat, India, researchers found that auditors often reported pollution just below legal limits when actual emissions were higher. A two-year experiment changed the incentives for independent audits. Reports became more accurate, fewer plants falsely passed and participating plants reduced emissions. [1]
+Researchers in India randomly assigned industrial plants to a different audit system. Auditors were assigned to firms, paid from a common fund and subject to independent checks. A later stage added payments for accuracy. In the comparison group an audit reading was 28.8 percentage points more likely to indicate compliance than an independent reading. The reforms narrowed the gap by 23.4 points in the authors’ pooled analysis. [1]
 
-## Who would enforce the consequences?
+The comparison measures differences in reporting across samples. Separate readings may vary for legitimate reasons, and the combined estimate cannot tell us how much to attribute to changing who paid the bill.
 
-A water association could draw inspectors by lot from a common fund and commission surprise repeat tests. An insurer expecting to pay for contamination has a reason to check results. If victims face a high burden of proof, the insurer may expect to pay very little. The Indian experiment operated under regulation. To claim that insurance could replace it, show what follows a failed test when the authority to fine a polluter is gone.
+## How to supervise the inspectors
+
+Random reinspection can make misleading reports costly. The people affected by pollution also need access to the results and a way to contest the sampling procedure. A public regulator and a private certification body can both adopt these practices. Their credibility depends on who controls the data and what happens after an adverse finding.

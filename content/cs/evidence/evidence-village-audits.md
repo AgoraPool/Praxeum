@@ -1,10 +1,10 @@
 ---
-title: "Monitorování korupce: Důkazy z terénního experimentu v Indonésii"
-locator: Časopis politické ekonomie 115(2), 200–249. Abstraktní, vesnický silniční experiment.
+title: "Jak účinné byly kontroly výdajů na stavbu silnic v Indonésii?"
+locator: "Journal of Political Economy 115 (2007), tab. 4–5 a rozbor citlivosti výsledků."
 ---
 
-Na více než 600 projektech zvýšení pravděpodobnosti vládního auditu ze 4% na 100% snížilo chybějící výdaje o osm procentních bodů. Monitorování komunity mělo malý průměrný účinek.
+V randomizované studii více než 600 indonéských silničních projektů se po ohlášení kontroly podle odhadu zmenšil rozdíl mezi vykázanými výdaji na silnici a nezávislým technickým odhadem o 8,5 procentního bodu. Po zohlednění skupin použitých při náhodném výběru činil odhad 4,8 bodu.
 
 ## Omezení
 
-Výsledkem je mezera mezi vykázanými náklady a odhady inženýrů. Nižší mezera nezakládá obecný sociální zisk ani neidentifikuje každý nesoulad jako krádež.
+Velikost i přesnost odhadu závisejí na zvoleném modelu. K rozdílu mezi vykázanými náklady a nezávislým odhadem mohou přispívat i chyby měření.

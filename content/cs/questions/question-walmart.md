@@ -2,8 +2,8 @@
 title: Když dokáže plánovat Walmart, proč ne celá společnost?
 next:
   monopoly: Co když mi nakonec stejně zbude jediný soukromý dodavatel?
-  calculation: Můžu se podívat, co se změní bez nabídky externího dopravce?
-  shadow-prices: Proč nemohu čas nákladního auta ocenit podle plánu jízd?
+  calculation: "Co se při rozhodování změní, když chybí cenová nabídka externího dopravce?"
+  shadow-prices: "Proč by k ocenění hodiny provozu nákladního auta nestačil plán jízd?"
   tariffs: Kdo zaplatí dovozní clo?
 ---
 

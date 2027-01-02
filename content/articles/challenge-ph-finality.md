@@ -1,40 +1,50 @@
 ---
-title: "Who can make a boundary binding on strangers?"
+title: Must everyone answer to a public court?
 topic: Philosophy
 level: Intermediate
 kind: Critique
-summary: "Kant’s objection to letting either side decide what everyone else must respect."
-tags: [Kant, Public right, Property, Jurisdiction, Enforcement]
-notes: [ownership, courts, nonmembers, protection-cartel]
-challenges:
-  question-nonmembers: "An outsider has no protection if every tribunal requires a subscription."
-  question-rich-clients: "Repeat customers can shape even a neutral-looking tribunal."
-  question-protection-cartel: "A network that excludes rival courts has become a state."
-  question-ownership: "A prior use can establish a boundary without a government."
-related: [ancap, courts, equal-justice]
+summary: Kant’s objection to private enforcement concerns the authority to define rights before a particular dispute arises.
+tags:
+  - Kant
+  - Public right
+  - Property
+  - Jurisdiction
+  - Enforcement
+related:
+  - ancap
+  - courts
+  - equal-justice
 sources:
-  - author: "Frederick Rauscher"
-    title: "Kant’s Social and Political Philosophy"
-    year: "Spring 2025 edition"
+  - author: Frederick Rauscher
+    title: Kant’s Social and Political Philosophy
+    year: Spring 2025 edition
     url: https://plato.stanford.edu/archives/spr2025/entries/kant-social-political/
-    note: "Stanford Encyclopedia of Philosophy, §§2, 3 and 5 on equal external freedom, the social contract and the provisional character of property outside a civil condition."
-  - author: "Bas van der Vossen and Billy Christmas"
-    title: "Libertarianism"
-    year: "Spring 2025 edition"
+    note: Stanford Encyclopedia of Philosophy, §§2, 3 and 5 on equal external freedom, the social contract and the provisional character of property outside a civil condition.
+  - author: Bas van der Vossen and Billy Christmas
+    title: Libertarianism
+    year: Spring 2025 edition
     url: https://plato.stanford.edu/archives/spr2025/entries/libertarianism/
-    note: "Stanford Encyclopedia of Philosophy, §§1, 2 and 5 discuss self-ownership, acquisition and arguments over the state."
+    note: Stanford Encyclopedia of Philosophy, §§1, 2 and 5 discuss self-ownership, acquisition and arguments over the state.
+notes:
+  - ownership
+  - courts
+  - nonmembers
+  - protection-cartel
+challenges:
+  question-nonmembers: What if every tribunal requires a subscription?
+  question-rich-clients: Repeat customers can influence even an apparently neutral tribunal.
+  question-protection-cartel: A network that excludes rival courts has become a state.
+  question-ownership: Prior use can establish a boundary without a government.
 ---
 
-Eva marks a boundary around a spring. If the boundary binds, every stranger must now keep out. One person’s act has changed the duties of people who never met her. Why should her judgment of the boundary have priority over theirs?
+Declaring land private imposes duties on people who may never have dealt with its owner. On a Kantian account, equal freedom rules out one party unilaterally determining the terms on which everyone else may act. Even a plausible claim to property remains provisional until it can be secured by a public order able to speak for everyone subject to it. [1]
 
-## The public right objection
+## What arbitration can settle
 
-Kant’s challenge runs deeper than the risk of a fight. Even a perfectly peaceful owner could be imposing a unilateral decision. For Kant, an acquisition outside a common civil order is provisional. A public system capable of determining everyone’s rights on common terms supplies something a private declaration lacks. This argument can survive even if a private judge costs less. [1]
+Two parties can submit a dispute to an arbitrator and accept a final award. Their agreement explains why they should accept that result. A third party disputing the underlying boundary has made no such commitment. An agreement between the owner and an enforcement agency cannot, by itself, explain why the outsider should accept their definition of the right.
 
-## Can rival courts apply common law?
+## Could several courts exercise public authority?
 
-Consider a public register of claims, a right for any affected party to dispute a registration and a tribunal chosen by lot from independent courts. A final judgment in a particular case need not give the winning court exclusive authority in every future case. That distinction gives the anarchist a possible reply. [2]
+A libertarian can argue that competing courts could apply common rules of evidence, recognize appeals and share a procedure for conflicts of jurisdiction. Finality in a particular case is compatible with several courts hearing different cases. [2]
 
-## Invite the person who never signed
-
-A traveler rejects both the register and the lottery. If the courts force the traveler to comply, what gives them that power? If they allow a veto, how can any boundary protect a crop? The proposal still needs a reason why its rules bind strangers on equal terms. A state faces the parallel question when it treats its own registry as decisive after taking land from an excluded minority. Ask who may contest the rules themselves, on what terms and with what remedy.
+The harder question is how the common rules become binding on outsiders. A system that gives everyone standing, a voice in revising the rules and effective remedies against providers may meet important public requirements. If it can also compel every outsider to accept those rules, it must defend the scope of its authority on much the same grounds as a state.

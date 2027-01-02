@@ -1,35 +1,33 @@
 ---
-title: "Co když se hlídky dohodnou, že si nebudou konkurovat?"
+title: "Mohou si konkurenční bezpečnostní služby rozdělit území?"
 topic: Law
 level: Intermediate
 kind: Critique
-summary: "Vesničané mohou změnit dodavatele, jen když se někdo odváží zakázku převzít."
+summary: "Dohody, díky nimž bezpečnostní služby řeší vzájemné spory, jim mohou pomoci také vyloučit konkurenci."
 tags: ["Kartely", "Vstup na trh", "Ozbrojená moc", "Vymáhání"]
-notes: [cartels, protection-cartel, warlords]
+notes: ["cartels", "protection-cartel", "warlords"]
 challenges:
-  challenge-pr-scale: "Malé nezávislé hlídky mohou být příliš slabé na to, aby někoho ochránily."
-  question-cartels: "Jedna firma by mohla vydělat víc tajným porušením dohody."
-  question-protection-cartel: "Ze společného odvolacího systému se může stát monopol na vydávání povolení."
-  question-warlords: "Nejsilnější firma se může mostu zmocnit a vybírat výpalné."
-related: [warlords, market-power, courts]
+  question-cartels: "Člen kartelu by mohl vydělat víc, kdyby nabídl nižší cenu než ostatní."
+  question-protection-cartel: "Společná soustava vymáhání práva už sama představuje stát."
+  question-warlords: "I bez kartelu může jedna služba ovládnout konkurenty silou."
+  challenge-pr-emergency: "Dočasné spojenectví si může ponechat velení i po skončení krize."
+related: ["warlords", "market-power", "courts"]
 sources:
-  - author: "Margaret C. Levenstein and Valerie Y. Suslow"
-    title: "What Determines Cartel Success?"
-    year: "2006"
-    url: https://www.aeaweb.org/articles?id=10.1257/002205106776162681
-    note: "Journal of Economic Literature 44(1), s. 43–95. Abstrakt o trvání kartelů, vstupu na trh a přizpůsobení změnám hospodářských podmínek."
+  - author: "Christopher Blattman, Gustavo Duncan, Benjamin Lessing and Santiago Tobón"
+    title: "Gang Rule: Understanding and Countering Criminal Governance"
+    year: "2025"
+    url: "https://osf.io/5nyqs/download"
+    note: "Review of Economic Studies 92 (2025), s. 1497–1531. Autorská verze z 30. července 2024, s. 10–12 a oddíl 6.1, tab. 3."
 ---
 
-Tři hlídky si slíbí, že si nebudou zasahovat do svých území. Každá může vybírat víc než při otevřené soutěži. Tajná sleva by sice mohla přilákat velkého zákazníka, ale jak tajně pošlete přes most strážného v uniformě?
+Ozbrojené střety jsou nákladné, a tak mají služby důvod vzájemně uznávat svá rozhodnutí. Dohoda může zlevnit řešení sporů a ponechat zákazníkům volný výběr. Jiná situace nastává, pokud členové dokážou společně odepřít konkurentům přístup k důkazům, rozhodčímu řízení nebo bezpečnému vstupu do čtvrti.
 
-## Proč nečekat rychlý rozpad
+## Proč nižší cena nemusí stačit
 
-Levensteinová a Suslowová zjistily, že se některé kartely rozpadly do roka, zatímco jiné vydržely desítky let. K velkým potížím patřil vstup nových firem a změny hospodářských podmínek. Přehled se týkal pozorovaných kartelů. Nelze z něj vyčíst, jak dlouho vydrží ozbrojený kartel. [1]
+Běžný kartel ohrožuje možnost, že členové potají nabídnou zákazníkům nižší cenu. Při hlídkování na vymezeném území se porušení dohody skrývá obtížně. Nová služba potřebuje dost zákazníků na pokrytí provozu. Obyvatelé ale mohou váhat se změnou, dokud nevědí, zda je dokáže ochránit před odvetou. Dosavadní služba si tak může udržet kontrolu, i když by většina lidí dala přednost jiné.
 
-## Komu se vyplatí hájit vstup na trh?
+## Co nám říká příklad zločineckých skupin?
 
-Pojišťovna působící v mnoha obcích může zaplatit příchod cizí hlídky a rozložit počáteční náklady mezi klienty. Roky by pak mohla těžit z nižších škod a poplatků. Jestliže ale místní hlídka může příchozím zabavit vybavení nebo potrestat jejich klienty, i levnější dodavatel se může stáhnout.
+Místní gangy v Medellínu si zachovávaly značnou samostatnost, zatímco větší organizace pomáhaly řešit konflikty a koordinovat ceny na nelegálních trzích. Každý mohl sledovat vlastní zisk a současně využívat společného vymáhání dohod. Případ ukazuje jeden způsob spolupráce ozbrojených skupin. Příjmy z drog a nemožnost obrátit se u nezákonných obchodů na soud však omezují srovnatelnost s legálními firmami. [1]
 
-## Veřejná alternativa
-
-Soud odjinud, který má dost sil k vynucení rozsudku, by mohl most otevřít. To je vážný argument pro vyšší autoritu. I její představitelé se ale mohou nechat zaplatit za to, že místní hlídky zbaví konkurence. Rozhodující je, ve kterém uspořádání se příchozí skutečně domůže ochrany před spolčenými hlídkami.
+Pojišťovny a nezávislé soudy by mohly vylučování konkurence prodražit tím, že odmítnou uznat vynucené dohody. Účinnost takové pojistky závisí na jejich nezávislosti na alianci a na schopnosti prosadit vlastní rozhodnutí.

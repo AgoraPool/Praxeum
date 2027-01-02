@@ -2,8 +2,8 @@
 title: Kdo zaplatí dovozní clo?
 prompt: Proč otevírat náš trh, když si druhá země nechává svůj uzavřený?
 next:
-  infant-industries: Mohla by nám dočasná ochrana pomoci naučit se soutěžit?
-  trade-shock: Co když levný dovoz uzavře největšího zaměstnavatele mého města?
+  infant-industries: "Pomohla by dočasná ochrana domácím výrobcům získat zkušenosti a obstát v konkurenci?"
+  trade-shock: "Co když kvůli levnému dovozu zanikne největší zaměstnavatel v našem městě?"
 ---
 
 Pokud zahraniční textilky nesníží ceny, místní krejčí kvůli dovoznímu clu zaplatí za látku víc. Odvetná opatření mohou zdražit materiál právě těm vývozcům, kterým chce vláda pomoci, a tím jim uškodit.

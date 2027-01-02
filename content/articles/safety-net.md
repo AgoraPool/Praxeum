@@ -4,7 +4,7 @@ title: "Who looks after people who cannot pay?"
 topic: Economics
 level: Intermediate
 kind: Critique
-summary: "A neighborhood relief fund faces a factory closure. A health plan loses its healthiest members. Who takes the remaining risk?"
+summary: "A useful comparison of public and voluntary support includes people left without assistance and the time they wait for help."
 tags: [Poverty, Welfare, Charity, Health care, Insurance, Adverse selection, Mutual aid, Urza, Rothbard]
 related: [public-goods, assurance-contracts, taxation, consent]
 notes: [charity, insurance, inequality, free-rider]
@@ -27,8 +27,8 @@ sources:
   - author: Jonathan Gruber and Daniel M. Hungerman
     title: Faith-based charity and crowd-out during the Great Depression
     year: 2007
-    url: https://ideas.repec.org/a/eee/pubeco/v91y2007i5-6p1043-1069.html
-    note: "Journal of Public Economics 91(5–6), pp. 1043–1069, abstract. Compare the denominators of the authors’ two spending estimates."
+    url: "https://dl.dropboxusercontent.com/s/v6ae2q7qdtbj0am/Faith-Based%20Crowdout.pdf"
+    note: "Journal of Public Economics 91 (2007), Tables 4–6 and conclusions, p. 1064."
   - author: Liran Einav and Amy Finkelstein
     title: "Selection in Insurance Markets: Theory and Empirics in Pictures"
     year: 2011
@@ -37,8 +37,8 @@ sources:
   - author: Katherine Baicker and colleagues
     title: "The Oregon Experiment — Effects of Medicaid on Clinical Outcomes"
     year: 2013
-    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC3701298/
-    note: "New England Journal of Medicine 368, pp. 1713–1722. Study design, statistical analysis, Table 2 on clinical outcomes and Table 4 on financial hardship."
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC3701298/"
+    note: "New England Journal of Medicine 368 (2013), Tables 2 and 4, instrumental variables estimates."
   - author: "Marianne Bertrand, Matilde Bombardini, Raymond Fisman and Francesco Trebbi"
     title: "Tax-Exempt Lobbying: Corporate Philanthropy as a Tool for Political Influence"
     year: "2020"
@@ -66,55 +66,55 @@ sources:
     note: "Accepted manuscript, pp. 4–5, The Practice of Solidarity, notes xviii–xx and xxvi–xxix."
 ---
 
-A voluntary relief fund can help a family that cannot pay. The hard case is a whole town losing work at once, including the donors. A credible proposal must say how many households receive help, how quickly, and who bears a shortfall. Scott Alexander’s online FAQ presses this question of scale. [1]
+A voluntary fund can help individual families. When an entire region loses jobs, the people financing the fund may need assistance themselves. Scott Alexander’s critique of replacing public support with charity asks how many households voluntary organizations could cover in such circumstances. [1]
 
-## A promise, a gift and a right
+## Who has a claim?
 
-A dues-paying member of a mutual society can have a contractual claim on its reserves. A stranger might receive an emergency gift at a donor’s discretion. A legal entitlement can give an eligible applicant a claim against a public program. Each arrangement has a different way of deciding who can insist on payment.
+Membership in a mutual society can confer a contractual right to benefits. A donor can help someone outside that society at their discretion. A public programme can give eligible applicants a legal claim even without prior contributions.
 
-Urza describes associations that tailored contributions and benefits to occupational risks. Rothbard argues that a compulsory transfer lacks the voluntary character of a gift. Grant him that definition. A critic who wants an enforceable minimum has a reason to value precisely what discretionary giving omits. Calling aid compulsory identifies a moral cost for a libertarian. It does not tell us how much aid will arrive after repeal. [2, 3]
+Urza describes associations that tailored contributions and benefits to occupational risks. Rothbard objects to treating a compulsory transfer as a gift. A critic concerned with access may value precisely the enforceable minimum that discretionary giving lacks. The moral objection to compulsory payment leaves the amount of assistance available after repeal uncertain. [2, 3]
 
-## A town loses its main employer
+## When a local employer closes
 
-Before the closure, a fund knows which families need rent this Friday and which landlord will accept a payment plan. Local control can make assistance fast and specific. It can also make help depend on social standing. The same shock that raises claims may wipe out member dues. A federation across towns can diversify that risk if their employment shocks differ. It needs reserves, commitments that survive bad years and a rule for households that never joined.
+Local knowledge helps a fund respond quickly but can leave applicants dependent on their social standing. Groups across regions can share risks if job losses occur at different times. Their agreement needs reserves and rules for households that never joined.
 
-Suppose public assistance falls by $100. If private gifts rise by $35 after accounting for donations displaced elsewhere, the cash budget falls by $65. If each private dollar delivers more service, a smaller budget might still deliver as many meals. Measure actual meals, missed households and delay. The price of reaching a remote household could exceed the average by a wide margin.
+A comparison of budgets should count donations diverted from other causes. Compare the food and housing actually secured, how quickly households receive help and how many receive none.
 
-## One study, two denominators
+## Two ways of measuring displacement
 
-Gruber and Hungerman matched spending by six large US Christian denominations with local New Deal spending. They used variation linked to political influence and institutional constraints on relief. For a causal reading, the factors that shift public relief must affect church charity through that relief, after the controls. Political influence that independently directs other help to the same towns could undermine that inference. [4]
+Gruber and Hungerman examined charitable spending by six US religious denominations as New Deal relief expanded. They used variation linked to congressional influence and state debt limits. Their estimates rely on those factors having no independent effect on charitable spending after other differences are taken into account. [4]
 
-The estimated fall was large relative to church spending, around 30 percent. The displaced spending was small relative to New Deal expenditure, around 3 percent. Both statements can hold because the public program was much larger. That is evidence for displacement in this setting. Extrapolating dollar-for-dollar replacement would require a very different magnitude, a response to withdrawal symmetric with the response to expansion, and evidence about other providers. A charity rebuilt over decades could also behave differently from one facing a sudden cut. [4]
+Estimated displacement represented about 30% of church benevolent spending and 3% of New Deal expenditure. These figures express the same change relative to different budgets. The historical response to a public expansion cannot establish how quickly charities could replace support withdrawn today. [4]
 
 ## When healthy members leave
 
-Take an annual plan with 100 people expecting $900 in claims each. Another 100 expect $100 each. At a uniform $600 premium, revenue is $120,000 and expected claims are $100,000. Now let lower-risk members decide whether to renew. Each one contributes $500 toward the $30,000 shortfall on the higher-risk group. At least 60 must stay for expected claims to be covered before overhead. The arithmetic implies no prediction about how many will stay.
+If people expecting lower bills leave a common insurance pool, average costs rise. Whether enough members remain depends partly on how much they value protection against future illness.
 
-If buyers privately know their risks, a price rise can drive out comparatively cheap members, pushing up average cost again. In some markets the most cautious people both buy more insurance and take more precautions. Research finds both patterns. Look at costs of marginal enrollees, accounting for how coverage itself changes use. A simple correlation between coverage and medical bills mixes selection with that response. [5]
+Cautious people may also buy greater coverage and take more preventive measures. Comparing bills between policyholders can confuse these differences in risk with the effect of insurance on use of care. [5]
 
-Rothbard’s risk classification addresses a different case. When the insurer can identify the groups, charging each its expected cost can remove the cross-subsidy. A patient who already needs $900 of care and has $200 still has a financing problem. Guaranteed renewal bought before illness can protect an existing member against reclassification. A child born with a costly condition outside such a contract still needs someone to fund the difference. [3]
+Rothbard discusses charging according to expected risk. For a person whose expected bills exceed their income, that arrangement still leaves a funding gap. Guaranteed renewal can protect existing members against later increases in risk, but someone born with a costly condition may already need support when first eligible to enrol. [3]
 
-## What would count as a better answer?
+## What protection did Medicaid provide?
 
-Oregon assigned a chance to apply for Medicaid by lottery. The researchers used that variation to estimate the effect of gaining coverage for people whose coverage changed through the lottery. They estimated a 4.48 percentage point fall in the probability of out-of-pocket spending above 30 percent of household income. The 95 percent confidence interval for the reduction ran from 0.69 to 8.26 points. They also found fewer positive depression screens. Several physical indicators showed no statistically significant improvement over about two years. A short follow-up and imprecise estimates leave room for effects the study could miss. [6]
+Oregon used a lottery to offer low-income adults an opportunity to apply for Medicaid. Among those whose coverage depended on the lottery, researchers estimated a 4.48 percentage point fall in the probability of direct medical spending above 30% of household income. The 95% confidence interval for the reduction ran from 0.69 to 8.26 points. Fewer people screened positive for depression, while changes in average blood pressure remained uncertain after about two years. [6]
 
-That result sets a concrete financial protection benchmark. The experiment compared gaining Medicaid with the alternatives available to those applicants. It never randomized towns between rival constitutional systems. Compare a voluntary federation on the same definition of hardship, with the same population at risk, including nonmembers and people it turns away. Then report the resources, compulsion and exclusions each system requires. A preference for voluntary institutions is most informative when it can specify what happens to the last unfunded claim.
+Any voluntary alternative could be assessed using the same threshold for hardship and the same population at risk, including people refused membership. The Oregon experiment did not compare these arrangements directly.
 
-## When the donor owns the mill
+## When employers fund relief
 
-A mill owner covers half the town food fund’s budget. On Monday a strike begins. The director quietly postpones approving grocery vouchers for families on the picket line until the owner renews his pledge. On Friday the workers settle. On Saturday every voucher goes out. An audit of annual payments finds equal spending on equally needy families. A record of who could put dinner on the table on Thursday tells a different story.
+Dependence on one major donor can affect the timing of support. During a strike, late assistance may weaken workers’ bargaining position even if all applications are eventually approved.
 
-A socialist critic need assume no conspiracy. An administrator trying to keep the pantry open can anticipate a donor’s wishes without receiving an order. Workers who expect a delay may vote against a strike before any family applies. The owner gains a bargaining advantage even if he sincerely wants to relieve poverty. How plausible is the first step, that corporate giving responds to strategic interests?
+An administrator may anticipate an employer’s reaction without receiving explicit instructions. To assess this argument, evidence that companies give strategically would need to be supplemented by evidence about how recipients distribute funds.
 
-Marianne Bertrand and colleagues studied foundations associated with large US companies. Their working paper reports that grants rose in a district when its representative joined a congressional committee important to the company. The published article estimates that 6.3% of corporate giving may be politically motivated. A company could direct a grant toward a politically useful district and still let the recipient distribute every dollar impartially. The study cannot put a probability on our director’s decision. [7, 10]
+Marianne Bertrand and colleagues studied foundations associated with large US companies. Their working paper reports that grants rose in a district when its representative joined a congressional committee important to the company. The published article estimates that 6.3% of corporate giving may be politically motivated. A company could direct a grant toward a politically useful district and still let the recipient distribute every dollar impartially. [7, 10]
 
 ## A strike with allies elsewhere
 
-During the British miners’ strike of 1984–85, courts began seizing union funds. Diarmaid Kelliher traces how the Dulais mining community in South Wales built links with London activists. Lesbians and Gays Support the Miners collected around £20,000 through events, street collections and other efforts. The group estimated that it paid a quarter of the community’s bills during the dispute. That fraction is the organizers’ estimate. The history documents a real source of help beyond the local employer’s reach, while leaving the experience of less visible mining communities open. [8]
+During the British miners’ strike of 1984–85, courts began seizing union funds. Diarmaid Kelliher traces how the Dulais mining community in South Wales built links with London activists. Lesbians and Gays Support the Miners collected around £20,000 through events, street collections and other efforts. The group estimated that it paid a quarter of the community’s bills during the dispute. That fraction is the organizers’ estimate. The history documents a real source of help beyond the local employer’s reach, while leaving the experience of less visible mining communities open. [8, 11]
 
 A public entitlement can also take sides through its eligibility rules. In 1988 the US Supreme Court upheld a federal restriction on food stamps. A covered striker’s household could retain eligibility it already had, but a strike-related income loss could neither establish eligibility nor increase the allotment. The majority accepted avoiding favoritism in labor disputes as a legitimate aim. A union can reasonably ask why the same fall in income buys a different response when employees act together. [9]
 
-## Could an appeal feed a family by Thursday?
+## Can an appeal deliver help in time?
 
 A voluntary federation could accept irrevocable contributions before a dispute, keep names from donors and pay provisional relief during an appeal. Workers could run it themselves. That takes the Dulais example seriously as organized solidarity. A town too poor to build reserves still needs an outside commitment. A legal right backed by a broader tax base has a real advantage if it gets food to those households when a voluntary fund runs dry.
 

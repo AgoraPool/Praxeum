@@ -2,9 +2,9 @@
 title: Škodí pokles cen ekonomice?
 prompt: Proč bych se měl bát levnějších potravin?
 next:
-  gold-standard: Jak si země na zlatě vedly v depresi?
-  bank-runs: Mohl by pokles kolaterálu spustit bankovní run?
-  speculation: Co když obchodníci nakoupí levnou sklizeň a zadrží ji?
+  gold-standard: "Jak si za velké hospodářské krize vedly země, které se držely zlatého standardu?"
+  bank-runs: "Může pokles hodnoty zástav vyvolat hromadné výběry vkladů?"
+  speculation: "Co když obchodníci levně skoupí úrodu a odloží prodej?"
 ---
 
 Lepší úroda může snížit ceny a zároveň nasytit víc lidí. Podle Rothbarda je levnější zboží jedním ze způsobů, jak se přínosy produktivních investic dostávají ke kupujícím.

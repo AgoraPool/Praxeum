@@ -1,9 +1,9 @@
 ---
 title: Zvyšuje tisk peněz vždy ceny?
-prompt: Centrální banka zvětšila svou bilanci. Proč teď za potraviny neplatím dvojnásobek?
+prompt: "Proč by růst bilance centrální banky nemusel vést ke stejně rychlému růstu cen potravin?"
 next:
-  cantillon: Kdo získá výhodu, že bude utrácet jako první?
-  deflation: Budou klesající ceny lepší?
+  cantillon: "Komu prospěje, že může nové peníze utratit jako první?"
+  deflation: "Byl by pokles cen pro ekonomiku příznivější?"
   fractional-reserves: Mohou i běžné banky vytvářet peníze?
 ---
 

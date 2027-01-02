@@ -1,0 +1,201 @@
+reading,shortest_path,choices,incoming,sources_en,sources_cs,mentions_abstract_en,all_choices_seen_by_six_hops,alternative_found,targets
+premise-reasons,premise-reasons,5,0,2,2,,0,0,challenge-ph-skeptic challenge-ph-sacrifice question-natural-law question-argumentation challenge-ph-enforcement
+premise-standing,premise-standing,4,0,2,2,,0,0,challenge-ph-dependence question-animal-rights question-welfare-comparisons challenge-ph-loyalty
+premise-choice,premise-choice,5,0,2,2,,0,0,challenge-ph-rescue challenge-ph-workplace question-work-or-starve question-voluntary-slavery challenge-ph-appropriation
+premise-property,premise-property,5,0,2,2,,0,0,question-ownership question-commons challenge-ph-land challenge-ph-return challenge-ph-appropriation
+premise-force,premise-force,5,0,3,3,,0,0,challenge-ph-democracy question-consent challenge-ph-fairness question-free-rider challenge-ph-duty
+premise-authority,premise-authority,5,0,2,2,,0,0,challenge-ph-service challenge-ph-finality question-protection-cartel question-warlords challenge-ph-enforcement
+premise-scarcity,premise-scarcity,4,0,1,1,,0,0,challenge-th-idle question-opportunity-cost challenge-th-irrigation question-commons
+premise-value,premise-value,4,0,2,2,,0,0,challenge-th-need question-welfare-comparisons question-water challenge-th-labor
+premise-exchange,premise-exchange,5,0,2,2,,0,0,challenge-th-bargain challenge-th-reports question-monopoly question-externalities question-fraud
+premise-prices,premise-prices,6,0,2,2,,0,0,challenge-th-shadow challenge-th-funds question-computation question-walmart question-cybersyn question-externalities
+premise-liability,premise-liability,5,0,2,2,,0,0,challenge-th-cause challenge-th-remedy challenge-th-insolvency question-pollution question-restitution
+premise-law,premise-law,5,0,3,3,,0,0,challenge-th-enforcement challenge-th-selection challenge-th-jurisdiction question-protection-cartel question-arbitration-blacklist
+premise-comparison,premise-comparison,4,0,1,1,,0,0,challenge-pr-selection challenge-pr-extrapolation question-historical-comparison question-welfare-comparisons
+premise-provision,premise-provision,4,0,1,1,,0,0,question-free-rider question-funding-gap question-road-access challenge-pr-upkeep
+premise-access,premise-access,4,0,1,1,,0,0,challenge-pr-mandate challenge-pr-transfer challenge-pr-replacement question-child-rescue
+premise-spillovers,premise-spillovers,4,0,1,1,,0,0,challenge-pr-upstream challenge-pr-auditor question-commons question-resource-depletion
+premise-security,premise-security,4,0,1,1,,0,0,challenge-pr-cartel challenge-pr-scale question-crime-displacement question-nonmembers
+premise-transition,premise-transition,4,0,1,1,,0,0,challenge-pr-withdrawal question-privatization russian-privatization question-secession
+premise-conclusion,premise-conclusion,6,0,3,3,,0,0,challenge-final-right challenge-final-process challenge-final-reform challenge-final-access challenge-final-trust question-transition
+challenge-ph-skeptic,premise-reasons > challenge-ph-skeptic,3,1,2,2,,0,0,question-argumentation question-natural-law challenge-ph-sacrifice
+challenge-ph-sacrifice,premise-reasons > challenge-ph-sacrifice,3,2,2,2,,0,0,question-welfare-comparisons challenge-ph-rescue question-self-ownership
+question-natural-law,premise-reasons > question-natural-law,2,6,4,4,,1,1,question-animal-rights question-utility
+question-argumentation,premise-reasons > question-argumentation,5,3,1,1,,0,0,question-self-ownership question-ownership question-commons question-natural-law question-free-speech
+challenge-ph-enforcement,premise-reasons > challenge-ph-enforcement,3,4,3,3,,0,0,question-punishment question-public-audits question-rich-clients
+challenge-ph-dependence,premise-standing > challenge-ph-dependence,3,1,2,2,,0,0,question-neglect question-child-rescue question-nonmembers
+question-animal-rights,premise-standing > question-animal-rights,2,3,3,3,,3,3,question-natural-law question-child-rescue
+question-welfare-comparisons,premise-standing > question-welfare-comparisons,2,10,2,2,,5,5,question-inequality question-voter-incentives
+challenge-ph-loyalty,premise-standing > challenge-ph-loyalty,3,1,2,2,,0,0,question-neglect question-child-rescue question-nonmembers
+challenge-ph-rescue,premise-choice > challenge-ph-rescue,4,2,3,3,,0,0,question-child-rescue question-neglect question-conscription challenge-ph-enforcement
+challenge-ph-workplace,premise-choice > challenge-ph-workplace,5,1,3,3,,0,0,question-self-ownership question-workers question-unions question-monopsony challenge-ph-return
+question-work-or-starve,premise-choice > question-work-or-starve,5,5,4,4,,0,0,question-exclusion question-workers question-exploitation question-unemployment-insurance question-poverty
+question-voluntary-slavery,premise-choice > question-voluntary-slavery,3,5,3,3,,0,0,question-conscription question-punishment question-natural-law
+challenge-ph-appropriation,premise-choice > challenge-ph-appropriation,3,2,2,2,,0,0,question-ownership question-commons challenge-ph-land
+question-ownership,premise-property > question-ownership,5,16,3,3,,0,0,question-exclusion question-commons question-self-ownership question-inequality question-private-zoning
+question-commons,premise-property > question-commons,5,12,2,2,,0,0,question-externalities question-consent question-calculation question-water question-resource-depletion
+challenge-ph-land,premise-property > challenge-ph-land,3,2,2,2,,0,0,question-exclusion question-inequality question-taxation
+challenge-ph-return,premise-property > challenge-ph-return,4,2,3,3,,0,0,question-restitution question-ownership question-informal-settlement question-exclusion
+challenge-ph-democracy,premise-force > challenge-ph-democracy,4,1,4,4,,0,0,question-commons question-consent challenge-ph-fairness challenge-ph-duty
+question-consent,premise-force > question-consent,5,10,5,5,,0,0,question-taxation question-workers question-commons question-secession question-voter-incentives
+challenge-ph-fairness,premise-force > challenge-ph-fairness,4,3,3,3,,0,0,question-taxation question-public-goods question-free-rider challenge-ph-enforcement
+question-free-rider,premise-force > question-free-rider,3,8,2,2,,0,0,question-refund-bonus question-taxation question-road-access
+challenge-ph-duty,premise-force > challenge-ph-duty,3,2,3,3,,0,0,challenge-ph-fairness challenge-ph-service question-consent
+challenge-ph-service,premise-authority > challenge-ph-service,3,2,2,2,,0,0,question-pollution question-public-audits challenge-ph-finality
+challenge-ph-finality,premise-authority > challenge-ph-finality,4,3,2,2,,0,0,question-nonmembers question-rich-clients question-protection-cartel question-ownership
+question-protection-cartel,premise-authority > question-protection-cartel,3,13,4,4,,0,0,question-warlords question-rich-clients question-consent
+question-warlords,premise-authority > question-warlords,3,9,5,5,3,0,0,question-protection-cartel question-defense question-nonmembers
+challenge-th-idle,premise-scarcity > challenge-th-idle,3,1,2,2,,0,0,question-stimulus question-public-debt challenge-th-irrigation
+question-opportunity-cost,premise-scarcity > question-opportunity-cost,6,6,2,2,,0,0,question-rationality question-knowledge question-inequality question-shadow-prices question-money-origins question-inflation
+challenge-th-irrigation,premise-scarcity > challenge-th-irrigation,3,2,1,1,,0,0,question-commons question-resource-depletion question-water
+challenge-th-need,premise-value > challenge-th-need,3,1,2,2,,0,0,question-rationality question-welfare-comparisons question-charity
+question-water,premise-value > question-water,2,4,4,4,,0,0,question-resource-depletion question-minimum-wage
+challenge-th-labor,premise-value > challenge-th-labor,3,1,3,3,,0,0,marx-value question-opportunity-cost question-profits
+challenge-th-bargain,premise-exchange > challenge-th-bargain,4,2,2,2,,0,0,challenge-th-incentives challenge-th-subsidy question-monopoly question-participation
+challenge-th-reports,premise-exchange > challenge-th-reports,3,4,2,2,,0,0,challenge-th-shadow challenge-th-bargain question-knowledge
+question-monopoly,premise-exchange > question-monopoly,6,9,1,1,,0,0,question-predation question-workers question-roads question-ownership question-free-banking question-monopsony
+question-externalities,premise-exchange > question-externalities,4,9,2,2,,0,0,question-public-goods question-pollution question-participation question-housing-supply
+question-fraud,premise-exchange > question-fraud,3,4,2,2,2,0,0,question-punishment question-courts question-drug-prohibition
+challenge-th-shadow,premise-prices > challenge-th-shadow,4,2,3,3,,0,0,question-shadow-prices question-knowledge challenge-th-reports challenge-th-funds
+challenge-th-funds,premise-prices > challenge-th-funds,4,2,2,2,,0,0,lange-prices swedish-funds question-profits question-participation
+question-computation,premise-prices > question-computation,3,4,1,1,,0,0,question-knowledge question-participation question-calculation
+question-walmart,premise-prices > question-walmart,4,3,5,5,,0,0,question-monopoly question-calculation question-shadow-prices question-tariffs
+question-cybersyn,premise-prices > question-cybersyn,3,2,5,5,,0,0,question-participation question-walmart question-market-socialism
+challenge-th-cause,premise-liability > challenge-th-cause,3,1,3,3,,0,0,pollution question-nonmembers challenge-th-insolvency
+challenge-th-remedy,premise-liability > challenge-th-remedy,3,2,2,2,,0,0,question-holdout question-restitution challenge-th-insolvency
+challenge-th-insolvency,premise-liability > challenge-th-insolvency,3,3,2,2,,0,0,challenge-th-remedy question-public-audits question-nonmembers
+question-pollution,premise-liability > question-pollution,3,8,4,4,,2,2,question-externalities question-courts question-restitution
+question-restitution,premise-liability > question-restitution,6,11,3,3,,0,0,question-pollution question-courts question-nap question-punishment question-fraud question-informal-settlement
+challenge-th-enforcement,premise-law > challenge-th-enforcement,4,2,3,3,,0,0,merchant-law question-warlords question-protection-cartel question-iceland
+challenge-th-selection,premise-law > challenge-th-selection,3,1,1,1,,0,0,question-rich-clients question-public-audits challenge-th-jurisdiction
+challenge-th-jurisdiction,premise-law > challenge-th-jurisdiction,3,2,2,2,,0,0,question-nonmembers challenge-th-enforcement question-protection-cartel
+question-arbitration-blacklist,premise-law > question-arbitration-blacklist,3,6,1,1,,4,4,question-rich-clients question-protection-cartel question-informal-settlement
+challenge-pr-selection,premise-comparison > challenge-pr-selection,3,4,1,1,,0,0,question-informal-settlement challenge-pr-time question-school-choice
+challenge-pr-extrapolation,premise-comparison > challenge-pr-extrapolation,3,1,1,1,,0,0,challenge-pr-selection challenge-pr-withdrawal question-falsifiability
+question-historical-comparison,premise-comparison > question-historical-comparison,2,4,5,5,,6,6,question-transition question-iceland
+question-funding-gap,premise-provision > question-funding-gap,3,4,3,3,,0,0,question-inequality question-pivotal-pledge question-road-access
+question-road-access,premise-provision > question-road-access,5,6,1,1,,0,0,question-holdout question-courts question-funding-gap question-public-square question-privatization
+challenge-pr-upkeep,premise-provision > challenge-pr-upkeep,3,1,1,1,,0,0,challenge-pr-quality question-public-audits question-holdout
+challenge-pr-mandate,premise-access > challenge-pr-mandate,3,1,1,1,,0,0,challenge-pr-transfer question-insurance question-taxation
+challenge-pr-transfer,premise-access > challenge-pr-transfer,3,2,1,1,,0,0,challenge-pr-replacement question-discrimination question-nonmembers
+challenge-pr-replacement,premise-access > challenge-pr-replacement,3,2,1,1,,0,0,question-charity question-poverty question-unemployment-insurance
+question-child-rescue,premise-access > question-child-rescue,3,9,4,4,4,0,0,question-neglect question-nonmembers question-courts
+challenge-pr-upstream,premise-spillovers > challenge-pr-upstream,3,1,1,1,,0,0,challenge-pr-auditor question-pollution question-restitution
+challenge-pr-auditor,premise-spillovers > challenge-pr-auditor,3,3,1,1,,0,0,question-rich-clients question-public-audits question-service-quality
+question-resource-depletion,premise-spillovers > question-resource-depletion,2,5,4,4,,2,2,question-water question-pollution
+challenge-pr-cartel,premise-security > challenge-pr-cartel,4,1,1,1,,0,0,question-cartels question-protection-cartel question-warlords challenge-pr-emergency
+challenge-pr-scale,premise-security > challenge-pr-scale,4,1,1,1,,0,0,challenge-pr-emergency question-conscription question-civilian-immunity question-defense
+question-crime-displacement,premise-security > question-crime-displacement,3,2,2,2,,0,0,question-externalities question-free-rider question-warlords
+question-nonmembers,premise-security > question-nonmembers,3,15,4,4,,2,2,question-rich-clients question-restitution question-iceland
+challenge-pr-withdrawal,premise-transition > challenge-pr-withdrawal,4,2,1,1,,0,0,challenge-pr-iceland question-cospaia question-transition question-historical-comparison
+question-privatization,premise-transition > question-privatization,2,5,3,3,3,2,2,question-road-access question-transition
+russian-privatization,premise-transition > russian-privatization,4,1,6,6,,0,0,question-transition question-privatization question-ownership question-inequality
+question-secession,premise-transition > question-secession,2,5,4,4,,0,0,question-immigration question-conscription
+challenge-final-right,premise-conclusion > challenge-final-right,4,1,3,3,,0,0,challenge-ph-finality question-consent challenge-final-access challenge-final-process
+challenge-final-process,premise-conclusion > challenge-final-process,4,3,3,3,,0,0,challenge-final-repeat question-arbitration-blacklist question-protection-cartel challenge-final-reform
+challenge-final-reform,premise-conclusion > challenge-final-reform,5,3,2,2,,0,0,challenge-pr-selection challenge-final-trust question-historical-comparison question-informal-settlement question-transition
+challenge-final-access,premise-conclusion > challenge-final-access,4,3,1,1,,0,0,question-nonmembers question-rich-clients challenge-final-repeat question-welfare-comparisons
+challenge-final-trust,premise-conclusion > challenge-final-trust,3,2,1,1,,0,0,challenge-final-reform challenge-pr-selection question-informal-settlement
+question-transition,premise-conclusion > question-transition,2,7,4,4,,0,0,question-privatization question-warlords
+question-self-ownership,premise-reasons > challenge-ph-sacrifice > question-self-ownership,6,5,3,3,,0,0,question-child-rescue question-workers question-ownership question-argumentation question-voluntary-slavery question-drug-prohibition
+question-utility,premise-reasons > question-natural-law > question-utility,2,2,3,3,,38,38,question-natural-law question-voluntary-slavery
+question-free-speech,premise-reasons > question-argumentation > question-free-speech,2,3,4,4,4,7,7,question-public-square question-discrimination
+question-punishment,premise-reasons > challenge-ph-enforcement > question-punishment,2,4,4,4,,1,1,question-fraud question-voluntary-slavery
+question-public-audits,premise-reasons > challenge-ph-enforcement > question-public-audits,2,11,2,2,,0,0,question-service-quality question-math-models
+question-rich-clients,premise-reasons > challenge-ph-enforcement > question-rich-clients,3,10,4,4,,6,6,question-nonmembers question-courts question-protection-cartel
+question-neglect,premise-standing > challenge-ph-dependence > question-neglect,5,5,4,4,,0,0,question-child-rescue question-nap question-self-ownership question-school-choice question-school-freedom
+question-inequality,premise-standing > question-welfare-comparisons > question-inequality,8,11,3,3,,0,0,question-insurance question-ownership question-restitution question-taxation question-trade-shock question-welfare-comparisons question-czech-housing question-rent-control
+question-voter-incentives,premise-standing > question-welfare-comparisons > question-voter-incentives,2,4,3,3,,0,0,question-public-audits question-welfare-comparisons
+question-conscription,premise-choice > challenge-ph-rescue > question-conscription,2,6,3,3,3,0,0,question-voluntary-slavery question-civilian-immunity
+question-workers,premise-choice > challenge-ph-workplace > question-workers,6,10,2,2,2,0,0,question-work-or-starve question-exploitation question-profits question-market-socialism question-unions question-minimum-wage
+question-unions,premise-choice > challenge-ph-workplace > question-unions,2,4,3,3,2 3,1,1,question-trade-shock question-exploitation
+question-monopsony,premise-choice > challenge-ph-workplace > question-monopsony,2,3,3,3,2 3,1,1,question-unions question-workers
+question-exclusion,premise-choice > question-work-or-starve > question-exclusion,5,4,4,4,,0,0,question-work-or-starve question-commons question-road-access question-immigration question-discrimination
+question-exploitation,premise-choice > question-work-or-starve > question-exploitation,5,6,6,6,,0,0,question-profits question-consent question-workers question-factory-wages question-automation
+question-unemployment-insurance,premise-choice > question-work-or-starve > question-unemployment-insurance,2,5,3,3,3,1,1,question-automation question-unions
+question-poverty,premise-choice > question-work-or-starve > question-poverty,2,4,3,3,3,0,0,question-social-security question-unemployment-insurance
+question-private-zoning,premise-property > question-ownership > question-private-zoning,3,3,2,2,,0,0,question-housing-supply question-discrimination question-consent
+question-calculation,premise-property > question-commons > question-calculation,5,7,3,3,,0,0,question-falsifiability question-opportunity-cost question-market-socialism question-computation question-math-models
+question-taxation,premise-property > challenge-ph-land > question-taxation,7,12,5,5,,0,0,question-charity question-public-goods question-roads question-ownership question-tax-capacity question-public-debt question-tax-incidence
+question-informal-settlement,premise-property > challenge-ph-return > question-informal-settlement,3,6,1,1,,0,0,question-ownership question-nonmembers question-arbitration-blacklist
+question-public-goods,premise-force > challenge-ph-fairness > question-public-goods,6,8,1,1,,0,0,question-nonmembers question-defense question-commons question-taxation question-art-funding question-research-grants
+question-refund-bonus,premise-force > question-free-rider > question-refund-bonus,3,3,2,2,,1,1,question-free-rider question-funding-gap question-holdout
+question-defense,premise-authority > question-warlords > question-defense,8,4,2,2,,0,0,question-warlords question-ancap question-public-goods question-taxation question-crime-displacement question-conscription question-civilian-immunity question-guns
+question-stimulus,premise-scarcity > challenge-th-idle > question-stimulus,3,4,4,4,3 4,0,0,question-public-debt question-recession question-time-preference
+question-public-debt,premise-scarcity > challenge-th-idle > question-public-debt,3,4,2,2,,0,0,question-stimulus question-taxation question-cantillon
+question-rationality,premise-scarcity > question-opportunity-cost > question-rationality,3,4,4,4,4,4,4,question-falsifiability question-expectations question-knowledge
+question-knowledge,premise-scarcity > question-opportunity-cost > question-knowledge,5,6,2,2,,0,0,question-expectations question-cybersyn question-participation question-walmart question-uncertainty
+question-shadow-prices,premise-scarcity > question-opportunity-cost > question-shadow-prices,2,4,1,1,,0,0,question-externalities question-computation
+question-money-origins,premise-scarcity > question-opportunity-cost > question-money-origins,3,2,4,4,3 4,0,0,question-gold-standard question-exchange-rates question-calculation
+question-inflation,premise-scarcity > question-opportunity-cost > question-inflation,3,4,3,3,,0,0,question-cantillon question-deflation question-fractional-reserves
+question-charity,premise-value > challenge-th-need > question-charity,5,5,3,3,,0,0,question-insurance question-free-rider question-taxation question-foreign-aid question-social-security
+question-minimum-wage,premise-value > question-water > question-minimum-wage,2,2,4,4,3 4,0,0,question-monopsony question-poverty
+marx-value,premise-value > challenge-th-labor > marx-value,4,1,17,17,9 10 11 12 13 15 16,0,0,question-exploitation question-workers question-profits question-work-or-starve
+question-profits,premise-value > challenge-th-labor > question-profits,6,9,3,3,,0,0,question-recession question-exploitation question-opportunity-cost question-inequality question-time-preference question-speculation
+challenge-th-incentives,premise-exchange > challenge-th-bargain > challenge-th-incentives,3,1,1,1,,0,0,challenge-th-subsidy challenge-th-reports question-calculation
+challenge-th-subsidy,premise-exchange > challenge-th-bargain > challenge-th-subsidy,3,2,1,1,,0,0,question-public-goods challenge-th-reports question-externalities
+question-participation,premise-exchange > challenge-th-bargain > question-participation,3,7,4,4,,11,11,question-workers question-ownership question-market-socialism
+question-predation,premise-exchange > question-monopoly > question-predation,2,2,3,3,,7,7,question-cartels question-monopoly
+question-roads,premise-exchange > question-monopoly > question-roads,7,3,1,1,,0,0,question-holdout question-monopoly question-public-goods question-courts question-cospaia question-service-quality question-public-audits
+question-free-banking,premise-exchange > question-monopoly > question-free-banking,3,4,4,4,,0,0,question-bank-runs question-gold-standard question-cartels
+question-housing-supply,premise-exchange > question-externalities > question-housing-supply,3,4,1,1,1,8,8,question-rent-control question-private-zoning question-czech-housing
+question-courts,premise-exchange > question-fraud > question-courts,6,10,4,4,,0,0,question-rich-clients question-restitution question-defense question-consent question-iceland question-arbitration-blacklist
+question-drug-prohibition,premise-exchange > question-fraud > question-drug-prohibition,2,3,4,4,4,3,3,question-guns question-fraud
+lange-prices,premise-prices > challenge-th-funds > lange-prices,4,1,10,10,5 6 8,0,0,question-market-socialism question-calculation question-knowledge question-computation
+swedish-funds,premise-prices > challenge-th-funds > swedish-funds,4,1,7,7,1 2 3 5 6,0,0,question-inequality question-workers question-tax-capacity question-market-socialism
+question-tariffs,premise-prices > question-walmart > question-tariffs,2,2,3,3,2 3,0,0,question-infant-industries question-trade-shock
+question-market-socialism,premise-prices > question-cybersyn > question-market-socialism,3,6,2,2,,0,0,question-profits question-shadow-prices question-participation
+pollution,premise-liability > challenge-th-cause > pollution,4,1,6,6,6,0,0,question-externalities question-restitution question-commons question-pollution
+question-holdout,premise-liability > challenge-th-remedy > question-holdout,3,5,2,2,1,0,0,question-road-access question-ownership question-refund-bonus
+question-nap,premise-liability > question-restitution > question-nap,6,2,1,1,1,0,0,question-neglect question-ownership question-restitution question-pollution question-animal-rights question-utility
+merchant-law,premise-law > challenge-th-enforcement > merchant-law,4,1,8,8,2 3 6 7,0,0,question-courts question-arbitration-blacklist question-protection-cartel question-warlords
+question-iceland,premise-law > challenge-th-enforcement > question-iceland,4,6,2,2,,0,0,question-courts question-restitution question-cospaia question-historical-comparison
+challenge-pr-time,premise-comparison > challenge-pr-selection > challenge-pr-time,3,1,1,1,,0,0,unpaid-care question-welfare-comparisons question-opportunity-cost
+question-school-choice,premise-comparison > challenge-pr-selection > question-school-choice,2,2,4,4,3 4,0,0,question-school-freedom question-curriculum
+question-falsifiability,premise-comparison > challenge-pr-extrapolation > question-falsifiability,3,4,4,4,4,0,0,question-rationality question-expectations question-free-rider
+question-pivotal-pledge,premise-provision > question-funding-gap > question-pivotal-pledge,3,1,2,2,,13,13,question-free-rider question-funding-gap question-refund-bonus
+question-public-square,premise-provision > question-road-access > question-public-square,2,3,3,3,,2,2,question-immigration question-free-speech
+challenge-pr-quality,premise-provision > challenge-pr-upkeep > challenge-pr-quality,3,1,2,2,,0,0,challenge-pr-auditor question-service-quality question-monopoly
+question-insurance,premise-access > challenge-pr-mandate > question-insurance,4,3,3,3,2,0,0,question-charity question-inequality question-deposit-insurance question-fire-service
+question-discrimination,premise-access > challenge-pr-transfer > question-discrimination,2,4,2,2,2,1,1,question-immigration question-work-or-starve
+question-service-quality,premise-spillovers > challenge-pr-auditor > question-service-quality,2,5,3,3,3,0,0,question-public-audits question-privatization
+question-cartels,premise-security > challenge-pr-cartel > question-cartels,2,3,3,3,3,0,0,question-predation question-protection-cartel
+challenge-pr-emergency,premise-security > challenge-pr-cartel > challenge-pr-emergency,3,2,2,2,,0,0,challenge-pr-iceland question-secession question-warlords
+question-civilian-immunity,premise-security > challenge-pr-scale > question-civilian-immunity,3,4,4,4,,0,0,question-conscription question-secession question-guns
+challenge-pr-iceland,premise-transition > challenge-pr-withdrawal > challenge-pr-iceland,3,2,2,2,,0,0,question-iceland question-nonmembers question-monopoly
+question-cospaia,premise-transition > challenge-pr-withdrawal > question-cospaia,3,3,2,2,,1,1,question-roads question-public-goods question-iceland
+question-immigration,premise-transition > question-secession > question-immigration,2,4,3,3,3,0,0,question-secession question-public-square
+challenge-final-repeat,premise-conclusion > challenge-final-process > challenge-final-repeat,4,2,1,1,,0,0,question-rich-clients question-arbitration-blacklist challenge-final-access challenge-final-process
+question-math-models,premise-reasons > challenge-ph-enforcement > question-public-audits > question-math-models,2,3,4,4,3 4,0,0,question-uncertainty question-public-audits
+question-school-freedom,premise-standing > challenge-ph-dependence > question-neglect > question-school-freedom,2,3,3,3,3,5,5,question-curriculum question-child-rescue
+question-trade-shock,premise-standing > question-welfare-comparisons > question-inequality > question-trade-shock,2,4,4,4,3 4,0,0,question-tariffs question-unemployment-insurance
+question-czech-housing,premise-standing > question-welfare-comparisons > question-inequality > question-czech-housing,3,3,2,2,,34,34,question-housing-supply question-rent-control question-inequality
+question-rent-control,premise-standing > question-welfare-comparisons > question-inequality > question-rent-control,3,3,1,1,,9,9,question-housing-supply question-czech-housing question-private-zoning
+question-factory-wages,premise-choice > question-work-or-starve > question-exploitation > question-factory-wages,2,2,3,3,3,0,0,question-automation question-resource-depletion
+question-automation,premise-choice > question-work-or-starve > question-exploitation > question-automation,2,4,4,4,3 4,0,0,question-factory-wages question-trade-shock
+question-social-security,premise-choice > question-work-or-starve > question-poverty > question-social-security,2,2,4,4,3 4,0,0,question-unemployment-insurance question-taxation
+question-tax-capacity,premise-property > challenge-ph-land > question-taxation > question-tax-capacity,2,2,1,1,,0,0,question-taxation question-public-audits
+question-tax-incidence,premise-property > challenge-ph-land > question-taxation > question-tax-incidence,2,1,2,2,,0,0,question-voter-incentives question-profits
+question-art-funding,premise-force > challenge-ph-fairness > question-public-goods > question-art-funding,2,2,3,3,3,0,0,question-research-grants question-long-horizons
+question-research-grants,premise-force > challenge-ph-fairness > question-public-goods > question-research-grants,2,3,3,3,3,0,0,question-art-funding question-ip
+question-ancap,premise-authority > question-warlords > question-defense > question-ancap,5,1,3,3,,0,0,question-consent question-protection-cartel question-courts question-calculation question-transition
+question-guns,premise-authority > question-warlords > question-defense > question-guns,2,3,3,3,,0,0,question-drug-prohibition question-civilian-immunity
+question-recession,premise-scarcity > challenge-th-idle > question-stimulus > question-recession,5,3,4,4,3 4,0,0,question-expectations question-falsifiability question-profits question-stimulus question-deflation
+question-time-preference,premise-scarcity > challenge-th-idle > question-stimulus > question-time-preference,3,2,2,2,,0,0,question-profits question-expectations question-stimulus
+question-cantillon,premise-scarcity > challenge-th-idle > question-public-debt > question-cantillon,3,3,3,3,2 3,0,0,question-inflation question-deflation question-inequality
+question-expectations,premise-scarcity > question-opportunity-cost > question-rationality > question-expectations,5,6,4,4,,0,0,question-recession question-rationality question-externalities question-bank-runs question-cantillon
+question-uncertainty,premise-scarcity > question-opportunity-cost > question-knowledge > question-uncertainty,2,2,3,3,3,0,0,question-math-models question-expectations
+question-gold-standard,premise-scarcity > question-opportunity-cost > question-money-origins > question-gold-standard,3,3,4,4,3,0,0,question-fractional-reserves question-deflation question-exchange-rates
+question-exchange-rates,premise-scarcity > question-opportunity-cost > question-money-origins > question-exchange-rates,2,2,2,2,,0,0,question-money-origins question-inflation
+question-deflation,premise-scarcity > question-opportunity-cost > question-inflation > question-deflation,3,4,3,3,,0,0,question-gold-standard question-bank-runs question-speculation
+question-fractional-reserves,premise-scarcity > question-opportunity-cost > question-inflation > question-fractional-reserves,3,2,3,3,,0,0,question-bank-runs question-free-banking question-ownership
+question-foreign-aid,premise-value > challenge-th-need > question-charity > question-foreign-aid,2,2,3,3,2 3,2,2,question-poverty question-charity
+question-speculation,premise-value > challenge-th-labor > question-profits > question-speculation,2,2,3,3,3,0,0,question-monopoly question-inflation
+question-bank-runs,premise-exchange > question-monopoly > question-free-banking > question-bank-runs,2,4,3,3,3,11,11,question-deposit-insurance question-free-banking
+question-infant-industries,premise-prices > question-walmart > question-tariffs > question-infant-industries,2,1,3,3,2 3,0,0,question-foreign-aid question-automation
+unpaid-care,premise-comparison > challenge-pr-selection > challenge-pr-time > unpaid-care,3,1,7,7,5,0,0,question-exploitation question-opportunity-cost question-welfare-comparisons
+question-curriculum,premise-comparison > challenge-pr-selection > question-school-choice > question-curriculum,2,2,3,3,3,0,0,question-school-freedom question-free-speech
+question-deposit-insurance,premise-access > challenge-pr-mandate > question-insurance > question-deposit-insurance,2,2,4,4,3,0,0,question-free-banking question-public-debt
+question-fire-service,premise-access > challenge-pr-mandate > question-insurance > question-fire-service,2,1,2,2,,0,0,question-service-quality question-child-rescue
+question-long-horizons,premise-force > challenge-ph-fairness > question-public-goods > question-art-funding > question-long-horizons,2,1,4,4,3,0,0,question-research-grants question-voter-incentives
+question-ip,premise-force > challenge-ph-fairness > question-public-goods > question-research-grants > question-ip,3,1,5,5,,0,0,question-public-goods question-ownership question-monopoly

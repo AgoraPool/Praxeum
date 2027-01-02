@@ -16,22 +16,24 @@ tags:
   - Capital
   - Risk
 readings:
+  - marx-value
   - ownership
   - calculation
   - walmart
 simulator: bohm-bawerk
+sourceNumbers: [3, 5, 8]
 ---
 
-Under a fixed wage agreement, whoever advances the money and owns the product gets the residual after paying the bills. That arrangement lets [[workers|workers]] choose predictable pay while someone else takes the risk of a bad sale.
+With a fixed wage contract, an employer generally receives the revenue left after meeting contractual obligations and bears a loss if receipts fall short. This describes the allocation of financial claims under one arrangement. It leaves open why those terms are fair.
 
 ## Objection
 
-Workers also bear risk. A failed factory costs them jobs, savings tied up in a local home and years spent learning skills that few other firms need.
+Workers may lose employment, income and the value of specialised training when a firm fails. An investor who spreads holdings across many firms may face less personal risk than a worker dependent on one employer.
 
 ## Reply
 
-A baker pays $900 for labor and materials before selling a wedding cake. A $1,100 sale leaves $200 before financing and overhead. A cancellation and $400 resale leave a $500 loss. The decorator keeps the agreed fee either way, assuming the baker pays.
+A fixed claim on revenue and a residual claim respond differently to a change in sales. Employees can receive their contractual wage even when shareholders receive nothing, provided the employer remains able to pay. [[workers|Employee ownership]] can combine wages, voting rights and a share of the surplus. The choice among these arrangements depends partly on access to finance and the ability to bear concentrated losses.
 
 ## Limit
 
-Bearing a loss explains one function of ownership. It cannot establish that the initial title was just or every division of proceeds fair.
+Accounting profit can include a return on capital, payment for managerial work and gains from market power. An explanation based on uncertainty alone cannot justify every component or resolve how bargaining power affects the wage.

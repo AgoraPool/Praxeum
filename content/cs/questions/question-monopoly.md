@@ -1,10 +1,10 @@
 ---
 title: Co brání monopolu zvyšovat ceny donekonečna?
 next:
-  predation: Může podnákladové ceny vyhnat konkurenty?
-  workers: Co když budu také pracovat pro jediného zaměstnavatele ve městě?
-  roads: Jak bych mohl zajistit přístup k silnici v soukromém vlastnictví?
-  ownership: Proč bych měl akceptovat nárok železnice na průsmysek?
+  predation: "Může firma vytlačit konkurenci prodejem pod náklady?"
+  workers: "Jakou vyjednávací sílu mám, když je můj zaměstnavatel jediný ve městě?"
+  roads: "Jak si mohu zajistit právo užívat soukromou silnici?"
+  ownership: "Proč mám uznat nárok železniční společnosti na celý průsmyk?"
   free-banking: Hlídaly by se konkurenční banky navzájem, aby nepodváděly?
   monopsony: Může zaměstnavatel vydělat na tom, že nechá pracovní místo neobsazené?
 ---

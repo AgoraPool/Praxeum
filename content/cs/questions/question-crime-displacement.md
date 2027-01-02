@@ -1,8 +1,8 @@
 ---
 title: Nevytlačí ostraha zloděje jen do vedlejší ulice?
 next:
-  externalities: Kdo počítá škodu na mém bloku, když je smlouva podepsána?
-  free-rider: Proč platit, když hlídka vedle chrání i můj obchod?
+  externalities: "Kdo při sjednávání ostrahy zohlední škody, které se přesunou do naší ulice?"
+  free-rider: "Proč bych měl platit za ostrahu, když sousední hlídka chrání i můj obchod?"
   warlords: Co když hlídka odmítne odejít?
 ---
 

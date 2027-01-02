@@ -1,12 +1,12 @@
 ---
-title: Why can’t we count materials and hours?
+title: Why do we need more than a list of materials and hours?
 next:
-  rationality: Does choice reveal a consistent preference?
-  knowledge: Can’t I just ask the railway what it needs?
-  inequality: Why should I count a rich buyer’s bid more heavily?
-  shadow-prices: Could I calculate the value of a beam myself?
-  money-origins: Who would accept money without a state?
-  inflation: Does printing money always raise prices?
+  rationality: How much does a choice reveal about a person’s goals?
+  knowledge: Could a shared database record competing uses?
+  inequality: Should wealth give a buyer more influence over production?
+  shadow-prices: Can a planner calculate the value of an extra steel beam?
+  money-origins: Could money circulate without state backing?
+  inflation: Does issuing more money always cause prices to rise?
 order: 11
 topic: Economics
 level: Beginner
@@ -19,18 +19,19 @@ tags:
 readings:
   - calculation
 proof: Institutions.bridge_reversal
+sourceNumbers: [1, 4]
 ---
 
-Counting tells you what a project uses. Competing bids give you a way to estimate what other producers would sacrifice for the same resources.
+A list of inputs tells us what a project requires. When one design saves labor and another saves steel, we also need a way to compare what those resources could have contributed elsewhere.
 
 ## Objection
 
-I can read a bill of materials. Why involve a market if my engineers know how to build a bridge safely?
+Engineers can rule out unsafe designs and measure exactly how much material each safe design needs. If one uses less steel and no more of any other input, why should prices enter the decision?
 
 ## Reply
 
-One safe design saves two hours by using two extra beams. At $20 an hour and $10 per beam, it saves $20. If a railway bids beams up to $30 each, that design now costs $20 more. The railway’s [[knowledge|local need]] has reached your engineers through a supplier’s quote.
+That comparison is enough when one design saves resources across the board. Now compare two equally durable designs. A requires four steel beams and three hours of labor, B two beams and five hours. At $20 per hour and $10 per beam, A costs $100 and B costs $120. At $30 per beam, A costs $180 and B costs $160. A change in the price of steel can reflect [[knowledge|competing uses known to other producers]] and reverse the financial ranking.
 
 ## Limit
 
-Both designs must deliver equal service. The quote can miss needs that people cannot afford to express.
+For prices to measure the wider opportunity cost, the bids must reflect the value of the alternatives that would actually be displaced. Purchasing power, environmental damage and limits on competition can all affect how well that condition holds.

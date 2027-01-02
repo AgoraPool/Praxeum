@@ -1,18 +1,18 @@
 ---
 title: Peacekeeping deployments and violence against civilians
-locator: United Nations Peacekeeping and Civilian Protection in Civil War. American Journal of Political Science 57(4), pp. 875–891. Journal abstract on RePEc describes personnel and civilian violence measures.
+locator: "American Journal of Political Science 57 (2013), Table 1, models 1, 4 and 5, and Figures 4–5."
 order: 298
 kind: Paper
 author: Lisa Hultman, Jacob Kathman and Megan Shannon
 year: "2013"
-url: https://ideas.repec.org/a/wly/amposc/v57y2013i4p875-891.html
+url: "https://jacobkathman.weebly.com/uploads/1/5/5/5/15556812/9_hultman-kathman-shannon-ajps2013.pdf"
 notes:
   - civilian-immunity
   - defense
 ---
 
-The authors matched monthly UN mission personnel data with violence against civilians in African conflicts in 1991–2008. More military and police personnel were associated with fewer civilians targeted with violence.
+Across African civil wars in 1991–2008, larger UN troop and police deployments were associated with fewer civilians deliberately killed by combatants. The pattern differed for observers.
 
 ## Limit
 
-Missions respond to local conditions. The association cannot settle the effect of every deployment or justify participation in a particular war.
+Conditions on the ground influence both deployment and violence. The results cannot establish the effect of every mission or justify joining a war on one side.

@@ -1,9 +1,9 @@
 ---
-title: Can a stranger afford justice against a powerful client?
+title: Can someone without money challenge a powerful client?
 topic: Law
 level: Advanced
 kind: Critique
-summary: A small claim reveals who gets a lawyer, who chooses the judge and who can afford to say no.
+summary: Three different barriers can prevent redress even when the rules formally give both parties equal rights.
 tags:
   - access to justice
   - private courts
@@ -12,80 +12,73 @@ tags:
   - contingency fees
   - arbitration
   - Urza
-notes: [rich-clients, nonmembers]
-related: [courts, restitution, warlords, consent]
+notes:
+  - rich-clients
+  - nonmembers
+related:
+  - courts
+  - restitution
+  - warlords
+  - consent
+  - challenge-final-access
+  - challenge-final-repeat
 sources:
   - author: The Anarchist FAQ Editorial Collective
-    title: "An Anarchist FAQ — What’s wrong with this “free market” justice?"
+    title: An Anarchist FAQ — What’s wrong with this “free market” justice?
     year: "2026"
     url: https://www.anarchistfaq.org/afaq/sectionF.html#secf61
-    note: Version 15.12, sections F.6.1 and F.6.3. The objection concerns whose interests shape the rules as well as who pays the judge.
+    note: Sections F.6.1 and F.6.3 examine how the distribution of purchasing power might shape legal rules.
   - author: Urza
     title: Anarchokapitalismus — Stát je špatný sluha, ale zlý pán
     year: "2018"
     url: https://ankap.urza.cz/soudnictvi/
-    note: Tereza Sladkovská, chapter 14, Soudnictví, pp. 138–140. The linked Czech text discusses reputation, legal rules and wealthy clients.
-  - author: Mark Egan, Gregor Matvos and Amit Seru
-    title: Arbitration with Uninformed Consumers
-    year: "2025"
-    url: https://ideas.repec.org/a/oup/restud/v92y2025i6p3888-3923..html
-    note: Review of Economic Studies 92(6), pp. 3888–3923, doi 10.1093/restud/rdaf010. See the journal abstract on RePEc for the data, model and counterfactual estimates.
+    note: Chapter 14, Soudnictví, pp. 138–140 on reputation and wealthy clients.
+  - author: Alexander J. S. Colvin
+    title: "An Empirical Study of Employment Arbitration: Case Outcomes and Processes"
+    year: "2011"
+    url: https://ecommons.cornell.edu/server/api/core/bitstreams/b76cc3a0-0f00-447c-b157-157f603dfe3d/content
+    note: Journal of Empirical Legal Studies 8, 1–23. Cornell author manuscript, Tables 4 and 7, especially the two definitions of a repeat pairing.
   - author: Urza
     title: Anarchokapitalismus — Stát je špatný sluha, ale zlý pán
     year: "2018"
     url: https://ankap.urza.cz/vymahani-prava/
-    note: Tereza Sladkovská, chapter 15, Vymáhání práva, pp. 147–149. Covers disputes with nonmembers, emergency assistance and financing a claim with part of the recovery.
+    note: Chapter 15, Vymáhání práva, pp. 147–149 on financing a claim and people outside protection agreements.
   - author: Murray N. Rothbard
     title: For a New Liberty — Police Protection
     year: "1978"
     url: https://mises.org/online-book/new-liberty-libertarian-manifesto/chapter-12-public-sector-iii-police-law-and-courts/police-protection
-    note: Chapter 12, Police Protection, pp. 219–220 in the online text. Rothbard proposes voluntary aid societies and free services for people who cannot pay.
+    note: Chapter 12, Police Protection, pp. 219–220 on voluntary support for people unable to pay.
   - author: Murray N. Rothbard
     title: Rothbard A to Z
     year: "2018"
     url: https://mises.org/library/book/rothbard-z
-    note: Edward W. Fuller, compiler, David Gordon, editor. Mises Institute, Judiciary entry. Excerpts from The Ethics of Liberty (1998 edition), pp. 83–84, and For a New Liberty (2006 edition), pp. 106–107 and 292.
-  - author: Carroll Seron, Gregg Van Ryzin and Martin Frankel
-    title: "The Impact of Legal Counsel on Outcomes for Poor Tenants in New York City’s Housing Court: Results of a Randomized Experiment"
-    year: "2001"
-    url: https://doi.org/10.2307/3185408
-    note: Law & Society Review 35(2), pp. 419–434. The abstract reports final judgments against tenants and distinguishes them from eviction orders.
+    note: Judiciary entry, edited by David Gordon and compiled by Edward W. Fuller. Rothbard’s position on the role of judges.
+  - author: Mike Cassidy & Janet Currie
+    title: "The effects of legal representation on tenant outcomes in housing court: Evidence from New York City’s Universal Access program"
+    year: "2023"
+    url: https://miketcassidy.com/files/cassidy-currie-2023-evictions-jpube.pdf
+    note: Journal of Public Economics 222, 104844. Table 3, columns 2 and 4 and the discussion on p. 14 distinguish representation from the overall program effect.
+  - author: Alexandra C. Hartman, Robert A. Blair & Christopher Blattman
+    title: "Engineering Informal Institutions: Long-Run Impacts of Alternative Dispute Resolution on Violence and Property Rights in Liberia"
+    year: "2021"
+    url: https://chrisblattman.com/documents/research/2020.ADR_JP.pdf
+    note: Journal of Politics 83, doi 10.1086/709431. Randomization and estimation section and Table 1, all residents, one and three years after training.
 ---
 
-A share of a future award can finance a strong claim for someone with no savings. It does little for a person who needs to defend a case or stop an imminent harm. Even a fully funded hearing can favor a wealthy party if that party has better information about who will judge it.
+A person bringing a claim must be able to obtain a hearing, present evidence and collect what a tribunal awards. A system can succeed on any one of these measures while failing on the others. Paying a lawyer from a share of the recovery, for instance, helps only if the expected recovery is large enough to cover the work.
 
-## A courier loses a week’s work
+## Who chooses the decision maker?
 
-Imagine a warehouse guard wrongly confiscates a courier’s bicycle. The courier has no protection subscription. The warehouse pays a firm that handles hundreds of disputes every year. Its complaints office offers a list of five arbitrators and gives each side an equal number of names to strike. The courier needs the bicycle back by tomorrow.
+Critics of private courts argue that wealthy clients may influence which rules survive. A tribunal with a good reputation among firms buying its services could still treat people outside those firms unfairly. Urza’s reply gives reputation an important role in securing recognition by other providers. The force of that reply depends on whose interests those other providers represent. [1, 2]
 
-A criticism in An Anarchist FAQ goes deeper than the possibility of bribery. People with money can influence the rules that courts treat as ordinary and fair. Suppose a warehouse association drafts a rule requiring the original purchase receipt as the only proof of ownership. Couriers who buy secondhand might routinely lose good cases before honest judges. This is a hypothetical illustration of the objection. The FAQ identifies a dispute about power, while the prevalence of such rules needs separate evidence. [1]
+In US employment arbitration, Colvin found lower employee win rates when an employer and arbitrator appeared together repeatedly. Having more information about arbitrators can help a frequent user even without misconduct by any arbitrator. Random assignment can limit that advantage, provided neither party controls the list from which appointments are drawn. [3]
 
-## Why an honest judge might still favor a repeat client
+## Who pays for a defence?
 
-Urza argues that a private arbitrator needs a reputation for impartiality. Rothbard similarly expects clients to abandon a suspect judge. That pressure is plausible when both sides can evaluate decisions and both have a meaningful say over future appointments. Consider two delivery cooperatives that routinely trade places as claimant and defendant. Each has a reason to resist an evidentiary rule that would hurt its own couriers next week. [2, 6]
+Contingent fees can finance claims for damages. They have less to offer a defendant seeking to avoid a wrongful loss, or a claimant who needs an order to stop ongoing harm. Urza and Rothbard discuss ways of assisting people who cannot pay. The extent of coverage depends on the resources of the associations involved and the conditions they attach to assistance. [4, 5, 6]
 
-Now put the warehouse back in the case. Its lawyer knows which arbitrators have accepted dated photographs and witness statements in place of receipts. The courier sees five unfamiliar names. Equal vetoes give the warehouse a way to screen out sympathetic judges. Even if every arbitrator sticks to a sincere reading of the rules, those most often chosen can earn the most and stay in the profession.
+A legal aid programme in New York allowed researchers to compare housing cases as access to lawyers expanded. Representation reduced the estimated risk of eviction for tenants who gained counsel through the programme. This provides a reason to compare actual access to advice across legal systems, including the ability to pursue cases with little financial return. [7]
 
-Mark Egan, Gregor Matvos and Amit Seru studied consumer disputes in the securities industry. They observed randomly generated lists, the arbitrators eventually chosen and case outcomes. Their evidence suggests that firms hold an information advantage. Their model estimates that removing both parties’ input into selection would raise average consumer awards by $60,000 in that setting. About 40% of the estimated change comes from how competition affects the pool of available arbitrators. [3]
+## Whose claims go unrecorded?
 
-Those figures are model estimates. The researchers did not assign consumers at random to two complete justice systems. A bigger award need not be more accurate. The result gives a reason to examine who survives in the pool even when the final draw looks fair.
-
-## When can the award pay for the case?
-
-Urza proposes that a person without money could offer a share of the recovery to someone willing to pursue the claim. He also gives reasons a patrol might intervene for a stranger during an attack. At that moment a guard may be unsure whether the victim is a subscriber. By the time the courier asks for representation the next morning, the firm knows exactly who pays it. [4]
-
-Suppose a representative asks for a third of any money actually collected. With an 80% chance of winning and collecting $900, the expected fee is $240. If the work costs $300, a representative seeking only a financial return turns down the case. With the same probability and cost but a collectible $3,000 award, the expected fee rises to $800. Both cases can have equally strong evidence.
-
-The courier could offer a larger share, pool similar cases or ask for help from a mutual aid fund. Rothbard proposes voluntary aid societies for people who cannot buy protection. A useful proposal would specify the annual budget, the eligibility rules and who gets help when the last month’s requests exceed the remaining funds. A promise to return the bicycle immediately may be the most valuable remedy of all, yet it leaves no cash award to divide. [5]
-
-## What if the courier is accused?
-
-Reverse the complaint. The warehouse alleges theft of the bicycle and wants a judgment against the courier. Urza anticipates that a dispute involving an unrepresented outsider could go to an arbitrator under contract with the other party’s agency. Rothbard would invite an accused person to attend and allow a trial to proceed in their absence. He acknowledges the resulting disadvantage. Neither proposal gives this courier the money to gather evidence or time away from work. [4, 6]
-
-A New York City experiment on legal assistance for low-income tenants illustrates the stakes. The study reports adverse final judgments for 22% of represented tenants and 51% of unrepresented tenants. Those percentages concern judgments in a public housing court. They do not measure evictions or predict the result of a private bicycle dispute. They make it harder to assume that a chance to appear is enough. [7]
-
-## A test that includes the people turned away
-
-A warehouse insurer could offer a standing guarantee to anyone affected by its guards. It could fund an independent advocate, preserve camera footage automatically and accept a quick review by a judge drawn from an independently audited roster. The courier could invoke the guarantee without waiving other remedies. The insurer might save money by correcting errors before they generate large losses. It might also prefer to make small claims expensive enough to disappear.
-
-To find out which occurs, start with a sample of confiscations from gate records. Include people who never filed a claim. Track who recovered property, how long it took, how often evidence disappeared and who paid for representation. Ask independent reviewers, blinded to the parties’ identities, to assess comparable decisions. Persistent delays or unexplained errors against nonmembers would count against the guarantee. Prompt remedies even for penniless defendants facing the insurer’s largest clients would give the proposal real support.
+Court records omit people who give up before filing. Surveys following a mediation programme in Liberia included residents whether or not they pursued a formal claim. The researchers could therefore examine unresolved disputes and threats alongside reported settlements. These outcomes moved differently over time. A fair comparison of justice systems should likewise include abandoned claims, compliance with awards and the risk of retaliation. [8]

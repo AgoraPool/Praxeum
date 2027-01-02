@@ -2,7 +2,7 @@
 title: Why abolish the state?
 next:
   consent: Why shouldn’t I accept a democratic vote as consent?
-  monopoly: What if a single protection agency takes over?
+  protection-cartel: What if a single protection agency takes over?
   courts: Wouldn’t a rich client buy a more favorable judge?
   calculation: Why can’t we plan production collectively?
   transition: How could a state disappear without a power vacuum?
@@ -19,18 +19,19 @@ readings:
   - ancap
   - courts
   - consent
+sourceNumbers: [1, 2, 3]
 ---
 
-If a group needs your consent to take payment and exclude competitors, giving that group a public title needs a justification for waiving either rule. Anarcho-capitalists apply the same presumption of liberty to [[courts|courts and policing]] that they apply to running a newspaper.
+Anarcho-capitalists ask why a state may compel payment for protection and restrict competing [[courts|courts]] when a private association would have to justify doing either. Their case begins with a presumption that the same moral rules apply to both.
 
 ## Objection
 
-Without a final authority, rival protection agencies can turn a legal dispute into a war. Even people who reject the rules benefit when a public court keeps the peace.
+People who have never agreed on a judge can still harm one another. A state can guarantee both a hearing and a binding resolution, even when a powerful defendant would prefer to avoid judgment.
 
 ## Reply
 
-Two insurers can disagree about who caused a crash and still agree in advance to use a third arbitrator. Refusing every outside decision makes settling claims expensive for both sides. A monopoly also has a conflict of interest when it judges complaints about its own conduct. The case for competition turns on whether people can leave a bad provider and still get protection.
+Agencies that expect repeated dealings can agree to independent review in advance. A public monopoly also has a conflict of interest when it hears complaints against its own officers. These considerations support allowing alternatives. Abolition requires the further judgment that no indispensable safeguard justifies reserving final authority to the state.
 
 ## Limit
 
-The consent principle is a moral premise. The insurance example shows one route to agreement. A coercive cartel or a person outside every contract remains a challenge.
+A voluntary arrangement still has to protect outsiders, survive concerted refusal by powerful parties and explain how a decision can bind someone who rejects its terms.

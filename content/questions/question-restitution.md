@@ -20,18 +20,19 @@ readings:
   - restitution
   - pollution
   - courts
+sourceNumbers: [1, 2, 4]
 ---
 
-A duty to repair a wrong gives the victim a claim against the offender. The victim keeps the right to refuse the act in the first place and to seek protection against repetition.
+A duty to compensate someone after a wrong gives the injured person a claim against the offender. It gives the offender no prior permission to cause the harm. Whether compensation alone provides adequate protection is a separate issue.
 
 ## Objection
 
-A company can earn millions by dumping waste and budget for an occasional payout. A low chance of detection can make violation profitable even if every successful claimant gets full compensation.
+A wealthy person could treat predictable damages as a price. Someone with no assets might be unable to compensate anyone. In both cases an exclusive focus on payment leaves victims exposed, particularly when injury is irreversible.
 
 ## Reply
 
-Neighbors could ask a court to stop the [[pollution|discharge]] and require cleanup. A cleanup bond posted in advance could secure funds if the company folds. Rothbard also allows a proportionate penalty beyond repayment, so libertarians disagree over whether restitution alone suffices.
+A right to prevent an imminent violation can coexist with a later claim for damages. Courts can order a continuing violation to stop. Insurance or a bond can cover some losses when a defendant cannot pay. The case for an additional [[punishment|punitive sanction]] requires a reason for its severity and safeguards against punishing the innocent.
 
 ## Limit
 
-Someone must detect the damage, prove responsibility and enforce the order. An injured family with little money can lose at any of those steps.
+An award on paper may never be collected. Evaluation should include the amount recovered, time to payment, repeat harm and the position of people unable to bring a claim.

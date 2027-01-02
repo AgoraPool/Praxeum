@@ -1,40 +1,49 @@
 ---
-title: Smí bezpečnostní agentura zastavit nebezpečné soudní řízení?
+title: "Kdy smí ochranná agentura zabránit výkonu rozhodnutí?"
 topic: Law
-kind: Critique
 level: Advanced
-summary: "Nozickova obhajoba minimálního státu začíná rizikem pro nevinného. Kam až tento argument dosáhne?"
-tags: [Robert Nozick, Minimální stát, Riziko, Soudní řízení, Ochrana]
+kind: Critique
+summary: "Pro Nozickův argument je podstatné, kdo posuzuje rizika řízení, kdo smí zasáhnout a jaký nárok vzniká člověku, který tím přijde o možnost domoci se práva."
+tags: [Robert Nozick, Minimal state, Due process, Compensation]
 notes: [protection-cartel, arbitration-blacklist, rich-clients]
 challenges:
-  question-arbitration-blacklist: "Chybný rozsudek může obchodníka zničit i bez zásahu policie."
-  question-rich-clients: "O tom, co je spravedlivé řízení, nakonec rozhodne nejbohatší agentura."
-  question-protection-cartel: "Společnými bezpečnostními požadavky mohou agentury vyloučit všechny konkurenty."
-  challenge-final-reform: "Nezávislý přezkum už předpokládá fungující státní soud."
+  challenge-final-repeat: "Rozhodce závislý na opakovaných zakázkách může zvýhodňovat stálé klienty."
+  question-arbitration-blacklist: "Vyloučení z obchodního styku může člověka poškodit ještě před soudním přezkumem."
+  question-protection-cartel: "Nejsilnější agentura může pod záminkou bezpečnosti vyloučit všechny konkurenty."
+  challenge-final-reform: "I nezávislý přezkum může záviset na státních soudech."
 related: [courts, warlords, equal-justice]
 sources:
-  - author: Robert Nozick
-    title: Anarchy, State, and Utopia
-    year: "1974"
-    url: https://www.hachettebookgroup.com/titles/robert-nozick/anarchy-state-and-utopia/9780465051007/
-    note: "Kapitoly 4 a 5 o rizicích soudního řízení, zákazu a náhradě újmy. Odkaz vede na stránku novějšího vydání."
-  - author: Eric Mack
+  - author: "Eric Mack"
     title: "Robert Nozick’s Political Philosophy"
-    year: "Fall 2024 edition"
-    url: https://plato.stanford.edu/archives/fall2024/entries/nozick-political/
-    note: "Stanford Encyclopedia of Philosophy, oddíly 2.4 a 3.2–3.3. Rozbor činnosti ochranných agentur, náhrady újmy a námitek nezávislých vykonavatelů práva."
+    year: "2024"
+    url: "https://plato.stanford.edu/archives/fall2024/entries/nozick-political/"
+    note: "Stanford Encyclopedia of Philosophy, oddíly 3.1 až 3.3. Rozbor a kritika argumentu z kapitol 2 až 5 Nozickovy knihy Anarchy, State, and Utopia."
+  - author: "Murray N. Rothbard"
+    title: "For a New Liberty: The Libertarian Manifesto"
+    year: "1978"
+    url: "https://mises.org/library/book/new-liberty-libertarian-manifesto"
+    note: "Druhé vydání, kapitoly 2 a 12. Rothbardova obhajoba soukromé ochrany a konkurence soudů."
+  - author: "Alexander J. S. Colvin"
+    title: "An Empirical Study of Employment Arbitration: Case Outcomes and Processes"
+    year: "2011"
+    url: "https://ecommons.cornell.edu/server/api/core/bitstreams/b76cc3a0-0f00-447c-b157-157f603dfe3d/content"
+    note: "Journal of Empirical Legal Studies 8, s. 1–23. Autorská verze uložená na Cornellově univerzitě, tabulky 4 a 7. Dva způsoby vymezení opakovaného setkání zaměstnavatele a rozhodce."
 ---
 
-Soud obchodnice nařídí zatčení dodavatele na základě anonymního udání. Bezpečnostní agentura dodavatele zatčení zabrání. Je-li rozumné zastavit jeden nebezpečně nespolehlivý postup, proč by agentura nesměla vyžadovat svůj souhlas s každým zatčením?
+Člověku, jemuž hrozí trest, velmi záleží na tom, jak se rozhoduje o jeho vině. Možnost domáhat se později náhrady škody ho před neoprávněným vězněním chrání jen omezeně. Nozick se ptá, co vyplývá z předpokladu, že člověk smí zabránit výkonu rozhodnutí, pokud bylo řízení natolik nespolehlivé, že mu hrozí vážná újma. Předpokládá také, že touto obranou může pověřit sdružení. [1]
 
-## Berme riziko vážně
+## Proč vzniká otázka náhrady?
 
-Člověku, kterého neprávem zatknou, už nikdo ztracený čas nevrátí. Nozick zkoumá, kdy smí dominantní agentura zakázat riskantní vymáhání práva vůči svým klientům. Pokud tím pokojným lidem mimo agenturu znemožní hájit vlastní práva, mohla by jim jako náhradu poskytnout ochranu. Minimální stát by tak mohl vzniknout i mezi zastánci individuálních práv. Záleží na tom, jaké riziko je nepřijatelné a jaké zásahy lze náhradou ospravedlnit. [1, 2]
+Předpokládejme, že sdružení má dost síly zabránit ostatním ve vymáhání rozsudků proti jeho klientům. Mezi lidmi, kterým v tom zabrání, budou i ti, jejichž nároky jsou oprávněné. Člověk poškozený jednáním klienta může přijít o jediný účinný způsob, jak se domoci nápravy, i když sdružení mělo důvodné pochybnosti o spolehlivosti zvoleného postupu.
 
-## Vyměňme soudce
+Podle Nozicka mají lidé, kterým zákaz prospívá, nahradit újmu těm, kdo stojí mimo sdružení a zákazem utrpěli. Pro sdružení může být levnější nabídnout jim ochranu ve sporech s vlastními klienty než jim vyplácet peníze. Tím lze vysvětlit, proč by nejsilnější sdružení mohlo poskytovat určitou ochranu i nečlenům. Argument závisí na povinnosti nahradit újmu, na nákladech různých způsobů nápravy a na skutečné převaze sdružení. [1]
 
-Druhý soud zveřejňuje důkazy, vyslechne obě strany a nechá své chyby nezávisle přezkoumat. Dejme tomu, že jeho výsledky jsou přinejmenším stejně dobré jako výsledky dominantní agentury. Původní námitka mířila na riziko nespravedlivého zatčení. Jaké zbývající riziko opravňuje agenturu zakázat činnost druhého soudu? Pokud o bezpečnosti konkurenta rozhoduje sama, položme tutéž otázku o jejím vlastním přezkumu.
+## Plyne z práva na obranu výlučná soudní pravomoc?
 
-## Poslední slovo jednou, nebo napořád?
+Jestliže původní právo platí pro každého, smí se i nečlen ze stejných důvodů bránit nebezpečnému postupu nejsilnějšího sdružení. Agentura může mít dost síly prosadit ve všech sporných případech vlastní úsudek. Z této převahy samotné ovšem nelze vyvodit, že její úsudek má větší morální váhu. Zastánce konkurence tedy může připustit zákaz konkrétních postupů a navrhnout vzájemný přezkum. [1, 2]
 
-Dvě agentury se mohou dohodnout, že v této věci rozhodne s konečnou platností společně vybraný senát. Spor tím skončí. Zůstává těžší případ. Ozbrojená strana může odmítnout každý neutrální senát a trvat na tom, že se bude soudit sama. Zastánce konkurence musí vysvětlit, kdo ji zastaví. Zastánce výlučné pravomoci musí odpovědět na stejnou otázku pro případ, že taková strana ovládá stát.
+Nejsložitější situace nastává, když se přezkumné orgány neshodnou nebo jedna ze stran odmítne jakýkoli přezkum. Má-li každá strana časově neomezené právo veta, může zabránit nespravedlivému výkonu rozhodnutí, ale také znemožnit poškozenému, aby se domohl oprávněného nároku. U každého pravidla, které má přezkum ukončit, je proto třeba vysvětlit, proč zavazuje obě strany.
+
+## Jaké důkazy by omezení ospravedlnily?
+
+Pokud určitá skupina účastníků soustavně dopadá hůře, je namístě prozkoumat způsob výběru soudců. Příčinou rozdílu může být i různá opodstatněnost žalob. Výzkum opakovaného výběru rozhodců v pracovních sporech ukazuje, proč může být snazší obhájit pravidlo proti střetu zájmů než plošný zákaz konkurence mezi soudy. [3]

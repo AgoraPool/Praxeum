@@ -1,6 +1,6 @@
 ---
 title: Mohou školy uměle vytvořit politickou shodu?
-prompt: Jednotné osnovy učí občany schvalovat počínání těch, kdo je sestavují.
+prompt: "Mohou autoři jednotných osnov ovlivnit výuku tak, aby u žáků získali politickou podporu?"
 next:
   school-freedom: Kdo se může proti rozhodnutí rodiče odvolat?
   free-speech: Kdo rozhoduje o pravidlech diskusního fóra?

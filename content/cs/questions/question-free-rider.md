@@ -1,21 +1,21 @@
 ---
 title: Proč platit, když už všechno zaplatili sousedé?
 next:
-  refund-bonus: Mohla by lepší smlouva pokaždé podepsat můj nejlepší krok?
-  taxation: Proč bych měl nechat své sousedy uniknout jejich spravedlivému podílu?
-  road-access: Mohu již dlužit peníze na základě přístupové smlouvy?
+  refund-bonus: "Lze smlouvu nastavit tak, aby se vždy vyplatilo přispět?"
+  taxation: "Proč by se někdo měl vyhnout spravedlivému podílu na nákladech?"
+  road-access: "Může povinnost platit vyplývat už ze smlouvy o přístupu k cestě?"
 ---
 
-Může být rozumné nepřispět a silnice přesto může vzniknout. Dobrovolné financování vyžaduje dostatek ochotných plátců. Určitý počet černých pasažérů tedy unese.
+Kdo může využít výhodu bez vlastního příspěvku, má po zajištění projektu důvod přenechat placení ostatním. Zda to uskutečnění projektu zabrání, záleží mimo jiné na tom, kolik lidí považuje svůj příspěvek za rozhodující.
 
 ## Námitka
 
-Uvažuje tak všech deset domácností. I když si každý cení opravy na $150, každý může čekat navždy, než někdo jiný vloží prvních $100.
+Budou-li všichni čekat na platbu ostatních, nemusí dojít ani k opravě, která by každé domácnosti přinesla víc, než kolik by činil její podíl na nákladech.
 
 ## Odpověď
 
-Zvažte současná rozhodnutí. S přesně osmi sliby pokrývajícími $ 800 by každý signatář přišel o $ 50 tím, že by se stáhl a každý kolemjdoucí by přišel o $ 100 tím, že by se připojil. Nikdo nechce přepínat. Devátý příspěvek by jen seděl v rezervě, o které se předpokládá, že nemá žádnou další hodnotu.
+Deset domácností se současně rozhoduje, zda přislíbí 100 dolarů na opravu za 800 dolarů. Oprava každé domácnosti ušetří 150 dolarů a platí se jen při dosažení cíle. Přispěje-li právě osm domácností, každá z nich by odstoupením ztratila čistou úsporu 50 dolarů. Další domácnost by připojením přišla o 100 dolarů, pokud peníze nad potřebnou částku nepřinášejí další užitek. Nikdo si tedy jednostrannou změnou nepolepší.
 
 ## Meze argumentu
 
-Kdekoliv od nuly do šesti slibů může být také rovnováha. Další podepisující nemůže zahájit opravu, takže nikdo nezíská tím, že se pohybuje sám. A [[refund-bonus|bonus za neúspěšný pokus]] mění tuto motivaci.
+Totéž platí i při nule až šesti příslibech, protože ani s jedním navíc by se cíle nedosáhlo. Samotná existence rovnováhy, při níž se oprava uskuteční, nám proto mnoho neříká o skutečném výsledku. Motivaci může změnit [[refund-bonus|odměna za příslib při neúspěchu sbírky]].

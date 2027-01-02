@@ -1,40 +1,50 @@
 ---
-title: "K donucení je třeba důvod."
+title: Kdo užívá donucení, měl by svůj zásah umět zdůvodnit.
 topic: Philosophy
 level: Beginner
 kind: Argument
-summary: "Z opravy budou mít prospěch všichni. Kdo k ní smí mechaničku přinutit?"
-tags: [Coercion, Is and ought, Justification, Natural law, Consequences]
-notes: [natural-law, argumentation, nap]
-challenges:
-  challenge-ph-skeptic: "Morální důvody jsou jen preference podepřené mocí."
-  challenge-ph-sacrifice: "Když prospěch převáží nad újmou, stačí to."
-  question-natural-law: "Už z lidské přirozenosti plyne, jaká máme práva."
-  question-argumentation: "Už účastí v debatě uznáváme soukromé vlastnictví."
-related: [moral-boundaries, argumentation, nap]
+summary: I když se shodneme na správnosti pravidla, můžeme se přít o to, kdo smí vynucovat jeho dodržování.
+tags:
+  - Coercion
+  - Is and ought
+  - Justification
+  - Natural law
+  - Consequences
+related:
+  - moral-boundaries
+  - argumentation
+  - nap
 sources:
-  - author: "Rachel Cohon"
-    title: "Hume’s Moral Philosophy"
-    year: "Spring 2025 edition"
+  - author: Rachel Cohon
+    title: Hume’s Moral Philosophy
+    year: Spring 2025 edition
     url: https://plato.stanford.edu/archives/spr2025/entries/hume-moral/
-    note: "Stanford Encyclopedia of Philosophy, oddíl 5 porovnává výklady přechodu od toho, co je, k tomu, co má být, v Pojednání o lidské přirozenosti, III.i.1."
-  - author: "Mark Murphy"
-    title: "The Natural Law Tradition in Ethics"
-    year: "Spring 2025 edition"
+    note: Stanford Encyclopedia of Philosophy, oddíl 5 porovnává výklady přechodu od toho, co je, k tomu, co má být, v Pojednání o lidské přirozenosti, III.i.1.
+  - author: Mark Murphy
+    title: The Natural Law Tradition in Ethics
+    year: Spring 2025 edition
     url: https://plato.stanford.edu/archives/spr2025/entries/natural-law-ethics/
-    note: "Stanford Encyclopedia of Philosophy, oddíly 2.1–2.4 rozlišují základní dobra, způsob jejich poznání a jednání, které od nás vyžadují."
+    note: Stanford Encyclopedia of Philosophy, oddíly 2.1–2.4 rozlišují základní dobra, způsob jejich poznání a jednání, které od nás vyžadují.
+notes:
+  - natural-law
+  - argumentation
+  - nap
+challenges:
+  challenge-ph-skeptic: Morální soudy jen vyjadřují preference těch, kdo mají moc.
+  challenge-ph-sacrifice: K ospravedlnění donucení stačí, když celkový prospěch převáží nad újmou.
+  question-natural-law: Naše práva vyplývají z lidské přirozenosti.
+  question-argumentation: Už samotnou účastí v debatě uznáváme soukromé vlastnictví.
+  challenge-ph-enforcement: Když někdo neplní povinnost, smíme ho k tomu přinutit.
 ---
 
-Ve vesnici se zastavilo čerpadlo. Eva ho umí za večer opravit. Padesát rodin by zase mělo pitnou vodu. Starosta hrozí, že Evu zamkne v dílně, dokud nebude hotovo. Ze které z těchto skutečností plyne, že smí otočit klíčem?
+O donucení mluvíme tehdy, když někoho silou nebo pod hrozbou postihu přimějeme, aby něco udělal nebo aby se určitého jednání zdržel. Stačí i věrohodná hrozba, které se všichni podřídí, takže k násilí vůbec nedojde. Kdo takovou hrozbu vysloví, omezuje druhému možnost rozhodovat se podle vlastního uvážení. Ten se proto může právem ptát, co zásah ospravedlňuje.
 
-## Najděte chybějící krok
+## Jaký důvod by obstál?
 
-Zkusme doplnit pravidlo. „Každý smí druhého přinutit ke krátkému zásahu bez rizika, pokud je to jediný způsob, jak zabránit něčí smrti.“ Teď se můžeme ptát, zda někomu hrozí smrt, jestli je jinde voda a zda smí starosta takto vyhrožovat. Údaj o čerpadle má v úvaze jinou roli než pravidlo o záchraně života. Právě takové přechody žádal vysvětlit už David Hume. [1]
+Když vysvětlíme, proč lidé dodržují zákon, můžeme se hodně dozvědět o účinnosti sankcí. Zda je vůbec správné tyto sankce ukládat, je další otázka. I kdybychom věděli, že určité omezení předchází úrazům, potřebujeme ještě vysvětlit, kdy ochrana druhých ospravedlňuje omezení něčí svobody a o kolik se riziko úrazu skutečně sníží. Právě zde se uplatní Humovo rozlišení mezi tím, co je, a tím, co má být. [1]
 
-## Copak ta potřeba není zřejmá?
+## Kdo má zásah obhájit?
 
-Zastánce přirozeného práva může namítnout, že už život a zdraví nám dávají důvody jednat. Připusťme to. Eva má možná povinnost čerpadlo opravit a soused ji tam možná musí odvézt. Pořád zbývá vysvětlit, kdo smí koho donutit a jakými prostředky. [2]
+Stejný požadavek platí pro vlastníka, který někomu násilím brání ve vstupu na pozemek, i pro úřad, který vymáhá pokutu. Při napadení může člověk zasáhnout okamžitě. I když svůj důvod nestihne předem vysvětlit, může být zásah oprávněný.
 
-## Stejná otázka u branky
-
-Co když naopak Eva násilím brání rodinám v cestě k prameni? I ona musí svůj postup zdůvodnit. Toto výchozí pravidlo ukládá důkazní břemeno každému, kdo chce použít sílu. Zda mu dostojí odkazem na své právo, nouzi nebo očekávané následky, je další otázka.
+Někteří filozofové odvozují povinnosti ze základních lidských dober, k nimž řadí život či poznání. I při shodě na jejich hodnotě zbývá určit, kdo je má chránit a za jakou cenu. Samotný požadavek zdůvodnění ponechává volbu morálního měřítka otevřenou. [2]

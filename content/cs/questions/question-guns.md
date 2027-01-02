@@ -2,8 +2,8 @@
 title: Stačí právo na sebeobranu k rozhodnutí o pravidlech držení zbraní?
 prompt: Pokud omezení zachraňuje životy, smím přesto trvat na právu vlastnit zbraň?
 next:
-  drug-prohibition: Může mi někdo zabránit, abych riskoval sám pro sebe?
-  civilian-immunity: Jaká rizika mohu přihlížejícímu v sebeobraně vnést?
+  drug-prohibition: "Smí mi někdo bránit v jednání, kterým ohrožuji jen sebe?"
+  civilian-immunity: "Jakému riziku smím při sebeobraně vystavit nezúčastněného člověka?"
 ---
 
 Rothbard rozlišuje mezi držením zbraně a vyhrožováním druhému člověku. Urza dodává, že dostupná zbraň může pomoci fyzicky slabšímu obránci. Předpokládá také, že pokud bude obtížnější získat střelnou zbraň, lidé častěji sáhnou po jiných prostředcích.

@@ -1,37 +1,37 @@
 ---
-title: "Mohl chudý Islanďan vymoci náhradu na mocném protivníkovi?"
+title: "Mohl se chudý člověk na středověkém Islandu domoci výkonu rozsudku?"
 topic: Law
 level: Intermediate
 kind: Critique
-summary: "Právo postoupit nárok pomůže, jen když ho někdo chce převzít."
+summary: "Možnost postoupit právní nárok nabízela člověku s omezenými prostředky cestu k získání silnějšího spojence."
 tags: ["Island", "Vymáhání", "Historické srovnání"]
-notes: [iceland, nonmembers, monopoly]
+notes: ["iceland", "nonmembers", "monopoly"]
 challenges:
-  question-iceland: "I středověký Island se opíral o společné právo a sněmy."
-  question-nonmembers: "Některé nároky nikdy nevynesou tolik, aby přilákaly kupce."
-  question-monopoly: "Úspěšní vymahatelé mohou nakonec zabránit vstupu všech soupeřů."
-related: [state-origins, equal-justice]
+  question-iceland: "Neměl středověký Island také veřejné instituce?"
+  question-nonmembers: "Člověk bez spojenců by možná nenašel nikoho, kdo by se případu ujal."
+  question-monopoly: "Jediný kupec právních nároků by mohl diktovat cenu."
+related: ["state-origins", "equal-justice"]
 sources:
   - author: "David D. Friedman"
     title: "Private Creation and Enforcement of Law: A Historical Case"
     year: "1979"
-    url: https://chicagounbound.uchicago.edu/jls/vol8/iss2/9/
-    note: "Journal of Legal Studies 8(2), s. 399–415. Oddíl IV a poznámky 34–35 o postoupení nároku. Odkaz na univerzitní záznam."
+    url: "https://chicagounbound.uchicago.edu/jls/vol8/iss2/9/"
+    note: "Journal of Legal Studies 8 (1979), oddíl IV, pozn. 34–35. Odkaz na univerzitní záznam. Přepis autora je uveden v přehledu zdrojů."
   - author: "Jesse L. Byock"
     title: "The Age of the Sturlungs"
     year: "1986"
-    url: https://viking.ucla.edu/publications/articles/age_of_the_sturlungs.pdf
-    note: "Continuity and Change, s. 27–30 a 36–40. Přední rody, vojenské odvody a dohoda s Norskem."
+    url: "https://viking.ucla.edu/publications/articles/age_of_the_sturlungs.pdf"
+    note: "Historická kapitola, s. 27–30 a 36–40, o soustředění moci."
 ---
 
-Podle Davida Friedmana mohl poškozený na středověkém Islandu postoupit svůj právní nárok někomu, kdo měl lepší možnosti ho prosadit. Mocnější spojenec mohl případ převzít pro peníze či prestiž. Člověk s málo spojenci tak získal možnost vyjednávat. [1]
+David Friedman popisuje soustavu, v níž mohl soud spor rozhodnout, ale výkon rozhodnutí závisel na stranách a jejich příznivcích. Poškozený mohl případ přenechat někomu, kdo měl prostředky se ho ujmout, někdy za úplatu. Kdyby náhradu dokázalo vymoci více zájemců, mohla by jejich soutěž zajistit původnímu držiteli nároku značnou část jeho hodnoty. [1]
 
-## Za kolik se nárok prodá?
+## Co když je žalovaný mocný?
 
-Představme si přiznanou náhradu ve výši 100. Pokud je šance na vymožení jedna ku pěti a vedení sporu stojí 30, očekávaný peněžní výnos po odečtení nákladů je záporný už před zaplacením poškozenému. Kupec může stále ocenit prestiž. Právě proti nejsilnějšímu protivníkovi ale může být nejtěžší najít zájemce.
+Zájemce o nárok zvažuje očekávaný výnos, náklady na vymáhání i nebezpečí odvety. Pokud se žalovanému dokáže postavit jen několik lidí a ti jsou zároveň jeho spojenci, může mít i oprávněný nárok nepatrnou prodejní cenu. Možnost prodeje pak poskytuje nejmenší ochranu právě tam, kde je nezávislé vymáhání nejdůležitější.
 
-## Zůstali soupeři nezávislí?
+## Nakolik se moc soustředila?
 
-Byock popisuje úsilí předních rodů o moc, případy nucení sedláků k boji a dohody s norskou korunou z let 1262–1264. Místní spolupráce přitom pokračovala. Události zpochybňují představu trvalé volné soutěže. Nelze z nich vyvodit, že každý systém decentralizovaného vymáhání práva musí zaniknout. [2]
+Friedman připouští, že jeho argument závisí na rozptýlení moci. Jesse Byock popisuje, jak se ve třináctém století soustřeďoval vliv v rukou předních rodin, ale také jak omezené byly jejich možnosti poroučet svobodným sedlákům a udržovat ozbrojené síly. Pouhý počet vlivných rodin tyto meze nevystihuje. [1] [2]
 
-Další užitečný pramen by doložil případ slabého žalobce proti mocnému odpůrci a částku, která žalobci po vymožení skutečně zůstala.
+Oba prameny popisují právní možnosti a politické poměry. Pro posouzení rovného přístupu ke spravedlnosti bychom potřebovali vědět i to, které oběti získaly podporu, kolik obdržely a jak často se mocní odpůrci rozhodnutí podřídili. Z dochovaných příkladů úspěšného vymáhání tyto podíly neurčíme.

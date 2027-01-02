@@ -14,6 +14,7 @@ tags:
   - Cybernetics
   - Allende
   - History
+sourceNumbers: [1, 2, 3, 4, 5]
 readings:
   - cybersyn
   - calculation-debate

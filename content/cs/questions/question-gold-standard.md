@@ -1,10 +1,10 @@
 ---
 title: Zabránil by zlatý standard krizím?
-prompt: Když zlato zaručuje poctivé peníze, proč docházelo k bankovním panikám i za zlatého standardu?
+prompt: "Jak vysvětlit bankovní paniky v době zlatého standardu, jestliže má zlato zaručovat stabilitu peněz?"
 next:
-  fractional-reserves: Je to podvod půjčovat něco z mého vkladu?
-  deflation: Ublížily by klesající ceny pod zlato dělníky?
-  exchange-rates: Mohlo by stříbro cirkulovat vedle zlata?
+  fractional-reserves: "Jde o podvod, když banka část mého vkladu půjčí někomu jinému?"
+  deflation: "Škodil by za zlatého standardu pokles cen zaměstnancům?"
+  exchange-rates: "Mohly by se vedle zlata používat i stříbrné peníze?"
 ---
 
 Možnost směnit poukázku za gram zlata omezuje jejího vydavatele, pokud musí zlato skutečně vydat. K účtu vedenému ve zlatě, jak ho popisuje Urza, by stačila běžná platební karta. Elektronickým převodem nároku se otázka vydání zlata neřeší.

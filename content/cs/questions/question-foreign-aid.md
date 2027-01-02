@@ -2,8 +2,8 @@
 title: Pomáhá zahraniční pomoc domácnostem, nebo těm, kdo jim vládnou?
 prompt: Pokud může příspěvek nasytit rodinu ještě dnes, proč ho neposlat?
 next:
-  poverty: Odradily by spolehlivé transfery od práce?
-  charity: Mohli by dobrovolní dárci pokrýt dlouhou pohotovost?
+  poverty: "Odrazovala by pravidelná finanční pomoc lidi od práce?"
+  charity: "Dokázali by dobrovolní dárci financovat pomoc po celou dobu vleklé krize?"
 ---
 
 Rothbard rozlišuje mezi přímým darem a financováním cizí vlády z povinných daní. Příspěvek podmíněný nákupem strojů ze země dárce může prospět zvýhodněnému vývozci a vesnici zanechat zařízení, které tam nikdo neumí opravit.

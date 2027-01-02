@@ -1,23 +1,23 @@
 ---
-title: Uznávám kapitalismus už tím, že s vámi debatuji?
+title: "Zavazuji se už účastí v debatě k uznání kapitalismu?"
 next:
-  self-ownership: Proč musím přijmout plné vlastní právo mluvit svobodně?
-  ownership: Jak mi má právo argumentovat dává práva na půdu?
-  commons: Mohl bych bránit kolektivní vlastnictví, aniž bych si odporoval?
-  natural-law: Vyplývají z lidské přirozenosti jednoznačně libertariánská práva?
-  free-speech: Chrání svoboda projevu kritika i před soukromým vlastníkem?
+  self-ownership: "Vyžaduje samostatný úsudek plné sebevlastnictví?"
+  ownership: "Jak by z práva argumentovat mohl vzniknout nárok na půdu?"
+  commons: "Mohu hájit společné vlastnictví, aniž bych si odporoval?"
+  natural-law: "Plynou z lidské přirozenosti právě libertariánská práva?"
+  free-speech: "Zavazuje svoboda projevu i soukromé vlastníky?"
 ---
 
-Podle Hanse-Hermanna Hoppeho už samotné předkládání argumentů předpokládá, že každý účastník smí rozhodovat o vlastním těle, které při debatě používá. Stejnou úvahu vztahuje i na vzácné zdroje, jimiž účastníci musejí disponovat, aby mohli žít a debatovat.
+Podle Hanse-Hermanna Hoppeho musí každý, kdo obhajuje určité pravidlo, respektovat podmínky umožňující věcný spor. Jestliže pravidlo popírá právo, které jeho zastánce musí při obhajobě sám uznat, dostává se tím do rozporu. Hoppe tuto úvahu vztahuje na rozhodování o vlastním těle i na nabývání zdrojů potřebných k jednání.
 
 ## Námitka
 
-Debatní klub mi může dovolit používat jeho mikrofon po dobu pěti minut při zachování kolektivního vlastnictví. Dočasná kontrola během diskuse se zdá být slučitelná s pravidly socialistického vlastnictví mimo ni.
+Robert Murphy a Gene Callahan zpochybňují dosah tohoto závěru. Mluvčí může během debaty potřebovat nerušeně užívat určitou věc, aniž by ji potom směl prodat. Dokonce i právo svobodně promluvit při dané příležitosti může být slučitelné s omezením projevu jindy. Které z těchto omezení by vedlo k logickému rozporu už při obhajobě pravidla?
 
 ## Odpověď
 
-Zkuste vyměnit mikrofon za ústa reproduktoru. Předseda, který si nárokuje právo diktovat každé slovo vaší odpovědi, se nemůže odvolat k této odpovědi jako k nezávislé dohodě. Případ pro [[self-ownership|osobní autorita]] dosáhne hlubšího než povolení klubu používat vybavení.
+Nejsilnější odpověď vychází z nezávislosti úsudku druhého účastníka. Kdo druhému předepíše jedinou přípustnou odpověď, nemůže ji pak vydávat za důkaz, že ho svými důvody přesvědčil. To mluví pro ochranu před zásahy do utváření a vyjadřování vlastního názoru. Pro závěr o [[self-ownership|plném sebevlastnictví]] je třeba zdůvodnit, proč se stejná ochrana musí vztahovat i na rozhodnutí mimo debatu.
 
 ## Meze argumentu
 
-Tato obhajoba stanoví podmínku pro nezávislý souhlas. Trvalé vlastnictví externích zdrojů stále vyžaduje účet nabytí, převod a vyloučení.
+Lidé se mohou shodnout, že by nikdo nepřežil, kdyby si k využití zdrojů musel předem vyžádat svolení všech budoucích zájemců. Stále se však mohou přít, zda prvním užíváním vzniká trvalé vlastnictví, chráněné užívací právo nebo povinnost podělit se o hodnotu půdy. Argument musí vysvětlit, v čem by obhajoba každého konkurenčního pravidla popírala samotnou možnost předkládat důvody.

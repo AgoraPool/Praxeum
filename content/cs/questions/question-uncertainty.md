@@ -1,6 +1,6 @@
 ---
 title: Lze jedinečné politické události přiřadit pravděpodobnost?
-prompt: Tyto volby se konají jen jednou. Když nelze změřit četnost výsledku, co má znamenat předpověď 70 %?
+prompt: "Co znamená předpověď, že má kandidát 70% šanci na vítězství, když stejné volby nelze opakovat?"
 next:
   math-models: Zaručuje formální přesnost i shodu se skutečností?
   expectations: Jak se firmy učí z chyb?

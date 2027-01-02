@@ -16,18 +16,19 @@ readings:
   - public-goods
 simulator: road-funding
 proof: Roads.pivotal_gain
+sourceNumbers: [1, 2]
 ---
 
-Make a binding pledge that the organizer can collect only when there is enough to hire the crew. An assurance contract lets you say yes to a finished job while refusing to finance a false start.
+Under an assurance contract, contributors commit to pay only if the campaign reaches a specified target. This protects a contributor against being charged when the project is underfunded.
 
 ## Objection
 
-The crew wants $800. I can put up $100, but the road will still be full of potholes if the others put up only $600.
+A promise of a refund helps little if the organiser can spend the money before the target is reached. Even a reliable refund cannot make other people contribute.
 
 ## Reply
 
-With $600 promised, your $100 stays in your pocket. With $700 promised, you decide the outcome. If smoother travel saves you $150, signing leaves you $50 ahead. At $800 already promised, [[free-rider|the arithmetic flips again]].
+The model assumes enforceable pledges and an $800 repair. If others pledge $600, a further $100 triggers no payment. At $700 it makes the difference between repair and no repair. A contributor who saves $150 from the work then gains $50 after paying. At $800 the project is already financed, so the incentive to [[free-rider|leave the cost to others]] returns.
 
 ## Limit
 
-The threshold protects against a shortfall. Someone still has to check the bids, hold the funds safely and make the contractor deliver.
+An independent custodian can reduce the risk of misusing deposits. A cost overrun or a contractor’s default requires separate terms about performance and liability.

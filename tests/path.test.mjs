@@ -19,6 +19,44 @@ import { repositoryMaps } from '../src/library/repository.ts'
 import { definitions } from '../src/glossary/index.ts'
 import { definitionArticle, termFor } from '../src/glossary/reading.ts'
 import titles from '../src/art/web/premises.json' with { type: 'json' }
+import { auditRoutes } from '../scripts/debate-routes.mjs'
+import { alternativeBranch } from '../src/library/branches.ts'
+
+test('all guided branches have sources, a continuation and the same targets in both editions', () => {
+  const { rows } = auditRoutes('en')
+  const cs = auditRoutes('cs').rows
+  for (const [id, row] of rows) {
+    assert.deepEqual(cs.get(id)?.targets, row.targets, id)
+    assert.ok(row.targets.length && row.sources && cs.get(id).sources, id)
+    if (steps.includes(id) || id.startsWith('challenge-')) {
+      const { en, cs: localized } = repositoryMaps
+      assert.deepEqual(
+        en.get(id).sources.map((s) => s.url),
+        localized.get(id).sources.map((s) => s.url),
+        id,
+      )
+    }
+    assert.equal(row.ends, row.recovered, id)
+    assert.equal(cs.get(id).ends, cs.get(id).recovered, id)
+  }
+})
+
+test('branch suggestions skip exhausted parents and unavailable targets', () => {
+  const trail = ['premise-law', 'first', 'second', 'third']
+  const hash = trail.reduce((s, id) => readingUrl(id, s), '')
+  const lookup = (id) => (id === 'missing' ? undefined : { id, title: id })
+  const choices = ({ id }) =>
+    new Map(
+      (id === 'first' ? ['second', 'missing', 'fresh'] : ['first']).map((key) => [key, undefined]),
+    )
+  const alt = alternativeBranch(trail, hash, lookup, choices)
+  assert.equal(alt.source.id, 'first')
+  assert.deepEqual(alt.options, [{ label: 'fresh', url: '#read/fresh/from-law/via-first' }])
+  assert.equal(
+    alternativeBranch(trail, hash, lookup, () => new Map()),
+    undefined,
+  )
+})
 
 test('three paths start independently and converge on a separate conclusion', () => {
   assert.deepEqual(
@@ -43,6 +81,16 @@ test('language changes preserve the targets, order and reach of the debate', () 
       assert.notEqual(a.challenges[id], localized.challenges[id], a.id + ' → ' + id)
   }
   for (const n of builtinNotes) {
+    if (n.sourceNumbers) {
+      for (const texts of [en, cs]) {
+        const refs = texts.get(n.readings[0]).sources
+        assert.deepEqual(
+          texts.get('question-' + n.id).sources.map((s) => s.url),
+          n.sourceNumbers.map((i) => refs[i - 1].url),
+          n.id,
+        )
+      }
+    }
     const translated = localNotes[n.id].next
     assert.deepEqual(
       translated.map(([id]) => id),

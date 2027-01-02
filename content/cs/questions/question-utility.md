@@ -1,9 +1,9 @@
 ---
 title: Mohou být práva jednotlivce v rozporu s tím, co si přejí všichni?
-prompt: Pokud všichni dávají přednost jednomu výsledku, jak může svoboda vyžadovat ten druhý?
+prompt: "Mohou práva jednotlivce vyloučit výsledek, kterému všichni dávají přednost?"
 next:
-  natural-law: Co když místo toho začnu od univerzálního práva?
-  voluntary-slavery: Měly by mé současné preference vázat každou budoucí volbu?
+  natural-law: "Jak se závěr změní, vyjdeme-li z práv, která náležejí každému?"
+  voluntary-slavery: "Má mě dnešní rozhodnutí zavazovat při všech budoucích volbách?"
 ---
 
 Rothbard se ptá, proč by o právech měl rozhodovat součet spokojenosti všech lidí. Mohli bychom se vzdát porovnávání užitku mezi lidmi a uznávat jen zlepšení, na nichž se shodnou všichni. Sen ukazuje, že i tento slabší požadavek může být v rozporu s právem jednotlivce mít v některých volbách mezi dvěma možnostmi poslední slovo.

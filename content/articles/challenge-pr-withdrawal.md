@@ -1,35 +1,33 @@
 ---
-title: "Does a voluntary system still work when public enforcement ends?"
+title: "Can private agreements survive the loss of public enforcement?"
 topic: Law
 level: Intermediate
 kind: Critique
-summary: "The supplier always honors awards. Perhaps it fears a public court."
+summary: "Some agreements can be sustained by reputation, reciprocal obligations and the prospect of future trade. A serious test includes strangers and parties who expect never to deal again."
 tags: ["State capacity", "Somalia", "Transition", "Enforcement"]
-notes: [transition, historical-comparison, iceland, cospaia]
+notes: ["transition", "historical-comparison", "iceland", "cospaia"]
 challenges:
-  challenge-pr-iceland: "Medieval Iceland might have worked only for people with powerful friends."
-  question-cospaia: "A tiny territory may live off its larger neighbors."
-  question-transition: "The first armed faction could take over during the handover."
-  question-historical-comparison: "The surviving examples may be the exceptional cases."
-related: [state-origins, merchant-law, warlords]
+  challenge-pr-iceland: "Medieval Iceland offers a longer test of decentralized enforcement."
+  question-cospaia: "Cospaia might be a better case because it avoided a major state collapse."
+  question-transition: "A negotiated transfer could avoid the risks of a sudden collapse."
+  question-historical-comparison: "Historical examples may depend on powerful neighbours."
+related: ["state-origins", "merchant-law", "warlords"]
 sources:
-  - author: "Ken Menkhaus"
-    title: "Governance without Government in Somalia: Spoilers, State Building, and the Politics of Coping"
-    year: "2006–2007"
-    url: https://www.belfercenter.org/publication/governance-without-government-somalia-spoilers-state-building-and-politics-coping
-    note: "International Security 31(3), pp. 74–106. Abstract on local government arrangements, changes in interests and bargaining with weak state institutions."
+  - author: "Benjamin Powell, Ryan Ford and Alex Nowrasteh"
+    title: "Somalia after state collapse: Chaos or improvement?"
+    year: "2008"
+    url: "https://www.benjaminwpowell.com/scholarly-publications/journal-articles/somalia-after-state-collapse.pdf"
+    note: "Journal of Economic Behavior & Organization 67 (2008), §§2–3, pp. 659–668."
 ---
 
-The water company always pays damages when the village arbitrator orders it to. Perhaps it values its customers. Perhaps its lawyer knows the public court can seize its accounts. The same record of prompt payment fits both stories.
+When arbitration is backed by public courts, the possibility of enforcement can influence settlement even if nobody files a lawsuit. Counting how rarely a court intervenes therefore tells us little about what would happen if the option disappeared.
 
-## Find a case where the predictions diverge
+## Somalia after 1991
 
-Look for a supplier with little prospect of repeat trade and no reachable assets in the public court’s jurisdiction. Did it pay? If an independent custodian released a deposit, verify who controls the custodian and whether a court can reverse the transfer. Each answer locates a possible dependence.
+Powell, Ford and Nowrasteh described customary dispute settlement after the collapse of Somalia’s central government. Elders from different clans could seek agreement and call on another elder to resolve a dispute. Kinship groups bore compensation obligations when an offender would not pay. This gave relatives a reason to enforce judgments, while imposing liabilities based on family membership. A change of group required acceptance or the ability to form a new one. [1]
 
-## A historical check
+Their account also records regional administrations and different compensation for male and female victims of homicide. It supports the possibility of enforcement outside a national court system while raising serious objections about individual consent and equal treatment. [1]
 
-After Somalia’s central state collapsed in 1991, local and regional institutions provided some security and dispute resolution. Menkhaus describes how actors with new investments acquired reasons to support order while resisting the return of a central state. Their interests could also entrench local coercion. [1]
+## Which alternative matters?
 
-## What remains open?
-
-This history challenges the claim that all governance stops with a central government. A comparison with a dictatorship cannot tell a village whether abandoning a functioning appeals court would help. Count judgments that powerful losers actually honored and people denied a hearing, including those who fled.
+Some social indicators improved relative to the final years of dictatorship. Missing data, war, aid and recovery complicate the comparison. The relevant alternative to a functioning court system today may be reform of that system. Evidence of adaptation after a dictatorship cannot establish that withdrawing a more accountable institution would improve access to justice.

@@ -1,9 +1,9 @@
 ---
 title: Should the price of drinking water rise in a drought?
-prompt: Why should I skip a shower while my rich neighbor fills a pool?
+prompt: Is it fair to allocate scarce water by price when households have very different incomes?
 next:
-  resource-depletion: Will efficiency gains protect our wells?
-  minimum-wage: Could raising my pay make essentials affordable?
+  resource-depletion: Does efficient use slow the depletion of water reserves?
+  minimum-wage: Would a higher minimum wage improve access to necessities?
 order: 78
 kind: Ethical
 topic: Economics
@@ -25,20 +25,20 @@ sourceNumbers:
 group: Labor & trade
 ---
 
-A higher price per liter lets each household decide where it can save water most cheaply. Rothbard expects this to reduce demand without requiring officials to rank every use.
+Charging more for each additional liter gives households a reason to reduce consumption where they can most easily do so. Whether this is a fair response to drought also depends on how the tariff protects access to water for drinking, cooking and hygiene.
 
 ## Objection
 
-Ability to pay matters. A family on a tight budget may cut basic hygiene before a wealthy neighbor gives up a pool. A monopoly supplier could also profit from withholding water.
+A household with little disposable income may give up essential uses before a wealthy household cuts outdoor consumption. A rule limiting discretionary uses could protect basic needs more directly, especially where a single supplier controls access.
 
 ## Reply
 
-A fixed credit for essential needs could preserve a reward for saving the next liter. A utility experiment also found that comparisons with neighbors reduced use, especially among heavy users, though the effect faded.
+A fixed payment independent of water use can help cover essentials while preserving the saving from using one liter less. An alternative is to reserve a basic allowance and raise the price above it. Information can also help. In a randomized experiment in Georgia, households sent conservation advice, an appeal and a comparison with other users consumed about 4.8 percent less water over four months than the control group. The study did not test a change in prices.
 
 ## Limit
 
-Funding the credit and protecting large households need separate decisions. Clearing the market alone tells us little about [[resource-depletion|long-term supply]].
+Basic needs vary with household size, health and living conditions. Meter readings alone cannot show whether a household is going without essentials. The effects on [[resource-depletion|long-term reserves]] also depend on how much water returns to the source.
 
 ## Test
 
-During a drought, compare consumption, disconnections and unmet basic needs across income groups under a price increase with and without credits.
+For comparable drought conditions, how do prices with and without income support compare with limits on discretionary use? Check total demand, arrears, disconnections and reported shortages of water for basic needs separately by income and household size.

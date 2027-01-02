@@ -1,10 +1,10 @@
 ---
-title: Církevní charita a New Deal úleva
-locator: Charita založená na víře a dav během Velké hospodářské krize. Časopis veřejné ekonomie 91, s. 1043–1069, abstraktní.
+title: "Církevní dobročinnost a veřejná pomoc v době New Dealu"
+locator: "Journal of Public Economics 91 (2007), tab. 4–6 a závěry na s. 1064."
 ---
 
-S využitím šesti křesťanských denominací a variací v místních výdajích na pomoc autoři odhadují, že se vyrovná přibližně 30% výdajů na církev a 3% výdajů na New Deal. Stejná změna vypadá s každým jmenovatelem jinak.
+Odhadovaný pokles výdajů šesti amerických církví na dobročinné účely odpovídal zhruba 30 % jejich dobročinných výdajů a 3 % výdajů na New Deal. Obě čísla vyjadřují tutéž změnu v poměru k různým rozpočtům.
 
 ## Omezení
 
-Příčinné čtení potřebuje nástroje k posunu církevní charity pouze prostřednictvím veřejné úlevy. Odhady ponechávají reakci ostatních dárců a dlouhodobý účinek stažení pomoci nevyřešen.
+Výklad předpokládá, že vliv v Kongresu a omezení zadlužení jednotlivých států působily na dobročinnost prostřednictvím veřejné pomoci. Neurčuje, jak rychle by charita dokázala nahradit dnešní dávky při jejich omezení.

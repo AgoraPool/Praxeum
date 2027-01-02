@@ -1,23 +1,23 @@
 ---
 title: Dá se plánovat bez tržních cen?
 next:
-  falsifiability: Mohl by někdo tento argument vyvrátit?
-  opportunity-cost: Proč bych měl to, čeho se vzdáváme, měřit v penězích?
-  market-socialism: Co když dovolím veřejným podnikům používat ceny?
-  computation: Mohl bych počítači dodat dostatek informací?
-  math-models: Může rakouská ekonomie používat rovnice a experimenty?
+  falsifiability: "Co by tento argument vyvrátilo?"
+  opportunity-cost: "Proč měřit hodnotu nevyužitých možností v penězích?"
+  market-socialism: "Mohly by státní podniky obchodovat za tržní ceny?"
+  computation: "Mohl by počítač získat a zpracovat všechny potřebné informace?"
+  math-models: "Je rakouská ekonomie slučitelná s rovnicemi a experimenty?"
 ---
 
-U některých úkolů ano. Představte si, že všechny výrobní prostředky mají jediného vlastníka a nezávislí kupci už o ně nemohou soutěžit svými nabídkami. Mises se ptá, jak by vlastník zjistil, [[opportunity-cost|čeho se vzdává]], když dá jedné investici přednost před jinou.
+Znají-li technici cíl, výrobní postupy a dostupné zdroje, dokážou naplánovat výrobu i bez tržních cen. Mises se ptá, jak by jediný vlastník výrobních prostředků při rozhodování mezi investicemi zjišťoval [[opportunity-cost|hodnotu nejlepší nevyužité možnosti]].
 
 ## Námitka
 
-Dejme plánovací komisi přehled zásob oceli, kapacity všech závodů a seznam nutných oprav. Inženýři dokážou sestavit proveditelný plán.
+Plánovací orgán by mohl vypočítat přínos dodatečné jednotky každého omezeného zdroje, měnit cíle při nedostatku a opravovat předpovědi podle nákupů spotřebitelů. Cottrell a Cockshott ve svém návrhu výslovně počítají s cenami spotřebního zboží.
 
 ## Odpověď
 
-V příkladu s ocelí odpovídají stejné údaje o fyzických zdrojích dvěma situacím. V jedné by měla železnice dostat dvě dávky oceli, ve druhé šest. Každé pevné rozhodnutí založené jen na těchto údajích připraví v jedné ze situací plán nejméně o 8 dolarů z celkové hodnoty nabídek.
+V modelu rozdělování oceli dostává plánovač ve dvou situacích stejné údaje o fyzických možnostech výroby, ačkoli pokaždé je výhodné jiné rozdělení. Každá pevná volba založená pouze na těchto údajích ztrácí alespoň v jedné situaci nejméně osm dolarů v hodnotě nabídek. Pokud plánovač zná také poptávku, má k dispozici další informaci. Spor se pak týká toho, jak rychle jednotlivé instituce získávají nové návrhy, odhalují nadsazené přínosy a přesouvají zdroje z neúspěšných projektů.
 
 ## Meze argumentu
 
-Důkaz se vztahuje právě na tento nedostatek informací. Komise, která zjistí, na kterých opravách nejvíc záleží, ho může překonat.
+Důkaz platí při daném rozsahu informací a zvoleném cíli. Otevřená zůstává výkonnost průběžně upravovaných plánů i otázka, zda ochota platit přiměřeně vystihuje společenské priority.

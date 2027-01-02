@@ -11,6 +11,8 @@ export interface Note {
   limit: string
   next: [string, string][]
   readings: string[]
+  /** One-based positions in the first bundled reading's bibliography. */
+  sourceNumbers?: number[]
   simulator?: string
   proof?: string
   article?: string

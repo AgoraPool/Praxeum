@@ -1,8 +1,8 @@
 ---
 title: Může zaměstnavatel vydělat na tom, že nechá pracovní místo neobsazené?
-prompt: Když by další zaměstnanec obchodu vydělal peníze, proč nechat místo volné?
+prompt: "Proč obchod neobsadí volné místo, když by přijetím dalšího zaměstnance vydělal?"
 next:
-  unions: Mohl by odborový svaz vyjednat stejnou expanzi?
+  unions: "Mohly by odbory vyjednat současně vyšší mzdy i přijetí dalších zaměstnanců?"
   workers: Jak snadné je pro mě odejít?
 ---
 

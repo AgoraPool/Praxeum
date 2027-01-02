@@ -1,25 +1,25 @@
 ---
-title: Fungovalo někdy právo bez státu?
-prompt: Kdyby anarchie fungovala, už by ji někdo vyzkoušel.
+title: "Fungovalo někdy právo bez státu?"
+prompt: "Historické příklady často pocházejí z malých obcí nebo z míst pod cizí vojenskou ochranou. Co z nich lze vyvodit?"
 next:
-  transition: Jak se dostaneme odtud?
-  iceland: Kdo vymáhal rozsudek na Islandu?
+  transition: "Mohly by státní instituce předat pravomoci bez vzniku mocenského vakua?"
+  iceland: "Kdo vymáhal rozsudky na středověkém Islandu?"
 ---
 
-Lidé už dokázali řešit spory i bez ústřední autority, která by určovala všechna pravidla. Záleží na tom, zda zkoumáme řešení konkrétního sporu, nebo fungování celé společnosti.
+Některá společenství dokázala řešit určité spory bez ústředního soudu. Chceme-li posoudit fungování práva bez státu obecněji, potřebujeme rozlišit místní pravidla od ochrany zajišťované odjinud a zjistit, kdo měl k obojímu přístup.
 
 ## Námitka
 
-Těžební tábor může záviset na národní obraně, vyloučit cizince a užívat si neobvykle snadný odchod. Válka po zhroucení státu by mohla zahltit místní pořádek.
+Zprávy z těžebních oblastí amerického Západu popisují dohody mezi horníky. Pořádek uvnitř sdružení se mohl opírat o vojenskou ochranu zvenčí a současně vylučovat původní obyvatele, o jejichž práva k půdě také šlo.
 
 ## Odpověď
 
-Zeptejte se, o kterých sporech tábor rozhodl a čí nároky uznal. Důkazy o dobrovolném postupu odpovídají na kategorický nárok na nemožnost tohoto úkolu. Zanechává otázky o [[nonmembers|outsideři]], obrany a dlouhodobé stability.
+Pravidla pro uznávání těžebních nároků ukazují, že účastníci dokázali část právní soustavy vytvořit sami. Přesvědčivější by byly doklady o tom, jak tytéž instituce zacházely s [[nonmembers|lidmi mimo sdružení]], zejména když se jejich zájmy střetly se zájmy členů.
 
 ## Meze argumentu
 
-Vybraný přeživší, zhroucená diktatura a moderní město čelí různým alternativám. Historický případ nemůže řadit celé režimy sám.
+Místní instituce může dobře fungovat vedle státu a přitom na něm záviset. Naopak násilí po pádu diktatury nám o možnostech dohodnutého předání pravomocí v době míru říká málo.
 
 ## Jak tvrzení ověřit
 
-Rekonstruujte spor, který překročil skupinové hranice. Zaznamenejte, kdo by mohl vypovídat, který úřad vynutil rozsudek a co se stalo poraženému.
+U sporu mezi příslušníky různých společenství lze sledovat, čí nároky se projednávaly, kdo směl vypovídat a kdo rozhodnutí prosadil. Do hodnocení patří i lidé, které někdo vytlačil z území dříve, než mohli nárok uplatnit.

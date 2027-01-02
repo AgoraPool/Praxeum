@@ -19,18 +19,19 @@ readings:
   - courts
   - restitution
   - ancap
+sourceNumbers: [1, 2, 3, 4]
 ---
 
-Rival legal associations could require a neutral referee when their own judges disagree. Each side can reject a biased forum before signing, and both can require the loser to pay from a bond.
+A court can have a financial interest in pleasing the party that brings it repeated business. The risk depends on how decision makers are chosen, who pays them and whether people can obtain an independent review.
 
 ## Objection
 
-A landlord brings hundreds of cases. A tenant brings one. A judge who depends on repeat business has a financial reason to favor the landlord, especially if every lease names the same court.
+A right to reject an arbitrator is less valuable to someone who lacks information about previous decisions. If every contract available to a tenant specifies the same tribunal, the ability to choose a landlord provides little choice over the hearing.
 
 ## Reply
 
-A tenants’ association could negotiate for many households at once. Each side nominates judges, the other strikes unacceptable names, and a lottery selects from the remainder. Published rulings would help both associations spot patterns of favoritism.
+A tenants’ association could pool information across cases and negotiate for appointments from an independent roster. Disclosure of financial ties and review for conflicts of interest would help expose bias. When rival tribunals disagree, their members can agree in advance on an appeal to another panel. The procedure needs a rule about what happens if one side refuses to participate.
 
 ## Limit
 
-A lease binds people who agreed to it. An assault victim may never have accepted the attacker’s forum. Compulsory enforcement against outsiders needs a [[nap|separate justification]].
+An agreement can specify how its parties will settle disputes. Applying its terms to someone injured by a stranger needs a [[nap|separate justification]] and a hearing that the injured person can actually obtain.

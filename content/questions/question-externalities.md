@@ -20,18 +20,19 @@ readings:
   - pollution
 simulator: ecp
 proof: Feedback.omitted_benefit
+sourceNumbers: [1, 3]
 ---
 
-Private bids can undervalue a project with benefits that spill over to neighbors. An anarcho-capitalist would first try to organize those beneficiaries into a voluntary funding agreement.
+A benefit to people who do not pay for a project can make it worthwhile even when the buyer’s own gain falls short of its cost. Economists call that unpriced benefit a positive externality.
 
 ## Objection
 
-A railway takes noisy trucks off a residential street. Each household would prefer its neighbors to pay, so a valuable upgrade could go unfunded.
+Residents may welcome quieter streets if freight moves from road to rail. Each household would still benefit if its neighbours alone paid for the change. A railway choosing projects by revenue could then reject a worthwhile investment.
 
 ## Reply
 
-Set rail demand to 3 with room for at least four lots. A fourth rail lot earns $22 and displaces $24 of bridge work. If residents gain $4, the move adds $2 overall. A neighborhood association could pledge $3 conditional on the upgrade, making it worthwhile for the railway while leaving residents a collective gain.
+In the model, an extra allocation to rail earns $22 and displaces work worth $24. If residents gain $4, the combined gain is $2. A conditional payment of $3 by residents would cover the railway’s $2 disadvantage and leave residents $1 better off in total. The figures identify room for agreement and explain why coordination matters.
 
 ## Limit
 
-This assumes the association can collect the pledge. Scattered beneficiaries make the [[public-goods|free-rider problem]] harder.
+The calculation assumes that the benefits can be measured in comparable dollars and that the residents can organise at a cost below the surplus. With many beneficiaries, [[public-goods|free riding]] or the cost of collecting contributions can prevent agreement.

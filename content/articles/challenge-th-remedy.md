@@ -1,39 +1,50 @@
 ---
-title: "Can one flooded shop shut down the village water supply?"
+title: When should a court order harmful activity to stop?
 topic: Law
 level: Intermediate
 kind: Argument
-summary: "Stopping a leak and stopping the only pump have different consequences. Who gets to choose the remedy?"
-tags: ["Injunctions", "Damages", "Nuisance", "Holdout", "Boomer v Atlantic Cement"]
-notes: [holdout, restitution, water]
-challenges:
-  question-holdout: "An owner who can veto a project can demand almost all its gains."
-  question-water: "A tanker may be available only to those who can pay."
-  question-restitution: "Damages alone can make repeated trespass profitable."
-related: [pollution, roads, exclusion]
+summary: An injunction and an award of permanent damages give the parties different powers to decide whether the activity continues.
+tags:
+  - Injunctions
+  - Damages
+  - Nuisance
+  - Holdout
+  - Boomer v Atlantic Cement
+related:
+  - pollution
+  - roads
+  - exclusion
 sources:
-  - author: "New York Court of Appeals"
-    title: "Boomer v. Atlantic Cement Co."
+  - author: New York Court of Appeals
+    title: Boomer v. Atlantic Cement Co.
     year: "1970"
     url: https://www.nycourts.gov/reporter/archives/boomer_atlantic.htm
-    note: "26 NY2d 219, pp. 225–231. Compare the majority’s conditional injunction with Judge Jasen’s dissent on paying permanent damages."
-  - author: "Ronald H. Coase"
-    title: "The Institutional Structure of Production"
+    note: 26 NY2d 219, pp. 225–231. Compare the majority’s conditional injunction with Judge Jasen’s dissent on paying permanent damages.
+  - author: Ronald H. Coase
+    title: The Institutional Structure of Production
     year: "1991"
     url: https://www.nobelprize.org/prizes/economic-sciences/1991/coase/lecture/
-    note: "Prize lecture. The discussion of The Problem of Social Cost considers bargaining, legal entitlements and the cost of changing arrangements."
+    note: Prize lecture. The discussion of The Problem of Social Cost considers bargaining, legal entitlements and the cost of changing arrangements.
+notes:
+  - holdout
+  - restitution
+  - water
+challenges:
+  question-holdout: One owner could demand most of the project’s value in exchange for consent.
+  question-restitution: A wealthy polluter could simply pay to keep violating rights.
+  challenge-th-insolvency: A promise to pay later is worth little if the operator goes bankrupt.
 ---
 
-The pipe still leaks. Stopping the pump would keep the shop dry but interrupt drinking water for 500 homes. The village offers to pay for each spoiled crate. The shopkeeper refuses. Should the village have the power to force a sale of the right to stay dry?
+An injunction can require a defendant to end a nuisance. If the parties can negotiate a waiver, the affected owner decides whether to accept compensation. With permanent damages a court can instead fix a sum covering past and future interference. The distinction matters most when the owner would refuse to sell at the court’s valuation.
 
-## Why a court might set a price
+## The cement plant decision
 
-In Boomer v. Atlantic Cement, New York’s highest court ordered an injunction that the cement company could lift by paying permanent damages. The majority worried about the cost of closing a large plant. Judge Jasen objected to allowing a private company to keep causing substantial harm by paying for it. [1]
+In Boomer v. Atlantic Cement the majority emphasized the disparity between the harm to neighboring properties and the cost of closing the plant. It ordered an injunction that the company could lift by paying permanent damages. Payment would bar the owners and their successors from recovering again for the same nuisance. [1]
 
-## The owner’s strongest reply
+Judge Jasen objected that this would let a private company impose a continuing burden on neighboring land. Once the payment was made, the prospect of further claims by those owners would cease to encourage cleaner production. This concern becomes stronger when future health effects or opportunities to reduce pollution are hard to forecast. [1]
 
-A judge can count crates and still miss the value of keeping a family business open. A rule that makes the village obtain permission gives it reason to investigate a bypass before buying equipment. Yet an owner who waits until the trench is dug may be able to demand nearly the cost of abandoning the whole works. Bargaining itself can be costly. [2]
+## What each remedy requires
 
-## Separate the emergency from the permanent rule
+An injunction can encourage investment in prevention, yet it can make settlement difficult when many owners have to agree. Damages can avoid that bargaining problem while transferring the risk of undervaluation to residents. Following Coase, a comparison should include the costs of finding the parties, negotiating terms and enforcing them. [2]
 
-Price an emergency tanker, a temporary diversion and a permanent rerouting. If a bypass is cheap, the village’s stark choice dissolves. If an immediate shutdown really would threaten lives, a defender of an emergency exception must still specify its duration, proof and compensation. Permission to pump tonight would not settle who can flood the shop next year.
+A court could set a deadline for abatement and allow interim compensation. That option needs monitoring and a credible response to missed deadlines. Whether a court may impose continued exposure at all also depends on the legal protection owed to the residents.

@@ -1,12 +1,12 @@
 ---
-title: Can the first owners close off an entire coast?
-prompt: I never agreed to your fence. How did walking to the sea become aggression?
+title: "Can the first owners close off an entire coast?"
+prompt: "What gives the first user of coastal land a right to prevent others from reaching the sea?"
 next:
-  work-or-starve: What if the owners offer me a job instead?
-  commons: What if my village already shared this landing?
-  road-access: Can I claim a route across an existing property?
-  immigration: Can private owners close a border to invited guests?
-  discrimination: Will competition make discrimination disappear?
+  work-or-starve: "Is a job offer voluntary if I have no other way to earn a living?"
+  commons: "What if people already shared access to the shore?"
+  road-access: "When can someone claim a right of way across private land?"
+  immigration: "Can owners bar invited visitors from crossing a border?"
+  discrimination: "Can competition eliminate discrimination?"
 order: 46
 kind: Logical
 topic: Philosophy
@@ -29,20 +29,20 @@ sourceNumbers:
 group: Rights & duties
 ---
 
-A rule of [[ownership|first use]] lets a boatbuilder invest without asking every future arrival for permission. It gives the builder a good reason to keep people clear of a working winch. Permanent control over every crossing takes a further argument.
+The case for [[ownership|first acquisition]] starts with the need for a stable rule about conflicting uses. A person who develops land needs a reasonable prospect of completing the work and using the result. That explains a claim against interference with the project. The question is whether it also establishes a power to prohibit every crossing indefinitely.
 
 ## Objection
 
-Four families build on the only four beaches. Each now claims the power to bar me from fishing even when crossing would interfere with nobody. How did their work give me that duty?
+If every practical route to a resource passes through private land, owners can collectively prevent access even without coordinating. Someone whose livelihood depends on reaching the coast may have to accept terms set by owners who never used the fishing grounds themselves. A theory of acquisition must explain why first use of one resource can give that much control over another.
 
 ## Reply
 
-A defender can appeal to a rule that binds everyone equally. But a rule reserving harmless passage at low tide could also protect every yard. Both rules secure the builder’s labor. Only one closes the entire coast.
+A broad right to exclude has practical advantages. It can reduce disputes about damage, privacy and who must maintain safe access. But a defined right of passage can also provide predictable boundaries. Where there was already a customary route, the original claim may have been limited from the beginning. Where no earlier route existed, a defender of compulsory access needs a separate argument from necessity or the terms of just acquisition.
 
 ## Limit
 
-An exception for necessity needs a workable boundary too. Someone has to assess the danger of a crossing and cover the cost of making it safe.
+A right of passage can itself impose serious burdens on the owner. Its justification depends on alternative routes, the urgency of access, the risk of damage and how maintenance and compensation are allocated.
 
 ## Test
 
-Keep the yards and their output identical. Allow a marked path for one idle hour. Which right of the builder would this violate, apart from the disputed right to exclude?
+Compare exclusive control with a specified right of passage under the same conditions of safety and investment. Which additional interest warrants exclusion, and would protecting it justify denying all practical access to the coast?

@@ -1,25 +1,25 @@
 ---
 title: Proč říkat daním krádež, když nám společnost umožňuje vydělávat?
 next:
-  charity: Mohly by dary nahradit sociální dávky?
-  public-goods: Proč bych platil, když moji sousedé pokrývají účet?
-  roads: Jak bych mohl postavit silnici bez daní?
-  ownership: Co dělá můj příjem před zdaněním právem můj?
-  tax-capacity: Může město po snížení daně vybrat víc?
-  public-debt: Dlužíme v případě státního dluhu sami sobě?
-  tax-incidence: Může se daň ze zisku promítnout do nižších mezd?
+  charity: "Mohly by dary nahradit sociální dávky?"
+  public-goods: "Proč platit za službu, kterou už uhradili sousedé?"
+  roads: "Jak by se stavěly silnice bez daní?"
+  ownership: "Na čem se zakládá můj nárok na celý příjem před zdaněním?"
+  tax-capacity: "Může město po snížení daně vybrat víc?"
+  public-debt: "Komu dlužíme peníze, když se zadluží stát?"
+  tax-incidence: "Může se daň ze zisku promítnout do nižších mezd?"
 ---
 
-Podle Rothbarda má na sjednanou mzdu přednostní nárok ten, kdo si ji vydělal. Nucený výběr tento nárok porušuje, pokud výběrčí neprokáže existenci dluhu nebo jiného práva na platbu.
+Označit zdanění za krádež předpokládá určitou teorii vlastnictví. Rothbard vychází z nároku člověka na příjem z oprávněné výroby a směny. Podle tohoto pojetí je třeba povinnou platbu zdůvodnit i tehdy, když se z ní hradí užitečné služby.
 
 ## Námitka
 
-Soudy vymáhají smlouvy, školy školí pracovníky a veřejné komunikace přinášejí zákazníkům. Samotná mzda závisí na institucích podporovaných daněmi. Zacházet s každým dolarem před zdaněním jako s morálně usazeným předpokládá odpověď.
+Murphy a Nagel upozorňují, že vlastnická pravidla, soudy a veřejné služby spoluurčují, kolik si kdo může vydělat. Příjem před zdaněním v jednom uspořádání je proto sporným měřítkem toho, kolik by si lidé po právu směli ponechat v jiném.
 
 ## Odpověď
 
-Tesař těží z městské protipovodňové bariéry. I když to vytvoří povinnost sdílet své náklady, rada stále dluží vysvětlení, že jí účtovala, aby dotovala konkurenční obchod. Vyhodnoťte účel, částku a autoritu, která stojí za jednotlivými dávkami.
+Námitka zpochybňuje představu, že o morálním nároku rozhoduje částka na výplatní pásce. Instituce, na nichž příjmy závisí, lze přesto financovat různými způsoby. Kdo povinnost platit odvozuje ze vzájemného prospěchu, musí vysvětlit, proč lidé dluží právě tuto částku, kdo ji smí vybírat a jak se mohou bránit nepřiměřeným požadavkům.
 
 ## Meze argumentu
 
-Tato výzva ponechává tvrdý případ pro odpůrce všech daní. Spravedlivé příspěvky k nepostradatelnosti [[public-goods|Sdílená ochrana]] může být dlužno i bez individuálního souhlasu.
+Morální obhajoba daně a odhad, [[tax-incidence|kdo skutečně ponese její náklady]], odpovídají na různé otázky. Při srovnání uskutečnitelných možností záleží na obou.

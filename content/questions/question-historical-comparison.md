@@ -1,9 +1,9 @@
 ---
-title: Has stateless law ever worked?
-prompt: If anarchy worked, someone would already have tried it.
+title: "Has law ever worked without a state?"
+prompt: "Historical examples often involve small communities or outside military protection. How strong is the evidence?"
 next:
-  transition: How do we get from here to there?
-  iceland: Who enforced a judgment in Iceland?
+  transition: "Could public institutions withdraw without leaving a power vacuum?"
+  iceland: "Who enforced judgments in medieval Iceland?"
 order: 107
 topic: Law
 level: Intermediate
@@ -17,6 +17,7 @@ kind: Empirical
 readings:
   - state-origins
 sourceNumbers:
+  - 8
   - 1
   - 3
   - 4
@@ -24,20 +25,20 @@ sourceNumbers:
 group: Public institutions
 ---
 
-People have resolved disputes without a central authority supplying all of the rules. The unit of observation matters.
+Communities have settled particular disputes without a central court. To assess a wider claim about stateless law, distinguish the rules people made locally from the protection they obtained elsewhere and ask who had access to each.
 
 ## Objection
 
-A mining camp may depend on national defenses, exclude outsiders and enjoy unusually easy exit. Warfare after a state collapses might overwhelm local order.
+Accounts of mining districts in the American West describe agreements among miners. Order within an association could coexist with outside military protection and the exclusion of Indigenous people whose rights to the land were at stake.
 
 ## Reply
 
-Ask which disputes the camp decided and whose claims it recognized. Evidence of voluntary procedure answers a categorical impossibility claim for that task. It leaves questions about [[nonmembers|outsiders]], defense and long-run stability.
+Local rules for recognizing mining claims show that participants could organize part of a legal system themselves. A stronger case would document how the same institutions treated [[nonmembers|people outside the association]], especially when their interests conflicted with those of members.
 
 ## Limit
 
-A selected survivor, a collapsed dictatorship and a modern city face different alternatives. A historical case cannot rank entire regimes by itself.
+A functioning local institution can survive alongside a state and still depend on it. Conversely, the violence following a dictatorship’s collapse tells us little about a negotiated transfer of authority in peacetime.
 
 ## Test
 
-Reconstruct a dispute that crossed group boundaries. Record who could testify, which authority enforced the verdict and what happened to the loser.
+Trace a dispute between members of different communities. Whose claims could be heard, who could give evidence and who enforced the outcome? Include people displaced before they could bring a case.

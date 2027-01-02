@@ -1,9 +1,9 @@
 ---
 title: Ověřilo Portugalsko argumenty pro legalizaci drog?
-prompt: Když zákaz působí tolik škody, proč skončit u zrušení trestnosti držení drog?
+prompt: "Jestliže zákaz drog působí tolik škod, proč zrušit tresty jen za jejich držení?"
 next:
-  guns: Rozšiřuje se právo volby na nebezpečný předmět?
-  fraud: Kdo je odpovědný, pokud prodejce špatně uvádí, co je uvnitř?
+  guns: "Vztahuje se svoboda volby i na držení zbraní?"
+  fraud: "Kdo nese odpovědnost, když prodejce uvede nesprávné složení výrobku?"
 ---
 
 Rothbard i Urza hájí právo dospělých rozhodovat o vlastním těle. Předpokládají také, že legální prodej by snížil přirážky na černém trhu a ubylo by i některých krádeží. Portugalská reforma umožňuje tuto předpověď ověřit jen částečně.

@@ -1,6 +1,6 @@
 ---
 title: Can competing police firms serve the same landlords?
-section: Three bids for the same search
+section: "Whose interests does a security contract protect?"
 impact: 1
 evidence: 1
 study:
@@ -40,7 +40,7 @@ Follow tenants who challenged a search ordered by the landlord. Could they secur
 
 ## What the earlier reading missed
 
-The port example recognizes that workers lack the owner’s say. Medellín shows how rival centers of force can coexist, but tells us little about an appeal against the paying client.
+Evidence from Medellín shows how armed groups can coexist with public authorities. A separate question is whether tenants can obtain a hearing against the owner who hires the security provider.
 
 ## Read this passage in context
 

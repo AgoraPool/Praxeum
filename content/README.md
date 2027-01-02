@@ -28,29 +28,35 @@ The [three paths](https://agorapool.github.io/Praxeum/#debate) use ordinary arti
 
 ```yaml
 challenges:
-  question-ownership: "The first user made the pump, not the land."
-  question-commons: "The families could hold the spring in common."
+  question-ownership: "Why should first use give someone a lasting claim?"
+  question-commons: "Users could hold resources in common."
   challenge-ph-land: "We each deserve a share of the value nobody created."
   challenge-ph-return: "A deed may trace back to a violent seizure."
 ```
 
 Write the strongest version of each objection. Link to the reading that answers it directly. To go deeper, add an article in each language, give it its own objections and link it from the parent. Keep the same targets in the same order in both editions. A premise needs at least three choices, a focused reply at least two. The `notes` list still links the question index. Inside a [question](questions/question-ownership.md) the `next` links continue the argument. Only the order of the three paths and their starting claims is set in [path.ts](../src/library/path.ts).
 
-In [Studio](https://agorapool.github.io/Praxeum/#studio) enter one line per choice in **Debate choices**, for example `question-commons | The families could hold the spring in common.` Each choice is an optional application tag `["challenge", "question-commons", "The families could hold the spring in common."]` on the language’s NIP-23 article. The Markdown body remains readable in other clients.
+In [Studio](https://agorapool.github.io/Praxeum/#studio) enter one line per choice in **Debate choices**, for example `question-commons | Users could hold resources in common.` Each choice is an optional application tag `["challenge", "question-commons", "Users could hold resources in common."]` on the language’s NIP-23 article. The Markdown body remains readable in other clients.
 
 [Tři cesty](https://agorapool.github.io/Praxeum/#debate) tvoří běžné články. Otevřete [východisko](cs/articles/premise-property.md), [odpověď](cs/articles/challenge-ph-land.md) nebo [závěr](cs/articles/premise-conclusion.md). Pole `title` určuje znění tvrzení. V poli `challenges` zadejte název cílového souboru bez `.md` a přesnou námitku čtenáře. V obou jazycích zachovejte stejné cíle a jejich pořadí.
 
 ```yaml
 challenges:
-  question-ownership: "První uživatel vyrobil čerpadlo. Půdu ale nevytvořil."
-  question-commons: "Rodiny by mohly pramen vlastnit společně."
+  question-ownership: "Proč by prvnímu uživateli měl vzniknout trvalý nárok?"
+  question-commons: "Uživatelé by mohli zdroje vlastnit společně."
   challenge-ph-land: "Každému patří podíl na hodnotě, kterou nikdo nevytvořil."
   challenge-ph-return: "Na počátku řady převodů mohlo být násilné zabrání majetku."
 ```
 
-Pro další větev přidejte článek v obou jazycích, propojte ho s výchozím textem a uveďte další námitky. Ke každému východisku patří nejméně tři námitky, k podrobné odpovědi alespoň dvě. U [otázek](cs/questions/question-ownership.md) určují pokračování odkazy `next`. Ve Studiu zadejte v poli **Debate choices** každou volbu na samostatný řádek, například `question-commons | Rodiny by mohly pramen vlastnit společně.`
+Pro další větev přidejte článek v obou jazycích, propojte ho s výchozím textem a uveďte další námitky. Ke každému východisku patří nejméně tři námitky, k podrobné odpovědi alespoň dvě. U [otázek](cs/questions/question-ownership.md) určují pokračování odkazy `next`. Ve Studiu zadejte v poli **Debate choices** každou volbu na samostatný řádek, například `question-commons | Uživatelé by mohli zdroje vlastnit společně.`
 
 ### Keep links intact · Zachování odkazů
+
+For a question with a specific argument, choose the most relevant sources from its first linked reading. In the English header, `sourceNumbers: [1, 3]` selects the first and third entries of that reading’s bibliography in each language. Keep sources in the same order across both editions. Check the selection if you reorder the bibliography. For an ordinary question without this field, the reader uses the first two evidence records indexed primarily under that question.
+
+V anglické hlavičce otázky vyberte prameny z prvního článku uvedeného v poli `readings`. Zápis `sourceNumbers: [1, 3]` vybere v obou jazycích první a třetí pramen. Zachovejte stejné pořadí zdrojů v obou vydáních a po úpravě seznamu ověřte, že odkazy stále vedou ke správným pramenům.
+
+An objection should make sense to a reader arriving directly from search. Explain the disputed inference and the strongest reason to reject it. For an empirical result, give the population, comparison, unit and limits of the estimate. Cite the section or table in the version you actually read. The [route audit](../docs/DEBATE-AUDIT.md) describes the checks for new branches.
 
 - **Ordinary articles** can start in either language. To add the other edition, use the same filename in the other folder. Both files have their own text and bibliography. See the [copyable example](#edit-in-github).
 - **Structured records** use the English header for shared IDs, proof links, source metadata, answer keys and ordering. Edit the text in either file. Keep the existing section order and paragraph layout. Question links use `[[roads|the road question]]`. Translate the label and preserve the ID. A `study-u17` links to `book-u17` and to sources by key. Each source and worked example has its own file.

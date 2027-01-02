@@ -1,9 +1,9 @@
 ---
 title: Kdo uhasí požár, když zapomenu zaplatit?
-prompt: Kvůli jednomu nezaplacenému účtu budou hasiči přihlížet, jak hoří dům.
+prompt: "Co zabrání tomu, aby hasiči odmítli zasáhnout kvůli nezaplacenému účtu?"
 next:
-  service-quality: Co by mělo zadávat servisní smlouvy?
-  child-rescue: Kdy se ze záchrany stane povinnost?
+  service-quality: "Podle čeho se má ve smlouvě posuzovat kvalita služby?"
+  child-rescue: "Kdy má člověk povinnost zasáhnout na záchranu dítěte?"
 ---
 
 Pojišťovna může zaplatit rychlý zásah všude, kde požár ohrožuje její klienty. Dohodou mezi sousedy lze tuto ochranu rozšířit na všechny adresy v dané oblasti.

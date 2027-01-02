@@ -1,18 +1,18 @@
 ---
 title: Does efficient irrigation technology lead to reduced groundwater extraction? Empirical evidence
-locator: Journal of Environmental Economics and Management 67(2), pp. 189–208. Abstract, dropped-nozzle center pivots in western Kansas.
+locator: "Journal of Environmental Economics and Management 67(2), pp. 189–208. Author manuscript dated December 3, 2013, Tables 2, 5 and 7. Total extraction, crop choice and differences across districts."
 order: 286
 kind: Paper
 author: Lisa Pfeiffer and C.-Y. Cynthia Lin
 year: "2014"
-url: https://ideas.repec.org/a/eee/jeeman/v67y2014i2p189-208.html
+url: "https://www.des.ucdavis.edu/faculty/Lin/PfeifferLin_irrigationtechnology_paper.pdf"
 notes:
   - resource-depletion
   - water
 ---
 
-More efficient technology raised average groundwater extraction in this setting, partly because farmers changed crops.
+In western Kansas, a shift to more efficient irrigation equipment was associated with higher average groundwater extraction per field. Farmers also changed which crops they grew.
 
 ## Limit
 
-Farm withdrawals and net basin depletion can differ when water returns to an aquifer. Changes in crop choice depend on local opportunities and water rights.
+Separate estimates for five districts showed a statistically significant increase in only two. Gross withdrawals also differ from net depletion if some water returns to the aquifer.

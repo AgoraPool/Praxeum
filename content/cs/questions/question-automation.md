@@ -1,9 +1,9 @@
 ---
 title: Vytvářejí stroje dost nových míst pro lidi, které připravily o práci?
-prompt: Když mou práci převezme robot, kdo mi dá peníze, abych si mohl koupit to, co vyrobí?
+prompt: "Když mě v práci nahradí robot, za co si koupím jeho výrobky?"
 next:
-  factory-wages: Přibrali pracovníci během industrializace rychle?
-  trade-shock: Je ztráta zaměstnání kvůli dovozu něco jiného?
+  factory-wages: "Jak rychle si dělníci během industrializace polepšili?"
+  trade-shock: "V čem se liší ztráta práce kvůli dovozu od ztráty práce kvůli automatizaci?"
 ---
 
 Když zlevní domácí spotřebič, zbude kupujícím víc peněz na jiné nákupy. Jejich útraty mohou dát práci dalším lidem. Urza připomíná povolání, která mohla vzniknout díky tomu, že k výrobě potravin stačilo méně lidí.

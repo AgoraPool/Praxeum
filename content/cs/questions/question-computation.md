@@ -1,9 +1,9 @@
 ---
 title: Dokázala by umělá inteligence vyřešit problém ekonomické kalkulace?
 next:
-  knowledge: Která fakta by se můj software těžko učil?
-  participation: Mohl bych přimět pracovníky, aby navrhli alternativy?
-  calculation: Co mohu dokázat o chybějících informacích?
+  knowledge: "Které informace by software získával jen obtížně?"
+  participation: "Co kdyby různé možnosti navrhovali sami pracovníci?"
+  calculation: "Jak lze prokázat, že plánovači chybějí důležité informace?"
 ---
 
 Rychlejší výpočty usnadňují podrobné plánování. Zbývá však objevit i [[opportunity-cost|další možná využití stejných zdrojů]], která do systému dosud nikdo nezadal.

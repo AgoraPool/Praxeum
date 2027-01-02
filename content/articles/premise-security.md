@@ -1,35 +1,33 @@
 ---
-title: "People need protection from their protectors too."
+title: "Who can hold a security provider accountable?"
 topic: Law
 level: Beginner
 kind: Argument
-summary: "The bridge patrol stops theft. Can a villager safely dismiss it?"
+summary: "An effective security service can stop an attack. It also has the means to intimidate people who challenge its actions."
 tags: ["Protection", "Defense", "Police", "Medellín"]
-notes: [defense, crime-displacement, protection-cartel, warlords]
+notes: ["defense", "crime-displacement", "protection-cartel", "warlords"]
 challenges:
-  challenge-pr-cartel: "Armed firms can divide the territory and keep rivals out."
-  question-crime-displacement: "The guards may just push theft onto the next street."
-  question-defense: "A village patrol cannot stop an invading army."
-  question-nonmembers: "Nobody has a reason to defend a penniless outsider."
-related: [warlords, civilian-protection, equal-justice]
+  challenge-pr-cartel: "Armed providers could agree to divide territory and punish anyone who competes."
+  challenge-pr-scale: "Defence against invasion needs coordination beyond a local service."
+  question-crime-displacement: "Protecting one street can divert crime to the next."
+  question-nonmembers: "Someone without a contract may have no way to challenge an arrest."
+related: ["warlords", "civilian-protection", "equal-justice"]
 sources:
   - author: "Christopher Blattman, Gustavo Duncan, Benjamin Lessing and Santiago Tobón"
     title: "Gang Rule: Understanding and Countering Criminal Governance"
     year: "2025"
-    url: https://ideas.repec.org/a/oup/restud/v92y2025i3p1497-1531..html
-    note: "Review of Economic Studies 92(3), pp. 1497–1531. Abstract on interviews and a geographic comparison using the 1987 boundary changes in Medellín."
+    url: "https://osf.io/5nyqs/download"
+    note: "Review of Economic Studies 92 (2025), pp. 1497–1531. Author manuscript of 30 July 2024, pp. 10–12 and §6.1, Table 3."
 ---
 
-The bridge patrol catches a thief and returns a bicycle. Next week the captain demands a fee from everyone crossing, including people who never hired him. A low theft rate would miss the danger.
+A customer can dismiss a contractor who fails to protect a building. A bystander injured during a search may never have chosen that contractor. If there is a dispute about the use of force, both people need a way to present evidence and obtain a remedy that the provider cannot simply ignore.
 
-## Why might competition help?
+## What could constrain the use of force?
 
-Several buyers could hire different patrols, keep control of the bridge keys and require guards to post deposits with independent custodians. A guard who takes a bicycle unlawfully risks losing the deposit. The owner needs a way to bring a claim even without a contract.
+Competing providers can lose clients or insurance after misconduct. This requires independent information, alternatives and some protection against retaliation. A public police force can face judicial review and rules that apply equally to everyone. Its position also makes it difficult for residents to replace it, particularly when investigations depend on evidence held by the police.
 
-## When two forces coexist
+## Lessons from Medellín
 
-A study in Medellín found stronger gang governance nearer state security in areas affected by boundary changes, especially where drug profits were at stake. Gang leaders described keeping order to protect those profits. Two providers of order can reinforce each other. The study concerns criminal governance. Competition between insurers remains a separate question. [1]
+Researchers compared nearby blocks assigned to public security offices at different distances after administrative boundaries changed. Where access to the state improved, residents also reported more activity by gangs in managing local disputes and disorder. One explanation is that maintaining order helped gangs protect income from illicit markets. [1]
 
-## Try to dismiss the captain
-
-Can the victim report abuse, collect an award and cross the bridge tomorrow without retaliation? Ask the same of a police department with public oversight. If a legal remedy exists only on paper, counting providers or elections tells us very little about protection.
+These gangs had sources of power quite different from those of a lawful security contractor. The evidence challenges the assumption that one armed organization automatically displaces another. Whether residents can refuse demands safely remains central to judging either system.

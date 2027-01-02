@@ -3,7 +3,7 @@ title: "Can a town defend itself without ruling its residents?"
 topic: Ethics
 level: Advanced
 kind: Critique
-summary: "A threatened port tests the draft, protection of civilians and a minority’s right to leave."
+summary: "A right to resist aggression leaves open the limits of conscription, risks to civilians and the rights of dissenting minorities."
 tags:
   - "War"
   - "Conscription"
@@ -49,8 +49,8 @@ sources:
   - author: "Lisa Hultman, Jacob Kathman and Megan Shannon"
     title: "United Nations Peacekeeping and Civilian Protection in Civil War"
     year: "2013"
-    url: https://ideas.repec.org/a/wly/amposc/v57y2013i4p875-891.html
-    note: "American Journal of Political Science 57(4), pp. 875–891. Journal abstract on RePEc describes personnel and civilian violence measures."
+    url: "https://jacobkathman.weebly.com/uploads/1/5/5/5/15556812/9_hultman-kathman-shannon-ajps2013.pdf"
+    note: "American Journal of Political Science 57 (2013), Table 1, models 1, 4 and 5, and Figures 4–5."
   - author: "Allen Buchanan and Elizabeth Levinson"
     title: "Secession"
     year: "2021"
@@ -63,38 +63,38 @@ sources:
     note: "Quarterly Journal of Economics 112(4), pp. 1027–1056. Theoretical tradeoff and comparative statics summarized on RePEc."
 ---
 
-A town can have a just cause for resistance while lacking authority to draft a medic, expose a village to lethal danger or govern a district that votes to leave. Each decision puts someone different at risk. Each requires a separate defense.
+A community might have good grounds to defend itself and still lack authority to compel military service. The right to resist an attack concerns the conduct of the aggressor. A draft also restricts the freedom of people who have injured nobody.
 
-## One medic short
+## Who owes military service?
 
-An armed force approaches a port. A volunteer rescue service expects casualties but lacks a qualified medic. A surgeon who has never joined the service refuses to go. Can the town compel her?
+A shortage of trained medical personnel makes the conflict especially clear. Compelling specialists to serve could save lives while exposing them to a danger they never agreed to bear.
 
-Rothbard’s answer starts with the individual under attack. He may fight back or ask a neighbor to help. He acquired no authority over the surgeon by being attacked, so pooling his rights with those of other residents cannot supply it either. Rothbard even objects to forcing volunteers to finish a term of enlistment. [1]
+Rothbard argues that a person under attack may defend himself or ask for help. Since being attacked confers no authority over a neighbour, combining the rights of many victims cannot create that authority. He also opposes forcing volunteers to finish a term of enlistment. [1]
 
-A serious reply begins with the cost to the other volunteers. The surgeon benefits from their work. If every trained person can walk away when service becomes dangerous, those who remain bear a larger and perhaps fatal burden. A rule requiring everyone to take a fair turn could protect the very independence that refusal puts at risk.
+The strongest objection appeals to fairness. A trained specialist benefits from other people’s willingness to take risks. If everyone can withdraw as danger rises, the people who remain may bear a disproportionate burden.
 
-Separate two cases. A surgeon who turned down every appeal for help has made no promise. A surgeon who accepted the only post and concealed an intention to leave prevented the service from recruiting a replacement. A claim for the harm caused by that deception is easier to ground than a right to force either surgeon into danger. A general duty of emergency rescue would need an account of acceptable personal risk and who may judge it.
+A fraudulent promise to serve can prevent recruitment of a replacement. Compensation for losses caused by that deception requires a different justification from forcing someone into danger. A general duty of rescue would also need limits on personal risk and a fair procedure for deciding when they apply.
 
-Rothbard argues that a draft can make labor look cheap by moving part of its cost outside the budget. [1] Angrist used random differences in exposure to the Vietnam-era draft lottery to study the effect of military service on earnings. He estimated that white veterans in the early 1980s earned about 15 percent less than comparable nonveterans. The estimate concerns service induced by this setting. It supplies neither a universal wage penalty nor a valuation of what the war accomplished. [4]
+Rothbard argues that a draft shifts some costs outside the military budget. Angrist used differences in exposure to the Vietnam-era draft lottery to study earnings. He estimated that white veterans in the early 1980s earned about 15% less than comparable nonveterans. That estimate concerns a particular cohort and form of service. [1, 4]
 
-## There may be no second trial
+## Readiness before a crisis
 
-A subscription service could pay for reserves, train substitutes and test readiness in exercises. Urza points out an unusually serious difficulty for market selection. A poor restaurant can close while diners choose another. A failed defense can end the conditions under which anyone could try a different provider. He also distinguishes entering a territory from governing a dispersed population. A force seeking only control of the harbor may have little interest in governing its hinterland. [2]
+A voluntary association can train substitutes and pay for reserves. Urza emphasizes that a failed defence may destroy the conditions under which residents could choose a replacement. He also distinguishes capturing territory from governing a dispersed population. Occupying strategic infrastructure alone may serve an attacker’s aims. [2]
 
-A useful test would publish staffing commitments before a surprise exercise and measure actual coverage when several districts need help at once. Count a medic promised to three districts only once. Success would support a claim about readiness. It would leave the town’s performance under sustained attack uncertain.
+Exercises can test whether several districts have counted the same personnel among their reserves. They provide limited evidence on endurance under sustained attack.
 
-## The residents across the water
+## Civilian protection and intervention
 
-Suppose resisting an attack on the port exposes civilians across the water to foreseeable harm. Rothbard limits legitimate defensive violence to aggressors. A critic can ask what happens to port residents if avoiding every risk to outsiders allows a massacre. A defender of strict immunity can ask why danger to the port transfers a burden to innocent strangers. [1, 5]
+Rothbard restricts defensive force to aggressors. A policy of avoiding all risk to bystanders might nevertheless leave others exposed to mass killing. A justification for accepting risk must address the interests of both populations. [1, 5]
 
-International humanitarian law supplies a real alternative standard. It prohibits directing attacks at civilians, requires precautions and forbids expected incidental civilian harm excessive in relation to the concrete and direct military advantage anticipated. A standard for incidental harm gives no permission to target civilians as a means. Legal compliance would still leave the moral argument open. [6]
+International humanitarian law prohibits targeting civilians and requires feasible precautions. It also prohibits attacks expected to cause incidental civilian harm excessive in relation to the concrete and direct military advantage anticipated. The moral justification for exposing bystanders to any danger remains contested. [6]
 
-Could outsiders protect both groups? Rothbard fears collective security draws more states into local disputes. Hultman, Kathman and Shannon studied monthly observations from African conflicts in 1991–2008. Larger UN troop and police deployments were associated with fewer civilians targeted with violence. Deployment decisions respond to conditions on the ground, and peacekeeping differs from joining a war against a designated aggressor. The association warrants examining protection as well as escalation. [1, 7]
+Rothbard warns that intervention can draw additional states into a conflict. Hultman, Kathman and Shannon examined monthly data on African civil wars in 1991–2008. Larger UN troop and police deployments were associated with fewer civilians deliberately killed by combatants. The pattern differed for observers. The authors examined mission selection and timing, but conditions on the ground could affect both deployment and killings. Peacekeeping also differs from entering a war on one side. [1, 7]
 
-## When the port votes to leave
+## Secession and dissent
 
-After the emergency, 60 percent of port residents vote for independence. A smaller district overwhelmingly prefers the old jurisdiction. Rothbard follows the logic of secession down to individuals. Urza asks how revolutionaries could forbid a restored government without becoming rulers themselves. Together they pose a hard question for the winning coalition. Who gave it the district? [1, 3]
+If a majority votes for independence, a smaller district may wish to remain under the previous government. Rothbard extends the logic of secession to individuals. Urza asks how revolutionaries could forbid others from restoring government without becoming rulers themselves. [1, 3]
 
-A vote can authorize negotiations. A remedial argument might instead point to systematic abuse. Neither alone assigns the harbor, outstanding debts or rights of passage. Political philosophers distinguish justification for breaking away from a claim that others must respect the new jurisdiction. Economists can model the cost of duplicating services against the benefits of policies closer to local preferences. Such a model cannot assign title. [8, 9]
+Systematic abuse can strengthen the case for separation. A vote can authorize negotiations. Neither resolves disputes over shared infrastructure, outstanding debt or passage. Models of jurisdiction size weigh the cost of duplicating services against potential benefits of policies closer to local preferences. They cannot determine ownership. [8, 9]
 
-I would protect personal exit first, preserve documented passage and repayment claims, then negotiate which common services survive. The demanding test comes when the new port authority must honor a losing district’s refusal on precisely the terms it claimed for itself.
+One way to assess a settlement is to ask whether the new authority would grant a dissenting district the same freedom to negotiate that it claimed for itself. Existing rights of passage and documented financial claims also need protection during negotiations.

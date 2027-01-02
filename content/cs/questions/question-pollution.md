@@ -1,9 +1,9 @@
 ---
 title: Kdo zabrání továrně, aby mi otrávila vodu?
 next:
-  externalities: Jak mohu přimět producenta, aby čelil nákladům, které mi přenáší?
-  courts: Co když se znečišťovatel odmítne dostavit před můj soud?
-  restitution: Mohou mě peníze někdy po trvalé újmě rozcvičit?
+  externalities: "Jak přimět výrobce, aby nesl náklady, které přenáší na mě?"
+  courts: "Co když znečišťovatel odmítne uznat příslušnost soudu, na který se obrátím?"
+  restitution: "Mohou peníze plně nahradit újmu s trvalými následky?"
 ---
 
 Domácnost níže po proudu by se mohla u [[courts|soudu]] domáhat zákazu vypouštění látek, které jí znečišťují zdroj vody, a žádat náhradu škody. Vlastnictví továrny nedává jejímu provozovateli obecné právo znečišťovat sousedovu studnu.

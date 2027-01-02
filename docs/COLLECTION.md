@@ -50,7 +50,7 @@ Vycházeli jsme z otázek v sekci Brain. K textům o svobodě a trhu jsme hledal
 
 [Direct Democracy and Local Public Goods: Evidence from a Field Experiment in Indonesia](#allocation-villages) · [Project Cybersyn: Chile’s Radical Experiment in Cybernetic Socialism](#inst-cybersyn-strike) · [The Effects of Participatory Budgeting on Municipal Expenditures and Infant Mortality in Brazil](#allocation-budget)
 
-**[Why can’t public firms use market prices?](http://localhost:3000/#note/market-socialism)**  Proč by státní podniky nemohly využívat tržní ceny?
+**[Can publicly owned firms use market prices?](http://localhost:3000/#note/market-socialism)**  Mohou veřejné podniky využívat tržní ceny?
 
 [The Use of Knowledge in Society](#en-use-knowledge) · [Economic Calculation in the Socialist Commonwealth](#en-calculation) · [Workers Participation in Czechoslovakia, 1968–69](#institutions-pravda-councils) · [Worker takeovers: a comparative analysis of employee buyouts, other worker-managed firms, and conventional firms in Uruguay](#institutions-recovered-firms) · [A New and Improved Design for Multiobject Iterative Auctions](#institutions-package-bids) · [Divergence and convergence in Scarf cycle environments: experiments and predictability in the dynamics of general equilibrium systems](#lange-auction-instability) · [State Socialism and Anarchism: How Far They Agree, and Wherein They Differ](#en-state-socialism) · [Multi-stakeholder Governance in Cooperative Organizations: Toward a New Framework for Research?](#transitions-quebec) · [The Action Programme of the Communist Party of Czechoslovakia](#state-action) · [On Questions of Rural Policy](#reform-deng-farms) · [Can Market Participants Report Their Preferences Accurately (Enough)?](#text-lange-prices) · [Course Match: A Large-Scale Implementation of Approximate Competitive Equilibrium from Equal Incomes for Combinatorial Allocation](#institutions-course-match) · [Karl Marx and the Close of His System](#en-marx-and-value) · [Excerpt from the Basic Law on Management of State Economic Enterprises and Higher Economic Associations by the Workers’ Collective](#soviet-factory-law) · [Constitution of the Socialist Federal Republic of Yugoslavia](#soviet-yugoslav-constitution) · [Efficiency of Chinese Township and Village Enterprises and Property Rights in the 1990s: Case Study of Wuxi](#regimes-wuxi) · [Call Market Experiments: Efficiency and Price Discovery through Multiple Calls and Emergent Newton Adjustments](#lange-call-markets) · [Incentive contracting versus ownership reforms: evidence from China's township and village enterprises](#regimes-village-returns) · [Samosprávný socialismus v československém průmyslu, 1968–1969](#institutions-slouf-skoda) · [Renesance české ekonomie. Pražské jaro 1968 a Ekonomický ústav ČSAV](#state-renesance) · [Behavior of Participatory Firms in Yugoslavia: Lessons for Transforming Economies](#soviet-participatory-firms) · [Understanding the Soft Budget Constraint](#lange-soft-budget) · [Wages, Employment, and Capital in Capitalist and Worker-Owned Firms](#institutions-job-stability) · [Workers Manage Factories in Yugoslavia](#soviet-tito-address) · [Rural Reforms and Agricultural Growth in China](#reform-china-farms) · [The Yugoslav Firm: Theory and Reality. Investment Decision-Making in the Yugoslav Self-Managed Enterprise](#soviet-tyson-banks) · [Economic Policy: Thoughts for Today and Tomorrow](#en-economic-policy) · [Hospodářská politika: Myšlenky pro dnešek a zítřek](#cz-mises-politika) · [Socialism: An Economic and Sociological Analysis](#en-socialism) · [The idea of economic democracy in Czechoslovakia in the 1960s: Its proponents, predecessors, and critique](#state-councils) · [How Redistribution Hurts Productivity in a Socialist Economy (Yugoslavia)](#soviet-slovenian-firms) · [On the Economic Theory of Socialism, Part One](#lange-market-socialism) · [Efficiency in Employee-Owned Enterprises: An Econometric Case Study of Mondragon](#transitions-eroski) · [Yugoslavia: The Case of Self-Managing Market Socialism](#soviet-estrin-review) · [The failure of the Šik’s reform in Czechoslovakia in the 1960s](#state-nikodym) · [Z knihovničky utopického socialismu](#cz-nikodym-utopie)
 
@@ -66,11 +66,11 @@ Vycházeli jsme z otázek v sekci Brain. K textům o svobodě a trhu jsme hledal
 
 [The Republic of Cospaia: An Anarchist Renaissance City](#hist-cospaia-argument) · [The Republic of Cospaia: history of a state born by mistake in Valtiberina](#hist-cospaia-map)
 
-**[Why can’t we count materials and hours?](http://localhost:3000/#note/opportunity-cost)**  Proč nestačí spočítat materiál a hodiny práce?
+**[Why do we need more than a list of materials and hours?](http://localhost:3000/#note/opportunity-cost)**  Proč nestačí spočítat materiál a hodiny práce?
 
 [Principles of Economics](#en-principles) · [Zásady ekonomie](#cz-menger-zasady) · [On the Principles of Political Economy, and Taxation](#en-ricardo-principles) · [Stimulace hospodářství z pohledu rakouské školy](#cz-kindlova-stimulace) · [Co je vidět a co není vidět a jiné záhady ekonomie](#cz-bastiat-videt) · [Petice za zákaz slunce a jiné absurdity ekonomie](#cz-bastiat-petice) · [Selected Essays on Political Economy](#en-selected-essays) · [The Economic Point of View: An Essay in the History of Economic Thought](#en-economic-point-of-view) · [Accounting for Household Production: A Prototype Satellite Account Using the American Time Use Survey](#care-household-accounts) · [Politika očima ekonoma](#cz-buchanan-politika) · [Mothers’ Time Choices: Caregiving, Leisure, Home Production, and Paid Work](#care-time-use) · [Who Cares if Parents have Unpredictable Work Schedules?: The Association between Just-in-Time Work Schedules and Child Care Arrangements](#welfare-shift-childcare) · [Improving health and economic security by reducing work schedule uncertainty](#welfare-seattle-shift-notice) · [Rozvoj dostupného bydlení](#cz-rental-fund) · [The impact of upzoning on housing construction in Auckland](#research-auckland-upzoning) · [Anarchokapitalismus — Umění a kultura](#cz-urza-umeni)
 
-**[Couldn’t we put all that knowledge online?](http://localhost:3000/#note/knowledge)**  Nemohli bychom všechny ty znalosti dát na internet?
+**[Could a shared database solve the knowledge problem?](http://localhost:3000/#note/knowledge)**  Mohla by problém rozptýlených znalostí vyřešit společná databáze?
 
 [The Use of Knowledge in Society](#en-use-knowledge) · [The Abolition of Immigration Restrictions and the Performance of Firms and Workers: Evidence from Switzerland](#labor-swiss-border) · [Právo a svoboda](#cz-leoni-svoboda) · [Project Cybersyn: Chile’s Radical Experiment in Cybernetic Socialism](#inst-cybersyn-strike) · [Competition as a Discovery Procedure](#en-competition-discovery) · [Intellectual Property Rights and Innovation: Evidence from the Human Genome](#study-celera-access) · [Grain exports and the causes of China's Great Famine, 1959–1961: County-level evidence](#reform-china-exports) · [Call Market Experiments: Efficiency and Price Discovery through Multiple Calls and Emergent Newton Adjustments](#lange-call-markets) · [Agency and Famine in China's Sichuan Province, 1958–1962](#reform-china-sichuan) · [Entrepreneurial Discovery and the Competitive Market Process: An Austrian Approach](#en-entrepreneurial-discovery) · [How Markets Work: Disequilibrium, Entrepreneurship and Discovery](#en-how-markets-work) · [Jak fungují trhy](#cz-kirzner-trhy) · [Political elites and hometown favoritism in famine-stricken China](#transitions-hometown) · [Komplexní systémy v teoriích F. A. Hayeka a H. A. Simona](#cz-chytilova-reichlova) · [Co jest byrokratie?](#cz-havlicek-byrokratie) · [Podnikání a ekonomický rozvoj: jaký je rozdíl mezi neorakouskou a novou institucionální ekonomií?](#cz-grochova-otahal) · [The Bolshevik Sowing Committees of 1920: Apotheosis of War Communism?](#soviet-sowing-committees) · [What Drives Taxi Drivers? A Field Experiment on Fraud in a Market for Credence Goods](#ethics-taxi-information) · [Comment On A Report On Secretary Chang Kai-fan Of Secretariat Of CPC Anhwei Provincial Committee Giving Order To Abolish Mess-Halls In Wu-Wei County](#reform-mao-dining) · [Communes Are Better](#reform-mao-communes) · [Natural Disaster and Human Actions in the Soviet Famine of 1931–1933](#soviet-crop-failure) · [Podnikatelství a konkurenční tržní proces v Rakouské škole a v díle J. A. Schumpetera](#cz-rikovsky-podnikatelstvi) · [Revolution, State Building, and the Great Famine in China](#transitions-province) · [Regional 1932–1933 Famine Losses: A Comparative Analysis of Ukraine and Russia](#transitions-regional-losses) · [Local Elites as State Capacity: How City Chiefs Use Local Information to Increase Tax Compliance in the Democratic Republic of the Congo](#emp-congo-local-chiefs) · [Letter from Vlas Chubar to Molotov and Stalin on agricultural affairs in the Ukrainian SSR](#soviet-chubar-letter) · [Form 10-K for the Fiscal Year Ended January 31, 2025](#inst-walmart-distribution) · [The Institutional Causes of China's Great Famine, 1959–1961](#reform-china-grain)
 
@@ -106,7 +106,7 @@ Vycházeli jsme z otázek v sekci Brain. K textům o svobodě a trhu jsme hledal
 
 [Tax Farming Redux: Experimental Evidence on Performance Pay for Tax Collectors](#emp-collector-pay) · [The State Capacity Ceiling on Tax Rates: Evidence from Randomized Tax Abatements in the DRC](#emp-congo-tax-rates) · [Does access to improved grain storage technology increase farmers' welfare? Experimental evidence from maize farming in Ethiopia](#extraction-maize-bags) · [Daň z příjmů právnických osob — Obecné informace](#cz-fs-dan-firem) · [The Law](#en-the-law) · [On the Duty of Civil Disobedience](#hist-thoreau-tax) · [Social Statics (1851)](#hist-spencer-exit) · [Food price seasonality in Africa: Measurement and extent](#extraction-price-seasons) · [Convention concerning Forced or Compulsory Labour (No. 29)](#levies-ilo-labor) · [A History of the Direct Taxation of the African People of Kenya, 1895–1973](#levies-kenya-hut) · [Coping with the Contradictions: The Development of the Colonial State in Kenya, 1895–1914](#levies-kenya-tax) · [The Participation Dividend of Taxation: How Citizens in Congo Engage More with the State When it Tries to Tax Them](#emp-tax-participation) · [Kdo platí největší daně?](#cz-havlicek-dane) · [Komunismus](#cz-havlicek-komunismus) · [No Treason](#en-no-treason) · [Paving Streets for the Poor: Experimental Analysis of Infrastructure Effects](#tenure-street-paving) · [Financing the African Colonial State: The Revenue Imperative and Forced Labor](#levies-corvee) · [Anatomie Státu](#cz-rothbard-anatomie) · [Anatomy of the State](#en-anatomy) · [Ekonomie státních zásahů](#cz-rothbard-zasahy) · [Man, Economy, and State with Power and Market](#en-man-economy) · [Power and Market: Government and the Economy](#en-power-market) · [Rothbard A to Z](#en-rothbard-az) · [Regional 1932–1933 Famine Losses: A Comparative Analysis of Ukraine and Russia](#transitions-regional-losses) · [Local Elites as State Capacity: How City Chiefs Use Local Information to Increase Tax Compliance in the Democratic Republic of the Congo](#emp-congo-local-chiefs) · [‘Evading the Tax Collector’: Native Responses to the Head Tax in Colonial Njombe, Tanzania, 1920–1960](#levies-njombe-tax) · [Listina základních práv a svobod](#hist-charter-rights) · [The Permanent Effects of Transportation Revolutions in Poor Countries: Evidence from Africa](#tenure-african-railways) · [The Accumulation of Capital, Chapter 30: International Loans](#levies-luxemburg-loans) · [Holodomor of 1932–33 in Ukraine: Documents and Materials](#soviet-ukraine-documents) · [The Origins of State Capacity: Property Rights, Taxation, and Politics](#emp-legal-fiscal-capacity) · [The Tax in Kind (The Significance of the New Policy and Its Conditions)](#soviet-tax-in-kind)
 
-**[Do I concede capitalism just by debating you?](http://localhost:3000/#note/argumentation)**  Uznávám kapitalismus už tím, že s vámi debatuji?
+**[Does debating commit me to capitalism?](http://localhost:3000/#note/argumentation)**  Zavazuji se už účastí v debatě k uznání kapitalismu?
 
 [The Economics and Ethics of Private Property: Studies in Political Economy and Philosophy](#en-private-property)
 
@@ -118,7 +118,7 @@ Vycházeli jsme z otázek v sekci Brain. K textům o svobodě a trhu jsme hledal
 
 [Narrative of the Life of Frederick Douglass, an American Slave](#hist-douglass-wages) · [The Economics and Ethics of Private Property: Studies in Political Economy and Philosophy](#en-private-property) · [The Unconstitutionality of Slavery](#hist-spooner-abolition) · [Etika svobody](#cz-rothbard-etika) · [The Ethics of Liberty](#en-ethics-liberty) · [Ekonomie, stát a drogy](#cz-pisar-drogy)
 
-**[Why can’t we own things together?](http://localhost:3000/#note/commons)**  Proč bychom nemohli věci vlastnit společně?
+**[Can people own resources together?](http://localhost:3000/#note/commons)**  Mohou lidé vlastnit zdroje společně?
 
 [Catch shares slow the race to fish](#markets-season-length) · [Tribe or Nation? Nation Building and Public Goods in Kenya versus Tanzania](#regimes-meatu) · [Village land politics and the legacy of ujamaa](#state-greco) · [Nařízení Evropského parlamentu a Rady (EU) č. 1380/2013 ze dne 11. prosince 2013 o společné rybářské politice, o změně nařízení Rady (ES) č. 1954/2003 a (ES) č. 1224/2009 a o zrušení nařízení Rady (ES) č. 2371/2002 a (ES) č. 639/2004 a rozhodnutí Rady 2004/585/ES](#markets-fishing-rights) · [Enclosures, Common Rights, and Women: The Proletarianization of Families in the Late Eighteenth and Early Nineteenth Centuries](#marx-household-rights) · [The Arusha Declaration](#state-arusha) · [Operation Vijiji and its Aftermath: Land Nationalisation, Villagisation and Disputes in Mbulu District, North-Western Tanzania, 1961–2006](#regimes-mbulu) · [Determinants and Consequences of Land Sales Market Participation: Panel Evidence from India](#extraction-rainfall-sales) · [Freedom and Unfreedom in Rural Development: Julius Nyerere, Ujamaa Vijijini, and Villagization](#state-schneider) · [Ekonomie a životní prostředí: Nepřátelé, či spojenci?](#cz-camrova-prostredi) · [Getting Institutions “Right” for Whom? Credit Constraints and the Impact of Property Rights on the Quantity and Composition of Investment](#extraction-farm-investment) · [Mutual Aid: A Factor of Evolution](#hist-kropotkin-mutual-aid) · [The Conquest of Bread](#en-conquest-bread) · [Militants, Mothers, and the National Family: Ujamaa, Gender, and Rural Development in Postcolonial Tanzania](#state-lal) · [Local adaptation strategies in semi-arid regions: study of two villages in Karnataka, India](#text-marx-history) · [Tržní přístup k ochraně životního prostředí](#cz-urbanova-priroda) · [Ecological indicators display reduced variation in North American catch share fisheries](#markets-stock-indicators)
 
@@ -394,7 +394,7 @@ Vycházeli jsme z otázek v sekci Brain. K textům o svobodě a trhu jsme hledal
 
 [On the Number and Size of Nations](#exit-scale) · [Secession](#exit-remedy) · [Íslendingabók — Kristni saga: The Book of the Icelanders — The Story of the Conversion](#hist-iceland-one-law) · [Ústava České republiky](#hist-czech-constitution) · [Ústavní zákon o zániku České a Slovenské Federativní Republiky](#exit-federation) · [Psaní ze dne 11. dubna 1848 do Frankfurtu](#hist-palacky-frankfurt) · [The Myth of National Defense: Essays on the Theory and History of Security Production](#en-myth-national-defense) · [Liberalism: In the Classical Tradition](#en-liberalism) · [Liberalismus](#cz-mises-liberalismus) · [Nation, State, and Economy: Contributions to the Politics and History of Our Time](#en-nation-state-economy) · [No Treason](#en-no-treason) · [Nations by Consent: Decomposing the Nation-State](#exit-nations) · [Declaration of Independence: A Transcription](#hist-american-independence) · [Common Sense](#hist-paine-settlers) · [Prohlášení nezávislosti československého národa jeho prozatímní vládou československou](#hist-washington-declaration)
 
-**[Does human nature uniquely imply libertarian rights?](http://localhost:3000/#note/natural-law)**  Vyplývají z lidské přirozenosti jednoznačně libertariánská práva?
+**[Does human nature uniquely imply libertarian rights?](http://localhost:3000/#note/natural-law)**  Plynou z lidské přirozenosti právě libertariánská práva?
 
 [Právo a svoboda](#cz-leoni-svoboda) · [Magna Carta Translation](#hist-magna-carta) · [The Law](#en-the-law) · [The Economics and Ethics of Private Property: Studies in Political Economy and Philosophy](#en-private-property) · [An Essay on the Trial by Jury](#hist-spooner-juries) · [The Unconstitutionality of Slavery](#hist-spooner-abolition) · [A Vindication of the Rights of Woman With Strictures on Political and Moral Subjects](#hist-wollstonecraft-education) · [Dialogues on Ethical Vegetarianism](#en-ethical-vegetarianism) · [Dialogy o etickém vegetariánství](#cz-huemer-dialogy) · [Ochrana zvířat](#ethics-czech-animal-protection) · [Etika svobody](#cz-rothbard-etika) · [The Ethics of Liberty](#en-ethics-liberty) · [Declaration of Independence: A Transcription](#hist-american-independence)
 
@@ -414,11 +414,11 @@ Vycházeli jsme z otázek v sekci Brain. K textům o svobodě a trhu jsme hledal
 
 [Anarchokapitalismus: Stát je špatný sluha, ale zlý pán](#cz-urza-anarchokapitalismus) · [Ne až tak divoký „divoký“ kapitalismus](#cz-rihak-kapitalismus)
 
-**[Does competition reward cutting corners?](http://localhost:3000/#note/service-quality)**  Vyplácí se v konkurenci šetřit na kvalitě?
+**[When does competition reward cutting corners?](http://localhost:3000/#note/service-quality)**  Kdy se v soutěži vyplatí šetřit na kvalitě?
 
 [The Privatization of Roads and Highways: Human and Economic Factors](#en-roads) · [Tax Farming Redux: Experimental Evidence on Performance Pay for Tax Collectors](#emp-collector-pay) · [Communism and the Family](#care-kollontai) · [Effect of reduced formal care availability on formal/informal care patterns and caregiver health: a quasi-experimental study using the Japanese long-term care insurance reform](#welfare-japan-relative-health) · [Employment-Based Health Insurance and Job Mobility: Is there Evidence of Job-Lock?](#livelihoods-coverage-turnover) · [Effectiveness of a provider and patient-focused intervention to improve hypertension management and control in the primary health care setting in Cuba: a controlled before-after study](#reform-cuba-bp) · [Risk Protection, Service Use, and Health Outcomes under Colombia’s Health Insurance Program for the Poor](#transitions-colombia) · [The Role of Work-Family Balance Policy for Enhancing Social Sustainability: A Choice Experiment Analysis of Koreans in their Twenties and Thirties](#text-care-services) · [Bureaucracy](#en-bureaucracy) · [Byrokracie](#cz-mises-byrokracie) · [Power to the People: Evidence from a Randomized Field Experiment on Community-Based Monitoring in Uganda](#emp-uganda-clinics) · [Universal Child Care, Maternal Labor Supply, and Family Well-Being](#care-quebec) · [Zákon o podpoře bydlení](#cz-housing-support) · [The adult social care market in England](#cuts-care-market) · [Burden of hypertension and associated risks for cardiovascular mortality in Cuba: a prospective cohort study](#transitions-cuban-homes) · [The Proper Scope of Government: Theory and an Application to Prisons](#inst-prison-contracts) · [Active and Passive Waste in Government Spending: Evidence from a Policy Experiment](#emp-italy-procurement) · [Did government spending cuts to social care for older people lead to an increase in emergency hospital admissions? An ecological study, England 2005–2016](#cuts-seamer-admissions) · [The impact of the economic crisis and the US embargo on health in Cuba](#reform-cuba-crisis) · [The Value of Employer-Sponsored Child Care to Employees](#livelihoods-nursery-value) · [Long-term care spending and hospital use among the older population in England](#cuts-crawford-hospitals) · [The Effect of Free Personal Care for the Elderly on Informal Caregiving](#welfare-scotland-personal-care) · [Money for nothing? Universal child care and maternal employment](#care-norway-work) · [No Child Left Behind: Subsidized Child Care and Children's Long-Run Outcomes](#care-norway-children) · [Do children benefit from universal early childhood education and care? A meta-analysis of evidence from natural experiments](#care-meta) · [A Fine is a Price](#research-fine) · [The Economics of Credence Goods: An Experiment on the Role of Liability, Verifiability, Reputation, and Competition](#ethics-expert-liability) · [The Cuban revolution and infant mortality: A synthetic control approach](#reform-cuba-infants)
 
-**[Can a bureaucracy police itself?](http://localhost:3000/#note/public-audits)**  Dokáže úřad sám sebe kontrolovat?
+**[Can public agencies detect misuse of public money?](http://localhost:3000/#note/public-audits)**  Dokážou úřady odhalit zneužití veřejných peněz?
 
 [Effects of Union Certification on Workplace-Safety Enforcement: Regression-Discontinuity Evidence](#labor-union-safety) · [Pitfalls of Participatory Programs: Evidence from a Randomized Evaluation in Education in India](#emp-india-reading-camps) · [Tax Farming Redux: Experimental Evidence on Performance Pay for Tax Collectors](#emp-collector-pay) · [The Federalist Papers](#en-federalist-papers) · [The State Capacity Ceiling on Tax Rates: Evidence from Randomized Tax Abatements in the DRC](#emp-congo-tax-rates) · [Exposing Corrupt Politicians: The Effects of Brazil’s Publicly Released Audits on Electoral Outcomes](#emp-brazil-audit-timing) · [Co jest byrokratie?](#cz-havlicek-byrokratie) · [Analýza vývoje ekonomické kondice a efektivnosti privatizačního procesu bank v České republice](#cz-zeman-banky) · [Bureaucracy](#en-bureaucracy) · [Byrokracie](#cz-mises-byrokracie) · [Power to the People: Evidence from a Randomized Field Experiment on Community-Based Monitoring in Uganda](#emp-uganda-clinics) · [Rozvoj dostupného bydlení](#cz-rental-fund) · [Active and Passive Waste in Government Spending: Evidence from a Policy Experiment](#emp-italy-procurement) · [Local Elites as State Capacity: How City Chiefs Use Local Information to Increase Tax Compliance in the Democratic Republic of the Congo](#emp-congo-local-chiefs) · [Kde domov můj? O nedostupnosti bydlení a problémech při výstavbě](#cz-kde-domov) · [The Regulation of Entry](#research-entry)
 
@@ -450,11 +450,11 @@ Vycházeli jsme z otázek v sekci Brain. K textům o svobodě a trhu jsme hledal
 
 [Equity Vesting and Investment](#markets-vesting) · [Do Firms Underinvest in Long-Term Research? Evidence from Cancer Clinical Trials](#markets-research-time) · [The Positive Theory of Capital](#en-positive-theory) · [Politická ekonomie monarchie, demokracie a myšlenka přirozeného řádu](#cz-hoppe-monarchie) · [The Political Economy of Monarchy and Democracy, and the Idea of a Natural Order](#en-hoppe-monarchy) · [The Tasks of Business Executives](#soviet-industrial-deadline) · [Resource mobilization for World War II: the U.S.A., U.K., U.S.S.R., and Germany, 1938–1945](#mobilization-reserve) · [The Development Effects of the Extractive Colonial Economy: The Dutch Cultivation System in Java](#levies-java-factories) · [Capital accumulation, the soft budget constraint and Soviet industrialisation](#soviet-allen-industry) · [Very Long-Run Discount Rates](#markets-leaseholds)
 
-**[Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison)**  Fungovalo někdy právo bez státu?
+**[Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison)**  Fungovalo někdy právo bez státu?
 
 [Somalia after state collapse: Chaos or improvement?](#research-somalia) · [Fed by Famine: The Hindu Mahasabha’s politics of religion, caste, and relief in response to the Great Bengal Famine, 1943–1944](#transitions-private-relief) · [Great War, Civil War, and Recovery: Russia’s National Income, 1913 to 1928](#soviet-civil-war-income) · [Quality, Experience, and Monopoly: the Soviet Market for Weapons Under Stalin](#mobilization-acceptance) · [The Causes of Ukrainian Famine Mortality, 1932–33](#soviet-ukrainian-mortality) · [The Industrialization and Economic Development of Russia through the Lens of a Neoclassical Growth Model](#soviet-industrial-transition) · [State Capitalism and Dictatorship](#state-pannekoek) · [Coups, Corporations, and Classified Information](#history-coups) · [Draft Memorandum for the Record, Program for PBSUCCESS](#history-success) · [Drivers of declining CO2 emissions in 18 developed economies](#hunger-emissions-drivers) · [An overview of the embargo against Cuba and its impact on the Island’s agricultural and food sectors](#mobilization-cuban-cereals) · [Commercial Imperialism? Political Influence and Trade During the Cold War](#history-imperialism) · [Deindustrialization in 18th and 19th century India: Mughal decline, climate shocks and British industrial ascent](#empire-india-supply) · [The Importance of Slavery and the Slave Trade to Industrializing Britain](#empire-industrial-linkages) · [Resource Cursed or Policy Cursed? US Regulation of Conflict Minerals and Violence in the Congo](#extraction-mineral-sourcing) · [Capitalism and extreme poverty: A global analysis of real wages, human height, and mortality since the long 16th century](#empire-historical-poverty) · [The Republic of Cospaia: An Anarchist Renaissance City](#hist-cospaia-argument) · [Capitalism and Slavery](#empire-williams) · [Effectiveness of a provider and patient-focused intervention to improve hypertension management and control in the primary health care setting in Cuba: a controlled before-after study](#reform-cuba-bp) · [Usnesení Evropského parlamentu ze dne 15. prosince 2022 o 90. výročí hladomoru na Ukrajině: uznání masového zabíjení hladem za genocidu (2022/3001(RSP))](#soviet-recognition) · [The Problem of Cuba and its Revolutionary Policy](#reform-castro-education) · [Socialism: Utopian and Scientific](#state-utopian) · [Large-Scale Institutional Changes: Land Demarcation in the British Empire](#marx-colonial-surveys) · [Public policy for the poor? A randomised assessment of the Mexican universal health insurance programme](#livelihoods-mexican-insurance) · [The Fascist Offensive and the Tasks of the Communist International in the Struggle of the Working Class against Fascism](#history-dimitrov) · [Long-term health and human capital effects of massive investments in public health and education: Evidence from Cuba](#reform-cuba-schools) · [Risk Protection, Service Use, and Health Outcomes under Colombia’s Health Insurance Program for the Poor](#transitions-colombia) · [India (Food Situation)](#hunger-bengal-debate) · [Agency and Famine in China's Sichuan Province, 1958–1962](#reform-china-sichuan) · [The Role of Private Property in the Nazi Economy: The Case of Industry](#history-industry) · [Trial of the Major War Criminals, 23 November 1945](#history-schnitzler) · [A History of the Direct Taxation of the African People of Kenya, 1895–1973](#levies-kenya-hut) · [Political elites and hometown favoritism in famine-stricken China](#transitions-hometown) · [Is green growth happening? An empirical analysis of achieved versus Paris-compliant CO2–GDP decoupling in high-income countries](#hunger-carbon-budgets) · [How do we know the history of extreme poverty?](#empire-poverty-methods) · [Proclamation 3447—Embargo on All Trade with Cuba](#reform-us-embargo) · [Coping with the Contradictions: The Development of the Colonial State in Kenya, 1895–1914](#levies-kenya-tax) · [The Political Economy of U.S. Foreign Direct Investment in Latin America: A Reappraisal](#regimes-latin-investment) · [Seven Interpretive Essays on Peruvian Reality, III. The Problem of Land](#incidence-land) · [Indian Cotton Duties](#empire-weavers) · [Capital, Volume I, Chapter 31. Genesis of the Industrial Capitalist](#incidence-metals) · [The British Rule in India](#empire-marx-india) · [CIA and Assassinations: The Guatemala 1954 Documents](#history-archive) · [The Revolution Betrayed](#state-trotsky) · [The Decline and Fall of Castro](#reform-mallory) · [Private Commercial Law in the Cotton Industry: Creating Cooperation Through Rules, Norms, and Institutions](#emp-cotton-rules) · [Historické prostředí vzniku Rakouské ekonomické školy](#cz-mises-historie) · [The Historical Setting of the Austrian School of Economics](#en-historical-setting) · [Radio and the Rise of the Nazis in Prewar Germany](#history-radio) · [Comment On A Report On Secretary Chang Kai-fan Of Secretariat Of CPC Anhwei Provincial Committee Giving Order To Abolish Mess-Halls In Wu-Wei County](#reform-mao-dining) · [Natural Disaster and Human Actions in the Soviet Famine of 1931–1933](#soviet-crop-failure) · [Resource mobilization for World War II: the U.S.A., U.K., U.S.S.R., and Germany, 1938–1945](#mobilization-reserve) · [The USSR and Total War: Why Didn’t the Soviet Economy Collapse in 1942?](#soviet-total-war) · [When it’s the slaves that pay: In search of a fair due diligence cost distribution in conflict mineral supply chains](#text-congo-concessions) · [China's (uneven) progress against poverty](#reform-china-poor) · [The Persistent Effects of Peru’s Mining Mita](#incidence-draft) · [The Development Effects of the Extractive Colonial Economy: The Dutch Cultivation System in Java](#levies-java-factories) · [The “Class Ration” and Food Reserves during the Civil War](#transitions-class-rations) · [Revolution, State Building, and the Great Famine in China](#transitions-province) · [Max Havelaar; or, the Coffee Auctions of the Dutch Trading Company](#levies-multatuli) · [Regional 1932–1933 Famine Losses: A Comparative Analysis of Ukraine and Russia](#transitions-regional-losses) · [The Political Economy of Famine: The Ukrainian Famine of 1933](#soviet-naumenko-famine) · [This Mine Is Mine! How Minerals Fuel Conflicts in Africa](#extraction-minerals-conflict) · [Burden of hypertension and associated risks for cardiovascular mortality in Cuba: a prospective cohort study](#transitions-cuban-homes) · [Editorial Note, meeting of September 15, 1970](#history-helms) · [The Interesting Narrative of the Life of Olaudah Equiano, or Gustavus Vassa, the African](#empire-equiano) · [Regional variations of 1932–34 famine losses in Ukraine](#transitions-rural-aid) · [From Negotiation to Coercion: Textile Manufacturing in India in the Eighteenth Century](#tenure-bengal-buyers) · [“Insufficient for the Support of a Family” - Wages on the Public Works During the Great Irish Famine](#hunger-public-works) · [Local Economic Development, Agglomeration Economies, and the Big Push: 100 Years of Evidence from the Tennessee Valley Authority](#extraction-tennessee-region) · [Allocation under Dictatorship: Research in Stalin’s Archives](#state-allocation) · [Impact of Sanctions Policy Shifts: A Case Study of the United States and Cuba, 1994–2020](#mobilization-cuban-consumption) · [Why Ireland Starved and the Big Issues in Pre-Famine Irish Economic History](#tenure-irish-comparisons) · [How Important is State Enforcement for Trade?](#emp-arbitration-enforcement) · [The Laws of Lawlessness](#emp-border-restitution) · [Trading with Bandits](#emp-trade-with-raiders) · [The Demographic Effects of Colonialism: Forced Labor and Mortality in Java, 1834–1879](#levies-java-mortality) · [Contracts, Hold-Up, and Exports: Textiles and Opium in Colonial India](#tenure-contract-holdup) · [Free and Unfree Labour in the Colonial Andes in the Sixteenth and Seventeenth Centuries](#extraction-andean-migration) · [Capital accumulation, the soft budget constraint and Soviet industrialisation](#soviet-allen-industry) · [The end of red rubber: a reassessment](#empire-red-rubber) · [Correspondence and Report from His Majesty’s Consul at Boma Respecting the Administration of the Independent State of the Congo](#empire-casement) · [Working Silver for the World: Mining Labor and Popular Economy in Colonial Potosí](#incidence-silver) · [Dynamics of Continuity and Change: Shifts in Labour Relations in the Potosí Mines (1680–1812)](#extraction-potosi-ledger) · [Holodomor of 1932–33 in Ukraine: Documents and Materials](#soviet-ukraine-documents) · [Rations, Labour and Social Justice: The Workers and the Ration System in Petrograd in the Era of the Russian Civil War, 1918-1921](#transitions-petrograd) · [Cotton, climate and colonialism in Dharwar, western India, 1840–1880](#text-atlantic-slavery) · [Concessions, Violence, and Indirect Rule: Evidence from the Congo Free State](#empire-concession-borders) · [Financial Crises and Political Radicalization: How Failing Banks Paved Hitler's Path to Power](#regimes-bank-exposure) · [Colonial Biopolitics and the Great Bengal Famine of 1943](#transitions-war-shops) · [Bowling for Fascism: Social Capital and the Rise of the Nazi Party](#regimes-nazi-entry) · [The Developing World is Poorer than We Thought, But No Less Successful in the Fight Against Poverty](#empire-survey-poverty) · [General Act of the Berlin Conference on West Africa](#empire-berlin) · [The Slave Trade and British Capital Formation in the Eighteenth Century: A Comment on the Williams Thesis](#empire-capital-formation) · [Slavery and the British Industrial Revolution](#empire-slavery-wealth) · [Foreign Relations of the United States, 1952–1954, Guatemala, Introduction](#history-land) · [Bringing Capital Back In: The Industrial Revolution and the Crisis of Slavery in the British Empire](#empire-trade-circuits) · [Betting on Hitler: The Value of Political Connections in Nazi Germany](#history-connections) · [Political regimes and foreign intervention](#regimes-regime-intervention) · [Microcredit and adjustment to environmental shock: Evidence from the Great Famine in Ireland](#tenure-irish-loan-funds) · [Overview of Cuban Imports of Goods and Services and Effects of U.S. Restrictions](#reform-trade-cuba) · [Constitution (Fundamental Law) of the Union of Soviet Socialist Republics](#state-foundations) · [Imperialism, the Highest Stage of Capitalism, IV. Export of Capital](#history-capital-export) · [Drought and Famine in India, 1870–2016](#hunger-bengal-soil) · [Are Anarcho-Capitalists Insane? Medieval Icelandic Conflict Institutions in Comparative Perspective](#emp-iceland-comparison) · [The Cuban revolution and infant mortality: A synthetic control approach](#reform-cuba-infants) · [Necessity Is the Mother of Invention: Input Supplies and Directed Technical Change](#extraction-cotton-patents) · [Temporary Shocks and Persistent Effects in Urban Economies: Evidence from British Cities after the U.S. Civil War](#extraction-cotton-towns) · [Agglomeration Economies and Productivity Growth in Manufacturing Industry: Empirical Evidence from Indonesia](#extraction-indonesia-plants) · [‘And this in thriving and prosperous Antrim!’: An Anglo-Irish landlord’s perspective on the Famine](#text-irish-famine) · [June 2025 Update to Global Poverty Lines](#empire-poverty-lines) · [The Institutional Causes of China's Great Famine, 1959–1961](#reform-china-grain) · [Theft under Stalin: a property rights analysis](#state-gorlizki)
 
-**[How could a state disappear without a power vacuum?](http://localhost:3000/#note/transition)**  Jak by mohl stát zaniknout, aniž by vzniklo mocenské vakuum?
+**[How could a state relinquish power without leaving a vacuum?](http://localhost:3000/#note/transition)**  Jak by se stát mohl vzdát moci, aniž by vzniklo mocenské vakuum?
 
 [Great War, Civil War, and Recovery: Russia’s National Income, 1913 to 1928](#soviet-civil-war-income) · [The effect of rapid privatisation on mortality in mono-industrial towns in post-Soviet Russia: a retrospective cohort study](#russia-town-mortality) · [Freedom and the Law](#en-freedom-law) · [“Loans for Shares” Revisited](#russia-loans-shares) · [State Capacity and Economic Development: A Network Approach](#exit-capacity) · [The Influence of Pinochet on the Chilean Miracle](#chile-synthetic) · [The Politics of Obedience: The Discourse of Voluntary Servitude](#en-politics-obedience) · [Ústavní zákon o zániku České a Slovenské Federativní Republiky](#exit-federation) · [The Privatization Origins of Political Corporations: Evidence from the Pinochet Regime](#chile-connected-buyers) · [Drinking in transition: trends in alcohol consumption in Russia 1994–2004](#transitions-russia-crash) · [Re-evaluating Augusto Pinochet’s influence on Chile’s economic growth](#chile-estimators) · [The Gorbachev Anti-Alcohol Campaign and Russia’s Mortality Crisis](#russia-alcohol-campaign) · [The Bolshevik Sowing Committees of 1920: Apotheosis of War Communism?](#soviet-sowing-committees) · [Privatizing Russia](#russia-reformers) · [The “Class Ration” and Food Reserves during the Civil War](#transitions-class-rations) · [The Market for Liberty](#en-market-liberty) · [How and How Not to Desocialize](#exit-privatization) · [Zákon ze dne 13. listopadu 1918 o prozatímní ústavě](#exit-interim) · [The Union Effect on Wages in Chile: A Two-Stage Approach Using Panel Data](#mobilization-union-premium) · [Why Is It So Difficult to Reform Collective Labour Law? Associational Power and Policy Continuity in Chile in Comparative Perspective](#mobilization-labor-law) · [Ownership Structure and the Temptation to Loot: Evidence from Privatized Firms in the Czech Republic](#exit-czech-credit) · [Rations, Labour and Social Justice: The Workers and the Ration System in Petrograd in the Era of the Russian Civil War, 1918-1921](#transitions-petrograd) · [Acute alcohol-related dysfunction as a predictor of employment status in a longitudinal study of working-age men in Izhevsk, Russia](#transitions-izhevsk) · [The Origins of State Capacity: Property Rights, Taxation, and Politics](#emp-legal-fiscal-capacity) · [Economics and Politics in the Era of the Dictatorship of the Proletariat](#soviet-lenin-distribution) · [The New Economic Policy and the Tasks of the Political Education Departments](#soviet-october-retreat) · [The Tax in Kind (The Significance of the New Policy and Its Conditions)](#soviet-tax-in-kind)
 
@@ -470,7 +470,7 @@ Vycházeli jsme z otázek v sekci Brain. K textům o svobodě a trhu jsme hledal
 
 [Risk, Uncertainty, and Profit](#en-risk-uncertainty-profit) · [Vývoj a interpretace pojmu pravděpodobnost](#cz-mosna-probability) · [Entrepreneurial Discovery and the Competitive Market Process: An Austrian Approach](#en-entrepreneurial-discovery) · [Capital and Its Structure](#en-capital-structure) · [Theory and History: An Interpretation of Social and Economic Evolution](#en-theory-history) · [Praxeology: The Methodology of Austrian Economics](#en-praxeology) · [Nejistota, riziko a morální hazard v podnikání a současná globální finanční krize](#cz-seknicka-risk) · [Ambiguity aversion and household portfolio choice puzzles: Empirical evidence](#study-ambiguity-portfolios) · [Property Rights and Investment Incentives: Theory and Evidence from Ghana](#research-ghana) · [Ellsberg Revisited: An Experimental Study](#study-ellsberg-lotteries)
 
-**[Can we add up gains and losses?](http://localhost:3000/#note/welfare-comparisons)**  Můžeme sčítat zisky a ztráty různých lidí?
+**[Can we add up gains and losses across people?](http://localhost:3000/#note/welfare-comparisons)**  Lze sčítat přínosy a ztráty různých lidí?
 
 [Local government funding and life expectancy in England: a longitudinal ecological study](#cuts-alexiou-longevity) · [The Impossibility of a Paretian Liberal](#ethics-sen-liberal) · [The Value of Medicaid: Interpreting Results from the Oregon Health Insurance Experiment](#livelihoods-oregon-valuation) · [Effect of reduced formal care availability on formal/informal care patterns and caregiver health: a quasi-experimental study using the Japanese long-term care insurance reform](#welfare-japan-relative-health) · [The Intrinsic Value of Decision Rights](#ethics-decision-rights) · [Principles of Economics](#en-principles) · [Příjmy a životní podmínky domácností - data za rok 2025](#cz-housing-burden) · [Capitalism and extreme poverty: A global analysis of real wages, human height, and mortality since the long 16th century](#empire-historical-poverty) · [Inequality Among World Citizens: 1820–1992](#empire-world-inequality) · [Public policy for the poor? A randomised assessment of the Mexican universal health insurance programme](#livelihoods-mexican-insurance) · [Vnímání příjmových nerovností a preference ohledně rozdělení příjmů v České republice](#cz-petrusek-nerovnosti) · [Accounting for Household Production: A Prototype Satellite Account Using the American Time Use Survey](#care-household-accounts) · [Affordable Housing and City Welfare](#rent-insurance) · [How do we know the history of extreme poverty?](#empire-poverty-methods) · [The Development Effects of the Extractive Colonial Economy: The Dutch Cultivation System in Java](#levies-java-factories) · [Max Havelaar; or, the Coffee Auctions of the Dutch Trading Company](#levies-multatuli) · [Ekonomie státních zásahů](#cz-rothbard-zasahy) · [Power and Market: Government and the Economy](#en-power-market) · [Toward a Reconstruction of Utility and Welfare Economics](#ethics-rothbard-welfare) · [Local Economic Development, Agglomeration Economies, and the Big Push: 100 Years of Evidence from the Tennessee Valley Authority](#extraction-tennessee-region) · [The Demographic Effects of Colonialism: Forced Labor and Mortality in Java, 1834–1879](#levies-java-mortality) · [The Developing World is Poorer than We Thought, But No Less Successful in the Fight Against Poverty](#empire-survey-poverty) · [Do Husbands and Wives Pool Their Resources? Evidence from the United Kingdom Child Benefit](#care-uk-pooling) · [Agglomeration Economies and Productivity Growth in Manufacturing Industry: Empirical Evidence from Indonesia](#extraction-indonesia-plants) · [June 2025 Update to Global Poverty Lines](#empire-poverty-lines)
 
@@ -584,7 +584,7 @@ Block asks whether a road owner who bears more of the cost of crashes would rede
 
 Block se ptá, zda by vlastník silnice přestavěl nebezpečnou křižovatku, kdyby nesl větší díl nákladů nehod. Čtěte návrhy na stanovení mýtného spolu s pravidly odpovědnosti za škodu. I když mýtné pokryje údržbu, zbývá vyřešit přístup k domu na samotě.
 
-[Who would build the roads?](http://localhost:3000/#note/roads) · [Can a road owner lock me out of my home?](http://localhost:3000/#note/road-access) · [Can one owner block a road that thousands need?](http://localhost:3000/#note/holdout) · [Does competition reward cutting corners?](http://localhost:3000/#note/service-quality)
+[Who would build the roads?](http://localhost:3000/#note/roads) · [Can a road owner lock me out of my home?](http://localhost:3000/#note/road-access) · [Can one owner block a road that thousands need?](http://localhost:3000/#note/holdout) · [When does competition reward cutting corners?](http://localhost:3000/#note/service-quality)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -670,7 +670,7 @@ Leoni porovnává pravidla vznikající při řešení sporů s pravidly přijí
 
 **CS** · [Právo a svoboda](#cz-leoni-svoboda) · [PDF](<https://libinst.cz/wp-content/uploads/2025/01/book_pravo_svoboda_final.pdf>)
 
-[Wouldn’t private judges favor the rich?](http://localhost:3000/#note/courts) · [Didn’t we consent when we voted?](http://localhost:3000/#note/consent) · [How could a state disappear without a power vacuum?](http://localhost:3000/#note/transition)
+[Wouldn’t private judges favor the rich?](http://localhost:3000/#note/courts) · [Didn’t we consent when we voted?](http://localhost:3000/#note/consent) · [How could a state relinquish power without leaving a vacuum?](http://localhost:3000/#note/transition)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -686,7 +686,7 @@ Leoni srovnává vznik práva z jednotlivých nároků a soudních rozhodnutí s
 
 **EN** · [Freedom and the Law](#en-freedom-law) · [PDF](<https://cdn.mises.org/Freedom%20and%20the%20Law_4.pdf>)
 
-[Wouldn’t private judges favor the rich?](http://localhost:3000/#note/courts) · [Does human nature uniquely imply libertarian rights?](http://localhost:3000/#note/natural-law) · [Couldn’t we put all that knowledge online?](http://localhost:3000/#note/knowledge)
+[Wouldn’t private judges favor the rich?](http://localhost:3000/#note/courts) · [Does human nature uniquely imply libertarian rights?](http://localhost:3000/#note/natural-law) · [Could a shared database solve the knowledge problem?](http://localhost:3000/#note/knowledge)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -716,7 +716,7 @@ Ve třetí kapitole se ptejte, čeho by se domácnost vzdala, kdyby přišla o j
 
 **CS** · [Zásady ekonomie](#cz-menger-zasady) · [Record · Záznam](<https://libinst.cz/carl-menger-zasady-ekonomie/>)
 
-[Why can’t we count materials and hours?](http://localhost:3000/#note/opportunity-cost) · [Does behavioral economics refute Mises?](http://localhost:3000/#note/rationality) · [Should the price of drinking water rise in a drought?](http://localhost:3000/#note/water) · [Can we add up gains and losses?](http://localhost:3000/#note/welfare-comparisons)
+[Why do we need more than a list of materials and hours?](http://localhost:3000/#note/opportunity-cost) · [Does behavioral economics refute Mises?](http://localhost:3000/#note/rationality) · [Should the price of drinking water rise in a drought?](http://localhost:3000/#note/water) · [Can we add up gains and losses across people?](http://localhost:3000/#note/welfare-comparisons)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -732,7 +732,7 @@ Menger odvozuje hodnotu výrobních prostředků od potřeb, které mohou uspoko
 
 **EN** · [Principles of Economics](#en-principles) · [Text](<https://mises.org/library/book/principles-economics>)
 
-[Can personal rights conflict with unanimous preferences?](http://localhost:3000/#note/utility) · [Why can’t we count materials and hours?](http://localhost:3000/#note/opportunity-cost) · [Who would accept money without a state?](http://localhost:3000/#note/money-origins)
+[Can personal rights conflict with unanimous preferences?](http://localhost:3000/#note/utility) · [Why do we need more than a list of materials and hours?](http://localhost:3000/#note/opportunity-cost) · [Who would accept money without a state?](http://localhost:3000/#note/money-origins)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -760,7 +760,7 @@ In chapter VII Portugal can make both wine and cloth with less labour than Engla
 
 V sedmé kapitole potřebuje Portugalsko na výrobu vína i sukna méně práce než Anglie. Kvůli vínu se přitom vzdává poměrně malého množství sukna, takže obchod může prospět oběma zemím. Příklad nám mnoho neřekne o tom, jak dlouho bude propuštěný tkadlec hledat práci.
 
-[Who pays for a tariff on imports?](http://localhost:3000/#note/tariffs) · [What if free trade ruins a whole town?](http://localhost:3000/#note/trade-shock) · [Why can’t we count materials and hours?](http://localhost:3000/#note/opportunity-cost)
+[Who pays for a tariff on imports?](http://localhost:3000/#note/tariffs) · [What if free trade ruins a whole town?](http://localhost:3000/#note/trade-shock) · [Why do we need more than a list of materials and hours?](http://localhost:3000/#note/opportunity-cost)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -788,7 +788,7 @@ Williams traces the fortunes that linked plantations, shipping and British indus
 
 Williams sleduje jmění, která propojovala plantáže, lodní dopravu a financování britského průmyslu. Nakladatel přibližuje spor o dvě odlišné teze knihy týkající se růstu a zrušení otroctví.
 
-[Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison) · [Could the rich just pay to hurt people?](http://localhost:3000/#note/restitution) · [Is wage labor exploitation?](http://localhost:3000/#note/exploitation)
+[Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison) · [Could the rich just pay to hurt people?](http://localhost:3000/#note/restitution) · [Is wage labor exploitation?](http://localhost:3000/#note/exploitation)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -802,7 +802,7 @@ How can one ruler command thousands? Part III of this sixteenth-century essay tr
 
 Jak může jediný vládce poroučet tisícům lidí? Třetí část eseje ze 16. století sleduje, jak si panovník zavazuje své nejbližší a ti zase další lidi. Režim se může zhroutit, odepře-li mu spolupráci dost lidí, ale prvním odpůrcům hrozí tvrdé tresty.
 
-[Didn’t we consent when we voted?](http://localhost:3000/#note/consent) · [How could a state disappear without a power vacuum?](http://localhost:3000/#note/transition)
+[Didn’t we consent when we voted?](http://localhost:3000/#note/consent) · [How could a state relinquish power without leaving a vacuum?](http://localhost:3000/#note/transition)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -830,7 +830,7 @@ Böhm-Bawerk asks how industries with different labor inputs could earn similar 
 
 Böhm-Bawerk se ptá, jak by odvětví s různým podílem práce mohla dosahovat podobné míry zisku, kdyby se zboží směňovalo podle pracovních hodnot. Toto vydání obsahuje i odpověď Rudolfa Hilferdinga a dodatek Ladislause von Bortkiewicze. Při kontrole výpočtů obou stran porovnejte, jak oceňují vstupy a výstupy.
 
-[Is wage labor exploitation?](http://localhost:3000/#note/exploitation) · [Why should owners keep the profit?](http://localhost:3000/#note/profits) · [Why can’t public firms use market prices?](http://localhost:3000/#note/market-socialism)
+[Is wage labor exploitation?](http://localhost:3000/#note/exploitation) · [Why should owners keep the profit?](http://localhost:3000/#note/profits) · [Can publicly owned firms use market prices?](http://localhost:3000/#note/market-socialism)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -902,7 +902,7 @@ Move from the broken window on page 12 to theaters and public works. Bastiat ask
 
 Od rozbitého okna na straně 12 přejděte k divadlům a veřejným pracím. Bastiat se ptá, co jiného by si plátce za stejné peníze pořídil. Ušlá příležitost má význam i tehdy, když nový projekt skutečně přináší užitek.
 
-[Why can’t we count materials and hours?](http://localhost:3000/#note/opportunity-cost) · [Can public spending end a recession?](http://localhost:3000/#note/stimulus) · [Would the arts survive without subsidies?](http://localhost:3000/#note/art-funding) · [Do machines create enough jobs for displaced workers?](http://localhost:3000/#note/automation)
+[Why do we need more than a list of materials and hours?](http://localhost:3000/#note/opportunity-cost) · [Can public spending end a recession?](http://localhost:3000/#note/stimulus) · [Would the arts survive without subsidies?](http://localhost:3000/#note/art-funding) · [Do machines create enough jobs for displaced workers?](http://localhost:3000/#note/automation)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -934,7 +934,7 @@ V petici na straně 69 žádají výrobci svíček ochranu před bezplatným slu
 
 **EN** · [Economic Sophisms](#en-economic-sophisms) · [Text](<https://www.gutenberg.org/files/44145/44145-h/44145-h.htm>)
 
-[Who pays for a tariff on imports?](http://localhost:3000/#note/tariffs) · [Can an infant industry learn behind a tariff?](http://localhost:3000/#note/infant-industries) · [Why can’t we count materials and hours?](http://localhost:3000/#note/opportunity-cost)
+[Who pays for a tariff on imports?](http://localhost:3000/#note/tariffs) · [Can an infant industry learn behind a tariff?](http://localhost:3000/#note/infant-industries) · [Why do we need more than a list of materials and hours?](http://localhost:3000/#note/opportunity-cost)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -948,7 +948,7 @@ In the broken-window story the glazier gets paid while a different purchase disa
 
 V příběhu o rozbitém okně vidíme výdělek sklenáře, ale snadno přehlédneme nákup, ke kterému už nedojde. Stejnou úvahu použijte u esejů o veřejných výdajích. I kdyby pracovníci jinak neměli práci, zbývá zjistit, jakého materiálu, času či jiných příležitostí bylo třeba se vzdát.
 
-[Why can’t we count materials and hours?](http://localhost:3000/#note/opportunity-cost) · [Can public spending end a recession?](http://localhost:3000/#note/stimulus) · [Why would anyone pay if everyone benefits?](http://localhost:3000/#note/public-goods)
+[Why do we need more than a list of materials and hours?](http://localhost:3000/#note/opportunity-cost) · [Can public spending end a recession?](http://localhost:3000/#note/stimulus) · [Why would anyone pay if everyone benefits?](http://localhost:3000/#note/public-goods)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -992,7 +992,7 @@ Chapter III. Read the discussion of the state as a capitalist and the note on Bi
 
 Kapitola III. Pasáž o státu jako kapitalistovi a poznámku o Bismarckovi čtěte spolu s následným výkladem převzetí politické moci proletariátem.
 
-[Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison) · [What bargaining power would workers have?](http://localhost:3000/#note/workers)
+[Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison) · [What bargaining power would workers have?](http://localhost:3000/#note/workers)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -1006,7 +1006,7 @@ In chapter 13 Hoppe argues that disputing a claim already presupposes certain ri
 
 Ve třinácté kapitole Hoppe tvrdí, že už samotný spor o nějaké tvrzení předpokládá určitá práva nakládat se vzácnými zdroji. Přečtěte si zároveň kritické reakce v dodatku. Od možnosti ovládat vlastní tělo při řeči odlište trvalé vlastnické právo k půdě či vybavení.
 
-[Do I concede capitalism just by debating you?](http://localhost:3000/#note/argumentation) · [Why describe my body as property?](http://localhost:3000/#note/self-ownership) · [Why should the first settler get the land?](http://localhost:3000/#note/ownership) · [Does human nature uniquely imply libertarian rights?](http://localhost:3000/#note/natural-law)
+[Does debating commit me to capitalism?](http://localhost:3000/#note/argumentation) · [Why describe my body as property?](http://localhost:3000/#note/self-ownership) · [Why should the first settler get the land?](http://localhost:3000/#note/ownership) · [Does human nature uniquely imply libertarian rights?](http://localhost:3000/#note/natural-law)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -1096,7 +1096,7 @@ Kirzner se ptá, jak konkurenti odhalují chyby v plánech druhých a jak rychle
 
 **CS** · [Jak fungují trhy](#cz-kirzner-trhy) · [PDF](<https://libinst.cz/wp-content/uploads/2025/01/kirzner_jak_funguji_trhy-2.pdf>)
 
-[Couldn’t we put all that knowledge online?](http://localhost:3000/#note/knowledge) · [Why should owners keep the profit?](http://localhost:3000/#note/profits) · [What stops a monopoly from raising prices forever?](http://localhost:3000/#note/monopoly)
+[Could a shared database solve the knowledge problem?](http://localhost:3000/#note/knowledge) · [Why should owners keep the profit?](http://localhost:3000/#note/profits) · [What stops a monopoly from raising prices forever?](http://localhost:3000/#note/monopoly)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -1112,7 +1112,7 @@ Kirzner chápe cenový rozdíl jako vodítko k přehlédnuté obchodní příle�
 
 **EN** · [How Markets Work: Disequilibrium, Entrepreneurship and Discovery](#en-how-markets-work) · [Record · Záznam](<https://archive.org/details/howmarketsworkdi0000kirz>)
 
-[Couldn’t we put all that knowledge online?](http://localhost:3000/#note/knowledge) · [Why should owners keep the profit?](http://localhost:3000/#note/profits) · [What stops a monopoly from raising prices forever?](http://localhost:3000/#note/monopoly)
+[Could a shared database solve the knowledge problem?](http://localhost:3000/#note/knowledge) · [Why should owners keep the profit?](http://localhost:3000/#note/profits) · [What stops a monopoly from raising prices forever?](http://localhost:3000/#note/monopoly)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -1126,7 +1126,7 @@ Kirzner compares definitions of economics centered on wealth, exchange, scarcity
 
 Kirzner porovnává různá vymezení ekonomie podle toho, zda vycházejí z bohatství, směny, vzácnosti nebo účelového jednání. V sedmé kapitole se ptá, co všechno do oboru patří, zkoumáme-li jednotlivé volby. Přesnost konkrétních předpovědí se musí ověřovat zvlášť.
 
-[Does behavioral economics refute Mises?](http://localhost:3000/#note/rationality) · [Can Austrian economics use equations and experiments?](http://localhost:3000/#note/math-models) · [Why can’t we count materials and hours?](http://localhost:3000/#note/opportunity-cost)
+[Does behavioral economics refute Mises?](http://localhost:3000/#note/rationality) · [Can Austrian economics use equations and experiments?](http://localhost:3000/#note/math-models) · [Why do we need more than a list of materials and hours?](http://localhost:3000/#note/opportunity-cost)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -1140,7 +1140,7 @@ This Czech selection puts Buchanan’s account of opportunity cost next to his w
 
 Český výbor spojuje Buchananův výklad nákladů obětované příležitosti s jeho úvahami o politických pravidlech. Dokáže úředník při rozhodování za druhé zjistit, čeho se každý z nich vzdává? Svazek obsahuje ukázky z několika prací.
 
-[Why can’t we count materials and hours?](http://localhost:3000/#note/opportunity-cost) · [Why study politics if my vote won’t decide?](http://localhost:3000/#note/voter-incentives) · [Didn’t we consent when we voted?](http://localhost:3000/#note/consent)
+[Why do we need more than a list of materials and hours?](http://localhost:3000/#note/opportunity-cost) · [Why study politics if my vote won’t decide?](http://localhost:3000/#note/voter-incentives) · [Didn’t we consent when we voted?](http://localhost:3000/#note/consent)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -1256,7 +1256,7 @@ The opening section connects Indigenous subordination to the survival of large e
 
 Úvod spojuje podřízené postavení původních obyvatel s přetrváním velkostatků a oslabením práv ke společné půdě po získání nezávislosti.
 
-[Is wage labor exploitation?](http://localhost:3000/#note/exploitation) · [Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison)
+[Is wage labor exploitation?](http://localhost:3000/#note/exploitation) · [Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -1356,7 +1356,7 @@ Find the passage on American gold and silver and the account of the colonial sys
 
 Vyhledejte pasáž o americkém zlatě a stříbře a výklad koloniálního systému jako prostředku akumulace.
 
-[Is wage labor exploitation?](http://localhost:3000/#note/exploitation) · [Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison)
+[Is wage labor exploitation?](http://localhost:3000/#note/exploitation) · [Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -1400,7 +1400,7 @@ This Czech anthology brings competing views of scarcity and environmental protec
 
 Český sborník nabízí různé pohledy na vzácnost zdrojů a ochranu životního prostředí. Sledujte, co jednotliví autoři předpokládají o vymahatelnosti práv, zvlášť když škodu nese velké množství lidí.
 
-[What if a project benefits people who never pay?](http://localhost:3000/#note/externalities) · [Why can’t we own things together?](http://localhost:3000/#note/commons) · [Who stops a factory from poisoning my water?](http://localhost:3000/#note/pollution)
+[What if a project benefits people who never pay?](http://localhost:3000/#note/externalities) · [Can people own resources together?](http://localhost:3000/#note/commons) · [Who stops a factory from poisoning my water?](http://localhost:3000/#note/pollution)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -1414,7 +1414,7 @@ Chapter IX, especially “Is the Bureaucracy a Ruling Class?” Follow the argum
 
 Kapitola IX, zejména část „Is the Bureaucracy a Ruling Class?“. Sledujte postup od postavení úředníka k mezím dědění jeho výsad.
 
-[Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison) · [What bargaining power would workers have?](http://localhost:3000/#note/workers)
+[Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison) · [What bargaining power would workers have?](http://localhost:3000/#note/workers)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -1444,7 +1444,7 @@ Porovnejte vedoucího pobočky hodnoceného podle zisku s úředníkem, který m
 
 **CS** · [Byrokracie](#cz-mises-byrokracie) · [PDF](<https://libinst.cz/wp-content/uploads/2025/01/Mises-Byrokracie.pdf>)
 
-[Can a bureaucracy police itself?](http://localhost:3000/#note/public-audits) · [Does competition reward cutting corners?](http://localhost:3000/#note/service-quality) · [Can we plan without market prices?](http://localhost:3000/#note/calculation)
+[Can public agencies detect misuse of public money?](http://localhost:3000/#note/public-audits) · [When does competition reward cutting corners?](http://localhost:3000/#note/service-quality) · [Can we plan without market prices?](http://localhost:3000/#note/calculation)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -1460,7 +1460,7 @@ Mises porovnává vedoucího podniku hodnoceného podle zisku s úředníkem vá
 
 **EN** · [Bureaucracy](#en-bureaucracy) · [Text](<https://mises.org/library/book/bureaucracy>)
 
-[Why should owners keep the profit?](http://localhost:3000/#note/profits) · [Can a bureaucracy police itself?](http://localhost:3000/#note/public-audits) · [Does competition reward cutting corners?](http://localhost:3000/#note/service-quality)
+[Why should owners keep the profit?](http://localhost:3000/#note/profits) · [Can public agencies detect misuse of public money?](http://localhost:3000/#note/public-audits) · [When does competition reward cutting corners?](http://localhost:3000/#note/service-quality)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -1476,7 +1476,7 @@ Ve třetí přednášce v Buenos Aires sleduje Mises dopady cenového stropu na 
 
 **CS** · [Hospodářská politika: Myšlenky pro dnešek a zítřek](#cz-mises-politika) · [PDF](<https://www.mises.cz/database/literatura/67.pdf>)
 
-[Does printing money always raise prices?](http://localhost:3000/#note/inflation) · [Who pays for a tariff on imports?](http://localhost:3000/#note/tariffs) · [Why can’t public firms use market prices?](http://localhost:3000/#note/market-socialism)
+[Does printing money always raise prices?](http://localhost:3000/#note/inflation) · [Who pays for a tariff on imports?](http://localhost:3000/#note/tariffs) · [Can publicly owned firms use market prices?](http://localhost:3000/#note/market-socialism)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -1492,7 +1492,7 @@ Na příkladu mléka Mises ukazuje, jak zastropování ceny může vést k nedos
 
 **EN** · [Economic Policy: Thoughts for Today and Tomorrow](#en-economic-policy) · [Text](<https://mises.org/library/book/economic-policy-thoughts-today-and-tomorrow>)
 
-[Does printing money always raise prices?](http://localhost:3000/#note/inflation) · [Why can’t public firms use market prices?](http://localhost:3000/#note/market-socialism) · [Who pays for a tariff on imports?](http://localhost:3000/#note/tariffs)
+[Does printing money always raise prices?](http://localhost:3000/#note/inflation) · [Can publicly owned firms use market prices?](http://localhost:3000/#note/market-socialism) · [Who pays for a tariff on imports?](http://localhost:3000/#note/tariffs)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -1568,7 +1568,7 @@ Part II follows a proposed socialist economy from ownership rules to decisions a
 
 Druhá část sleduje, jak se pravidla vlastnictví v navrhovaném socialistickém hospodářství promítají do investic a řízení podniků. Kdo může změnit zaměření továrny po chybném odhadu poptávky? Družstvo obchodující s jinými vlastníky má jiné možnosti než jediný celostátní plánovací úřad.
 
-[Why can’t public firms use market prices?](http://localhost:3000/#note/market-socialism) · [Can we plan without market prices?](http://localhost:3000/#note/calculation) · [Why can’t workers plan production together?](http://localhost:3000/#note/participation) · [Is wage labor exploitation?](http://localhost:3000/#note/exploitation)
+[Can publicly owned firms use market prices?](http://localhost:3000/#note/market-socialism) · [Can we plan without market prices?](http://localhost:3000/#note/calculation) · [Why can’t workers plan production together?](http://localhost:3000/#note/participation) · [Is wage labor exploitation?](http://localhost:3000/#note/exploitation)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -1740,7 +1740,7 @@ Read the chapters on arbitration and restitution before chapter 11 on fighting b
 
 Před jedenáctou kapitolou o střetech mezi obrannými agenturami si přečtěte pasáže o rozhodčím řízení a náhradě škody. Tannehillovi očekávají, že náklady konfliktu povedou agentury k dohodě. Vyzkoušejte tento návrh na případu agentury, která snadno vybírá výpalné a jejíž zákazníci nemohou bezpečně vypovědět smlouvu.
 
-[Why abolish the state?](http://localhost:3000/#note/ancap) · [What stops a security firm from becoming a warlord?](http://localhost:3000/#note/warlords) · [Could the rich just pay to hurt people?](http://localhost:3000/#note/restitution) · [How could a state disappear without a power vacuum?](http://localhost:3000/#note/transition)
+[Why abolish the state?](http://localhost:3000/#note/ancap) · [What stops a security firm from becoming a warlord?](http://localhost:3000/#note/warlords) · [Could the rich just pay to hurt people?](http://localhost:3000/#note/restitution) · [How could a state relinquish power without leaving a vacuum?](http://localhost:3000/#note/transition)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -1754,7 +1754,7 @@ In this English edition Multatuli’s narrator connects rewards for colonial off
 
 V tomto anglickém vydání Multatuliho románu spojuje vypravěč odměny koloniálních úředníků s tlakem na pěstitele. Dobovou obžalobu lze porovnat s doklady ze správních záznamů.
 
-[Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison) · [Is wage labor exploitation?](http://localhost:3000/#note/exploitation) · [Can we add up gains and losses?](http://localhost:3000/#note/welfare-comparisons) · [Why should the first settler get the land?](http://localhost:3000/#note/ownership)
+[Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison) · [Is wage labor exploitation?](http://localhost:3000/#note/exploitation) · [Can we add up gains and losses across people?](http://localhost:3000/#note/welfare-comparisons) · [Why should the first settler get the land?](http://localhost:3000/#note/ownership)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -1798,7 +1798,7 @@ Začněte statí o užitku a teprve poté přejděte k Rothbardovu třídění s
 
 **EN** · [Power and Market: Government and the Economy](#en-power-market) · [Text](<https://mises.org/library/book/power-and-market-government-and-economy>)
 
-[Can personal rights conflict with unanimous preferences?](http://localhost:3000/#note/utility) · [Can we add up gains and losses?](http://localhost:3000/#note/welfare-comparisons) · [Why call taxes theft when society makes earnings possible?](http://localhost:3000/#note/taxation) · [What stops a monopoly from raising prices forever?](http://localhost:3000/#note/monopoly)
+[Can personal rights conflict with unanimous preferences?](http://localhost:3000/#note/utility) · [Can we add up gains and losses across people?](http://localhost:3000/#note/welfare-comparisons) · [Why call taxes theft when society makes earnings possible?](http://localhost:3000/#note/taxation) · [What stops a monopoly from raising prices forever?](http://localhost:3000/#note/monopoly)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -1876,7 +1876,7 @@ Srovnejte daň placenou přímo státu s licenčním pravidlem, které zákazní
 
 **CS** · [Ekonomie státních zásahů](#cz-rothbard-zasahy) · [PDF](<https://libinst.cz/wp-content/uploads/2025/01/Ekonomie-statnich-zasahu-II_tisk.pdf>)
 
-[Why call taxes theft when society makes earnings possible?](http://localhost:3000/#note/taxation) · [What stops a monopoly from raising prices forever?](http://localhost:3000/#note/monopoly) · [Can we add up gains and losses?](http://localhost:3000/#note/welfare-comparisons) · [Can personal rights conflict with unanimous preferences?](http://localhost:3000/#note/utility)
+[Why call taxes theft when society makes earnings possible?](http://localhost:3000/#note/taxation) · [What stops a monopoly from raising prices forever?](http://localhost:3000/#note/monopoly) · [Can we add up gains and losses across people?](http://localhost:3000/#note/welfare-comparisons) · [Can personal rights conflict with unanimous preferences?](http://localhost:3000/#note/utility)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -1966,7 +1966,7 @@ Equiano recalls a sale in Barbados and the scattering of families. His account p
 
 Equiano vzpomíná na prodej na Barbadosu a rozdělení rodin. Obchodu, který často měříme počtem lodních nákladů, vrací konkrétní jména a lidské vztahy.
 
-[Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison) · [Could the rich just pay to hurt people?](http://localhost:3000/#note/restitution) · [Is wage labor exploitation?](http://localhost:3000/#note/exploitation)
+[Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison) · [Could the rich just pay to hurt people?](http://localhost:3000/#note/restitution) · [Is wage labor exploitation?](http://localhost:3000/#note/exploitation)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -1980,7 +1980,7 @@ Kropotkin finds organised mutual aid in medieval guilds and modern workers’ as
 
 Kropotkin nachází organizovanou vzájemnou pomoc ve středověkých ceších i novodobých dělnických spolcích. Sledujte, kdo přispívá, kdo dostává podporu a jaké povinnosti z členství plynou. Doklady spolupráce mimo stát jsou slučitelné s pospolitým i tržním uspořádáním společnosti.
 
-[Could voluntary aid replace welfare?](http://localhost:3000/#note/charity) · [Who gets covered when healthy people leave?](http://localhost:3000/#note/insurance) · [Do unions raise wages by excluding other workers?](http://localhost:3000/#note/unions) · [Why can’t we own things together?](http://localhost:3000/#note/commons)
+[Could voluntary aid replace welfare?](http://localhost:3000/#note/charity) · [Who gets covered when healthy people leave?](http://localhost:3000/#note/insurance) · [Do unions raise wages by excluding other workers?](http://localhost:3000/#note/unions) · [Can people own resources together?](http://localhost:3000/#note/commons)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -1994,7 +1994,7 @@ Kropotkin proposes free access to abundant goods and rationing when a resource s
 
 Kropotkin navrhuje volný přístup k tomu, čeho je dost, a příděly tam, kde třeba voda začne docházet. Obec se může shodnout na přídělech pitné vody a přesto se přít o to, kolik jí má jít na pole či do továren. Jaké informace by pomohly takový spor rozhodnout?
 
-[Why can’t workers plan production together?](http://localhost:3000/#note/participation) · [Can we plan without market prices?](http://localhost:3000/#note/calculation) · [Should the price of drinking water rise in a drought?](http://localhost:3000/#note/water) · [Why can’t we own things together?](http://localhost:3000/#note/commons)
+[Why can’t workers plan production together?](http://localhost:3000/#note/participation) · [Can we plan without market prices?](http://localhost:3000/#note/calculation) · [Should the price of drinking water rise in a drought?](http://localhost:3000/#note/water) · [Can people own resources together?](http://localhost:3000/#note/commons)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -2064,7 +2064,7 @@ Compare the village sanctions in document 32, the movement order in 50 and the s
 
 Porovnejte postih vesnic v dokumentu 32, zákaz odchodu v dokumentu 50 a bezpečnostní hlášení v dokumentu 54 s pomocí v dokumentu 63. Přeložené záznamy umožňují odlišit rozkazy od hlášení o jejich plnění. Jde o výběr z rozsáhlejšího archivu.
 
-[Can I freely accept a job if refusal means hunger?](http://localhost:3000/#note/work-or-starve) · [Why call taxes theft when society makes earnings possible?](http://localhost:3000/#note/taxation) · [Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison)
+[Can I freely accept a job if refusal means hunger?](http://localhost:3000/#note/work-or-starve) · [Why call taxes theft when society makes earnings possible?](http://localhost:3000/#note/taxation) · [Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -2134,7 +2134,7 @@ Read Fourier’s design alongside Nikodym’s account of Robert Owen’s experim
 
 Porovnejte Fourierův návrh s Nikodymovým rozborem pokusu Roberta Owena. Rozdíl mezi plánem a každodenním chodem obce je tu dobře vidět. Z neúspěchu jednoho pokusu nelze vyvodit osud všech družstev.
 
-[Can we plan without market prices?](http://localhost:3000/#note/calculation) · [Why can’t public firms use market prices?](http://localhost:3000/#note/market-socialism) · [Why should the first settler get the land?](http://localhost:3000/#note/ownership)
+[Can we plan without market prices?](http://localhost:3000/#note/calculation) · [Can publicly owned firms use market prices?](http://localhost:3000/#note/market-socialism) · [Why should the first settler get the land?](http://localhost:3000/#note/ownership)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -2148,7 +2148,7 @@ Chapter IV describes creditors tying orders for goods to loans. Look for an equi
 
 Kapitola IV popisuje, jak věřitelé podmiňují úvěry objednávkami zboží. Hledejte podobné výhody po intervenci.
 
-[Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison) · [What stops a monopoly from raising prices forever?](http://localhost:3000/#note/monopoly)
+[Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison) · [What stops a monopoly from raising prices forever?](http://localhost:3000/#note/monopoly)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -2208,7 +2208,7 @@ When tin becomes scarcer, a user can economize without knowing which mine stoppe
 
 Když je cínu méně, jeho odběratel může začít šetřit, aniž zjistí, který důl přerušil těžbu nebo kde vznikla nová poptávka. Hayek zkoumá, jak cenu využít k předání informací potřebných pro takové rozhodnutí. Příklad předpokládá, že se změna vzácnosti promítne do ceny, kterou odběratel vidí.
 
-[Couldn’t we put all that knowledge online?](http://localhost:3000/#note/knowledge) · [Can we plan without market prices?](http://localhost:3000/#note/calculation) · [Can’t an optimizer discover prices?](http://localhost:3000/#note/shadow-prices) · [Why can’t public firms use market prices?](http://localhost:3000/#note/market-socialism)
+[Could a shared database solve the knowledge problem?](http://localhost:3000/#note/knowledge) · [Can we plan without market prices?](http://localhost:3000/#note/calculation) · [Can’t an optimizer discover prices?](http://localhost:3000/#note/shadow-prices) · [Can publicly owned firms use market prices?](http://localhost:3000/#note/market-socialism)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -2222,7 +2222,7 @@ Sections 2 and 3 ask how to compare technically feasible projects that compete f
 
 Ve druhé a třetí části se Mises ptá, jak bez tržních cen výrobních prostředků porovnat technicky proveditelné projekty, které potřebují tutéž ocel, půdu a práci. U každé alternativy stojí za to ukázat, jak by získávala a opravovala odhady nákladů obětované příležitosti.
 
-[Can we plan without market prices?](http://localhost:3000/#note/calculation) · [Why can’t public firms use market prices?](http://localhost:3000/#note/market-socialism) · [Can’t an optimizer discover prices?](http://localhost:3000/#note/shadow-prices) · [Could AI solve the calculation problem?](http://localhost:3000/#note/computation)
+[Can we plan without market prices?](http://localhost:3000/#note/calculation) · [Can publicly owned firms use market prices?](http://localhost:3000/#note/market-socialism) · [Can’t an optimizer discover prices?](http://localhost:3000/#note/shadow-prices) · [Could AI solve the calculation problem?](http://localhost:3000/#note/computation)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -2250,7 +2250,7 @@ Sarkar examines relief work as a form of political organization in Bengal. The c
 
 Sarkar zkoumá pomoc v Bengálsku jako formu politického organizování. Případ prověřuje naději, že soukromé rozdělování bude nestranné. Závěry se týkají konkrétního hnutí.
 
-[Does paying benefits keep people poor?](http://localhost:3000/#note/poverty) · [Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison) · [Do speculators make shortages worse?](http://localhost:3000/#note/speculation)
+[Does paying benefits keep people poor?](http://localhost:3000/#note/poverty) · [Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison) · [Do speculators make shortages worse?](http://localhost:3000/#note/speculation)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -2264,7 +2264,7 @@ Three approaches to involving residents in Indian schools produced no detectable
 
 Tři způsoby zapojení místních obyvatel do chodu indických škol nevedly k prokazatelnému zlepšení výsledků při běžné výuce. Mladí dobrovolníci však zorganizovali kurzy čtení a děti, které na ně chodily, se výrazně zlepšily. Pro rodiny může být snazší uspořádat vlastní výuku než změnit fungování stávající školy.
 
-[Can a bureaucracy police itself?](http://localhost:3000/#note/public-audits) · [Could voluntary aid replace welfare?](http://localhost:3000/#note/charity) · [Does school choice belong to parents or children?](http://localhost:3000/#note/school-freedom)
+[Can public agencies detect misuse of public money?](http://localhost:3000/#note/public-audits) · [Could voluntary aid replace welfare?](http://localhost:3000/#note/charity) · [Does school choice belong to parents or children?](http://localhost:3000/#note/school-freedom)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -2278,7 +2278,7 @@ In Pakistan’s Punjab, randomly assigned performance pay increased property tax
 
 V pákistánském Paňdžábu zavedli u náhodně vybraných výběrčích odměny za výkon a výnos daně z nemovitostí vzrostl. Přírůstek připadal na malou skupinu nemovitostí, zatímco řada dalších plátců hlásila vyšší úplatky. Ze samotné vybrané částky se nedozvíme, jak odměna změnila vyjednávání výběrčích s plátci.
 
-[Can a city collect more by cutting a tax?](http://localhost:3000/#note/tax-capacity) · [Why call taxes theft when society makes earnings possible?](http://localhost:3000/#note/taxation) · [Can a bureaucracy police itself?](http://localhost:3000/#note/public-audits) · [Does competition reward cutting corners?](http://localhost:3000/#note/service-quality)
+[Can a city collect more by cutting a tax?](http://localhost:3000/#note/tax-capacity) · [Why call taxes theft when society makes earnings possible?](http://localhost:3000/#note/taxation) · [Can public agencies detect misuse of public money?](http://localhost:3000/#note/public-audits) · [When does competition reward cutting corners?](http://localhost:3000/#note/service-quality)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -2404,7 +2404,7 @@ Areas losing more central funding also had worse life expectancy trends. Adjusti
 
 Oblasti s vyšším poklesem dotací od centrální vlády zaznamenaly i méně příznivý vývoj střední délky života. I po zohlednění trvalých místních rozdílů zbývá otázka souběžných změn zaměstnanosti, zdraví a místních služeb.
 
-[Could voluntary aid replace welfare?](http://localhost:3000/#note/charity) · [Does paying benefits keep people poor?](http://localhost:3000/#note/poverty) · [Can we add up gains and losses?](http://localhost:3000/#note/welfare-comparisons)
+[Could voluntary aid replace welfare?](http://localhost:3000/#note/charity) · [Does paying benefits keep people poor?](http://localhost:3000/#note/poverty) · [Can we add up gains and losses across people?](http://localhost:3000/#note/welfare-comparisons)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -2418,7 +2418,7 @@ Start with two people, each decisive over one pair of outcomes. Add one comparis
 
 Začněte dvěma lidmi, z nichž každý rozhoduje o jedné dvojici výsledků. Přidejte srovnání, na kterém se shodnou. Cyklus může vzniknout i bez porovnávání síly jejich preferencí. Záznam obsahuje bibliografické údaje.
 
-[Can personal rights conflict with unanimous preferences?](http://localhost:3000/#note/utility) · [Can we add up gains and losses?](http://localhost:3000/#note/welfare-comparisons)
+[Can personal rights conflict with unanimous preferences?](http://localhost:3000/#note/utility) · [Can we add up gains and losses across people?](http://localhost:3000/#note/welfare-comparisons)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -2446,7 +2446,7 @@ Table 6 holds territory constant while tracking income per person through war an
 
 Tabulka 6 sleduje důchod na obyvatele během války a částečného zotavení při stálém vymezení území. Všimněte si rozdílu mezi započtením a vynecháním vojenských služeb. Několik zásadních politických a vojenských změn se časově překrývalo.
 
-[How could a state disappear without a power vacuum?](http://localhost:3000/#note/transition) · [Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison)
+[How could a state relinquish power without leaving a vacuum?](http://localhost:3000/#note/transition) · [Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -2464,7 +2464,7 @@ Záznamy vojenských přejímačů ukazují, jak rozdílná kvalita se skrývala
 
 Authors’ manuscript, pp. 14–15, notes 62–66, party audit and factory inspection records. · Autorský rukopis, s. 14–15, poznámky 62–66, záznamy stranické kontroly a přejímek v závodech.
 
-[Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison) · [Who defends everyone without a state?](http://localhost:3000/#note/defense) · [Can we plan without market prices?](http://localhost:3000/#note/calculation)
+[Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison) · [Who defends everyone without a state?](http://localhost:3000/#note/defense) · [Can we plan without market prices?](http://localhost:3000/#note/calculation)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -2478,7 +2478,7 @@ A regional panel connects ethnic composition before the famine with food retaine
 
 Údaje z více let a regionů spojují etnické složení před hladomorem s množstvím ponechaných potravin, omezením pohybu a úmrtností. Autoři dovozují protiukrajinskou diskriminaci v různých částech SSSR. Prokázání konkrétního trestného úmyslu vyžaduje další historické a právní argumenty.
 
-[Can I freely accept a job if refusal means hunger?](http://localhost:3000/#note/work-or-starve) · [Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison)
+[Can I freely accept a job if refusal means hunger?](http://localhost:3000/#note/work-or-starve) · [Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -2506,7 +2506,7 @@ Matched comparisons across US fisheries ask whether a guaranteed share of the ca
 
 Srovnání podobných amerických lovišť zkoumá, zda si posádky díky zaručenému podílu na úlovku mohou dovolit méně spěchat. Sezóny se prodloužily. Výsledek neříká, kolik ryb se dožilo tření.
 
-[Can rising prices prevent resource exhaustion?](http://localhost:3000/#note/resource-depletion) · [Why can’t we own things together?](http://localhost:3000/#note/commons)
+[Can rising prices prevent resource exhaustion?](http://localhost:3000/#note/resource-depletion) · [Can people own resources together?](http://localhost:3000/#note/commons)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -2520,7 +2520,7 @@ The experiments compare auction rules when items can be worth more together than
 
 Experimenty srovnávají pravidla aukcí, v nichž mají položky společně vyšší hodnotu než jednotlivě. Viz též oddíl 7 staršího rukopisu z Caltechu a rozbor rizika neúplného nákupu.
 
-[Why can’t public firms use market prices?](http://localhost:3000/#note/market-socialism) · [Can we plan without market prices?](http://localhost:3000/#note/calculation)
+[Can publicly owned firms use market prices?](http://localhost:3000/#note/market-socialism) · [Can we plan without market prices?](http://localhost:3000/#note/calculation)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -2534,7 +2534,7 @@ A two-sector model compares Russia before 1914 with Soviet development from 1928
 
 Model dvou sektorů porovnává Rusko před rokem 1914 se sovětským vývojem od roku 1928. Autoři odlišují přesun pracovníků do průmyslu od růstu produktivity. Překážky odvozené z modelu nelze bez dalšího výkladu připsat jednotlivým dekretům.
 
-[Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison) · [Can we plan without market prices?](http://localhost:3000/#note/calculation)
+[Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison) · [Can we plan without market prices?](http://localhost:3000/#note/calculation)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -2548,7 +2548,7 @@ Section I distinguishes the state as industrial employer from a government that 
 
 Oddíl I rozlišuje stát jako průmyslového zaměstnavatele a vládu regulující soukromé firmy. Pannekoek se výslovně zabývá Ruskem.
 
-[Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison) · [What bargaining power would workers have?](http://localhost:3000/#note/workers)
+[Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison) · [What bargaining power would workers have?](http://localhost:3000/#note/workers)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -2632,7 +2632,7 @@ An experiment assigned 38,028 Congolese property owners to the existing tax rate
 
 V experimentu s 38 028 konžskými vlastníky nemovitostí určil los, komu zůstane dosavadní sazba daně a komu se sníží. Podle odhadu autorů by při tehdejším vymáhání přineslo nejvyšší výnos snížení sazby zhruba o třetinu. S jiným vymáháním se výnosově nejlepší sazba mění a ze samotného výnosu neplyne její spravedlnost.
 
-[Can a city collect more by cutting a tax?](http://localhost:3000/#note/tax-capacity) · [Why call taxes theft when society makes earnings possible?](http://localhost:3000/#note/taxation) · [Can a bureaucracy police itself?](http://localhost:3000/#note/public-audits) · [Can Austrian economics use equations and experiments?](http://localhost:3000/#note/math-models)
+[Can a city collect more by cutting a tax?](http://localhost:3000/#note/tax-capacity) · [Why call taxes theft when society makes earnings possible?](http://localhost:3000/#note/taxation) · [Can public agencies detect misuse of public money?](http://localhost:3000/#note/public-audits) · [Can Austrian economics use equations and experiments?](http://localhost:3000/#note/math-models)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -2660,7 +2660,7 @@ The team matched twenty towns by initial conditions and reconstructed mortality 
 
 Tým spároval dvacet měst podle výchozích podmínek a z rozhovorů s rodinami rekonstruoval úmrtnost. Vyšší úmrtnost mužů ve městech s rychlou privatizací vyvolává obavy z tempa prodejů. Odhad mohlo ovlivnit rozdílné stěhování obyvatel.
 
-[How could a state disappear without a power vacuum?](http://localhost:3000/#note/transition) · [Who gets a road when the state sells it?](http://localhost:3000/#note/privatization)
+[How could a state relinquish power without leaving a vacuum?](http://localhost:3000/#note/transition) · [Who gets a road when the state sells it?](http://localhost:3000/#note/privatization)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -2688,7 +2688,7 @@ In linked experimental markets the authors observe price paths moving away from 
 
 Na propojených experimentálních trzích autoři pozorují ceny vzdalující se rovnováze. Průběžné oboustranné aukce ověřují tvrzení o stabilitě v určitém prostředí. Nesrovnávají celé vlastnické soustavy.
 
-[Why can’t public firms use market prices?](http://localhost:3000/#note/market-socialism) · [Can we plan without market prices?](http://localhost:3000/#note/calculation) · [Can Austrian economics use equations and experiments?](http://localhost:3000/#note/math-models)
+[Can publicly owned firms use market prices?](http://localhost:3000/#note/market-socialism) · [Can we plan without market prices?](http://localhost:3000/#note/calculation) · [Can Austrian economics use equations and experiments?](http://localhost:3000/#note/math-models)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -2716,7 +2716,7 @@ Tucker argues that ending privileges in banking, land, tariffs and patents would
 
 Tucker tvrdí, že odstranění výsad v bankovnictví, držbě půdy, clech a patentech by změnilo výdělky pracujících. S pozdějšími libertariány sdílí jako individualistický anarchista nedůvěru k monopolům. Jeho předpovědi o úroku a rentě porovnejte s tím, jak Böhm-Bawerk vysvětluje význam čekání.
 
-[Why can’t public firms use market prices?](http://localhost:3000/#note/market-socialism) · [Is wage labor exploitation?](http://localhost:3000/#note/exploitation) · [Why can a corporation own an idea?](http://localhost:3000/#note/ip) · [Would rival banks keep each other honest?](http://localhost:3000/#note/free-banking)
+[Can publicly owned firms use market prices?](http://localhost:3000/#note/market-socialism) · [Is wage labor exploitation?](http://localhost:3000/#note/exploitation) · [Why can a corporation own an idea?](http://localhost:3000/#note/ip) · [Would rival banks keep each other honest?](http://localhost:3000/#note/free-banking)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -2744,7 +2744,7 @@ The authors ask whether people value a decision right beyond the outcome it help
 
 Autoři zkoumají, zda lidé oceňují právo rozhodovat i nad rámec výsledku, k němuž jim pomůže. Podle abstraktu odpovídají výsledky u velké většiny účastníků kladně. Stále zbývá prostor pro lidi, kteří rozhodování raději přenechají jiným.
 
-[Can personal rights conflict with unanimous preferences?](http://localhost:3000/#note/utility) · [Can we add up gains and losses?](http://localhost:3000/#note/welfare-comparisons)
+[Can personal rights conflict with unanimous preferences?](http://localhost:3000/#note/utility) · [Can we add up gains and losses across people?](http://localhost:3000/#note/welfare-comparisons)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -2790,7 +2790,7 @@ Přehled porovnává obavy z patové situace se zkušenostmi družstev, v nichž
 
 Pages 27 and 33, Québec representation rules and the review of Chagnon’s findings on dual membership. · Strany 27 a 33, pravidla zastoupení v Québecu a shrnutí poznatků o dvojím členství z průzkumu Jocelyne Chagnonové.
 
-[What bargaining power would workers have?](http://localhost:3000/#note/workers) · [Why can’t public firms use market prices?](http://localhost:3000/#note/market-socialism)
+[What bargaining power would workers have?](http://localhost:3000/#note/workers) · [Can publicly owned firms use market prices?](http://localhost:3000/#note/market-socialism)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -2804,7 +2804,7 @@ Brazil selected municipalities for audits by lottery. Comparing reports released
 
 Brazílie vybírala obce ke kontrole losem. Porovnáním zpráv zveřejněných před volbami v roce 2004 a po nich autoři zjistili, že zveřejnění mělo větší vliv na volební výsledky dosavadních starostů tam, kde zprávy mohlo šířit místní rádio. Získat informace a doručit je voličům jsou dva různé úkoly.
 
-[Can a bureaucracy police itself?](http://localhost:3000/#note/public-audits) · [Why study politics if my vote won’t decide?](http://localhost:3000/#note/voter-incentives)
+[Can public agencies detect misuse of public money?](http://localhost:3000/#note/public-audits) · [Why study politics if my vote won’t decide?](http://localhost:3000/#note/voter-incentives)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -2822,7 +2822,7 @@ Avesani pomocí obchodních a zemědělských údajů ukazuje, jak může závis
 
 Subsection e, Domestic policy constraints, immediately after figure 8. Discussion of producer payments and access to foreign exchange. · Pododdíl e o omezeních daných domácí politikou hned za grafem 8. Rozbor plateb výrobcům a přístupu k devizám.
 
-[Who pays for a tariff on imports?](http://localhost:3000/#note/tariffs) · [Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison)
+[Who pays for a tariff on imports?](http://localhost:3000/#note/tariffs) · [Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -2892,7 +2892,7 @@ The authors use relative prices to distinguish local supply difficulties from ch
 
 Autoři pomocí relativních cen odlišují potíže s místní výrobou od změn na světových trzích. Rekonstruované ceny lépe osvětlují časový průběh než ztrátu výdělků jednotlivých domácností.
 
-[What if free trade ruins a whole town?](http://localhost:3000/#note/trade-shock) · [Who pays for a tariff on imports?](http://localhost:3000/#note/tariffs) · [Can an infant industry learn behind a tariff?](http://localhost:3000/#note/infant-industries) · [Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison)
+[What if free trade ruins a whole town?](http://localhost:3000/#note/trade-shock) · [Who pays for a tariff on imports?](http://localhost:3000/#note/tariffs) · [Can an infant industry learn behind a tariff?](http://localhost:3000/#note/infant-industries) · [Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -2920,7 +2920,7 @@ The authors count Caribbean production alongside British industries and compare 
 
 Autoři řadí karibskou výrobu vedle britských odvětví a srovnávají jejich hospodářské vazby. I za malým podílem na přidané hodnotě se může skrývat obtížně nahraditelný vstup.
 
-[Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison) · [Is wage labor exploitation?](http://localhost:3000/#note/exploitation)
+[Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison) · [Is wage labor exploitation?](http://localhost:3000/#note/exploitation)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -3032,7 +3032,7 @@ When buyers avoid one mineral, armed groups can turn to other sources of revenue
 
 Když se kupci začnou jedné surovině vyhýbat, mohou ozbrojené skupiny hledat příjmy jinde. Vedle tržeb jednotlivých dolů sledujme osud okolních obyvatel.
 
-[What stops a security firm from becoming a warlord?](http://localhost:3000/#note/warlords) · [Would competing protection agencies recreate the state?](http://localhost:3000/#note/protection-cartel) · [Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison)
+[What stops a security firm from becoming a warlord?](http://localhost:3000/#note/warlords) · [Would competing protection agencies recreate the state?](http://localhost:3000/#note/protection-cartel) · [Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -3074,7 +3074,7 @@ Sullivan and Hickel compare wages, height and mortality around integration into 
 
 Sullivan a Hickel porovnávají mzdy, tělesnou výšku a úmrtnost v době začleňování regionů do světového hospodářství. Zda mzda vystačí na jídlo, závisí na počtu pracovních dnů a počtu lidí odkázaných na výdělek.
 
-[Does paying benefits keep people poor?](http://localhost:3000/#note/poverty) · [Can we add up gains and losses?](http://localhost:3000/#note/welfare-comparisons) · [Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison)
+[Does paying benefits keep people poor?](http://localhost:3000/#note/poverty) · [Can we add up gains and losses across people?](http://localhost:3000/#note/welfare-comparisons) · [Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -3088,7 +3088,7 @@ A weighted comparison of economies suggests Chilean income per person lagged its
 
 Vážené srovnání ekonomik naznačuje, že chilský příjem na obyvatele zaostával za odhadovanou alternativní dráhou nejméně patnáct let. Srovnání se týká režimu jako celku a neoddělí dopad jediné obchodní reformy.
 
-[Who gets a road when the state sells it?](http://localhost:3000/#note/privatization) · [How could a state disappear without a power vacuum?](http://localhost:3000/#note/transition) · [Why tolerate inherited inequality?](http://localhost:3000/#note/inequality)
+[Who gets a road when the state sells it?](http://localhost:3000/#note/privatization) · [How could a state relinquish power without leaving a vacuum?](http://localhost:3000/#note/transition) · [Why tolerate inherited inequality?](http://localhost:3000/#note/inequality)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -3106,7 +3106,7 @@ Srovnejte příspěvky na školy a funkční studny v okresech v Keni a Tanzanii
 
 Page 342 on required contributions and Table 3, panels A, C and D, with discussion on page 358 · Strana 342 o povinných příspěvcích a tabulka 3, části A, C a D, s výkladem na straně 358
 
-[Why can’t we own things together?](http://localhost:3000/#note/commons) · [Didn’t we consent when we voted?](http://localhost:3000/#note/consent) · [Why would anyone pay if everyone benefits?](http://localhost:3000/#note/public-goods)
+[Can people own resources together?](http://localhost:3000/#note/commons) · [Didn’t we consent when we voted?](http://localhost:3000/#note/consent) · [Why would anyone pay if everyone benefits?](http://localhost:3000/#note/public-goods)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -3162,7 +3162,7 @@ The journal abstract reports two semesters of allocating course schedules with a
 
 Abstrakt článku popisuje dva semestry přidělování rozvrhů s umělými rozpočty. Studenti mohli ocenit kombinace předmětů bez peněžních plateb za místa.
 
-[Why can’t public firms use market prices?](http://localhost:3000/#note/market-socialism) · [Can we plan without market prices?](http://localhost:3000/#note/calculation)
+[Can publicly owned firms use market prices?](http://localhost:3000/#note/market-socialism) · [Can we plan without market prices?](http://localhost:3000/#note/calculation)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -3190,7 +3190,7 @@ Kindlová examines the fiscal response to the US mortgage crisis and makes an Au
 
 Kindlová rozebírá rozpočtové reakce na americkou hypoteční krizi a předkládá argumenty rakouské školy proti stimulaci ekonomiky. Kdy veřejná zakázka vytlačuje soukromou výrobu? Porovnejte projekt zaměstnávající lidi bez práce s projektem, který vyšší mzdou přetáhne inženýry ze soukromé stavby.
 
-[Can public spending end a recession?](http://localhost:3000/#note/stimulus) · [Do we owe the national debt to ourselves?](http://localhost:3000/#note/public-debt) · [Why can’t we count materials and hours?](http://localhost:3000/#note/opportunity-cost)
+[Can public spending end a recession?](http://localhost:3000/#note/stimulus) · [Do we owe the national debt to ourselves?](http://localhost:3000/#note/public-debt) · [Why do we need more than a list of materials and hours?](http://localhost:3000/#note/opportunity-cost)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -3204,7 +3204,7 @@ The researchers trace underpriced sales to some politically connected buyers and
 
 Autoři sledují prodeje pod cenou některým politicky napojeným kupcům a zkoumají vazby po návratu demokracie. Zpochybňují oprávněnost konkrétních převodů, aniž by tím odsuzovali všechny soukromé firmy.
 
-[Who gets a road when the state sells it?](http://localhost:3000/#note/privatization) · [Why tolerate inherited inequality?](http://localhost:3000/#note/inequality) · [How could a state disappear without a power vacuum?](http://localhost:3000/#note/transition)
+[Who gets a road when the state sells it?](http://localhost:3000/#note/privatization) · [Why tolerate inherited inequality?](http://localhost:3000/#note/inequality) · [How could a state relinquish power without leaving a vacuum?](http://localhost:3000/#note/transition)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -3222,7 +3222,7 @@ Sledujte muže s častou vysokou spotřebou alkoholu během ruské finanční kr
 
 Table 3, right panel, model 3, 1996 employment followed by no work in 1998. See the discussion of survey exclusions. · Tabulka 3, pravá část, model 3, práce v roce 1996 a bez práce roku 1998. Viz také rozbor osob nezachycených průzkumem.
 
-[How could a state disappear without a power vacuum?](http://localhost:3000/#note/transition) · [Who gets a road when the state sells it?](http://localhost:3000/#note/privatization)
+[How could a state relinquish power without leaving a vacuum?](http://localhost:3000/#note/transition) · [Who gets a road when the state sells it?](http://localhost:3000/#note/privatization)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -3250,7 +3250,7 @@ The authors reconstruct inequality in income and longevity over nearly two centu
 
 Autoři rekonstruují nerovnosti v příjmech a délce života za téměř dvě století. Rozdíly v délce života se mohou zmenšovat i při přetrvávajících příjmových rozdílech.
 
-[Does paying benefits keep people poor?](http://localhost:3000/#note/poverty) · [Why tolerate inherited inequality?](http://localhost:3000/#note/inequality) · [Can we add up gains and losses?](http://localhost:3000/#note/welfare-comparisons)
+[Does paying benefits keep people poor?](http://localhost:3000/#note/poverty) · [Why tolerate inherited inequality?](http://localhost:3000/#note/inequality) · [Can we add up gains and losses across people?](http://localhost:3000/#note/welfare-comparisons)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -3306,7 +3306,7 @@ If a buyer already knew every supplier’s best offer, what would a tender revea
 
 Kdyby kupující předem znal nejlepší nabídku každého dodavatele, co by zjistil z výběrového řízení? V přednášce z roku 1968 Hayek tvrdí, že soutěž odhaluje skutečnosti, které ve výchozí kalkulaci chybějí. I když vítěze nepředpovíme, můžeme porovnat, jak často různá pravidla přilákají nové nabídky.
 
-[Couldn’t we put all that knowledge online?](http://localhost:3000/#note/knowledge) · [Can we plan without market prices?](http://localhost:3000/#note/calculation) · [What stops a monopoly from raising prices forever?](http://localhost:3000/#note/monopoly) · [Is praxeology unfalsifiable?](http://localhost:3000/#note/falsifiability)
+[Could a shared database solve the knowledge problem?](http://localhost:3000/#note/knowledge) · [Can we plan without market prices?](http://localhost:3000/#note/calculation) · [What stops a monopoly from raising prices forever?](http://localhost:3000/#note/monopoly) · [Is praxeology unfalsifiable?](http://localhost:3000/#note/falsifiability)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -3334,7 +3334,7 @@ The authors compare three methods of demarcation in British colonies and relate 
 
 Autoři porovnávají tři způsoby vytyčování hranic v britských koloniích a jejich volbu dávají do souvislosti s terénem a náklady zavedení. Zaměření pozemků může usnadnit koordinaci, i když oprávněnost jejich přidělení zůstává sporná.
 
-[Can the first owners close off an entire coast?](http://localhost:3000/#note/exclusion) · [Why should the first settler get the land?](http://localhost:3000/#note/ownership) · [Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison)
+[Can the first owners close off an entire coast?](http://localhost:3000/#note/exclusion) · [Why should the first settler get the land?](http://localhost:3000/#note/ownership) · [Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -3362,7 +3362,7 @@ A provisional estimate finds a long-run advantage for Cuba after 1961. Joint tim
 
 Předběžný odhad dlouhodobého vývoje po roce 1961 vyznívá ve prospěch Kuby. Souběžné zavedení opatření ztěžuje rozlišení přínosu škol a ordinací.
 
-[Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison) · [Do private schools teach more?](http://localhost:3000/#note/school-choice)
+[Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison) · [Do private schools teach more?](http://localhost:3000/#note/school-choice)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -3408,7 +3408,7 @@ Plýtvaly kolektivní podniky ve Wu-si před privatizací kapacitou strojů? Sro
 
 Pages 447–449, table V, specifications (c) for 1996 and 1997 and the conclusion. · Strany 447–449, tabulka V, specifikace (c) pro roky 1996 a 1997 a závěr.
 
-[Does paying benefits keep people poor?](http://localhost:3000/#note/poverty) · [Why can’t public firms use market prices?](http://localhost:3000/#note/market-socialism)
+[Does paying benefits keep people poor?](http://localhost:3000/#note/poverty) · [Can publicly owned firms use market prices?](http://localhost:3000/#note/market-socialism)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -3426,7 +3426,7 @@ Rekonstrukce hranic nároku na pojištění umožňuje srovnat podobné kolumbij
 
 Author manuscript, construction of the spending measure immediately before figure 3 and table 3, panel A, columns 3 and 4. · Autorský rukopis, konstrukce ukazatele výdajů bezprostředně před grafem 3 a tabulka 3, část A, sloupce 3 a 4.
 
-[Does competition reward cutting corners?](http://localhost:3000/#note/service-quality) · [Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison)
+[When does competition reward cutting corners?](http://localhost:3000/#note/service-quality) · [Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -3542,7 +3542,7 @@ The authors compare three methods for estimating Chile’s alternative growth pa
 
 Autoři porovnávají tři metody odhadu alternativní dráhy chilského růstu. Simulace a placebové testy osvětlují potíže krátkých řad a omezené srovnatelnosti. Statistická metoda přímo neurčí, jak by jednala jiná vláda.
 
-[Who gets a road when the state sells it?](http://localhost:3000/#note/privatization) · [How could a state disappear without a power vacuum?](http://localhost:3000/#note/transition) · [Can Austrian economics use equations and experiments?](http://localhost:3000/#note/math-models)
+[Who gets a road when the state sells it?](http://localhost:3000/#note/privatization) · [How could a state relinquish power without leaving a vacuum?](http://localhost:3000/#note/transition) · [Can Austrian economics use equations and experiments?](http://localhost:3000/#note/math-models)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -3570,7 +3570,7 @@ A laboratory call market approaches competitive equilibrium through repeated rou
 
 Laboratorní trh s pravidelnými aukcemi se při opakovaných kolech s veřejnými objednávkami přibližuje konkurenční rovnováze. Změny cen pomáhá vysvětlit sklon křivky převisu poptávky. Úřad, který ví jen to, na které straně vznikl převis, má méně informací.
 
-[Why can’t public firms use market prices?](http://localhost:3000/#note/market-socialism) · [Couldn’t we put all that knowledge online?](http://localhost:3000/#note/knowledge) · [Could AI solve the calculation problem?](http://localhost:3000/#note/computation)
+[Can publicly owned firms use market prices?](http://localhost:3000/#note/market-socialism) · [Could a shared database solve the knowledge problem?](http://localhost:3000/#note/knowledge) · [Could AI solve the calculation problem?](http://localhost:3000/#note/computation)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -3686,7 +3686,7 @@ Ten years of records from 80 rural enterprises distinguish contracts rewarding m
 
 Údaje z 80 venkovských podniků za deset let odlišují odměny pro manažery od změn v tom, kdo rozhoduje a kdo má nárok na výnosy. Vyšší finanční výnosy neříkají, jakou cenu měly služby poskytované obci mimo její rozpočet.
 
-[Does paying benefits keep people poor?](http://localhost:3000/#note/poverty) · [Why can’t public firms use market prices?](http://localhost:3000/#note/market-socialism) · [Who gets a road when the state sells it?](http://localhost:3000/#note/privatization)
+[Does paying benefits keep people poor?](http://localhost:3000/#note/poverty) · [Can publicly owned firms use market prices?](http://localhost:3000/#note/market-socialism) · [Who gets a road when the state sells it?](http://localhost:3000/#note/privatization)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -3700,7 +3700,7 @@ An entrepreneur notices that two traders have overlooked a mutually beneficial d
 
 Podnikatel si všimne příležitosti ke směně, kterou oba obchodníci přehlédli, přestože by na ní oba vydělali. Kirzner na podobných objevech vysvětluje, jak se mohou původně neslučitelné plány postupně sladit. Dostupný abstrakt nechává otevřené, jak rychle se chyby odhalují a kolik jich mezitím vznikne.
 
-[Couldn’t we put all that knowledge online?](http://localhost:3000/#note/knowledge) · [Why should owners keep the profit?](http://localhost:3000/#note/profits) · [What stops a monopoly from raising prices forever?](http://localhost:3000/#note/monopoly) · [Can a unique political event have a probability?](http://localhost:3000/#note/uncertainty)
+[Could a shared database solve the knowledge problem?](http://localhost:3000/#note/knowledge) · [Why should owners keep the profit?](http://localhost:3000/#note/profits) · [What stops a monopoly from raising prices forever?](http://localhost:3000/#note/monopoly) · [Can a unique political event have a probability?](http://localhost:3000/#note/uncertainty)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -3714,7 +3714,7 @@ A predictable rent can protect a household when income drops. This model of metr
 
 Předvídatelné nájemné může domácnost ochránit při poklesu příjmů. Model newyorské metropolitní oblasti porovnává přínos této pojistky s dopady na výstavbu a volbu bydliště. Výsledek závisí na tom, které domácnosti se k chráněným bytům dostanou.
 
-[Can rent control help current tenants but hurt newcomers?](http://localhost:3000/#note/rent-control) · [Who gets covered when healthy people leave?](http://localhost:3000/#note/insurance) · [Can we add up gains and losses?](http://localhost:3000/#note/welfare-comparisons)
+[Can rent control help current tenants but hurt newcomers?](http://localhost:3000/#note/rent-control) · [Who gets covered when healthy people leave?](http://localhost:3000/#note/insurance) · [Can we add up gains and losses across people?](http://localhost:3000/#note/welfare-comparisons)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -3756,7 +3756,7 @@ Trace grain sold back to the countryside through the hometown connections of Cen
 
 Sledujte obilí prodávané zpět na venkov podle vazeb členů ústředního výboru k rodným místům. Nižší ztráty v rodištích vlivných lidí ještě nemusejí znamenat méně úmrtí v celé zemi.
 
-[Couldn’t we put all that knowledge online?](http://localhost:3000/#note/knowledge) · [Can we plan without market prices?](http://localhost:3000/#note/calculation) · [Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison)
+[Could a shared database solve the knowledge problem?](http://localhost:3000/#note/knowledge) · [Can we plan without market prices?](http://localhost:3000/#note/calculation) · [Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -3784,7 +3784,7 @@ Humphries uses traded goods and comparable products to value rights often exerci
 
 Humphriesová podle cen prodávaných a srovnatelných statků oceňuje práva, která často využívaly ženy a děti. Závislost rodiny na mzdě může růst spolu s výnosností půdy. Abstrakt neuvádí jednotnou výši ztráty na rodinu.
 
-[Can the first owners close off an entire coast?](http://localhost:3000/#note/exclusion) · [Why can’t we own things together?](http://localhost:3000/#note/commons) · [Can I freely accept a job if refusal means hunger?](http://localhost:3000/#note/work-or-starve)
+[Can the first owners close off an entire coast?](http://localhost:3000/#note/exclusion) · [Can people own resources together?](http://localhost:3000/#note/commons) · [Can I freely accept a job if refusal means hunger?](http://localhost:3000/#note/work-or-starve)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -3798,7 +3798,7 @@ The authors model bargaining among managers, workers and authorities using Yugos
 
 Na podnikových údajích z Jugoslávie autoři modelují vyjednávání vedení, pracovníků a úřadů. Jednoduchý model předpovídající pokles zaměstnanosti při vyšších cenách produkce příliš neobstál. Nepřesný odhad nezaručuje účelné přijímání zaměstnanců.
 
-[Why can’t public firms use market prices?](http://localhost:3000/#note/market-socialism) · [What bargaining power would workers have?](http://localhost:3000/#note/workers) · [Why can’t workers plan production together?](http://localhost:3000/#note/participation)
+[Can publicly owned firms use market prices?](http://localhost:3000/#note/market-socialism) · [What bargaining power would workers have?](http://localhost:3000/#note/workers) · [Why can’t workers plan production together?](http://localhost:3000/#note/participation)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -3812,7 +3812,7 @@ The review compares theories of soft budgets in socialist, transitional and mark
 
 Přehled porovnává teorie měkkého rozpočtového omezení v socialistických, přechodových a tržních ekonomikách. Důležité je, zda vedení podniku očekává záchranu už před vynaložením peněz. Samotná forma vlastnictví na to neodpoví.
 
-[Why can’t public firms use market prices?](http://localhost:3000/#note/market-socialism) · [Can we plan without market prices?](http://localhost:3000/#note/calculation) · [Who gets a road when the state sells it?](http://localhost:3000/#note/privatization)
+[Can publicly owned firms use market prices?](http://localhost:3000/#note/market-socialism) · [Can we plan without market prices?](http://localhost:3000/#note/calculation) · [Who gets a road when the state sells it?](http://localhost:3000/#note/privatization)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -3840,7 +3840,7 @@ Regional differences in drinking before the Soviet campaign help distinguish a m
 
 Regionální rozdíly ve spotřebě alkoholu před sovětskou kampaní pomáhají rozlišit opětovný růst úmrtnosti od následků transformace. Výklad se nevylučuje s újmou v jednotlivých průmyslových městech. Autoři nevynášejí celkový soud o přínosech prohibice.
 
-[How could a state disappear without a power vacuum?](http://localhost:3000/#note/transition) · [Who gets a road when the state sells it?](http://localhost:3000/#note/privatization) · [Did Portugal test the case for legalizing drugs?](http://localhost:3000/#note/drug-prohibition)
+[How could a state relinquish power without leaving a vacuum?](http://localhost:3000/#note/transition) · [Who gets a road when the state sells it?](http://localhost:3000/#note/privatization) · [Did Portugal test the case for legalizing drugs?](http://localhost:3000/#note/drug-prohibition)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -3910,7 +3910,7 @@ In colonial Kenya the need for revenue could encourage farmers to sell their own
 
 Potřeba daňových příjmů mohla v koloniální Keni povzbudit zemědělce k prodeji vlastní produkce, zatímco osadníci sháněli pracovníky. Autoři sledují, jak volbu ovlivnila půda a rodinné zázemí.
 
-[Can I freely accept a job if refusal means hunger?](http://localhost:3000/#note/work-or-starve) · [Why call taxes theft when society makes earnings possible?](http://localhost:3000/#note/taxation) · [Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison)
+[Can I freely accept a job if refusal means hunger?](http://localhost:3000/#note/work-or-starve) · [Why call taxes theft when society makes earnings possible?](http://localhost:3000/#note/taxation) · [Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -3924,7 +3924,7 @@ The authors test what predicted US direct investment in 15 Latin American and Ca
 
 Autoři zkoumají, co předpovídalo přímé investice z USA v 15 zemích Latinské Ameriky a Karibiku. Ukazatel zahrnuje úspěšné i neúspěšné převraty v předchozím roce. Následný růst investic sám o sobě nedokládá podporu převratu.
 
-[Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison) · [What stops a monopoly from raising prices forever?](http://localhost:3000/#note/monopoly)
+[Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison) · [What stops a monopoly from raising prices forever?](http://localhost:3000/#note/monopoly)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -3994,7 +3994,7 @@ The authors trace ideas behind models of interacting agents to Hayek and Simon. 
 
 Autorky hledají u Hayeka a Simona kořeny multiagentního modelování. Co jednotliví účastníci vědí a jaké pravidelnosti vznikají jejich vzájemným působením? Ze společných východisek modelování ještě neplyne shoda na volbě institucí.
 
-[Couldn’t we put all that knowledge online?](http://localhost:3000/#note/knowledge) · [Could AI solve the calculation problem?](http://localhost:3000/#note/computation) · [Can Austrian economics use equations and experiments?](http://localhost:3000/#note/math-models)
+[Could a shared database solve the knowledge problem?](http://localhost:3000/#note/knowledge) · [Could AI solve the calculation problem?](http://localhost:3000/#note/computation) · [Can Austrian economics use equations and experiments?](http://localhost:3000/#note/math-models)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -4008,7 +4008,7 @@ Paresso follows disputed land allocations through Mbulu village files and interv
 
 Paresso sleduje sporné příděly půdy v okrese Mbulu pomocí obecních spisů a rozhovorů. Získat pozemek zpět mohl ten, kdo si mohl dovolit soudní spor. Případy odhalují náklad přerozdělování, který by v obecních průměrech zanikl.
 
-[Why can’t we own things together?](http://localhost:3000/#note/commons) · [Could the rich just pay to hurt people?](http://localhost:3000/#note/restitution) · [Didn’t we consent when we voted?](http://localhost:3000/#note/consent)
+[Can people own resources together?](http://localhost:3000/#note/commons) · [Could the rich just pay to hurt people?](http://localhost:3000/#note/restitution) · [Didn’t we consent when we voted?](http://localhost:3000/#note/consent)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -4050,7 +4050,7 @@ Household histories distinguish sales under pressure from purchases by newly pro
 
 Historie domácností pomáhají rozlišit prodeje pod tlakem od nákupů nově prosperujících zemědělců. Přínos pro kupující neříká, jak se zotavili prodávající.
 
-[Can the first owners close off an entire coast?](http://localhost:3000/#note/exclusion) · [Why should the first settler get the land?](http://localhost:3000/#note/ownership) · [Why can’t we own things together?](http://localhost:3000/#note/commons)
+[Can the first owners close off an entire coast?](http://localhost:3000/#note/exclusion) · [Why should the first settler get the land?](http://localhost:3000/#note/ownership) · [Can people own resources together?](http://localhost:3000/#note/commons)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -4064,7 +4064,7 @@ Grochová and Otáhal ask how institutions direct entrepreneurial discovery. Com
 
 Grochová a Otáhal zkoumají, jak instituce ovlivňují hledání podnikatelských příležitostí. Porovnejte objev levnějšího vstupu s nápadem, jak vyhradit licenci jedinému dodavateli. Jestliže se dá na obojím vydělat, co zisk vypovídá o přínosu pro ostatní?
 
-[Why should owners keep the profit?](http://localhost:3000/#note/profits) · [Couldn’t we put all that knowledge online?](http://localhost:3000/#note/knowledge) · [What stops a monopoly from raising prices forever?](http://localhost:3000/#note/monopoly)
+[Why should owners keep the profit?](http://localhost:3000/#note/profits) · [Could a shared database solve the knowledge problem?](http://localhost:3000/#note/knowledge) · [What stops a monopoly from raising prices forever?](http://localhost:3000/#note/monopoly)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -4120,7 +4120,7 @@ Cotton associations revised their rules when disputes exposed ambiguities. A mer
 
 Bavlnářská sdružení upravovala pravidla, když se při sporech ukázalo, že jsou nejasná. Obchodníkovi, který nerespektoval rozhodčí nález, hrozilo vyloučení a ztráta zakázek. Jakou páku by stejné sdružení mělo na někoho, kdo s dalším obchodováním nepočítá?
 
-[Can one lost arbitration shut a trader out of an entire industry?](http://localhost:3000/#note/arbitration-blacklist) · [Wouldn’t private judges favor the rich?](http://localhost:3000/#note/courts) · [Who represents someone with no money or membership?](http://localhost:3000/#note/nonmembers) · [Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison)
+[Can one lost arbitration shut a trader out of an entire industry?](http://localhost:3000/#note/arbitration-blacklist) · [Wouldn’t private judges favor the rich?](http://localhost:3000/#note/courts) · [Who represents someone with no money or membership?](http://localhost:3000/#note/nonmembers) · [Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -4134,7 +4134,7 @@ The Athens field experiment distinguishes a driver taking a detour from a driver
 
 Terénní experiment v Aténách rozlišuje zajížďky řidiče a manipulace s účtem. Abstrakt spojuje každé chování s jinou mezerou ve znalostech cestujícího. Zveřejnění tarifu může pomoci jen u jedné z nich.
 
-[How can a voluntary exchange count as theft?](http://localhost:3000/#note/fraud) · [Couldn’t we put all that knowledge online?](http://localhost:3000/#note/knowledge)
+[How can a voluntary exchange count as theft?](http://localhost:3000/#note/fraud) · [Could a shared database solve the knowledge problem?](http://localhost:3000/#note/knowledge)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -4164,7 +4164,7 @@ Mises přibližuje prostředí, v němž psal Menger, a spor s německou histori
 
 **EN** · [The Historical Setting of the Austrian School of Economics](#en-historical-setting) · [Text](<https://mises.org/library/book/historical-setting-austrian-school-economics>)
 
-[Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison) · [Is praxeology unfalsifiable?](http://localhost:3000/#note/falsifiability) · [Can personal rights conflict with unanimous preferences?](http://localhost:3000/#note/utility)
+[Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison) · [Is praxeology unfalsifiable?](http://localhost:3000/#note/falsifiability) · [Can personal rights conflict with unanimous preferences?](http://localhost:3000/#note/utility)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -4180,7 +4180,7 @@ Dokáže historik vysvětlit změnu ceny bez nějaké teorie o tom, jak se lidé
 
 **CS** · [Historické prostředí vzniku Rakouské ekonomické školy](#cz-mises-historie) · [PDF](<https://www.mises.cz/database/literatura/26.pdf>)
 
-[Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison) · [Is praxeology unfalsifiable?](http://localhost:3000/#note/falsifiability) · [Can personal rights conflict with unanimous preferences?](http://localhost:3000/#note/utility)
+[Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison) · [Is praxeology unfalsifiable?](http://localhost:3000/#note/falsifiability) · [Can personal rights conflict with unanimous preferences?](http://localhost:3000/#note/utility)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -4240,7 +4240,7 @@ The abstract identifies Šik and Čestmír Kožušník among the advocates of pa
 
 Abstrakt řadí Šika a Čestmíra Kožušníka k zastáncům účasti pracujících na řízení a popisuje odpor k této myšlence za normalizace.
 
-[Why can’t public firms use market prices?](http://localhost:3000/#note/market-socialism) · [Can we plan without market prices?](http://localhost:3000/#note/calculation)
+[Can publicly owned firms use market prices?](http://localhost:3000/#note/market-socialism) · [Can we plan without market prices?](http://localhost:3000/#note/calculation)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -4268,7 +4268,7 @@ Compare how four economies prepared industry for war. Harrison explains how civi
 
 Srovnejte, jak čtyři ekonomiky připravovaly průmysl na válku. Harrison vysvětluje, jak civilní subdodavatelé tvořili sovětskou zálohu a proč i při evakuaci záleželo na rozhodování na místě. Náklady jiných způsobů zajištění připravenosti studie nevyčísluje.
 
-[Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison) · [Who defends everyone without a state?](http://localhost:3000/#note/defense) · [Can a market plan beyond the next quarter?](http://localhost:3000/#note/long-horizons)
+[Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison) · [Who defends everyone without a state?](http://localhost:3000/#note/defense) · [Can a market plan beyond the next quarter?](http://localhost:3000/#note/long-horizons)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -4338,7 +4338,7 @@ In Ugandan villages, local organisations helped residents monitor public clinics
 
 V ugandských vesnicích pomohly místní organizace během dvou kol schůzek obyvatelům dohlížet na veřejná zdravotní střediska. Po roce využívalo v zapojených obcích služby více pacientů a dětská úmrtnost byla nižší než v kontrolní skupině. Studie zkoumá místní dohled nad veřejnou péčí a nechává otevřenou otázku jejího financování.
 
-[Can a bureaucracy police itself?](http://localhost:3000/#note/public-audits) · [Why would anyone pay if everyone benefits?](http://localhost:3000/#note/public-goods) · [Does competition reward cutting corners?](http://localhost:3000/#note/service-quality)
+[Can public agencies detect misuse of public money?](http://localhost:3000/#note/public-audits) · [Why would anyone pay if everyone benefits?](http://localhost:3000/#note/public-goods) · [When does competition reward cutting corners?](http://localhost:3000/#note/service-quality)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -4366,7 +4366,7 @@ A contemporary argument for transferring control before political resistance har
 
 Dobová obhajoba převodu kontroly dříve, než zesílí politický odpor. Tabulka 2 zachycuje postup kupónových aukcí, zatímco autoři upozorňují, že přínosy pro efektivnost výroby se ještě obtížně hodnotily. Všimněte si redakční výhrady k ověření dat úřadů.
 
-[How could a state disappear without a power vacuum?](http://localhost:3000/#note/transition) · [Who gets a road when the state sells it?](http://localhost:3000/#note/privatization)
+[How could a state relinquish power without leaving a vacuum?](http://localhost:3000/#note/transition) · [Who gets a road when the state sells it?](http://localhost:3000/#note/privatization)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -4380,7 +4380,7 @@ The authors compare plausible factory sites and villages across compulsory suppl
 
 Autoři porovnávají možná stanoviště cukrovarů i vesnice po obou stranách hranic povinných dodávek. Dlouhodobé přínosy pro průmysl a školství nechávají otevřenou otázku, čeho by dosáhli dobrovolní účastníci.
 
-[Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison) · [Can we add up gains and losses?](http://localhost:3000/#note/welfare-comparisons) · [Can a market plan beyond the next quarter?](http://localhost:3000/#note/long-horizons)
+[Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison) · [Can we add up gains and losses across people?](http://localhost:3000/#note/welfare-comparisons) · [Can a market plan beyond the next quarter?](http://localhost:3000/#note/long-horizons)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -4408,7 +4408,7 @@ Distinguish improvements that stay with the land from tools a farmer can take aw
 
 Rozlišme úpravy pevně spojené s půdou a nářadí, které si zemědělec může odvézt. Posílení práv může poměr investic změnit i při nedostatku úvěrů.
 
-[Can the first owners close off an entire coast?](http://localhost:3000/#note/exclusion) · [Why should the first settler get the land?](http://localhost:3000/#note/ownership) · [Why can’t we own things together?](http://localhost:3000/#note/commons)
+[Can the first owners close off an entire coast?](http://localhost:3000/#note/exclusion) · [Why should the first settler get the land?](http://localhost:3000/#note/ownership) · [Can people own resources together?](http://localhost:3000/#note/commons)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -4436,7 +4436,7 @@ Khodyakov traces the change from class labels to lists of priority workplaces. T
 
 Choďakov sleduje přechod od třídních kategorií k seznamům přednostně zásobovaných podniků. Anglický abstrakt popisuje archivní doklady o rozdílu mezi normami a dodávkami, neuvádí však řadu spotřeby domácností.
 
-[How could a state disappear without a power vacuum?](http://localhost:3000/#note/transition) · [Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison)
+[How could a state relinquish power without leaving a vacuum?](http://localhost:3000/#note/transition) · [Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -4450,7 +4450,7 @@ Choďakov sleduje přechod od třídních kategorií k seznamům přednostně z�
 
 Říkovský porovnává Kirznerův objev přehlédnuté příležitosti se Schumpeterovým pojetím inovace. Představte si dopravce, který objeví opomíjenou trasu a pak vyvine levnější vůz. Vysvětlují obě teorie různá rozhodnutí uvnitř jedné firmy?
 
-[Couldn’t we put all that knowledge online?](http://localhost:3000/#note/knowledge) · [Why should owners keep the profit?](http://localhost:3000/#note/profits)
+[Could a shared database solve the knowledge problem?](http://localhost:3000/#note/knowledge) · [Why should owners keep the profit?](http://localhost:3000/#note/profits)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -4464,7 +4464,7 @@ Biographies place provincial leaders in networks of local and central authority.
 
 Životopisy ukazují, jak byli vedoucí představitelé provincií napojeni na místní a ústřední moc. Srovnejte jejich vazby s úmrtností za hladomoru. Z provinčního průměru nelze určit, kdo schválil konkrétní zásilku.
 
-[Couldn’t we put all that knowledge online?](http://localhost:3000/#note/knowledge) · [Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison)
+[Could a shared database solve the knowledge problem?](http://localhost:3000/#note/knowledge) · [Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -4510,7 +4510,7 @@ Rothbard puts identifiable former owners first, then proposes giving factory wor
 
 Rothbard dává přednost dohledatelným původním vlastníkům a poté navrhuje přidělit dělníkům obchodovatelné podíly. Vedle zásady dělení majetku je ještě třeba vyřešit podmínky převzatých dluhů.
 
-[How could a state disappear without a power vacuum?](http://localhost:3000/#note/transition) · [Who gets a road when the state sells it?](http://localhost:3000/#note/privatization) · [Why should the first settler get the land?](http://localhost:3000/#note/ownership)
+[How could a state relinquish power without leaving a vacuum?](http://localhost:3000/#note/transition) · [Who gets a road when the state sells it?](http://localhost:3000/#note/privatization) · [Why should the first settler get the land?](http://localhost:3000/#note/ownership)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -4598,7 +4598,7 @@ Rothbard infers expected benefits from voluntary exchanges. The envious observer
 
 Rothbard z dobrovolné směny vyvozuje očekávaný prospěch. Závistivý pozorovatel v oddílu V prověřuje, čí ztráty můžeme pokládat za prokázané. Nahraďte pouhé prohlášení pozorovatele nákladným jednáním a ptejte se, co takové jednání odhaluje.
 
-[Can personal rights conflict with unanimous preferences?](http://localhost:3000/#note/utility) · [Can we add up gains and losses?](http://localhost:3000/#note/welfare-comparisons) · [Is praxeology unfalsifiable?](http://localhost:3000/#note/falsifiability)
+[Can personal rights conflict with unanimous preferences?](http://localhost:3000/#note/utility) · [Can we add up gains and losses across people?](http://localhost:3000/#note/welfare-comparisons) · [Is praxeology unfalsifiable?](http://localhost:3000/#note/falsifiability)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -4660,7 +4660,7 @@ Levčuková a její tým srovnávají výkup a rekonstruovaná nadúmrtí v sov�
 
 Table 4, rural population denominators, and p. 507 on urban provisioning and relief priorities. · Tabulka 4 s přepočtem na venkovské obyvatelstvo a s. 507 o zásobování měst a prioritách pomoci.
 
-[Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison) · [Why call taxes theft when society makes earnings possible?](http://localhost:3000/#note/taxation) · [Couldn’t we put all that knowledge online?](http://localhost:3000/#note/knowledge)
+[Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison) · [Why call taxes theft when society makes earnings possible?](http://localhost:3000/#note/taxation) · [Could a shared database solve the knowledge problem?](http://localhost:3000/#note/knowledge)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -4674,7 +4674,7 @@ Naumenko estimates how far weather and collectivization can explain excess morta
 
 Naumenko odhaduje, nakolik počasí a kolektivizace vysvětlují zvýšenou úmrtnost na Ukrajině. Abstrakt uvádí horní odhad pro každý vliv. Pozorování počasí mohou přehlédnout místní choroby rostlin a odhadované podíly nelze sčítat.
 
-[Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison) · [Can I freely accept a job if refusal means hunger?](http://localhost:3000/#note/work-or-starve)
+[Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison) · [Can I freely accept a job if refusal means hunger?](http://localhost:3000/#note/work-or-starve)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -4734,7 +4734,7 @@ World prices change the value of controlling a mine. This African comparison tes
 
 Světové ceny mění hodnotu kontroly nad dolem. Africké srovnání zkoumá pobídky k boji v místech těžby. O sběru kaučuku přímo nevypovídá.
 
-[What stops a security firm from becoming a warlord?](http://localhost:3000/#note/warlords) · [Would competing protection agencies recreate the state?](http://localhost:3000/#note/protection-cartel) · [Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison)
+[What stops a security firm from becoming a warlord?](http://localhost:3000/#note/warlords) · [Would competing protection agencies recreate the state?](http://localhost:3000/#note/protection-cartel) · [Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -4776,7 +4776,7 @@ Home measurements help identify people missing from clinic lists. Read the succe
 
 Měření v domácnostech pomáhá odhalit lidi chybějící v seznamech pacientů. Než mezeru v léčbě přičtete příjmům nebo určitému způsobu financování, všimněte si, jak se v tabulce 2 mění základ pro výpočet podílů.
 
-[Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison) · [Does competition reward cutting corners?](http://localhost:3000/#note/service-quality)
+[Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison) · [When does competition reward cutting corners?](http://localhost:3000/#note/service-quality)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -4790,7 +4790,7 @@ Regional totals conceal how widely the timing and amount of aid per rural inhabi
 
 Oblastní součty zastírají rozdíly v termínech i množství pomoci na obyvatele venkova. Porovnejte, kam dodávky směřovaly, s měsíční nadúmrtností a podmínkami pro získání pomoci.
 
-[Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison) · [Can I freely accept a job if refusal means hunger?](http://localhost:3000/#note/work-or-starve)
+[Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison) · [Can I freely accept a job if refusal means hunger?](http://localhost:3000/#note/work-or-starve)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -4804,7 +4804,7 @@ A private prison operator may keep the savings from cutting staff while prisoner
 
 Soukromému provozovateli věznice mohou zůstat úspory ze snížení počtu zaměstnanců, zatímco horší bezpečnost dopadne na vězně. V modelu soukromá správa zároveň posiluje motivaci zlepšovat služby. Výsledek závisí na tom, které stránky kvality dokáže objednatel smluvně určit a vymáhat.
 
-[Who gets a road when the state sells it?](http://localhost:3000/#note/privatization) · [Does competition reward cutting corners?](http://localhost:3000/#note/service-quality) · [What does a victim have the right to demand?](http://localhost:3000/#note/punishment)
+[Who gets a road when the state sells it?](http://localhost:3000/#note/privatization) · [When does competition reward cutting corners?](http://localhost:3000/#note/service-quality) · [What does a victim have the right to demand?](http://localhost:3000/#note/punishment)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -4832,7 +4832,7 @@ Prakash reconstructs how political control changed the terms on which merchants 
 
 Prakash zkoumá, jak politická moc změnila podmínky, za nichž obchodníci a tkalci dodávali látky. Ztráta vyjednávací síly má význam i tehdy, když se historici přou o rozsah poklesu výroby.
 
-[What if free trade ruins a whole town?](http://localhost:3000/#note/trade-shock) · [Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison) · [Who pays for a tariff on imports?](http://localhost:3000/#note/tariffs)
+[What if free trade ruins a whole town?](http://localhost:3000/#note/trade-shock) · [Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison) · [Who pays for a tariff on imports?](http://localhost:3000/#note/tariffs)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -4846,7 +4846,7 @@ Italian public bodies paid different prices for equivalent goods. Using a nation
 
 Italské veřejné instituce platily za srovnatelné zboží různé ceny. Z údajů o reformě veřejných nákupů autoři odhadují, že 83 % plýtvání připadalo na výdaje, z nichž úředník neměl osobní prospěch. Toto rozlišení závisí na použitém modelu, ale vysvětluje, proč pouhé stíhání úplatkářství nemusí odstranit nákladné chyby.
 
-[Can a bureaucracy police itself?](http://localhost:3000/#note/public-audits) · [Can we plan without market prices?](http://localhost:3000/#note/calculation) · [Does competition reward cutting corners?](http://localhost:3000/#note/service-quality)
+[Can public agencies detect misuse of public money?](http://localhost:3000/#note/public-audits) · [Can we plan without market prices?](http://localhost:3000/#note/calculation) · [When does competition reward cutting corners?](http://localhost:3000/#note/service-quality)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -4874,7 +4874,7 @@ A panel of Chilean workers lets the authors examine whether past union membershi
 
 Autoři díky opakovaným pozorováním stejných chilských pracovníků zkoumají, nakolik dřívější členství v odborech vysvětluje současné členství a výdělky. Odhady závisí na tom, jak model oddělí účinek vstupu do odborů od trvalých rozdílů mezi lidmi.
 
-[Why tolerate inherited inequality?](http://localhost:3000/#note/inequality) · [Do unions raise wages by excluding other workers?](http://localhost:3000/#note/unions) · [How could a state disappear without a power vacuum?](http://localhost:3000/#note/transition)
+[Why tolerate inherited inequality?](http://localhost:3000/#note/inequality) · [Do unions raise wages by excluding other workers?](http://localhost:3000/#note/unions) · [How could a state relinquish power without leaving a vacuum?](http://localhost:3000/#note/transition)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -4888,7 +4888,7 @@ Lange’s original article is the reference point for revising accounting prices
 
 Langeho původní článek je východiskem návrhu upravovat účetní ceny podle změn objednávek při veřejném vlastnictví. Bibliografický záznam odkazuje na text s omezeným přístupem. Související článek cituje i volně přístupný rozbor.
 
-[Why can’t public firms use market prices?](http://localhost:3000/#note/market-socialism) · [Can we plan without market prices?](http://localhost:3000/#note/calculation)
+[Can publicly owned firms use market prices?](http://localhost:3000/#note/market-socialism) · [Can we plan without market prices?](http://localhost:3000/#note/calculation)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -4902,7 +4902,7 @@ When local chiefs collected property tax in place of state agents, revenue rose 
 
 Když místo státních úředníků vybírali daň z nemovitostí místní náčelníci, výnos vzrostl o 44 % a náčelníci vybrali více na úplatcích. Třetí varianta, v níž se úředníci s náčelníky radili, naznačuje, že místní znalosti pomáhaly vytipovat pravděpodobné plátce. Lepší informace mohou sloužit veřejné pokladně i osobnímu prospěchu.
 
-[Can a city collect more by cutting a tax?](http://localhost:3000/#note/tax-capacity) · [Couldn’t we put all that knowledge online?](http://localhost:3000/#note/knowledge) · [Why call taxes theft when society makes earnings possible?](http://localhost:3000/#note/taxation) · [Can a bureaucracy police itself?](http://localhost:3000/#note/public-audits)
+[Can a city collect more by cutting a tax?](http://localhost:3000/#note/tax-capacity) · [Could a shared database solve the knowledge problem?](http://localhost:3000/#note/knowledge) · [Why call taxes theft when society makes earnings possible?](http://localhost:3000/#note/taxation) · [Can public agencies detect misuse of public money?](http://localhost:3000/#note/public-audits)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -4920,7 +4920,7 @@ Pérez Ahumada sleduje cestu chilské pracovněprávní reformy od slibů přes 
 
 Pages 88–89 and 96–97, interviews, small-firm union rules and the structure of the CPC employer confederation. · Strany 88–89 a 96–97, rozhovory, zakládání odborů v malých podnicích a uspořádání zaměstnavatelské konfederace CPC.
 
-[Who gets a road when the state sells it?](http://localhost:3000/#note/privatization) · [Why tolerate inherited inequality?](http://localhost:3000/#note/inequality) · [Do unions raise wages by excluding other workers?](http://localhost:3000/#note/unions) · [How could a state disappear without a power vacuum?](http://localhost:3000/#note/transition)
+[Who gets a road when the state sells it?](http://localhost:3000/#note/privatization) · [Why tolerate inherited inequality?](http://localhost:3000/#note/inequality) · [Do unions raise wages by excluding other workers?](http://localhost:3000/#note/unions) · [How could a state relinquish power without leaving a vacuum?](http://localhost:3000/#note/transition)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -4948,7 +4948,7 @@ A US development program offers a way to distinguish gains from better infrastru
 
 Americký rozvojový program ukazuje, jak rozlišit přínos lepší infrastruktury od přínosu soustředění firem. O tom, co z místního přínosu zbude pro celou zemi, rozhodují i změny jinde.
 
-[Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison) · [Can we add up gains and losses?](http://localhost:3000/#note/welfare-comparisons) · [Is wage labor exploitation?](http://localhost:3000/#note/exploitation)
+[Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison) · [Can we add up gains and losses across people?](http://localhost:3000/#note/welfare-comparisons) · [Is wage labor exploitation?](http://localhost:3000/#note/exploitation)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -4962,7 +4962,7 @@ The review abstract identifies archival research on Stalin’s accumulation obje
 
 Abstrakt přehledové studie uvádí archivní výzkum Stalinových akumulačních cílů, mezí správního přidělování a pobídek podnikových ředitelů.
 
-[Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison) · [What bargaining power would workers have?](http://localhost:3000/#note/workers)
+[Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison) · [What bargaining power would workers have?](http://localhost:3000/#note/workers)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -4990,7 +4990,7 @@ Following English councils over time, the authors find no clear relationship bet
 
 Při sledování anglických samospráv v čase autoři nenalezli jasnou souvislost mezi změnami výdajů na sociální péči a akutními hospitalizacemi seniorů. Do počtu hospitalizací se nepromítnou lidé, kteří se po vyšetření vrátí domů.
 
-[Could voluntary aid replace welfare?](http://localhost:3000/#note/charity) · [Does competition reward cutting corners?](http://localhost:3000/#note/service-quality)
+[Could voluntary aid replace welfare?](http://localhost:3000/#note/charity) · [When does competition reward cutting corners?](http://localhost:3000/#note/service-quality)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -5018,7 +5018,7 @@ Vidal compares changes in US sanctions and consumption in Cuba. Households and t
 
 Vidal porovnává změny amerických sankcí a spotřeby na Kubě. Ohrožené se jeví domácnosti a soukromý sektor. Z toho, že se u vládní spotřeby neprokázal jasný pokles, nevyčteme, kdo dostal přednost.
 
-[Who pays for a tariff on imports?](http://localhost:3000/#note/tariffs) · [Does foreign aid help households or their rulers?](http://localhost:3000/#note/foreign-aid) · [Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison)
+[Who pays for a tariff on imports?](http://localhost:3000/#note/tariffs) · [Does foreign aid help households or their rulers?](http://localhost:3000/#note/foreign-aid) · [Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -5046,7 +5046,7 @@ Solar asks how much a comparison of Irish counties can reveal about a land regim
 
 Solar se ptá, co lze porovnáním irských hrabství zjistit o pozemkovém uspořádání, které měla z velké části společné. Ukazuje meze závěrů vyvozovaných pouze z místních rozdílů.
 
-[Does paying benefits keep people poor?](http://localhost:3000/#note/poverty) · [Could voluntary aid replace welfare?](http://localhost:3000/#note/charity) · [Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison)
+[Does paying benefits keep people poor?](http://localhost:3000/#note/poverty) · [Could voluntary aid replace welfare?](http://localhost:3000/#note/charity) · [Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -5074,7 +5074,7 @@ The New York Convention lets traders seek enforcement of foreign arbitration awa
 
 Newyorská úmluva umožňuje obchodníkům domáhat se výkonu cizích rozhodčích nálezů u vnitrostátních soudů. Na datech ze 157 zemí spojuje Leeson státní vymáhání s nárůstem obchodu zhruba o 15 až 38 %. Přistoupení k úmluvě však může odrážet i změny v ochotě zemí obchodovat.
 
-[Can one lost arbitration shut a trader out of an entire industry?](http://localhost:3000/#note/arbitration-blacklist) · [Wouldn’t private judges favor the rich?](http://localhost:3000/#note/courts) · [Why abolish the state?](http://localhost:3000/#note/ancap) · [Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison)
+[Can one lost arbitration shut a trader out of an entire industry?](http://localhost:3000/#note/arbitration-blacklist) · [Wouldn’t private judges favor the rich?](http://localhost:3000/#note/courts) · [Why abolish the state?](http://localhost:3000/#note/ancap) · [Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -5088,7 +5088,7 @@ Sixteenth-century raiders on the Anglo-Scottish border observed rules about purs
 
 Nájezdníci na anglicko-skotské hranici v 16. století znali pravidla pro pronásledování zlodějů a za příměří se scházeli k vypořádání nároků. Leeson ukazuje, jak se na nápravě škod mohli dohodnout i nepřátelé. Oba panovníci však jmenovali správce pohraničí, což zpochybňuje čistě soukromou povahu vymáhání.
 
-[Could the rich just pay to hurt people?](http://localhost:3000/#note/restitution) · [Wouldn’t private judges favor the rich?](http://localhost:3000/#note/courts) · [Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison)
+[Could the rich just pay to hurt people?](http://localhost:3000/#note/restitution) · [Wouldn’t private judges favor the rich?](http://localhost:3000/#note/courts) · [Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -5102,7 +5102,7 @@ In parts of west central Africa, producers could keep little stock worth stealin
 
 Na západě střední Afriky mohli výrobci udržovat malé zásoby, které se nevyplatilo ukořistit, a žádat od putujících překupníků zálohu na budoucí dodávky. Podle Leesona tím zvyšovali přitažlivost směny oproti loupeži. Z dobových svědectví není jasné, nakolik mohla každá strana podmínky svobodně odmítnout.
 
-[What stops a security firm from becoming a warlord?](http://localhost:3000/#note/warlords) · [Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison)
+[What stops a security firm from becoming a warlord?](http://localhost:3000/#note/warlords) · [Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -5148,7 +5148,7 @@ Regional death rates and changes in labor demands reveal a health cost that late
 
 Robustness tests, migration discussion after Table 4, and mortality estimates following Table 5 · Ověřování robustnosti výsledků, rozbor migrace za tabulkou 4 a odhady úmrtnosti za tabulkou 5
 
-[Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison) · [Is wage labor exploitation?](http://localhost:3000/#note/exploitation) · [Can we add up gains and losses?](http://localhost:3000/#note/welfare-comparisons) · [Why should the first settler get the land?](http://localhost:3000/#note/ownership)
+[Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison) · [Is wage labor exploitation?](http://localhost:3000/#note/exploitation) · [Can we add up gains and losses across people?](http://localhost:3000/#note/welfare-comparisons) · [Why should the first settler get the land?](http://localhost:3000/#note/ownership)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -5166,7 +5166,7 @@ Financuje-li kupec zakázku, riskuje, že zboží nedostane. Tkadlec při práci
 
 Pages 978–980, especially the Sonargang example and notes 42–44 on page 980 · Strany 978–980, zejména příklad ze Sonargangu a poznámky 42–44 na straně 980
 
-[What if free trade ruins a whole town?](http://localhost:3000/#note/trade-shock) · [Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison) · [Who pays for a tariff on imports?](http://localhost:3000/#note/tariffs)
+[What if free trade ruins a whole town?](http://localhost:3000/#note/trade-shock) · [Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison) · [Who pays for a tariff on imports?](http://localhost:3000/#note/tariffs)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -5194,7 +5194,7 @@ A mine without a local draft attracted families needing money for tribute. Compa
 
 Do dolu bez místní povinné služby přicházely rodiny hledající peníze na tribut. Srovnejme povinnosti v domovské obci s pracovními podmínkami v cíli.
 
-[Is wage labor exploitation?](http://localhost:3000/#note/exploitation) · [Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison) · [Could the rich just pay to hurt people?](http://localhost:3000/#note/restitution)
+[Is wage labor exploitation?](http://localhost:3000/#note/exploitation) · [Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison) · [Could the rich just pay to hurt people?](http://localhost:3000/#note/restitution)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -5264,7 +5264,7 @@ Allen separately models investment priorities, planning with financial support a
 
 Allen odděleně modeluje investiční priority, plánování s finanční podporou a kolektivizaci zemědělství. Při příznivém hodnocení průmyslové politiky připisuje kolektivizaci jen malý podíl na růstu. Výsledek závisí na tom, jaké jiné cesty vývoje simulace připouští.
 
-[Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison) · [Can a market plan beyond the next quarter?](http://localhost:3000/#note/long-horizons) · [Can we plan without market prices?](http://localhost:3000/#note/calculation)
+[Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison) · [Can a market plan beyond the next quarter?](http://localhost:3000/#note/long-horizons) · [Can we plan without market prices?](http://localhost:3000/#note/calculation)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -5278,7 +5278,7 @@ Harms links the breakdown of compulsory collection to exhausted rubber vines. Th
 
 Harms spojuje rozpad systému povinného sběru s vyčerpáním kaučukodárných lián. Sled událostí na území společnosti Abir zpochybňuje výklad soustředěný na evropské reformátory.
 
-[What stops a security firm from becoming a warlord?](http://localhost:3000/#note/warlords) · [Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison) · [Can rising prices prevent resource exhaustion?](http://localhost:3000/#note/resource-depletion)
+[What stops a security firm from becoming a warlord?](http://localhost:3000/#note/warlords) · [Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison) · [Can rising prices prevent resource exhaustion?](http://localhost:3000/#note/resource-depletion)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -5342,7 +5342,7 @@ Báňské záznamy spojují tytéž pracovníky s povinnými směnami i samostat
 
 Pages 105 and 107, owners’ petition and the access rule discussed at notes 30 and 38 · Strany 105 a 107, požadavky vlastníků a pravidla přístupu k rudě u poznámek 30 a 38
 
-[Is wage labor exploitation?](http://localhost:3000/#note/exploitation) · [Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison) · [Could the rich just pay to hurt people?](http://localhost:3000/#note/restitution)
+[Is wage labor exploitation?](http://localhost:3000/#note/exploitation) · [Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison) · [Could the rich just pay to hurt people?](http://localhost:3000/#note/restitution)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -5356,7 +5356,7 @@ The published abstract links reduced long-term care spending to more emergency v
 
 Zveřejněný abstrakt spojuje pokles výdajů na dlouhodobou péči s častějšími návštěvami seniorů na urgentním příjmu. Malá změna celkových nákladů nemocnic nechává otevřenou otázku zátěže rodin.
 
-[Could voluntary aid replace welfare?](http://localhost:3000/#note/charity) · [Does competition reward cutting corners?](http://localhost:3000/#note/service-quality)
+[Could voluntary aid replace welfare?](http://localhost:3000/#note/charity) · [When does competition reward cutting corners?](http://localhost:3000/#note/service-quality)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -5384,7 +5384,7 @@ Petrograd workers disputed which jobs deserved better rations. The English abstr
 
 Petrohradští dělníci se přeli o to, která práce si zaslouží vyšší příděly. Podle anglického abstraktu neměly zvýhodněné závody vyšší produktivitu. Ze srovnání nezjistíme, jak by si vedly při zastavení dodávek potravin.
 
-[How could a state disappear without a power vacuum?](http://localhost:3000/#note/transition) · [Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison)
+[How could a state relinquish power without leaving a vacuum?](http://localhost:3000/#note/transition) · [Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -5398,7 +5398,7 @@ Arando and colleagues compare stores within one retail group. Sales growth, owne
 
 Arandová a její tým porovnávají prodejny jedné maloobchodní skupiny. Růst tržeb, vlastnické vztahy a spokojenost zaměstnanců dávají různé obrazy. Prodejny působí na trhu, takže zobecnění na soustavu s jediným investičním orgánem je ošidné.
 
-[What bargaining power would workers have?](http://localhost:3000/#note/workers) · [Why can’t public firms use market prices?](http://localhost:3000/#note/market-socialism) · [Can we plan without market prices?](http://localhost:3000/#note/calculation)
+[What bargaining power would workers have?](http://localhost:3000/#note/workers) · [Can publicly owned firms use market prices?](http://localhost:3000/#note/market-socialism) · [Can we plan without market prices?](http://localhost:3000/#note/calculation)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -5412,7 +5412,7 @@ Former concession borders let the authors compare development in nearby communit
 
 Hranice bývalých koncesí umožňují autorům porovnat vývoj v sousedních obcích. Zjištění, že slabší kontrolu místních představitelů provází silnější vzájemná důvěra, zpochybňuje jednoduchá vysvětlení úpadku institucí.
 
-[What stops a security firm from becoming a warlord?](http://localhost:3000/#note/warlords) · [Would competing protection agencies recreate the state?](http://localhost:3000/#note/protection-cartel) · [Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison) · [What stops a monopoly from raising prices forever?](http://localhost:3000/#note/monopoly)
+[What stops a security firm from becoming a warlord?](http://localhost:3000/#note/warlords) · [Would competing protection agencies recreate the state?](http://localhost:3000/#note/protection-cartel) · [Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison) · [What stops a monopoly from raising prices forever?](http://localhost:3000/#note/monopoly)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -5426,7 +5426,7 @@ In Izhevsk the pattern of drinking predicted later absence from regular paid emp
 
 V Iževsku předpovídal způsob pití pozdější absenci pravidelné placené práce lépe než celková roční spotřeba. Tato pozdější kohorta pomáhá pochopit výběr pracovníků, ale neurčuje účinek privatizace.
 
-[Who gets a road when the state sells it?](http://localhost:3000/#note/privatization) · [How could a state disappear without a power vacuum?](http://localhost:3000/#note/transition)
+[Who gets a road when the state sells it?](http://localhost:3000/#note/privatization) · [How could a state relinquish power without leaving a vacuum?](http://localhost:3000/#note/transition)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -5440,7 +5440,7 @@ Estrin describes the use of domestic and international markets alongside social 
 
 Estrin popisuje využívání domácích a zahraničních trhů při společenském vlastnictví. V přehledu srovnává počáteční úspěchy s pozdější inflací a zadlužením. Samotná časová posloupnost neodhalí účinek voleb do rady.
 
-[Why can’t public firms use market prices?](http://localhost:3000/#note/market-socialism) · [Can we plan without market prices?](http://localhost:3000/#note/calculation)
+[Can publicly owned firms use market prices?](http://localhost:3000/#note/market-socialism) · [Can we plan without market prices?](http://localhost:3000/#note/calculation)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -5458,7 +5458,7 @@ Vazby firem a bank před německou bankovní krizí pomáhají určit, které ob
 
 Accepted manuscript, section 4.1, Table 3, panel A, column 3 and Table 6, columns 2–4 · Přijatý rukopis, oddíl 4.1, tabulka 3, část A, sloupec 3 a tabulka 6, sloupce 2–4
 
-[Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison) · [Can a run destroy a solvent bank?](http://localhost:3000/#note/bank-runs)
+[Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison) · [Can a run destroy a solvent bank?](http://localhost:3000/#note/bank-runs)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -5476,7 +5476,7 @@ Malliková spojuje přednostní zásobování válečného průmyslu s koloniál
 
 Section The Great Bengal Famine of 1943, discussion beside figure 2, and the later account of the Chamber of Commerce scheme. · Oddíl o velkém bengálském hladomoru roku 1943, pasáž u obrázku 2 a pozdější rozbor programu obchodní komory.
 
-[Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison) · [Does paying benefits keep people poor?](http://localhost:3000/#note/poverty)
+[Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison) · [Does paying benefits keep people poor?](http://localhost:3000/#note/poverty)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -5490,7 +5490,7 @@ In 229 German towns and cities, denser associations predicted faster recruitment
 
 Ve 229 německých městech souvisela hustší síť spolků za určitých politických podmínek s rychlejším náborem do nacistické strany. Spolky mohou napomoci politické mobilizaci, aniž každý člen sdílí její cíle.
 
-[Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison) · [Does free speech protect a critic from a private owner?](http://localhost:3000/#note/free-speech)
+[Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison) · [Does free speech protect a critic from a private owner?](http://localhost:3000/#note/free-speech)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -5504,7 +5504,7 @@ New price information raised estimates of the level of poverty while leaving a s
 
 Nové údaje o cenách zvýšily odhad míry chudoby, ale výrazný pokles v čase zůstal patrný. Pro oba krajní roky je třeba zachovat stejnou definici a sledovat rozdíly mezi regiony.
 
-[Does paying benefits keep people poor?](http://localhost:3000/#note/poverty) · [Can we add up gains and losses?](http://localhost:3000/#note/welfare-comparisons) · [Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison)
+[Does paying benefits keep people poor?](http://localhost:3000/#note/poverty) · [Can we add up gains and losses across people?](http://localhost:3000/#note/welfare-comparisons) · [Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -5532,7 +5532,7 @@ Engerman compares slave traders’ profits with income and investment under diff
 
 Engerman porovnává zisky obchodníků s otroky s důchodem a investicemi při různých předpokladech o spoření. Do čitatele nezahrnuje výnosy z vlastnictví plantáží.
 
-[Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison) · [Is wage labor exploitation?](http://localhost:3000/#note/exploitation)
+[Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison) · [Is wage labor exploitation?](http://localhost:3000/#note/exploitation)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -5602,7 +5602,7 @@ Parron follows inputs and buyers as British trade crossed imperial borders. He c
 
 Parron sleduje vstupy a odběratele na trasách britského obchodu přes hranice říší. Spojuje úpadek jedné oblasti plantáží s rozvojem jiných, otázku nákladů alternativ ponechává otevřenou.
 
-[Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison) · [Is wage labor exploitation?](http://localhost:3000/#note/exploitation)
+[Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison) · [Is wage labor exploitation?](http://localhost:3000/#note/exploitation)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -5630,7 +5630,7 @@ In this model, investing in the legal system to protect property can make invest
 
 V tomto modelu mohou investice do právní ochrany majetku zvýšit výnosnost investic do výběru daní. Společný zájem na obraně proti vnějšímu útoku může podpořit obojí. Některé souvislosti v datech z různých zemí odpovídají výkladu autorů, nedokládají však, že obě úlohy musí vždy plnit stejná instituce.
 
-[Can a city collect more by cutting a tax?](http://localhost:3000/#note/tax-capacity) · [Why call taxes theft when society makes earnings possible?](http://localhost:3000/#note/taxation) · [Who defends everyone without a state?](http://localhost:3000/#note/defense) · [How could a state disappear without a power vacuum?](http://localhost:3000/#note/transition)
+[Can a city collect more by cutting a tax?](http://localhost:3000/#note/tax-capacity) · [Why call taxes theft when society makes earnings possible?](http://localhost:3000/#note/taxation) · [Who defends everyone without a state?](http://localhost:3000/#note/defense) · [How could a state relinquish power without leaving a vacuum?](http://localhost:3000/#note/transition)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -5644,7 +5644,7 @@ Read Figure 2 twice, first for average ecological outcomes and again for their v
 
 Projděte si obrázek 2 dvakrát, nejprve kvůli průměrným ekologickým výsledkům a pak kvůli jejich kolísání. Po zavedení podílů na úlovku zjistil autor stabilnější výsledky. Dostupná srovnání se mezi programy liší, což ztěžuje určení, které pravidlo změnu vyvolalo.
 
-[Can rising prices prevent resource exhaustion?](http://localhost:3000/#note/resource-depletion) · [Why can’t we own things together?](http://localhost:3000/#note/commons)
+[Can rising prices prevent resource exhaustion?](http://localhost:3000/#note/resource-depletion) · [Can people own resources together?](http://localhost:3000/#note/commons)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -5672,7 +5672,7 @@ When would a government favoring investors support a coup abroad, and when would
 
 Kdy vláda nakloněná investorům podpoří v cizině převrat a kdy pomůže udržet u moci dosavadní vedení? Podle modelu záleží na síle místních elit. Model neodhalí, která firma stála za konkrétním zásahem.
 
-[Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison) · [What stops a monopoly from raising prices forever?](http://localhost:3000/#note/monopoly) · [Who defends everyone without a state?](http://localhost:3000/#note/defense)
+[Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison) · [What stops a monopoly from raising prices forever?](http://localhost:3000/#note/monopoly) · [Who defends everyone without a state?](http://localhost:3000/#note/defense)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -5700,7 +5700,7 @@ Relief reports and loan fund accounts connect the severity of blight to populati
 
 Zprávy o pomoci a účty úvěrových fondů spojují rozsah napadení plísní s vývojem počtu obyvatel i se zvířaty, která si hospodáři drželi jako rezervu. Studie sleduje místní přizpůsobení, ale nezjišťuje, kdo nakonec získal jednotlivé pozemky do pachtu.
 
-[Does paying benefits keep people poor?](http://localhost:3000/#note/poverty) · [Could voluntary aid replace welfare?](http://localhost:3000/#note/charity) · [Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison)
+[Does paying benefits keep people poor?](http://localhost:3000/#note/poverty) · [Could voluntary aid replace welfare?](http://localhost:3000/#note/charity) · [Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -5728,7 +5728,7 @@ Urza asks what an audience sacrifices to keep a theater open. Try applying his a
 
 Urza se ptá, čeho se lidé vzdají, aby divadlo zůstalo otevřené. Zkuste jeho argument vztáhnout na archiv, který musí jedinečnou kopii zachránit dřív, než si najde publikum. Kdo dokáže své přání vyjádřit včas?
 
-[Would the arts survive without subsidies?](http://localhost:3000/#note/art-funding) · [Why can’t we count materials and hours?](http://localhost:3000/#note/opportunity-cost) · [Why would anyone pay if everyone benefits?](http://localhost:3000/#note/public-goods)
+[Would the arts survive without subsidies?](http://localhost:3000/#note/art-funding) · [Why do we need more than a list of materials and hours?](http://localhost:3000/#note/opportunity-cost) · [Why would anyone pay if everyone benefits?](http://localhost:3000/#note/public-goods)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -5742,7 +5742,7 @@ A laboratory experiment with 936 participants varies what customers can verify a
 
 Laboratorní experiment s 936 účastníky mění, co si zákazníci mohou ověřit a co musí prodávající dodat. Abstrakt uvádí nižší ceny při konkurenci. Podívejte se také, zda zákazníci dostali odpovídající službu.
 
-[How can a voluntary exchange count as theft?](http://localhost:3000/#note/fraud) · [Does competition reward cutting corners?](http://localhost:3000/#note/service-quality) · [What stops a monopoly from raising prices forever?](http://localhost:3000/#note/monopoly)
+[How can a voluntary exchange count as theft?](http://localhost:3000/#note/fraud) · [When does competition reward cutting corners?](http://localhost:3000/#note/service-quality) · [What stops a monopoly from raising prices forever?](http://localhost:3000/#note/monopoly)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -5756,7 +5756,7 @@ Geloso and Leeson compare medieval Iceland with contemporary European territorie
 
 Geloso a Leeson porovnávají středověký Island s dalšími tehdejšími evropskými územími podle tělesné výšky, mezd a růstu počtu obyvatel. Nenacházejí jasnou převahu v životní úrovni tam, kde měl stát větší úlohu. Srovnání regionů neukáže, jak by se týmž Islanďanům vedlo s jinými soudy.
 
-[Did medieval Iceland have private law?](http://localhost:3000/#note/iceland) · [Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison) · [Why abolish the state?](http://localhost:3000/#note/ancap)
+[Did medieval Iceland have private law?](http://localhost:3000/#note/iceland) · [Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison) · [Why abolish the state?](http://localhost:3000/#note/ancap)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -5770,7 +5770,7 @@ The cotton shortage redirected invention toward machines better suited to Indian
 
 Nedostatek bavlny nasměroval vynálezce ke strojům vhodnějším pro indické vlákno. Válečné přizpůsobení ukazuje možnosti již vybudované průmyslové sítě.
 
-[Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison) · [Could the rich just pay to hurt people?](http://localhost:3000/#note/restitution) · [Is wage labor exploitation?](http://localhost:3000/#note/exploitation)
+[Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison) · [Could the rich just pay to hurt people?](http://localhost:3000/#note/restitution) · [Is wage labor exploitation?](http://localhost:3000/#note/exploitation)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -5784,7 +5784,7 @@ Compare the populations of British cotton towns and their less exposed neighbors
 
 Srovnejme vývoj obyvatelstva v britských bavlnářských městech a méně zasažených městech v okolí. I krátký výpadek může na desetiletí ovlivnit, kde se lidé usadí.
 
-[Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison) · [Could the rich just pay to hurt people?](http://localhost:3000/#note/restitution) · [Is wage labor exploitation?](http://localhost:3000/#note/exploitation)
+[Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison) · [Could the rich just pay to hurt people?](http://localhost:3000/#note/restitution) · [Is wage labor exploitation?](http://localhost:3000/#note/exploitation)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -5798,7 +5798,7 @@ Productivity growth and the clustering of similar firms move together in modern 
 
 V moderní Indonésii souvisí růst produktivity se soustředěním podobných podniků. Vztah vede k otázce, co mohl koloniální závod změnit vedle adres firem.
 
-[Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison) · [Can we add up gains and losses?](http://localhost:3000/#note/welfare-comparisons) · [Is wage labor exploitation?](http://localhost:3000/#note/exploitation)
+[Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison) · [Can we add up gains and losses across people?](http://localhost:3000/#note/welfare-comparisons) · [Is wage labor exploitation?](http://localhost:3000/#note/exploitation)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -5830,7 +5830,7 @@ After Somalia’s central government collapsed, how did currency and dispute set
 
 Jak v Somálsku po rozpadu ústřední vlády fungovaly peníze a řešení sporů? Autoři uvádějí zlepšení některých ukazatelů ve srovnání s jinými africkými zeměmi. Výsledek závisí na výchozím období a nelze z něj oddělit vliv bezstátnosti od zotavení po diktatuře.
 
-[Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison) · [What stops a security firm from becoming a warlord?](http://localhost:3000/#note/warlords) · [Wouldn’t private judges favor the rich?](http://localhost:3000/#note/courts)
+[Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison) · [What stops a security firm from becoming a warlord?](http://localhost:3000/#note/warlords) · [Wouldn’t private judges favor the rich?](http://localhost:3000/#note/courts)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -5872,7 +5872,7 @@ By matching close US union elections to inspection records, the authors can ask 
 
 Propojení těsných amerických hlasování o odborovém zastoupení se záznamy kontrol umožňuje zkoumat vliv odborů na vymáhání předpisů. Více zaznamenaných porušení může odrážet lepší hlášení i při nezměněném nebezpečí.
 
-[Do unions raise wages by excluding other workers?](http://localhost:3000/#note/unions) · [What bargaining power would workers have?](http://localhost:3000/#note/workers) · [Can a bureaucracy police itself?](http://localhost:3000/#note/public-audits)
+[Do unions raise wages by excluding other workers?](http://localhost:3000/#note/unions) · [What bargaining power would workers have?](http://localhost:3000/#note/workers) · [Can public agencies detect misuse of public money?](http://localhost:3000/#note/public-audits)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -5950,7 +5950,7 @@ The published abstract traces changing support for enterprise councils among man
 
 Abstrakt článku sleduje proměny podpory podnikových rad mezi vedoucími, techniky, dělníky a odbory během reformy i po invazi.
 
-[Why can’t public firms use market prices?](http://localhost:3000/#note/market-socialism) · [Can we plan without market prices?](http://localhost:3000/#note/calculation)
+[Can publicly owned firms use market prices?](http://localhost:3000/#note/market-socialism) · [Can we plan without market prices?](http://localhost:3000/#note/calculation)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -6032,7 +6032,7 @@ Jaké části příjmu by se pacient vzdal za veřejné pojištění? Oregonská
 
 Author manuscript, section 4.2, Table 3, panel A, columns II–III and the discussion of the consumption measures. · Autorský rukopis, oddíl 4.2, tabulka 3, část A, sloupce II–III a rozbor způsobů měření spotřeby.
 
-[Does paying benefits keep people poor?](http://localhost:3000/#note/poverty) · [Can we add up gains and losses?](http://localhost:3000/#note/welfare-comparisons)
+[Does paying benefits keep people poor?](http://localhost:3000/#note/poverty) · [Can we add up gains and losses across people?](http://localhost:3000/#note/welfare-comparisons)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -6046,7 +6046,7 @@ The Swiss reform reached firms close to the border more strongly than those fart
 
 Švýcarská reforma se více dotkla firem blízko hranic než těch vzdálenějších. Zaměřte se na podniky, které už před reformou hlásily nedostatek kvalifikovaných lidí. Studie zkoumá přístup k práci přes hranice. Lidé, kteří denně dojíždějí, mohou dál bydlet v zemi původu.
 
-[Can private owners close a border to invited guests?](http://localhost:3000/#note/immigration) · [What bargaining power would workers have?](http://localhost:3000/#note/workers) · [Couldn’t we put all that knowledge online?](http://localhost:3000/#note/knowledge)
+[Can private owners close a border to invited guests?](http://localhost:3000/#note/immigration) · [What bargaining power would workers have?](http://localhost:3000/#note/workers) · [Could a shared database solve the knowledge problem?](http://localhost:3000/#note/knowledge)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -6078,7 +6078,7 @@ The published abstract distinguishes survival of firms rescued by workers from t
 
 Abstrakt článku rozlišuje mezi přežitím podniků zachráněných pracovníky a příjmy, které tito pracovníci následně pobírali v Uruguayi.
 
-[Why can’t public firms use market prices?](http://localhost:3000/#note/market-socialism) · [What bargaining power would workers have?](http://localhost:3000/#note/workers)
+[Can publicly owned firms use market prices?](http://localhost:3000/#note/market-socialism) · [What bargaining power would workers have?](http://localhost:3000/#note/workers)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -6134,7 +6134,7 @@ The abstract reports abnormal returns around secret authorizations. The full nat
 
 Abstrakt uvádí mimořádné výnosy v době tajného schválení zásahů. Měřítko úplného znárodnění umožňuje srovnání mezi firmami.
 
-[Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison) · [What stops a monopoly from raising prices forever?](http://localhost:3000/#note/monopoly)
+[Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison) · [What stops a monopoly from raising prices forever?](http://localhost:3000/#note/monopoly)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -6198,7 +6198,7 @@ Japonsko změnilo rozsah úhrady péče některým seniorům žijícím doma. Zj
 
 Results, Secondary analyses, age comparison following Table 3 and references to supplementary Tables S4–S5. · Výsledky, oddíl Secondary analyses, porovnání podle věku za tabulkou 3 a odkazy na doplňkové tabulky S4–S5.
 
-[Does competition reward cutting corners?](http://localhost:3000/#note/service-quality) · [Can we add up gains and losses?](http://localhost:3000/#note/welfare-comparisons)
+[When does competition reward cutting corners?](http://localhost:3000/#note/service-quality) · [Can we add up gains and losses across people?](http://localhost:3000/#note/welfare-comparisons)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -6304,7 +6304,7 @@ An employer benefit can make a job attractive and costly to leave. This US healt
 
 Zaměstnanecká výhoda může zároveň zvýšit přitažlivost práce a prodražit odchod. Americká studie zdravotního pojištění naznačuje, jak stejnou otázku zkoumat u podnikové péče o děti.
 
-[Does competition reward cutting corners?](http://localhost:3000/#note/service-quality) · [Does paying benefits keep people poor?](http://localhost:3000/#note/poverty)
+[When does competition reward cutting corners?](http://localhost:3000/#note/service-quality) · [Does paying benefits keep people poor?](http://localhost:3000/#note/poverty)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -6332,7 +6332,7 @@ Renewable energy and reduced energy use contributed to falling emissions in sele
 
 K poklesu emisí ve vybraných zemích přispěly obnovitelné zdroje a nižší spotřeba energie. Roli hrál i pomalejší hospodářský růst. Celosvětově v tomto období emise rostly.
 
-[Who stops a factory from poisoning my water?](http://localhost:3000/#note/pollution) · [What if a project benefits people who never pay?](http://localhost:3000/#note/externalities) · [Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison)
+[Who stops a factory from poisoning my water?](http://localhost:3000/#note/pollution) · [What if a project benefits people who never pay?](http://localhost:3000/#note/externalities) · [Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -6402,7 +6402,7 @@ The share of income spent on housing fell, yet more households described the exp
 
 Podíl výdajů na bydlení na příjmech klesl, přesto více domácností označilo tyto výdaje za velkou zátěž. Ve Stručném komentáři porovnejte oba podíly. Šetření vztahuje náklady z jara 2025 k příjmům za rok 2024.
 
-[Is housing getting less affordable in Czechia?](http://localhost:3000/#note/czech-housing) · [Does paying benefits keep people poor?](http://localhost:3000/#note/poverty) · [Can we add up gains and losses?](http://localhost:3000/#note/welfare-comparisons)
+[Is housing getting less affordable in Czechia?](http://localhost:3000/#note/czech-housing) · [Does paying benefits keep people poor?](http://localhost:3000/#note/poverty) · [Can we add up gains and losses across people?](http://localhost:3000/#note/welfare-comparisons)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -6430,7 +6430,7 @@ The abstract separates imports from exports and reports where US suppliers gaine
 
 Abstrakt rozlišuje dovoz a vývoz a uvádí, kde si američtí dodavatelé polepšili i přes komparativní nevýhodu.
 
-[Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison) · [What stops a monopoly from raising prices forever?](http://localhost:3000/#note/monopoly)
+[Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison) · [What stops a monopoly from raising prices forever?](http://localhost:3000/#note/monopoly)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -6458,7 +6458,7 @@ Treisman distinguishes politically favored auctions and mistreatment of minority
 
 Treisman rozlišuje aukce zvýhodňující politické spojence, poškozování menšinových akcionářů a pozdější provozní výsledky. Jeho polemika s odhady rozsahu těchto obchodů ponechává oprávněnost konkrétních převodů spornou.
 
-[How could a state disappear without a power vacuum?](http://localhost:3000/#note/transition) · [Who gets a road when the state sells it?](http://localhost:3000/#note/privatization) · [Why should the first settler get the land?](http://localhost:3000/#note/ownership)
+[How could a state relinquish power without leaving a vacuum?](http://localhost:3000/#note/transition) · [Who gets a road when the state sells it?](http://localhost:3000/#note/privatization) · [Why should the first settler get the land?](http://localhost:3000/#note/ownership)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -6500,7 +6500,7 @@ The authors estimate how one Colombian municipality’s administrative capacity 
 
 Autoři odhadují, jak schopnost jedné kolumbijské obce vykonávat veřejnou správu ovlivňuje okolí. Abstrakt rozlišuje nepřímé přínosy a další investice sousedních obcí. Historické cesty mohly výsledky ovlivnit i prostřednictvím obchodu.
 
-[How could a state disappear without a power vacuum?](http://localhost:3000/#note/transition) · [Can a city collect more by cutting a tax?](http://localhost:3000/#note/tax-capacity)
+[How could a state relinquish power without leaving a vacuum?](http://localhost:3000/#note/transition) · [Can a city collect more by cutting a tax?](http://localhost:3000/#note/tax-capacity)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -6648,7 +6648,7 @@ During the October 1972 strike by Chilean truck owners, officials used Cybersyn�
 
 Za stávky chilských majitelů nákladních aut v říjnu 1972 využívaly úřady dálnopisnou síť projektu Cybersyn ke koordinaci zásobování. Část „Allende’s Last Year“ ukazuje, jak rychle se zprávy mohly šířit. Rozhodnutí, které továrny v příštím desetiletí rozšířit, by vyžadovalo jiné porovnání možností.
 
-[Didn’t Chile’s Cybersyn make planning work?](http://localhost:3000/#note/cybersyn) · [Couldn’t we put all that knowledge online?](http://localhost:3000/#note/knowledge) · [Can we plan without market prices?](http://localhost:3000/#note/calculation)
+[Didn’t Chile’s Cybersyn make planning work?](http://localhost:3000/#note/cybersyn) · [Could a shared database solve the knowledge problem?](http://localhost:3000/#note/knowledge) · [Can we plan without market prices?](http://localhost:3000/#note/calculation)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -6662,7 +6662,7 @@ Accepted manuscript. Compare the early chronology with “Collective land claims
 
 Přijatý rukopis. Porovnejte úvodní chronologii s oddílem „Collective land claims and village land politics“ o sisalových oblastech regionu Tanga a privatizaci v roce 1997.
 
-[Why can’t we own things together?](http://localhost:3000/#note/commons) · [Could the rich just pay to hurt people?](http://localhost:3000/#note/restitution)
+[Can people own resources together?](http://localhost:3000/#note/commons) · [Could the rich just pay to hurt people?](http://localhost:3000/#note/restitution)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -6676,7 +6676,7 @@ McFarland reads the absence of a prison and police force as evidence for anarchi
 
 McFarlandová v absenci vězení a policejního sboru vidí doklad anarchistické samosprávy. Při posuzování jejího výkladu zvažte moc hlav rodin i to, nakolik obchod s tabákem závisel na omezeních za hranicemi.
 
-[How did Cospaia pay for public services?](http://localhost:3000/#note/cospaia) · [Why abolish the state?](http://localhost:3000/#note/ancap) · [Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison)
+[How did Cospaia pay for public services?](http://localhost:3000/#note/cospaia) · [Why abolish the state?](http://localhost:3000/#note/ancap) · [Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -6708,7 +6708,7 @@ Wharton recruited 132 MBA students to allocate course schedules in a laboratory.
 
 Budish and Kessler, sections 2.1, 2.5 and 3.1, Table 1B · Budish a Kessler, oddíly 2.1, 2.5 a 3.1, tabulka 1 část B
 
-[Why can’t public firms use market prices?](http://localhost:3000/#note/market-socialism) · [Can we plan without market prices?](http://localhost:3000/#note/calculation)
+[Can publicly owned firms use market prices?](http://localhost:3000/#note/market-socialism) · [Can we plan without market prices?](http://localhost:3000/#note/calculation)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -6736,7 +6736,7 @@ Training clinicians coincided with improved blood pressure control. Inspect the 
 
 Po školení zdravotníků se zlepšila úspěšnost léčby vysokého tlaku. Než celý přínos přičteme školení, všimněme si, že autoři vybrali oblasti s horšími výsledky.
 
-[Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison) · [Does competition reward cutting corners?](http://localhost:3000/#note/service-quality)
+[Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison) · [When does competition reward cutting corners?](http://localhost:3000/#note/service-quality)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -6782,7 +6782,7 @@ The Mexican insurance experiment separates protection against a ruinous bill fro
 
 Mexický pokus s pojištěním rozlišuje ochranu před finančně neúnosným účtem a zlepšení zdraví. Ukazuje také, proč záleží na délce sledování, když se oba výsledky mohou dostavit v různou dobu.
 
-[Does paying benefits keep people poor?](http://localhost:3000/#note/poverty) · [Can we add up gains and losses?](http://localhost:3000/#note/welfare-comparisons) · [Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison)
+[Does paying benefits keep people poor?](http://localhost:3000/#note/poverty) · [Can we add up gains and losses across people?](http://localhost:3000/#note/welfare-comparisons) · [Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -6824,7 +6824,7 @@ Williams follows genes after sequencing to ask what later researchers lost when 
 
 Williamsová sleduje, co se dělo po přečtení genových sekvencí a o co další výzkumníci přišli kvůli dočasnému omezení přístupu. Srovnejte výsledky se studiemi udělených patentů. Výhradní přístup k datům může působit jinak než výhradní právo k vynálezu.
 
-[Would markets underfund basic science?](http://localhost:3000/#note/research-grants) · [Why can a corporation own an idea?](http://localhost:3000/#note/ip) · [Couldn’t we put all that knowledge online?](http://localhost:3000/#note/knowledge)
+[Would markets underfund basic science?](http://localhost:3000/#note/research-grants) · [Why can a corporation own an idea?](http://localhost:3000/#note/ip) · [Could a shared database solve the knowledge problem?](http://localhost:3000/#note/knowledge)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -6880,7 +6880,7 @@ Crop specialization exposed counties unequally to export pressure. Estimates for
 
 Rozdílná skladba plodin vystavila okresy různě silnému tlaku na vývoz. Vývoz se překrývá s domácím výkupem, a proto prosté sčítání odhadovaných podílů na úmrtnosti zavádí.
 
-[Couldn’t we put all that knowledge online?](http://localhost:3000/#note/knowledge) · [Who pays for a tariff on imports?](http://localhost:3000/#note/tariffs)
+[Could a shared database solve the knowledge problem?](http://localhost:3000/#note/knowledge) · [Who pays for a tariff on imports?](http://localhost:3000/#note/tariffs)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -6922,7 +6922,7 @@ Sichuan’s county data challenge a weather-only explanation. Bramall argues for
 
 Údaje z okresů v S’-čchuanu zpochybňují vysvětlení založené výhradně na počasí. Bramall vedle odpovědnosti ústředí přisuzuje velký význam místním funkcionářům. Jejich podíl se však obtížně měří přímo.
 
-[Couldn’t we put all that knowledge online?](http://localhost:3000/#note/knowledge) · [Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison)
+[Could a shared database solve the knowledge problem?](http://localhost:3000/#note/knowledge) · [Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -6950,7 +6950,7 @@ The abstract describes investment discretion and contracts even in war productio
 
 Abstrakt popisuje prostor pro volbu investic a smluv i ve válečné výrobě. Zkoumaná volnost se týká průmyslových podniků při vyjednávání se státem.
 
-[Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison) · [What stops a monopoly from raising prices forever?](http://localhost:3000/#note/monopoly)
+[Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison) · [What stops a monopoly from raising prices forever?](http://localhost:3000/#note/monopoly)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -7046,7 +7046,7 @@ Oh, Hwang a Yoon nechali 373 Jihokorejců ve věku od dvaceti do devětatřiceti
 
 Tables 1–3 on the job choices and sample, Table 6 on annual pay equivalents and Table 8 on gender differences. · Tabulky 1–3 o pracovních nabídkách a vzorku, tabulka 6 o přepočtu na roční plat a tabulka 8 o rozdílech mezi ženami a muži.
 
-[Does competition reward cutting corners?](http://localhost:3000/#note/service-quality) · [Does paying benefits keep people poor?](http://localhost:3000/#note/poverty) · [Do private schools teach more?](http://localhost:3000/#note/school-choice)
+[When does competition reward cutting corners?](http://localhost:3000/#note/service-quality) · [Does paying benefits keep people poor?](http://localhost:3000/#note/poverty) · [Do private schools teach more?](http://localhost:3000/#note/school-choice)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -7060,7 +7060,7 @@ Tarus follows Kenya’s direct taxes from early regulations through independence
 
 Tarus sleduje přímé daně v Keni od prvních předpisů až do období po získání nezávislosti. Porovnejte výši povinnosti domácnosti s tím, co byli místní výběrčí ochotni přijmout.
 
-[Can I freely accept a job if refusal means hunger?](http://localhost:3000/#note/work-or-starve) · [Why call taxes theft when society makes earnings possible?](http://localhost:3000/#note/taxation) · [Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison)
+[Can I freely accept a job if refusal means hunger?](http://localhost:3000/#note/work-or-starve) · [Why call taxes theft when society makes earnings possible?](http://localhost:3000/#note/taxation) · [Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -7074,7 +7074,7 @@ Petrúšek compares the income shares Czech respondents think each fifth of the 
 
 Petrúšek se českých respondentů ptá, jaký podíl příjmů podle nich připadá na každou pětinu obyvatel a jaké rozdělení by si přáli. Podíl nejbohatší pětiny lidé v průměru nadhodnocují. Jaké rozdělení byste navrhli před seznámením se skutečnými čísly a jaké potom?
 
-[Why tolerate inherited inequality?](http://localhost:3000/#note/inequality) · [Can we add up gains and losses?](http://localhost:3000/#note/welfare-comparisons)
+[Why tolerate inherited inequality?](http://localhost:3000/#note/inequality) · [Can we add up gains and losses across people?](http://localhost:3000/#note/welfare-comparisons)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -7088,7 +7088,7 @@ Time diaries and alternative wages put a value on household services. The estima
 
 Deníky o využití času a různé mzdové sazby umožňují ocenit služby domácností. Odhad závisí na metodě ocenění a zahrnuje mnohem víc než péči o děti.
 
-[Is wage labor exploitation?](http://localhost:3000/#note/exploitation) · [Why can’t we count materials and hours?](http://localhost:3000/#note/opportunity-cost) · [Can we add up gains and losses?](http://localhost:3000/#note/welfare-comparisons)
+[Is wage labor exploitation?](http://localhost:3000/#note/exploitation) · [Why do we need more than a list of materials and hours?](http://localhost:3000/#note/opportunity-cost) · [Can we add up gains and losses across people?](http://localhost:3000/#note/welfare-comparisons)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -7106,7 +7106,7 @@ Deníky o využití času a různé mzdové sazby umožňují ocenit služby dom
 
 Pages 54–55, notes 223–232, especially the November meeting in Plzeň and the comparison with Sázavan. · Strany 54–55, poznámky 223–232, zejména listopadové jednání v Plzni a srovnání se Sázavanem.
 
-[Why can’t public firms use market prices?](http://localhost:3000/#note/market-socialism) · [Can we plan without market prices?](http://localhost:3000/#note/calculation)
+[Can publicly owned firms use market prices?](http://localhost:3000/#note/market-socialism) · [Can we plan without market prices?](http://localhost:3000/#note/calculation)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -7162,7 +7162,7 @@ Page 120 reconstructs Karel Kouba’s disagreement with Lange over strategic rep
 
 Na s. 120 autoři rekonstruují spor Karla Kouby s Langem o účelové předávání informací a podmínky konkurence na trhu výrobních prostředků.
 
-[Why can’t public firms use market prices?](http://localhost:3000/#note/market-socialism) · [Can we plan without market prices?](http://localhost:3000/#note/calculation)
+[Can publicly owned firms use market prices?](http://localhost:3000/#note/market-socialism) · [Can we plan without market prices?](http://localhost:3000/#note/calculation)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -7190,7 +7190,7 @@ The authors distinguish time caring for children from other household production
 
 Autorky odlišují čas věnovaný dětem od ostatní práce v domácnosti. V modelu využití času amerických matek souvisí tyto dvě činnosti se mzdou odlišně.
 
-[Is wage labor exploitation?](http://localhost:3000/#note/exploitation) · [Why can’t we count materials and hours?](http://localhost:3000/#note/opportunity-cost)
+[Is wage labor exploitation?](http://localhost:3000/#note/exploitation) · [Why do we need more than a list of materials and hours?](http://localhost:3000/#note/opportunity-cost)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -7204,7 +7204,7 @@ The authors compare observed emissions reductions with their allocation of a rem
 
 Autoři porovnávají pozorované snižování emisí s vlastním rozdělením zbývajícího světového uhlíkového rozpočtu. Prodloužením dosavadního vývoje lze zkoumat dostatečnost tempa. Budoucí politiku tak předpovědět nelze.
 
-[Who stops a factory from poisoning my water?](http://localhost:3000/#note/pollution) · [What if a project benefits people who never pay?](http://localhost:3000/#note/externalities) · [Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison)
+[Who stops a factory from poisoning my water?](http://localhost:3000/#note/pollution) · [What if a project benefits people who never pay?](http://localhost:3000/#note/externalities) · [Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -7246,7 +7246,7 @@ Hasell and Roser explain how researchers account for home production when estima
 
 Hasell a Roser vysvětlují, jak badatelé při odhadu historické chudoby zohledňují domácí produkci. Jejich výklad pomáhá odlišit předpoklady historických rekonstrukcí od údajů zjištěných přímo v domácnostech.
 
-[Does paying benefits keep people poor?](http://localhost:3000/#note/poverty) · [Can we add up gains and losses?](http://localhost:3000/#note/welfare-comparisons) · [Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison)
+[Does paying benefits keep people poor?](http://localhost:3000/#note/poverty) · [Can we add up gains and losses across people?](http://localhost:3000/#note/welfare-comparisons) · [Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -7310,7 +7310,7 @@ Propojené italské záznamy ukazují odlišnou stabilitu mezd a zaměstnanosti.
 
 Table 5, p. 39, columns A and B, product market shock at sample means. See also the interpretation on p. 41. · Tabulka 5, s. 39, sloupce A a B, odhad reakce na tržní šok při průměrných hodnotách vzorku. Výklad také na s. 41.
 
-[Why can’t public firms use market prices?](http://localhost:3000/#note/market-socialism) · [What bargaining power would workers have?](http://localhost:3000/#note/workers)
+[Can publicly owned firms use market prices?](http://localhost:3000/#note/market-socialism) · [What bargaining power would workers have?](http://localhost:3000/#note/workers)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -7366,7 +7366,7 @@ Lin separates household incentives from the effects of state procurement prices 
 
 Lin odděluje pobídky domácností od vlivu státních výkupních cen na zemědělské vstupy. Z odhadu raného růstu produkce nelze odvodit podíl na poklesu chudoby za čtyřicet let.
 
-[Does paying benefits keep people poor?](http://localhost:3000/#note/poverty) · [Why can’t public firms use market prices?](http://localhost:3000/#note/market-socialism)
+[Does paying benefits keep people poor?](http://localhost:3000/#note/poverty) · [Can publicly owned firms use market prices?](http://localhost:3000/#note/market-socialism)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -7380,7 +7380,7 @@ Zeman examines five Czech banks and the troubled assets transferred to state ins
 
 Zeman zkoumá pět českých bank a problémová aktiva převedená na státní instituce. Než prodej označíte za výhodný, porovnejte výnos z něj s náklady těchto převodů. Kolik mohl stát získat zpět vymáháním převzatých pohledávek?
 
-[Who gets a road when the state sells it?](http://localhost:3000/#note/privatization) · [Can a bureaucracy police itself?](http://localhost:3000/#note/public-audits)
+[Who gets a road when the state sells it?](http://localhost:3000/#note/privatization) · [Can public agencies detect misuse of public money?](http://localhost:3000/#note/public-audits)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -7394,7 +7394,7 @@ Compare families juggling last-minute shifts and on-call work with those facing 
 
 Porovnejte rodiny, které řeší změny směn na poslední chvíli i práci na zavolání, s rodinami, kterých se netýká ani jedno. Autorská verze uvádí odhady pro hlídání sourozenci i pro případy, kdy dítě zůstává samo, a vysvětluje, proč se těžko odděluje vliv práce a rodinné situace.
 
-[Is wage labor exploitation?](http://localhost:3000/#note/exploitation) · [Why can’t we count materials and hours?](http://localhost:3000/#note/opportunity-cost)
+[Is wage labor exploitation?](http://localhost:3000/#note/exploitation) · [Why do we need more than a list of materials and hours?](http://localhost:3000/#note/opportunity-cost)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -7412,7 +7412,7 @@ Díky pravidlům pro rozvrhování směn v Seattlu můžeme srovnat pobočky ste
 
 Figure 1B and the discussion of specific scheduling practices in year two. · Obrázek 1B a rozbor jednotlivých způsobů plánování směn ve druhém roce.
 
-[Why can’t we count materials and hours?](http://localhost:3000/#note/opportunity-cost) · [What bargaining power would workers have?](http://localhost:3000/#note/workers)
+[Why do we need more than a list of materials and hours?](http://localhost:3000/#note/opportunity-cost) · [What bargaining power would workers have?](http://localhost:3000/#note/workers)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -7426,7 +7426,7 @@ The 1920 sowing campaign exposes the difference between enforcing a grain monopo
 
 Osevní kampaň z roku 1920 ukazuje rozdíl mezi vynucením obilního monopolu a obnovou schopnosti obilí vypěstovat. Lih rekonstruuje spory mezi představiteli správy. Z jejich návrhů samotných lze o úrodě při jiné politice vyčíst jen málo.
 
-[How could a state disappear without a power vacuum?](http://localhost:3000/#note/transition) · [Couldn’t we put all that knowledge online?](http://localhost:3000/#note/knowledge)
+[How could a state relinquish power without leaving a vacuum?](http://localhost:3000/#note/transition) · [Could a shared database solve the knowledge problem?](http://localhost:3000/#note/knowledge)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -7454,7 +7454,7 @@ Tyson examines the gap between a simple workers’ cooperative and the organizat
 
 Tyson zkoumá rozdíl mezi jednoduchým modelem výrobního družstva a skutečnými jugoslávskými podniky. Ve druhé stati se ptá, jak velcí dlužníci ovlivňovali banky. Uspořádání z roku 1975 nelze přenášet na celou historii federace.
 
-[Why can’t public firms use market prices?](http://localhost:3000/#note/market-socialism) · [Can we plan without market prices?](http://localhost:3000/#note/calculation) · [What bargaining power would workers have?](http://localhost:3000/#note/workers)
+[Can publicly owned firms use market prices?](http://localhost:3000/#note/market-socialism) · [Can we plan without market prices?](http://localhost:3000/#note/calculation) · [What bargaining power would workers have?](http://localhost:3000/#note/workers)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -7482,7 +7482,7 @@ The author’s abstract attributes a leading role in the turn to coercion to Nye
 
 Autor v abstraktu připisuje zásadní podíl na obratu k donucení samotnému Nyereremu a porovnává ho s jeho dřívějším veřejným postojem.
 
-[Why can’t we own things together?](http://localhost:3000/#note/commons) · [Could the rich just pay to hurt people?](http://localhost:3000/#note/restitution)
+[Can people own resources together?](http://localhost:3000/#note/commons) · [Could the rich just pay to hurt people?](http://localhost:3000/#note/restitution)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -7566,7 +7566,7 @@ The abstract distinguishes the effects of pro-government broadcasts before the a
 
 Abstrakt rozlišuje vliv provládního vysílání před jmenováním kancléře, během volební kampaně a při pozdějším náboru členů.
 
-[Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison) · [What stops a monopoly from raising prices forever?](http://localhost:3000/#note/monopoly)
+[Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison) · [What stops a monopoly from raising prices forever?](http://localhost:3000/#note/monopoly)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -7636,7 +7636,7 @@ Tauger challenges assessments based on what a crop looked like before harvest. H
 
 Tauger zpochybňuje odhady založené na vzhledu porostu před sklizní. Propojuje zemědělské zprávy o počasí, zdraví rostlin a nedostatku pracovních sil. I při velké neúrodě zbývá otázka, kdo rozhodoval o přístupu ke zbylým potravinám.
 
-[Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison) · [Couldn’t we put all that knowledge online?](http://localhost:3000/#note/knowledge)
+[Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison) · [Could a shared database solve the knowledge problem?](http://localhost:3000/#note/knowledge)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -7650,7 +7650,7 @@ Harrison places wartime output beside the risk that the population could cease s
 
 Harrison vedle válečné výroby zkoumá i riziko, že obyvatelstvo přestane válečné úsilí udržovat. Tabulka 4 srovnává výrobu zbraní válčících zemí. Přesnou hranici strádání, za níž by následoval kolaps, rozbor neurčuje.
 
-[Who defends everyone without a state?](http://localhost:3000/#note/defense) · [Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison)
+[Who defends everyone without a state?](http://localhost:3000/#note/defense) · [Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -7696,7 +7696,7 @@ Schleper a jeho kolegové v letech 2018 a 2019 vedli rozhovory se 46 lidmi ze 43
 
 Accepted manuscript, sections 3.2 and 4, interview MSI11 on tungsten · Přijatý rukopis, oddíly 3.2 a 4, rozhovor MSI11 o wolframu
 
-[What stops a security firm from becoming a warlord?](http://localhost:3000/#note/warlords) · [Would competing protection agencies recreate the state?](http://localhost:3000/#note/protection-cartel) · [Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison)
+[What stops a security firm from becoming a warlord?](http://localhost:3000/#note/warlords) · [Would competing protection agencies recreate the state?](http://localhost:3000/#note/protection-cartel) · [Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -7710,7 +7710,7 @@ Rural growth and changes in inequality explain why a similar rise in output coul
 
 Růst na venkově a změny nerovnosti vysvětlují, proč z podobného přírůstku produkce mohli chudí těžit různou měrou. Abstrakt se týká dřívějšího období než většina prací o vstupu do WTO.
 
-[Does paying benefits keep people poor?](http://localhost:3000/#note/poverty) · [Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison)
+[Does paying benefits keep people poor?](http://localhost:3000/#note/poverty) · [Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -7752,7 +7752,7 @@ Read pp. 1863–1868 on draft quotas and the study design, then compare the cons
 
 Na s. 1863–1868 si přečtěte o kvótách a metodě studie. Srovnejte výběrové šetření spotřeby a samostatné měření výšky dětí.
 
-[Is wage labor exploitation?](http://localhost:3000/#note/exploitation) · [Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison)
+[Is wage labor exploitation?](http://localhost:3000/#note/exploitation) · [Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -7808,7 +7808,7 @@ Quebec’s reform increased use of care and maternal labor supply while some chi
 
 Po québecké reformě přibylo využívaných služeb a vzrostla nabídka práce matek, zatímco některé ukazatele u dětí se zhoršily. Ptejme se, jakou péči každé nové místo nahradilo.
 
-[Does competition reward cutting corners?](http://localhost:3000/#note/service-quality) · [Does paying benefits keep people poor?](http://localhost:3000/#note/poverty)
+[When does competition reward cutting corners?](http://localhost:3000/#note/service-quality) · [Does paying benefits keep people poor?](http://localhost:3000/#note/poverty)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -7854,7 +7854,7 @@ Vodopivec distinguishes transfers across enterprises from compressed earnings wi
 
 Vodopivec rozlišuje převody mezi podniky a zmenšování rozdílů ve výdělcích uvnitř podniku. Příloha 2 popisuje slovinský vzorek použitý pro odhady. Příčiny nízké produktivity se při tomto postupu obtížně oddělují od reakcí na ni.
 
-[Why can’t public firms use market prices?](http://localhost:3000/#note/market-socialism) · [What bargaining power would workers have?](http://localhost:3000/#note/workers)
+[Can publicly owned firms use market prices?](http://localhost:3000/#note/market-socialism) · [What bargaining power would workers have?](http://localhost:3000/#note/workers)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -7882,7 +7882,7 @@ This audit separates the councils that purchase care from the independent organi
 
 Kontrolní zpráva rozlišuje samosprávy, které péči nakupují, a nezávislé organizace, které ji poskytují. Kontroloři upozorňují na nedostatky v dohledu i údajích, které ztěžují srovnání kvality služeb.
 
-[Could voluntary aid replace welfare?](http://localhost:3000/#note/charity) · [Does competition reward cutting corners?](http://localhost:3000/#note/service-quality)
+[Could voluntary aid replace welfare?](http://localhost:3000/#note/charity) · [When does competition reward cutting corners?](http://localhost:3000/#note/service-quality)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -7938,7 +7938,7 @@ McGregor estimates how quickly relief wages followed rising prices. A nominal wa
 
 McGregor odhaduje, jak rychle doháněly mzdy na veřejných pracích růst cen. I po nominálním zvýšení mzdy mohlo rodině zbýt na méně jídla než dřív.
 
-[Does paying benefits keep people poor?](http://localhost:3000/#note/poverty) · [Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison)
+[Does paying benefits keep people poor?](http://localhost:3000/#note/poverty) · [Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -7980,7 +7980,7 @@ The contributors examine Czech housing affordability through planning, construct
 
 Autoři zkoumají dostupnost bydlení v Česku z pohledu plánování, výstavby i odporu místních obyvatel. U každého návrhu sledujte zvlášť délku povolování, počet dokončených bytů a nájemné. Tyto ukazatele se mohou vyvíjet různě.
 
-[Can one owner block a road that thousands need?](http://localhost:3000/#note/holdout) · [Why should the first settler get the land?](http://localhost:3000/#note/ownership) · [Can a bureaucracy police itself?](http://localhost:3000/#note/public-audits) · [Is housing getting less affordable in Czechia?](http://localhost:3000/#note/czech-housing) · [How could a flat I can’t afford help me?](http://localhost:3000/#note/housing-supply)
+[Can one owner block a road that thousands need?](http://localhost:3000/#note/holdout) · [Why should the first settler get the land?](http://localhost:3000/#note/ownership) · [Can public agencies detect misuse of public money?](http://localhost:3000/#note/public-audits) · [Is housing getting less affordable in Czechia?](http://localhost:3000/#note/czech-housing) · [How could a flat I can’t afford help me?](http://localhost:3000/#note/housing-supply)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -8068,7 +8068,7 @@ The abstract compares official expectations of household roles with practices in
 
 Abstrakt srovnává oficiální představy o rolích v rodině s praxí v oblasti Mtwara v letech 1964 až 1975. Všímejte si rozdílů uvnitř domácností i mezi vesnicemi.
 
-[Why can’t we own things together?](http://localhost:3000/#note/commons) · [Could the rich just pay to hurt people?](http://localhost:3000/#note/restitution)
+[Can people own resources together?](http://localhost:3000/#note/commons) · [Could the rich just pay to hurt people?](http://localhost:3000/#note/restitution)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -8082,7 +8082,7 @@ Health records illuminate the uneven burdens of Cuba’s early 1990s crisis. The
 
 Zdravotní záznamy ukazují, jak nerovnoměrně dopadla kubánská krize počátku devadesátých let na obyvatele. Výpadky obchodu se časově překrývaly s přísnějšími sankcemi, a tak je obtížné jejich účinky oddělit.
 
-[Who pays for a tariff on imports?](http://localhost:3000/#note/tariffs) · [Does foreign aid help households or their rulers?](http://localhost:3000/#note/foreign-aid) · [Does competition reward cutting corners?](http://localhost:3000/#note/service-quality)
+[Who pays for a tariff on imports?](http://localhost:3000/#note/tariffs) · [Does foreign aid help households or their rulers?](http://localhost:3000/#note/foreign-aid) · [When does competition reward cutting corners?](http://localhost:3000/#note/service-quality)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -8128,7 +8128,7 @@ Ask workers with and without young children what they would pay for a center at 
 
 Kolik by za podnikové zařízení pro děti zaplatili zaměstnanci s malými dětmi a kolik ti ostatní? Z odpovědí plyne, proč mezi příjemci výhod hledat i lidi, kteří službu právě nevyužívají.
 
-[Does competition reward cutting corners?](http://localhost:3000/#note/service-quality) · [Does paying benefits keep people poor?](http://localhost:3000/#note/poverty) · [Do private schools teach more?](http://localhost:3000/#note/school-choice)
+[When does competition reward cutting corners?](http://localhost:3000/#note/service-quality) · [Does paying benefits keep people poor?](http://localhost:3000/#note/poverty) · [Do private schools teach more?](http://localhost:3000/#note/school-choice)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -8226,7 +8226,7 @@ The abstract describes a second way to extract wealth from a newly privatized co
 
 Abstrakt popisuje další způsob tunelování čerstvě privatizovaného podniku. Vlastníci s dobrými kontakty mohou vyvádět peníze z nových úvěrů i po vyčerpání původního majetku. Samotné výkazy neprokazují úmysl konkrétního dlužníka nesplácet.
 
-[How could a state disappear without a power vacuum?](http://localhost:3000/#note/transition) · [Who gets a road when the state sells it?](http://localhost:3000/#note/privatization)
+[How could a state relinquish power without leaving a vacuum?](http://localhost:3000/#note/transition) · [Who gets a road when the state sells it?](http://localhost:3000/#note/privatization)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -8254,7 +8254,7 @@ The published abstract describes relations among drafted, hired and independent 
 
 Publikovaný abstrakt popisuje vztahy nuceně nasazených, najatých a samostatných pracovníků a úlohu žen při zpracování rudy a obchodu.
 
-[Is wage labor exploitation?](http://localhost:3000/#note/exploitation) · [Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison)
+[Is wage labor exploitation?](http://localhost:3000/#note/exploitation) · [Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -8290,7 +8290,7 @@ V létě 2013 výzkumnice oslovily všechny domácnosti ve dvou vesnicích v ind
 
 Accepted manuscript, study design and page 16, subsection viii on distress sales · Přijatý rukopis, popis výzkumu a strana 16, pododdíl viii o prodejích v tísni
 
-[Can the first owners close off an entire coast?](http://localhost:3000/#note/exclusion) · [Why should the first settler get the land?](http://localhost:3000/#note/ownership) · [Why can’t we own things together?](http://localhost:3000/#note/commons)
+[Can the first owners close off an entire coast?](http://localhost:3000/#note/exclusion) · [Why should the first settler get the land?](http://localhost:3000/#note/ownership) · [Can people own resources together?](http://localhost:3000/#note/commons)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -8304,7 +8304,7 @@ If a builder switches sites after a planning reform, the newly eligible area gai
 
 Když stavebník po změně územního plánu přesune projekt, v oblasti s novými pravidly jeden přibude a ve srovnávací oblasti jeden ubude. U odhadů z Aucklandu sledujte, jak autoři ověřují citlivost závěru na rozsah takových přesunů.
 
-[How could a flat I can’t afford help me?](http://localhost:3000/#note/housing-supply) · [Why can’t we count materials and hours?](http://localhost:3000/#note/opportunity-cost) · [Is praxeology unfalsifiable?](http://localhost:3000/#note/falsifiability)
+[How could a flat I can’t afford help me?](http://localhost:3000/#note/housing-supply) · [Why do we need more than a list of materials and hours?](http://localhost:3000/#note/opportunity-cost) · [Is praxeology unfalsifiable?](http://localhost:3000/#note/falsifiability)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -8322,7 +8322,7 @@ Hazareesingh sleduje pokusy s americkou odrůdou v Dhárváru pomocí koloniáln
 
 Accepted manuscript, section on the decade of New Orleans cotton, notes 83–87 · Přijatý rukopis, oddíl o desetiletí bavlny New Orleans, poznámky 83–87
 
-[Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison) · [Could the rich just pay to hurt people?](http://localhost:3000/#note/restitution) · [Is wage labor exploitation?](http://localhost:3000/#note/exploitation)
+[Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison) · [Could the rich just pay to hurt people?](http://localhost:3000/#note/restitution) · [Is wage labor exploitation?](http://localhost:3000/#note/exploitation)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -8368,7 +8368,7 @@ Free personal care in Scotland coincided with more women helping informally. The
 
 Zavedení bezplatné osobní péče ve Skotsku provázel růst podílu žen poskytujících neformální pomoc. Rozložení hodin ukazuje, proč může přibýt pečujících a zároveň ubýt lidí s mimořádně velkou časovou zátěží.
 
-[Could voluntary aid replace welfare?](http://localhost:3000/#note/charity) · [Does competition reward cutting corners?](http://localhost:3000/#note/service-quality)
+[Could voluntary aid replace welfare?](http://localhost:3000/#note/charity) · [When does competition reward cutting corners?](http://localhost:3000/#note/service-quality)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -8432,7 +8432,7 @@ A change in the recipient of family support provides a test of income pooling. R
 
 Změna příjemce rodinné podpory umožňuje ověřit představu společného hospodaření. V době reformy se změnil poměr výdajů na oblečení jednotlivých členů rodiny.
 
-[Will competition make discrimination disappear?](http://localhost:3000/#note/discrimination) · [Can we add up gains and losses?](http://localhost:3000/#note/welfare-comparisons)
+[Will competition make discrimination disappear?](http://localhost:3000/#note/discrimination) · [Can we add up gains and losses across people?](http://localhost:3000/#note/welfare-comparisons)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -8446,7 +8446,7 @@ Across 85 countries, heavier formal entry burdens coincide with more corruption 
 
 V souboru 85 zemí souvisejí větší administrativní překážky při zakládání firem s vyšší korupcí a rozsáhlejší šedou ekonomikou. Porovnejte obhajobu regulace veřejným zájmem s ukazateli kvality. Regulace i špatná správa mohou mít společnou příčinu.
 
-[What stops a monopoly from raising prices forever?](http://localhost:3000/#note/monopoly) · [Does self-interest always break a cartel?](http://localhost:3000/#note/cartels) · [Can a bureaucracy police itself?](http://localhost:3000/#note/public-audits)
+[What stops a monopoly from raising prices forever?](http://localhost:3000/#note/monopoly) · [Does self-interest always break a cartel?](http://localhost:3000/#note/cartels) · [Can public agencies detect misuse of public money?](http://localhost:3000/#note/public-audits)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -8534,7 +8534,7 @@ The authors use voyage conditions to investigate the local effects of accumulate
 
 Autoři zkoumají místní dopady majetku nahromaděného otrokáři pomocí rozdílů v podmínkách plaveb. Celostátní odhad vyžaduje model přesunů investic a pracovníků.
 
-[Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison) · [Could the rich just pay to hurt people?](http://localhost:3000/#note/restitution) · [Is wage labor exploitation?](http://localhost:3000/#note/exploitation)
+[Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison) · [Could the rich just pay to hurt people?](http://localhost:3000/#note/restitution) · [Is wage labor exploitation?](http://localhost:3000/#note/exploitation)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -8594,7 +8594,7 @@ Norway’s subsidized places largely replaced informal care. Little change in ma
 
 Norská dotovaná místa převážně nahradila neformální péči. Z malé změny zaměstnanosti matek nevyčteme možné přínosy pro děti a další pečující.
 
-[Does competition reward cutting corners?](http://localhost:3000/#note/service-quality) · [Does paying benefits keep people poor?](http://localhost:3000/#note/poverty)
+[When does competition reward cutting corners?](http://localhost:3000/#note/service-quality) · [Does paying benefits keep people poor?](http://localhost:3000/#note/poverty)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -8608,7 +8608,7 @@ Norway’s expansion is assessed through children’s later education and work. 
 
 Rozšiřování péče v Norsku autoři posuzují podle pozdějšího vzdělání a práce dětí. Při hodnocení pouze podle aktuální zaměstnanosti matek by tyto přínosy mohly uniknout.
 
-[Does competition reward cutting corners?](http://localhost:3000/#note/service-quality) · [Do private schools teach more?](http://localhost:3000/#note/school-choice) · [Does paying benefits keep people poor?](http://localhost:3000/#note/poverty)
+[When does competition reward cutting corners?](http://localhost:3000/#note/service-quality) · [Do private schools teach more?](http://localhost:3000/#note/school-choice) · [Does paying benefits keep people poor?](http://localhost:3000/#note/poverty)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -8622,7 +8622,7 @@ Urbanová moves from water rights to transferable fishing quotas and air polluti
 
 Urbanová přechází od práv k vodě přes převoditelné rybolovné kvóty až ke znečištění ovzduší. Porovnejte, jak snadno lze přiřadit úlovek konkrétní lodi a jak obtížně se u rozptýlených emisí dohledává původce škody.
 
-[Why can’t we own things together?](http://localhost:3000/#note/commons) · [Should the price of drinking water rise in a drought?](http://localhost:3000/#note/water) · [Who stops a factory from poisoning my water?](http://localhost:3000/#note/pollution)
+[Can people own resources together?](http://localhost:3000/#note/commons) · [Should the price of drinking water rise in a drought?](http://localhost:3000/#note/water) · [Who stops a factory from poisoning my water?](http://localhost:3000/#note/pollution)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -8664,7 +8664,7 @@ Published abstract. Compare the share of firms with connections with the size of
 
 Abstrakt vydané studie. Porovnejte podíl firem s vazbami a velikost rozdílu ve výnosech. Každý údaj má jiný jmenovatel.
 
-[Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison) · [What stops a monopoly from raising prices forever?](http://localhost:3000/#note/monopoly)
+[Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison) · [What stops a monopoly from raising prices forever?](http://localhost:3000/#note/monopoly)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -8720,7 +8720,7 @@ The review compares results from 30 natural experiment studies. Quality and fami
 
 Přehled porovnává výsledky 30 studií využívajících přirozené experimenty. Záleží na kvalitě a rodinném zázemí. Porovnání programů neoddělí samotný vliv vlastnictví.
 
-[Does competition reward cutting corners?](http://localhost:3000/#note/service-quality) · [Do private schools teach more?](http://localhost:3000/#note/school-choice)
+[When does competition reward cutting corners?](http://localhost:3000/#note/service-quality) · [Do private schools teach more?](http://localhost:3000/#note/school-choice)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -8748,7 +8748,7 @@ Pages 47–50 distinguish actual price rules from the draft enterprise law. Read
 
 Strany 47–50 rozlišují skutečný cenový režim od návrhu zákona o podnicích. Autorovo tvrzení o nutnosti soukromého vlastnictví berte jako jeho výklad.
 
-[Why can’t public firms use market prices?](http://localhost:3000/#note/market-socialism) · [Can we plan without market prices?](http://localhost:3000/#note/calculation)
+[Can publicly owned firms use market prices?](http://localhost:3000/#note/market-socialism) · [Can we plan without market prices?](http://localhost:3000/#note/calculation)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -8762,7 +8762,7 @@ Two simulations relax US and then Cuban barriers. Trace the estimates back to th
 
 Model nejdřív uvolňuje americká a potom kubánská omezení. Než začnete hodnotit životní úroveň domácností, ověřte si, od jakých údajů o obchodu se odhady odvíjejí.
 
-[Who pays for a tariff on imports?](http://localhost:3000/#note/tariffs) · [Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison)
+[Who pays for a tariff on imports?](http://localhost:3000/#note/tariffs) · [Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -8776,7 +8776,7 @@ Parents arrived late more often after day-care centers introduced a fine. A smal
 
 Když školky zavedly pokutu za pozdní vyzvednutí dětí, rodiče se začali zpožďovat častěji. Malý poplatek může změnit představu o tom, jakou službu si lze koupit. Účinek jiné sankce nebo výslovné dohody zůstává otevřený.
 
-[What does a victim have the right to demand?](http://localhost:3000/#note/punishment) · [Didn’t we consent when we voted?](http://localhost:3000/#note/consent) · [Does competition reward cutting corners?](http://localhost:3000/#note/service-quality)
+[What does a victim have the right to demand?](http://localhost:3000/#note/punishment) · [Didn’t we consent when we voted?](http://localhost:3000/#note/consent) · [When does competition reward cutting corners?](http://localhost:3000/#note/service-quality)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -8790,7 +8790,7 @@ Station observations and soil moisture simulations distinguish 1943 from several
 
 Údaje z meteorologických stanic a simulace půdní vlhkosti odlišují rok 1943 od několika hladomorů spojených se suchem. Abstrakt v tomto datovém záznamu neřeší škody po záplavách ani přístup k jídlu.
 
-[Do speculators make shortages worse?](http://localhost:3000/#note/speculation) · [Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison)
+[Do speculators make shortages worse?](http://localhost:3000/#note/speculation) · [Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -8804,7 +8804,7 @@ The authors ask how infant mortality might have evolved without the revolution. 
 
 Autoři odhadují vývoj kojenecké úmrtnosti bez revoluce. Jejich důraz na rané období porovnejte s pozdější prací o souběhu školských a zdravotních reforem.
 
-[Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison) · [Does competition reward cutting corners?](http://localhost:3000/#note/service-quality)
+[Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison) · [When does competition reward cutting corners?](http://localhost:3000/#note/service-quality)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -8836,7 +8836,7 @@ Hutchinson čte výzvu antrimského statkáře Alexandera Shafta Adaira parlamen
 
 Consolidation and colonization, pages 100–102, especially note 33 · Oddíl o scelování a kolonizaci, strany 100–102, zejména poznámka 33
 
-[Does paying benefits keep people poor?](http://localhost:3000/#note/poverty) · [Could voluntary aid replace welfare?](http://localhost:3000/#note/charity) · [Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison)
+[Does paying benefits keep people poor?](http://localhost:3000/#note/poverty) · [Could voluntary aid replace welfare?](http://localhost:3000/#note/charity) · [Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -8900,7 +8900,7 @@ Za hladomoru se obvyklý ochranný účinek vysoké produkce zřejmě obrátil. 
 
 Page 1605, table 7, first two columns, procurement and production two years earlier, 1953–64. · Strana 1605, tabulka 7, první dva sloupce, výkup a výroba o dva roky dříve v období 1953–1964.
 
-[Couldn’t we put all that knowledge online?](http://localhost:3000/#note/knowledge) · [Can we plan without market prices?](http://localhost:3000/#note/calculation) · [Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison)
+[Could a shared database solve the knowledge problem?](http://localhost:3000/#note/knowledge) · [Can we plan without market prices?](http://localhost:3000/#note/calculation) · [Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -8960,7 +8960,7 @@ Manuscript pp. 21–22, especially notes 75–76, compare sentences and convicti
 
 Na s. 21–22 rukopisu, zejména v poznámkách 75–76, porovnejte tresty a počty odsouzených. Okolí poznámky 88 zachycuje dobovou námitku nepřiměřenosti.
 
-[Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison) · [What bargaining power would workers have?](http://localhost:3000/#note/workers)
+[Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison) · [What bargaining power would workers have?](http://localhost:3000/#note/workers)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -9006,7 +9006,7 @@ Essay 51 asks how officials with ambitions of their own can check one another’
 
 V 51. eseji se autoři ptají, jak mohou lidé ve veřejných funkcích díky vlastním ambicím navzájem omezovat svou moc. Srovnejte tuto vnitřní kontrolu s možností odejít k jinému soukromému poskytovateli. Oba mechanismy mohou selhat, když ti, kdo se mají navzájem hlídat, sdílejí stejné zájmy.
 
-[Why study politics if my vote won’t decide?](http://localhost:3000/#note/voter-incentives) · [What stops a monopoly from raising prices forever?](http://localhost:3000/#note/monopoly) · [Can a bureaucracy police itself?](http://localhost:3000/#note/public-audits) · [Didn’t we consent when we voted?](http://localhost:3000/#note/consent)
+[Why study politics if my vote won’t decide?](http://localhost:3000/#note/voter-incentives) · [What stops a monopoly from raising prices forever?](http://localhost:3000/#note/monopoly) · [Can public agencies detect misuse of public money?](http://localhost:3000/#note/public-audits) · [Didn’t we consent when we voted?](http://localhost:3000/#note/consent)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -9020,7 +9020,7 @@ Kollontai proposes shared nurseries so motherhood need not exclude paid work. Co
 
 Kollontajová navrhuje společné jesle, aby mateřství nevylučovalo výdělečnou práci. Zvažte, komu přibude možností a kdo rozhodne, jakou péči rodina získá.
 
-[Does competition reward cutting corners?](http://localhost:3000/#note/service-quality) · [Does paying benefits keep people poor?](http://localhost:3000/#note/poverty)
+[When does competition reward cutting corners?](http://localhost:3000/#note/service-quality) · [Does paying benefits keep people poor?](http://localhost:3000/#note/poverty)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -9076,7 +9076,7 @@ Adopted on 5 April. Search for “democratic bodies in enterprises” and “nat
 
 Schváleno 5. dubna. V anglickém textu vyhledejte „democratic bodies in enterprises“ a „national economic plan“ a porovnejte odpovědnost vedení podniků s pravomocemi vlády.
 
-[Why can’t public firms use market prices?](http://localhost:3000/#note/market-socialism) · [Can we plan without market prices?](http://localhost:3000/#note/calculation)
+[Can publicly owned firms use market prices?](http://localhost:3000/#note/market-socialism) · [Can we plan without market prices?](http://localhost:3000/#note/calculation)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -9090,7 +9090,7 @@ Section A, page 136 gives the objective in the agency’s words. Its characteriz
 
 Oddíl A na straně 136 uvádí cíl slovy samotné služby. Vládu zde charakterizuje zainteresovaný aktér.
 
-[Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison) · [What stops a monopoly from raising prices forever?](http://localhost:3000/#note/monopoly)
+[Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison) · [What stops a monopoly from raising prices forever?](http://localhost:3000/#note/monopoly)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -9218,7 +9218,7 @@ Deng endorses existing household contracts while defending a collective objectiv
 
 Teng podporuje již existující smlouvy s domácnostmi a současně hájí kolektivní cíl. Všimněte si rozdílu mezi podporou místních pokusů a jejich zahájením.
 
-[Does paying benefits keep people poor?](http://localhost:3000/#note/poverty) · [Why can’t public firms use market prices?](http://localhost:3000/#note/market-socialism)
+[Does paying benefits keep people poor?](http://localhost:3000/#note/poverty) · [Can publicly owned firms use market prices?](http://localhost:3000/#note/market-socialism)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -9290,7 +9290,7 @@ Read the recognition of genocide alongside the call to open state archives. The 
 
 Přečtěte si uznání genocidy spolu s výzvou k otevření státních archivů. Usnesení dokládá závěr Evropského parlamentu z roku 2022. Při dokazování má jinou úlohu než dobové hlášení z vesnice nebo soudní rozsudek.
 
-[Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison) · [Can I freely accept a job if refusal means hunger?](http://localhost:3000/#note/work-or-starve)
+[Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison) · [Can I freely accept a job if refusal means hunger?](http://localhost:3000/#note/work-or-starve)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -9318,7 +9318,7 @@ Articles 16 and 17 distinguish allocating fishing opportunities to countries fro
 
 Články 16 a 17 rozlišují přidělování rybolovných práv státům a jejich rozdělování mezi rybáře. Porovnejte pravidlo vycházející z dřívějších úlovků s pravidlem odměňujícím šetrnost k prostředí. Původní znění z roku 2013 neměří stav rybích populací.
 
-[Can rising prices prevent resource exhaustion?](http://localhost:3000/#note/resource-depletion) · [Why can’t we own things together?](http://localhost:3000/#note/commons)
+[Can rising prices prevent resource exhaustion?](http://localhost:3000/#note/resource-depletion) · [Can people own resources together?](http://localhost:3000/#note/commons)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -9332,7 +9332,7 @@ Compare the right to recall a council with the narrower power to recommend dismi
 
 Srovnejte právo odvolat radu s užší možností doporučit odvolání ředitele. Ukázka dokládá rozdělení pravomocí v rámci hospodářského plánu. Pozdější ústavní pravidla podmínky změnila.
 
-[What bargaining power would workers have?](http://localhost:3000/#note/workers) · [Why can’t public firms use market prices?](http://localhost:3000/#note/market-socialism) · [Why can’t workers plan production together?](http://localhost:3000/#note/participation)
+[What bargaining power would workers have?](http://localhost:3000/#note/workers) · [Can publicly owned firms use market prices?](http://localhost:3000/#note/market-socialism) · [Why can’t workers plan production together?](http://localhost:3000/#note/participation)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -9360,7 +9360,7 @@ Articles 8 and 9 put social ownership alongside workers’ authority over income
 
 Články 8 a 9 spojují společenské vlastnictví s právem pracovníků rozhodovat o příjmech a členství. Porovnejte článek 18 o možnosti zrušit podnik s články 92 a 93 o jeho řízení. Z ústavy nezjistíme, jak často úřady skutečně nechaly podnik zaniknout.
 
-[What bargaining power would workers have?](http://localhost:3000/#note/workers) · [Why can’t public firms use market prices?](http://localhost:3000/#note/market-socialism) · [Why should the first settler get the land?](http://localhost:3000/#note/ownership)
+[What bargaining power would workers have?](http://localhost:3000/#note/workers) · [Can publicly owned firms use market prices?](http://localhost:3000/#note/market-socialism) · [Why should the first settler get the land?](http://localhost:3000/#note/ownership)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -9388,7 +9388,7 @@ Articles 1 and 2 specify when the federation ended and who assumed its powers. T
 
 Články 1 a 2 určují, kdy federace zanikla a kdo převzal její pravomoci. Pro pochopení převodu majetku a dluhů je třeba sáhnout také po zákoně č. 541.
 
-[Who can leave a newly independent territory?](http://localhost:3000/#note/secession) · [How could a state disappear without a power vacuum?](http://localhost:3000/#note/transition)
+[Who can leave a newly independent territory?](http://localhost:3000/#note/secession) · [How could a state relinquish power without leaving a vacuum?](http://localhost:3000/#note/transition)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -9402,7 +9402,7 @@ Castro describes a rural access problem and commits to a literacy drive. Compare
 
 Castro popisuje nedostupnost služeb na venkově a slibuje kampaň proti negramotnosti. Naplnění slibu lze posoudit až podle údajů o pozdějších generacích.
 
-[Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison) · [Do private schools teach more?](http://localhost:3000/#note/school-choice)
+[Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison) · [Do private schools teach more?](http://localhost:3000/#note/school-choice)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -9528,7 +9528,7 @@ In part I of his 2 August report, Dimitrov identifies particular elements of fin
 
 V první části zprávy z 2. srpna Dimitrov jmenuje určité složky finančního kapitálu a rozebírá přitažlivost hnutí pro další skupiny.
 
-[Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison) · [What stops a monopoly from raising prices forever?](http://localhost:3000/#note/monopoly)
+[Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison) · [What stops a monopoly from raising prices forever?](http://localhost:3000/#note/monopoly)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -9570,7 +9570,7 @@ MPs challenge ministers about grain prices, exports and boats removed for milita
 
 Poslanci se ptají ministrů na ceny obilí, vývoz a čluny odvezené z vojenských důvodů. Přiznání i spory napovídají, co ověřovat v záznamech o přepravě.
 
-[Do speculators make shortages worse?](http://localhost:3000/#note/speculation) · [Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison)
+[Do speculators make shortages worse?](http://localhost:3000/#note/speculation) · [Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -9640,7 +9640,7 @@ Read the prosecution’s account and the excerpt from affidavit EC-439 through t
 
 Přečtěte si výklad obžaloby a úryvek z místopřísežného prohlášení EC-439 až po zásah předsedy tribunálu. Svědek vzpomínal na navrženou částku.
 
-[Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison) · [What stops a monopoly from raising prices forever?](http://localhost:3000/#note/monopoly)
+[Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison) · [What stops a monopoly from raising prices forever?](http://localhost:3000/#note/monopoly)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -9654,7 +9654,7 @@ Read the operative paragraphs on imports, exports and licensing. A 1962 proclama
 
 Všimněte si ustanovení o dovozu, vývozu a licencích. Samotná proklamace z roku 1962 nemůže popsat podobu sankcí o několik desetiletí později.
 
-[Who pays for a tariff on imports?](http://localhost:3000/#note/tariffs) · [Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison)
+[Who pays for a tariff on imports?](http://localhost:3000/#note/tariffs) · [Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -9682,7 +9682,7 @@ Asked for a count of handloom weavers, the minister supplied a census figure for
 
 Na dotaz po počtu ručních tkalců odpověděl ministr údajem o domácnostech podle kasty. Při odhadu ztráty pracovních míst na tomto rozdílu záleží.
 
-[What if free trade ruins a whole town?](http://localhost:3000/#note/trade-shock) · [Who pays for a tariff on imports?](http://localhost:3000/#note/tariffs) · [Can an infant industry learn behind a tariff?](http://localhost:3000/#note/infant-industries) · [Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison)
+[What if free trade ruins a whole town?](http://localhost:3000/#note/trade-shock) · [Who pays for a tariff on imports?](http://localhost:3000/#note/tariffs) · [Can an infant industry learn behind a tariff?](http://localhost:3000/#note/infant-industries) · [Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -9710,7 +9710,7 @@ Tito’s address connects factory democracy with the practical knowledge workers
 
 Tito spojuje demokracii v továrně s praktickými znalostmi, které lze získat řízením výroby. Porovnejte pravomoci slibované v projevu s pravidly jmenování vedení přijatými téhož dne. Z projevu poznáme očekávání, skutečné výsledky je třeba měřit zvlášť.
 
-[What bargaining power would workers have?](http://localhost:3000/#note/workers) · [Why can’t workers plan production together?](http://localhost:3000/#note/participation) · [Why can’t public firms use market prices?](http://localhost:3000/#note/market-socialism)
+[What bargaining power would workers have?](http://localhost:3000/#note/workers) · [Why can’t workers plan production together?](http://localhost:3000/#note/participation) · [Can publicly owned firms use market prices?](http://localhost:3000/#note/market-socialism)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -9724,7 +9724,7 @@ Compare the examples of village projects in the discussion of self-reliance with
 
 Příklady vesnických projektů v části o soběstačnosti porovnejte s pravidly pro držení akcií vedoucími činiteli. Jde o program s vlastním hodnocením předchozích úspěchů.
 
-[Why can’t we own things together?](http://localhost:3000/#note/commons) · [Could the rich just pay to hurt people?](http://localhost:3000/#note/restitution)
+[Can people own resources together?](http://localhost:3000/#note/commons) · [Could the rich just pay to hurt people?](http://localhost:3000/#note/restitution)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -9738,7 +9738,7 @@ Havlíček distinguishes having public officials from giving a ministry control 
 
 Havlíček rozlišuje mezi úřednictvem a vládou, při níž ministerstvo rozhoduje o každé místní záležitosti. Srovnejte jeho obhajobu samosprávy s Misesovým výkladem správních pravidel. Úředníky sám Havlíček považuje za potřebné.
 
-[Couldn’t we put all that knowledge online?](http://localhost:3000/#note/knowledge) · [Can a bureaucracy police itself?](http://localhost:3000/#note/public-audits) · [Why can’t workers plan production together?](http://localhost:3000/#note/participation)
+[Could a shared database solve the knowledge problem?](http://localhost:3000/#note/knowledge) · [Can public agencies detect misuse of public money?](http://localhost:3000/#note/public-audits) · [Why can’t workers plan production together?](http://localhost:3000/#note/participation)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -9838,7 +9838,7 @@ Marx describes the loss of export markets and the arrival of British yarn and cl
 
 Marx popisuje ztrátu vývozních trhů a příchod britské příze a látek. Otevírá otázku načasování těchto změn, na kterou dějiny jediného města nestačí.
 
-[What if free trade ruins a whole town?](http://localhost:3000/#note/trade-shock) · [Who pays for a tariff on imports?](http://localhost:3000/#note/tariffs) · [Can an infant industry learn behind a tariff?](http://localhost:3000/#note/infant-industries) · [Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison)
+[What if free trade ruins a whole town?](http://localhost:3000/#note/trade-shock) · [Who pays for a tariff on imports?](http://localhost:3000/#note/tariffs) · [Can an infant industry learn behind a tariff?](http://localhost:3000/#note/infant-industries) · [Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -9852,7 +9852,7 @@ The introduction and declassified files place planning alongside the 1954 overth
 
 Úvod a odtajněné spisy zasazují plány do dějin převratu roku 1954. Odlišujte návrhy od provedených rozkazů.
 
-[Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison) · [What stops a monopoly from raising prices forever?](http://localhost:3000/#note/monopoly)
+[Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison) · [What stops a monopoly from raising prices forever?](http://localhost:3000/#note/monopoly)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -9866,7 +9866,7 @@ A US official recommends using economic hardship to erode support for Castro. Th
 
 Americký úředník doporučuje oslabit podporu Castra hospodářským strádáním. Dopis dokládá návrh, jeho přijetí a rozsah pozdějších škod musíme zjistit zvlášť.
 
-[Who pays for a tariff on imports?](http://localhost:3000/#note/tariffs) · [Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison)
+[Who pays for a tariff on imports?](http://localhost:3000/#note/tariffs) · [Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -9908,7 +9908,7 @@ Mao attacks a provincial official associated with closing communal dining halls.
 
 Mao napadá provinčního funkcionáře v souvislosti s rušením společných jídelen. Text ukazuje politická rizika nesouhlasu. Kolik hlášení se zatajilo, z něj nevyčteme.
 
-[Couldn’t we put all that knowledge online?](http://localhost:3000/#note/knowledge) · [Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison)
+[Could a shared database solve the knowledge problem?](http://localhost:3000/#note/knowledge) · [Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -9922,7 +9922,7 @@ Mao commends both free debate and integrated commune leadership. Compare these r
 
 Mao chválí svobodnou diskusi i jednotné vedení komuny. Porovnejte jeho slova s reakcí na místní odpor o rok později.
 
-[Couldn’t we put all that knowledge online?](http://localhost:3000/#note/knowledge) · [Can we plan without market prices?](http://localhost:3000/#note/calculation)
+[Could a shared database solve the knowledge problem?](http://localhost:3000/#note/knowledge) · [Can we plan without market prices?](http://localhost:3000/#note/calculation)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -9950,7 +9950,7 @@ The ministry describes how its 2024–2025 rental programs finance purchases, re
 
 Ministerstvo popisuje, jak se v programech z let 2024 a 2025 financuje nákup, rekonstrukce a výstavba nájemních bytů. Porovnejte počet domácností, kterým kleslo nájemné, s přírůstkem obyvatelných bytů. Ze samotného cíle programu ani jeden výsledek nezjistíme.
 
-[Is housing getting less affordable in Czechia?](http://localhost:3000/#note/czech-housing) · [Why can’t we count materials and hours?](http://localhost:3000/#note/opportunity-cost) · [Can a bureaucracy police itself?](http://localhost:3000/#note/public-audits)
+[Is housing getting less affordable in Czechia?](http://localhost:3000/#note/czech-housing) · [Why do we need more than a list of materials and hours?](http://localhost:3000/#note/opportunity-cost) · [Can public agencies detect misuse of public money?](http://localhost:3000/#note/public-audits)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -9964,7 +9964,7 @@ The ministry explains who can ask for advice on a lease and who may qualify for 
 
 Ministerstvo vysvětluje, kdo se může poradit o nájemní smlouvě a kdo může získat další podporu bydlení. Zápis potřeby pomoci do evidence nezaručuje okamžité přidělení bytu. Kolik domácností má jisté bydlení i rok po první návštěvě poradny?
 
-[Is housing getting less affordable in Czechia?](http://localhost:3000/#note/czech-housing) · [Does paying benefits keep people poor?](http://localhost:3000/#note/poverty) · [Does competition reward cutting corners?](http://localhost:3000/#note/service-quality)
+[Is housing getting less affordable in Czechia?](http://localhost:3000/#note/czech-housing) · [Does paying benefits keep people poor?](http://localhost:3000/#note/poverty) · [When does competition reward cutting corners?](http://localhost:3000/#note/service-quality)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -9992,7 +9992,7 @@ Sections 1 and 4 explain who could legislate while Czechoslovakia awaited a cons
 
 Paragrafy 1 a 4 určují, kdo směl přijímat zákony, než Československo získá definitivní ústavu a zvolenou sněmovnu. I když pravomoc končí určitou událostí, zbývá otázka, kdo zajistí, aby k ní skutečně došlo.
 
-[How could a state disappear without a power vacuum?](http://localhost:3000/#note/transition) · [Didn’t we consent when we voted?](http://localhost:3000/#note/consent)
+[How could a state relinquish power without leaving a vacuum?](http://localhost:3000/#note/transition) · [Didn’t we consent when we voted?](http://localhost:3000/#note/consent)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -10020,7 +10020,7 @@ Read the notes of Richard Helms on the meeting with Nixon on page 254. Check the
 
 Na straně 254 čtěte poznámky Richarda Helmse ze schůzky s Nixonem. Porovnejte datum s nástupem Allendeho do úřadu.
 
-[Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison) · [What stops a monopoly from raising prices forever?](http://localhost:3000/#note/monopoly)
+[Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison) · [What stops a monopoly from raising prices forever?](http://localhost:3000/#note/monopoly)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -10094,7 +10094,7 @@ Read the Congo government’s property defense alongside the consul’s descript
 
 Porovnejte obhajobu konžské vlády založenou na vlastnictví s konzulovým popisem zatýkání a odměn v naturáliích. Casement rozlišuje, co sám viděl a jak mu to vysvětlovali zástupci firem.
 
-[What stops a security firm from becoming a warlord?](http://localhost:3000/#note/warlords) · [Would competing protection agencies recreate the state?](http://localhost:3000/#note/protection-cartel) · [Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison) · [What stops a monopoly from raising prices forever?](http://localhost:3000/#note/monopoly)
+[What stops a security firm from becoming a warlord?](http://localhost:3000/#note/warlords) · [Would competing protection agencies recreate the state?](http://localhost:3000/#note/protection-cartel) · [Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison) · [What stops a monopoly from raising prices forever?](http://localhost:3000/#note/monopoly)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -10136,7 +10136,7 @@ Articles 5 and 6 lay out commitments on commercial privilege and the treatment o
 
 Články 5 a 6 stanoví závazky ohledně obchodních výsad a zacházení s obyvateli. Při četbě zvažte, jaké možnosti měli obyvatelé napadnout vlastnické nároky státu na půdu.
 
-[What stops a security firm from becoming a warlord?](http://localhost:3000/#note/warlords) · [Would competing protection agencies recreate the state?](http://localhost:3000/#note/protection-cartel) · [Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison) · [What stops a monopoly from raising prices forever?](http://localhost:3000/#note/monopoly)
+[What stops a security firm from becoming a warlord?](http://localhost:3000/#note/warlords) · [Would competing protection agencies recreate the state?](http://localhost:3000/#note/protection-cartel) · [Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison) · [What stops a monopoly from raising prices forever?](http://localhost:3000/#note/monopoly)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -10206,7 +10206,7 @@ Pages XXV–XXVI cover Decree 900, the tax basis of compensation and the land at
 
 Strany XXV–XXVI popisují dekret č. 900, daňový základ pro náhradu a dotčenou půdu společnosti United Fruit.
 
-[Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison) · [What stops a monopoly from raising prices forever?](http://localhost:3000/#note/monopoly)
+[Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison) · [What stops a monopoly from raising prices forever?](http://localhost:3000/#note/monopoly)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -10306,7 +10306,7 @@ This edition includes later amendments. Compare articles 3, 5–7, 9–11, 126 a
 
 Toto vydání obsahuje pozdější změny. Porovnejte články 3, 5–7, 9–11, 126 a 142 o formách vlastnictví, hospodářském plánu, straně a odvolání poslanců.
 
-[Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison) · [What bargaining power would workers have?](http://localhost:3000/#note/workers)
+[Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison) · [What bargaining power would workers have?](http://localhost:3000/#note/workers)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -10320,7 +10320,7 @@ Lenin compares official deliveries with those of private traders and describes h
 
 Lenin porovnává státní dodávky se soukromým obchodem a vysvětluje, podle čeho měří pokrok ke komunismu. Tabulka pro vybrané gubernie ukazuje i rozsah zásobování mimo státní systém. Nepokrývá celé území.
 
-[Can we plan without market prices?](http://localhost:3000/#note/calculation) · [How could a state disappear without a power vacuum?](http://localhost:3000/#note/transition)
+[Can we plan without market prices?](http://localhost:3000/#note/calculation) · [How could a state relinquish power without leaving a vacuum?](http://localhost:3000/#note/transition)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -10334,7 +10334,7 @@ Lenin distinguishes a mistaken expectation of rapid economic transformation from
 
 Lenin odlišuje chybnou představu o rychlé hospodářské proměně od socialistického cíle, kterého se dál držel. Než přisoudíte všem válečným rozhodnutím jediný motiv, porovnejte říjnový výklad s článkem z roku 1919.
 
-[How could a state disappear without a power vacuum?](http://localhost:3000/#note/transition) · [Can we plan without market prices?](http://localhost:3000/#note/calculation)
+[How could a state relinquish power without leaving a vacuum?](http://localhost:3000/#note/transition) · [Can we plan without market prices?](http://localhost:3000/#note/calculation)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -10348,7 +10348,7 @@ Read Lenin’s account of what peasants surrendered alongside his defense of tra
 
 Porovnejte Leninův výklad toho, co rolníci odevzdávali, s obhajobou obchodu po zaplacení nové dávky. Jde o politické zdůvodnění změny. Ke zjištění, kolik obilí pravidla rodinám skutečně ponechala, by byly třeba vesnické záznamy.
 
-[How could a state disappear without a power vacuum?](http://localhost:3000/#note/transition) · [Why call taxes theft when society makes earnings possible?](http://localhost:3000/#note/taxation)
+[How could a state relinquish power without leaving a vacuum?](http://localhost:3000/#note/transition) · [Why call taxes theft when society makes earnings possible?](http://localhost:3000/#note/taxation)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -10362,7 +10362,7 @@ Chubar’s June report describes grain taken back from collective farmers after 
 
 Čubarova červnová zpráva popisuje, jak kolchozníci museli vracet obilí už vyplacené za práci. Dopis dokládá varování adresované vedení. Navštívené okresy nelze považovat za vzorek všech oblastí.
 
-[Can I freely accept a job if refusal means hunger?](http://localhost:3000/#note/work-or-starve) · [Couldn’t we put all that knowledge online?](http://localhost:3000/#note/knowledge)
+[Can I freely accept a job if refusal means hunger?](http://localhost:3000/#note/work-or-starve) · [Could a shared database solve the knowledge problem?](http://localhost:3000/#note/knowledge)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -10376,7 +10376,7 @@ In Item 1, look at how Walmart U.S. supplies its stores. Its own trucks carry mo
 
 V prvním oddíle si všimněte, jak Walmart zásobuje své americké prodejny. Většinu suchých potravin vozí vlastními nákladními auty, většinu rychle se kazících potravin svěřuje externím dopravcům. Zpráva ukazuje, jak podnik kombinuje vnitřní plánování s nákupem služeb na trhu, důvody právě takového rozdělení však nevysvětluje.
 
-[If Walmart can plan, why can’t society?](http://localhost:3000/#note/walmart) · [Can we plan without market prices?](http://localhost:3000/#note/calculation) · [Couldn’t we put all that knowledge online?](http://localhost:3000/#note/knowledge)
+[If Walmart can plan, why can’t society?](http://localhost:3000/#note/walmart) · [Can we plan without market prices?](http://localhost:3000/#note/calculation) · [Could a shared database solve the knowledge problem?](http://localhost:3000/#note/knowledge)
 
 [Back to questions · Zpět k otázkám](#questions)
 
@@ -10404,6 +10404,6 @@ The June 2025 revision explains the new international poverty line and the chang
 
 Aktualizace z června 2025 vysvětluje novou mezinárodní hranici chudoby a změnu cenové základny. Počet chudých se může po doplnění nových údajů změnit i při nezměněných poměrech domácností.
 
-[Does paying benefits keep people poor?](http://localhost:3000/#note/poverty) · [Can we add up gains and losses?](http://localhost:3000/#note/welfare-comparisons) · [Has stateless law ever worked?](http://localhost:3000/#note/historical-comparison)
+[Does paying benefits keep people poor?](http://localhost:3000/#note/poverty) · [Can we add up gains and losses across people?](http://localhost:3000/#note/welfare-comparisons) · [Has law ever worked without a state?](http://localhost:3000/#note/historical-comparison)
 
 [Back to questions · Zpět k otázkám](#questions)

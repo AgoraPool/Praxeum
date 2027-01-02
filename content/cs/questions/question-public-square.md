@@ -2,8 +2,8 @@
 title: Kdo smí rozdávat letáky na soukromém náměstí?
 prompt: Když naši hlavní ulici nahradilo obchodní centrum, kde mohu sbírat podpisy?
 next:
-  immigration: Může majitel jediné trasy také udržet mého hosta venku?
-  free-speech: Musím vytisknout zprávu, které se stavím?
+  immigration: "Smí vlastník jediné přístupové cesty odepřít průchod i hostům, které pozvu?"
+  free-speech: "Musím otisknout sdělení, s nímž nesouhlasím?"
 ---
 
 Sousedé, kteří financují náměstí, mohou přímo do smlouvy o převodu pozemku zakotvit právo pokojně sbírat podpisy pod petice a pověřit správce jeho ochranou. Toto ujednání by mohlo zavazovat i další kupce, i kdyby lidé pořádající petici neměli žádné peníze.

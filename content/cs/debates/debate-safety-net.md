@@ -1,6 +1,6 @@
 ---
 title: Může dárce umlčet stávkujícího?
-section: Když dárci patří i továrna
+section: Když na pomoc přispívají zaměstnavatelé
 ---
 
 Jídlem si může dárce koupit vliv na hladovějící rodinu. Na vymahatelném nároku na pomoc záleží nejvíc, když se žadatel právě přidal ke stávce proti největšímu dárci.

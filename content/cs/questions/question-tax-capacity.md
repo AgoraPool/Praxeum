@@ -1,8 +1,8 @@
 ---
 title: Může město po snížení daně vybrat víc?
 next:
-  taxation: I když město dokáže nasbírat víc, co mu dává právo?
-  public-audits: Jak zjistím, že sběratel předal mou platbu?
+  taxation: "I když město dokáže vybrat víc na daních, co mu dává právo je vybírat?"
+  public-audits: "Jak zjistím, zda výběrčí daní skutečně odvedl mou platbu do veřejného rozpočtu?"
 ---
 
 Ano, pokud začne platit dost lidí. Když pevná částka klesne z 30 dolarů na 20, výnos vzroste jen tehdy, když počet plátců stoupne o více než polovinu. Předpokládáme přitom úhradu celé částky a nezměněné náklady na výběr daně.

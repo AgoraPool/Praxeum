@@ -1,21 +1,21 @@
 ---
 title: Znamená méně násilí při sporech o půdu spravedlivější dohody?
 next:
-  ownership: Co když nikdo nemůže ukázat platný původní název?
-  nonmembers: Jak bych si mohl dovolit nezávislé slyšení?
-  arbitration-blacklist: Mohl bych přijít o zákazníky jen proto, že jsem zpochybnil ocenění?
+  ownership: "Co když nikdo nedokáže doložit původní vlastnické právo?"
+  nonmembers: "Kdo mi pomůže uhradit náklady nezávislého řízení?"
+  arbitration-blacklist: "Mohu přijít o zákazníky už tím, že napadnu rozhodčí nález?"
 ---
 
-Mediátor může sousedům pomoci dohodnout se na hranici pozemků bez střetu. Pokojně však může skončit i spor, v němž se zemědělec ze strachu z odvety vzdá pruhu půdy. Vedle četnosti násilí proto sledujme i to, jak jistá jsou práva obou stran.
+Omezení násilí má hodnotu, i když původní nárok zůstává sporný. Slabší strana se ale může vzdát půdy také ze strachu z odvety. Samotný podíl sporů ukončených dohodou tyto možnosti nerozliší.
 
 ## Námitka
 
-Příbuzní vesnického staršího obdělávají sporné pole. Podepsal jsem osadu, protože ovládají jedinou cestu na mou farmu. Proč by měl podpis urovnávat to, co vlastním?
+Vyjednaná dohoda může zachovat dlouhodobé vztahy, zohlednit místní svědectví o užívání půdy a ušetřit náklady řízení. Formální soud může dát přednost listinám před stejně věrohodnými nároky lidí bez písemných dokladů.
 
 ## Odpověď
 
-Zaznamenejte spornou hranici ještě před zahájením rozhovorů. Nabídněte každé straně důvěrné poradenství, zachovejte [[road-access|stávající přístupová práva]] zatímco případ je projednáván a ať se kterákoli ze stran domáhá nezávislého přezkumu. Navázat na lidi, kteří stáhli nároky, stejně jako s těmi, kteří podepsali.
+Studie mediace v Libérii sledovala zvlášť nevyřešené spory, výhrůžky, násilí a jistotu práv k půdě. Krátkodobé zlepšení v řešení sporů podle výpovědí obyvatel po třech letech nepřetrvalo. Také průkaznost poklesu výhrůžek nebo násilí závisí na tom, jak výzkumníci zohlední souběžné testování více ukazatelů. Při hodnocení dohody je třeba vyslechnout obě strany a zjistit, kdo poté [[ownership|sporná práva]] skutečně vykonával.
 
 ## Meze argumentu
 
-Liberijský tréninkový experiment zjistil menší násilí mezi respondenty, kteří hlásí spory o půdu. Důkazy, že politické konexe utvářely, jejichž práva se cítila bezpečnější, byly předběžnější. Experiment tyto specifické pojistky netestoval.
+Výpovědi může ovlivnit strach i změna očekávání. Nezávislé následné šetření by mělo zahrnout také lidi, kteří mediaci odmítli nebo se odstěhovali.

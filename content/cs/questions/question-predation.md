@@ -2,8 +2,8 @@
 title: Může se vyplatit prodávat pod náklady?
 prompt: Nemůže velká firma jednoduše prodávat pod náklady, dokud všichni ostatní nezkrachují?
 next:
-  cartels: Co když firmy souhlasí s tím, že udrží ceny vysoko?
-  monopoly: Co když existuje jen jedna možná cesta?
+  cartels: "Co když se firmy dohodnou, že udrží vysoké ceny?"
+  monopoly: "Co když je pro spojení dvou míst použitelná jen jediná trasa?"
 ---
 
 Firma s dostatkem peněz může financovat cenovou válku. Po odchodu konkurenta ale ještě musí najít způsob, jak získat obětované peníze zpět. Rychlý [[monopoly|návrat konkurence na trh]] jí může plán překazit.

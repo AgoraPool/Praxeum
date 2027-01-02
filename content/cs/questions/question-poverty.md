@@ -2,8 +2,8 @@
 title: Udržují sociální dávky lidi v chudobě?
 prompt: Pokud sociální dávky lidi opravdu drží v pasti, proč jim peněžitá pomoc někdy usnadní hledání práce?
 next:
-  social-security: Co když mi benefit umožní odejít?
-  unemployment-insurance: Měla by podpora příjmu skončit, jakmile najdu práci?
+  social-security: "Co když mi dávka umožní odejít do důchodu?"
+  unemployment-insurance: "Má podpora v nezaměstnanosti skončit hned po nástupu do nové práce?"
 ---
 
 Za směnu si rodič vydělá 100 dolarů, ale pokud zaplatí 30 dolarů za hlídání dítěte a přijde o 80 dolarů na dávkách, bude na tom o 10 dolarů hůř. Rothbardova obava z oslabení motivace k práci je zvlášť namístě tam, kde se dávky krátí skokově.

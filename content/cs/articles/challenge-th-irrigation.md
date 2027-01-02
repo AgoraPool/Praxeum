@@ -1,34 +1,40 @@
 ---
-title: "Zbude díky úspornějšímu zavlažování více vody pro ostatní?"
+title: Zbude díky úspornějšímu zavlažování více vody pro ostatní?
 topic: Economics
 level: Intermediate
 kind: Argument
-summary: "Spotřeba na hektar klesne o čtvrtinu. Ze studny se přesto čerpá více vody než dřív."
-tags: ["Rebound effect", "Irrigation", "Scarcity", "Water", "Common resources"]
-notes: [resource-depletion, commons, water]
-challenges:
-  question-resource-depletion: "Jak bude voda ve studni ubývat, rostoucí cena donutí lidi šetřit."
-  question-commons: "Zemědělci se mohou dohodnout na omezení odběrů i bez prodeje zdroje."
-  question-water: "Po zdražení možná omezí odběr dřív domácnosti než farmy."
-related: [scarcity-rents, growth-and-scarcity]
+summary: Množství vody přivedené na pole a množství vody, o které přijde celé povodí, jsou dvě různé veličiny.
+tags:
+  - Rebound effect
+  - Irrigation
+  - Scarcity
+  - Water
+  - Common resources
+related:
+  - scarcity-rents
+  - growth-and-scarcity
 sources:
-  - author: "Lisa Pfeiffer and C.-Y. Cynthia Lin"
-    title: "Does efficient irrigation technology lead to reduced groundwater extraction? Empirical evidence"
-    year: "2014"
-    url: https://ideas.repec.org/a/eee/jeeman/v67y2014i2p189-208.html
-    note: "Journal of Environmental Economics and Management 67(2), s. 189–208. Abstrakt uvádí směr účinku v západním Kansasu a roli změn v pěstovaných plodinách. Čísla v příkladu jsou smyšlená."
+  - author: Frank A. Ward and Manuel Pulido-Velazquez
+    title: Water conservation in irrigation can increase water use
+    year: "2008"
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC2584147/
+    note: PNAS 105. Model dolního toku Rio Grande, tabulky 1–3, zejména první a poslední řádek tabulky 2.
+notes:
+  - resource-depletion
+  - commons
+  - water
+challenges:
+  question-commons: Mohli by uživatelé spravovat odběry společně?
+  question-resource-depletion: Pomohly by rostoucí ceny uchránit docházející zdroj?
+  question-water: Při ceně, která omezí zavlažování, si už někteří lidé nemusí dovolit pitnou vodu.
 ---
 
-Statek za týden vyčerpá 40 metrů krychlových vody na hektar. Na deset hektarů potřebuje 400 kubíků. Nové postřikovače sníží potřebu na 30 kubíků na hektar. Pokud statek zavlažuje stejná pole se stejnými plodinami, může v podzemí zůstat dalších 100 kubíků vody. Jedno skutečné omezení se zmírnilo.
+Technický pokrok může konkrétní nedostatek odstranit. Záleží na reakci uživatelů i na tom, kam by uspořený zdroj jinak směřoval. Část vody se po zavlažování vrací do řek nebo doplňuje zásoby podzemních vod. Pokud se tento přítok zmenší, část úspory naměřené na farmě se tím vyrovná.
 
-## Proč by se čerpalo víc?
+## Jak na levnější zavlažování reagují zemědělci
 
-Zavlažovat se teď vyplatí i na dalších čtyřech hektarech. Při třiceti kubících na hektar spotřebuje čtrnáct hektarů celkem 420 kubíků. Statek může vydělat, i když sousedovi klesne hladina ve studni. V západním Kansasu podle studie Pfeifferové a Linové vedl přechod na účinnější zavlažování v průměru k větším odběrům, zčásti kvůli změnám v pěstovaných plodinách. [1]
+Díky kapkové závlaze se může vyplatit zavlažovat větší plochu či pěstovat plodiny náročnější na vodu. Ward a Pulido-Velazquez modelovali reakci zemědělců v jedné závlahové oblasti Nového Mexika na dotace na zařízení. Při přechodu od nulové dotace k plné úhradě investice klesl roční objem závlahy z 364 tisíc na 324 tisíc akrových stop. Objem vody, která se odpařila z půdy a z rostlin, přitom vzrostl ze 167 tisíc na 204 tisíc akrových stop. [1]
 
-## Dokázali by se vlastníci dohodnout?
+## Kdy by úspora skutečně vznikla
 
-Při kontrolovaném limitu 400 kubíků by statek mohl zavlažovat čtrnáct hektarů jen po získání dalších práv k odběru nebo po další úspoře. Obchodování s právy může dát cenu i poslednímu kubíku. Někdo však musí nejprve určit celkový limit, rozdělit práva, odhalovat porušení a zohlednit vodu, která se vrací do podzemí.
-
-## Co měřit?
-
-Porovnejme celkové odběry, návrat vody do podzemí, doplňování zásob a hladiny ve studních v suchých i deštivých letech. Pokles spotřeby na hektar dokládá technické zlepšení. Chceme-li doložit dlouhodobý přínos pro sousedy, musíme zjistit, kolik vody jim zbývá.
+Výpočet zachycuje rozhodování při zadaných cenách plodin, výnosech a pravidlech odběru. Ukazuje, jak se může účinek obrátit. Jak často k tomu dochází, z něj nezjistíme. Tam, kde dříve voda odtékala bez možnosti dalšího využití, mohou být úspory značné. Omezit spotřebu uspořené vody při rozšiřování závlahy by šlo i závazným stropem na čistý úbytek vody v povodí. To ovšem vyžaduje spolehlivě měřit odběry i objem vody, kterou lze po návratu z polí znovu využít. [1]

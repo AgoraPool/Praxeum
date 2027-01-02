@@ -1,35 +1,33 @@
 ---
-title: "What if the patrols agree never to compete?"
+title: "Could rival security firms divide up a territory?"
 topic: Law
 level: Intermediate
 kind: Critique
-summary: "Villagers can change suppliers only if someone dares to take the contract."
+summary: "The alliances that help security providers resolve conflicts can also help them exclude competitors."
 tags: ["Cartels", "Entry", "Armed force", "Enforcement"]
-notes: [cartels, protection-cartel, warlords]
+notes: ["cartels", "protection-cartel", "warlords"]
 challenges:
-  challenge-pr-scale: "Small independent patrols may be too weak to protect anyone."
-  question-cartels: "One firm could earn more by secretly breaking the agreement."
-  question-protection-cartel: "A common appeals system could turn into a licensing monopoly."
-  question-warlords: "The strongest firm may simply seize the bridge and charge tribute."
-related: [warlords, market-power, courts]
+  question-cartels: "A member could earn more by undercutting its rivals."
+  question-protection-cartel: "A common enforcement network already amounts to a state."
+  question-warlords: "A single provider could dominate rivals by force even without a cartel."
+  challenge-pr-emergency: "A temporary alliance could keep command after an emergency ends."
+related: ["warlords", "market-power", "courts"]
 sources:
-  - author: "Margaret C. Levenstein and Valerie Y. Suslow"
-    title: "What Determines Cartel Success?"
-    year: "2006"
-    url: https://www.aeaweb.org/articles?id=10.1257/002205106776162681
-    note: "Journal of Economic Literature 44(1), pp. 43–95. Abstract on survival, entry and adjustment to changing economic conditions."
+  - author: "Christopher Blattman, Gustavo Duncan, Benjamin Lessing and Santiago Tobón"
+    title: "Gang Rule: Understanding and Countering Criminal Governance"
+    year: "2025"
+    url: "https://osf.io/5nyqs/download"
+    note: "Review of Economic Studies 92 (2025), pp. 1497–1531. Author manuscript of 30 July 2024, pp. 10–12 and §6.1, Table 3."
 ---
 
-Three patrols promise to respect each other’s territory. Each can collect higher fees than it could under open bidding. A secret discount could attract a large new client. But how do you secretly send a uniformed guard across a bridge?
+Providers have a reason to recognize one another’s judgments because armed confrontations are expensive. An agreement can lower the cost of resolving disputes while leaving customers free to switch. A different outcome becomes possible when members can collectively deny rivals access to evidence, arbitration or safe entry into a district.
 
-## The case against a quick collapse
+## Why a lower price may fail
 
-Levenstein and Suslow found that some cartels broke up within a year while others survived decades. New entry and changing conditions were major challenges. The studies they surveyed concerned observed cartels. We cannot read the lifespan of an armed cartel off that distribution. [1]
+Ordinary cartels face pressure from members who can gain customers by secretly charging less. Territorial policing makes defection unusually visible. An entrant needs enough clients to cover operations, while residents may be reluctant to switch until they know the entrant can protect them against retaliation. The incumbent may retain control even if most residents would prefer a change.
 
-## Make entry worth defending
+## How much does criminal governance tell us?
 
-An insurer covering many villages could pay an outside patrol to enter and spread the startup cost across customers. It might profit from lower claims and fees for years. If the incumbent can seize the entrant’s equipment or punish its customers, even a cheaper supplier may stay away.
+In Medellín, local gangs retained considerable autonomy while larger organizations helped settle conflicts and coordinate prices in illegal markets. Shared enforcement and separate profit interests coexisted. The case supplies a plausible mechanism for coordination among armed groups. Drug revenues and the absence of legal recourse for illicit transactions limit any comparison with licensed firms. [1]
 
-## A public alternative
-
-An outside court with a force capable of carrying out an order might open the bridge. That is a serious case for a higher authority. Its own officers could also sell exclusion to the incumbents. The decisive comparison is whether a challenger can actually obtain protection against the coalition under each arrangement.
+Insurers and independent courts could make exclusion costly by refusing to recognize coercive agreements. That safeguard is convincing only if they can act independently of the alliance and secure compliance with their rulings.

@@ -2,7 +2,7 @@
 title: Jak mi může pomoci byt, na který nemám?
 next:
   rent-control: Může regulace nájemného pomoci stávajícím nájemníkům a uškodit nově příchozím?
-  private-zoning: Mohla by soukromá čtvrť zakázat dostupné bydlení?
+  private-zoning: "Mohou soukromá pravidla výstavby zabránit vzniku levnějších bytů?"
   czech-housing: Je bydlení v Česku stále méně dostupné?
 ---
 

@@ -1,39 +1,55 @@
 ---
-title: "Does a duty to rescue license a threat?"
+title: When may we compel someone to help in an emergency?
 topic: Ethics
 level: Intermediate
 kind: Critique
-summary: "Change who caused the danger, who can end it and what it costs."
-tags: [Rescue, Duties, Coercion, Emergency]
-notes: [child-rescue, conscription, neglect]
-challenges:
-  question-child-rescue: "Anyone should be able to intervene if a guardian blocks aid."
-  question-neglect: "Taking responsibility can make a duty of care enforceable."
-  question-conscription: "A community facing destruction can demand risky service too."
-related: [guardianship, war-and-exit, moral-boundaries]
+summary: The urgency of a rescue and the grounds for punishing a refusal can differ.
+tags:
+  - Rescue
+  - Duties
+  - Coercion
+  - Emergency
+related:
+  - guardianship
+  - war-and-exit
+  - moral-boundaries
 sources:
-  - author: "John Stuart Mill"
-    title: "On Liberty"
+  - author: John Stuart Mill
+    title: On Liberty
     year: "1859"
     url: https://www.gutenberg.org/files/34901/34901-h/34901-h.htm
-    note: "Chapter I, pp. 19–21 of the linked edition. Mill discusses enforceable duties of rescue and the dangers of punishing omissions."
-  - author: "Leif Wenar"
-    title: "Rights"
-    year: "Spring 2025 edition"
+    note: Chapter I, pp. 19–21 of the linked edition. Mill discusses enforceable duties of rescue and the dangers of punishing omissions.
+  - author: Leif Wenar
+    title: Rights
+    year: Spring 2025 edition
     url: https://plato.stanford.edu/archives/spr2025/entries/rights/
-    note: "Stanford Encyclopedia of Philosophy, §2.1 distinguishes claims, liberties, powers and immunities. §§6.1–6.3 compare justifications for rights."
+    note: Stanford Encyclopedia of Philosophy, §2.1 distinguishes claims, liberties, powers and immunities. §§6.1–6.3 compare justifications for rights.
+  - author: George Klosko
+    title: Duties to Assist Others and Political Obligations
+    year: "2004"
+    url: https://uva.theopenscholar.com/files/george-klosko/files/documents/duties-to-others-and-political-obligations.pdf
+    note: Politics, Philosophy & Economics 3(2), pp. 143–159. See pp. 144 and 155 on costs and the limits of rescue as a general ground of obligation.
+notes:
+  - child-rescue
+  - conscription
+  - neglect
+challenges:
+  question-child-rescue: Anyone should be able to intervene when a guardian blocks aid.
+  question-neglect: Accepting responsibility can make care enforceable.
+  question-conscription: A community facing destruction can demand dangerous service.
+  challenge-ph-enforcement: Why recognize a duty if refusal carries no penalty?
 ---
 
-A child is trapped in a filling tank. Only Eva knows which switch stops the pump. She could point to it at no risk. She refuses. A neighbor threatens to restrain her until she answers. Assume the threat would work in time.
+The strongest case for compulsory assistance concerns imminent grave harm, a person who knows what to do and an intervention with a high chance of success at little risk. In those circumstances it is difficult to explain why an inconvenience should take priority over a life. Mill expressly allows that society may compel certain acts of assistance. [1]
 
-## The case for the neighbor
+## Who owes the duty?
 
-A child’s life is at stake. The demand is tiny and specific. People who value control over their own lives have an especially strong reason to want protection when they cannot act. Mill thought some obvious duties of rescue could justify compulsion, while warning that failures to act require particular caution. [1]
+A person who created the danger may already owe a duty to repair it. A caregiver may have accepted responsibility for someone who cannot look after themselves. The harder case involves a stranger whose only connection to the emergency is the opportunity to help. Someone who objects to compulsion on grounds of autonomy needs to explain why even a narrowly defined rescue requirement would unduly restrict personal choice. [2]
 
-## What exactly would the neighbor need to show?
+As Klosko observes, the low cost that makes an easy rescue compelling also limits its political reach. To justify sustained compulsory service or a demand to risk one’s life requires further grounds, such as a prior responsibility for the danger or a fair division of a common burden. [3]
 
-Even if the child has a claim against Eva, the neighbor needs authority to enforce it in this way. Suppose a second mechanic can turn the pump off immediately. The case for threatening Eva collapses even if her refusal is just as callous. Ask about imminence, necessity, the danger of error and the least harmful effective means. [2]
+## Intervention and punishment
 
-## Test the boundary in the other direction
+Access to emergency services, the danger of delay and the risk of making the situation worse affect which intervention is reasonable. Compelling an untrained person to provide treatment may be less useful than requiring a call for help.
 
-If Eva deliberately trapped the child, stopping her continuing attack has an independent justification. The hardest case is the innocent passerby who alone can help. A strict opponent of compelling aid must accept that a preventable death may go unaverted. A defender of threats must explain how a bystander can reliably know the cost and danger to the rescuer before acting. Neither answer licenses a standing order to work on the pump.
+Punishing a refusal later raises different questions. What could the person reasonably have known at the time? Could they have helped safely? A duty defined by the eventual outcome would judge people by facts they could not have used. A narrower duty based on what a bystander could recognize and safely do avoids part of this objection. [1]

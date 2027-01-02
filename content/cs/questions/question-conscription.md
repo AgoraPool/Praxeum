@@ -1,9 +1,9 @@
 ---
 title: Lze obranou svobody ospravedlnit povinnou vojenskou službu?
-prompt: Když mě chrání odvaha ostatních, proč by mě nemohli přinutit, abych je vystřídal?
+prompt: "Když mě už teď chrání ostatní, proč by nemohli vyžadovat, abych se na obraně také podílel?"
 next:
-  voluntary-slavery: Co když jsem podepsal smlouvu, která slibuje, že zůstanu?
-  civilian-immunity: Kdo jiný může být ohrožen, aby mě ochránil?
+  voluntary-slavery: "Co když jsem se smluvně zavázal zůstat ve službě?"
+  civilian-immunity: "Koho smím při vlastní obraně vystavit nebezpečí?"
 ---
 
 Podle Rothbarda mám při napadení právo se bránit, ale nezískávám tím právo poroučet sousedovi. I když se nás k obraně spojí víc, soused smí účast odmítnout.

@@ -1,28 +1,28 @@
 ---
-title: Mohou první vlastníci uzavřít celé pobřeží?
-prompt: S vaším plotem jsem nikdy nesouhlasil. Jak se z cesty k moři stala agrese?
+title: "Mohou první vlastníci uzavřít celé pobřeží?"
+prompt: "Co dává prvnímu uživateli pobřežního pozemku právo bránit ostatním v přístupu k moři?"
 next:
-  work-or-starve: Co když mi majitelé místo toho nabídnou práci?
-  commons: Co když moje vesnice už sdílela tohle přistání?
-  road-access: Mohu si nárokovat trasu přes stávající nemovitost?
-  immigration: Mohou soukromí vlastníci uzavřít hranici i pro pozvané hosty?
-  discrimination: Odstraní konkurence diskriminaci?
+  work-or-starve: "Mohu svobodně přijmout práci, když se jinak neuživím?"
+  commons: "Co když lidé přístup na pobřeží už dříve sdíleli?"
+  road-access: "Kdy může vzniknout právo průchodu přes cizí pozemek?"
+  immigration: "Smějí vlastníci bránit pozvaným hostům v překročení hranice?"
+  discrimination: "Dokáže konkurence odstranit diskriminaci?"
 ---
 
-Podle pravidla [[ownership|prvního užití]] může stavitel lodí investovat, aniž by musel žádat o svolení každého, kdo v budoucnu dorazí na pobřeží. Má dobrý důvod nepouštět lidi do blízkosti navijáku v provozu. Trvalé právo rozhodovat o každém průchodu však vyžaduje další zdůvodnění.
+Pro [[ownership|prvotní přivlastnění]] mluví potřeba stálých pravidel pro případy, kdy se různé způsoby využití zdroje vylučují. Kdo na pozemku něco buduje, potřebuje rozumnou vyhlídku, že dílo dokončí a bude ho moci užívat. Tím lze zdůvodnit ochranu před zásahy do jeho práce. Sporné je, zda tím získává také právo navždy zakázat veškerý průchod.
 
 ## Námitka
 
-Čtyři rodiny staví na jediných čtyřech plážích. Každý z nich si nyní nárokuje pravomoc zakázat mi rybolov, i když by přechod nikoho nepřekážel. Jak mi jejich práce dala tuto povinnost?
+Vedou-li všechny použitelné cesty ke zdroji přes soukromé pozemky, mohou jejich majitelé znemožnit přístup, aniž se spolu domluví. Kdo se živí rybolovem, může být nucen přijmout podmínky vlastníků, kteří sami nikdy nelovili. Teorie přivlastnění musí vysvětlit, proč užívání jednoho zdroje dává tak rozsáhlou kontrolu nad jiným.
 
 ## Odpověď
 
-Obránce může apelovat na pravidlo, které všechny zavazuje stejně. Ale pravidlo rezervující neškodný průchod při odlivu by také mohlo chránit každý dvůr. Obě pravidla zajišťují stavebníkovu práci. Pouze jeden uzavře celé pobřeží.
+Široké právo odepřít vstup má praktické výhody. Může omezit spory o škody, soukromí i odpovědnost za bezpečný přístup. Předvídatelné podmínky ale může zajistit i přesně vymezené právo průchodu. Kde se cesta užívala už dříve na základě zvyku, mohl být vlastnický nárok omezen od počátku. Kde žádná cesta neexistovala, musí zastánce povinného zpřístupnění vysvětlit, zda nárok zakládá nezbytnost průchodu nebo samotné podmínky spravedlivého přivlastnění.
 
 ## Meze argumentu
 
-Výjimka pro nutnost potřebuje také funkční hranici. Někdo musí posoudit nebezpečí přejezdu a pokrýt náklady na to, aby byl bezpečný.
+Právo průchodu může vlastníka citelně zatížit. Při jeho posuzování záleží na dostupnosti jiných tras, naléhavosti přístupu, riziku škod i na tom, kdo zajistí údržbu a uhradí případné náhrady.
 
 ## Jak tvrzení ověřit
 
-Udržujte dvory a jejich výstup identický. Povolte značenou cestu na jednu volnou hodinu. Které právo stavitele by to porušilo, kromě sporného práva na vyloučení?
+Porovnejme výlučné užívání s přesně vymezeným právem průchodu při stejné úrovni bezpečnosti a ochrany investic. Jaký další zájem vlastníka vyžaduje zákaz průchodu a ospravedlňuje jeho ochrana zamezení veškerého přístupu k moři?

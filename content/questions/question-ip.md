@@ -17,18 +17,19 @@ readings:
   - ip
   - public-goods
 proof: Institutions.contract_counterexample
+sourceNumbers: [1, 2, 3, 4, 5]
 ---
 
-Stephan Kinsella argues that owning a pump gives its owner control of that pump. Stopping a stranger from building a similar machine with her own steel requires a further justification.
+The legal rights grouped under intellectual property differ. In the United States copyright generally protects original expression, while a patent can prevent others from practising a claimed invention even if they arrived at it independently. A patent’s scope is defined by its claims.
 
 ## Objection
 
-A research collective might spend years developing an efficient pump. A large manufacturer can copy it cheaply, undercut the designers and capture the returns that would have paid for the next invention.
+When development is costly and imitation cheap, a competitor may enter after the research is complete and undercut the innovator. Society can lose inventions worth more than their development cost if investors cannot recover that cost.
 
 ## Reply
 
-The collective could ask farms to pledge advance orders conditional on a successful test. A manufacturer who signs a confidentiality agreement also undertakes a duty. The [[consent|promise]] binds that signer. The duty of an independent inventor needs a separate premise.
+Confidentiality agreements, advance orders and prizes can help finance some research. A duty arising from a [[consent|confidentiality agreement]] binds its parties. Extending an exclusive right to independent inventors needs a further justification, such as a net gain in innovation after accounting for licensing costs, delayed access and obstacles to later research.
 
 ## Limit
 
-Advance orders may fail for expensive, uncertain research. The logical gap between a contract and a universal duty leaves the empirical case for patent incentives open.
+The contract argument leaves open both the moral case for statutory exclusivity and the empirical question of how different industries would respond to a shorter term or narrower claims.

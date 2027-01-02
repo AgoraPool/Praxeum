@@ -22,16 +22,16 @@ simulator: road-funding
 proof: Roads.refund_if_short
 ---
 
-A neighborhood can make payment conditional on [[pivotal-pledge|enough people signing up]]. For a project that needs every pledge, holding out can mean losing a service you value more than your share of its cost.
+When a service benefits everyone nearby, a household may receive it without paying. A conditional pledge lets people agree to pay only if [[pivotal-pledge|enough contributions are promised]] to cover the cost. That arrangement protects contributors if fundraising fails and can change whether paying is worth their while.
 
 ## Objection
 
-Once a flood siren sounds, everyone hears it. Each household would prefer to keep its money and let the neighbors cover the bill.
+Once a flood warning sounds, neighbors who contributed nothing hear it too. Each household would prefer to let others pay if it could count on receiving the warning anyway. A useful service can go unfunded even when its total benefits exceed its cost.
 
 ## Reply
 
-Suppose a siren costs $40 and four households each value it at $16. They offer $10 apiece, payable only if all four sign. Once three have signed, the fourth can secure a $6 net benefit by joining. Refusal leaves everyone without an alarm.
+Consider a funding target of $40 and four households, each willing to pay up to $16 for the service. They can pledge $10 each, payable only if all four join. When three have pledged, the last household can obtain a benefit worth $16 by paying $10, leaving a net gain of $6. Refusing would save the $10 but cost it the entire benefit. This calculation assumes a credible commitment to cancel the project if funding falls short.
 
 ## Limit
 
-If enough others can pay without you, the [[free-rider|incentive to hold out]] returns. Funding [[defense|regional defense]] is harder.
+If others can cover the gap, the [[free-rider|incentive to benefit without paying]] returns. If people doubt that anyone else will sign, a refund alone may give them little reason to organize. Applying this arrangement to [[defense|regional defense]] also requires agreement on the level of protection, the cost and who should contribute.

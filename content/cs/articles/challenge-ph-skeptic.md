@@ -1,39 +1,46 @@
 ---
-title: "Proč by měl silnější něco zdůvodňovat?"
+title: Proč by se měl mocnější někomu zodpovídat?
 topic: Philosophy
 level: Intermediate
 kind: Critique
-summary: "Kdo si může čerpadlo prostě vzít, možná v žádném vysvětlování nevidí smysl."
-tags: [Moral skepticism, Power, Reciprocity, Reasons]
-notes: [argumentation, natural-law, self-ownership]
-challenges:
-  question-argumentation: "Svobodná výměna důvodů už předpokládá práva."
-  question-natural-law: "O pravidle lze rozhodnout podle toho, co lidem prospívá."
-  challenge-ph-sacrifice: "Pravidla bychom měli hodnotit výhradně podle následků."
-related: [argumentation, moral-boundaries]
+summary: Pochybnosti o pravdivosti morálních soudů se liší od pochybností o ochotě lidí se jimi řídit.
+tags:
+  - Moral skepticism
+  - Power
+  - Reciprocity
+  - Reasons
+related:
+  - argumentation
+  - moral-boundaries
 sources:
-  - author: "Rachel Cohon"
-    title: "Hume’s Moral Philosophy"
-    year: "Spring 2025 edition"
+  - author: Rachel Cohon
+    title: Hume’s Moral Philosophy
+    year: Spring 2025 edition
     url: https://plato.stanford.edu/archives/spr2025/entries/hume-moral/
-    note: "Stanford Encyclopedia of Philosophy, oddíl 5 porovnává výklady přechodu od toho, co je, k tomu, co má být, v Pojednání o lidské přirozenosti, III.i.1."
-  - author: "Leif Wenar"
-    title: "Rights"
-    year: "Spring 2025 edition"
+    note: Stanford Encyclopedia of Philosophy, oddíl 5 porovnává výklady přechodu od toho, co je, k tomu, co má být, v Pojednání o lidské přirozenosti, III.i.1.
+  - author: Leif Wenar
+    title: Rights
+    year: Spring 2025 edition
     url: https://plato.stanford.edu/archives/spr2025/entries/rights/
-    note: "Stanford Encyclopedia of Philosophy, oddíl 2.1 rozlišuje nároky, volnosti, pravomoci a imunity. Oddíly 6.1–6.3 porovnávají různá zdůvodnění práv."
+    note: Stanford Encyclopedia of Philosophy, oddíl 2.1 rozlišuje nároky, volnosti, pravomoci a imunity. Oddíly 6.1–6.3 porovnávají různá zdůvodnění práv.
+notes:
+  - argumentation
+  - natural-law
+  - self-ownership
+challenges:
+  question-argumentation: I skeptik musí při diskusi uznat určitá práva.
+  question-natural-law: V tom, co lidem prospívá, máme objektivní měřítko.
+  challenge-ph-sacrifice: Každé pravidlo máme hodnotit podle důsledků pro všechny dotčené.
 ---
 
-„Mám klíč, chci vodu a můžu Evu přimět k práci.“ Starosta možná o svých pohnutkách říká celou pravdu. Řeči o morálce může brát jako způsob, jak získat spojence. Na pravidle, které by přijal i jako slabší strana, mu vůbec nemusí záležet.
+Kdo může své rozhodnutí prosadit bez odporu, nemusí mít žádný prospěch z toho, že je vysvětlí. Pokud pro něj zájmy druhých nemají váhu, výzva k plnění morální povinnosti na něj patrně nezapůsobí. S touto mezí musí každá teorie morálního zdůvodnění počítat.
 
-## Usvědčíme ho z rozporu?
+## Může být morálka věcí postoje?
 
-Starosta prohlásí, že kdo má klíč, smí druhému poroučet. Eva mu klíč vezme. Pokud dál tvrdí, že ho musí poslouchat, protože klíč drží on, vychází z nepravdivého předpokladu. Pokud se naopak podřídí Evě, jeho pravidlo ve zkoušce důslednosti obstálo. Pořád je to děsivé pravidlo.
+Morální soud lze chápat jako vyjádření ochoty řídit se ve vztahu k druhým určitými zásadami. I pak se můžeme přít o to, zda jsou naše zásady slučitelné, co se skutečně stalo nebo která pravidla bychom mohli společně přijmout. Když se lidé neshodnou ani na základních zásadách, může spor přetrvat. Humova úvaha o přechodu od popisu skutečnosti k povinnostem má několik výkladů. Některé přisuzují zásadní úlohu citům. [1]
 
-## Co se změní, když žádá poslušnost?
+## V čem se nárok liší od pouhého požadavku?
 
-„Můžu tě potrestat“ dává Evě důvod k opatrnosti. „Dlužíš mi poslušnost“ znamená, že Eva má vůči starostovi povinnost, i když může bez následků odmítnout. Samotná hrozba vznik takové povinnosti nevysvětluje. I skeptik se může ptát, jaký další předpoklad by k druhému závěru vedl. [1, 2]
+Kdo se dovolává svého nároku, zpravidla žádá, aby druzí uznali odpovídající povinnost. Říká tím víc, než čeho podle svého odhadu dosáhne pohrůžkou. Nárok lze posoudit podle jeho vlastních zásad a ptát se, jak by dopadlo stejné jednání jeho odpůrců. [2]
 
-## Kde přesvědčování končí
-
-Na vzájemnost slyší někdo, kdo chce pravidla, k jejichž přijetí mají důvod i druzí. Důsledného zastánce nadvlády nelze argumentem přinutit, aby po takových pravidlech toužil. A také člověku, který odmítá objektivní morálku, může velmi záležet na vzájemné ochraně. I po vyřešení sporu o povahu morální pravdy by nás čekala volba mezi různými pravidly.
+Důsledný obhájce vlády silnějšího může přijmout i vlastní podřízení po porážce. K odmítnutí takového postoje potřebujeme věcný důvod přikládat váhu zájmům druhých. Pouhá kontrola logické bezrozpornosti ho neposkytne.

@@ -1,9 +1,9 @@
 ---
 title: Může regulace nájemného pomoci stávajícím nájemníkům a uškodit nově příchozím?
 next:
-  housing-supply: Jak mi může pomoci byt, na který nemám?
+  housing-supply: "Jak mi může pomoci výstavba bytů, které si nemohu dovolit?"
   czech-housing: Je bydlení v Česku stále méně dostupné?
-  private-zoning: Mohla by soukromá čtvrť zakázat dostupné bydlení?
+  private-zoning: "Mohou soukromá pravidla výstavby zabránit vzniku levnějších bytů?"
 ---
 
 Ano. Prodloužení nájmu může rodině ušetřit náročné stěhování. Rodina hledající první byt ale potřebuje, aby se nějaký byt uvolnil. I když všechny domy zůstanou stát, při větším počtu prodloužených nájmů může letos zbýt méně volných bytů.

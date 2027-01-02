@@ -2,8 +2,8 @@
 title: Může jediný vlastník zablokovat stavbu silnice, kterou potřebují tisíce lidí?
 next:
   road-access: Co když moje rodina využívá tuto cestu už léta?
-  ownership: Proč bych měl akceptovat původní pohledávku vlastníka?
-  refund-bonus: Pomohl by mi bonus přimět zdráhavé prodejce, aby souhlasili?
+  ownership: "Proč mám uznat nárok toho, kdo si pozemek přivlastnil jako první?"
+  refund-bonus: "Mohla by odměna za přijetí podmíněné nabídky přesvědčit váhající vlastníky k prodeji?"
 ---
 
 Ano, pokud mu pozemek právem patří a nikdo přes něj nemá [[road-access|právo cesty]]. Investor může riziko snížit tím, že si před výběrem trasy koupí opce na pozemky podél několika možných tras.

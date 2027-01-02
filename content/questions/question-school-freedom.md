@@ -22,20 +22,20 @@ sourceNumbers:
 group: Public institutions
 ---
 
-A family’s right to leave a school and a child’s right to learn or dissent can come apart.
+Parents often know their child’s needs well and can protect the child by leaving a school that fails to meet them. Yet the freedom to withdraw a child gives the parent control over a decision whose consequences the child will live with for years. The child has a separate interest in learning enough to make independent choices later.
 
 ## Objection
 
-A young child cannot assess the future cost of illiteracy or afford a different school. An interested guardian could suppress every alternative.
+Young children may be unable to assess what it will cost them to grow up without learning to read. A parent can prevent them from seeking other instruction or even speaking to someone who might recognize the problem. The ability to change schools offers little protection when only the parent can exercise it.
 
 ## Reply
 
-Self-directed schools show one way to give pupils real authority. A defensible [[neglect|guardianship]] rule must also specify basic capacities, confidential access to another adult and review when serious deprivation is alleged.
+In schools following the Sudbury model, pupils share in governing the school and have considerable control over their time. This gives pupils a voice once enrolled. Protecting children against [[neglect|educational neglect]] also requires a way to ask for help in confidence, an independent assessment of serious concerns and access to instruction when a parent refuses it.
 
 ## Limit
 
-A voluntary school attracts particular families. Its existence cannot establish outcomes for children who have no willing advocate.
+Families choosing a self-directed school may already be unusually willing to listen to their children. Outcomes for those pupils tell us little about children whose families prevent them from attending any school. A safeguard also needs limits so that disagreement over teaching methods alone cannot justify intervention.
 
 ## Test
 
-Can a pupil seek independent review? Follow literacy, later options and the pupils who leave the school, including those unable to pay.
+A useful comparison would follow children who leave a school as well as those who stay. Can they read, pursue further study and seek independent help without permission from the person whose decision they are challenging? The answers should include families unable to pay for alternatives.

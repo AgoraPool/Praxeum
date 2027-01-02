@@ -1,10 +1,10 @@
 ---
 title: Proč by investoři nepočítali s koncem levných úvěrů?
-prompt: Když i já vím, že sazby mohou zase růst, proč by na to zapomínali profesionální věřitelé?
+prompt: "Když i já vím, že úroky mohou znovu vzrůst, proč by to přehlíželi profesionální věřitelé?"
 next:
-  recession: I když stavitelé přicházejí o peníze, proč bych přišel o práci mimo výstavbu?
-  rationality: Mohl bych udělat rozumnou sázku a ještě prohrát?
-  externalities: Mohlo by půjčování uvalit náklady na lidi mimo dohodu?
+  recession: "Proč bych kvůli ztrátám stavebních firem měl přijít o práci i v jiném odvětví?"
+  rationality: "Mohu se rozhodnout rozumně a přesto prodělat?"
+  externalities: "Může úvěr způsobit náklady i lidem, kteří nejsou stranami smlouvy?"
   bank-runs: Může hromadný výběr vkladů položit i solventní banku?
   cantillon: Kdo získá výhodu tím, že se k novým penězům dostane jako první?
 ---

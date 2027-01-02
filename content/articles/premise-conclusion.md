@@ -1,52 +1,57 @@
 ---
-title: Could voluntary institutions replace the state?
+title: "Do these arguments justify replacing the state?"
 topic: Philosophy
 level: Beginner
 kind: Argument
-summary: A flooded shop tests the case for anarcho-capitalism. Who makes a powerful supplier pay?
+summary: "The case for choosing a service provider leaves open who may enforce a decision against someone who never agreed to it."
 tags: [Anarcho-capitalism, Minimal state, Institutional comparison, Robert Nozick, Murray Rothbard]
 notes: [ancap, nonmembers, transition]
 challenges:
-  challenge-final-right: "Choosing my own insurer leaves me at the mercy of someone else’s guards."
-  challenge-final-process: "A minimal state may stop rival courts from putting innocent people at risk."
-  challenge-final-reform: "Private alternatives may work only because a state stands behind them."
-  question-nonmembers: "The shopkeeper may have no money and no one to speak for her."
-  question-transition: "Even if the destination works, getting there could destroy it."
+  challenge-final-right: "The freedom to change providers gives me little protection against someone else’s police."
+  challenge-final-process: "A public authority can justifiably stop a court that puts innocent people at risk."
+  challenge-final-reform: "Private arbitration may depend on the very public courts it would replace."
+  challenge-final-access: "Someone who cannot pay for a lawyer may have no effective remedy."
+  challenge-final-trust: "People may prefer a local council only because the public courts are slow."
+  question-transition: "A change of system could leave people without protection in the meantime."
 related: [ancap, warlords, state-origins]
 sources:
-  - author: Murray N. Rothbard
+  - author: "Murray N. Rothbard"
     title: "For a New Liberty: The Libertarian Manifesto"
-    year: "1973"
-    url: https://mises.org/library/book/new-liberty-libertarian-manifesto
-    note: Chapters 2 and 12 connect the argument for individual rights to a proposal for competing police and courts.
-  - author: Robert Nozick
-    title: "Anarchy, State, and Utopia"
-    year: "1974"
-    url: https://www.hachettebookgroup.com/titles/robert-nozick/anarchy-state-and-utopia/9780465051007/
-    note: Chapters 2 and 5 develop a route from independent protection agencies to a minimal state. Publisher page for the later reissue.
-  - author: Elinor Ostrom
-    title: "Beyond Markets and States: Polycentric Governance of Complex Economic Systems"
-    year: "2010"
-    url: https://www.aeaweb.org/articles?id=10.1257/aer.100.3.641
-    note: American Economic Review 100(3), pp. 641–672. Research on overlapping authorities offers alternatives to an all-or-nothing choice.
+    year: "1978"
+    url: "https://mises.org/library/book/new-liberty-libertarian-manifesto"
+    note: "Second edition, chapters 2 and 12. Rothbard’s argument for private protection and competing courts."
+  - author: "Eric Mack"
+    title: "Robert Nozick’s Political Philosophy"
+    year: "2024"
+    url: "https://plato.stanford.edu/archives/fall2024/entries/nozick-political/"
+    note: "Stanford Encyclopedia of Philosophy, ``3.1–3.3. A reconstruction and critique of Nozick’s Anarchy, State, and Utopia, chapters 2–5."
+  - author: "Jeremy Edwards & Sheilagh Ogilvie"
+    title: "What lessons for economic development can we draw from the Champagne fairs?"
+    year: "2012"
+    url: "https://sheilaghogilvie.com/wp-content/uploads/publications/Edwards-Ogilvie-2012-Champagne-Fairs.pdf"
+    note: "Explorations in Economic History 49, 131–148, especially section 4, pp. 141–144. Appointment of wardens, appeals and competing jurisdictions."
 ---
 
-Imagine the village has found water, paid the mechanic and settled its contract dispute by agreement. The shopkeeper whose premises flooded still needs compensation. Anarcho-capitalists propose extending freedom of choice to courts and protection, so even the agency enforcing a judgment must face rivals. [1]
+Anarcho-capitalism proposes that people should be free to arrange for protection and the settlement of disputes without a state that claims final authority over everyone in a territory. The proposal still allows force in defence of a right. Its most difficult question is who may act when people disagree about whose right is at stake. [1]
 
-## What happens when the supplier refuses?
+## What can people decide for themselves?
 
-The supplier’s guards bar the door. A public court could order enforcement even against a holdout. Rival agencies might fight, or the strongest could dictate the rules. Robert Nozick argued that a dominant agency could, under certain conditions, legitimately become a minimal state. [2]
+Two parties to a contract can agree who will interpret it, how much the procedure will cost and what happens if either breaks the agreement. They might deposit money with a third party that will pay out in accordance with the ruling. Both have a reason to choose a reliable arbitrator because each may eventually have a claim against the other.
 
-## Put both systems to the same test
+Someone injured by a stranger has made no such arrangements with that person. Letting each party hire a representative still leaves them with a disagreement over which court can hear the case. Allowing either party to veto every proposed judge would give a defendant a simple way to avoid answering a claim.
 
-A supplier could post a bond before installing the pump. An independent tribunal could then pay injured outsiders from that fund. But who covers a loss larger than the bond? Now suppose the public water authority caused the flood. Can the shopkeeper afford to challenge it, win and collect? Compare actual costs, delays and unpaid awards on both sides.
+## Why allow competing courts?
 
-## What did the three arguments establish?
+Rothbard’s case for competition applies a familiar objection to monopoly to the use of force itself. A public agency may have the power to prevent people from choosing a better service, even when the complaint concerns its own officers. Independent tribunals could agree in advance to recognise one another’s judgments and submit disputes between them to an outside panel. Such an agreement could reduce the risk of a confrontation. It matters who can invoke it when a member of the network stands accused. [1]
 
-Philosophy asks the supplier and the government to justify the force each uses. Theory explains how a bond can protect someone outside the contract. Practice asks whether this shopkeeper actually collects. None of those answers settles the other two.
+A defender of a limited state can accept all of this and still want a public court of last resort. Its purpose would be to guarantee a hearing for people outside the network and to stop dangerous enforcement. Nozick tried to explain how such an authority might arise even among people who initially enjoy equal rights of self-defence. [2]
 
-Compare three offers. The town runs a court and bans rivals. The town lets people choose arbitrators but keeps a final power of review. Independent courts agree on appeals without giving anyone an exclusive territory. The last two arrangements can both benefit from competition. [3]
+## How far does the evidence take us?
 
-## What makes the difference?
+Several courts can coexist under public authority. Medieval merchants in Champagne could use different tribunals, and the officials responsible for the fairs answered to rulers whose courts also heard appeals. That history supports a distinction between having several places to bring a claim and having no public enforcement at all. [3]
 
-If rivals can protect outsiders just as well and the town has no special entitlement to rule, what justifies banning them? That is the case for letting them compete. To extend it to abolishing the state, defend those conditions even for the toughest cases. A person who doubts either one can accept all three lines of argument and still favor a public court of last resort.
+## Where reasonable disagreement remains
+
+If rival institutions can secure comparable protection for everyone affected, a state that prohibits them owes a justification for that restriction. Someone who accepts this conclusion can consistently support voluntary arbitration alongside a publicly funded right of appeal.
+
+The broader case for abolishing the state requires a reason to reject the special authority it claims even in hard cases. It also needs a credible account of how people without money or prior agreements can obtain protection, and how the change could take place without putting them at greater risk. One can accept the moral argument and doubt the practical proposal, or favour competition while defending public authority on grounds of equal citizenship.

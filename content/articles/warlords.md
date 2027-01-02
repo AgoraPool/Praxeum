@@ -1,10 +1,10 @@
 ---
 include: debate-warlords
-title: Would private protection turn into government?
+title: "When can a private security provider acquire political power?"
 topic: Law
 level: Advanced
 kind: Critique
-summary: A port patrol faces two temptations. It can demand tribute or decide which rivals may operate.
+summary: "Competition can protect customers who are free to switch. People subject to searches or detention may have no part in choosing the provider."
 tags:
   - warlords
   - protection racket
@@ -39,8 +39,8 @@ sources:
   - author: Christopher Blattman, Gustavo Duncan, Benjamin Lessing and Santiago Tobón
     title: "Gang Rule: Understanding and Countering Criminal Governance"
     year: "2025"
-    url: https://ideas.repec.org/a/oup/restud/v92y2025i3p1497-1531..html
-    note: Review of Economic Studies 92(3), pp. 1497–1531, doi 10.1093/restud/rdae079. The journal abstract on RePEc describes the 1987 boundary changes in Medellín.
+    url: https://osf.io/5nyqs/download
+    note: "Review of Economic Studies 92(3), pp. 1497–1531. Author manuscript of 30 July 2024, §§5.3 and 6.1, pp. 24–27 and 30–31, Table 3. DOI 10.1093/restud/rdae079."
   - author: Robert Nozick
     title: Anarchy, State, and Utopia
     year: "1974"
@@ -70,63 +70,43 @@ sources:
     title: "The effects of legal representation on tenant outcomes in housing court: Evidence from New York City’s Universal Access program"
     year: "2023"
     url: "https://miketcassidy.com/files/cassidy-currie-2023-evictions-jpube.pdf"
-    note: "Page 14, Table 3, columns 2 and 4, and the discussion of the effect across all cases."
+    note: "Published paper, p. 14, Table 3, columns 2 and 4, row “Warrant Executed”. The text below the table distinguishes the effect across all cases."
 ---
 
-An armed firm could become a government. Losing customers can deter misconduct while customers can still leave. Once the firm can collect from people who cancel, its incentives change. There is also a peaceful route to concentrated power. A network that settles disputes can acquire the last word over who may enforce a judgment.
+A security firm can acquire powers of government if it can collect compulsory payments across a territory or decide whose claims may be enforced there. The strongest objection to private protection is that the people who benefit from imposing these terms may also control the means of resisting them. A comparison with public policing has to ask how either institution can be challenged when the people in charge abuse their powers. [1]
 
-## What happens the day the contract ends?
+## When competition can restrain violence
 
-Imagine that merchants hire a patrol to guard a port. One year they switch contractors. The old patrol still controls the gates. It offers to keep cargo moving for a fee on every shipment, including shipments from firms that canceled. It promises to maintain the lights and cut theft. Should the merchants believe the patrol will give up a profitable business just to become a gang?
+Rothbard argues that an insurer liable for losses has reason to prevent violence and settle disputes without costly confrontations. Urza adds that rival providers and other businesses have a stake in preventing a single firm from taking control. For these incentives to protect residents, rivals must be able to operate safely and clients must be able to terminate a contract without reprisals. [2, 3]
 
-In an online essay, Robert Murphy recounts being asked twice in a few weeks about private warlords. He asks readers to compare the same population under two sets of rules. That is a useful discipline. Give the port its actual merchants, unequal resources and ambitious officers in both cases. A public port police chief can abuse control of the same gates. Whether residents can remove either chief without permission from the chief is an institutional question. [1]
+A provider might have more to gain by joining an agreement to divide the territory than by helping an excluded competitor. Even where insurers would lose money, armed employees may be able to keep the proceeds of extortion while leaving the company liable for damages. A financial guarantee provides a check only if an independent party can establish a violation, release the funds and impose a loss on those who control the decision.
 
-## Why avoiding a fight can pay both sides
+Olson’s account of the stationary bandit explains why a stable system of extortion may also provide valuable protection. Someone expecting to collect a share of local income for many years gains from keeping businesses productive and suppressing theft by others. Falling crime rates are therefore compatible with continued coercion. [4]
 
-Rothbard argues that an insurer saves money when it prevents losses and that fighting other patrols is expensive. He also thinks an aspiring ruler would face the additional cost of building the machinery of government. Urza points to the interests of rival agencies and businesses with resources to resist. He explicitly allows that the agencies could combine and take over. [2, 3]
+## How shared standards can become compulsory
 
-Consider a proposed safeguard. A patrol deposits $300,000 with a custodian outside the port. An independent panel can release the deposit to merchants if the patrol blocks a duly appointed replacement. Assume the patrol values a takeover at $200,000 after all other costs, relative to leaving peacefully. If it expects a 90% chance of forfeiture, the expected loss is $270,000. A firm maximizing expected money leaves. At 20%, the expected loss falls to $60,000 and the same firm stays.
+Nozick considers a different route to a minimal state. Clients have an interest in resisting enforcement procedures that expose them to a serious risk of wrongful punishment. A dominant association may be able to prohibit procedures it considers unreliable. On Nozick’s account, those disadvantaged by such prohibitions may be owed compensation, potentially in the form of protection. The argument concerns how authority could arise consistently with individual rights. It gives no estimate of the likelihood of that outcome. [6, 7]
 
-The figures are invented. The important question is who controls the evidence and the deposit. An independent gate log and a custodian beyond the patrol’s reach make the first case more plausible. The patrol might control both. Officers might also keep the proceeds personally while shareholders lose the deposit. In that case the calculation describes the wrong decision maker.
+As Eric Mack points out, several agencies can recognize a common appeals procedure and still compete. The critical question is whether an independent provider that meets the same standards can serve willing clients. If established firms can block entry by force and nobody can review their assessment, they collectively exercise a power over outsiders that ordinary contract terms cannot explain. [7]
 
-## A quiet port can still be paying tribute
+## Evidence from Medellín
 
-Mancur Olson’s stationary bandit has a long enough horizon to benefit when local production grows. Such a ruler may suppress theft and maintain useful infrastructure in order to collect more revenue. If one patrol can dominate the gates without a battle, the high cost of fighting could induce merchants to submit. A fall in theft is compatible with both stories. [4]
+In 1987, changes to administrative boundaries in Medellín assigned some nearby blocks to public offices at different distances. Blattman and colleagues compared matched blocks across the new boundaries. They used survey responses about how often public authorities and local gangs intervened in 17 types of disputes or disorder. [5]
 
-There is a real example of why the distinction matters. In Medellín, Colombia, researchers studied a 1987 boundary change that put otherwise nearby blocks at different distances from state security services. Over time, gangs took on more governing functions in places made closer to state security, especially where potential drug profits were high. Gang leaders described keeping order to protect those profits from police intervention. [5]
+For each 100 metres closer to the assigned public offices, the estimated increase in the gang governance index was 0.019 on a zero-to-one scale. The corresponding estimate for public authorities was 0.011. The difference between the two estimates was statistically inconclusive. The authors also found no clear change in residents’ assessments of gang legitimacy. The frequency of intervention tells us little about whether residents accept a group’s right to govern. [5]
 
-These were criminal organizations operating alongside a state. The study cannot tell us how often voluntary patrols would turn predatory. It does challenge a tempting inference from seeing an armed group settle neighborhood disputes to believing that residents can dismiss it.
+This comparison depends on the boundaries separating otherwise similar blocks and on reporting behavior being comparable across them. Interviews suggest that maintaining order can help gangs protect revenue from illicit markets. The findings challenge the expectation that greater access to public authorities will always displace armed groups. Gangs operating alongside a state provide little basis for estimating how often a lawful security business would turn to extortion. [5]
 
-## Could a state emerge without a takeover?
+## Whose interests does a security contract protect?
 
-Suppose the patrol leaves peacefully. A dozen firms now honor one another’s judgments under a common appeals procedure. A new insurer wants to join. Existing members fear that its cheap hearings expose clients to mistaken seizures. Who decides whether its procedures are safe?
+A criticism developed in An Anarchist FAQ concerns the distribution of authority within private property. A landlord can switch security contractors while retaining control over the instructions given to each of them. Tenants may bear the costs of intrusive practices even if competition among providers is vigorous. The same issue arises for employees when the employer chooses the guards. [8]
 
-Robert Nozick offers a possible route from competing protection to a minimal state. A large network can attract customers because conflicts within it are easier to resolve. Clients may authorize resistance to procedures whose fairness and reliability are unknown. An association strong enough to act on its own assessment can become the effective final arbiter. In Nozick’s argument, restrictions on independent enforcement that disadvantage people can generate duties to compensate them, often by providing protection. This is a proposed moral justification for a possible sequence of events. It supplies no forecast of how often the sequence occurs. [6, 7]
+A tenant’s lease can give the tenant rights against the owner. The practical value of those rights depends on access to evidence, independent representation and an enforceable remedy before retaliation makes the claim prohibitively expensive. Desmond and Valdez describe landlords discouraging emergency calls and evicting victims of domestic violence in response to municipal nuisance rules in Milwaukee. The pressure in that study came from a public sanction. Its relevance here is the conflict between an owner’s incentives and a resident’s ability to seek protection. [9]
 
-Eric Mack questions a crucial step. Agencies can use the same appeals process while competing on coverage, price and procedures. Imagine two networks that accept each other’s judgments, allow either to leave and submit safety disputes to a panel neither controls. Shared standards alone cannot establish that one organization commands both. [7]
+## Access to a remedy
 
-Now let incumbents refuse to recognize any award from the newcomer and forcibly prevent it from enforcing even independently reviewed claims. The number of company logos has stayed the same. The incumbents collectively decide who may act. Calling this a market leaves the central objection intact. A further criticism in An Anarchist FAQ asks whose choice matters on premises controlled by an employer or landlord. A port owner might switch patrols easily while a dockworker has no comparable say over searches or detention. [8]
+Cassidy and Currie used the gradual rollout of free representation in New York City housing court to estimate what changed for tenants who gained counsel because the program became available. In Table 3, column 2, the estimated probability of an eviction warrant being executed fell by 8.4 percentage points, with a standard error of 2.1 points. Comparing cases at the same address in column 4 gave a smaller estimate of 5.8 points with a standard error of 3.4 points. The latter estimate is compatible with no effect at the conventional 5% significance level. [10, 11]
 
-## What would change the verdict?
+This interpretation requires the rollout to influence outcomes through representation and to be separable from other changes in local eviction risk. The study addresses a tenant’s ability to defend possession in a public court. Whether tenants could secure comparable remedies against a private provider remains open.
 
-Look for contested handovers, including failed attempts. Follow who controlled the gates after cancellation, whether a replacement actually operated, whether dissenters kept shipping and who paid to reverse wrongful seizures. For the quieter route, track what happens when an outsider passes the safety tests that incumbents themselves meet. Can it serve willing clients without asking a rival’s permission?
-
-Repeated peaceful transfers under financial pressure and successful challenges by small entrants would strengthen the case for private checks on power. Forced fees after cancellation or an unreviewable veto would defeat that claim for the port. A fair comparison would record the same failures under public policing, including the cost and time it takes residents to obtain a remedy.
-
-## Three bids for the same search
-
-Three firms bid to guard a block of flats. Each promises to stop strangers at the entrance. The owner asks which firm will also search the bags of tenants bringing neighbors to a meeting about broken heating. One refuses and loses the contract. The other two compete over the price. Even if no guard can demand tribute, the owner can still buy a service that makes collective action dangerous.
-
-The socialist challenge concerns who gets to define good performance. A landlord can switch contractors without moving a single brick. A tenant who wants a different guard may have to move a whole family. A low complaint count could mean that everyone feels safe or that the people most likely to complain expect the lease to end. [8]
-
-## When calling for help threatens a tenancy
-
-Matthew Desmond and Nicol Valdez examined every notice issued under Milwaukee’s nuisance property rules over two years. Owners faced municipal sanctions for problems on their premises. Domestic violence generated nearly a third of citations. The researchers describe landlords discouraging emergency calls and responding to abuse by evicting women who suffered it. A rule meant to improve order could make a resident afraid to call for protection. [9]
-
-Here a public authority supplied the incentive. Repealing the penalty could remove one reason to silence residents. An owner trying to postpone a costly repair already has another. The Milwaukee records tell us about landlord responses to official pressure. They cannot establish how often guards would search a tenant for organizing a meeting. [9]
-
-## Let the resident bring the claim
-
-Mike Cassidy and Janet Currie used the rollout of free housing lawyers in New York City and court records by address from 2016 to 2019. Tenants who gained representation were less likely to face eviction warrants or actual eviction. The comparison depends on expanding access to counsel being separable from other changes in local eviction risk. Even a successful defense against eviction leaves the question of compensation for a search unanswered. [10]
-
-A libertarian can start from the tenant’s rights under the lease. Renting out a home gives up some control over it. A tenants’ association could buy legal cover independently and require the patrol to post a bond payable directly to residents after an adverse ruling. The decisive case is the resident whose landlord refuses those terms. Can she still prevent an unauthorized search, obtain a hearing before renewal and collect damages without her opponent’s permission? Count people who moved away after complaining. If only owners can enforce awards against guards, competitive bidding has protected the customer at the expense of the person being policed.
+The most informative comparison would include failed attempts to replace a provider, claims by people who never hired it and judgments that went unenforced. It would also track residents who moved away after complaining. A low number of complaints can reflect good service or the cost of challenging the people responsible for it.

@@ -1,8 +1,8 @@
 ---
 title: Co když volný obchod zruinuje celé město?
-prompt: Proč počítáte mou úsporu za levnější košili, ale přehlížíte, že jsem přišel o práci při šití košil?
+prompt: "Proč při hodnocení dovozu počítáte mou úsporu za levnější košili a přehlížíte, že jsem přišel o práci v oděvní výrobě?"
 next:
-  tariffs: Mohl by tarif ušetřit mé město za rozumnou cenu?
+  tariffs: "Dokázalo by clo zachránit pracovní místa v našem městě za přijatelnou cenu?"
   unemployment-insurance: Mohl bych si dovolit hledat jinou práci?
 ---
 

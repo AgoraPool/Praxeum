@@ -1,9 +1,9 @@
 ---
 title: Může mi vlastník silnice znemožnit přístup domů?
 next:
-  holdout: Mohu požadovat novou trasu přes pozemek neochotného vlastníka?
-  courts: Co když majitel odmítne uznat můj tribunál?
-  funding-gap: Jak bych mohl platit za údržbu velmi nízkého příjmu?
+  holdout: "Mohu žádat o zřízení cesty přes pozemek i proti vůli vlastníka?"
+  courts: "Co když vlastník odmítne uznat soud, na který se obrátím?"
+  funding-gap: "Jak mohu s velmi nízkým příjmem přispívat na údržbu silnice?"
   public-square: Kdo smí rozdávat letáky na soukromém náměstí?
   privatization: Komu připadne silnice, když ji stát prodá?
 ---

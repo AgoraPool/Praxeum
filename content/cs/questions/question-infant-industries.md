@@ -1,9 +1,9 @@
 ---
 title: Může nové odvětví pod ochranou cel získat potřebné zkušenosti?
-prompt: Jak může nová továrna dohnat zavedené vývozce, když ji porazí cenou?
+prompt: "Jak může nová továrna dohnat zavedené vývozce, když už teď dokážou prodávat levněji?"
 next:
   foreign-aid: Měli by dárci místo toho platit za rozvoj průmyslu?
-  automation: Kdo má prospěch, jakmile mlýn přijme lepší stroje?
+  automation: "Kdo získá nejvíc, když továrna zavede výkonnější stroje?"
 ---
 
 Pokud může továrna pokrýt počáteční ztráty z budoucích zisků, mají investoři důvod financovat dobu, po kterou sbírá zkušenosti. Rothbard se ptá, proč potřebuje zvláštní ochranu před konkurenty za hranicemi.

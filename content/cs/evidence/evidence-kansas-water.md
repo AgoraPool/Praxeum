@@ -1,10 +1,10 @@
 ---
-title: Vede účinná zavlažovací technologie ke snížení těžby podzemní vody? Empirické důkazy
-locator: Journal of Environmental Economics and Management 67(2), s. (anglicky) 189–208. Abstraktní, spadlé tryskové středové pivoty v západním Kansasu.
+title: "Snižuje účinnější zavlažování odběry podzemní vody?"
+locator: "Journal of Environmental Economics and Management 67(2), s. 189–208. Autorská verze z 3. prosince 2013, tabulky 2, 5 a 7. Celkové odběry, výběr plodin a rozdíly mezi oblastmi."
 ---
 
-Účinnější technologie zvýšila v tomto prostředí průměrnou těžbu podzemních vod, částečně proto, že zemědělci změnili úrodu.
+V západním Kansasu souvisel přechod na účinnější zavlažovací zařízení s vyšším průměrným odběrem podzemní vody na pole. Zemědělci změnili také výběr plodin.
 
 ## Omezení
 
-Výběry zemědělských podniků a vyčerpání čistého povodí se mohou lišit, když se voda vrátí do zvodně. Změny ve výběru plodin závisí na místních příležitostech a právech na vodu.
+Při samostatném hodnocení pěti oblastí byl nárůst statisticky průkazný jen ve dvou. Pokud se část vody vrací do podzemí, celkový odběr se liší od čistého úbytku zásob.

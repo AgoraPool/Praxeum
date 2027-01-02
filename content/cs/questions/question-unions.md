@@ -2,7 +2,7 @@
 title: Zvyšují odbory mzdy tím, že jiným brání získat práci?
 prompt: Proč našim odborům říkat kartel, když firma také vyjednává jako jeden celek?
 next:
-  trade-shock: Co když dovoz vytlačí celou naši pracovní sílu?
+  trade-shock: "Co když kvůli dovozu přijdou o práci všichni zaměstnanci našeho podniku?"
   exploitation: Kdo získá přebytek, který náš tým vyprodukuje?
 ---
 

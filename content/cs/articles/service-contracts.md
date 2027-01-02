@@ -3,7 +3,7 @@ title: Kdo uhasí požár nepojištěného domu?
 topic: Economics
 level: Intermediate
 kind: Critique
-summary: Požár v Tennessee, vězeňské smlouvy a auditní experiment v Indonésii odhalují různé způsoby, jak může služba selhat, i když jeho poskytovatel smlouvu splňuje.
+summary: "Když domácnost nezaplatí včas, kdo rozhodne, zda k požáru přijedou hasiči?"
 tags:
   - Fire protection
   - Privatization
@@ -39,8 +39,8 @@ sources:
   - author: Benjamin A. Olken
     title: "Monitoring Corruption: Evidence from a Field Experiment in Indonesia"
     year: "2007"
-    url: https://ideas.repec.org/a/ucp/jpolec/v115y2007p200-249.html
-    note: Časopis politické ekonomie 115(2), 200–249. Abstraktní, vesnický silniční experiment.
+    url: "https://economics.mit.edu/research/publications/monitoring-corruption-evidence-field-experiment-indonesia"
+    note: "Journal of Political Economy 115 (2007), tab. 4–5 a rozbor citlivosti výsledků."
 notes:
   - fire-service
   - service-quality
@@ -48,28 +48,28 @@ notes:
   - privatization
 ---
 
-Požární služba může zaručit odeslání dříve, než vyřídí účet. Aby byl tento slib věrohodný, potřebuje peníze pro pohotovostní posádky a pravidlo pro vstřebání neplacených hovorů. To jsou různé problémy. Smlouva, která řeší první tím, že odmítá expedici, může selhat domácnost přesně v okamžiku, kdy na službě záleží nejvíce.
+Hasiči mohou slíbit, že nejprve vyjedou a teprve potom se bude řešit účet. Aby mohli slib dodržet, potřebují peníze na celoroční pohotovost i na zásahy, které nakonec nikdo nezaplatí.
 
-## Dům mimo hranici
+## Nezaplacený poplatek v Tennessee
 
-V říjnu 2010 majitel domu v Tennessee, Gene Cranick, řekl, že zapomněl $ 75 roční platbu za požární pokrytí mimo South Fulton. Nabídl, že zaplatí, když mu hoří dům. Městské oddělení odpovědělo, když byl ohrožen přihlašující se sousedův majetek. Veřejný operátor spravoval pravidlo předplatného. Označit tento incident za test soukromého vlastnictví zaměňuje dvě institucionální volby. Označit to za irelevantní pro dobrovolné ustanovení ignoruje samotné pravidlo, které rodině selhalo. [2]
+V roce 2010 uvedl Gene Cranick, že zapomněl uhradit roční poplatek 75 dolarů za požární ochranu mimo území města South Fulton. Když začal jeho dům hořet, nabídl úhradu na místě. Městští hasiči zasáhli, až když oheň ohrozil majetek souseda, který měl zaplaceno. O výjezdu rozhodovala městská služba podle pravidel předplatného. Otázku, kdy pomoci i neplatičům, by musel řešit každý poskytovatel se stejnými pravidly. [2]
 
-Urza zvažuje předplatné s rizikem, nabíjení v době služby, průmyslové brigády a dobrovolníky. Požární pojišťovna má důvod zaplatit za hašení požáru v nepojištěném domě, pokud očekávaná ztráta, která se vyhne vedlejším dveřím, převyšuje náklady. Odstraňte vítr a sousedy. Stejný výpočet by nyní mohl upřednostňovat odmítnutí. Člověk žijící sám by se měl umět zeptat, co konkrétně tuto odpověď mění. [1]
+Urza zvažuje příspěvky podle rizika, platbu za jednotlivé zásahy, podnikové hasičské sbory i dobrovolné hasiče. Pojišťovně se může vyplatit uhradit hašení nepojištěného domu, pokud tím předejde větší škodě na pojištěném domě vedle. U osamocené stavby je tato motivace slabší. [1]
 
-## Zkuste napsat chybějící klauzuli
+## Kdo platí pohotovost?
 
-Předpokládejme, že pohotovostní náklady okresu jsou $ 90,000 ročně, s dalšími $ 1,000 za hovor. Devět stovek odběratelů platí $ 100 každý kryt pohotovostní režim přesně. Pokud dohoda o vzájemné pomoci slibuje odeslání na každou adresu a očekává dvacet nevratných hovorů, rezerva potřebuje dalších $ 20,000 jen na pokrytí těchto očekávaných variabilních nákladů. Ostatní hovory musí také získat zpět své náklady. Špatná požární sezóna může tuto rezervu vyčerpat. Tato čísla jsou ilustrací.
+I když předplatné pokryje pohotovost, při delších zásazích vznikají další výdaje za palivo, materiál a posily. Pokud má služba zaručit výjezd ke každému požáru, musí počítat s nezaplacenými účty i s obdobími mimořádné zátěže.
 
-Pojistitel by mohl předplatit, pronajímatelé by mohli zahrnout krytí v nájmech a dárce by mohl obdařit pohotovostní službu. Nejprve zveřejněte zónu a vydejte. Bill solventní neodběratelé vyšší poplatek, když existuje základ pro výběr. Oběť, která nikdy nesouhlasila s tarifem, vyvolává samostatnou otázku týkající se odpovědnosti. Počítat každý účet jako příjmy tiše předpokládá odpověď. Pokud se na zaplacení může dostatek domácností dočkat, rozplétá se pohotovostní finance. Pokud smluvní podmínky ochrany bohatství, etická námitka přežije vyrovnaný rozpočet.
+Pojišťovny mohou hradit ochranu předem, pronajímatelé ji mohou zahrnout do nájemních smluv a dárci mohou podpořit pomoc v nouzi. Při dodatečném vyúčtování je třeba vysvětlit, z čeho plyne povinnost zaplatit někomu, kdo cenu předem nepřijal. I právně vymahatelný účet může zůstat neuhrazený.
 
-## Která selhání se mění s vlastnictvím?
+## Co mění vlastnictví
 
-Rothbard apeluje na minulé soukromé poskytování veřejných služeb. Jediný příklad může stanovit, že úkol připouští soukromé ustanovení. Argument pro konkrétní přestup musí také říci, kdo dostane stanici, zda konkurenční posádky mohou použít hydrant a jak si nájemce může stěžovat. Exkluzivní práva na dodávku vody mohou učinit levnou franšízu mimořádně ziskovou. [3]
+Rothbard připomíná historické příklady soukromého zajištění veřejných služeb. Při převodu konkrétní služby je také nutné vyřešit, komu připadne stanice, kdo smí používat hydranty a jak se nájemník může bránit proti odmítnutí zásahu. Výhradní přístup k vodě může ostatním jednotkám znemožnit zásah. [3]
 
-Hart, Shleifer a Vishny modelují ostřejší potíže. Strana, která ovládá aktivum, má více důvodů k hledání úspor nákladů a inovací. Některé úspory zhoršují kvalitu, kterou kupující nemůže zapsat do smlouvy. Jejich žádost se týká věznic. Analogie k brigádě je varováním, aby se zkontrolovalo, zda je pozorovatelná připravenost zařízení, nehlášené odmítnutí a služba cizím lidem. Smlouva platící za dokončený hovor může vypadat dobře tím, že vynechá lidi, kteří nikdy nedostali posádku. [4]
+Hart, Shleifer a Vishny v modelu ukazují, jak kontrola nad majetkem motivuje k úsporám, včetně těch, které zhoršují obtížně měřitelné vlastnosti služby. Zabývají se provozem věznic. U hasičů by podobná potíž nastala, kdyby objednatel sledoval jen dokončené zásahy a opomíjel odmítnuté výjezdy nebo připravenost techniky. [4]
 
-## Dejte alternativě jeho nejsilnější test
+## Co lze zjistit kontrolou
 
-Olken randomizoval vládní auditní tlak ve více než 600 indonéských vesnických silničních projektech. Zvýšení pravděpodobnosti auditu ze 4 % na 100 % snížilo rozdíl mezi vykázanými výdaji a nezávislými odhady strojírenství o osm procentních bodů. Účast na místní úrovni měla malý průměrný účinek. Veřejná hierarchie může někdy ukáznit své agenty. Experiment ponechává otevřené náklady na aplikaci tohoto monitorování všude a hodnotu vybraných projektů. [5]
+Benjamin Olken zkoumal přes 600 staveb silnic v Indonésii. Náhodně vybrané obce se dozvěděly, že mají očekávat státní kontrolu. Podle jednoho modelu klesl podíl výdajů na silnice nedoložených nezávislými technickými odhady o 8,5 procentního bodu při hodnotě p rovné 0,058. Po zohlednění skupin, v nichž se losovalo, činil odhad poklesu 4,8 bodu. K rozdílům mohou přispívat i chyby měření. [5]
 
-Porovnat proveditelné služby týkající se pokrytí, zpoždění odeslání, ztrát, prevence, personálního obsazení a nákladů na dohled. Stratifikujte odlehlostí a schopností platit. Veďte si druhou účetní knihu nucených příspěvků, nevyřešených nároků a práva na odvolání. Nižší průměrná doba odezvy nemůže odpovědět na stížnost někoho, kdo úmyslně odešel mimo hranici.
+Pokus se týkal dohledu nad výstavbou. U požární ochrany by dávalo smysl porovnat četnost odmítnutých zásahů, dobu dojezdu, počty zraněných a škody podle místa a příjmu domácností. K tomu patří i celkové náklady na pohotovost a kontroly.

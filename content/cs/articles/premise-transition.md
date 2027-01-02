@@ -1,35 +1,33 @@
 ---
-title: "Zrušení monopolu a převod majetku jsou dvě různá rozhodnutí."
+title: "Co by obnášel přechod k dobrovolným institucím?"
 topic: Law
 level: Beginner
 kind: Argument
-summary: "Může Eva nabízet vodu, aniž koupí jediné obecní potrubí?"
+summary: "Otevření služby konkurenci, prodej veřejného majetku a zrušení veřejné záruky mají různé důsledky."
 tags: ["Přechod", "Privatizace", "Rusko", "Odchod"]
-notes: [privatization, transition, secession, historical-comparison]
+notes: ["privatization", "transition", "secession", "historical-comparison"]
 challenges:
-  challenge-pr-withdrawal: "Úspěšný pokus může záviset právě na státu, který chcete zrušit."
-  question-privatization: "Majetek zaplacený obyvateli získají lidé s konexemi."
-  russian-privatization: "Rychlá privatizace mohla stát lidi život."
-  question-secession: "Vesnice odhlasovala odchod. Moje rodina chce zůstat."
-related: [russian-privatization, dividing-assets, orderly-exit]
+  challenge-pr-withdrawal: "Služba může záviset právě na veřejných institucích, které má reforma zrušit."
+  question-privatization: "Prodejem veřejného majetku mohou získat dobře informovaní zájemci na úkor obyvatel."
+  russian-privatization: "Výzkum z Ruska možná podceňuje ztráty na životech spojené s privatizací."
+  question-secession: "Místní hlasování o nezávislosti může menšinu připravit o možnost volby."
+related: ["russian-privatization", "dividing-assets", "orderly-exit"]
 sources:
   - author: "Aytalina Azarova and colleagues"
     title: "The effect of rapid privatisation on mortality in mono-industrial towns in post-Soviet Russia: a retrospective cohort study"
     year: "2017"
-    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC5459934/
-    note: "The Lancet Public Health 2(5), s. e231–e238. Tabulka 2, model 3, muži ve věku 20 až 69 let v letech 1992–1998. Viz diskuse o migraci a přesnosti vzpomínek."
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC5459934/"
+    note: "Lancet Public Health 2 (2017), tab. 2, model 3, a omezení rozebraná v diskusi."
 ---
 
-Obec může Evě umožnit dodávat pitnou vodu a dál provozovat původní vodovod. Anebo může síť prodat jedinému zájemci a konkurenci zakázat. Jen první změna dovolí obyvatelům vyzkoušet jiného dodavatele. Ani jedna nerozhodne spor o to, komu potrubí po právu patří.
+Stát může povolit vstup novým dodavatelům a ponechat původní veřejnou službu v provozu. Může také jediné firmě prodat výhradní právo službu poskytovat. V prvním případě zůstává lidem k dispozici veřejná služba, ve druhém mohou být dál odkázáni na jediného dodavatele. V obou případech zbývá vyjasnit nároky dosavadních uživatelů, zaměstnanců a daňových poplatníků při převodu majetku.
 
-## Cena chybného pořadí
+## Jak rychle měnit pravidla?
 
-Ve dvaceti ruských průmyslových městech vědci srovnali rychlejší a pomalejší privatizaci hlavního zaměstnavatele. Po zohlednění dalších faktorů odhadli v první skupině o 13 % vyšší úmrtnost mužů v produktivním věku. Podle 95% intervalu spolehlivosti šlo o zvýšení o 1 až 26 %. Autoři vybrali srovnatelná města, o načasování ale nerozhodoval los. Srovnání ztěžují i vzpomínky příbuzných a stěhování. [1]
+Rychlá změna může dosavadním správcům zkrátit čas, kdy mohou bránit vstupu konkurence a vyvádět majetek. Pozvolná změna dává domácnostem čas zařídit si náhradu a novým poskytovatelům příležitost předvést, zda dokážou dostát závazkům. Oba argumenty závisí na okolnostech, které lze zkoumat. Důležité je sledovat skutečný vstup nových firem, soustředění vlastnictví a výpadky nezbytných služeb, zvlášť tam, kde místní hospodářství závisí na jednom zaměstnavateli.
 
-## I odklad může uškodit
+## Proč záleží i na samotném přechodu
 
-Jestliže lidé kvůli monopolu pijí závadnou vodu, čekání na dořešení všech majetkových sporů má svou cenu. Kde to jde, umožněme nejprve vstup konkurence. Zachovejme dosavadní nároky, zveřejněme závazky a zajistěme peníze na náhradní zásobování před odpojením první domácnosti.
+Zpětná studie dvaceti ruských průmyslových měst porovnala rychlejší a pomalejší privatizaci. U mužů ve věku 20 až 69 let byla v letech 1992 až 1998 odhadovaná úmrtnost po zohlednění dalších faktorů ve městech s rychlejší privatizací o 13 % vyšší. Podle 95% intervalu spolehlivosti se zvýšení pohybovalo od 1 do 26 %. Ani výběrem podobných měst nelze vyloučit všechny rozdíly v hospodářských otřesech, migraci nebo v tom, ze kterých rodin se někdo dožil rozhovoru. [1]
 
-## Kdy se zastavit?
-
-Prověřme období sucha i výpadek dodavatele. Pokud rodiny přijdou o pitnou vodu kvůli nepřenosným záznamům nebo zmizelým rezervám, další převod odložme. Úspěšná zkouška by podpořila otevření této služby konkurenci. Konec státního vymáhání práva vyžaduje další úvahu.
+Výsledek dává důvod věnovat pozornost rychlosti změny vlastníka. O zrušení veškeré veřejné moci vypovídá málo. U tak rozsáhlého návrhu je třeba vysvětlit, kdo dostojí dřívějším závazkům při selhání nové instituce.

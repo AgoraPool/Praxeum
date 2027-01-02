@@ -20,18 +20,19 @@ readings:
   - ownership
   - consent
   - argumentation
+sourceNumbers: [1, 2, 3]
 ---
 
-Self-ownership gives each person authority over who may use their body and labor. A factory owner and a workers’ assembly both need your permission before putting you to work.
+Self-ownership is a way of expressing a strong claim to decide who may touch a person’s body or direct their labour. The analogy with property becomes controversial when we ask which powers over an object also apply to a person.
 
 ## Objection
 
-Socialists can defend bodily autonomy too. Property often includes a power to sell. If people own themselves, could someone desperate for food sell away every future right to refuse work?
+A commitment to equal dignity can ground bodily integrity while ruling out the sale of one’s future freedom. If ownership normally includes the power to sell, the property analogy may obscure precisely the protection we care about.
 
 ## Reply
 
-On Rothbard’s account, you can transfer money or tools while retaining control of your will. A singer who cancels a performance may owe a refund of the advance. The theater cannot force her onstage. The distinction protects a worker’s continuing power to withdraw [[consent|consent]].
+Control, exclusion and transfer are separable rights. A patient can authorise surgery while retaining the right to withdraw permission before it begins. A theory of [[voluntary-slavery|irrevocable submission]] would have to explain why an earlier decision should extinguish later refusal even when coercion is needed to enforce it.
 
 ## Limit
 
-A right to quit can be hard to exercise when losing a job also means losing housing. Bodily autonomy leaves the distribution of bargaining power unsettled.
+Bodily authority alone settles neither duties of emergency assistance nor ownership of the external resources needed for a person’s survival.

@@ -2314,7 +2314,7 @@ Oba recenzované články v každém rozšířeném rozboru zkoumají dílčí o
 
 **The objection** — Landlords could buy a perfectly competitive policing service that keeps tenants from organizing. A change of contractor would leave that power intact.
 
-**What the earlier reading missed** — The port example recognizes that workers lack the owner’s say. Medellín shows how rival centers of force can coexist, but tells us little about an appeal against the paying client.
+**What the earlier reading missed** — Evidence from Medellín shows how armed groups can coexist with public authorities. A separate question is whether tenants can obtain a hearing against the owner who hires the security provider.
 
 **Revised answer** — A change of guards can leave the landlord’s power intact. Milwaukee owners facing municipal sanctions discouraged emergency calls, while access to lawyers helped New York tenants resist eviction. Neither setting tests a private patrol directly. A tenant still needs a way to challenge the person paying the guard without losing the lease.
 
@@ -2338,7 +2338,7 @@ Oba recenzované články v každém rozšířeném rozboru zkoumají dílčí o
 
 **Námitka** — Majitelé domů si mohou na konkurenčním trhu objednat ostrahu, která bude nájemníkům bránit ve sdružování. Výměna firmy by na této moci nic nezměnila.
 
-**Co v původním rozboru chybělo** — Příklad přístavu ukazuje, že dělníci nemají stejné slovo jako vlastník. V Medellínu vedle sebe působí různé ozbrojené složky, o možnosti domoci se práva proti platícímu klientovi však víme málo.
+**Co v původním rozboru chybělo** — Výzkum z Medellínu ukazuje, jak mohou ozbrojené skupiny působit vedle veřejných institucí. Samostatnou otázkou je, zda se nájemníci domohou slyšení ve sporu s vlastníkem, který si ostrahu najal.
 
 **Upravená odpověď** — Výměna strážných nemusí na moci pronajímatele nic změnit. V Milwaukee majitelé pod hrozbou městských sankcí odrazovali nájemníky od tísňového volání, zatímco v New Yorku pomohl nájemníkům právník bránit se vystěhování. Ani jeden případ přímo neprověřuje soukromou ostrahu. Nájemník musí mít možnost bránit se tomu, kdo strážné platí, aniž by přišel o nájem.
 
@@ -7274,57 +7274,57 @@ Columbia Law School, Cuba Capacity Building Project, 6 February. The author expl
 
 [Česky](#safety-net-cs) · [Sources](#safety-net-refs) · [Audit](#audit-safety-net) · [Contents](#index)
 
-A voluntary relief fund can help a family that cannot pay. The hard case is a whole town losing work at once, including the donors. A credible proposal must say how many households receive help, how quickly, and who bears a shortfall. Scott Alexander’s online FAQ presses this question of scale. ([1](#safety-net-ref-1))
+A voluntary fund can help individual families. When an entire region loses jobs, the people financing the fund may need assistance themselves. Scott Alexander’s critique of replacing public support with charity asks how many households voluntary organizations could cover in such circumstances. ([1](#safety-net-ref-1))
 
-### A promise, a gift and a right
+### Who has a claim?
 
-A dues-paying member of a mutual society can have a contractual claim on its reserves. A stranger might receive an emergency gift at a donor’s discretion. A legal entitlement can give an eligible applicant a claim against a public program. Each arrangement has a different way of deciding who can insist on payment.
+Membership in a mutual society can confer a contractual right to benefits. A donor can help someone outside that society at their discretion. A public programme can give eligible applicants a legal claim even without prior contributions.
 
-Urza describes associations that tailored contributions and benefits to occupational risks. Rothbard argues that a compulsory transfer lacks the voluntary character of a gift. Grant him that definition. A critic who wants an enforceable minimum has a reason to value precisely what discretionary giving omits. Calling aid compulsory identifies a moral cost for a libertarian. It does not tell us how much aid will arrive after repeal. ([2](#safety-net-ref-2), [3](#safety-net-ref-3))
+Urza describes associations that tailored contributions and benefits to occupational risks. Rothbard objects to treating a compulsory transfer as a gift. A critic concerned with access may value precisely the enforceable minimum that discretionary giving lacks. The moral objection to compulsory payment leaves the amount of assistance available after repeal uncertain. ([2](#safety-net-ref-2), [3](#safety-net-ref-3))
 
-### A town loses its main employer
+### When a local employer closes
 
-Before the closure, a fund knows which families need rent this Friday and which landlord will accept a payment plan. Local control can make assistance fast and specific. It can also make help depend on social standing. The same shock that raises claims may wipe out member dues. A federation across towns can diversify that risk if their employment shocks differ. It needs reserves, commitments that survive bad years and a rule for households that never joined.
+Local knowledge helps a fund respond quickly but can leave applicants dependent on their social standing. Groups across regions can share risks if job losses occur at different times. Their agreement needs reserves and rules for households that never joined.
 
-Suppose public assistance falls by $100. If private gifts rise by $35 after accounting for donations displaced elsewhere, the cash budget falls by $65. If each private dollar delivers more service, a smaller budget might still deliver as many meals. Measure actual meals, missed households and delay. The price of reaching a remote household could exceed the average by a wide margin.
+A comparison of budgets should count donations diverted from other causes. Compare the food and housing actually secured, how quickly households receive help and how many receive none.
 
-### One study, two denominators
+### Two ways of measuring displacement
 
-Gruber and Hungerman matched spending by six large US Christian denominations with local New Deal spending. They used variation linked to political influence and institutional constraints on relief. For a causal reading, the factors that shift public relief must affect church charity through that relief, after the controls. Political influence that independently directs other help to the same towns could undermine that inference. ([4](#safety-net-ref-4))
+Gruber and Hungerman examined charitable spending by six US religious denominations as New Deal relief expanded. They used variation linked to congressional influence and state debt limits. Their estimates rely on those factors having no independent effect on charitable spending after other differences are taken into account. ([4](#safety-net-ref-4))
 
-The estimated fall was large relative to church spending, around 30 percent. The displaced spending was small relative to New Deal expenditure, around 3 percent. Both statements can hold because the public program was much larger. That is evidence for displacement in this setting. Extrapolating dollar-for-dollar replacement would require a very different magnitude, a response to withdrawal symmetric with the response to expansion, and evidence about other providers. A charity rebuilt over decades could also behave differently from one facing a sudden cut. ([4](#safety-net-ref-4))
+Estimated displacement represented about 30% of church benevolent spending and 3% of New Deal expenditure. These figures express the same change relative to different budgets. The historical response to a public expansion cannot establish how quickly charities could replace support withdrawn today. ([4](#safety-net-ref-4))
 
 ### When healthy members leave
 
-Take an annual plan with 100 people expecting $900 in claims each. Another 100 expect $100 each. At a uniform $600 premium, revenue is $120,000 and expected claims are $100,000. Now let lower-risk members decide whether to renew. Each one contributes $500 toward the $30,000 shortfall on the higher-risk group. At least 60 must stay for expected claims to be covered before overhead. The arithmetic implies no prediction about how many will stay.
+If people expecting lower bills leave a common insurance pool, average costs rise. Whether enough members remain depends partly on how much they value protection against future illness.
 
-If buyers privately know their risks, a price rise can drive out comparatively cheap members, pushing up average cost again. In some markets the most cautious people both buy more insurance and take more precautions. Research finds both patterns. Look at costs of marginal enrollees, accounting for how coverage itself changes use. A simple correlation between coverage and medical bills mixes selection with that response. ([5](#safety-net-ref-5))
+Cautious people may also buy greater coverage and take more preventive measures. Comparing bills between policyholders can confuse these differences in risk with the effect of insurance on use of care. ([5](#safety-net-ref-5))
 
-Rothbard’s risk classification addresses a different case. When the insurer can identify the groups, charging each its expected cost can remove the cross-subsidy. A patient who already needs $900 of care and has $200 still has a financing problem. Guaranteed renewal bought before illness can protect an existing member against reclassification. A child born with a costly condition outside such a contract still needs someone to fund the difference. ([3](#safety-net-ref-3))
+Rothbard discusses charging according to expected risk. For a person whose expected bills exceed their income, that arrangement still leaves a funding gap. Guaranteed renewal can protect existing members against later increases in risk, but someone born with a costly condition may already need support when first eligible to enrol. ([3](#safety-net-ref-3))
 
-### What would count as a better answer?
+### What protection did Medicaid provide?
 
-Oregon assigned a chance to apply for Medicaid by lottery. The researchers used that variation to estimate the effect of gaining coverage for people whose coverage changed through the lottery. They estimated a 4.48 percentage point fall in the probability of out-of-pocket spending above 30 percent of household income. The 95 percent confidence interval for the reduction ran from 0.69 to 8.26 points. They also found fewer positive depression screens. Several physical indicators showed no statistically significant improvement over about two years. A short follow-up and imprecise estimates leave room for effects the study could miss. ([6](#safety-net-ref-6))
+Oregon used a lottery to offer low-income adults an opportunity to apply for Medicaid. Among those whose coverage depended on the lottery, researchers estimated a 4.48 percentage point fall in the probability of direct medical spending above 30% of household income. The 95% confidence interval for the reduction ran from 0.69 to 8.26 points. Fewer people screened positive for depression, while changes in average blood pressure remained uncertain after about two years. ([6](#safety-net-ref-6))
 
-That result sets a concrete financial protection benchmark. The experiment compared gaining Medicaid with the alternatives available to those applicants. It never randomized towns between rival constitutional systems. Compare a voluntary federation on the same definition of hardship, with the same population at risk, including nonmembers and people it turns away. Then report the resources, compulsion and exclusions each system requires. A preference for voluntary institutions is most informative when it can specify what happens to the last unfunded claim.
+Any voluntary alternative could be assessed using the same threshold for hardship and the same population at risk, including people refused membership. The Oregon experiment did not compare these arrangements directly.
 
 <a id="safety-net-new-en"></a>
 
-### When the donor owns the mill
+### When employers fund relief
 
-A mill owner covers half the town food fund’s budget. On Monday a strike begins. The director quietly postpones approving grocery vouchers for families on the picket line until the owner renews his pledge. On Friday the workers settle. On Saturday every voucher goes out. An audit of annual payments finds equal spending on equally needy families. A record of who could put dinner on the table on Thursday tells a different story.
+Dependence on one major donor can affect the timing of support. During a strike, late assistance may weaken workers’ bargaining position even if all applications are eventually approved.
 
-A socialist critic need assume no conspiracy. An administrator trying to keep the pantry open can anticipate a donor’s wishes without receiving an order. Workers who expect a delay may vote against a strike before any family applies. The owner gains a bargaining advantage even if he sincerely wants to relieve poverty. How plausible is the first step, that corporate giving responds to strategic interests?
+An administrator may anticipate an employer’s reaction without receiving explicit instructions. To assess this argument, evidence that companies give strategically would need to be supplemented by evidence about how recipients distribute funds.
 
-Marianne Bertrand and colleagues studied foundations associated with large US companies. Their working paper reports that grants rose in a district when its representative joined a congressional committee important to the company. The published article estimates that 6.3% of corporate giving may be politically motivated. A company could direct a grant toward a politically useful district and still let the recipient distribute every dollar impartially. The study cannot put a probability on our director’s decision. ([7](#safety-net-ref-7), [10](#safety-net-ref-10))
+Marianne Bertrand and colleagues studied foundations associated with large US companies. Their working paper reports that grants rose in a district when its representative joined a congressional committee important to the company. The published article estimates that 6.3% of corporate giving may be politically motivated. A company could direct a grant toward a politically useful district and still let the recipient distribute every dollar impartially. ([7](#safety-net-ref-7), [10](#safety-net-ref-10))
 
 ### A strike with allies elsewhere
 
-During the British miners’ strike of 1984–85, courts began seizing union funds. Diarmaid Kelliher traces how the Dulais mining community in South Wales built links with London activists. Lesbians and Gays Support the Miners collected around £20,000 through events, street collections and other efforts. The group estimated that it paid a quarter of the community’s bills during the dispute. That fraction is the organizers’ estimate. The history documents a real source of help beyond the local employer’s reach, while leaving the experience of less visible mining communities open. ([8](#safety-net-ref-8))
+During the British miners’ strike of 1984–85, courts began seizing union funds. Diarmaid Kelliher traces how the Dulais mining community in South Wales built links with London activists. Lesbians and Gays Support the Miners collected around £20,000 through events, street collections and other efforts. The group estimated that it paid a quarter of the community’s bills during the dispute. That fraction is the organizers’ estimate. The history documents a real source of help beyond the local employer’s reach, while leaving the experience of less visible mining communities open. ([8](#safety-net-ref-8), [11](#safety-net-ref-11))
 
 A public entitlement can also take sides through its eligibility rules. In 1988 the US Supreme Court upheld a federal restriction on food stamps. A covered striker’s household could retain eligibility it already had, but a strike-related income loss could neither establish eligibility nor increase the allotment. The majority accepted avoiding favoritism in labor disputes as a legitimate aim. A union can reasonably ask why the same fall in income buys a different response when employees act together. ([9](#safety-net-ref-9))
 
-### Could an appeal feed a family by Thursday?
+### Can an appeal deliver help in time?
 
 A voluntary federation could accept irrevocable contributions before a dispute, keep names from donors and pay provisional relief during an appeal. Workers could run it themselves. That takes the Dulais example seriously as organized solidarity. A town too poor to build reserves still needs an outside commitment. A legal right backed by a broader tax base has a real advantage if it gets food to those households when a voluntary fund runs dry.
 
@@ -7346,57 +7346,57 @@ A strike fund can protect workers from a boss because other workers organize acr
 
 [English](#safety-net-en) · [Prameny](#safety-net-refs) · [Audit](#audit-safety-net) · [Obsah](#index)
 
-Dobrovolný fond pomoci může pomoci rodině, která nemůže zaplatit. Těžkým případem je, že celé město ztrácí práci najednou, včetně dárců. Důvěryhodný návrh musí říci, kolik domácností dostane pomoc, jak rychle a kdo nese výpadek. Scott Alexander’s online FAQ tlačí tuto otázku z rozsahu. ([1](#safety-net-ref-1))
+Dobrovolný fond může pomáhat jednotlivým rodinám. Když však zaniknou pracovní místa v celém regionu, mohou sami přispěvatelé potřebovat podporu. Scott Alexander se v kritice nahrazení veřejné pomoci dobročinností ptá, kolik domácností by v takové situaci dobrovolné organizace dokázaly zajistit. ([1](#safety-net-ref-1))
 
-### Slib, dar a právo
+### Kdo má na pomoc nárok?
 
-Člen vzájemné společnosti, který platí poplatky, může mít smluvní nárok na své rezervy. Cizinec může dostat nouzový dar podle uvážení dárce. Právní nárok může podat oprávněnému žadateli nárok vůči veřejnému programu. Každé uspořádání má jiný způsob rozhodování, kdo může trvat na platbě.
+Členství ve svépomocném spolku může zakládat smluvní nárok na dávku. Dárce může podle svého uvážení pomoci i nečlenovi. Veřejný program může přiznat zákonný nárok i žadateli, který dříve nepřispíval.
 
-Urza popisuje sdružení, která přizpůsobila příspěvky a výhody profesním rizikům. Rothbard tvrdí, že povinný převod postrádá dobrovolný charakter daru. Dej mu tu definici. Kritik, který chce vymahatelné minimum, má důvod přesně ocenit, co diskreční dávání vynechává. Povinné volání pomoci identifikuje morální náklady pro libertariána. Neříká nám, kolik pomoci po zrušení dorazí. ([2](#safety-net-ref-2), [3](#safety-net-ref-3))
+Urza popisuje spolky, které přizpůsobovaly příspěvky a dávky rizikům povolání. Rothbard odmítá považovat povinný převod za dar. Kritikovi, kterému záleží na dostupnosti pomoci, může jít právě o vymahatelné minimum, jež dobrovolný dar nezaručuje. Z morální námitky proti povinným platbám nelze vyčíst, kolik pomoci bude po jejich zrušení k dispozici. ([2](#safety-net-ref-2), [3](#safety-net-ref-3))
 
-### Město ztrácí svého hlavního zaměstnavatele
+### Když zanikne místní zaměstnavatel
 
-Před uzavřením fond ví, které rodiny potřebují tento pátek nájem a který pronajímatel přijme platební plán. Lokální kontrola může pomoc učinit rychlou a specifickou. Může také způsobit, že pomoc závisí na společenském postavení. Stejný šok, který vznáší nároky, může zničit členské příspěvky. Federace napříč městy může toto riziko diverzifikovat, pokud se jejich pracovní šoky liší. Potřebuje rezervy, závazky, které přežijí špatné roky a pravidlo pro domácnosti, které se nikdy nepřipojily.
+Znalost místních poměrů umožňuje fondu rychle reagovat, může ale vést i k závislosti žadatelů na společenském postavení. Pokud pracovní místa v různých regionech zanikají v odlišnou dobu, mohou se spolky o riziko podělit. Potřebují rezervy a pravidla pomoci nečlenům.
 
-Předpokládejme, že veřejná pomoc klesne o $100. Pokud soukromé dary vzrostou o $ 35 po započtení darů vysídlených jinde, hotovostní rozpočet klesne o $ 65. Pokud každý soukromý dolar poskytuje více služeb, menší rozpočet by mohl ještě dodat tolik jídel. Změřte si skutečná jídla, zmeškané domácnosti a zpožďte. Cena dosažení vzdálené domácnosti by mohla překročit průměr o širokou marži.
+Při porovnání rozpočtů je třeba zohlednit i dary přesunuté odjinud. Zajímejme se, kolika rodinám se skutečně podařilo zajistit jídlo a bydlení, jak rychle a kolik jich zůstalo bez pomoci.
 
-### Jedna studie, dva jmenovatelé
+### Jak velkou část dobročinnosti vytlačily veřejné výdaje?
 
-Gruber a Hungerman dorovnali výdaje šesti velkými americkými křesťanskými denominacemi s místními výdaji na New Deal. Používali variace spojené s politickým vlivem a institucionálními omezeními na úlevu. Pro příčinné čtení musí faktory, které posouvají veřejnou úlevu, ovlivnit církevní charitu prostřednictvím této úlevy, po kontrolách. Politický vliv, který nezávisle nasměruje další pomoc do stejných měst, by mohl tento závěr podkopat. ([4](#safety-net-ref-4))
+Gruber a Hungerman sledovali dobročinné výdaje šesti amerických církví v době rozšiřování pomoci v rámci programu New Deal. Využili rozdílů ve veřejných výdajích souvisejících s politickým vlivem v Kongresu a dluhovými limity jednotlivých států. Odhad předpokládá, že po zohlednění dalších okolností tyto faktory samy o sobě neovlivňovaly výdaje církví. ([4](#safety-net-ref-4))
 
-Odhadovaný pád byl velký v poměru k církevním výdajům, kolem 30 procent. Vysídlené výdaje byly malé vzhledem k výdajům New Deal, kolem 3 procent. Obě prohlášení mohou být přímá, protože veřejný program byl mnohem větší. To je důkaz pro vysídlení v tomto prostředí. Extrapolace náhrady dolaru za dolar by vyžadovala velmi odlišnou velikost, reakci na stažení symetrické s reakcí na expanzi a důkazy o jiných poskytovatelích. Charita přestavěná v průběhu desetiletí by se také mohla chovat jinak než ta, která čelí náhlému škrtu. ([4](#safety-net-ref-4))
+Odhadovaný úbytek odpovídal zhruba 30 % dobročinných výdajů církví a 3 % výdajů programu New Deal. Obě čísla vyjadřují tutéž změnu ve vztahu k různým rozpočtům. Z tehdejší reakce na rozšíření veřejné pomoci nelze určit, jak rychle by dobročinné organizace nahradily podporu zrušenou dnes. ([4](#safety-net-ref-4))
 
 ### Když odcházejí zdraví členové
 
-Vezměte si roční plán se 100 lidmi, kteří očekávají $ 900 v nárocích každý. Dalších 100 očekává $100 každý. Při jednotné prémii $ 600 je příjmy $ 120,000 a očekávané nároky jsou $ 100,000. Nyní nechte členy s nižším rizikem rozhodnout, zda se obnoví. Každý z nich přispívá $ 500 na výpadek $ 30,000 na skupinu s vyšším rizikem. Nejméně 60 musí zůstat, aby očekávané nároky byly pokryty před režií. Aritmetika implikuje žádnou předpověď o tom, kolik jich zůstane.
+Odejdou-li ze společného pojištění lidé s nižšími očekávanými výdaji, průměrné náklady vzrostou. Zda zůstane dost členů, záleží i na tom, jak vysoko si cení ochrany před budoucí nemocí.
 
-Pokud kupující soukromě znají svá rizika, růst cen může vyhnat srovnatelně levné členy, což opět zvyšuje průměrné náklady. Na některých trzích nejopatrnější lidé kupují více pojištění a přijímají více opatření. Výzkumy nalézají oba vzory. Podívejte se na náklady na marginální účastníky, kteří zohledňují, jak samotné pokrytí mění využití. Jednoduchá korelace mezi pokrytím a lékařskými účty mísí výběr s touto odpovědí. ([5](#safety-net-ref-5))
+Opatrnější lidé si také mohou pořídit rozsáhlejší pojištění a zároveň více dbát na prevenci. Srovnáním účtů různých pojištěnců se proto snadno zamění rozdíly v riziku za vliv samotného pojištění na využívání péče. ([5](#safety-net-ref-5))
 
-Rothbardova klasifikace rizik řeší jiný případ. Když pojistitel může identifikovat skupiny, nabíjení každého z jeho očekávaných nákladů může odstranit křížovou dotaci. Pacient, který již potřebuje $ 900 péče a má $ 200, má stále problém s financováním. Zaručená obnova zakoupená před nemocí může chránit stávajícího člena před reklasifikací. Dítě narozené s nákladnou podmínkou mimo takovou smlouvu stále potřebuje někoho, kdo by rozdíl financoval. ([3](#safety-net-ref-3))
+Rothbard rozebírá stanovení pojistného podle očekávaného rizika. Pro člověka, jehož očekávané účty přesahují příjem, tím problém s financováním nezmizí. Zaručené obnovení smlouvy může dosavadní členy chránit před pozdějším růstem rizika. Kdo se narodí s nemocí vyžadující nákladnou léčbu, může potřebovat podporu už při první možnosti vstupu. ([3](#safety-net-ref-3))
 
-### Co by se počítalo jako lepší odpověď?
+### Jakou ochranu přinesl program Medicaid?
 
-Oregon přidělil šanci požádat o Medicaid podle loterie. Vědci použili tuto variaci k odhadu vlivu získání pokrytí pro lidi, jejichž pokrytí se změnilo prostřednictvím loterie. Odhadují pokles pravděpodobnosti mimokapesních výdajů o 4,48 procenta nad 30 procent příjmů domácností. 95procentní interval spolehlivosti pro snížení běžel z 0,69 na 8,26 bodu. Zjistili také méně pozitivních depresních obrazovek. Několik fyzických ukazatelů nevykazovalo žádné statisticky významné zlepšení za zhruba dva roky. Krátké následné a nepřesné odhady ponechávají prostor pro účinky, které by studie mohla vynechat. ([6](#safety-net-ref-6))
+V Oregonu rozhodoval los o tom, kteří dospělí s nízkým příjmem smějí požádat o pojištění Medicaid. U lidí, jejichž účast závisela na výsledku losování, odhadli výzkumníci pokles pravděpodobnosti, že přímé výdaje na léčbu překročí 30 % příjmu domácnosti, o 4,48 procentního bodu. Podle 95% intervalu spolehlivosti se pokles pohyboval mezi 0,69 a 8,26 bodu. Ubylo lidí s pozitivním výsledkem orientačního vyšetření na depresi. Změny průměrného krevního tlaku zůstaly asi po dvou letech nejisté. ([6](#safety-net-ref-6))
 
-Tento výsledek stanoví konkrétní referenční hodnotu finanční ochrany. Experiment porovnal získání Medicaid s alternativami, které jsou k dispozici těmto žadatelům. Nikdy nerandizovala města mezi konkurenčními ústavními systémy. Porovnejte dobrovolnou federaci na stejné definici těžkostí, se stejnou populací v ohrožení, včetně nečlenů a lidí, které odvrací. Poté nahlaste zdroje, nutkání a vyloučení, které každý systém vyžaduje. Upřednostňování dobrovolných institucí je nejvíce informativní, když může specifikovat, co se stane s posledním nefinancovaným nárokem.
+Dobrovolnou alternativu lze hodnotit při stejné hranici finanční tísně a u stejné skupiny ohrožených osob včetně odmítnutých žadatelů. Oregonský pokus tyto možnosti přímo nesrovnával.
 
 <a id="safety-net-new-cs"></a>
 
-### Když dárci patří i továrna
+### Když na pomoc přispívají zaměstnavatelé
 
-Majitel továrny hradí polovinu rozpočtu místního fondu potravinové pomoci. V pondělí začne stávka. Ředitel fondu v tichosti odloží schválení poukázek na potraviny pro rodiny stávkujících, dokud majitel neobnoví svůj příslib daru. V pátek se dělníci se zaměstnavatelem dohodnou. V sobotu fond rozešle všechny poukázky. Roční kontrola výdajů zjistí, že stejně potřebné rodiny dostaly stejnou částku. Přehled o tom, kdo měl ve čtvrtek co dát k večeři, by ukázal něco jiného.
+Závislost na jednom velkém dárci může ovlivnit načasování pomoci. Když se během stávky opozdí podpora, vyjednávací pozice zaměstnanců může zeslábnout, i když fond nakonec všechny žádosti schválí.
 
-Socialistická námitka se obejde bez domněnek o spiknutí. Správce, který se snaží udržet výdejnu potravin v chodu, může předjímat přání dárce i bez přímého pokynu. Dělníci, kteří čekají průtahy, mohou hlasovat proti stávce ještě předtím, než o pomoc požádá první rodina. Majitel získává výhodu při vyjednávání, i když chce upřímně mírnit chudobu. Jak věrohodný je první předpoklad, že se firemní dary řídí strategickými zájmy?
+Správce může předjímat reakci zaměstnavatele i bez přímého pokynu. K posouzení této námitky potřebujeme vedle dokladů o strategických zájmech dárců také informace o tom, jak příjemci prostředky rozdělují.
 
-Marianne Bertrandová a její kolegové zkoumali nadace spojené s velkými americkými firmami. V pracovní verzi uvádějí, že v obvodu přibylo darů, když jeho zástupce v Kongresu získal místo ve výboru důležitém pro danou firmu. V časopiseckém článku odhadují, že politická motivace může stát za 6,3 % firemních darů. Firma ovšem může poslat peníze do politicky zajímavého obvodu a nechat příjemce nestranně rozdělit každý dolar. Pravděpodobnost, že ředitel fondu odloží výplatu, nám studie neřekne. ([7](#safety-net-ref-7), [10](#safety-net-ref-10))
+Marianne Bertrandová a její kolegové zkoumali nadace spojené s velkými americkými firmami. V pracovní verzi uvádějí, že v obvodu přibylo darů, když jeho zástupce v Kongresu získal místo ve výboru důležitém pro danou firmu. V časopiseckém článku odhadují, že politická motivace může stát za 6,3 % firemních darů. Firma ovšem může poslat peníze do politicky zajímavého obvodu a nechat příjemce nestranně rozdělit každý dolar. ([7](#safety-net-ref-7), [10](#safety-net-ref-10))
 
 ### Stávka se spojenci za hranicemi města
 
-Během britské stávky horníků v letech 1984–1985 začaly soudy zabavovat odborové prostředky. Diarmaid Kelliher sleduje, jak horníci z údolí Dulais v jižním Walesu a jejich rodiny navázali spolupráci s londýnskými aktivisty. Skupina Lesbians and Gays Support the Miners vybrala na kulturních akcích, v pouličních sbírkách a dalšími způsoby kolem 20 000 liber. Podle vlastního odhadu uhradila během sporu čtvrtinu účtů místní komunity. Tento podíl odhadli sami organizátoři. Historický rozbor dokládá skutečnou pomoc mimo dosah místního zaměstnavatele. Jak se vedlo méně známým hornickým obcím, zůstává otevřené. ([8](#safety-net-ref-8))
+Během britské stávky horníků v letech 1984–1985 začaly soudy zabavovat odborové prostředky. Diarmaid Kelliher sleduje, jak horníci z údolí Dulais v jižním Walesu a jejich rodiny navázali spolupráci s londýnskými aktivisty. Skupina Lesbians and Gays Support the Miners vybrala na kulturních akcích, v pouličních sbírkách a dalšími způsoby kolem 20 000 liber. Podle vlastního odhadu uhradila během sporu čtvrtinu účtů místní komunity. Tento podíl odhadli sami organizátoři. Historický rozbor dokládá skutečnou pomoc mimo dosah místního zaměstnavatele. Jak se vedlo méně známým hornickým obcím, zůstává otevřené. ([8](#safety-net-ref-8), [11](#safety-net-ref-11))
 
 Také veřejný nárok může pravidly přístupu zvýhodnit jednu stranu sporu. V roce 1988 Nejvyšší soud USA potvrdil federální omezení potravinových poukázek. Domácnost stávkujícího, na něhož se pravidlo vztahovalo, si mohla zachovat dosavadní nárok. Výpadek příjmu kvůli stávce jí však nemohl založit nový nárok ani zvýšit příděl. Většina soudců uznala snahu nikoho ve sporech mezi zaměstnanci a zaměstnavateli nezvýhodňovat za legitimní cíl. Odbory se mohou právem ptát, proč se při stejném propadu příjmů pomoc liší podle toho, zda se zaměstnanci rozhodli postupovat společně. ([9](#safety-net-ref-9))
 
-### Dostane se rodina díky odvolání k jídlu do čtvrtka?
+### Jak zajistit pomoc během odvolání?
 
 Dobrovolný svaz spolků by mohl před vznikem sporu vybírat neodvolatelné příspěvky, chránit jména žadatelů před dárci a po dobu odvolání poskytovat předběžnou pomoc. Mohli by ho spravovat sami pracovníci. Příklad z Dulais tak dostává váhu jako projev organizované solidarity. Obec příliš chudá na vytvoření rezerv ovšem stále potřebuje závazný příslib zvenčí. Zákonný nárok opřený o širší daňovou základnu má skutečnou výhodu, pokud rodinám zajistí jídlo i po vyčerpání peněz ze sbírky.
 
@@ -7436,9 +7436,9 @@ Charity and Health Care entries. See Man, Economy, and State with Power and Mark
 
 <a id="safety-net-ref-4"></a>
 
-**4.** Jonathan Gruber and Daniel M. Hungerman (2007). [Faith-based charity and crowd-out during the Great Depression](<https://ideas.repec.org/a/eee/pubeco/v91y2007i5-6p1043-1069.html>)
+**4.** Jonathan Gruber and Daniel M. Hungerman (2007). [Faith-based charity and crowd-out during the Great Depression](<https://dl.dropboxusercontent.com/s/v6ae2q7qdtbj0am/Faith-Based%20Crowdout.pdf>)
 
-Journal of Public Economics 91(5–6), pp. 1043–1069, abstract. Compare the denominators of the authors’ two spending estimates. / Journal of Public Economics 91(5–6), s. 1043–1069, abstraktní. Porovnejte jmenovatele dvou odhadů výdajů autorů.
+Journal of Public Economics 91 (2007), Tables 4–6 and conclusions, p. 1064. / Journal of Public Economics 91 (2007), tab. 4–6 a závěry na s. 1064.
 
 <a id="safety-net-ref-5"></a>
 
@@ -7450,7 +7450,7 @@ Journal of Economic Perspectives 25(1), pp. 115–138. The abstract contrasts ad
 
 **6.** Katherine Baicker and colleagues (2013). [The Oregon Experiment — Effects of Medicaid on Clinical Outcomes](<https://pmc.ncbi.nlm.nih.gov/articles/PMC3701298/>)
 
-New England Journal of Medicine 368, pp. 1713–1722. Study design, statistical analysis, Table 2 on clinical outcomes and Table 4 on financial hardship. / New England Journal of Medicine 368, s. 1713–1722. Návrh studie, statistická analýza, tabulka 2 o klinických výsledcích a tabulka 4 o finančních potížích.
+New England Journal of Medicine 368 (2013), Tables 2 and 4, instrumental variables estimates. / New England Journal of Medicine 368 (2013), tab. 2 a 4, odhady metodou instrumentálních proměnných.
 
 <a id="safety-net-ref-7"></a>
 
@@ -10716,69 +10716,49 @@ The published abstract traces changing support for enterprise councils among man
 
 <a id="warlords-en"></a>
 
-## Would private protection turn into government?
+## When can a private security provider acquire political power?
 
 [Česky](#warlords-cs) · [Sources](#warlords-refs) · [Audit](#audit-warlords) · [Contents](#index)
 
-An armed firm could become a government. Losing customers can deter misconduct while customers can still leave. Once the firm can collect from people who cancel, its incentives change. There is also a peaceful route to concentrated power. A network that settles disputes can acquire the last word over who may enforce a judgment.
+A security firm can acquire powers of government if it can collect compulsory payments across a territory or decide whose claims may be enforced there. The strongest objection to private protection is that the people who benefit from imposing these terms may also control the means of resisting them. A comparison with public policing has to ask how either institution can be challenged when the people in charge abuse their powers. ([1](#warlords-ref-1))
 
-### What happens the day the contract ends?
+### When competition can restrain violence
 
-Imagine that merchants hire a patrol to guard a port. One year they switch contractors. The old patrol still controls the gates. It offers to keep cargo moving for a fee on every shipment, including shipments from firms that canceled. It promises to maintain the lights and cut theft. Should the merchants believe the patrol will give up a profitable business just to become a gang?
+Rothbard argues that an insurer liable for losses has reason to prevent violence and settle disputes without costly confrontations. Urza adds that rival providers and other businesses have a stake in preventing a single firm from taking control. For these incentives to protect residents, rivals must be able to operate safely and clients must be able to terminate a contract without reprisals. ([2](#warlords-ref-2), [3](#warlords-ref-3))
 
-In an online essay, Robert Murphy recounts being asked twice in a few weeks about private warlords. He asks readers to compare the same population under two sets of rules. That is a useful discipline. Give the port its actual merchants, unequal resources and ambitious officers in both cases. A public port police chief can abuse control of the same gates. Whether residents can remove either chief without permission from the chief is an institutional question. ([1](#warlords-ref-1))
+A provider might have more to gain by joining an agreement to divide the territory than by helping an excluded competitor. Even where insurers would lose money, armed employees may be able to keep the proceeds of extortion while leaving the company liable for damages. A financial guarantee provides a check only if an independent party can establish a violation, release the funds and impose a loss on those who control the decision.
 
-### Why avoiding a fight can pay both sides
+Olson’s account of the stationary bandit explains why a stable system of extortion may also provide valuable protection. Someone expecting to collect a share of local income for many years gains from keeping businesses productive and suppressing theft by others. Falling crime rates are therefore compatible with continued coercion. ([4](#warlords-ref-4))
 
-Rothbard argues that an insurer saves money when it prevents losses and that fighting other patrols is expensive. He also thinks an aspiring ruler would face the additional cost of building the machinery of government. Urza points to the interests of rival agencies and businesses with resources to resist. He explicitly allows that the agencies could combine and take over. ([2](#warlords-ref-2), [3](#warlords-ref-3))
+### How shared standards can become compulsory
 
-Consider a proposed safeguard. A patrol deposits $300,000 with a custodian outside the port. An independent panel can release the deposit to merchants if the patrol blocks a duly appointed replacement. Assume the patrol values a takeover at $200,000 after all other costs, relative to leaving peacefully. If it expects a 90% chance of forfeiture, the expected loss is $270,000. A firm maximizing expected money leaves. At 20%, the expected loss falls to $60,000 and the same firm stays.
+Nozick considers a different route to a minimal state. Clients have an interest in resisting enforcement procedures that expose them to a serious risk of wrongful punishment. A dominant association may be able to prohibit procedures it considers unreliable. On Nozick’s account, those disadvantaged by such prohibitions may be owed compensation, potentially in the form of protection. The argument concerns how authority could arise consistently with individual rights. It gives no estimate of the likelihood of that outcome. ([6](#warlords-ref-6), [7](#warlords-ref-7))
 
-The figures are invented. The important question is who controls the evidence and the deposit. An independent gate log and a custodian beyond the patrol’s reach make the first case more plausible. The patrol might control both. Officers might also keep the proceeds personally while shareholders lose the deposit. In that case the calculation describes the wrong decision maker.
+As Eric Mack points out, several agencies can recognize a common appeals procedure and still compete. The critical question is whether an independent provider that meets the same standards can serve willing clients. If established firms can block entry by force and nobody can review their assessment, they collectively exercise a power over outsiders that ordinary contract terms cannot explain. ([7](#warlords-ref-7))
 
-### A quiet port can still be paying tribute
+### Evidence from Medellín
 
-Mancur Olson’s stationary bandit has a long enough horizon to benefit when local production grows. Such a ruler may suppress theft and maintain useful infrastructure in order to collect more revenue. If one patrol can dominate the gates without a battle, the high cost of fighting could induce merchants to submit. A fall in theft is compatible with both stories. ([4](#warlords-ref-4))
+In 1987, changes to administrative boundaries in Medellín assigned some nearby blocks to public offices at different distances. Blattman and colleagues compared matched blocks across the new boundaries. They used survey responses about how often public authorities and local gangs intervened in 17 types of disputes or disorder. ([5](#warlords-ref-5))
 
-There is a real example of why the distinction matters. In Medellín, Colombia, researchers studied a 1987 boundary change that put otherwise nearby blocks at different distances from state security services. Over time, gangs took on more governing functions in places made closer to state security, especially where potential drug profits were high. Gang leaders described keeping order to protect those profits from police intervention. ([5](#warlords-ref-5))
+For each 100 metres closer to the assigned public offices, the estimated increase in the gang governance index was 0.019 on a zero-to-one scale. The corresponding estimate for public authorities was 0.011. The difference between the two estimates was statistically inconclusive. The authors also found no clear change in residents’ assessments of gang legitimacy. The frequency of intervention tells us little about whether residents accept a group’s right to govern. ([5](#warlords-ref-5))
 
-These were criminal organizations operating alongside a state. The study cannot tell us how often voluntary patrols would turn predatory. It does challenge a tempting inference from seeing an armed group settle neighborhood disputes to believing that residents can dismiss it.
-
-### Could a state emerge without a takeover?
-
-Suppose the patrol leaves peacefully. A dozen firms now honor one another’s judgments under a common appeals procedure. A new insurer wants to join. Existing members fear that its cheap hearings expose clients to mistaken seizures. Who decides whether its procedures are safe?
-
-Robert Nozick offers a possible route from competing protection to a minimal state. A large network can attract customers because conflicts within it are easier to resolve. Clients may authorize resistance to procedures whose fairness and reliability are unknown. An association strong enough to act on its own assessment can become the effective final arbiter. In Nozick’s argument, restrictions on independent enforcement that disadvantage people can generate duties to compensate them, often by providing protection. This is a proposed moral justification for a possible sequence of events. It supplies no forecast of how often the sequence occurs. ([6](#warlords-ref-6), [7](#warlords-ref-7))
-
-Eric Mack questions a crucial step. Agencies can use the same appeals process while competing on coverage, price and procedures. Imagine two networks that accept each other’s judgments, allow either to leave and submit safety disputes to a panel neither controls. Shared standards alone cannot establish that one organization commands both. ([7](#warlords-ref-7))
-
-Now let incumbents refuse to recognize any award from the newcomer and forcibly prevent it from enforcing even independently reviewed claims. The number of company logos has stayed the same. The incumbents collectively decide who may act. Calling this a market leaves the central objection intact. A further criticism in An Anarchist FAQ asks whose choice matters on premises controlled by an employer or landlord. A port owner might switch patrols easily while a dockworker has no comparable say over searches or detention. ([8](#warlords-ref-8))
-
-### What would change the verdict?
-
-Look for contested handovers, including failed attempts. Follow who controlled the gates after cancellation, whether a replacement actually operated, whether dissenters kept shipping and who paid to reverse wrongful seizures. For the quieter route, track what happens when an outsider passes the safety tests that incumbents themselves meet. Can it serve willing clients without asking a rival’s permission?
-
-Repeated peaceful transfers under financial pressure and successful challenges by small entrants would strengthen the case for private checks on power. Forced fees after cancellation or an unreviewable veto would defeat that claim for the port. A fair comparison would record the same failures under public policing, including the cost and time it takes residents to obtain a remedy.
+This comparison depends on the boundaries separating otherwise similar blocks and on reporting behavior being comparable across them. Interviews suggest that maintaining order can help gangs protect revenue from illicit markets. The findings challenge the expectation that greater access to public authorities will always displace armed groups. Gangs operating alongside a state provide little basis for estimating how often a lawful security business would turn to extortion. ([5](#warlords-ref-5))
 
 <a id="warlords-new-en"></a>
 
-### Three bids for the same search
+### Whose interests does a security contract protect?
 
-Three firms bid to guard a block of flats. Each promises to stop strangers at the entrance. The owner asks which firm will also search the bags of tenants bringing neighbors to a meeting about broken heating. One refuses and loses the contract. The other two compete over the price. Even if no guard can demand tribute, the owner can still buy a service that makes collective action dangerous.
+A criticism developed in An Anarchist FAQ concerns the distribution of authority within private property. A landlord can switch security contractors while retaining control over the instructions given to each of them. Tenants may bear the costs of intrusive practices even if competition among providers is vigorous. The same issue arises for employees when the employer chooses the guards. ([8](#warlords-ref-8))
 
-The socialist challenge concerns who gets to define good performance. A landlord can switch contractors without moving a single brick. A tenant who wants a different guard may have to move a whole family. A low complaint count could mean that everyone feels safe or that the people most likely to complain expect the lease to end. ([8](#warlords-ref-8))
+A tenant’s lease can give the tenant rights against the owner. The practical value of those rights depends on access to evidence, independent representation and an enforceable remedy before retaliation makes the claim prohibitively expensive. Desmond and Valdez describe landlords discouraging emergency calls and evicting victims of domestic violence in response to municipal nuisance rules in Milwaukee. The pressure in that study came from a public sanction. Its relevance here is the conflict between an owner’s incentives and a resident’s ability to seek protection. ([9](#warlords-ref-9))
 
-### When calling for help threatens a tenancy
+### Access to a remedy
 
-Matthew Desmond and Nicol Valdez examined every notice issued under Milwaukee’s nuisance property rules over two years. Owners faced municipal sanctions for problems on their premises. Domestic violence generated nearly a third of citations. The researchers describe landlords discouraging emergency calls and responding to abuse by evicting women who suffered it. A rule meant to improve order could make a resident afraid to call for protection. ([9](#warlords-ref-9))
+Cassidy and Currie used the gradual rollout of free representation in New York City housing court to estimate what changed for tenants who gained counsel because the program became available. In Table 3, column 2, the estimated probability of an eviction warrant being executed fell by 8.4 percentage points, with a standard error of 2.1 points. Comparing cases at the same address in column 4 gave a smaller estimate of 5.8 points with a standard error of 3.4 points. The latter estimate is compatible with no effect at the conventional 5% significance level. ([10](#warlords-ref-10), [11](#warlords-ref-11))
 
-Here a public authority supplied the incentive. Repealing the penalty could remove one reason to silence residents. An owner trying to postpone a costly repair already has another. The Milwaukee records tell us about landlord responses to official pressure. They cannot establish how often guards would search a tenant for organizing a meeting. ([9](#warlords-ref-9))
+This interpretation requires the rollout to influence outcomes through representation and to be separable from other changes in local eviction risk. The study addresses a tenant’s ability to defend possession in a public court. Whether tenants could secure comparable remedies against a private provider remains open.
 
-### Let the resident bring the claim
-
-Mike Cassidy and Janet Currie used the rollout of free housing lawyers in New York City and court records by address from 2016 to 2019. Tenants who gained representation were less likely to face eviction warrants or actual eviction. The comparison depends on expanding access to counsel being separable from other changes in local eviction risk. Even a successful defense against eviction leaves the question of compensation for a search unanswered. ([10](#warlords-ref-10))
-
-A libertarian can start from the tenant’s rights under the lease. Renting out a home gives up some control over it. A tenants’ association could buy legal cover independently and require the patrol to post a bond payable directly to residents after an adverse ruling. The decisive case is the resident whose landlord refuses those terms. Can she still prevent an unauthorized search, obtain a hearing before renewal and collect damages without her opponent’s permission? Count people who moved away after complaining. If only owners can enforce awards against guards, competitive bidding has protected the customer at the expense of the person being policed.
+The most informative comparison would include failed attempts to replace a provider, claims by people who never hired it and judgments that went unenforced. It would also track residents who moved away after complaining. A low number of complaints can reflect good service or the cost of challenging the people responsible for it.
 
 ### How many evictions could an independent lawyer prevent?
 
@@ -10792,69 +10772,49 @@ A right on paper buys little if only a landlord can afford to invoke it. A tenan
 
 <a id="warlords-cs"></a>
 
-## Proměnila by se soukromá ochrana ve vládu?
+## Kdy může soukromá bezpečnostní agentura získat politickou moc?
 
 [English](#warlords-en) · [Prameny](#warlords-refs) · [Audit](#audit-warlords) · [Obsah](#index)
 
-Ozbrojená firma by se mohla stát vládou. Ztráta zákazníků může odradit od pochybení, zatímco zákazníci mohou ještě odejít. Jakmile firma může vybírat od lidí, kteří ruší, její pobídky se mění. Existuje také poklidná cesta ke soustředěné moci. Síť, která řeší spory, může získat poslední slovo o tom, kdo může vymáhat rozsudek.
+Bezpečnostní agentura může získat pravomoci vlády, pokud na určitém území dokáže vynutit povinné platby nebo rozhodovat, čí nároky se smějí vymáhat. Nejsilnější námitka proti soukromé ochraně spočívá v tom, že lidé, kterým vnucené podmínky prospívají, mohou zároveň ovládat prostředky potřebné k odporu. Při srovnání s veřejnou policií je třeba u obou institucí zkoumat, jak se lidé mohou bránit zneužití pravomoci. ([1](#warlords-ref-1))
 
-### Co se stane v den, kdy skončí smlouva?
+### Kdy může konkurence omezit násilí
 
-Představte si, že si obchodníci najmou hlídku, aby hlídala přístav. Jeden rok mění dodavatele. Stará hlídka stále ovládá brány. Nabízí, že udrží náklad v pohybu za poplatek za každou zásilku, včetně zásilek od firem, které zrušily. Slibuje, že udrží světla a přeruší krádež. Měli by obchodníci věřit, že se hlídka vzdá výnosného byznysu jen proto, aby se stala gangem?
+Podle Rothbarda má pojišťovna, která hradí vzniklé škody, důvod násilí předcházet a řešit spory bez nákladných střetů. Urza dodává, že konkurenční agentury i další podniky mají zájem zabránit tomu, aby jedna firma ovládla celé území. Aby tyto zájmy chránily obyvatele, musejí konkurenti mít možnost bezpečně působit a klienti musejí mít možnost vypovědět smlouvu bez obav z odvety. ([2](#warlords-ref-2), [3](#warlords-ref-3))
 
-V online eseji Robert Murphy vypráví, že byl dvakrát během několika týdnů dotázán na soukromé vojevůdce. Žádá čtenáře, aby stejnou populaci porovnali podle dvou souborů pravidel. To je užitečná disciplína. Dejte přístavu své skutečné obchodníky, nerovné zdroje a ambiciózní důstojníky v obou případech. Šéf veřejné přístavní policie může zneužít kontrolu nad stejnými branami. Zda mohou obyvatelé odstranit jednoho z náčelníků bez povolení, je institucionální otázka. ([1](#warlords-ref-1))
+Pro agenturu může být výhodnější přistoupit na dohodu o rozdělení území než pomoci vytlačovanému konkurentovi. I kdyby pojišťovny prodělaly, ozbrojení zaměstnanci si mohou ponechat výpalné a odpovědnost za škody přenechat firmě. Finanční záruka může takové jednání omezit, jen když nezávislá strana dokáže prokázat porušení pravidel, uvolnit prostředky k náhradě škod a zajistit, aby ztrátu pocítili i lidé, kteří o jednání rozhodli.
 
-### Proč se vyhnout boji může platit obě strany
+Olsonův model usedlého bandity vysvětluje, proč i dlouhodobé vybírání výpalného může provázet užitečná ochrana. Kdo očekává, že bude po mnoho let získávat podíl z místních příjmů, má zájem na prosperitě podniků a potírání krádeží páchaných ostatními. Kriminalita proto může klesat i tam, kde donucení přetrvává. ([4](#warlords-ref-4))
 
-Rothbard tvrdí, že pojistitel šetří peníze, když brání ztrátám a že bojovat s jinými hlídkami je drahé. Myslí si také, že začínající vládce by čelil dodatečným nákladům na vybudování mašinérie vlády. Urza poukazuje na zájmy konkurenčních agentur a podniků se zdroji na odpor. Výslovně umožňuje, aby se agentury mohly spojit a převzít. ([2](#warlords-ref-2), [3](#warlords-ref-3))
+### Jak se ze společných pravidel mohou stát pravidla povinná
 
-Zvažte navrhovanou pojistku. Hlídka uloží $300,000 s kustodem mimo přístav. Nezávislý panel může uvolnit zálohu obchodníkům, pokud hlídka zablokuje řádně jmenovanou náhradu. Předpokládejme, že hlídka si po všech ostatních nákladech cení převzetí na $200,000, vzhledem k pokojnému odchodu. Pokud očekává 90% šanci na propadnutí, očekávaná ztráta je $ 270,000. Firma maximalizující očekávané peníze odchází. Na 20%, očekávaná ztráta klesá na $ 60,000 a stejná firma zůstává.
+Nozick uvažuje o jiné cestě ke vzniku minimálního státu. Klienti mají zájem bránit se postupům, které je vystavují značnému riziku neoprávněného trestu. Dominantní sdružení může být dost silné na to, aby zakázalo postupy, které považuje za nespolehlivé. Podle Nozicka může lidem znevýhodněným takovým zákazem vzniknout nárok na náhradu, třeba v podobě poskytnutí ochrany. Argument zkoumá, jak by mohla vzniknout státní moc při zachování práv jednotlivců. Pravděpodobnost takového vývoje neodhaduje. ([6](#warlords-ref-6), [7](#warlords-ref-7))
 
-Čísla jsou vymyšlená. Důležitou otázkou je, kdo kontroluje důkazy a vklad. Nezávislá brána a správce mimo dosah hlídky činí první případ věrohodnějším. Hlídka může ovládat obojí. Strážníci by si také mohli výtěžek ponechat osobně, zatímco akcionáři o vklad přijdou. V takovém případě je ve výpočtu napsáno nesprávný rozhodovací orgán.
+Eric Mack upozorňuje, že několik agentur může uznávat společné odvolací řízení a přitom si dál konkurovat. Rozhodující je, zda nezávislá agentura splňující stejné podmínky může nabízet služby zájemcům. Pokud jí zavedené firmy mohou silou bránit ve vstupu na trh a jejich posouzení nikdo nepřezkoumá, vykonávají společně moc i nad lidmi, kteří s nimi žádnou smlouvu neuzavřeli. ([7](#warlords-ref-7))
 
-### Tichý přístav může stále vzdávat hold
+### Výzkum v Medellínu
 
-Stacionární bandita Mancur Olson má dostatečně dlouhý horizont, aby mohl těžit, když místní produkce roste. Takový vládce může potlačit krádež a udržovat užitečnou infrastrukturu, aby získal větší příjmy. Pokud jedna hlídka dokáže ovládnout brány bez bitvy, vysoké náklady na boj by mohly přimět obchodníky k předložení. Pokles krádeží je slučitelný s oběma příběhy. ([4](#warlords-ref-4))
+Po změně správních hranic v Medellínu v roce 1987 začaly některé sousední bloky domů spadat pod různě vzdálené úřady. Blattman a jeho kolegové porovnali dvojice podobných bloků na opačných stranách nových hranic. V průzkumu zjišťovali, jak často veřejné instituce a místní gangy zasahovaly v sedmnácti typech sporů a případů narušení pořádku. ([5](#warlords-ref-5))
 
-Existuje skutečný příklad, proč na rozlišení záleží. V kolumbijském Medellínu vědci studovali změnu hranic z roku 1987, která postavila jinak blízké bloky do různých vzdáleností od státních bezpečnostních služeb. V průběhu času gangy převzaly více řídících funkcí v místech, která se přiblížila státní bezpečnosti, zejména tam, kde byly potenciální zisky z drog vysoké. Vůdci gangů popsali, že udržují pořádek na ochranu těchto zisků před policejním zásahem. ([5](#warlords-ref-5))
+Na každých sto metrů, o které byl příslušný úřad blíž, připadal odhadovaný nárůst indexu zapojení gangů do místní správy o 0,019 na škále od nuly do jedné. U veřejných institucí činil odpovídající odhad 0,011. Rozdíl mezi oběma odhady nebyl statisticky průkazný. Autoři nezjistili ani přesvědčivou změnu v tom, nakolik obyvatelé považovali moc gangů za oprávněnou. Z četnosti zásahů lze těžko usuzovat na to, zda lidé uznávají právo skupiny vládnout. ([5](#warlords-ref-5))
 
-Jednalo se o zločinecké organizace působící po boku státu. Studie nám nemůže říci, jak často by se dobrovolné hlídky staly dravými. Zpochybňuje lákavý závěr od toho, že ozbrojená skupina urovná spory v sousedství, až po přesvědčení, že ji obyvatelé mohou odmítnout.
-
-### Mohl by se stát objevit bez převzetí?
-
-Předpokládejme, že hlídka pokojně odejde. Desítka firem se nyní navzájem ctí rozsudky v rámci společného odvolacího řízení. Nový pojistitel se chce připojit. Stávající členové se obávají, že jeho levné slyšení vystavují klienty chybným záchvatům. Kdo rozhoduje o tom, zda jsou její postupy bezpečné?
-
-Robert Nozick nabízí možnou cestu od konkurenční ochrany do minimálního stavu. Velká síť může přilákat zákazníky, protože konflikty uvnitř ní se snadněji řeší. Klienti mohou povolit odolnost vůči postupům, jejichž spravedlnost a spolehlivost nejsou známy. Sdružení dostatečně silné na to, aby působilo na vlastní posouzení, se může stát účinným konečným arbitrem. V Nozickově argumentu mohou omezení nezávislého vymáhání, která znevýhodňují lidi, vytvářet povinnosti k jejich odškodnění, často tím, že poskytuje ochranu. Jedná se o navrhované morální ospravedlnění možného sledu událostí. Neplní žádnou předpověď, jak často se posloupnost vyskytuje. ([6](#warlords-ref-6), [7](#warlords-ref-7))
-
-Eric Mack zpochybňuje zásadní krok. Agentury mohou používat stejný odvolací proces a zároveň soutěžit o pokrytí, cenu a postupy. Představte si dvě sítě, které vzájemně přijímají rozsudky, umožňují buď odejít, a předkládat bezpečnostní spory panelu ani jednomu z nich. Sdílené standardy samy o sobě nemohou stanovit, že jedna organizace přikazuje obojí. ([7](#warlords-ref-7))
-
-Nyní ať úřadující odmítají uznat jakékoli ocenění od nováčka a násilím mu brání v prosazování i nezávisle přezkoumávaných nároků. Počet firemních log zůstal stejný. Úřadující kolektivně rozhodují o tom, kdo může jednat. Nazývat to trhem ponechává ústřední námitku nedotčenou. Další kritika v An Anarchist FAQ se ptá, na čí výběr záleží v prostorách ovládaných zaměstnavatelem nebo pronajímatelem. Majitel přístavu by mohl snadno změnit hlídky, zatímco dokař nemá žádné srovnatelné slovo nad prohlídkami nebo zadržením. ([8](#warlords-ref-8))
-
-### Co by to verdikt změnilo?
-
-Hledejte sporné předání, včetně neúspěšných pokusů. Sledujte, kdo po zrušení ovládal brány, zda skutečně fungovala náhrada, zda disidenti udržovali dopravu a kdo zaplatil za zvrácení neoprávněného zabavení. Pro tišší trasu sledujte, co se stane, když outsider projde bezpečnostními testy, které se samy setkají. Může sloužit ochotným klientům, aniž by požádal o svolení soupeře?
-
-Opakované mírové transfery pod finančním tlakem a úspěšné výzvy malých účastníků by posílily důvody pro soukromé kontroly moci. Nucené poplatky po zrušení nebo nepřezkoumatelném vetu by tento nárok na přístav porazily. Spravedlivé srovnání by zaznamenalo stejná selhání v rámci veřejné policie, včetně nákladů a času, který obyvatelům trvá získání nápravy.
+Srovnání předpokládá, že nové hranice oddělily jinak podobné bloky a že se ochota vypovídat o činnosti gangů na obou stranách systematicky nelišila. Rozhovory naznačují, že udržování pořádku může gangům pomáhat chránit příjmy z nelegálních trhů. Výsledky zpochybňují představu, že lepší dostupnost veřejných služeb vždy vytlačí ozbrojené skupiny. Z činnosti gangů působících vedle státu však sotva odhadneme, jak často by legální bezpečnostní agentura začala vybírat výpalné. ([5](#warlords-ref-5))
 
 <a id="warlords-new-cs"></a>
 
-### Tři nabídky na tutéž prohlídku
+### Čí zájmy chrání smlouva o ostraze?
 
-O ostrahu bytového domu soutěží tři firmy. Každá slibuje, že u vchodu zastaví cizí lidi. Majitel se ptá, která bude navíc prohledávat tašky nájemníků, kteří svolávají sousedy na schůzi kvůli porouchanému topení. Jedna odmítne a o zakázku přijde. Zbylé dvě soutěží cenou. I když si žádný strážný nemůže vynutit výpalné, majitel si stále může koupit službu, která lidem ztíží společný postup.
+Jedna z námitek v An Anarchist FAQ se týká rozdělení pravomocí na soukromém pozemku. Pronajímatel může měnit bezpečnostní agentury a přitom každé zadat stejné pokyny. Důsledky nepřiměřených zásahů mohou nést nájemníci i při silné konkurenci mezi poskytovateli. Podobné postavení mají zaměstnanci, když o výběru ostrahy rozhoduje zaměstnavatel. ([8](#warlords-ref-8))
 
-Socialistická námitka míří na to, kdo rozhoduje, co je dobře odvedená práce. Pronajímatel může vyměnit dodavatele a nemusí přitom hnout jedinou cihlou. Nájemník, který chce jiného strážného, možná musí přestěhovat celou rodinu. Málo stížností může znamenat, že se všichni cítí bezpečně, ale také to, že kdo by měl důvod si stěžovat, čeká za stížnost konec nájmu. ([8](#warlords-ref-8))
+Nájemní smlouva může nájemníkovi přiznávat práva vůči vlastníkovi. Jejich praktická hodnota závisí na přístupu k důkazům, nezávislém zastoupení a možnosti včas vymoci nápravu, než případná odveta spor příliš prodraží. Desmond a Valdezová popisují, jak pronajímatelé v Milwaukee v reakci na městskou vyhlášku o narušování pořádku odrazovali nájemníky od tísňového volání a vystěhovávali oběti domácího násilí. Tlak v tomto případě vyvolala hrozba sankce ze strany města. Pro naši otázku je důležitý střet mezi zájmem vlastníka a možností obyvatel přivolat pomoc. ([9](#warlords-ref-9))
 
-### Když přivolání pomoci ohrozí nájem
+### Jak se domoci nápravy
 
-Matthew Desmond a Nicol Valdezová prozkoumali všechny případy, kdy město Milwaukee během dvou let podle místní vyhlášky vytklo majitelům problémy v jejich domech. Majitelům hrozily sankce. Téměř třetina případů souvisela s domácím násilím. Autoři popisují pronajímatele, kteří odrazovali nájemníky od tísňového volání a na násilí reagovali vystěhováním jeho obětí. Pravidlo určené k udržení pořádku tak mohlo lidi odradit od přivolání pomoci. ([9](#warlords-ref-9))
+Cassidy a Currieová využili postupného zavádění bezplatného právního zastoupení v newyorských sporech o bydlení. Odhadovali, co se změnilo u nájemníků, kteří díky programu získali právníka. Podle druhého sloupce tabulky 3 klesla pravděpodobnost skutečně provedeného vystěhování o 8,4 procentního bodu se směrodatnou chybou 2,1 bodu. Při porovnání případů na téže adrese ve čtvrtém sloupci činil odhad poklesu 5,8 bodu se směrodatnou chybou 3,4 bodu. U tohoto odhadu nelze na obvyklé pětiprocentní hladině významnosti vyloučit nulový účinek. ([10](#warlords-ref-10), [11](#warlords-ref-11))
 
-V tomto případě vyvolalo tlak na majitele město. Zrušení sankce by mohlo odstranit jeden důvod umlčovat nájemníky. Majitel, který chce odložit nákladnou opravu, má ovšem i jiný důvod. Záznamy z Milwaukee vypovídají o reakcích na úřední tlak. Neurčují, jak často by strážní prohledávali nájemníky kvůli svolání schůze. ([9](#warlords-ref-9))
+Takový výklad předpokládá, že zavedení programu ovlivnilo výsledek prostřednictvím právního zastoupení a jeho účinek lze oddělit od jiných místních změn rizika vystěhování. Studie zkoumá možnost nájemníka uhájit bydlení u veřejného soudu. Zda by se nájemníci domohli srovnatelné ochrany proti soukromé agentuře, zůstává otevřené.
 
-### Umožnit nájemníkovi domáhat se práva
-
-Mike Cassidy a Janet Currieová využili postupného zavádění bezplatného právního zastoupení nájemníků v New Yorku a soudních záznamů podle adres z let 2016 až 2019. Lidem, kteří získali právníka, méně často hrozilo nařízené i skutečně provedené vystěhování. Výklad výsledku závisí na tom, zda lze rozšíření právní pomoci oddělit od jiných místních změn rizika vystěhování. Ani úspěšná obrana proti vystěhování neřeší otázku náhrady za prohlídku. ([10](#warlords-ref-10))
-
-Libertarián může vyjít z práv nájemníka podle smlouvy. Pronájmem bytu se vlastník vzdává části kontroly nad ním. Sdružení nájemníků by mohlo samostatně sjednat pojištění právní ochrany a požadovat, aby ostraha složila jistotu, z níž se po prohraném sporu vyplatí náhrada přímo obyvatelům. Rozhodující je případ nájemnice, jejíž pronajímatel takové podmínky odmítne. Může i pak zabránit neoprávněné prohlídce, dosáhnout projednání věci před obnovou nájmu a vymoci náhradu bez svolení protistrany? Započítejme i lidi, kteří se po stížnosti odstěhovali. Mohou-li rozhodnutí proti ostraze vymáhat jen majitelé, soutěž o zakázku ochránila objednatele na úkor hlídaného člověka.
+Do srovnání by měly vstoupit také neúspěšné pokusy vyměnit agenturu, nároky lidí, kteří si ji nikdy nenajali, a rozhodnutí, která se nepodařilo vymoci. Důležité je sledovat i osudy obyvatel, kteří se po podání stížnosti odstěhovali. Nízký počet stížností může svědčit o kvalitních službách i o tom, jak nákladné je domáhat se nápravy.
 
 ### Kolika vystěhováním mohl nezávislý právník zabránit?
 
@@ -10874,49 +10834,49 @@ Právo na papíře je málo platné, může-li si jeho uplatnění dovolit jen p
 
 **1.** Robert P. Murphy (2005). [But Wouldn’t Warlords Take Over?](<https://mises.org/mises-daily/wouldnt-warlords-take-over>)
 
-Mises Daily, July 7. The opening question and Apples and Oranges frame the comparison with government. / Mises Daily, 7. července. Úvodní otázka a Apples and Oranges rámují srovnání s vládou.
+Mises Daily, July 7. The opening question and Apples and Oranges frame the comparison with government. / Mises Daily, 7. července. Úvod a část Apples and Oranges srovnávají rizika soukromé a veřejné ochrany.
 
 <a id="warlords-ref-2"></a>
 
 **2.** Murray N. Rothbard (2018). [Rothbard A to Z](<https://mises.org/library/book/rothbard-z>)
 
-Edward W. Fuller, compiler, David Gordon, editor. Mises Institute, Police entry. See For a New Liberty (2006 edition), pp. 270 and 275, and Man, Economy, and State with Power and Market (2004 edition), pp. 1048 and 1054. / Edward W. Fuller, kompilátor, David Gordon, editor. Misesův institut, policejní vstup. Viz pro novou svobodu (2006 vydání), str. 270 a 275, a člověk, ekonomika a stát s mocí a trhem (2004 vydání), s. 1048 a 1054.
+Edward W. Fuller, compiler, David Gordon, editor. Mises Institute, Police entry. See For a New Liberty (2006 edition), pp. 270 and 275, and Man, Economy, and State with Power and Market (2004 edition), pp. 1048 and 1054. / Sestavil Edward W. Fuller, redigoval David Gordon. Mises Institute, heslo Police. Viz For a New Liberty (vydání z roku 2006), s. 270 a 275, a Man, Economy, and State with Power and Market (vydání z roku 2004), s. 1048 a 1054.
 
 <a id="warlords-ref-3"></a>
 
 **3.** Urza (2018). [Anarchokapitalismus — Stát je špatný sluha, ale zlý pán](<https://ankap.urza.cz/vymahani-prava/>)
 
-Tereza Sladkovská, chapter 15, Vymáhání práva, pp. 147–148. The linked Czech text discusses the costs of conflict and a possible alliance of security agencies. / Tereza Sladkovská, kapitola 15, Vymožní, str. p. 147–148. Propojený český text pojednává o nákladech konfliktu a možném spojenectví bezpečnostních agentur.
+Tereza Sladkovská, chapter 15, Vymáhání práva, pp. 147–148. The linked Czech text discusses the costs of conflict and a possible alliance of security agencies. / Tereza Sladkovská, kapitola 15, Vymáhání práva, s. 147–148. Náklady konfliktu a možné spojenectví bezpečnostních agentur.
 
 <a id="warlords-ref-4"></a>
 
 **4.** Mancur Olson (1993). [Dictatorship, Democracy, and Development](<https://doi.org/10.2307/2938736>)
 
-American Political Science Review 87(3), pp. 567–576. See the abstract and opening discussion of roving and stationary bandits. / American Political Science Review 87(3), s. 567–576. Podívejte se na abstraktní a úvodní diskusi o toulových a stacionárních banditech.
+American Political Science Review 87(3), pp. 567–576. See the abstract and opening discussion of roving and stationary bandits. / American Political Science Review 87(3), s. 567–576. Abstrakt a úvodní rozlišení mezi potulným a usedlým banditou.
 
 <a id="warlords-ref-5"></a>
 
-**5.** Christopher Blattman, Gustavo Duncan, Benjamin Lessing and Santiago Tobón (2025). [Gang Rule: Understanding and Countering Criminal Governance](<https://ideas.repec.org/a/oup/restud/v92y2025i3p1497-1531..html>)
+**5.** Christopher Blattman, Gustavo Duncan, Benjamin Lessing and Santiago Tobón (2025). [Gang Rule: Understanding and Countering Criminal Governance](<https://osf.io/5nyqs/download>)
 
-Review of Economic Studies 92(3), pp. 1497–1531, doi 10.1093/restud/rdae079. The journal abstract on RePEc describes the 1987 boundary changes in Medellín. / Přehled ekonomických studií 92(3), s. 1497–1531, doi 10.1093/restud/rade079. Abstrakt časopisu na RePEc popisuje změny hranic v Medellíně z roku 1987.
+Review of Economic Studies 92(3), pp. 1497–1531. Author manuscript of 30 July 2024, §§5.3 and 6.1, pp. 24–27 and 30–31, Table 3. DOI 10.1093/restud/rdae079. / Review of Economic Studies 92(3), s. 1497–1531. Autorská verze z 30. července 2024, oddíly 5.3 a 6.1, s. 24–27 a 30–31, tabulka 3. DOI 10.1093/restud/rdae079.
 
 <a id="warlords-ref-6"></a>
 
 **6.** Robert Nozick (1974). [Anarchy, State, and Utopia](<https://www.hachettebookgroup.com/titles/robert-nozick/anarchy-state-and-utopia/9780465051007/>)
 
-Basic Books, chapters 2 and 5, especially pp. 15–17 and 102–115 of the original edition. Publisher listing for the 2013 reissue. / Základní knihy, kapitoly 2 a 5, zejména str. 15–17 a 102–115 původního vydání. Výpis vydavatelů pro reedici 2013.
+Basic Books, chapters 2 and 5, especially pp. 15–17 and 102–115 of the original edition. Publisher listing for the 2013 reissue. / Basic Books, kapitoly 2 a 5, zejména s. 15–17 a 102–115 původního vydání. Odkaz na záznam vydavatele k vydání z roku 2013.
 
 <a id="warlords-ref-7"></a>
 
 **7.** Eric Mack (2026). [Robert Nozick’s Political Philosophy](<https://plato.stanford.edu/entries/nozick-political/#ResAnaCha>)
 
-Stanford Encyclopedia of Philosophy, section 3.2. Examines the difference between cooperating agencies and a unified authority, procedural rights and compensation. / Stanfordská encyklopedie filosofie, oddíl 3.2. zkoumá rozdíl mezi spolupracujícími agenturami a jednotným orgánem, procesními právy a odškodněním.
+Stanford Encyclopedia of Philosophy, section 3.2. Examines the difference between cooperating agencies and a unified authority, procedural rights and compensation. / Stanford Encyclopedia of Philosophy, oddíl 3.2. Spolupráce agentur, jednotná autorita, procesní práva a odškodnění.
 
 <a id="warlords-ref-8"></a>
 
 **8.** The Anarchist FAQ Editorial Collective (2026). [An Anarchist FAQ — Why are these “defence associations” states?](<https://www.anarchistfaq.org/afaq/sectionF.html#secf64>)
 
-Version 15.12, section F.6.4, opening discussion of ownership and territorial power. A political objection from the public debate. / Verze 15.12, oddíl F.6.4, zahájení diskuse o vlastnictví a územní moci. Politická námitka z veřejné debaty.
+Version 15.12, section F.6.4, opening discussion of ownership and territorial power. A political objection from the public debate. / Verze 15.12, oddíl F.6.4. Úvodní námitka k souvislosti mezi vlastnictvím a územní mocí.
 
 <a id="warlords-ref-9"></a>
 
@@ -10934,7 +10894,7 @@ Journal of Public Economics 222, article 104844. Abstract on free representation
 
 **11.** Mike Cassidy and Janet Currie (2023). [The effects of legal representation on tenant outcomes in housing court: Evidence from New York City’s Universal Access program](<https://miketcassidy.com/files/cassidy-currie-2023-evictions-jpube.pdf>)
 
-Page 14, Table 3, columns 2 and 4, and the discussion of the effect across all cases. / Strana 14, tabulka 3, sloupce 2 a 4 a rozbor dopadu na všechny případy.
+Published paper, p. 14, Table 3, columns 2 and 4, row “Warrant Executed”. The text below the table distinguishes the effect across all cases. / Publikovaný článek, s. 14, tabulka 3, sloupce 2 a 4, řádek Warrant Executed. Text pod tabulkou rozlišuje dopad na všechny projednávané případy.
 
 [Audit](#audit-warlords) · [Debate · Debata](http://localhost:3000/#claims/warlords) · [Index · Rejstřík](#index)
 

@@ -1,23 +1,23 @@
 ---
-title: Nemohli bychom všechny ty znalosti dát na internet?
+title: Mohla by problém rozptýlených znalostí vyřešit společná databáze?
 next:
-  expectations: Proč by investoři propadli umělému boomu?
-  cybersyn: Neukázalo Chile, jak bych to mohl veřejně koordinovat?
-  participation: Proč nemohu dát pracovníkům tuto diskrétnost?
-  walmart: Jak vysvětlím rozsah plánování Walmartu?
+  expectations: Mohou investoři předvídat konec úvěrového boomu?
+  cybersyn: Co umožnil chilský Cybersyn koordinovat ve státních podnicích?
+  participation: Mohli by o těchto věcech rozhodovat sami pracovníci?
+  walmart: Jak zvládá Walmart plánovat v tak velkém měřítku?
   uncertainty: Lze jedinečné politické události přiřadit pravděpodobnost?
 ---
 
-Hayekův nejsilnější argument spočívá v tom, že lidé objevují užitečné možnosti při řešení místních problémů. Mohou-li o zdrojích rozhodovat samostatně, mohou nápad vyzkoušet ještě předtím, než o jeho přínosu přesvědčí ústřední úřad.
+Sdílená databáze může zpřístupnit dosavadní poznatky mnoha lidem najednou. Hayekův argument se týká také znalostí, které vznikají teprve při hledání nových způsobů výroby, přepravy nebo využití zboží.
 
 ## Námitka
 
-Sdílená inventář může odhalit nečinný kamion na stovky workshopů najednou. Soukromí majitelé by mohli tyto informace udržet v tajnosti.
+Firmy před konkurencí často tají stav zásob, volné kapacity i výrobní postupy. Plánovací úřad by mohl vyžadovat jednotné výkaznictví a umožnit místním týmům, aby hledaly mezi více možnostmi, než o kolika se dozvědí na trhu.
 
 ## Odpověď
 
-Zásoba pomáhá. Mechanik si pak uvědomí, že náklaďák by mohl uvízlým generátorem s domácím zádrhelem odtáhnout. Další otázkou je, kdo může zahájku povolit, slíbit odškodnění a přijmout odpovědnost, pokud zádrhel selže.
+Ze společné evidence lze zjistit, kde zbývá volná kapacita. Zda by se osvědčil jiný výrobní postup, se však možná ukáže až při zkoušce. Někdo musí mít pravomoc uvolnit prostředky, nést náklady případného neúspěchu a podle výsledků plán upravit. Nezávislé firmy mohou současně vyzkoušet různé postupy. Také ústřední orgán může taková rozhodnutí přenést na místní týmy, musí však určit, jak porovná různé žádosti o tytéž prostředky.
 
 ## Meze argumentu
 
-[[participation|pracovní rada]] s diskrétností nad svými vozidly by mohlo fungovat stejně rychle. Relevantním srovnáním je, kolik autority lidé skutečně mají.
+Z vlastnické formy samotné se o rychlosti ověřování nových nápadů dozvíme málo. [[participation|Zaměstnanecká rada]] s vlastním rozpočtem může mít větší volnost než oddělení velké soukromé firmy. Při srovnání by bylo užitečné sledovat, jak se návrhy vybírají, jak se hlásí neúspěchy a jak rychle se šíří osvědčené postupy.

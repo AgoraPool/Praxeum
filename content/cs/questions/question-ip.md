@@ -1,21 +1,21 @@
 ---
 title: Jak může firma vlastnit myšlenku?
 next:
-  public-goods: Jak zaplatím výzkum, jehož výsledky může každý okopírovat?
-  ownership: Proč mi práce zakládá nárok na hmotný nástroj, ale návrh zůstává volný?
-  monopoly: Setkával bych se s monopoly i bez patentů?
+  public-goods: "Jak financovat výzkum, jehož výsledky může kdokoli napodobit?"
+  ownership: "Proč práce zakládá nárok na výrobek, ale ne na výlučné využití jeho návrhu?"
+  monopoly: "Vznikaly by monopoly i bez patentů?"
 ---
 
-Podle Stephana Kinselly může vlastník čerpadla rozhodovat o tomto konkrétním čerpadle. Chce-li někomu jinému zabránit v tom, aby si z vlastní oceli vyrobil podobný stroj, potřebuje pro to další zdůvodnění.
+Pod označením duševní vlastnictví se skrývají různá práva. Ve Spojených státech autorské právo obecně chrání původní tvůrčí vyjádření. Patent může bránit využití chráněného vynálezu i člověku, který k němu dospěl nezávisle. Rozsah ochrany vymezují patentové nároky.
 
 ## Námitka
 
-Výzkumný tým může strávit roky vývojem účinného čerpadla. Velký výrobce ho může levně okopírovat, nabídnout nižší cenu než konstruktéři a získat výnosy, které by zaplatily další vynález.
+Je-li vývoj drahý a napodobení levné, může konkurent vstoupit na trh až po dokončení výzkumu a nabídnout nižší cenu než původní výrobce. Pokud se investorům náklady nevrátí, společnost může přijít i o vynálezy, jejichž přínos by náklady na vývoj převýšil.
 
 ## Odpověď
 
-Tým by mohl požádat zemědělce o závazné předobjednávky podmíněné úspěšnou zkouškou. Také výrobce, který podepíše dohodu o mlčenlivosti, na sebe bere povinnost. Tento [[consent|slib]] zavazuje toho, kdo dohodu podepsal. Povinnost nezávislého vynálezce by vyžadovala další předpoklad.
+S financováním některých druhů výzkumu mohou pomoci dohody o mlčenlivosti, předběžné objednávky či vypsané odměny. Povinnost z [[consent|dohody o mlčenlivosti]] zavazuje její účastníky. K omezení nezávislých vynálezců je zapotřebí další důvod, například vyšší přínos inovací i po zohlednění licenčních nákladů, pozdější dostupnosti a překážek navazujícího výzkumu.
 
 ## Meze argumentu
 
-U drahého výzkumu s nejistým výsledkem nemusí předobjednávky fungovat. Ze smlouvy sice neplyne všeobecná povinnost, ale otázku, nakolik patenty v praxi podporují výzkum, tím nevyřešíme.
+Argument založený na smlouvě ponechává otevřenou jak morální obhajobu zákonné výlučnosti, tak otázku, jak by různá odvětví reagovala na zkrácení ochrany nebo zúžení patentových nároků.

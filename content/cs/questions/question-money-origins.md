@@ -2,9 +2,9 @@
 title: Kdo by přijímal peníze bez státu?
 prompt: Proč bych od cizího člověka bral minci, když ji v dalším obchodě nemusí přijmout?
 next:
-  gold-standard: Mám trvat na tom, že každá jednotka představuje zlato?
+  gold-standard: "Měla by být každá měnová jednotka krytá zlatem?"
   exchange-rates: Co když každé město používá jinou měnu?
-  calculation: Jakou práci dělá společná jednotka pro plánovač?
+  calculation: "K čemu plánovači slouží společná účetní jednotka?"
 ---
 
 Hrnčíř může za misku přijmout sůl, protože ví, že ji od něj vezme švec. Každá úspěšná směna soli za další zboží usnadňuje tu příští. Menger tak vysvětluje, jak se na trhu může prosadit určitý prostředek směny.

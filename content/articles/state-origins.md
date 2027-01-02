@@ -1,72 +1,96 @@
 ---
-title: "Does the absence of a state tell us what would replace it?"
-topic: "Law"
-level: "Advanced"
-kind: "Critique"
-summary: "Frontier associations and governance in Somalia offer evidence about specific functions. A transition also has to answer who keeps title, who pays and who can appeal."
-tags: ["Somalia", "Frontier", "Voting", "Tax incidence", "Transition", "Urza"]
-related: ["warlords", "taxation", "consent"]
-notes: ["historical-comparison", "transition", "voter-incentives", "tax-incidence"]
+title: What can history tell us about law without a central government?
+topic: Law
+level: Advanced
+kind: Critique
+summary: Settlers’ associations in the American West and customary law in Somalia show how people resolved some disputes locally. Who could use those procedures, and whose claims were excluded?
+tags:
+  - Somalia
+  - Frontier
+  - Voting
+  - Tax incidence
+  - Transition
+  - Urza
+related:
+  - warlords
+  - taxation
+  - consent
 sources:
-  - author: "Urza"
-    title: "Anarchokapitalismus"
-    year: 2018
-    url: "https://ankap.urza.cz/existence-anarchie/"
-    note: "Czech edition, pp. 168–172, 200–203, 211–215 and 229–232. The linked web reply presents claimed historical examples."
-  - author: "Murray N. Rothbard, compiled by Edward W. Fuller and edited by David Gordon"
-    title: "Rothbard A to Z"
-    year: 2018
-    url: "https://mises.org/library/book/rothbard-z"
-    note: "Strategy, Taxes, Politics and Public Opinion entries. Compare coercion, compliance and the distribution of burdens."
-  - author: "Ken Menkhaus"
+  - author: Urza
+    title: Anarchokapitalismus
+    year: "2018"
+    url: https://ankap.urza.cz/existence-anarchie/
+    note: Czech edition, pp. 168–172, 200–203, 211–215 and 229–232. The linked response discusses historical examples.
+  - author: Murray N. Rothbard, compiled by Edward W. Fuller and edited by David Gordon
+    title: Rothbard A to Z
+    year: "2018"
+    url: https://mises.org/library/book/rothbard-z
+    note: Entries on Strategy, Taxes, Politics and Public Opinion. These outline Rothbard’s position on compliance and public support.
+  - author: Ken Menkhaus
     title: "Governance without Government in Somalia: Spoilers, State Building, and the Politics of Coping"
-    year: 2007
-    url: "https://www.belfercenter.org/publication/governance-without-government-somalia-spoilers-state-building-and-politics-coping"
-    note: "International Security 31(3), Winter 2006/07. Abstract on governance and local interests following state collapse."
-  - author: "Terry L. Anderson and P. J. Hill"
+    year: "2007"
+    url: https://www.belfercenter.org/publication/governance-without-government-somalia-spoilers-state-building-and-politics-coping
+    note: International Security 31(3), pp. 74–106. Bibliographic reference for the debate on state building. Source 8 provides the full text used for the account of customary law.
+  - author: Terry L. Anderson and P. J. Hill
     title: "An American Experiment in Anarcho-Capitalism: The Not So Wild, Wild West"
-    year: 1979
-    url: "https://cdn.mises.org/3_1_2_0.pdf"
-    note: "Journal of Libertarian Studies 3(1), 9–29. Look for claims associations, mining camps and wagon trains."
-  - author: "National Park Service"
-    title: "Sand Creek Massacre National Historic Site, History & Culture"
-    year: 2026
-    url: "https://www.nps.gov/sand/learn/historyculture/index.htm"
-    note: "Historical overview, events of November 29, 1864. Year indicates consultation."
-  - author: "Jason Brennan"
-    title: "The Ethics and Rationality of Voting"
-    year: 2025
-    url: "https://plato.stanford.edu/entries/voting/"
-    note: "Stanford Encyclopedia of Philosophy, 2025 revision, §1 on instrumental and other reasons to vote."
-  - author: "Clemens Fuest, Andreas Peichl and Sebastian Siegloch"
-    title: "Do Higher Corporate Taxes Reduce Wages? Micro Evidence from Germany"
-    year: 2018
-    url: "https://www.aeaweb.org/articles?id=10.1257/aer.20130570"
-    note: "American Economic Review 108(2), 393–418. Abstract, municipal tax changes."
+    year: "1979"
+    url: https://cdn.mises.org/3_1_2_0.pdf
+    note: Journal of Libertarian Studies 3(1), pp. 9–29. See the discussion of government influence and pp. 15–16 on the Iowa association, its court and deposits.
+  - author: National Park Service
+    title: Sand Creek Massacre National Historic Site, History & Culture
+    year: "2026"
+    url: https://www.nps.gov/sand/learn/historyculture/index.htm
+    note: Historical overview, Betrayal on the Plains, on the events of November 29, 1864 and the Colorado units involved.
+  - author: Jason Brennan
+    title: The Ethics and Rationality of Voting
+    year: "2025"
+    url: https://plato.stanford.edu/entries/voting/
+    note: Stanford Encyclopedia of Philosophy, 2025 revision, §1 on instrumental and expressive reasons to vote.
+  - author: Clemens Fuest, Andreas Peichl and Sebastian Siegloch
+    title: Do Higher Corporate Taxes Reduce Wages? Micro Evidence from Germany
+    year: "2018"
+    url: https://ftp.zew.de/pub/zew-docs/dp/dp16003.pdf
+    note: American Economic Review 108(2), pp. 393–418. Linked text is the earlier ZEW Discussion Paper 16-003, §§5.1–5.2, Figure 2 and pp. 38–39. Results here refer to that version.
+  - author: Benjamin Powell, Ryan Ford and Alex Nowrasteh
+    title: "Somalia after state collapse: Chaos or improvement?"
+    year: "2008"
+    url: https://www.benjaminwpowell.com/scholarly-publications/journal-articles/somalia-after-state-collapse.pdf
+    note: Journal of Economic Behavior & Organization 67, pp. 657–670. See pp. 657–658 for dates and data quality, pp. 665–666 for regional government and §3.1, pp. 666–667, note 9, for the secondary account of customary law.
+notes:
+  - historical-comparison
+  - transition
+  - voter-incentives
+  - tax-incidence
 ---
 
-A judge can settle a dispute without a national court appointing her. That is a much smaller historical claim than the claim that everyone can live under stable rules without a territorial monopoly. To evaluate the examples in Urza’s reply to the demand for a working anarchy, follow a particular dispute across a boundary. [1]
+Urza cites historical examples in response to the claim that law requires a state. The evidence needed depends on what that claim means. A documented case of people settling disputes under rules they established themselves is enough to show that a central legislature need not devise every rule. A case for replacing public courts altogether must also explain how people obtain protection against powerful groups, especially when they have never agreed to those groups’ rules. [1]
 
-## Who counted as a claimant?
+## Who could bring a claim on the American frontier?
 
-Anderson and Hill examine associations that recognized frontier land claims, mining camps and wagon trains. Repeated interaction and the prospect of a valuable journey can make rules worth accepting. A group can agree to an adjudicator and specify sanctions before it knows which member will be the loser. That is evidence against the idea that only a single central office can produce rules. The authors acknowledge the American West was never completely without government. [4]
+Anderson and Hill describe the constitution of the Claim Association of Johnson County, Iowa. Settlers elected judges and officers responsible for enforcing the association’s rules. The parties were required to deposit money to cover the costs of a hearing, and the court could rule against someone who refused. The association thus had a way to finance adjudication, although the constitution alone tells us little about access for people who could not afford the deposit. [4]
 
-A camp can settle a contest between two miners while both refuse to hear the person who disputes the camp’s right to occupy the land. Compare a resident’s record of orderly proceedings with the record of displaced people. The US Army’s attack on a Cheyenne and Arapaho village at Sand Creek in 1864 was an act of government force. Charging it to private adjudication would misidentify the perpetrator. Leaving territorial violence out of a general verdict about frontier security would also distort the comparison. [5]
+There is a further distinction between settling rival claims among settlers and establishing the settlers’ title against earlier occupants. The association’s procedure could work well for members while leaving that second issue unresolved. Anderson and Hill also acknowledge that government influenced private enforcement even where public officials were rarely present. [4]
 
-## What emerged after collapse?
+A regional assessment of security must include the experience of Indigenous communities. In November 1864, troops under Colonel Chivington attacked a Cheyenne and Arapaho encampment at Sand Creek in Colorado. The National Park Service identifies the military units involved. This episode documents violence by public forces. It gives no direct evidence about how the Iowa association treated claimants. Both the identity of the perpetrators and the population covered by a historical comparison matter. [5]
 
-Menkhaus describes arrangements for local and regional governance that emerged after Somalia’s state collapsed in 1991. An actor who has invested in a local settlement can have reasons to resist a new central authority. Some reasons may concern protection of clients, others preservation of rents. Both order and obstacles to a wider peace can grow from the same arrangement. [3]
+## What survived the collapse of Somalia’s central government?
 
-Two invalid comparisons are particularly tempting. One compares Somalia with a peaceful wealthy state, assigning every difference to absence of the center. The other compares it only with the dictatorship that preceded collapse, treating any recovery as evidence for voluntary law. War damage, changing external support and regional differences matter. A clan’s ability to enforce payment also supplies little evidence that every person subject to it consented.
+Research on Somalia after 1991 asks how local authority developed during prolonged conflict. Menkhaus addresses the politics of rebuilding government. The account of customary dispute resolution here comes from Powell, Ford and Nowrasteh, whose description of Somali law draws on an earlier account by Michael van Notten. [3] [8]
 
-## What makes a durable state durable?
+Under the customary law known as xeer, elders could negotiate settlements across clan boundaries and turn to a third elder when negotiations failed. Kinship groups could be responsible for compensation if an individual failed to pay. This arrangement gave victims another possible source of recovery. It also imposed obligations on relatives who had not caused the loss. The authors describe different levels of compensation for men and women. The ability to enforce a judgment therefore leaves open questions about equal protection and individual consent. [8]
 
-Urza challenges the inference from longevity to necessity. Rothbard emphasizes ideas, public acceptance and organized interests. Persistence is consistent with benefits from a common legal language, high costs of coordinated exit, enforcement against dissenters or a combination. A theory that always attributes support to indoctrination risks explaining away genuine demand for insurance and adjudication. [1, 2]
+The same study compares living standards before and after the collapse and with other African countries. Its data end in 2005. The authors warn about unreliable records and discuss the separate public authorities in Somaliland and Puntland. Recovery from dictatorship, regional security, conflict and remittances could all affect the observed outcomes. These comparisons cannot isolate the effect of removing a central government, much less predict the results of a negotiated reform elsewhere. [8]
 
-Consider two reasons people may misunderstand an alternative. First, the private payoff to researching a ballot measure can be small if a vote rarely decides it. Concern for others, organized persuasion and expressive motives complicate that model, as Brennan explains. Second, the visible payer need not bear the ultimate burden. Fuest, Peichl and Siegloch study 6,800 municipal tax changes in Germany. Using event studies and differences in differences, they estimate that workers bore about half the burden of the corporate taxes studied. Local bargaining rules and opportunities to shift profits matter. Neither result identifies how informed voters would choose. [6, 7]
+## Why do people continue to support public institutions?
 
-## A transition with a failure condition
+Urza questions the inference from the persistence of states to their necessity. Rothbard emphasizes the role of public acceptance and organized interests. Support for a public institution may reflect the benefits of common procedures, the cost of switching, fear of sanctions or a preference for pooling risks. These explanations can coexist. Inferring consent from compliance is as uncertain as attributing all support to coercion. [1] [2]
 
-Start with competing arbitration for new contracts between willing parties. Preserve existing claims, keep records portable, name a forum for conflicts between providers and make it possible to challenge a transfer of property. Then try the difficult case. The largest provider refuses to release a losing claimant’s records and threatens anyone who hears an appeal.
+Two difficulties arise when interpreting votes on institutional reform. An individual voter has little chance of deciding a large election, which can reduce the incentive to study a complex proposal. Concern for others and the wish to express a political commitment may still motivate participation. Brennan discusses why the probability of casting a decisive vote explains only part of electoral behavior. [6]
 
-If the only effective remedy remains a state court, the pilot demonstrates a capacity for arbitration within that legal system. If independent bodies can protect the claimant, ask who pays for that protection and whether the same remedy reaches a person without a contract. A pilot that passes the first test has earned a more demanding second test. It has yet to demonstrate a safe transition for an entire territory.
+Voters may also be uncertain about who bears the costs of an institution. In their study of German municipal business taxes, Fuest, Peichl and Siegloch compared wage changes around local tax reforms. In the linked working paper, wages at liable firms fell after increases, while the estimates for exempt firms were statistically inconclusive. The authors found differences by bargaining arrangements. Attributing the change to taxation depends on distinguishing it from other local developments affecting wages. These findings concern tax incidence and cannot tell us what voters knew or which policy they would have chosen with more information. [7]
+
+## How could a proposed transition be evaluated?
+
+One limited reform would allow parties to new contracts to choose among arbitration providers. A useful evaluation would record fees, unresolved claims, recovery of awards and the cost of appeal, including cases abandoned before a hearing. It should also establish whether parties can obtain their records when they leave a provider and whether existing property claims can be challenged before assets change hands.
+
+A decisive question is what happens when the most powerful provider refuses to comply. If only a public court can secure records or enforce an adverse ruling, the evidence supports arbitration within that legal framework. Extending the result to a system without public courts would require evidence about independent enforcement, its funding and the protection of people outside any agreement.

@@ -2,8 +2,8 @@
 title: Dlužíme v případě státního dluhu sami sobě?
 prompt: Když dluhopisy vlastní občané, kdo vlastně doplácí na to, že si stát půjčuje?
 next:
-  stimulus: Může veřejné pracovní místo vytvořit další výstup?
-  taxation: Znamená to, že těžba z mostu souhlasím s tím, že zaplatím?
+  stimulus: "Může pracovní místo financované státem zvýšit celkovou produkci?"
+  taxation: "Znamená užívání mostu souhlas s daní na jeho výstavbu?"
   cantillon: Může inflace přenést ztrátu na držitele dluhopisů?
 ---
 

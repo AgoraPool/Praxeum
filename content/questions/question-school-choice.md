@@ -23,20 +23,20 @@ sourceNumbers:
 group: Public institutions
 ---
 
-The difference between two schools’ average scores mixes teaching with who enrolls. A lottery can separate some of those effects.
+Higher average scores at private schools can reflect both the teaching and the backgrounds of the pupils who enroll. When more families apply for tuition vouchers than there are places, a lottery allows researchers to compare similar groups of applicants who differed by chance in whether they received an offer.
 
 ## Objection
 
-Let families choose and poorly performing schools will lose pupils. Even if test scores stay flat, lower costs free resources.
+Supporters of vouchers argue that families can leave schools that teach poorly, giving schools a reason to improve. A school that achieves similar results at lower cost or teaches additional subjects may also offer families a real advantage even if scores on a common test barely change.
 
 ## Reply
 
-That possibility is real. In Andhra Pradesh, winners gained in Hindi with no detected advantage in several shared subjects. In Louisiana, voucher participation hurt measured achievement. Entry, information and [[service-quality|quality]] vary across programs.
+In the Indian state of Andhra Pradesh, lottery winners did better in Hindi, a subject offered by the private schools. Researchers found no clear advantage in mathematics or English. In Louisiana, researchers estimated that attending a private school through the voucher program reduced math scores by 0.4 standard deviations. The [[service-quality|quality of instruction]] families can obtain depends in part on which schools join the program.
 
 ## Limit
 
-A lottery identifies effects for a particular population and set of schools. Vouchers still have rules, tax funding and limited seats.
+Winning an offer and attending the school are different events. Some winners decline. Estimating the effect of attendance requires assumptions about how winning affects learning. The results apply to particular applicants and programs, so they cannot settle how every private school compares with every public one.
 
 ## Test
 
-Track applicants and nonapplicants, switching, attainment and full costs over time, including pupils left behind.
+Compare applicants by lottery result and report how many used their vouchers. Follow pupils over time, including those who change schools. Assess what they learn, how far they continue in education and what families and taxpayers spend. A separate comparison is needed to detect effects on pupils who never applied.

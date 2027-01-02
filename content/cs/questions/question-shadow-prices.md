@@ -1,8 +1,8 @@
 ---
 title: Nedokáže ceny najít optimalizační algoritmus?
 next:
-  externalities: Proč bych měl věřit cenám, které ignorují veřejné výhody?
-  computation: Co když budu pokračovat v aktualizaci cíle a dat?
+  externalities: "Proč mám spoléhat na ceny, které nezohledňují přínosy pro ostatní?"
+  computation: "Co když plánovač průběžně upravuje cíl a aktualizuje vstupní údaje?"
 ---
 
 Dokáže. Stínová cena vyjadřuje, o kolik se zlepší výsledek při nepatrném uvolnění určitého omezení. Podle zastánců rakouské školy je důležité, jak plánovač objevil dostupné možnosti a jak si zvolil cíl. Teprve tyto údaje dávají číslu smysl.

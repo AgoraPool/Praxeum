@@ -1,8 +1,8 @@
 ---
 title: Může soukromá smlouva zajistit, že se víc vyplatí přispět, ať ostatní udělají cokoli?
 next:
-  free-rider: Může projekt ještě uspět, když mohu profitovat tím, že vysedím?
-  funding-gap: Co když si projektu vážím, ale nemohu podepsat?
+  free-rider: "Může projekt uspět, i když se mi vyplatí nepřispět?"
+  funding-gap: "Co když o projekt stojím, ale nemohu se zavázat k platbě?"
   holdout: Mohl bych odměnit vlastníky pozemků za to, že přijali podmíněnou nabídku?
 ---
 
